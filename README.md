@@ -26,6 +26,7 @@ Skills para o Claude (Claude Code e claude.ai), separadas por categoria. Cada pa
 | Agentes de IA | [`browser-use-remote-browser`](agentes-ia/browser-use-remote-browser) | Browser Use: navegador isolado na nuvem a partir de uma máquina sandbox | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
 | Agentes de IA | [`browser-use-qa`](agentes-ia/browser-use-qa) | Browser Use: testa um site ou app (inclusive localhost) e dá nota de 1 a 5 com evidências | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
 | Agentes de IA | [`browser-use-x402`](agentes-ia/browser-use-x402) | Browser Use Cloud pago por requisição com carteira cripto (x402, USDC na Base) | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
+| Agentes de IA | [`goose`](agentes-ia/goose) | Instala, configura e usa o agente goose: provedores, `goose run` sem interação, receitas, agendamento, extensões MCP, skills e servidor ACP | Escrita aqui sobre [aaif-goose/goose](https://github.com/aaif-goose/goose) `c8a5a0b` (Apache-2.0), testada no goose 1.62.0 |
 
 As skills de terceiros mantêm a licença e o texto originais. A única mudança nelas é a descrição, que começa com a área
 (ex.: `Área: Design.`) para agrupar as skills. Na `deploy-to-amp` também saiu um dos exemplos de erro da descrição, para caber no limite de 1024 caracteres. As skills do Browser Use ganharam o prefixo `browser-use-` no nome (`cloud`, `qa` e outras eram genéricas demais), e as referências entre elas foram ajustadas.
