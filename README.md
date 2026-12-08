@@ -20,9 +20,15 @@ Skills para o Claude (Claude Code e claude.ai), separadas por categoria. Cada pa
 | Agentes de IA | [`deploy-to-amp`](agentes-ia/deploy-to-amp) | crewAI: publicar crews e flows no CrewAI AMP | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
 | Agentes de IA | [`call-deployed-crew`](agentes-ia/call-deployed-crew) | crewAI: chamar por HTTP um crew publicado no AMP | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
 | Agentes de IA | [`ask-docs`](agentes-ia/ask-docs) | crewAI: consultar a documentação oficial quando as outras skills não cobrem | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`browser-use`](agentes-ia/browser-use) | Browser Use: controla o Chrome (local ou na nuvem) por CDP pela CLI `browser-use` | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
+| Agentes de IA | [`browser-use-open-source`](agentes-ia/browser-use-open-source) | Browser Use: código Python com a biblioteca 1.0 (Agent, Browser, Tools, modelos) | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
+| Agentes de IA | [`browser-use-cloud`](agentes-ia/browser-use-cloud) | Browser Use Cloud: API REST, SDK, sessões, perfis, proxies e integrações | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
+| Agentes de IA | [`browser-use-remote-browser`](agentes-ia/browser-use-remote-browser) | Browser Use: navegador isolado na nuvem a partir de uma máquina sandbox | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
+| Agentes de IA | [`browser-use-qa`](agentes-ia/browser-use-qa) | Browser Use: testa um site ou app (inclusive localhost) e dá nota de 1 a 5 com evidências | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
+| Agentes de IA | [`browser-use-x402`](agentes-ia/browser-use-x402) | Browser Use Cloud pago por requisição com carteira cripto (x402, USDC na Base) | [browser-use/browser-use](https://github.com/browser-use/browser-use) `51b3cf3`, MIT |
 
 As skills de terceiros mantêm a licença e o texto originais. A única mudança nelas é a descrição, que começa com a área
-(ex.: `Área: Design.`) para agrupar as skills. Na `deploy-to-amp` também saiu um dos exemplos de erro da descrição, para caber no limite de 1024 caracteres.
+(ex.: `Área: Design.`) para agrupar as skills. Na `deploy-to-amp` também saiu um dos exemplos de erro da descrição, para caber no limite de 1024 caracteres. As skills do Browser Use ganharam o prefixo `browser-use-` no nome (`cloud`, `qa` e outras eram genéricas demais), e as referências entre elas foram ajustadas.
 
 ## Instalar
 
