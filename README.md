@@ -9,9 +9,20 @@ Skills para o Claude (Claude Code e claude.ai), separadas por categoria. Cada pa
 | Vídeo e motion | [`cinetic`](video-e-motion/cinetic) | Filmes de lançamento e motion design com Remotion: roteiro, batidas, tipografia, som e render | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) `9525231`, MIT |
 | Vídeo e motion | [`mg-styles`](video-e-motion/mg-styles) | 15 estilos de motion design com prompt de diretor, rubrica de júri e template | [Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) `3d7fcf7`, MIT |
 | Desenvolvimento | [`onp-spec-driven`](desenvolvimento/onp-spec-driven) | Desenvolvimento ancorado em especificações: PRD, ADR, specs, plano, execução e verificação | [onovoprogramador/onp-spec-driven](https://github.com/onovoprogramador/onp-spec-driven) `89320c0`, MIT |
+| Agentes de IA | [`openmanus`](agentes-ia/openmanus) | Instala, configura, roda e estende o agente generalista OpenManus (ferramentas, agentes, MCP, multiagente) | Escrita aqui sobre [FoundationAgents/OpenManus](https://github.com/FoundationAgents/OpenManus) `3309bf4`, MIT |
+| Agentes de IA | [`getting-started`](agentes-ia/getting-started) | crewAI: arquitetura (LLM, Agent, Crew ou Flow) e estrutura do projeto pelo CLI | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`design-agent`](agentes-ia/design-agent) | crewAI: papel, objetivo, LLM, ferramentas e limites de um agente | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`design-task`](agentes-ia/design-task) | crewAI: descrição, saída esperada, contexto, saída estruturada e guardrails de uma tarefa | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`build-flow`](agentes-ia/build-flow) | crewAI: Flows com estado, `@start`/`@listen`/`@router`, persistência e feedback humano | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`connect-tools-and-mcp`](agentes-ia/connect-tools-and-mcp) | crewAI: ferramentas próprias, `crewai_tools` e servidores MCP | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`check-crewai-api`](agentes-ia/check-crewai-api) | crewAI: API atual 1.15.x contra a 0.x que os assistentes lembram | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`test-crewai-project`](agentes-ia/test-crewai-project) | crewAI: testes offline com pytest e um LLM de mentira | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`deploy-to-amp`](agentes-ia/deploy-to-amp) | crewAI: publicar crews e flows no CrewAI AMP | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`call-deployed-crew`](agentes-ia/call-deployed-crew) | crewAI: chamar por HTTP um crew publicado no AMP | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
+| Agentes de IA | [`ask-docs`](agentes-ia/ask-docs) | crewAI: consultar a documentação oficial quando as outras skills não cobrem | [crewAIInc/skills](https://github.com/crewAIInc/skills) `bebb6e8`, MIT |
 
 As skills de terceiros mantêm a licença e o texto originais. A única mudança nelas é a descrição, que começa com a área
-(ex.: `Área: Design.`) para agrupar as skills.
+(ex.: `Área: Design.`) para agrupar as skills. Na `deploy-to-amp` também saiu um dos exemplos de erro da descrição, para caber no limite de 1024 caracteres.
 
 ## Instalar
 
