@@ -29,6 +29,9 @@ Skills para o Claude (Claude Code e claude.ai), separadas por categoria. Cada pa
 | Agentes de IA | [`goose`](agentes-ia/goose) | Instala, configura e usa o agente goose: provedores, `goose run` sem interação, receitas, agendamento, extensões MCP, skills e servidor ACP | Escrita aqui sobre [aaif-goose/goose](https://github.com/aaif-goose/goose) `c8a5a0b` (Apache-2.0), testada no goose 1.62.0 |
 | Eficiência | [`token-efficiency`](eficiencia/token-efficiency) | Práticas para gastar menos tokens: leitura seletiva, `jq`/`rg`/`ast-grep`, diffs resumidos, saída sem ruído e reuso de cache | [undefdev/token-efficiency](https://github.com/undefdev/token-efficiency) `8dc98e1`, MIT |
 | Eficiência | [`token-savior`](eficiencia/token-savior) | Instala e usa o Token Savior: servidor MCP de navegação por símbolo, memória entre sessões e reescrita de comandos Bash | Escrita aqui sobre [Mibayy/token-savior](https://github.com/Mibayy/token-savior) `9d407c5`, MIT; testada na versão 4.24.0 |
+| Eficiência | [`serena`](eficiencia/serena) | Usa e configura o Serena: navegação e edição por símbolo via language servers (REPL `serena_repl`) | Escrita aqui sobre [oraios/serena](https://github.com/oraios/serena) `ea2578f` (MIT/GPL-3.0); testada no Serena 2.1.0 |
+| Eficiência | [`ccusage`](eficiencia/ccusage) | Mede tokens e custo do Claude Code por dia, semana, mês, sessão e bloco de 5 h | Escrita aqui sobre [ccusage/ccusage](https://github.com/ccusage/ccusage) `7d76e68`, MIT; testada no ccusage 20.1.2 |
+| Eficiência | [`claude-context`](eficiencia/claude-context) | Busca semântica no código com embeddings e Milvus/Zilliz (precisa de chaves) | Escrita aqui sobre [zilliztech/claude-context](https://github.com/zilliztech/claude-context) `c5326cc`, MIT; servidor não testado |
 
 As skills de terceiros mantêm a licença e o texto originais. A única mudança nelas é a descrição, que começa com a área
 (ex.: `Área: Design.`) para agrupar as skills. Na `deploy-to-amp` também saiu um dos exemplos de erro da descrição, para caber no limite de 1024 caracteres. As skills do Browser Use ganharam o prefixo `browser-use-` no nome (`cloud`, `qa` e outras eram genéricas demais), e as referências entre elas foram ajustadas.
@@ -52,6 +55,11 @@ O script copia cada skill para `~/.claude/skills/<nome>`, substituindo a versão
 ```bash
 git clone -q --depth 1 https://github.com/eltonluciano079-oss/Skills-Claude-.git /tmp/skills-claude && /tmp/skills-claude/install.sh; rm -rf /tmp/skills-claude; exit 0
 ```
+
+**Plugins e servidores instalados pelo script do ambiente** (não são skills deste repositório, vêm direto da origem):
+[token-optimizer](https://github.com/alexgreensh/token-optimizer) (plugin, PolyForm Noncommercial),
+[context-mode](https://github.com/mksglu/context-mode) (plugin, Elastic License 2.0, exige Node 24),
+servidor MCP do Serena, CLI ccusage, CLI browser-use e goose CLI.
 
 **claude.ai (chat e app desktop):** compacte a pasta da skill em `.zip` e envie em Configurações → Capacidades → Skills.
 
