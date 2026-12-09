@@ -1,0 +1,15 @@
+{
+ "id": "b74b0e7f-57b1-4377-abbf-a13d42ee9576",
+ "name": "dag-parallel-executor",
+ "namespace": "@majiayu000/claude-skill-registry/dag-parallel-executor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dag-parallel-executor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dag-parallel-executor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

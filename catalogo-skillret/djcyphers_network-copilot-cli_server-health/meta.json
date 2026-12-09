@@ -1,0 +1,15 @@
+{
+ "id": "caad4bd6-e260-44d6-9b59-29bd4039d295",
+ "name": "server-health",
+ "namespace": "@djcyphers/network-copilot-cli/server-health",
+ "author": "djcyphers",
+ "license": "mit",
+ "repo": "djcyphers/network-copilot-cli",
+ "source_url": "https://github.com/djcyphers/network-copilot-cli/tree/main/skills/server-health",
+ "raw_url": "https://raw.githubusercontent.com/djcyphers/network-copilot-cli/main/skills/server-health/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

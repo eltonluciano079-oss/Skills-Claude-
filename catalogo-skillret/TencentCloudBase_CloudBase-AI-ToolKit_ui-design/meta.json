@@ -1,0 +1,15 @@
+{
+ "id": "f2e9bf64-bbd4-4de5-9743-b7af5d2dabdc",
+ "name": "ui-design",
+ "namespace": "@TencentCloudBase/CloudBase-AI-ToolKit/ui-design",
+ "author": "TencentCloudBase",
+ "license": "mit",
+ "repo": "TencentCloudBase/CloudBase-AI-ToolKit",
+ "source_url": "https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/tree/main/config/.claude/skills/ui-design",
+ "raw_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-AI-ToolKit/main/config/.claude/skills/ui-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

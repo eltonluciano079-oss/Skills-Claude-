@@ -1,0 +1,15 @@
+{
+ "id": "04ffe357-bc7c-4ee7-8af1-9d59b67177a3",
+ "name": "Testing with Pytest",
+ "namespace": "@doanchienthangdev/omgkit/pytest",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/testing/pytest",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/testing/pytest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

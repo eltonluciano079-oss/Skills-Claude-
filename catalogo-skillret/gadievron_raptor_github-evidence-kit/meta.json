@@ -1,0 +1,15 @@
+{
+ "id": "7d883725-19ac-4e87-995b-4b431ecfd298",
+ "name": "github-evidence-kit",
+ "namespace": "@gadievron/raptor/github-evidence-kit",
+ "author": "gadievron",
+ "license": "mit",
+ "repo": "gadievron/raptor",
+ "source_url": "https://github.com/gadievron/raptor/tree/main/.claude/skills/oss-forensics/github-evidence-kit",
+ "raw_url": "https://raw.githubusercontent.com/gadievron/raptor/main/.claude/skills/oss-forensics/github-evidence-kit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "security"
+}

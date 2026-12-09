@@ -1,0 +1,15 @@
+{
+ "id": "13d6ba26-d9e1-466b-b5b9-d959a8359d73",
+ "name": "react-allauth",
+ "namespace": "@otoshek/Claude-Code-Toolkit/react-allauth",
+ "author": "otoshek",
+ "license": "apache-2.0",
+ "repo": "otoshek/Claude-Code-Toolkit",
+ "source_url": "https://github.com/otoshek/Claude-Code-Toolkit/tree/main/skills/react-allauth",
+ "raw_url": "https://raw.githubusercontent.com/otoshek/Claude-Code-Toolkit/main/skills/react-allauth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

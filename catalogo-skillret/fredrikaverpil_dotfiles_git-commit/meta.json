@@ -1,0 +1,15 @@
+{
+ "id": "3a980897-d780-4bc9-a5b8-dc6c2ef41f3e",
+ "name": "git-commit",
+ "namespace": "@fredrikaverpil/dotfiles/git-commit",
+ "author": "fredrikaverpil",
+ "license": "mit",
+ "repo": "fredrikaverpil/dotfiles",
+ "source_url": "https://github.com/fredrikaverpil/dotfiles/tree/main/stow/shared/.claude/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/fredrikaverpil/dotfiles/main/stow/shared/.claude/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

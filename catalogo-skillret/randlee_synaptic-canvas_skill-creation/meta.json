@@ -1,0 +1,15 @@
+{
+ "id": "76df747b-24a4-4c11-af8b-4eebcf868960",
+ "name": "skill-creation",
+ "namespace": "@randlee/synaptic-canvas/skill-creation",
+ "author": "randlee",
+ "license": "mit",
+ "repo": "randlee/synaptic-canvas",
+ "source_url": "https://github.com/randlee/synaptic-canvas/tree/main/.claude/skills/skill-creation",
+ "raw_url": "https://raw.githubusercontent.com/randlee/synaptic-canvas/main/.claude/skills/skill-creation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "82a36074-354c-48f0-8ab4-16f9bb2a5479",
+ "name": "skill-validation-gf3",
+ "namespace": "@plurigrid/asi/skill-validation-gf3",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/skill-validation-gf3",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/skill-validation-gf3/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

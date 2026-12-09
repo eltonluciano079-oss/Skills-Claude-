@@ -1,0 +1,15 @@
+{
+ "id": "2e2c7f60-5314-4b18-871a-03f2d20e2cef",
+ "name": "daily-blog-post-composer",
+ "namespace": "@lmorchard/lmorchard-agent-skills/daily-blog-post-composer",
+ "author": "lmorchard",
+ "license": "mit",
+ "repo": "lmorchard/lmorchard-agent-skills",
+ "source_url": "https://github.com/lmorchard/lmorchard-agent-skills/tree/main/daily-blog-post-composer",
+ "raw_url": "https://raw.githubusercontent.com/lmorchard/lmorchard-agent-skills/main/daily-blog-post-composer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

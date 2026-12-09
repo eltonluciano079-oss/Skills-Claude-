@@ -1,0 +1,15 @@
+{
+ "id": "8d9e00c0-ea01-40cb-973b-2bdaa9d06ee1",
+ "name": "rust-refactor",
+ "namespace": "@majiayu000/claude-skill-registry/rust-refactor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rust-refactor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rust-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

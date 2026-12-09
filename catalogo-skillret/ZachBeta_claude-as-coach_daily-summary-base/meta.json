@@ -1,0 +1,15 @@
+{
+ "id": "4d833bb4-6a11-4971-98e8-ca2eda5043b2",
+ "name": "daily-summary-base",
+ "namespace": "@ZachBeta/claude-as-coach/daily-summary-base",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/skills/daily-summary-base",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/skills/daily-summary-base/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

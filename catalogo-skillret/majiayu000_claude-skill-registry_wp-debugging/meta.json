@@ -1,0 +1,15 @@
+{
+ "id": "d6671875-3a95-40d5-97aa-a633084bf415",
+ "name": "wp-debugging",
+ "namespace": "@majiayu000/claude-skill-registry/wp-debugging",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/wp-debugging",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/wp-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

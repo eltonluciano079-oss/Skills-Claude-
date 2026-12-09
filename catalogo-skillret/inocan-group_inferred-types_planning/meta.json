@@ -1,0 +1,15 @@
+{
+ "id": "bb332ac9-f13d-47f1-83d9-764328360a23",
+ "name": "planning",
+ "namespace": "@inocan-group/inferred-types/planning",
+ "author": "inocan-group",
+ "license": "mit",
+ "repo": "inocan-group/inferred-types",
+ "source_url": "https://github.com/inocan-group/inferred-types/tree/main/.claude/skills/planning",
+ "raw_url": "https://raw.githubusercontent.com/inocan-group/inferred-types/main/.claude/skills/planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

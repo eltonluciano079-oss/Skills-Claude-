@@ -1,0 +1,15 @@
+{
+ "id": "918c6788-b63a-4082-9ce2-c42b2961126d",
+ "name": "skill-refinement",
+ "namespace": "@zenbase-ai/code-voyager/skill-refinement",
+ "author": "zenbase-ai",
+ "license": "mit",
+ "repo": "zenbase-ai/code-voyager",
+ "source_url": "https://github.com/zenbase-ai/code-voyager/tree/main/.claude/skills/skill-refinement",
+ "raw_url": "https://raw.githubusercontent.com/zenbase-ai/code-voyager/main/.claude/skills/skill-refinement/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "132a1f4b-a8bb-4c1c-a2b9-19363877c5f2",
+ "name": "code-quality",
+ "namespace": "@ruchernchong/is-leap-year/code-quality",
+ "author": "ruchernchong",
+ "license": "mit",
+ "repo": "ruchernchong/is-leap-year",
+ "source_url": "https://github.com/ruchernchong/is-leap-year/tree/main/.claude/skills/code-quality",
+ "raw_url": "https://raw.githubusercontent.com/ruchernchong/is-leap-year/main/.claude/skills/code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

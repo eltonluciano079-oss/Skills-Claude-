@@ -1,0 +1,15 @@
+{
+ "id": "e3031adf-b537-4a86-876b-654fd79271b9",
+ "name": "deployment",
+ "namespace": "@SecurityRonin/ronin-marketplace/deployment",
+ "author": "SecurityRonin",
+ "license": "mit",
+ "repo": "SecurityRonin/ronin-marketplace",
+ "source_url": "https://github.com/SecurityRonin/ronin-marketplace/tree/main/plugins/deployment-skills/skills/deployment",
+ "raw_url": "https://raw.githubusercontent.com/SecurityRonin/ronin-marketplace/main/plugins/deployment-skills/skills/deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fee886bc-6ba4-41c0-b4a6-d072fefeb324",
+ "name": "deepagents-integration",
+ "namespace": "@nauanbek/deeps/deepagents-integration",
+ "author": "nauanbek",
+ "license": "mit",
+ "repo": "nauanbek/deeps",
+ "source_url": "https://github.com/nauanbek/deeps/tree/main/.claude/skills/deepagents-integration",
+ "raw_url": "https://raw.githubusercontent.com/nauanbek/deeps/main/.claude/skills/deepagents-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

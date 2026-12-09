@@ -1,0 +1,15 @@
+{
+ "id": "f2992513-8a57-4a71-93f5-a4639299b829",
+ "name": "quantizing-models-bitsandbytes",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/bitsandbytes",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/10-optimization/bitsandbytes",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/10-optimization/bitsandbytes/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

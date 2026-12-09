@@ -1,0 +1,15 @@
+{
+ "id": "f3c149af-5a07-4ee6-b8dc-7df210197b9e",
+ "name": "governance",
+ "namespace": "@gtmagents/gtm-agents/governance",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-journey-orchestration/skills/governance",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-journey-orchestration/skills/governance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

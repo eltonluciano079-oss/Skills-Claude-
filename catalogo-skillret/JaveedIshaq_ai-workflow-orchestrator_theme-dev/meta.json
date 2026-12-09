@@ -1,0 +1,15 @@
+{
+ "id": "81987bd1-0832-4ffb-a361-f3f6b08a89e3",
+ "name": "theme-dev",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/theme-dev",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/shopify/theme-dev",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/shopify/theme-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

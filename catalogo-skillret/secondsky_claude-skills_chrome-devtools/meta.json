@@ -1,0 +1,15 @@
+{
+ "id": "3c4725b0-4dee-4945-8946-b1ebd18cc0e8",
+ "name": "chrome-devtools",
+ "namespace": "@secondsky/claude-skills/chrome-devtools",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/chrome-devtools/skills/chrome-devtools",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/chrome-devtools/skills/chrome-devtools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

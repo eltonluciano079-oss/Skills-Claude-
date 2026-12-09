@@ -1,0 +1,15 @@
+{
+ "id": "3e97ed34-8f95-4f31-a377-e90464358a88",
+ "name": "bruno-api",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/bruno-api",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/bruno-api/skills/bruno-api",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/bruno-api/skills/bruno-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

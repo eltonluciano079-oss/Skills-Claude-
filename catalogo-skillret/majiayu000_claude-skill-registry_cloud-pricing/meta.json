@@ -1,0 +1,15 @@
+{
+ "id": "8bc5d957-e072-4735-a84e-6fb6fbb8ad28",
+ "name": "cloud-pricing",
+ "namespace": "@majiayu000/claude-skill-registry/cloud-pricing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/cloud-pricing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/cloud-pricing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

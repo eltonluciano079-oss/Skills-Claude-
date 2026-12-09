@@ -1,0 +1,15 @@
+{
+ "id": "92eac0c6-a2de-4fc6-8ae7-d94fc738c42c",
+ "name": "rwkv-architecture",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/rwkv",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/01-model-architecture/rwkv",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/01-model-architecture/rwkv/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e4573755-5bf3-49ab-9677-edcd6fe522a1",
+ "name": "github-tools",
+ "namespace": "@bsamiee/Parametric_Portal/github-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/github-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/github-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

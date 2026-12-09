@@ -1,0 +1,15 @@
+{
+ "id": "037c03db-e42a-4c50-a1bd-953df515d6b9",
+ "name": "ring:writing-plans",
+ "namespace": "@LerianStudio/ring/writing-plans",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/writing-plans",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/writing-plans/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

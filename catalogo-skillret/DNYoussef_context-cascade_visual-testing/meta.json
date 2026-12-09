@@ -1,0 +1,15 @@
+{
+ "id": "d9943d4a-b94a-4e77-9222-f778f16d8bca",
+ "name": "visual-testing",
+ "namespace": "@DNYoussef/context-cascade/visual-testing",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/context-cascade",
+ "source_url": "https://github.com/DNYoussef/context-cascade/tree/main/skills/tooling/visual-testing",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/context-cascade/main/skills/tooling/visual-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

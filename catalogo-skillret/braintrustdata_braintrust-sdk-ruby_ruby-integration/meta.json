@@ -1,0 +1,15 @@
+{
+ "id": "60ac74a2-c78c-4a62-885e-0236c1b44210",
+ "name": "ruby-integration",
+ "namespace": "@braintrustdata/braintrust-sdk-ruby/ruby-integration",
+ "author": "braintrustdata",
+ "license": "apache-2.0",
+ "repo": "braintrustdata/braintrust-sdk-ruby",
+ "source_url": "https://github.com/braintrustdata/braintrust-sdk-ruby/tree/main/.claude/skills/ruby-integration",
+ "raw_url": "https://raw.githubusercontent.com/braintrustdata/braintrust-sdk-ruby/main/.claude/skills/ruby-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

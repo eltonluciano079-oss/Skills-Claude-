@@ -1,0 +1,15 @@
+{
+ "id": "21b13e17-a521-4ec8-a59f-f73ad594562e",
+ "name": "map-projection",
+ "namespace": "@plurigrid/asi/map-projection",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/map-projection",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/map-projection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

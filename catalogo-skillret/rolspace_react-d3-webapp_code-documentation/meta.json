@@ -1,0 +1,15 @@
+{
+ "id": "1a35741c-621c-4b3f-bd42-5c72234341bd",
+ "name": "code-documentation",
+ "namespace": "@rolspace/react-d3-webapp/code-documentation",
+ "author": "rolspace",
+ "license": "mit",
+ "repo": "rolspace/react-d3-webapp",
+ "source_url": "https://github.com/rolspace/react-d3-webapp/tree/main/.claude/skills/code-documentation",
+ "raw_url": "https://raw.githubusercontent.com/rolspace/react-d3-webapp/main/.claude/skills/code-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

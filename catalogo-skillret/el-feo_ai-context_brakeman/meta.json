@@ -1,0 +1,15 @@
+{
+ "id": "58f42908-2db3-474e-b7a3-723b91b10330",
+ "name": "brakeman",
+ "namespace": "@el-feo/ai-context/brakeman",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/ruby-rails/skills/brakeman",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/ruby-rails/skills/brakeman/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1abb481d-1b6f-4a0c-b93a-d789fb4ec95c",
+ "name": "onboard-customer",
+ "namespace": "@majiayu000/claude-skill-registry/onboard-customer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/onboard-customer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/onboard-customer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

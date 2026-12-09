@@ -1,0 +1,15 @@
+{
+ "id": "fa167829-5880-4ef4-866d-202351c320c9",
+ "name": "analyzing-taint-flow",
+ "namespace": "@waiwai24/BinaryX-Agent/analyzing-taint-flow",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/analyzing-taint-flow",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/analyzing-taint-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

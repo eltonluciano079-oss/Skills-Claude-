@@ -1,0 +1,15 @@
+{
+ "id": "869efa8e-402e-45c9-9805-40947eeb8c69",
+ "name": "code-documenter",
+ "namespace": "@Jeffallan/claude-skills/code-documenter",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/code-documenter",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/code-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

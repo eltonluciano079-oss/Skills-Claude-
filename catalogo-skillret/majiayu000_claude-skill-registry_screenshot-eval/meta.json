@@ -1,0 +1,15 @@
+{
+ "id": "d77e7c7c-735d-49ac-a348-770e7a9dac69",
+ "name": "screenshot-eval",
+ "namespace": "@majiayu000/claude-skill-registry/screenshot-eval",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/screenshot-eval",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/screenshot-eval/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

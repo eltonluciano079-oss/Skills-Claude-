@@ -1,0 +1,15 @@
+{
+ "id": "20b9b514-b261-4314-b06d-781de2df33fb",
+ "name": "yq",
+ "namespace": "@majiayu000/claude-skill-registry/yq",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/yq",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/yq/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

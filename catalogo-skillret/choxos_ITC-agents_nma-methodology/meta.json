@@ -1,0 +1,15 @@
+{
+ "id": "8d1c36f4-eda9-4c39-8e05-5d6d6354ca52",
+ "name": "nma-methodology",
+ "namespace": "@choxos/ITC-agents/nma-methodology",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ITC-agents",
+ "source_url": "https://github.com/choxos/ITC-agents/tree/main/plugins/itc-modelling/skills/nma-methodology",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ITC-agents/main/plugins/itc-modelling/skills/nma-methodology/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

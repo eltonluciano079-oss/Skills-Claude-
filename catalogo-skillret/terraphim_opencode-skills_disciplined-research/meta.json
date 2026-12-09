@@ -1,0 +1,15 @@
+{
+ "id": "66c700f0-09f9-44d3-b943-ca1a50efb8a4",
+ "name": "disciplined-research",
+ "namespace": "@terraphim/opencode-skills/disciplined-research",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/disciplined-research",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/disciplined-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

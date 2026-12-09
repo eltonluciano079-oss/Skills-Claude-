@@ -1,0 +1,15 @@
+{
+ "id": "da7221d6-c6c8-4b2b-82db-29853d997565",
+ "name": "figlet-typography",
+ "namespace": "@majiayu000/claude-skill-registry/figlet-typography",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/figlet-typography",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/figlet-typography/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

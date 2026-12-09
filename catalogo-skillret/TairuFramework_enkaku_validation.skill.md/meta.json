@@ -1,0 +1,15 @@
+{
+ "id": "45455dec-6739-474c-b287-a3782db35676",
+ "name": "enkaku:validation",
+ "namespace": "@TairuFramework/enkaku/validation.skill.md",
+ "author": "TairuFramework",
+ "license": "mit",
+ "repo": "TairuFramework/enkaku",
+ "source_url": "https://github.com/TairuFramework/enkaku/tree/main/docs/skills/validation.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/TairuFramework/enkaku/main/docs/skills/validation.skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

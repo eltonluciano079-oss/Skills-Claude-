@@ -1,0 +1,15 @@
+{
+ "id": "589331ab-8d77-4c72-aa5b-6645a04d60e4",
+ "name": "using-skill-set",
+ "namespace": "@ether-moon/skill-set/using-skill-set",
+ "author": "ether-moon",
+ "license": "mit",
+ "repo": "ether-moon/skill-set",
+ "source_url": "https://github.com/ether-moon/skill-set/tree/main/plugins/skill-set/skills/using-skill-set",
+ "raw_url": "https://raw.githubusercontent.com/ether-moon/skill-set/main/plugins/skill-set/skills/using-skill-set/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

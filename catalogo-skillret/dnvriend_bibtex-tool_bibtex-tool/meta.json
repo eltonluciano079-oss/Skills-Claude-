@@ -1,0 +1,15 @@
+{
+ "id": "c2fb8448-0332-499d-b257-a34e0f51de63",
+ "name": "skill-bibtex-tool",
+ "namespace": "@dnvriend/bibtex-tool/bibtex-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/bibtex-tool",
+ "source_url": "https://github.com/dnvriend/bibtex-tool/tree/main/plugins/bibtex-tool/skills/bibtex-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/bibtex-tool/main/plugins/bibtex-tool/skills/bibtex-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

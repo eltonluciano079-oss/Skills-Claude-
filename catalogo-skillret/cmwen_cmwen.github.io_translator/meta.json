@@ -1,0 +1,15 @@
+{
+ "id": "c057ffad-4ec9-4bcd-ac0e-cb880aed3ebc",
+ "name": "blog-translator",
+ "namespace": "@cmwen/cmwen.github.io/translator",
+ "author": "cmwen",
+ "license": "mit",
+ "repo": "cmwen/cmwen.github.io",
+ "source_url": "https://github.com/cmwen/cmwen.github.io/tree/main/.github/skills/translator",
+ "raw_url": "https://raw.githubusercontent.com/cmwen/cmwen.github.io/main/.github/skills/translator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

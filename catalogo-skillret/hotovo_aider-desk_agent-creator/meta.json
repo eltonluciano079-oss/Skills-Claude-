@@ -1,0 +1,15 @@
+{
+ "id": "32edcd55-ad1f-4b9b-9812-1c8cca14d71b",
+ "name": "agent-creator",
+ "namespace": "@hotovo/aider-desk/agent-creator",
+ "author": "hotovo",
+ "license": "apache-2.0",
+ "repo": "hotovo/aider-desk",
+ "source_url": "https://github.com/hotovo/aider-desk/tree/main/.aider-desk/skills/agent-creator",
+ "raw_url": "https://raw.githubusercontent.com/hotovo/aider-desk/main/.aider-desk/skills/agent-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

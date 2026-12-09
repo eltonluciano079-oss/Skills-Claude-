@@ -1,0 +1,15 @@
+{
+ "id": "c8eb4abd-faa2-48d7-a348-c5d2c382d2e2",
+ "name": "sop-maintenance",
+ "namespace": "@majiayu000/claude-skill-registry/sop-maintenance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sop-maintenance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sop-maintenance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

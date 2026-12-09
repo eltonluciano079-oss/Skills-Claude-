@@ -1,0 +1,15 @@
+{
+ "id": "5622161d-e237-457a-8286-af86f2771caa",
+ "name": "handoff-log-update",
+ "namespace": "@cdrguru/portable-agent-kit/handoff-log-update",
+ "author": "cdrguru",
+ "license": "mit",
+ "repo": "cdrguru/portable-agent-kit",
+ "source_url": "https://github.com/cdrguru/portable-agent-kit/tree/master/.agent/skills/handoff-log-update",
+ "raw_url": "https://raw.githubusercontent.com/cdrguru/portable-agent-kit/master/.agent/skills/handoff-log-update/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

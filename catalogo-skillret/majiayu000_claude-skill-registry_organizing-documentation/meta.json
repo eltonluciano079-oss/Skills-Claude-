@@ -1,0 +1,15 @@
+{
+ "id": "1e243a14-fe25-4f3d-b094-50383318bcc0",
+ "name": "Organizing Documentation",
+ "namespace": "@majiayu000/claude-skill-registry/organizing-documentation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/organizing-documentation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/organizing-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

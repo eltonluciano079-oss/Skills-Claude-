@@ -1,0 +1,15 @@
+{
+ "id": "c8ba855d-7674-49da-9760-ac47a1c6305c",
+ "name": "execute",
+ "namespace": "@benredmond/apex/execute",
+ "author": "benredmond",
+ "license": "mit",
+ "repo": "benredmond/apex",
+ "source_url": "https://github.com/benredmond/apex/tree/main/skills/execute",
+ "raw_url": "https://raw.githubusercontent.com/benredmond/apex/main/skills/execute/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

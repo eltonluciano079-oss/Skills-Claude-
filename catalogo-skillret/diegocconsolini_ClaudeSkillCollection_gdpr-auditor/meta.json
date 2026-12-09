@@ -1,0 +1,15 @@
+{
+ "id": "b3927b03-818a-4a80-aa7e-03acfac98019",
+ "name": "gdpr-auditor",
+ "namespace": "@diegocconsolini/ClaudeSkillCollection/gdpr-auditor",
+ "author": "diegocconsolini",
+ "license": "mit",
+ "repo": "diegocconsolini/ClaudeSkillCollection",
+ "source_url": "https://github.com/diegocconsolini/ClaudeSkillCollection/tree/main/gdpr-auditor",
+ "raw_url": "https://raw.githubusercontent.com/diegocconsolini/ClaudeSkillCollection/main/gdpr-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

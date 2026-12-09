@@ -1,0 +1,15 @@
+{
+ "id": "77e169d4-b9a4-4735-a1f7-86f99b4b7de1",
+ "name": "code-reviewer",
+ "namespace": "@hidai25/eval-view/test-skill",
+ "author": "hidai25",
+ "license": "apache-2.0",
+ "repo": "hidai25/eval-view",
+ "source_url": "https://github.com/hidai25/eval-view/tree/main/examples/skills/test-skill",
+ "raw_url": "https://raw.githubusercontent.com/hidai25/eval-view/main/examples/skills/test-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

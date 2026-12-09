@@ -1,0 +1,15 @@
+{
+ "id": "5614d00b-ac33-4ed1-bb09-be0d46f9a25f",
+ "name": "multi-model-research",
+ "namespace": "@krishagel/geoffrey/multi-model-research",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/multi-model-research",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/multi-model-research/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

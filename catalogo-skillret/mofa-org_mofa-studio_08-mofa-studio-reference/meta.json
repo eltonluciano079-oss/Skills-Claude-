@@ -1,0 +1,15 @@
+{
+ "id": "27dd231b-8cfc-4577-b1e4-e56a0ce24a1d",
+ "name": "08-mofa-studio-reference",
+ "namespace": "@mofa-org/mofa-studio/08-mofa-studio-reference",
+ "author": "mofa-org",
+ "license": "apache-2.0",
+ "repo": "mofa-org/mofa-studio",
+ "source_url": "https://github.com/mofa-org/mofa-studio/tree/main/skills/08-mofa-studio-reference",
+ "raw_url": "https://raw.githubusercontent.com/mofa-org/mofa-studio/main/skills/08-mofa-studio-reference/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "debug",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "50b5600b-4fa2-44dc-a5d4-c0bb313a665c",
+ "name": "Documentation Standards",
+ "namespace": "@bash0C7/picotorokko/documentation-standards",
+ "author": "bash0C7",
+ "license": "mit",
+ "repo": "bash0C7/picotorokko",
+ "source_url": "https://github.com/bash0C7/picotorokko/tree/main/.claude/skills/documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/bash0C7/picotorokko/main/.claude/skills/documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

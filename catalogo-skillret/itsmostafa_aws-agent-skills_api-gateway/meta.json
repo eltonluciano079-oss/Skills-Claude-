@@ -1,0 +1,15 @@
+{
+ "id": "e61179a4-c207-4428-adce-6981a70c18c9",
+ "name": "api-gateway",
+ "namespace": "@itsmostafa/aws-agent-skills/api-gateway",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/api-gateway",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/api-gateway/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

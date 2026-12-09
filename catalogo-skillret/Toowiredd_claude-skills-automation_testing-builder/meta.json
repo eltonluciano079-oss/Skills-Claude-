@@ -1,0 +1,15 @@
+{
+ "id": "8035f5ce-4054-45b5-8aeb-775635e9c18a",
+ "name": "testing-builder",
+ "namespace": "@Toowiredd/claude-skills-automation/testing-builder",
+ "author": "Toowiredd",
+ "license": "mit",
+ "repo": "Toowiredd/claude-skills-automation",
+ "source_url": "https://github.com/Toowiredd/claude-skills-automation/tree/master/skills/testing-builder",
+ "raw_url": "https://raw.githubusercontent.com/Toowiredd/claude-skills-automation/master/skills/testing-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

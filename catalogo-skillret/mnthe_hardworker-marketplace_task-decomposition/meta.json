@@ -1,0 +1,15 @@
+{
+ "id": "4cd31368-f92b-47fe-921d-d6ba8819c20a",
+ "name": "task-decomposition",
+ "namespace": "@mnthe/hardworker-marketplace/task-decomposition",
+ "author": "mnthe",
+ "license": "mit",
+ "repo": "mnthe/hardworker-marketplace",
+ "source_url": "https://github.com/mnthe/hardworker-marketplace/tree/main/plugins/teamwork/skills/task-decomposition",
+ "raw_url": "https://raw.githubusercontent.com/mnthe/hardworker-marketplace/main/plugins/teamwork/skills/task-decomposition/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

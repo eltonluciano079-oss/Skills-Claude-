@@ -1,0 +1,15 @@
+{
+ "id": "0b1e9a40-100b-4488-998f-2f255d97f7aa",
+ "name": "architect",
+ "namespace": "@jpoley/flowspec/architect",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/.claude/skills/architect",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/.claude/skills/architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

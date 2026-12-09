@@ -1,0 +1,15 @@
+{
+ "id": "e3fa31f6-9478-490c-b72d-2cbd77795c59",
+ "name": "security-analyzer",
+ "namespace": "@Cornjebus/security-analyzer/security-analyzer",
+ "author": "Cornjebus",
+ "license": "mit",
+ "repo": "Cornjebus/security-analyzer",
+ "source_url": "https://github.com/Cornjebus/security-analyzer/tree/main/.claude/skills/security-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/Cornjebus/security-analyzer/main/.claude/skills/security-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ab294829-b0d0-4027-9330-b6c92c45b5f3",
+ "name": "monitoring",
+ "namespace": "@METR/inspect-action/monitoring",
+ "author": "METR",
+ "license": "mit",
+ "repo": "METR/inspect-action",
+ "source_url": "https://github.com/METR/inspect-action/tree/main/.claude/skills/monitoring",
+ "raw_url": "https://raw.githubusercontent.com/METR/inspect-action/main/.claude/skills/monitoring/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

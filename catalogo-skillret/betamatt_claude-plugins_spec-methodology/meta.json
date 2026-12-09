@@ -1,0 +1,15 @@
+{
+ "id": "28fda3c7-808a-4551-a7d3-140110347bc4",
+ "name": "Specification-Driven Development",
+ "namespace": "@betamatt/claude-plugins/spec-methodology",
+ "author": "betamatt",
+ "license": "mit",
+ "repo": "betamatt/claude-plugins",
+ "source_url": "https://github.com/betamatt/claude-plugins/tree/main/spec/skills/spec-methodology",
+ "raw_url": "https://raw.githubusercontent.com/betamatt/claude-plugins/main/spec/skills/spec-methodology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

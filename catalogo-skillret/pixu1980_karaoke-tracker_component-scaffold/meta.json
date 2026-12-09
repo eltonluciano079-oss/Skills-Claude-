@@ -1,0 +1,15 @@
+{
+ "id": "a3a88d20-07fa-41f3-a213-f519741fc42f",
+ "name": "component-scaffold",
+ "namespace": "@pixu1980/karaoke-tracker/component-scaffold",
+ "author": "pixu1980",
+ "license": "mit",
+ "repo": "pixu1980/karaoke-tracker",
+ "source_url": "https://github.com/pixu1980/karaoke-tracker/tree/master/.ai/skills/component-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/pixu1980/karaoke-tracker/master/.ai/skills/component-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

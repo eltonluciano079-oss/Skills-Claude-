@@ -1,0 +1,15 @@
+{
+ "id": "b3932306-4ffc-4d74-a821-e587771380f7",
+ "name": "security-scanner",
+ "namespace": "@Lordjiggy/claude-code-marketplace/security-scanner",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/security/security-scanner",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/security/security-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

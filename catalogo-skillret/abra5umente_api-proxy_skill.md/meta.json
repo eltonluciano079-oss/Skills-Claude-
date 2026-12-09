@@ -1,0 +1,15 @@
+{
+ "id": "9d5e8e59-a439-43ef-94ee-5df7753c343e",
+ "name": "api-proxy",
+ "namespace": "@abra5umente/api-proxy/skill.md",
+ "author": "abra5umente",
+ "license": "mit",
+ "repo": "abra5umente/api-proxy",
+ "source_url": "https://github.com/abra5umente/api-proxy/tree/main/skill/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/abra5umente/api-proxy/main/skill/skill.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

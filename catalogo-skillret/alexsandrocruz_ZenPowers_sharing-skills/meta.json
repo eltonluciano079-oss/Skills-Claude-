@@ -1,0 +1,15 @@
+{
+ "id": "3e46d002-4ea6-44bb-a2db-53311b1a1b4f",
+ "name": "sharing-skills",
+ "namespace": "@alexsandrocruz/ZenPowers/sharing-skills",
+ "author": "alexsandrocruz",
+ "license": "mit",
+ "repo": "alexsandrocruz/ZenPowers",
+ "source_url": "https://github.com/alexsandrocruz/ZenPowers/tree/main/skills/sharing-skills",
+ "raw_url": "https://raw.githubusercontent.com/alexsandrocruz/ZenPowers/main/skills/sharing-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15019173-b0ee-49a9-a61d-e4586d00bbe2",
+ "name": "HyperShift Jira Conventions",
+ "namespace": "@openshift-eng/ai-helpers/hypershift",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/hypershift",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/hypershift/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

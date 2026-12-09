@@ -1,0 +1,15 @@
+{
+ "id": "8de01f35-3c98-412b-8c99-9f89174e46ff",
+ "name": "koan-bootstrap",
+ "namespace": "@sylin-org/koan-framework/bootstrap",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/bootstrap",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/bootstrap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ea16e665-cf8f-4466-ba9e-e1df2658fcc3",
+ "name": "security-review",
+ "namespace": "@thoreinstein/opencode-config/security-review",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/security-review",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

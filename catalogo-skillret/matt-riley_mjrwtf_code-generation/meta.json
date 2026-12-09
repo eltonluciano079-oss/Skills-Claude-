@@ -1,0 +1,15 @@
+{
+ "id": "485d0668-3a54-4293-8720-77739ea6e867",
+ "name": "code-generation",
+ "namespace": "@matt-riley/mjrwtf/code-generation",
+ "author": "matt-riley",
+ "license": "mit",
+ "repo": "matt-riley/mjrwtf",
+ "source_url": "https://github.com/matt-riley/mjrwtf/tree/main/.github/skills/code-generation",
+ "raw_url": "https://raw.githubusercontent.com/matt-riley/mjrwtf/main/.github/skills/code-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

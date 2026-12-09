@@ -1,0 +1,15 @@
+{
+ "id": "75871300-25d1-4925-8f3b-650672d072ce",
+ "name": "security-reviewer",
+ "namespace": "@Jeffallan/claude-skills/security-reviewer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/security-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/security-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

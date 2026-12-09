@@ -1,0 +1,15 @@
+{
+ "id": "ace920a4-2287-4158-b447-92a89971d90e",
+ "name": "pandoc-pdf-generation",
+ "namespace": "@terrylica/cc-skills/pandoc-pdf-generation",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/doc-tools/skills/pandoc-pdf-generation",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/doc-tools/skills/pandoc-pdf-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

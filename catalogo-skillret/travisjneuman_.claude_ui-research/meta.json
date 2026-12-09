@@ -1,0 +1,15 @@
+{
+ "id": "071ecc79-a9d6-46a2-af4a-7b7eb728bc78",
+ "name": "ui-research",
+ "namespace": "@travisjneuman/.claude/ui-research",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/ui-research",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/ui-research/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

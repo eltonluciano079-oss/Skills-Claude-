@@ -1,0 +1,15 @@
+{
+ "id": "5c47bf8b-cc2c-4c8e-a012-8f9a180da885",
+ "name": "common-skills",
+ "namespace": "@llama-farm/llamafarm/common-skills",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/common-skills",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/common-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

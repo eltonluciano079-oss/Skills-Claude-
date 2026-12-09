@@ -1,0 +1,15 @@
+{
+ "id": "7e0793ae-ad9d-4196-8192-ad4fae8985f8",
+ "name": "langgraph-master",
+ "namespace": "@hiroshi75/ccplugins/langgraph-master",
+ "author": "hiroshi75",
+ "license": "mit",
+ "repo": "hiroshi75/ccplugins",
+ "source_url": "https://github.com/hiroshi75/ccplugins/tree/main/langgraph-master-plugin/skills/langgraph-master",
+ "raw_url": "https://raw.githubusercontent.com/hiroshi75/ccplugins/main/langgraph-master-plugin/skills/langgraph-master/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

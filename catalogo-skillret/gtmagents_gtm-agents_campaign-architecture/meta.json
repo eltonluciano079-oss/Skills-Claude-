@@ -1,0 +1,15 @@
+{
+ "id": "4b35e258-577b-4e15-91bd-6feae1bcfad4",
+ "name": "campaign-architecture",
+ "namespace": "@gtmagents/gtm-agents/campaign-architecture",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/paid-media/skills/campaign-architecture",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/paid-media/skills/campaign-architecture/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

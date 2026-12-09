@@ -1,0 +1,15 @@
+{
+ "id": "914e0678-da71-4d5e-be2f-a8e35028403a",
+ "name": "context-engineering-pack",
+ "namespace": "@BrianCLong/summit/context-engineering-pack",
+ "author": "BrianCLong",
+ "license": "mit",
+ "repo": "BrianCLong/summit",
+ "source_url": "https://github.com/BrianCLong/summit/tree/main/skills/context-engineering-pack",
+ "raw_url": "https://raw.githubusercontent.com/BrianCLong/summit/main/skills/context-engineering-pack/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

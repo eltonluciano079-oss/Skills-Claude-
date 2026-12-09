@@ -1,0 +1,15 @@
+{
+ "id": "8621f148-8f87-4d51-b76e-aa3eb2fa19fa",
+ "name": "provider-architecture",
+ "namespace": "@majiayu000/litellm-rs/provider-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/litellm-rs",
+ "source_url": "https://github.com/majiayu000/litellm-rs/tree/main/.claude/skills/provider-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/litellm-rs/main/.claude/skills/provider-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2e860fd3-57c4-4d94-a19d-0db5badb8f4a",
+ "name": "reindex-docs",
+ "namespace": "@alanben/ClaudeSkills/reindex-docs",
+ "author": "alanben",
+ "license": "mit",
+ "repo": "alanben/ClaudeSkills",
+ "source_url": "https://github.com/alanben/ClaudeSkills/tree/main/reindex-docs",
+ "raw_url": "https://raw.githubusercontent.com/alanben/ClaudeSkills/main/reindex-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

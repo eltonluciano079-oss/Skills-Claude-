@@ -1,0 +1,15 @@
+{
+ "id": "d693c755-69bd-4e50-9d66-88fb887d0b74",
+ "name": "flow-next-plan",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-plan",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-plan",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-plan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

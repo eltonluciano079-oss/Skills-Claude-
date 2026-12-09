@@ -1,0 +1,15 @@
+{
+ "id": "9c7c74dd-7734-49b9-8634-5b1c5d858869",
+ "name": "typescript-style",
+ "namespace": "@jpoutrin/product-forge/typescript-style",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/frontend-experts/skills/typescript-style",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/frontend-experts/skills/typescript-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

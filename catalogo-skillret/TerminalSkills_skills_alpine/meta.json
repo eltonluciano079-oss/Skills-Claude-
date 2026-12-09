@@ -1,0 +1,15 @@
+{
+ "id": "65e99c5c-7ceb-424a-aac3-31cea95e5c53",
+ "name": "alpine",
+ "namespace": "@TerminalSkills/skills/alpine",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/alpine",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/alpine/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

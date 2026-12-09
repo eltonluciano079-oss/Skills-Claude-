@@ -1,0 +1,15 @@
+{
+ "id": "91a76c23-f1ef-43e9-a79d-9f148b0db2f5",
+ "name": "release",
+ "namespace": "@hughhan1/rtest/release",
+ "author": "hughhan1",
+ "license": "mit",
+ "repo": "hughhan1/rtest",
+ "source_url": "https://github.com/hughhan1/rtest/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/hughhan1/rtest/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

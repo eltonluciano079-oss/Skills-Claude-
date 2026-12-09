@@ -1,0 +1,15 @@
+{
+ "id": "87e11d5c-91c0-40fe-8e17-fcecf546c05f",
+ "name": "landing-page",
+ "namespace": "@majiayu000/claude-skill-registry/landing-page",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/landing-page",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/landing-page/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

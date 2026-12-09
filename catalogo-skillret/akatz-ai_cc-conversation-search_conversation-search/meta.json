@@ -1,0 +1,15 @@
+{
+ "id": "d08a8c61-e34f-4705-987a-cc80cc9dafbb",
+ "name": "conversation-search",
+ "namespace": "@akatz-ai/cc-conversation-search/conversation-search",
+ "author": "akatz-ai",
+ "license": "mit",
+ "repo": "akatz-ai/cc-conversation-search",
+ "source_url": "https://github.com/akatz-ai/cc-conversation-search/tree/main/skills/conversation-search",
+ "raw_url": "https://raw.githubusercontent.com/akatz-ai/cc-conversation-search/main/skills/conversation-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

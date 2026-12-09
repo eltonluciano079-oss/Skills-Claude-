@@ -1,0 +1,15 @@
+{
+ "id": "5709d846-a2c0-4141-81b9-ae84a8e7616b",
+ "name": "axiom-grdb",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-grdb",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-grdb",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-grdb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

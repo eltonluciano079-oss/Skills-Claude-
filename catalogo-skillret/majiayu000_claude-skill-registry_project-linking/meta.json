@@ -1,0 +1,15 @@
+{
+ "id": "0ffd5f13-a014-4a1e-be0e-edf07d6d75d7",
+ "name": "project-linking",
+ "namespace": "@majiayu000/claude-skill-registry/project-linking",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/project-linking",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/project-linking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

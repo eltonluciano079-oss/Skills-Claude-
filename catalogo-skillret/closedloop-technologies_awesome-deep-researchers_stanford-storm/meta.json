@@ -1,0 +1,15 @@
+{
+ "id": "717b9963-6c0d-42c9-a93e-c747056e824b",
+ "name": "stanford-storm",
+ "namespace": "@closedloop-technologies/awesome-deep-researchers/stanford-storm",
+ "author": "closedloop-technologies",
+ "license": "mit",
+ "repo": "closedloop-technologies/awesome-deep-researchers",
+ "source_url": "https://github.com/closedloop-technologies/awesome-deep-researchers/tree/main/.claude/skills/stanford-storm",
+ "raw_url": "https://raw.githubusercontent.com/closedloop-technologies/awesome-deep-researchers/main/.claude/skills/stanford-storm/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

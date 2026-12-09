@@ -1,0 +1,15 @@
+{
+ "id": "c3f1af15-dcc3-431d-8ca7-8a1b0d916f24",
+ "name": "pr-review-standards",
+ "namespace": "@JackSmack1971/claude-code-learning-flywheel/pr-review-standards",
+ "author": "JackSmack1971",
+ "license": "mit",
+ "repo": "JackSmack1971/claude-code-learning-flywheel",
+ "source_url": "https://github.com/JackSmack1971/claude-code-learning-flywheel/tree/claude/create-project-scaffold-wiVqZ/.claude/skills/pr-review-standards",
+ "raw_url": "https://raw.githubusercontent.com/JackSmack1971/claude-code-learning-flywheel/claude/create-project-scaffold-wiVqZ/.claude/skills/pr-review-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

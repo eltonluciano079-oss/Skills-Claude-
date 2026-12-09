@@ -1,0 +1,15 @@
+{
+ "id": "7730e553-a18a-488f-8341-1956867f5512",
+ "name": "constraint-generalization",
+ "namespace": "@plurigrid/asi/constraint-generalization",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/constraint-generalization",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/constraint-generalization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

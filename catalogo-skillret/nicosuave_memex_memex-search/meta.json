@@ -1,0 +1,15 @@
+{
+ "id": "0c1b193f-d5d9-4dfe-abf8-9474a08594ba",
+ "name": "memex-search",
+ "namespace": "@nicosuave/memex/memex-search",
+ "author": "nicosuave",
+ "license": "mit",
+ "repo": "nicosuave/memex",
+ "source_url": "https://github.com/nicosuave/memex/tree/main/skills/memex-search",
+ "raw_url": "https://raw.githubusercontent.com/nicosuave/memex/main/skills/memex-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

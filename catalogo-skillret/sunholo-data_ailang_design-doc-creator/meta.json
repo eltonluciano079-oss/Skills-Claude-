@@ -1,0 +1,15 @@
+{
+ "id": "357a1564-a55f-4bc3-b10f-dc8600bfd47a",
+ "name": "Design Doc Creator",
+ "namespace": "@sunholo-data/ailang/design-doc-creator",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/design-doc-creator",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/design-doc-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

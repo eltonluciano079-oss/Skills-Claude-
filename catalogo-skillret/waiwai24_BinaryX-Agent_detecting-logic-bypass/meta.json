@@ -1,0 +1,15 @@
+{
+ "id": "119d4ea6-aa12-47b6-ba24-94b61d95b7be",
+ "name": "detecting-logic-bypass",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-logic-bypass",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-logic-bypass",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-logic-bypass/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f36a343-9111-49f1-8e1a-48a7db23b559",
+ "name": "openscad-3d-modeling",
+ "namespace": "@co-labs-co/context-harness-skills/openscad-3d-modeling",
+ "author": "co-labs-co",
+ "license": "mit",
+ "repo": "co-labs-co/context-harness-skills",
+ "source_url": "https://github.com/co-labs-co/context-harness-skills/tree/main/skill/openscad-3d-modeling",
+ "raw_url": "https://raw.githubusercontent.com/co-labs-co/context-harness-skills/main/skill/openscad-3d-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "08ed77d4-c61d-4dab-b143-ea3381c891e1",
+ "name": "data_analysis",
+ "namespace": "@ArtificialAnalysis/Stirrup/data_analysis",
+ "author": "ArtificialAnalysis",
+ "license": "mit",
+ "repo": "ArtificialAnalysis/Stirrup",
+ "source_url": "https://github.com/ArtificialAnalysis/Stirrup/tree/main/skills/data_analysis",
+ "raw_url": "https://raw.githubusercontent.com/ArtificialAnalysis/Stirrup/main/skills/data_analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

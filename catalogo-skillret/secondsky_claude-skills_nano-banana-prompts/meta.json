@@ -1,0 +1,15 @@
+{
+ "id": "ea36c679-3a75-483a-a030-cf39f92fadc3",
+ "name": "nano-banana-prompts",
+ "namespace": "@secondsky/claude-skills/nano-banana-prompts",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/nano-banana-prompts/skills/nano-banana-prompts",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/nano-banana-prompts/skills/nano-banana-prompts/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

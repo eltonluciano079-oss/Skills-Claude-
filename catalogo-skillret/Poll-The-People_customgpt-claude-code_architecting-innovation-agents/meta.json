@@ -1,0 +1,15 @@
+{
+ "id": "884e0045-ecd2-4b3f-a468-04adf54ac603",
+ "name": "architecting-innovation-agents",
+ "namespace": "@Poll-The-People/customgpt-claude-code/architecting-innovation-agents",
+ "author": "Poll-The-People",
+ "license": "mit",
+ "repo": "Poll-The-People/customgpt-claude-code",
+ "source_url": "https://github.com/Poll-The-People/customgpt-claude-code/tree/main/.claude/skills/architecting-innovation-agents",
+ "raw_url": "https://raw.githubusercontent.com/Poll-The-People/customgpt-claude-code/main/.claude/skills/architecting-innovation-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

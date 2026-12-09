@@ -1,0 +1,15 @@
+{
+ "id": "76afaaac-a9ee-4a5c-bff8-892c08a223a7",
+ "name": "memory-system",
+ "namespace": "@Qredence/agentic-fleet/context",
+ "author": "Qredence",
+ "license": "mit",
+ "repo": "Qredence/agentic-fleet",
+ "source_url": "https://github.com/Qredence/agentic-fleet/tree/main/.fleet/context",
+ "raw_url": "https://raw.githubusercontent.com/Qredence/agentic-fleet/main/.fleet/context/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "00ebaac3-5e6e-4620-aefc-cf347246d90d",
+ "name": "large-skill",
+ "namespace": "@feiskyer/koder/large-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/koder",
+ "source_url": "https://github.com/feiskyer/koder/tree/main/tests/fixtures/skills/large-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/koder/main/tests/fixtures/skills/large-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

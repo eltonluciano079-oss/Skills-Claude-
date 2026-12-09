@@ -1,0 +1,15 @@
+{
+ "id": "fc4d784b-50dc-407b-9355-f7988430a45f",
+ "name": "openapi-parser",
+ "namespace": "@jhlee0409/claude-plugins/openapi-parser",
+ "author": "jhlee0409",
+ "license": "mit",
+ "repo": "jhlee0409/claude-plugins",
+ "source_url": "https://github.com/jhlee0409/claude-plugins/tree/main/plugins/oas/skills/openapi-parser",
+ "raw_url": "https://raw.githubusercontent.com/jhlee0409/claude-plugins/main/plugins/oas/skills/openapi-parser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

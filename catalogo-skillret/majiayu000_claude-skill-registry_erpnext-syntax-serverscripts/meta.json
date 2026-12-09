@@ -1,0 +1,15 @@
+{
+ "id": "fedadda2-c64b-4f3f-a96c-d7b362704f98",
+ "name": "erpnext-syntax-serverscripts",
+ "namespace": "@majiayu000/claude-skill-registry/erpnext-syntax-serverscripts",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/erpnext-syntax-serverscripts",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/erpnext-syntax-serverscripts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

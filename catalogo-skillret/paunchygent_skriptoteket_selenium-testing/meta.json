@@ -1,0 +1,15 @@
+{
+ "id": "589dd29d-ba54-4265-8e30-f478667bb39d",
+ "name": "selenium-testing",
+ "namespace": "@paunchygent/skriptoteket/selenium-testing",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/selenium-testing",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/selenium-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

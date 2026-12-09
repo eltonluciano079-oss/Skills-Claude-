@@ -1,0 +1,15 @@
+{
+ "id": "dfa630b7-430f-43b7-bd76-a70a486d5d49",
+ "name": "breaking-change-detector",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/breaking-change-detector",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/breaking-change-detector",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/breaking-change-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1db9071a-ab2b-48c7-b26b-67eed74e63b2",
+ "name": "sonarcloud-security-triage",
+ "namespace": "@majiayu000/claude-skill-registry/sonarcloud-security-triage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sonarcloud-security-triage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sonarcloud-security-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

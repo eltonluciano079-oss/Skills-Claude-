@@ -1,0 +1,15 @@
+{
+ "id": "a21add91-a19e-4e40-8f0f-271a25ef1928",
+ "name": "video-producer",
+ "namespace": "@daffy0208/ai-dev-standards/video-producer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/video-producer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/video-producer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

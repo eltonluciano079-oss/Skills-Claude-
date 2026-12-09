@@ -1,0 +1,15 @@
+{
+ "id": "7f308d0f-67dd-4b31-8aa2-2e65f8a62f93",
+ "name": "verify",
+ "namespace": "@mirakui/ghview/verify",
+ "author": "mirakui",
+ "license": "mit",
+ "repo": "mirakui/ghview",
+ "source_url": "https://github.com/mirakui/ghview/tree/main/.claude/skills/verify",
+ "raw_url": "https://raw.githubusercontent.com/mirakui/ghview/main/.claude/skills/verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

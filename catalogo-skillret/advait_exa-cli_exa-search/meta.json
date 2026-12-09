@@ -1,0 +1,15 @@
+{
+ "id": "f632d4ba-edf6-468a-96d5-8a463f6dec39",
+ "name": "exa-search",
+ "namespace": "@advait/exa-cli/exa-search",
+ "author": "advait",
+ "license": "mit",
+ "repo": "advait/exa-cli",
+ "source_url": "https://github.com/advait/exa-cli/tree/master/skills/exa-search",
+ "raw_url": "https://raw.githubusercontent.com/advait/exa-cli/master/skills/exa-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

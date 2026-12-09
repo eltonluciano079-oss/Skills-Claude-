@@ -1,0 +1,15 @@
+{
+ "id": "760ffc17-1a90-43a1-8b51-4ec025664e06",
+ "name": "SSH Penetration Testing",
+ "namespace": "@zebbern/claude-code-guide/ssh-penetration-testing",
+ "author": "zebbern",
+ "license": "mit",
+ "repo": "zebbern/claude-code-guide",
+ "source_url": "https://github.com/zebbern/claude-code-guide/tree/main/skills/ssh-penetration-testing",
+ "raw_url": "https://raw.githubusercontent.com/zebbern/claude-code-guide/main/skills/ssh-penetration-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

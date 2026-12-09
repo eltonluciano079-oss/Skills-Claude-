@@ -1,0 +1,15 @@
+{
+ "id": "30a86968-1fe8-4135-8bcc-7989cba70b53",
+ "name": "td-parameter-estimation",
+ "namespace": "@teradata-labs/claude-cookbooks/td-parameter-estimation",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-parameter-estimation",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-parameter-estimation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

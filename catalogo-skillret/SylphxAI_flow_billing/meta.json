@@ -1,0 +1,15 @@
+{
+ "id": "dec40ffe-68be-4e58-b2d9-65cac93fc5cd",
+ "name": "billing",
+ "namespace": "@SylphxAI/flow/billing",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/billing",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/billing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

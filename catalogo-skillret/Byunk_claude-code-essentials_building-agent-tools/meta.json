@@ -1,0 +1,15 @@
+{
+ "id": "b0c7e964-5e94-41ca-9ae4-ecd0d9324652",
+ "name": "building-agent-tools",
+ "namespace": "@Byunk/claude-code-essentials/building-agent-tools",
+ "author": "Byunk",
+ "license": "apache-2.0",
+ "repo": "Byunk/claude-code-essentials",
+ "source_url": "https://github.com/Byunk/claude-code-essentials/tree/main/essentials/skills/building-agent-tools",
+ "raw_url": "https://raw.githubusercontent.com/Byunk/claude-code-essentials/main/essentials/skills/building-agent-tools/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

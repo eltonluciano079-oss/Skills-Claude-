@@ -1,0 +1,15 @@
+{
+ "id": "6319b082-2338-49ee-9802-60744867b25c",
+ "name": "behaviour-surprisal-analysis",
+ "namespace": "@plurigrid/asi/behaviour-surprisal-analysis",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/behaviour-surprisal-analysis",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/behaviour-surprisal-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

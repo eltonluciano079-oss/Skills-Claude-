@@ -1,0 +1,15 @@
+{
+ "id": "a037a27a-203c-4562-8968-8af6956a353f",
+ "name": "tdd",
+ "namespace": "@mattpocock/skills/tdd",
+ "author": "mattpocock",
+ "license": "mit",
+ "repo": "mattpocock/skills",
+ "source_url": "https://github.com/mattpocock/skills/tree/main/tdd",
+ "raw_url": "https://raw.githubusercontent.com/mattpocock/skills/main/tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

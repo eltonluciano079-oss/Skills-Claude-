@@ -1,0 +1,15 @@
+{
+ "id": "0db132f2-8998-4577-ae67-3a6f44597241",
+ "name": "tweet-rl-tracker",
+ "namespace": "@different-ai/agent-bank/tweet-rl-tracker",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/tweet-rl-tracker",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/tweet-rl-tracker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

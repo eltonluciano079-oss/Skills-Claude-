@@ -1,0 +1,15 @@
+{
+ "id": "b68cd6cb-cd32-44c5-9d81-8e09c202869f",
+ "name": "human-writing",
+ "namespace": "@pr-pm/prpm/human-writing",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/human-writing",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/human-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

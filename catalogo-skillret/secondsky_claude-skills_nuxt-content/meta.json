@@ -1,0 +1,15 @@
+{
+ "id": "d657ae26-11c7-4c67-814f-1619a42b79f9",
+ "name": "nuxt-content",
+ "namespace": "@secondsky/claude-skills/nuxt-content",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/nuxt-content/skills/nuxt-content",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/nuxt-content/skills/nuxt-content/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

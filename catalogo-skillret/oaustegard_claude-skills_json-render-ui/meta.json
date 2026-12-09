@@ -1,0 +1,15 @@
+{
+ "id": "2a42e5e7-cdf9-42af-9b63-90c511b38a01",
+ "name": "json-render-ui",
+ "namespace": "@oaustegard/claude-skills/json-render-ui",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/json-render-ui",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/json-render-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

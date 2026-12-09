@@ -1,0 +1,15 @@
+{
+ "id": "fdc27c53-beca-446f-911a-545a65f4b392",
+ "name": "Causal Inference",
+ "namespace": "@aj-geddes/useful-ai-prompts/causal-inference",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/causal-inference",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/causal-inference/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

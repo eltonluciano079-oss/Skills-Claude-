@@ -1,0 +1,15 @@
+{
+ "id": "cf2c4383-71b2-4fa2-8698-c53849647bff",
+ "name": "social-media",
+ "namespace": "@nicepkg/ai-workflow/social-media",
+ "author": "nicepkg",
+ "license": "mit",
+ "repo": "nicepkg/ai-workflow",
+ "source_url": "https://github.com/nicepkg/ai-workflow/tree/main/workflows/content-creator-workflow/.claude/skills/social-media",
+ "raw_url": "https://raw.githubusercontent.com/nicepkg/ai-workflow/main/workflows/content-creator-workflow/.claude/skills/social-media/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

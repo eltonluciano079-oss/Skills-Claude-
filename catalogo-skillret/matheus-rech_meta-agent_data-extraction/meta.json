@@ -1,0 +1,15 @@
+{
+ "id": "6a2df0d3-804d-447b-83a4-e66831006dc1",
+ "name": "data-extraction",
+ "namespace": "@matheus-rech/meta-agent/data-extraction",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent",
+ "source_url": "https://github.com/matheus-rech/meta-agent/tree/main/packages/skills/data-extraction",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent/main/packages/skills/data-extraction/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "55ccb061-9fbd-4a6a-8434-4d176c045cd5",
+ "name": "lineage-analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/lineage-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lineage-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lineage-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "73439588-8665-4029-8681-650ac27b9e63",
+ "name": "incident-response",
+ "namespace": "@takuyanagai0213/claude-skills/incident-response",
+ "author": "takuyanagai0213",
+ "license": "mit",
+ "repo": "takuyanagai0213/claude-skills",
+ "source_url": "https://github.com/takuyanagai0213/claude-skills/tree/main/incident-response",
+ "raw_url": "https://raw.githubusercontent.com/takuyanagai0213/claude-skills/main/incident-response/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

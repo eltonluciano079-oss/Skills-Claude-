@@ -1,0 +1,15 @@
+{
+ "id": "abddafd0-628c-4532-bd27-67dbe4f881ae",
+ "name": "security-test-suite",
+ "namespace": "@majiayu000/claude-skill-registry/security-test-suite",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/security-test-suite",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/security-test-suite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "security"
+}

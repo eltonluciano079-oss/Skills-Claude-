@@ -1,0 +1,15 @@
+{
+ "id": "7c0e121d-25ae-46f3-8048-dfad06e4a671",
+ "name": "track-management",
+ "namespace": "@wshobson/agents/track-management",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/conductor/skills/track-management",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/conductor/skills/track-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

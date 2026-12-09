@@ -1,0 +1,15 @@
+{
+ "id": "9f7a1d8a-65ca-4d3f-b142-7fe889e8ed44",
+ "name": "add-doc",
+ "namespace": "@asterkin/claude-taew-py/add-doc",
+ "author": "asterkin",
+ "license": "mit",
+ "repo": "asterkin/claude-taew-py",
+ "source_url": "https://github.com/asterkin/claude-taew-py/tree/main/.claude/skills/add-doc",
+ "raw_url": "https://raw.githubusercontent.com/asterkin/claude-taew-py/main/.claude/skills/add-doc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

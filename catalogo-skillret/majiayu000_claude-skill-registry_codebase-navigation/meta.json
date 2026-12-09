@@ -1,0 +1,15 @@
+{
+ "id": "f9f9590c-b28a-4cef-abaa-77ede792ce56",
+ "name": "codebase-navigation",
+ "namespace": "@majiayu000/claude-skill-registry/codebase-navigation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/codebase-navigation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/codebase-navigation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

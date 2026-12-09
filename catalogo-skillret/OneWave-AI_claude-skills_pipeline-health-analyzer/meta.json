@@ -1,0 +1,15 @@
+{
+ "id": "6c6c23d4-fb23-40de-8f5b-a55996cec1b4",
+ "name": "pipeline-health-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/pipeline-health-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/pipeline-health-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/pipeline-health-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

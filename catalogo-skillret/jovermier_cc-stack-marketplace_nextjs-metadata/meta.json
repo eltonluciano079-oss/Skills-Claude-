@@ -1,0 +1,15 @@
+{
+ "id": "851e8eb1-bc75-4572-9c3c-7809e44ba86b",
+ "name": "nextjs-metadata",
+ "namespace": "@jovermier/cc-stack-marketplace/nextjs-metadata",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/cc-stack-marketplace",
+ "source_url": "https://github.com/jovermier/cc-stack-marketplace/tree/main/plugins/cc-nextjs/skills/nextjs-metadata",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/cc-stack-marketplace/main/plugins/cc-nextjs/skills/nextjs-metadata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "07a00b30-e814-4d59-b449-0d47034dfcee",
+ "name": "AI Maestro Agent Messaging",
+ "namespace": "@majiayu000/claude-skill-registry/ai-maestro-agent-messaging",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ai-maestro-agent-messaging",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ai-maestro-agent-messaging/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

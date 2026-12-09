@@ -1,0 +1,15 @@
+{
+ "id": "69c7d72c-e0b6-4a6a-bbd7-00a1125ba1fe",
+ "name": "adding-new-metric",
+ "namespace": "@onukura/oss-sustain-guard/adding-new-metric",
+ "author": "onukura",
+ "license": "mit",
+ "repo": "onukura/oss-sustain-guard",
+ "source_url": "https://github.com/onukura/oss-sustain-guard/tree/main/.claude/skills/adding-new-metric",
+ "raw_url": "https://raw.githubusercontent.com/onukura/oss-sustain-guard/main/.claude/skills/adding-new-metric/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

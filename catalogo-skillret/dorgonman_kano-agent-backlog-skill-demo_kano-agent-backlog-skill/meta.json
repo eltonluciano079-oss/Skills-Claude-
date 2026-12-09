@@ -1,0 +1,15 @@
+{
+ "id": "24100de6-4063-4de4-bdbd-29eb103ca7ff",
+ "name": "kano-agent-backlog-skill",
+ "namespace": "@dorgonman/kano-agent-backlog-skill-demo/kano-agent-backlog-skill",
+ "author": "dorgonman",
+ "license": "mit",
+ "repo": "dorgonman/kano-agent-backlog-skill-demo",
+ "source_url": "https://github.com/dorgonman/kano-agent-backlog-skill-demo/tree/main/.agent/skills/kano-agent-backlog-skill",
+ "raw_url": "https://raw.githubusercontent.com/dorgonman/kano-agent-backlog-skill-demo/main/.agent/skills/kano-agent-backlog-skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

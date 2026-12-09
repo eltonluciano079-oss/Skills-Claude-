@@ -1,0 +1,15 @@
+{
+ "id": "9598e7c1-7941-4d32-a135-07ebe334d2b1",
+ "name": "seo-competitor-intelligence",
+ "namespace": "@majiayu000/claude-skill-registry/seo-competitor-intelligence",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/seo-competitor-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/seo-competitor-intelligence/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

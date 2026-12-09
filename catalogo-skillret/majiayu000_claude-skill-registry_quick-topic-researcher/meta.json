@@ -1,0 +1,15 @@
+{
+ "id": "214992e8-4993-4def-81ca-835012a98a95",
+ "name": "quick-topic-researcher",
+ "namespace": "@majiayu000/claude-skill-registry/quick-topic-researcher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/quick-topic-researcher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/quick-topic-researcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

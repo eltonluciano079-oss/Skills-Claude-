@@ -1,0 +1,15 @@
+{
+ "id": "d2c40dfd-434a-4952-89ca-b4167cdfd94d",
+ "name": "nanobanana-image-gen",
+ "namespace": "@simonlee2/claude-plugins/nanobanana-image-gen",
+ "author": "simonlee2",
+ "license": "mit",
+ "repo": "simonlee2/claude-plugins",
+ "source_url": "https://github.com/simonlee2/claude-plugins/tree/main/plugins/creative-tools/skills/nanobanana-image-gen",
+ "raw_url": "https://raw.githubusercontent.com/simonlee2/claude-plugins/main/plugins/creative-tools/skills/nanobanana-image-gen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

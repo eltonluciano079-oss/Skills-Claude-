@@ -1,0 +1,15 @@
+{
+ "id": "2fea5ce0-fbfc-407c-ab1f-a506a11e8dee",
+ "name": "evaluation-harness",
+ "namespace": "@patricio0312rev/skillset/evaluation-harness",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/ai-engineering/evaluation-harness",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/ai-engineering/evaluation-harness/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

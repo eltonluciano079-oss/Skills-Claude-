@@ -1,0 +1,15 @@
+{
+ "id": "4798c740-efe6-45df-8367-c4e6693cc3a7",
+ "name": "anti-slop",
+ "namespace": "@rand/cc-polymath/anti-slop",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/anti-slop",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/anti-slop/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

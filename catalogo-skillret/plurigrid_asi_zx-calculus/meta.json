@@ -1,0 +1,15 @@
+{
+ "id": "cc45781f-329d-45a2-82b6-7f7ad19ffc34",
+ "name": "zx-calculus",
+ "namespace": "@plurigrid/asi/zx-calculus",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/zx-calculus",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/zx-calculus/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

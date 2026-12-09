@@ -1,0 +1,15 @@
+{
+ "id": "7aac7ff7-f7b9-42e2-9cce-d4d92bfe84d4",
+ "name": "spectral",
+ "namespace": "@mcclowes/vague/spectral",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/spectral",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/spectral/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

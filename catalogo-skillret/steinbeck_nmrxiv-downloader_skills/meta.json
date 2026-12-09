@@ -1,0 +1,15 @@
+{
+ "id": "65f9d1be-4a34-4779-923b-a7373e661412",
+ "name": "nmrxiv",
+ "namespace": "@steinbeck/nmrxiv-downloader/skills",
+ "author": "steinbeck",
+ "license": "mit",
+ "repo": "steinbeck/nmrxiv-downloader",
+ "source_url": "https://github.com/steinbeck/nmrxiv-downloader/tree/main/skills",
+ "raw_url": "https://raw.githubusercontent.com/steinbeck/nmrxiv-downloader/main/skills/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

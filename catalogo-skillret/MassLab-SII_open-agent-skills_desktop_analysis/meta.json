@@ -1,0 +1,15 @@
+{
+ "id": "965ed04a-3401-4b61-b804-c5a08e3448ff",
+ "name": "desktop-analysis",
+ "namespace": "@MassLab-SII/open-agent-skills/desktop_analysis",
+ "author": "MassLab-SII",
+ "license": "apache-2.0",
+ "repo": "MassLab-SII/open-agent-skills",
+ "source_url": "https://github.com/MassLab-SII/open-agent-skills/tree/main/portable-skills/desktop_analysis",
+ "raw_url": "https://raw.githubusercontent.com/MassLab-SII/open-agent-skills/main/portable-skills/desktop_analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0d497862-5dbc-48eb-b60e-9bab22af1002",
+ "name": "gerar-quiz-rag",
+ "namespace": "@majiayu000/claude-skill-registry/gerar-quiz-rag",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/gerar-quiz-rag",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/gerar-quiz-rag/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

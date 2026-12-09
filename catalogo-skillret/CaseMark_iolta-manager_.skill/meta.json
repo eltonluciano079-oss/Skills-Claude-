@@ -1,0 +1,15 @@
+{
+ "id": "850c889c-5936-415b-8784-cc7cc9538bb4",
+ "name": "iolta-manager",
+ "namespace": "@CaseMark/iolta-manager/.skill",
+ "author": "CaseMark",
+ "license": "apache-2.0",
+ "repo": "CaseMark/iolta-manager",
+ "source_url": "https://github.com/CaseMark/iolta-manager/tree/main/.skill",
+ "raw_url": "https://raw.githubusercontent.com/CaseMark/iolta-manager/main/.skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

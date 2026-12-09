@@ -1,0 +1,15 @@
+{
+ "id": "ef015eb4-a3a3-4e96-ba1a-669ac64fcc59",
+ "name": "lindy-ci-integration",
+ "namespace": "@vasic-digital/SuperAgent/lindy-ci-integration",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/saas-packs/lindy-pack/lindy-ci-integration",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/saas-packs/lindy-pack/lindy-ci-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ca722912-2286-465d-8aa0-7747a63b3487",
+ "name": "pyspark-test-generator",
+ "namespace": "@fusionet24/AISkills/pyspark-test-generator",
+ "author": "fusionet24",
+ "license": "mit",
+ "repo": "fusionet24/AISkills",
+ "source_url": "https://github.com/fusionet24/AISkills/tree/main/skills/pyspark-test-generator",
+ "raw_url": "https://raw.githubusercontent.com/fusionet24/AISkills/main/skills/pyspark-test-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "data_ml"
+}

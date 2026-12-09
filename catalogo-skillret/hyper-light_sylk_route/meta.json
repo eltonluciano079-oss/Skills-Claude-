@@ -1,0 +1,15 @@
+{
+ "id": "077ff7ab-a386-4421-a3f6-721b7bac356c",
+ "name": "route",
+ "namespace": "@hyper-light/sylk/route",
+ "author": "hyper-light",
+ "license": "mit",
+ "repo": "hyper-light/sylk",
+ "source_url": "https://github.com/hyper-light/sylk/tree/main/agents/guide/skillfiles/route",
+ "raw_url": "https://raw.githubusercontent.com/hyper-light/sylk/main/agents/guide/skillfiles/route/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

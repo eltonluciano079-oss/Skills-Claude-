@@ -1,0 +1,15 @@
+{
+ "id": "393f90bf-d8ca-413c-88b4-dfc75129d5b7",
+ "name": "exa-plus",
+ "namespace": "@clawdbot/skills/exa-plus",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jordyvandomselaar/exa-plus",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jordyvandomselaar/exa-plus/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

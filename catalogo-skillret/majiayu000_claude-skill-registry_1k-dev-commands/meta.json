@@ -1,0 +1,15 @@
+{
+ "id": "903699b7-38b2-465f-8154-385fd5848c32",
+ "name": "1k-dev-commands",
+ "namespace": "@majiayu000/claude-skill-registry/1k-dev-commands",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/1k-dev-commands",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/1k-dev-commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

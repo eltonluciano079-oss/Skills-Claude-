@@ -1,0 +1,15 @@
+{
+ "id": "f445236e-dcfc-4e76-94b1-2a6c17d1f90b",
+ "name": "spec-scaffold",
+ "namespace": "@majiayu000/claude-skill-registry/spec-scaffold",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/spec-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/spec-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

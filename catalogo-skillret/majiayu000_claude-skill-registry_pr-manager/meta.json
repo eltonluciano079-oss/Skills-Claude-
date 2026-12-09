@@ -1,0 +1,15 @@
+{
+ "id": "9f9577c4-ea2c-402d-bb68-9d84228c3a58",
+ "name": "pr-manager",
+ "namespace": "@majiayu000/claude-skill-registry/pr-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pr-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pr-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

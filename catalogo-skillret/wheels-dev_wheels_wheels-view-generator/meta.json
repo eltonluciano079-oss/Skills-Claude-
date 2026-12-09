@@ -1,0 +1,15 @@
+{
+ "id": "60484ad9-2652-4c76-9d04-552fb3e46a01",
+ "name": "Wheels View Generator",
+ "namespace": "@wheels-dev/wheels/wheels-view-generator",
+ "author": "wheels-dev",
+ "license": "apache-2.0",
+ "repo": "wheels-dev/wheels",
+ "source_url": "https://github.com/wheels-dev/wheels/tree/develop/examples/tweet/.claude/skills/wheels-view-generator",
+ "raw_url": "https://raw.githubusercontent.com/wheels-dev/wheels/develop/examples/tweet/.claude/skills/wheels-view-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

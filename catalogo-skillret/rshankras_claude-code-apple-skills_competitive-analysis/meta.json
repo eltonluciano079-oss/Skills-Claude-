@@ -1,0 +1,15 @@
+{
+ "id": "f3b5cfe2-57a8-411f-9b8c-d9d050d4f141",
+ "name": "competitive-analysis",
+ "namespace": "@rshankras/claude-code-apple-skills/competitive-analysis",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/product/competitive-analysis",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/product/competitive-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

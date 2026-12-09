@@ -1,0 +1,15 @@
+{
+ "id": "4b1f14fc-35c8-4910-880c-8ec672f16513",
+ "name": "opentrons-absorbance-reader",
+ "namespace": "@jkitchin/skillz/opentrons-absorbance-reader",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/laboratory/opentrons-absorbance-reader",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/laboratory/opentrons-absorbance-reader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

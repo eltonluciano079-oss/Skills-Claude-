@@ -1,0 +1,15 @@
+{
+ "id": "7d89e1f0-8b1f-4d68-917d-cb0558e0b974",
+ "name": "migrating-from-forwardref",
+ "namespace": "@majiayu000/claude-skill-registry/migrating-from-forwardref",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/migrating-from-forwardref",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/migrating-from-forwardref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

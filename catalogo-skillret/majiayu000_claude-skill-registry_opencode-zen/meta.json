@@ -1,0 +1,15 @@
+{
+ "id": "8bdfa8d5-0bb4-40d2-8f3b-fd4e0f79f24f",
+ "name": "opencode-zen",
+ "namespace": "@majiayu000/claude-skill-registry/opencode-zen",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/opencode-zen",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/opencode-zen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

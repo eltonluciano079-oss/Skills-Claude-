@@ -1,0 +1,15 @@
+{
+ "id": "92c253cd-7a5d-4aa0-8095-b86fcd0fbb13",
+ "name": "kubit-researching-prior-art",
+ "namespace": "@aniftyco/kubit/kubit-researching-prior-art",
+ "author": "aniftyco",
+ "license": "mit",
+ "repo": "aniftyco/kubit",
+ "source_url": "https://github.com/aniftyco/kubit/tree/master/.claude/skills/kubit-researching-prior-art",
+ "raw_url": "https://raw.githubusercontent.com/aniftyco/kubit/master/.claude/skills/kubit-researching-prior-art/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

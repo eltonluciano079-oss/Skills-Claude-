@@ -1,0 +1,15 @@
+{
+ "id": "51a16b1c-dc00-4c84-8cb3-9eddf57eac5e",
+ "name": "svelte5-development",
+ "namespace": "@splinesreticulating/claude-svelte5-skill/SKILL.md",
+ "author": "splinesreticulating",
+ "license": "mit",
+ "repo": "splinesreticulating/claude-svelte5-skill",
+ "source_url": "https://github.com/splinesreticulating/claude-svelte5-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/splinesreticulating/claude-svelte5-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

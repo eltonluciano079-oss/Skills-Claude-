@@ -1,0 +1,15 @@
+{
+ "id": "e3076624-8b51-42ed-8812-996fd076eb58",
+ "name": "goth-fundamentals",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/goth-fundamentals",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/goth-oauth/skills/goth-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/goth-oauth/skills/goth-fundamentals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

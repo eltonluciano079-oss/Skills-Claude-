@@ -1,0 +1,15 @@
+{
+ "id": "092f31f6-8fbc-4cc6-892d-442faf107ee8",
+ "name": "trend-analysis",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/trend-analysis",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/trend-analysis",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/trend-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

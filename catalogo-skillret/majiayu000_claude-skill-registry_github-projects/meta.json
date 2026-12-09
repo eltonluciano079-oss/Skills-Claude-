@@ -1,0 +1,15 @@
+{
+ "id": "a7beeb2f-7491-46db-953d-358aad67f673",
+ "name": "github-projects",
+ "namespace": "@majiayu000/claude-skill-registry/github-projects",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/github-projects",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/github-projects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

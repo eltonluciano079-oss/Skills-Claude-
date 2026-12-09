@@ -1,0 +1,15 @@
+{
+ "id": "2da31cb7-806e-4ec3-96e9-72696acebb38",
+ "name": "technical-spec",
+ "namespace": "@majiayu000/claude-arsenal/technical-spec",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/technical-spec",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/technical-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

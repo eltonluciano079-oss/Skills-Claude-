@@ -1,0 +1,15 @@
+{
+ "id": "879bf2f6-0b18-48ca-b19d-fd8ae1891c4f",
+ "name": "writing-ast-check",
+ "namespace": "@jack-michaud/faire/writing-ast-check",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/.claude/skills/writing-ast-check",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/.claude/skills/writing-ast-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

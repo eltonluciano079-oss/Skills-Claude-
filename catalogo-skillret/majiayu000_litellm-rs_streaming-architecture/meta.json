@@ -1,0 +1,15 @@
+{
+ "id": "b2c1dc98-db8f-49a9-affc-71437db31625",
+ "name": "streaming-architecture",
+ "namespace": "@majiayu000/litellm-rs/streaming-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/litellm-rs",
+ "source_url": "https://github.com/majiayu000/litellm-rs/tree/main/.claude/skills/streaming-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/litellm-rs/main/.claude/skills/streaming-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dee00c11-06a4-4179-9b17-931f98d746d3",
+ "name": "Reflect",
+ "namespace": "@aryateja2106/reflect-skill/reflect",
+ "author": "aryateja2106",
+ "license": "mit",
+ "repo": "aryateja2106/reflect-skill",
+ "source_url": "https://github.com/aryateja2106/reflect-skill/tree/main/skills/reflect",
+ "raw_url": "https://raw.githubusercontent.com/aryateja2106/reflect-skill/main/skills/reflect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6bf40a91-9106-4de5-a27d-41f37dff80a7",
+ "name": "git-commit",
+ "namespace": "@kompox/ssh-bastion/git-commit",
+ "author": "kompox",
+ "license": "mit",
+ "repo": "kompox/ssh-bastion",
+ "source_url": "https://github.com/kompox/ssh-bastion/tree/main/.github/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/kompox/ssh-bastion/main/.github/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

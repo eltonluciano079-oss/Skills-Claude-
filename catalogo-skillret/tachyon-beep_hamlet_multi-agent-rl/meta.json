@@ -1,0 +1,15 @@
+{
+ "id": "3a961cb9-e22c-4cff-8826-c95f39c87d26",
+ "name": "multi-agent-rl",
+ "namespace": "@tachyon-beep/hamlet/multi-agent-rl",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/multi-agent-rl",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/multi-agent-rl/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

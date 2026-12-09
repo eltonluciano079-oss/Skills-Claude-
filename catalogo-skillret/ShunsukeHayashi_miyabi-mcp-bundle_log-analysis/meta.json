@@ -1,0 +1,15 @@
+{
+ "id": "5bbae5b5-86b3-48b1-bd70-77a56df1804a",
+ "name": "log-analysis",
+ "namespace": "@ShunsukeHayashi/miyabi-mcp-bundle/log-analysis",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/miyabi-mcp-bundle",
+ "source_url": "https://github.com/ShunsukeHayashi/miyabi-mcp-bundle/tree/main/.claude/skills/log-analysis",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/miyabi-mcp-bundle/main/.claude/skills/log-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

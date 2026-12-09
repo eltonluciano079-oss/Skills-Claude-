@@ -1,0 +1,15 @@
+{
+ "id": "6f032b9b-9657-4345-8b09-89d66cdadd15",
+ "name": "typescript",
+ "namespace": "@alinaqi/claude-bootstrap/typescript",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/typescript",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

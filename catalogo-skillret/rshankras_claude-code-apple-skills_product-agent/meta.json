@@ -1,0 +1,15 @@
+{
+ "id": "b61cc113-2527-4c09-9163-e6b9b9893665",
+ "name": "product-agent",
+ "namespace": "@rshankras/claude-code-apple-skills/product-agent",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/product/product-agent",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/product/product-agent/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

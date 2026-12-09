@@ -1,0 +1,15 @@
+{
+ "id": "678ce4de-bfa7-495b-baff-0b2f1dd59661",
+ "name": "generate-ad-copy",
+ "namespace": "@feed-mob/feedmob-adpilot-mcp/generate-ad-copy",
+ "author": "feed-mob",
+ "license": "mit",
+ "repo": "feed-mob/feedmob-adpilot-mcp",
+ "source_url": "https://github.com/feed-mob/feedmob-adpilot-mcp/tree/master/src/plugins/generate-ad-copy/skills/generate-ad-copy",
+ "raw_url": "https://raw.githubusercontent.com/feed-mob/feedmob-adpilot-mcp/master/src/plugins/generate-ad-copy/skills/generate-ad-copy/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

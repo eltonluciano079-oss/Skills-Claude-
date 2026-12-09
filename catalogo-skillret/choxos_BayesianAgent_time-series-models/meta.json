@@ -1,0 +1,15 @@
+{
+ "id": "227c0389-e33d-4aa6-9736-51558d884170",
+ "name": "time-series-models",
+ "namespace": "@choxos/BayesianAgent/time-series-models",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/BayesianAgent",
+ "source_url": "https://github.com/choxos/BayesianAgent/tree/main/plugins/bayesian-modeling/skills/time-series-models",
+ "raw_url": "https://raw.githubusercontent.com/choxos/BayesianAgent/main/plugins/bayesian-modeling/skills/time-series-models/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

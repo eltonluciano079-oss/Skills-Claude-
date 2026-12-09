@@ -1,0 +1,15 @@
+{
+ "id": "9ed45cd9-b75c-4cc4-91fd-7e8e2667ab43",
+ "name": "dev-clarify",
+ "namespace": "@majiayu000/claude-skill-registry/dev-clarify",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dev-clarify",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dev-clarify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b0abb7b2-3bdc-45bf-9ed4-ba11550503a4",
+ "name": "n8n-setup",
+ "namespace": "@visccyberacct/n8n-mcp-server/n8n-setup",
+ "author": "visccyberacct",
+ "license": "mit",
+ "repo": "visccyberacct/n8n-mcp-server",
+ "source_url": "https://github.com/visccyberacct/n8n-mcp-server/tree/main/skills/n8n-setup",
+ "raw_url": "https://raw.githubusercontent.com/visccyberacct/n8n-mcp-server/main/skills/n8n-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

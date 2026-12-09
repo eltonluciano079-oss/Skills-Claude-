@@ -1,0 +1,15 @@
+{
+ "id": "73e08148-ee37-4b05-9128-b07f8e8c767f",
+ "name": "adf-format-json-schema",
+ "namespace": "@MacHu-GWU/atlas_doc_parser-project/adf-format-json-schema",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/atlas_doc_parser-project",
+ "source_url": "https://github.com/MacHu-GWU/atlas_doc_parser-project/tree/main/.claude/skills/adf-format-json-schema",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/atlas_doc_parser-project/main/.claude/skills/adf-format-json-schema/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "09a61711-13cd-4885-bd6a-6c409e8d23ab",
+ "name": "imsg",
+ "namespace": "@clawdbot/clawdbot/imsg",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/imsg",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/imsg/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

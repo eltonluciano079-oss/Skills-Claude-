@@ -1,0 +1,15 @@
+{
+ "id": "fc3205bf-af38-4eb2-a3a7-3e24a1e38f60",
+ "name": "coding-standards",
+ "namespace": "@samfolo/sigil/coding-standards",
+ "author": "samfolo",
+ "license": "apache-2.0",
+ "repo": "samfolo/sigil",
+ "source_url": "https://github.com/samfolo/sigil/tree/main/.claude/skills/coding-standards",
+ "raw_url": "https://raw.githubusercontent.com/samfolo/sigil/main/.claude/skills/coding-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

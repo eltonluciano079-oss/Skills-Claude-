@@ -1,0 +1,15 @@
+{
+ "id": "147ffea4-3198-4524-a364-f3934e758bf5",
+ "name": "spi-parallel-verify",
+ "namespace": "@plurigrid/asi/spi-parallel-verify",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/spi-parallel-verify",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/spi-parallel-verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "17e02ae9-0c93-43be-a6f4-cf518aace799",
+ "name": "constrained-optimization",
+ "namespace": "@parcadei/Continuous-Claude-v3/constrained-optimization",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/optimization/constrained-optimization",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/optimization/constrained-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

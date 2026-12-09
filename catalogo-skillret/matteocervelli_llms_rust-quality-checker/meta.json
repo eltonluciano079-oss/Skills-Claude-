@@ -1,0 +1,15 @@
+{
+ "id": "7d6dbb1d-af83-4793-b725-c03a001173e6",
+ "name": "rust-quality-checker",
+ "namespace": "@matteocervelli/llms/rust-quality-checker",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/rust-quality-checker",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/rust-quality-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4d9128b5-54fd-48ec-b93f-d791699d884d",
+ "name": "audit/verify-definition-of-done",
+ "namespace": "@venikman/fpf-foundry/verify-definition-of-done",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/design/skills/audit/verify-definition-of-done",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/design/skills/audit/verify-definition-of-done/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

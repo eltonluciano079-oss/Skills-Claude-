@@ -1,0 +1,15 @@
+{
+ "id": "40932b52-5a4c-4b21-8637-7774d7fa659a",
+ "name": "axiom",
+ "namespace": "@majiayu000/claude-skill-registry/axiom",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/axiom",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/axiom/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

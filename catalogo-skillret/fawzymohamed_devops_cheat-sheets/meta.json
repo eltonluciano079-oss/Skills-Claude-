@@ -1,0 +1,15 @@
+{
+ "id": "3bdc4950-261e-4625-9890-b11f6043a267",
+ "name": "cheat-sheets",
+ "namespace": "@fawzymohamed/devops/cheat-sheets",
+ "author": "fawzymohamed",
+ "license": "mit",
+ "repo": "fawzymohamed/devops",
+ "source_url": "https://github.com/fawzymohamed/devops/tree/main/.claude/skills/cheat-sheets",
+ "raw_url": "https://raw.githubusercontent.com/fawzymohamed/devops/main/.claude/skills/cheat-sheets/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

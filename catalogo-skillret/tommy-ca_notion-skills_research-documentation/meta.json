@@ -1,0 +1,15 @@
+{
+ "id": "461bc0aa-ff1d-43f6-b2d2-a2c3baa7315d",
+ "name": "research-documentation",
+ "namespace": "@tommy-ca/notion-skills/research-documentation",
+ "author": "tommy-ca",
+ "license": "mit",
+ "repo": "tommy-ca/notion-skills",
+ "source_url": "https://github.com/tommy-ca/notion-skills/tree/main/plugins/notion-skills/skills/research-documentation",
+ "raw_url": "https://raw.githubusercontent.com/tommy-ca/notion-skills/main/plugins/notion-skills/skills/research-documentation/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1560ed31-af4e-4ed7-8eb3-c51a14d1b0e5",
+ "name": "axiom-localization",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-localization",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-localization",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-localization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

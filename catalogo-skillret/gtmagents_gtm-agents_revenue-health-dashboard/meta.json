@@ -1,0 +1,15 @@
+{
+ "id": "e68fe5b9-a952-4c40-8379-5ac07c2dab7a",
+ "name": "revenue-health-dashboard",
+ "namespace": "@gtmagents/gtm-agents/revenue-health-dashboard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/revenue-analytics/skills/revenue-health-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/revenue-analytics/skills/revenue-health-dashboard/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "57b72e53-f770-4e22-9423-8f385c452296",
+ "name": "cynefin",
+ "namespace": "@neurofoo/agent-skills/cynefin",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/cynefin",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/cynefin/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

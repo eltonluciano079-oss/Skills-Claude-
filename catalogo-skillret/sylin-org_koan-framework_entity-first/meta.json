@@ -1,0 +1,15 @@
+{
+ "id": "4facf8b2-9eb6-4fcc-a5b3-c392feb3941b",
+ "name": "koan-entity-first",
+ "namespace": "@sylin-org/koan-framework/entity-first",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/entity-first",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/entity-first/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

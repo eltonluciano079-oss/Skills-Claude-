@@ -1,0 +1,15 @@
+{
+ "id": "1725ff4b-8256-48c5-81bb-87958b948c5f",
+ "name": "analyzing-options-flow",
+ "namespace": "@majiayu000/claude-skill-registry/analyzing-options-flow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/analyzing-options-flow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/analyzing-options-flow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

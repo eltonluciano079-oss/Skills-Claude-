@@ -1,0 +1,15 @@
+{
+ "id": "798b2fe5-63fe-4f29-9eb5-7cb269af3ad8",
+ "name": "Matrix List",
+ "namespace": "@ojowwalker77/Claude-Matrix/list",
+ "author": "ojowwalker77",
+ "license": "mit",
+ "repo": "ojowwalker77/Claude-Matrix",
+ "source_url": "https://github.com/ojowwalker77/Claude-Matrix/tree/main/skills/list",
+ "raw_url": "https://raw.githubusercontent.com/ojowwalker77/Claude-Matrix/main/skills/list/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

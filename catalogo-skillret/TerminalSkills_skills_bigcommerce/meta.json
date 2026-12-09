@@ -1,0 +1,15 @@
+{
+ "id": "8a3dc6ef-1869-4c9a-9b38-49efce7c1b78",
+ "name": "bigcommerce",
+ "namespace": "@TerminalSkills/skills/bigcommerce",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/bigcommerce",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/bigcommerce/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

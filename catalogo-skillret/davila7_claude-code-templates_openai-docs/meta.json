@@ -1,0 +1,15 @@
+{
+ "id": "33774c78-67af-409e-b302-cf73f31d21da",
+ "name": "openai-docs",
+ "namespace": "@davila7/claude-code-templates/openai-docs",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/openai-docs",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/openai-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

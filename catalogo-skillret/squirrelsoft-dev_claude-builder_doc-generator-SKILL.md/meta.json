@@ -1,0 +1,15 @@
+{
+ "id": "1f3fc085-b814-4d03-a861-66d7cef8c24c",
+ "name": "doc-generator",
+ "namespace": "@squirrelsoft-dev/claude-builder/doc-generator-SKILL.md",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/templates/skills/doc-generator-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/templates/skills/doc-generator-SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

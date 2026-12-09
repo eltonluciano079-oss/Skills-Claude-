@@ -1,0 +1,15 @@
+{
+ "id": "ae791289-41c1-478a-a0f5-a363c1553d10",
+ "name": "frontend-magic-ui",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-magic-ui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/frontend-magic-ui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/frontend-magic-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

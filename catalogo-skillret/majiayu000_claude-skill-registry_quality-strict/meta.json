@@ -1,0 +1,15 @@
+{
+ "id": "019819c6-4e5c-4b0b-8a94-41098e08a281",
+ "name": "quality-strict",
+ "namespace": "@majiayu000/claude-skill-registry/quality-strict",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/quality-strict",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/quality-strict/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

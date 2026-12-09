@@ -1,0 +1,15 @@
+{
+ "id": "38c14cca-557f-4afe-86f2-74367893939a",
+ "name": "base-ui-react",
+ "namespace": "@secondsky/claude-skills/base-ui-react",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/base-ui-react/skills/base-ui-react",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/base-ui-react/skills/base-ui-react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

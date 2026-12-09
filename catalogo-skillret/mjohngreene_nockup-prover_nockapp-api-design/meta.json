@@ -1,0 +1,15 @@
+{
+ "id": "1a91a888-c945-49f0-9a52-36bc4adea4b6",
+ "name": "nockapp-api-design",
+ "namespace": "@mjohngreene/nockup-prover/nockapp-api-design",
+ "author": "mjohngreene",
+ "license": "mit",
+ "repo": "mjohngreene/nockup-prover",
+ "source_url": "https://github.com/mjohngreene/nockup-prover/tree/master/.claude/skills/nockapp-api-design",
+ "raw_url": "https://raw.githubusercontent.com/mjohngreene/nockup-prover/master/.claude/skills/nockapp-api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fbc0daf7-4f73-4816-817a-bed491cbe75f",
+ "name": "Microcopy",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/microcopy",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/55-ux-writing/microcopy",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/55-ux-writing/microcopy/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "product_design"
+}

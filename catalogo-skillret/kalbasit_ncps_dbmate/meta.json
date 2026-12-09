@@ -1,0 +1,15 @@
+{
+ "id": "021f66f7-f96d-4693-9f2e-10b17e249398",
+ "name": "dbmate",
+ "namespace": "@kalbasit/ncps/dbmate",
+ "author": "kalbasit",
+ "license": "mit",
+ "repo": "kalbasit/ncps",
+ "source_url": "https://github.com/kalbasit/ncps/tree/main/.agent/skills/dbmate",
+ "raw_url": "https://raw.githubusercontent.com/kalbasit/ncps/main/.agent/skills/dbmate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

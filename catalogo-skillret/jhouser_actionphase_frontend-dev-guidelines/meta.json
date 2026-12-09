@@ -1,0 +1,15 @@
+{
+ "id": "8de58df7-1d36-4741-bf0b-3a95dce05a89",
+ "name": "frontend-dev-guidelines",
+ "namespace": "@jhouser/actionphase/frontend-dev-guidelines",
+ "author": "jhouser",
+ "license": "mit",
+ "repo": "jhouser/actionphase",
+ "source_url": "https://github.com/jhouser/actionphase/tree/master/.claude/skills/frontend-dev-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/jhouser/actionphase/master/.claude/skills/frontend-dev-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

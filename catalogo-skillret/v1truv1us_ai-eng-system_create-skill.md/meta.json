@@ -1,0 +1,15 @@
+{
+ "id": "dfe1453e-a300-4843-8ad0-14a4857bd767",
+ "name": "ai-eng/create-skill",
+ "namespace": "@v1truv1us/ai-eng-system/create-skill.md",
+ "author": "v1truv1us",
+ "license": "mit",
+ "repo": "v1truv1us/ai-eng-system",
+ "source_url": "https://github.com/v1truv1us/ai-eng-system/tree/main/plugins/ai-eng-system/commands/create-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/v1truv1us/ai-eng-system/main/plugins/ai-eng-system/commands/create-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2c7a834a-4c6a-4ade-837c-f73091c94907",
+ "name": "mutation-testing",
+ "namespace": "@jaredmcfarland/mixpanel_data/mutation-testing",
+ "author": "jaredmcfarland",
+ "license": "mit",
+ "repo": "jaredmcfarland/mixpanel_data",
+ "source_url": "https://github.com/jaredmcfarland/mixpanel_data/tree/main/.claude/skills/mutation-testing",
+ "raw_url": "https://raw.githubusercontent.com/jaredmcfarland/mixpanel_data/main/.claude/skills/mutation-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

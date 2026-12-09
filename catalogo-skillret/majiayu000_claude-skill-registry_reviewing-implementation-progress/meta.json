@@ -1,0 +1,15 @@
+{
+ "id": "2d3c8b2d-7549-4a55-81d3-41c01ab9460e",
+ "name": "reviewing-implementation-progress",
+ "namespace": "@majiayu000/claude-skill-registry/reviewing-implementation-progress",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/reviewing-implementation-progress",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/reviewing-implementation-progress/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ef298c20-a3e5-4240-a2fd-d4ac3e06999f",
+ "name": "using-worldedit",
+ "namespace": "@amenti-labs/vibecraft/using-worldedit",
+ "author": "amenti-labs",
+ "license": "mit",
+ "repo": "amenti-labs/vibecraft",
+ "source_url": "https://github.com/amenti-labs/vibecraft/tree/main/agent/.claude/skills/using-worldedit",
+ "raw_url": "https://raw.githubusercontent.com/amenti-labs/vibecraft/main/agent/.claude/skills/using-worldedit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

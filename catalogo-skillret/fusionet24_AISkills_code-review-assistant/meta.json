@@ -1,0 +1,15 @@
+{
+ "id": "80208059-919c-4c71-b8f2-7088a7091218",
+ "name": "code-review-assistant",
+ "namespace": "@fusionet24/AISkills/code-review-assistant",
+ "author": "fusionet24",
+ "license": "mit",
+ "repo": "fusionet24/AISkills",
+ "source_url": "https://github.com/fusionet24/AISkills/tree/main/skills/code-review-assistant",
+ "raw_url": "https://raw.githubusercontent.com/fusionet24/AISkills/main/skills/code-review-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dfdb395d-0fa6-42b0-b5b7-2a87e5889f95",
+ "name": "workflows",
+ "namespace": "@majiayu000/claude-skill-registry/workflows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/workflows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

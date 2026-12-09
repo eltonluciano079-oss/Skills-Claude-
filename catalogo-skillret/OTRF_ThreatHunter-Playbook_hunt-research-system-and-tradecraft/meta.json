@@ -1,0 +1,15 @@
+{
+ "id": "f2465044-4102-4c93-b2ff-75ae03060870",
+ "name": "hunt-research-system-and-tradecraft",
+ "namespace": "@OTRF/ThreatHunter-Playbook/hunt-research-system-and-tradecraft",
+ "author": "OTRF",
+ "license": "mit",
+ "repo": "OTRF/ThreatHunter-Playbook",
+ "source_url": "https://github.com/OTRF/ThreatHunter-Playbook/tree/main/.github/skills/hunt-research-system-and-tradecraft",
+ "raw_url": "https://raw.githubusercontent.com/OTRF/ThreatHunter-Playbook/main/.github/skills/hunt-research-system-and-tradecraft/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

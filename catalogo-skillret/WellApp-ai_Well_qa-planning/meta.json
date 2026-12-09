@@ -1,0 +1,15 @@
+{
+ "id": "5b386f8f-9f22-4ea4-9ea0-159673ec01fd",
+ "name": "qa-planning",
+ "namespace": "@WellApp-ai/Well/qa-planning",
+ "author": "WellApp-ai",
+ "license": "mit",
+ "repo": "WellApp-ai/Well",
+ "source_url": "https://github.com/WellApp-ai/Well/tree/main/cursor-rules/skills/qa-planning",
+ "raw_url": "https://raw.githubusercontent.com/WellApp-ai/Well/main/cursor-rules/skills/qa-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "61c31fa9-f787-441f-adac-6cf3a8bf7c08",
+ "name": "using-theme-variables",
+ "namespace": "@djankies/claude-configs/using-theme-variables",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/tailwind-4/skills/using-theme-variables",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/tailwind-4/skills/using-theme-variables/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

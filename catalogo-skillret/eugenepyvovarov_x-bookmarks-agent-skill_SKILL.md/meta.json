@@ -1,0 +1,15 @@
+{
+ "id": "24c52187-4336-41f1-9c44-7fa0fc081559",
+ "name": "x-bookmarks-manager",
+ "namespace": "@eugenepyvovarov/x-bookmarks-agent-skill/SKILL.md",
+ "author": "eugenepyvovarov",
+ "license": "mit",
+ "repo": "eugenepyvovarov/x-bookmarks-agent-skill",
+ "source_url": "https://github.com/eugenepyvovarov/x-bookmarks-agent-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/eugenepyvovarov/x-bookmarks-agent-skill/main/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

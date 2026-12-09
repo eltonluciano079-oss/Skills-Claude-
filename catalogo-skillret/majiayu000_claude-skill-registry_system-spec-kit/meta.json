@@ -1,0 +1,15 @@
+{
+ "id": "d9400865-9748-4f83-be47-9dc3e6fcfefd",
+ "name": "system-spec-kit",
+ "namespace": "@majiayu000/claude-skill-registry/system-spec-kit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/system-spec-kit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/system-spec-kit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

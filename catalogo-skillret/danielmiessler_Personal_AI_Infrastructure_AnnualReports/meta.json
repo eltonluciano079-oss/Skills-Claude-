@@ -1,0 +1,15 @@
+{
+ "id": "d03a7751-46d6-4abd-b1bb-02d4bfbeb26e",
+ "name": "AnnualReports",
+ "namespace": "@danielmiessler/Personal_AI_Infrastructure/AnnualReports",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/Personal_AI_Infrastructure",
+ "source_url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/tree/main/Releases/v2.3/.claude/skills/AnnualReports",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/Personal_AI_Infrastructure/main/Releases/v2.3/.claude/skills/AnnualReports/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "security"
+}

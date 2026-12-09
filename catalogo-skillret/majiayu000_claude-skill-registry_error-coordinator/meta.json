@@ -1,0 +1,15 @@
+{
+ "id": "9a98b56c-ad93-452f-84a7-9aefd383c355",
+ "name": "error-coordinator",
+ "namespace": "@majiayu000/claude-skill-registry/error-coordinator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/error-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/error-coordinator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

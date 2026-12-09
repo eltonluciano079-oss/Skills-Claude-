@@ -1,0 +1,15 @@
+{
+ "id": "622c1768-1270-4834-8897-a6aef3e1e885",
+ "name": "astro-cta-injector",
+ "namespace": "@dragosroua/claude-content-skills/astro-cta-injector",
+ "author": "dragosroua",
+ "license": "mit",
+ "repo": "dragosroua/claude-content-skills",
+ "source_url": "https://github.com/dragosroua/claude-content-skills/tree/main/skills/astro-cta-injector",
+ "raw_url": "https://raw.githubusercontent.com/dragosroua/claude-content-skills/main/skills/astro-cta-injector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

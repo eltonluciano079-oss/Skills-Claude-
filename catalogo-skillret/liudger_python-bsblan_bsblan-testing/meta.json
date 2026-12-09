@@ -1,0 +1,15 @@
+{
+ "id": "0d1e4690-5d28-4699-b750-38f541c32b69",
+ "name": "bsblan-testing",
+ "namespace": "@liudger/python-bsblan/bsblan-testing",
+ "author": "liudger",
+ "license": "mit",
+ "repo": "liudger/python-bsblan",
+ "source_url": "https://github.com/liudger/python-bsblan/tree/main/.github/skills/bsblan-testing",
+ "raw_url": "https://raw.githubusercontent.com/liudger/python-bsblan/main/.github/skills/bsblan-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "80e2f4a1-e0b7-4cc1-97a6-9858e64cd369",
+ "name": "performance-engineer",
+ "namespace": "@rmyndharis/antigravity-skills/performance-engineer",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/performance-engineer",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/performance-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

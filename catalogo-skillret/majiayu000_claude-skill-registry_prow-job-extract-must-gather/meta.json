@@ -1,0 +1,15 @@
+{
+ "id": "4bebc065-beda-4884-b760-aa7ca1cda740",
+ "name": "Prow Job Extract Must-Gather",
+ "namespace": "@majiayu000/claude-skill-registry/prow-job-extract-must-gather",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/prow-job-extract-must-gather",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/prow-job-extract-must-gather/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

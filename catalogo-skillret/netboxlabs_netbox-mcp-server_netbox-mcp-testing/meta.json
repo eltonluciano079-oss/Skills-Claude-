@@ -1,0 +1,15 @@
+{
+ "id": "e30325ed-5eef-4dbd-a86d-3fd8c8edc22d",
+ "name": "netbox-mcp-testing",
+ "namespace": "@netboxlabs/netbox-mcp-server/netbox-mcp-testing",
+ "author": "netboxlabs",
+ "license": "apache-2.0",
+ "repo": "netboxlabs/netbox-mcp-server",
+ "source_url": "https://github.com/netboxlabs/netbox-mcp-server/tree/main/.claude/skills/netbox-mcp-testing",
+ "raw_url": "https://raw.githubusercontent.com/netboxlabs/netbox-mcp-server/main/.claude/skills/netbox-mcp-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

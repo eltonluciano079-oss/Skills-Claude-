@@ -1,0 +1,15 @@
+{
+ "id": "e4b8818f-d0ce-4e2a-804b-cd2ddecadba3",
+ "name": "adr-writer",
+ "namespace": "@patricio0312rev/skillset/adr-writer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/architecture/adr-writer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/architecture/adr-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

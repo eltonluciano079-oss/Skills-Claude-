@@ -1,0 +1,15 @@
+{
+ "id": "a81bf13b-b0b4-46a9-802a-f13e6575d132",
+ "name": "code-review",
+ "namespace": "@pjordan/claude-toolkit/code-review",
+ "author": "pjordan",
+ "license": "mit",
+ "repo": "pjordan/claude-toolkit",
+ "source_url": "https://github.com/pjordan/claude-toolkit/tree/main/skills/examples/code-review",
+ "raw_url": "https://raw.githubusercontent.com/pjordan/claude-toolkit/main/skills/examples/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

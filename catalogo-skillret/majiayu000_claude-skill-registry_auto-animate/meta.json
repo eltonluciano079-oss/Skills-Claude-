@@ -1,0 +1,15 @@
+{
+ "id": "bf75c90f-1576-4f37-ab4e-6d7e969d9ced",
+ "name": "auto-animate",
+ "namespace": "@majiayu000/claude-skill-registry/auto-animate",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/auto-animate",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/auto-animate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

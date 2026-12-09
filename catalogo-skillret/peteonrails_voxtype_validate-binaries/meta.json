@@ -1,0 +1,15 @@
+{
+ "id": "f7c00f95-b80b-4361-88f2-9bfdd8c6873c",
+ "name": "validate-binaries",
+ "namespace": "@peteonrails/voxtype/validate-binaries",
+ "author": "peteonrails",
+ "license": "mit",
+ "repo": "peteonrails/voxtype",
+ "source_url": "https://github.com/peteonrails/voxtype/tree/main/.claude/skills/validate-binaries",
+ "raw_url": "https://raw.githubusercontent.com/peteonrails/voxtype/main/.claude/skills/validate-binaries/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

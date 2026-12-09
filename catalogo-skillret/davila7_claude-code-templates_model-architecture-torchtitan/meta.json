@@ -1,0 +1,15 @@
+{
+ "id": "4c6d4bbf-5630-4648-8602-0a938773bbe6",
+ "name": "distributed-llm-pretraining-torchtitan",
+ "namespace": "@davila7/claude-code-templates/model-architecture-torchtitan",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/model-architecture-torchtitan",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/model-architecture-torchtitan/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

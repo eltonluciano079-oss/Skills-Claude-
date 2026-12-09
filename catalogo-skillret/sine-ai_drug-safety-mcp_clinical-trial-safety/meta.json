@@ -1,0 +1,15 @@
+{
+ "id": "8cabda6c-fcf4-46ab-a8f1-cf289b7d7a86",
+ "name": "clinical-trial-safety",
+ "namespace": "@sine-ai/drug-safety-mcp/clinical-trial-safety",
+ "author": "sine-ai",
+ "license": "mit",
+ "repo": "sine-ai/drug-safety-mcp",
+ "source_url": "https://github.com/sine-ai/drug-safety-mcp/tree/main/.claude/skills/clinical-trial-safety",
+ "raw_url": "https://raw.githubusercontent.com/sine-ai/drug-safety-mcp/main/.claude/skills/clinical-trial-safety/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

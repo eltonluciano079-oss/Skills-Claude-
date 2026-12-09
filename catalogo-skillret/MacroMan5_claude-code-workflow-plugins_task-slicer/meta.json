@@ -1,0 +1,15 @@
+{
+ "id": "b9e9bea0-102f-4d18-a443-19b4e3df3919",
+ "name": "task-slicer",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/task-slicer",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/task-slicer",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/task-slicer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

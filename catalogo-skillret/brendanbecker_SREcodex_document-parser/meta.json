@@ -1,0 +1,15 @@
+{
+ "id": "f468467c-7ae2-4421-b35c-c7e936864f96",
+ "name": "Document Parser",
+ "namespace": "@brendanbecker/SREcodex/document-parser",
+ "author": "brendanbecker",
+ "license": "mit",
+ "repo": "brendanbecker/SREcodex",
+ "source_url": "https://github.com/brendanbecker/SREcodex/tree/master/skills/document-parser",
+ "raw_url": "https://raw.githubusercontent.com/brendanbecker/SREcodex/master/skills/document-parser/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

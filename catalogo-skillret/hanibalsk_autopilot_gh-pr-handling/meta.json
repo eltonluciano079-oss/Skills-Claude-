@@ -1,0 +1,15 @@
+{
+ "id": "f362435f-1360-4f50-92f0-542c5a99c98f",
+ "name": "gh-pr-handling",
+ "namespace": "@hanibalsk/autopilot/gh-pr-handling",
+ "author": "hanibalsk",
+ "license": "mit",
+ "repo": "hanibalsk/autopilot",
+ "source_url": "https://github.com/hanibalsk/autopilot/tree/main/skills/gh-pr-handling",
+ "raw_url": "https://raw.githubusercontent.com/hanibalsk/autopilot/main/skills/gh-pr-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c7f4df76-5b4b-40d2-a823-712ae99c949a",
+ "name": "brainstorm-sync",
+ "namespace": "@majiayu000/claude-skill-registry/brainstorm-sync",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/brainstorm-sync",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/brainstorm-sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

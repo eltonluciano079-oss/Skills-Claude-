@@ -1,0 +1,15 @@
+{
+ "id": "2bf3d016-a648-4787-b35b-9a243f712f31",
+ "name": "when-optimizing-agent-learning-use-reasoningbank-intelligence",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-optimizing-agent-learning-use-reasoningbank-intelligence",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/utilities/when-optimizing-agent-learning-use-reasoningbank-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/utilities/when-optimizing-agent-learning-use-reasoningbank-intelligence/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

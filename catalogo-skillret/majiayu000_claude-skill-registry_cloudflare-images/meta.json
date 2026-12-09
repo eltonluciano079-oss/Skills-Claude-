@@ -1,0 +1,15 @@
+{
+ "id": "751ce9d2-1b05-4f8f-832f-a36c2e3184d6",
+ "name": "cloudflare-images",
+ "namespace": "@majiayu000/claude-skill-registry/cloudflare-images",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cloudflare-images",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cloudflare-images/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

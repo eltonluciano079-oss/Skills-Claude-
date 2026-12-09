@@ -1,0 +1,15 @@
+{
+ "id": "46ff94ea-d175-431b-ae49-7735e59fcf94",
+ "name": "handoff-new-session",
+ "namespace": "@sethyanow/session-context/handoff-new-session",
+ "author": "sethyanow",
+ "license": "mit",
+ "repo": "sethyanow/session-context",
+ "source_url": "https://github.com/sethyanow/session-context/tree/main/skills/handoff-new-session",
+ "raw_url": "https://raw.githubusercontent.com/sethyanow/session-context/main/skills/handoff-new-session/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

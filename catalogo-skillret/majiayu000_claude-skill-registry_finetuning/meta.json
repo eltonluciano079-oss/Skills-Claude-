@@ -1,0 +1,15 @@
+{
+ "id": "e8c67903-c3f6-4b23-b336-a4cb40780ba0",
+ "name": "finetuning",
+ "namespace": "@majiayu000/claude-skill-registry/finetuning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/finetuning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/finetuning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

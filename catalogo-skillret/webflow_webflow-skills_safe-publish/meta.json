@@ -1,0 +1,15 @@
+{
+ "id": "0eaf9a1f-23e7-4bcc-a35e-13e72ca322ad",
+ "name": "safe-publish",
+ "namespace": "@webflow/webflow-skills/safe-publish",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/safe-publish",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-skills/skills/safe-publish/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

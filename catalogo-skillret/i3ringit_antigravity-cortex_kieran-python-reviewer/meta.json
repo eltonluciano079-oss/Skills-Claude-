@@ -1,0 +1,15 @@
+{
+ "id": "72c1511d-f120-4ca2-8104-5737562f64a8",
+ "name": "kieran-python-reviewer",
+ "namespace": "@i3ringit/antigravity-cortex/kieran-python-reviewer",
+ "author": "i3ringit",
+ "license": "mit",
+ "repo": "i3ringit/antigravity-cortex",
+ "source_url": "https://github.com/i3ringit/antigravity-cortex/tree/main/.agent/skills/kieran-python-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/i3ringit/antigravity-cortex/main/.agent/skills/kieran-python-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4823f7da-bce4-454b-9d56-3e33aa635de6",
+ "name": "circuit-debugger",
+ "namespace": "@wedsamuel1230/arduino-skills/circuit-debugger",
+ "author": "wedsamuel1230",
+ "license": "mit",
+ "repo": "wedsamuel1230/arduino-skills",
+ "source_url": "https://github.com/wedsamuel1230/arduino-skills/tree/main/skills/circuit-debugger",
+ "raw_url": "https://raw.githubusercontent.com/wedsamuel1230/arduino-skills/main/skills/circuit-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

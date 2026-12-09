@@ -1,0 +1,15 @@
+{
+ "id": "d4e1f792-e648-41ef-bf0d-b83b5a64086d",
+ "name": "frontend-build",
+ "namespace": "@abdullah1854/MCPGateway/frontend-build",
+ "author": "abdullah1854",
+ "license": "mit",
+ "repo": "abdullah1854/MCPGateway",
+ "source_url": "https://github.com/abdullah1854/MCPGateway/tree/main/.agents/skills/frontend-build",
+ "raw_url": "https://raw.githubusercontent.com/abdullah1854/MCPGateway/main/.agents/skills/frontend-build/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

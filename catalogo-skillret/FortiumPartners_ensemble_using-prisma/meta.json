@@ -1,0 +1,15 @@
+{
+ "id": "72ec6b81-78d0-4629-8f4e-3ae349a2a184",
+ "name": "using-prisma",
+ "namespace": "@FortiumPartners/ensemble/using-prisma",
+ "author": "FortiumPartners",
+ "license": "mit",
+ "repo": "FortiumPartners/ensemble",
+ "source_url": "https://github.com/FortiumPartners/ensemble/tree/main/packages/development/skills/using-prisma",
+ "raw_url": "https://raw.githubusercontent.com/FortiumPartners/ensemble/main/packages/development/skills/using-prisma/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

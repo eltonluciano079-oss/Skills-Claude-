@@ -1,0 +1,15 @@
+{
+ "id": "d0caed9c-f863-455a-8457-2f4fe127e0bc",
+ "name": "fiftyone-find-duplicates",
+ "namespace": "@voxel51/fiftyone-skills/fiftyone-find-duplicates",
+ "author": "voxel51",
+ "license": "apache-2.0",
+ "repo": "voxel51/fiftyone-skills",
+ "source_url": "https://github.com/voxel51/fiftyone-skills/tree/main/skills/fiftyone-find-duplicates",
+ "raw_url": "https://raw.githubusercontent.com/voxel51/fiftyone-skills/main/skills/fiftyone-find-duplicates/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

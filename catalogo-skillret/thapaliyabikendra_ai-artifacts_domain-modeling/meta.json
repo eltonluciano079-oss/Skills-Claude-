@@ -1,0 +1,15 @@
+{
+ "id": "18f0d496-7cbe-4e17-bf20-dffdf26258e7",
+ "name": "domain-modeling",
+ "namespace": "@thapaliyabikendra/ai-artifacts/domain-modeling",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/domain-modeling",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/domain-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

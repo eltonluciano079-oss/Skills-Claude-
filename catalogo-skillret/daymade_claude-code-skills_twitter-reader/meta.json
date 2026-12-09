@@ -1,0 +1,15 @@
+{
+ "id": "25d24fe5-fb8f-4ef2-9421-bd7ce9044dfd",
+ "name": "twitter-reader",
+ "namespace": "@daymade/claude-code-skills/twitter-reader",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/twitter-reader",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/twitter-reader/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

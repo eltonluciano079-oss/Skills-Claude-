@@ -1,0 +1,15 @@
+{
+ "id": "7bef7a5c-e0cc-4793-a904-4cf3e40b4493",
+ "name": "mentoring-developers",
+ "namespace": "@melodic-software/claude-code-plugins/mentoring-developers",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/mentoring-developers",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/mentoring-developers/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

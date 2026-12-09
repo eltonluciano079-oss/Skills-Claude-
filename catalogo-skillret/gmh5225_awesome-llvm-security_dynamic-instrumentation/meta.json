@@ -1,0 +1,15 @@
+{
+ "id": "df5fdf73-6b64-4b1a-8593-9623a1cb576a",
+ "name": "dynamic-instrumentation",
+ "namespace": "@gmh5225/awesome-llvm-security/dynamic-instrumentation",
+ "author": "gmh5225",
+ "license": "mit",
+ "repo": "gmh5225/awesome-llvm-security",
+ "source_url": "https://github.com/gmh5225/awesome-llvm-security/tree/main/.claude/skills/dynamic-instrumentation",
+ "raw_url": "https://raw.githubusercontent.com/gmh5225/awesome-llvm-security/main/.claude/skills/dynamic-instrumentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

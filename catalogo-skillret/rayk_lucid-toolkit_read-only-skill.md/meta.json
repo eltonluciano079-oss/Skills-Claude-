@@ -1,0 +1,15 @@
+{
+ "id": "dfd3ae8a-e947-4dc0-9251-d7994b548025",
+ "name": "SKILL-NAME-HERE",
+ "namespace": "@rayk/lucid-toolkit/read-only-skill.md",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/.claude/skills/skill-builder/templates/read-only-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/.claude/skills/skill-builder/templates/read-only-skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "daac6f21-a791-4cd2-9658-690de9df82b4",
+ "name": "rl-training",
+ "namespace": "@sdd330/CTF-AI/rl-training",
+ "author": "sdd330",
+ "license": "mit",
+ "repo": "sdd330/CTF-AI",
+ "source_url": "https://github.com/sdd330/CTF-AI/tree/main/.claude/skills/rl-training",
+ "raw_url": "https://raw.githubusercontent.com/sdd330/CTF-AI/main/.claude/skills/rl-training/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

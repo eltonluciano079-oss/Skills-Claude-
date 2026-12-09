@@ -1,0 +1,15 @@
+{
+ "id": "ead0170c-5a2a-4efc-9051-c8e028b2b706",
+ "name": "file-operations",
+ "namespace": "@mhattingpete/claude-skills-marketplace/file-operations",
+ "author": "mhattingpete",
+ "license": "apache-2.0",
+ "repo": "mhattingpete/claude-skills-marketplace",
+ "source_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/code-operations-plugin/skills/file-operations",
+ "raw_url": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/code-operations-plugin/skills/file-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

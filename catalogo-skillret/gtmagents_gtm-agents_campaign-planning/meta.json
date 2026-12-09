@@ -1,0 +1,15 @@
+{
+ "id": "11fa2d2a-8b7a-441b-9e0c-c457f5d5b584",
+ "name": "campaign-planning",
+ "namespace": "@gtmagents/gtm-agents/campaign-planning",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/campaign-orchestration/skills/campaign-planning",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/campaign-orchestration/skills/campaign-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

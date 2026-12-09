@@ -1,0 +1,15 @@
+{
+ "id": "bfe9d4eb-b9d5-4c40-b564-672e209313bd",
+ "name": "run-nx-generator",
+ "namespace": "@nrwl/nx/run-nx-generator",
+ "author": "nrwl",
+ "license": "mit",
+ "repo": "nrwl/nx",
+ "source_url": "https://github.com/nrwl/nx/tree/master/.claude/skills/run-nx-generator",
+ "raw_url": "https://raw.githubusercontent.com/nrwl/nx/master/.claude/skills/run-nx-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

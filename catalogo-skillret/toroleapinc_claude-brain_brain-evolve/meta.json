@@ -1,0 +1,15 @@
+{
+ "id": "ab77a155-cfa9-43df-9636-016fd1c44614",
+ "name": "brain-evolve",
+ "namespace": "@toroleapinc/claude-brain/brain-evolve",
+ "author": "toroleapinc",
+ "license": "mit",
+ "repo": "toroleapinc/claude-brain",
+ "source_url": "https://github.com/toroleapinc/claude-brain/tree/main/skills/brain-evolve",
+ "raw_url": "https://raw.githubusercontent.com/toroleapinc/claude-brain/main/skills/brain-evolve/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

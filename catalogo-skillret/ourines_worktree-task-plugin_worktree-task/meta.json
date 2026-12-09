@@ -1,0 +1,15 @@
+{
+ "id": "d89f202e-84e8-4208-ad13-0e5d0c0e8bec",
+ "name": "worktree-task",
+ "namespace": "@ourines/worktree-task-plugin/worktree-task",
+ "author": "ourines",
+ "license": "mit",
+ "repo": "ourines/worktree-task-plugin",
+ "source_url": "https://github.com/ourines/worktree-task-plugin/tree/main/skills/worktree-task",
+ "raw_url": "https://raw.githubusercontent.com/ourines/worktree-task-plugin/main/skills/worktree-task/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

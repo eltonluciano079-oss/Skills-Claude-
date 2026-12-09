@@ -1,0 +1,15 @@
+{
+ "id": "d557800a-2f93-4c9d-81e1-20c55cc189e8",
+ "name": "ask",
+ "namespace": "@Tony363/SuperClaude/ask",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/ask",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/ask/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6fb9f54c-e52a-4388-9d13-96a370b93ff8",
+ "name": "domain-research",
+ "namespace": "@melodic-software/claude-code-plugins/domain-research",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/requirements-elicitation/skills/domain-research",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/requirements-elicitation/skills/domain-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

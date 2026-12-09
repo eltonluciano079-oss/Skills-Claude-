@@ -1,0 +1,15 @@
+{
+ "id": "50336d6c-a477-4454-b16e-a0b513568b0c",
+ "name": "review-and-commit",
+ "namespace": "@awegg/BackupChrono/review-and-commit",
+ "author": "awegg",
+ "license": "apache-2.0",
+ "repo": "awegg/BackupChrono",
+ "source_url": "https://github.com/awegg/BackupChrono/tree/main/.github/skills/review-and-commit",
+ "raw_url": "https://raw.githubusercontent.com/awegg/BackupChrono/main/.github/skills/review-and-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

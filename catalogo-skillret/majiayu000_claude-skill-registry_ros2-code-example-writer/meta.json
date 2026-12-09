@@ -1,0 +1,15 @@
+{
+ "id": "e9e8eaab-fdc4-451d-9c2a-6224bea2d72f",
+ "name": "ros2-code-example-writer",
+ "namespace": "@majiayu000/claude-skill-registry/ros2-code-example-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ros2-code-example-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ros2-code-example-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

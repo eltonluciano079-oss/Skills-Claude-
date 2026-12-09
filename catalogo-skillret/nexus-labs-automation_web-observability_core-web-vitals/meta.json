@@ -1,0 +1,15 @@
+{
+ "id": "10d75e4a-f8de-4281-80b3-5ced7547dc5c",
+ "name": "core-web-vitals",
+ "namespace": "@nexus-labs-automation/web-observability/core-web-vitals",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/core-web-vitals",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/core-web-vitals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

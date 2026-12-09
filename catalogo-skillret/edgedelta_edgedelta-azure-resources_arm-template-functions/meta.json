@@ -1,0 +1,15 @@
+{
+ "id": "604ba9c3-5c5a-4ab9-8945-b5be9a407b26",
+ "name": "ARM Template Functions",
+ "namespace": "@edgedelta/edgedelta-azure-resources/arm-template-functions",
+ "author": "edgedelta",
+ "license": "apache-2.0",
+ "repo": "edgedelta/edgedelta-azure-resources",
+ "source_url": "https://github.com/edgedelta/edgedelta-azure-resources/tree/main/.claude/skills/arm-template-functions",
+ "raw_url": "https://raw.githubusercontent.com/edgedelta/edgedelta-azure-resources/main/.claude/skills/arm-template-functions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

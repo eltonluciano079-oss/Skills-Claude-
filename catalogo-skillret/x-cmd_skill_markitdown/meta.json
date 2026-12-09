@@ -1,0 +1,15 @@
+{
+ "id": "5267762b-2819-4394-a6a1-3ff1579f4a32",
+ "name": "markitdown",
+ "namespace": "@x-cmd/skill/markitdown",
+ "author": "x-cmd",
+ "license": "apache-2.0",
+ "repo": "x-cmd/skill",
+ "source_url": "https://github.com/x-cmd/skill/tree/main/data/k-dense-ai/markitdown",
+ "raw_url": "https://raw.githubusercontent.com/x-cmd/skill/main/data/k-dense-ai/markitdown/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

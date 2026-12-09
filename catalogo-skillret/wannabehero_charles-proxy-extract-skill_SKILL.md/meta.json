@@ -1,0 +1,15 @@
+{
+ "id": "666c689e-2a08-4e7a-b006-cb9621fd5faa",
+ "name": "charles-proxy-extract",
+ "namespace": "@wannabehero/charles-proxy-extract-skill/SKILL.md",
+ "author": "wannabehero",
+ "license": "mit",
+ "repo": "wannabehero/charles-proxy-extract-skill",
+ "source_url": "https://github.com/wannabehero/charles-proxy-extract-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/wannabehero/charles-proxy-extract-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

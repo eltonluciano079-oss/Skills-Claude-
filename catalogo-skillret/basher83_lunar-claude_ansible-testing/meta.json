@@ -1,0 +1,15 @@
+{
+ "id": "6ea98ecd-96e3-4d4b-8c73-d63d602843a2",
+ "name": "ansible-testing",
+ "namespace": "@basher83/lunar-claude/ansible-testing",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/infrastructure/ansible-workflows/skills/ansible-testing",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/infrastructure/ansible-workflows/skills/ansible-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4fee661d-81b9-49cc-82a3-6b39d7a96a5b",
+ "name": "logging-best-practices",
+ "namespace": "@secondsky/claude-skills/logging-best-practices",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/logging-best-practices/skills/logging-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/logging-best-practices/skills/logging-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

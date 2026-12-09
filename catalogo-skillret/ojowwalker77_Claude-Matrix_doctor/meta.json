@@ -1,0 +1,15 @@
+{
+ "id": "96d713e7-bbe5-44e3-8aa7-fcd099d86ca9",
+ "name": "Matrix Doctor",
+ "namespace": "@ojowwalker77/Claude-Matrix/doctor",
+ "author": "ojowwalker77",
+ "license": "mit",
+ "repo": "ojowwalker77/Claude-Matrix",
+ "source_url": "https://github.com/ojowwalker77/Claude-Matrix/tree/main/skills/doctor",
+ "raw_url": "https://raw.githubusercontent.com/ojowwalker77/Claude-Matrix/main/skills/doctor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

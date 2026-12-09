@@ -1,0 +1,15 @@
+{
+ "id": "6254a593-b729-4f54-8fa4-71d1d0bbe468",
+ "name": "frontend-dev-guidelines",
+ "namespace": "@medorion/ai-nx-starter/frontend-dev-guidelines",
+ "author": "medorion",
+ "license": "mit",
+ "repo": "medorion/ai-nx-starter",
+ "source_url": "https://github.com/medorion/ai-nx-starter/tree/main/.claude/skills/frontend-dev-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/medorion/ai-nx-starter/main/.claude/skills/frontend-dev-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

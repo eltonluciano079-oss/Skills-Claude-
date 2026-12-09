@@ -1,0 +1,15 @@
+{
+ "id": "752ca4eb-4de2-4f71-bfb7-00bd309ee454",
+ "name": "Unity Script Validator",
+ "namespace": "@Dev-GOM/claude-code-marketplace/unity-script-validator",
+ "author": "Dev-GOM",
+ "license": "apache-2.0",
+ "repo": "Dev-GOM/claude-code-marketplace",
+ "source_url": "https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/unity-dev-toolkit/skills/unity-script-validator",
+ "raw_url": "https://raw.githubusercontent.com/Dev-GOM/claude-code-marketplace/main/plugins/unity-dev-toolkit/skills/unity-script-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

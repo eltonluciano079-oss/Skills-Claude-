@@ -1,0 +1,15 @@
+{
+ "id": "b32689a1-81d0-446c-bb56-58a55a01ed34",
+ "name": "socratic",
+ "namespace": "@neurofoo/agent-skills/socratic",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/socratic",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/socratic/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

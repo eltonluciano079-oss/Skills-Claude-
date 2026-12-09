@@ -1,0 +1,15 @@
+{
+ "id": "1085ea0b-7b01-44aa-90ac-3097dd82451c",
+ "name": "pulse-mcp-stream",
+ "namespace": "@plurigrid/asi/pulse-mcp-stream",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pulse-mcp-stream",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pulse-mcp-stream/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

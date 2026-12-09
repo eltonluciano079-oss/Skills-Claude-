@@ -1,0 +1,15 @@
+{
+ "id": "6eb83e31-bc31-43e9-927c-a55e0b190b85",
+ "name": "web-performance-audit",
+ "namespace": "@secondsky/claude-skills/web-performance-audit",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/web-performance-audit/skills/web-performance-audit",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/web-performance-audit/skills/web-performance-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

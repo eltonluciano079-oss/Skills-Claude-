@@ -1,0 +1,15 @@
+{
+ "id": "43b458ae-ce73-4d86-81dc-482aa249dd95",
+ "name": "osgrep",
+ "namespace": "@pr-pm/prpm/osgrep-skill",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/osgrep-skill",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/osgrep-skill/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

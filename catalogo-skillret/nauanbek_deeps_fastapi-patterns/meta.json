@@ -1,0 +1,15 @@
+{
+ "id": "b862c724-1d07-4c3f-b783-79cf43668e12",
+ "name": "fastapi-patterns",
+ "namespace": "@nauanbek/deeps/fastapi-patterns",
+ "author": "nauanbek",
+ "license": "mit",
+ "repo": "nauanbek/deeps",
+ "source_url": "https://github.com/nauanbek/deeps/tree/main/.claude/skills/fastapi-patterns",
+ "raw_url": "https://raw.githubusercontent.com/nauanbek/deeps/main/.claude/skills/fastapi-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

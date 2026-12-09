@@ -1,0 +1,15 @@
+{
+ "id": "12abd0c0-d772-4068-a0be-b180c11b7c60",
+ "name": "compare-tech",
+ "namespace": "@majiayu000/claude-skill-registry/compare-tech",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/compare-tech",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/compare-tech/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

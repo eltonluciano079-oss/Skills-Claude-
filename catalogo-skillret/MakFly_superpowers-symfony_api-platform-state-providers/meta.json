@@ -1,0 +1,15 @@
+{
+ "id": "4db29c9d-8d74-4c5b-a2b6-21e995a274ef",
+ "name": "symfony:api-platform-state-providers",
+ "namespace": "@MakFly/superpowers-symfony/api-platform-state-providers",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/api-platform-state-providers",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/api-platform-state-providers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

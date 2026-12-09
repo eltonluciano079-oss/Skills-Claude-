@@ -1,0 +1,15 @@
+{
+ "id": "a6bb284d-8b61-47ea-a060-e3bc11a4a636",
+ "name": "git",
+ "namespace": "@chrisbataille/hoards/git",
+ "author": "chrisbataille",
+ "license": "mit",
+ "repo": "chrisbataille/hoards",
+ "source_url": "https://github.com/chrisbataille/hoards/tree/main/.claude/skills/git",
+ "raw_url": "https://raw.githubusercontent.com/chrisbataille/hoards/main/.claude/skills/git/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

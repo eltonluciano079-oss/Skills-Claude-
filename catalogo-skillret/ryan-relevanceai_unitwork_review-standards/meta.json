@@ -1,0 +1,15 @@
+{
+ "id": "20641633-8273-4b70-b27b-9cf8466ef75a",
+ "name": "review-standards",
+ "namespace": "@ryan-relevanceai/unitwork/review-standards",
+ "author": "ryan-relevanceai",
+ "license": "mit",
+ "repo": "ryan-relevanceai/unitwork",
+ "source_url": "https://github.com/ryan-relevanceai/unitwork/tree/main/plugins/unitwork/skills/review-standards",
+ "raw_url": "https://raw.githubusercontent.com/ryan-relevanceai/unitwork/main/plugins/unitwork/skills/review-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

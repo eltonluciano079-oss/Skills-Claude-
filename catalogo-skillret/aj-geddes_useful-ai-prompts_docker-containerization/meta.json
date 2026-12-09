@@ -1,0 +1,15 @@
+{
+ "id": "d66d76d9-ead1-4999-8460-53c4351a72a4",
+ "name": "docker-containerization",
+ "namespace": "@aj-geddes/useful-ai-prompts/docker-containerization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/docker-containerization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/docker-containerization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

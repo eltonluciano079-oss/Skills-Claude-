@@ -1,0 +1,15 @@
+{
+ "id": "7124ce0e-927c-481b-b7ed-ef8022fcaf22",
+ "name": "webresearcher",
+ "namespace": "@sky-xo/webresearcher/webresearcher",
+ "author": "sky-xo",
+ "license": "mit",
+ "repo": "sky-xo/webresearcher",
+ "source_url": "https://github.com/sky-xo/webresearcher/tree/main/.claude/skills/webresearcher",
+ "raw_url": "https://raw.githubusercontent.com/sky-xo/webresearcher/main/.claude/skills/webresearcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

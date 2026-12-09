@@ -1,0 +1,15 @@
+{
+ "id": "140aafb2-73a7-436b-8a74-d8d7cdb9f633",
+ "name": "reviewing-server-actions",
+ "namespace": "@djankies/claude-configs/reviewing-server-actions",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/reviewing-server-actions",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/reviewing-server-actions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

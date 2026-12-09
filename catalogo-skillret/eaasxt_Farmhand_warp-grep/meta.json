@@ -1,0 +1,15 @@
+{
+ "id": "d3bae8b3-8a1c-4abc-b7a0-23589f0dc09a",
+ "name": "warp-grep",
+ "namespace": "@eaasxt/Farmhand/warp-grep",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/warp-grep",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/warp-grep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

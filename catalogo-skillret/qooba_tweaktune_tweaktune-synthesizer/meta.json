@@ -1,0 +1,15 @@
+{
+ "id": "93ea95f4-68b5-4f25-b6c0-4ed42b12c1a9",
+ "name": "tweaktune-synthesizer",
+ "namespace": "@qooba/tweaktune/tweaktune-synthesizer",
+ "author": "qooba",
+ "license": "apache-2.0",
+ "repo": "qooba/tweaktune",
+ "source_url": "https://github.com/qooba/tweaktune/tree/main/tweaktune-plugin/skills/tweaktune-synthesizer",
+ "raw_url": "https://raw.githubusercontent.com/qooba/tweaktune/main/tweaktune-plugin/skills/tweaktune-synthesizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

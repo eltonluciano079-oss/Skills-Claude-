@@ -1,0 +1,15 @@
+{
+ "id": "b58f7d84-83d0-4383-835f-749cd8a22b19",
+ "name": "arxiv-search",
+ "namespace": "@DeevsDeevs/agent-system/arxiv-search",
+ "author": "DeevsDeevs",
+ "license": "apache-2.0",
+ "repo": "DeevsDeevs/agent-system",
+ "source_url": "https://github.com/DeevsDeevs/agent-system/tree/main/arxiv-search",
+ "raw_url": "https://raw.githubusercontent.com/DeevsDeevs/agent-system/main/arxiv-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

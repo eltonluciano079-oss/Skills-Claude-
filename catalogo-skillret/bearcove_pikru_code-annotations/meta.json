@@ -1,0 +1,15 @@
+{
+ "id": "108050d0-fe50-4039-a0a0-f6e83109bc24",
+ "name": "code-annotations",
+ "namespace": "@bearcove/pikru/code-annotations",
+ "author": "bearcove",
+ "license": "apache-2.0",
+ "repo": "bearcove/pikru",
+ "source_url": "https://github.com/bearcove/pikru/tree/main/.claude/skills/code-annotations",
+ "raw_url": "https://raw.githubusercontent.com/bearcove/pikru/main/.claude/skills/code-annotations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "systems"
+}

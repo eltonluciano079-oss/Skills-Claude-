@@ -1,0 +1,15 @@
+{
+ "id": "885f4f75-fabe-4d81-8089-4bb431df3c02",
+ "name": "Validation Metrics",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/validation-metrics",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/48-product-discovery/validation-metrics",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/48-product-discovery/validation-metrics/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2e6bf08c-d6ae-4c4d-abe6-492d81671d98",
+ "name": "streaming-api-patterns",
+ "namespace": "@ArieGoldkin/ai-agent-hub/streaming-api-patterns",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/streaming-api-patterns",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/streaming-api-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

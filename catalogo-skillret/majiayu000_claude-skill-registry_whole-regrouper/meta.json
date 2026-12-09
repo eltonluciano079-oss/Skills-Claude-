@@ -1,0 +1,15 @@
+{
+ "id": "d16d10f1-c410-4345-bb74-1ab5f507e6d4",
+ "name": "whole-regrouper",
+ "namespace": "@majiayu000/claude-skill-registry/whole-regrouper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/whole-regrouper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/whole-regrouper/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

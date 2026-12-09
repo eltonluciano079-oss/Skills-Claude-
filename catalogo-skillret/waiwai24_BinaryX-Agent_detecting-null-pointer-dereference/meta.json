@@ -1,0 +1,15 @@
+{
+ "id": "bc614e18-daf0-4c0f-aef4-203a9f384528",
+ "name": "detecting-null-pointer-dereference",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-null-pointer-dereference",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-null-pointer-dereference",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-null-pointer-dereference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

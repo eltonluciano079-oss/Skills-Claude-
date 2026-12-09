@@ -1,0 +1,15 @@
+{
+ "id": "4b877d53-657b-4afb-b465-98ba38ba0405",
+ "name": "slack-formatting",
+ "namespace": "@orient-bot/orient/slack-formatting",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/slack-formatting",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/slack-formatting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

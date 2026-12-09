@@ -1,0 +1,15 @@
+{
+ "id": "1f9d89f8-ad92-4bf2-bbdf-608e3101b14a",
+ "name": "web-runner",
+ "namespace": "@MobAI-App/mobai-marketplace/web-runner",
+ "author": "MobAI-App",
+ "license": "apache-2.0",
+ "repo": "MobAI-App/mobai-marketplace",
+ "source_url": "https://github.com/MobAI-App/mobai-marketplace/tree/main/plugins/mobai/skills/web-runner",
+ "raw_url": "https://raw.githubusercontent.com/MobAI-App/mobai-marketplace/main/plugins/mobai/skills/web-runner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

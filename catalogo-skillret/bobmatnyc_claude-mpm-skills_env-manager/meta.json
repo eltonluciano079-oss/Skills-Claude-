@@ -1,0 +1,15 @@
+{
+ "id": "96294164-da84-401e-83dd-d57f105c2b19",
+ "name": "env-manager",
+ "namespace": "@bobmatnyc/claude-mpm-skills/env-manager",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/infrastructure/env-manager",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/infrastructure/env-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

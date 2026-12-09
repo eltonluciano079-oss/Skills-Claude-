@@ -1,0 +1,15 @@
+{
+ "id": "18f79d64-16f3-4f98-88e7-27c218795727",
+ "name": "manage-concepts-db",
+ "namespace": "@dsebastien/concept-cards/manage-concepts-db",
+ "author": "dsebastien",
+ "license": "mit",
+ "repo": "dsebastien/concept-cards",
+ "source_url": "https://github.com/dsebastien/concept-cards/tree/main/.claude/skills/manage-concepts-db",
+ "raw_url": "https://raw.githubusercontent.com/dsebastien/concept-cards/main/.claude/skills/manage-concepts-db/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

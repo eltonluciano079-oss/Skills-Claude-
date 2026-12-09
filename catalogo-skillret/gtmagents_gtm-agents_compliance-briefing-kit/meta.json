@@ -1,0 +1,15 @@
+{
+ "id": "41427813-89af-46a7-a3bd-d1d6b2b58b00",
+ "name": "compliance-briefing-kit",
+ "namespace": "@gtmagents/gtm-agents/compliance-briefing-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/healthcare-marketing/skills/compliance-briefing-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/healthcare-marketing/skills/compliance-briefing-kit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

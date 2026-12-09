@@ -1,0 +1,15 @@
+{
+ "id": "247a1bdd-8314-4411-b284-5fc6505df201",
+ "name": "ffmpeg-opencv-integration",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/ffmpeg-opencv-integration",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/ffmpeg-master/skills/ffmpeg-opencv-integration",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/ffmpeg-master/skills/ffmpeg-opencv-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

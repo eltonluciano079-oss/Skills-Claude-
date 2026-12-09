@@ -1,0 +1,15 @@
+{
+ "id": "ea9dc702-8c2f-45b5-921f-63e0a8be9cb8",
+ "name": "ticket-manager",
+ "namespace": "@galz10/pickle-rick-extension/ticket-manager",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/ticket-manager",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/ticket-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "98cc8e85-5616-49bb-97a2-17b2a7ddc8fe",
+ "name": "orcaflex-modeling",
+ "namespace": "@majiayu000/claude-skill-registry/orcaflex-modeling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/orcaflex-modeling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/orcaflex-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "systems"
+}

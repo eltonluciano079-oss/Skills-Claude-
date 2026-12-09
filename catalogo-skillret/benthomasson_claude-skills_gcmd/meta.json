@@ -1,0 +1,15 @@
+{
+ "id": "4420e512-014b-4145-b78c-ad19a904c592",
+ "name": "gcmd",
+ "namespace": "@benthomasson/claude-skills/gcmd",
+ "author": "benthomasson",
+ "license": "mit",
+ "repo": "benthomasson/claude-skills",
+ "source_url": "https://github.com/benthomasson/claude-skills/tree/main/skills/gcmd",
+ "raw_url": "https://raw.githubusercontent.com/benthomasson/claude-skills/main/skills/gcmd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

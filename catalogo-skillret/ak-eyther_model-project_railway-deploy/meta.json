@@ -1,0 +1,15 @@
+{
+ "id": "5b2c2bca-33a4-48ad-89a7-51f5350cb349",
+ "name": "railway-deploy",
+ "namespace": "@ak-eyther/model-project/railway-deploy",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/skills/railway-deploy",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/skills/railway-deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

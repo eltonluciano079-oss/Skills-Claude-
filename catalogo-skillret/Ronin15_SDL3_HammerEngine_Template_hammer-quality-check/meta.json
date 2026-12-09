@@ -1,0 +1,15 @@
+{
+ "id": "be731c03-99ab-4d23-9f35-e2f12f41a8cb",
+ "name": "hammer-quality-check",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-quality-check",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-quality-check",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-quality-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

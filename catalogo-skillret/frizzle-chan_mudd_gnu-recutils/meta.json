@@ -1,0 +1,15 @@
+{
+ "id": "045da2b0-dfbc-4fb8-b997-abc9d0df01cf",
+ "name": "gnu-recutils",
+ "namespace": "@frizzle-chan/mudd/gnu-recutils",
+ "author": "frizzle-chan",
+ "license": "mit",
+ "repo": "frizzle-chan/mudd",
+ "source_url": "https://github.com/frizzle-chan/mudd/tree/master/.claude/skills/gnu-recutils",
+ "raw_url": "https://raw.githubusercontent.com/frizzle-chan/mudd/master/.claude/skills/gnu-recutils/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

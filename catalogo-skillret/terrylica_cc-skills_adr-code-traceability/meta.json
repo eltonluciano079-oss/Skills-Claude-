@@ -1,0 +1,15 @@
+{
+ "id": "0e6686ca-0dd1-4ba9-ad0d-8e5ee55d597e",
+ "name": "adr-code-traceability",
+ "namespace": "@terrylica/cc-skills/adr-code-traceability",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/itp/skills/adr-code-traceability",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/itp/skills/adr-code-traceability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15185e12-eb96-4c65-91ae-9283c182f119",
+ "name": "action-description",
+ "namespace": "@bybren-llc/seoul-identity/action-description",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/seoul-identity",
+ "source_url": "https://github.com/bybren-llc/seoul-identity/tree/main/.claude/skills/action-description",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/seoul-identity/main/.claude/skills/action-description/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

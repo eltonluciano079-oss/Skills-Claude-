@@ -1,0 +1,15 @@
+{
+ "id": "530a63ed-2eae-4625-8765-aacce6b74ded",
+ "name": "ascii-explainer",
+ "namespace": "@mahidalhan/claude-hacks/ascii-explainer",
+ "author": "mahidalhan",
+ "license": "mit",
+ "repo": "mahidalhan/claude-hacks",
+ "source_url": "https://github.com/mahidalhan/claude-hacks/tree/master/skills/ascii-explainer/skills/ascii-explainer",
+ "raw_url": "https://raw.githubusercontent.com/mahidalhan/claude-hacks/master/skills/ascii-explainer/skills/ascii-explainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

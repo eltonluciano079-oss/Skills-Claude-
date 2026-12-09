@@ -1,0 +1,15 @@
+{
+ "id": "f9051e59-fb4e-4266-b366-13d04381280c",
+ "name": "genai-video",
+ "namespace": "@majiayu000/claude-skill-registry/genai-video",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/genai-video",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/genai-video/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

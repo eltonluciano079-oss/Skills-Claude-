@@ -1,0 +1,15 @@
+{
+ "id": "c8afbcce-7c1c-4e6e-9184-170b79d28f3c",
+ "name": "worktree-isolation",
+ "namespace": "@majiayu000/claude-skill-registry/worktree-isolation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/worktree-isolation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/worktree-isolation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

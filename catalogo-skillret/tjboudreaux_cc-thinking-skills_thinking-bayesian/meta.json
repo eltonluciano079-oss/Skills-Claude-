@@ -1,0 +1,15 @@
+{
+ "id": "cdd3fc3d-213a-44bc-936b-39570e9b572f",
+ "name": "thinking-bayesian",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-bayesian",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-bayesian",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-bayesian/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "18700ee1-99f8-4baf-bb70-bc8902b677e6",
+ "name": "video-comparer",
+ "namespace": "@daymade/claude-code-skills/video-comparer",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/video-comparer",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/video-comparer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

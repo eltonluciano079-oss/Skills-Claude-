@@ -1,0 +1,15 @@
+{
+ "id": "a4652775-2103-4f5e-b991-d3f02329e44f",
+ "name": "validating-forms",
+ "namespace": "@djankies/claude-configs/validating-forms",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/validating-forms",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/validating-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

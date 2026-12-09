@@ -1,0 +1,15 @@
+{
+ "id": "7e0568f9-d329-45f3-b5ac-6b1ad75ad16a",
+ "name": "sitepanda",
+ "namespace": "@hokupod/sitepanda/assets",
+ "author": "hokupod",
+ "license": "mit",
+ "repo": "hokupod/sitepanda",
+ "source_url": "https://github.com/hokupod/sitepanda/tree/main/assets",
+ "raw_url": "https://raw.githubusercontent.com/hokupod/sitepanda/main/assets/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

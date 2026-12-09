@@ -1,0 +1,15 @@
+{
+ "id": "a6f1ea94-b207-45d3-836d-f1311fb2ce83",
+ "name": "db-lint-manager",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/db-lint-manager",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/ballee/db-lint-manager",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/ballee/db-lint-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e0e6c26d-2972-48fa-abdb-a76db0c9d8c7",
+ "name": "git",
+ "namespace": "@bendrucker/claude/git",
+ "author": "bendrucker",
+ "license": "mit",
+ "repo": "bendrucker/claude",
+ "source_url": "https://github.com/bendrucker/claude/tree/main/plugins/git/skills/git",
+ "raw_url": "https://raw.githubusercontent.com/bendrucker/claude/main/plugins/git/skills/git/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

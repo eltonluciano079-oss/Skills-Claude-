@@ -1,0 +1,15 @@
+{
+ "id": "ae217f6b-0ca4-465f-9030-b3513e7d214d",
+ "name": "cw-brainstorming",
+ "namespace": "@haowjy/creative-writing-skills/cw-brainstorming",
+ "author": "haowjy",
+ "license": "apache-2.0",
+ "repo": "haowjy/creative-writing-skills",
+ "source_url": "https://github.com/haowjy/creative-writing-skills/tree/main/creative-writing-skills/cw-brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/haowjy/creative-writing-skills/main/creative-writing-skills/cw-brainstorming/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

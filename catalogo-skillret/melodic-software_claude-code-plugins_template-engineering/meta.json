@@ -1,0 +1,15 @@
+{
+ "id": "d961bdee-0133-406a-a160-6c02d3f92f59",
+ "name": "template-engineering",
+ "namespace": "@melodic-software/claude-code-plugins/template-engineering",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/template-engineering",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/template-engineering/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

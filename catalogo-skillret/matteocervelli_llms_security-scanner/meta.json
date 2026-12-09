@@ -1,0 +1,15 @@
+{
+ "id": "b2cf113f-4f5e-48f9-a430-7c63e1eb4e30",
+ "name": "security-scanner",
+ "namespace": "@matteocervelli/llms/security-scanner",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/security-scanner",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/security-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "081eefe0-b19f-4a52-858c-d3832e1cf987",
+ "name": "blazemeter-api-monitoring",
+ "namespace": "@Blazemeter/bzm-mcp/blazemeter-api-monitoring",
+ "author": "Blazemeter",
+ "license": "apache-2.0",
+ "repo": "Blazemeter/bzm-mcp",
+ "source_url": "https://github.com/Blazemeter/bzm-mcp/tree/main/resources/skills/blazemeter-api-monitoring",
+ "raw_url": "https://raw.githubusercontent.com/Blazemeter/bzm-mcp/main/resources/skills/blazemeter-api-monitoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

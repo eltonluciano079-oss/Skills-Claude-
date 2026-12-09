@@ -1,0 +1,15 @@
+{
+ "id": "78b5fbb7-c82e-4086-86d0-f72018c11bd9",
+ "name": "mgrep",
+ "namespace": "@mixedbread-ai/mgrep/mgrep",
+ "author": "mixedbread-ai",
+ "license": "apache-2.0",
+ "repo": "mixedbread-ai/mgrep",
+ "source_url": "https://github.com/mixedbread-ai/mgrep/tree/main/plugins/mgrep/skills/mgrep",
+ "raw_url": "https://raw.githubusercontent.com/mixedbread-ai/mgrep/main/plugins/mgrep/skills/mgrep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

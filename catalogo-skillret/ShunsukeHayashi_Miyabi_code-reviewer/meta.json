@@ -1,0 +1,15 @@
+{
+ "id": "25fbc731-afbf-4051-8381-84aabbc77654",
+ "name": "code-reviewer",
+ "namespace": "@ShunsukeHayashi/Miyabi/code-reviewer",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/.claude/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/.claude/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

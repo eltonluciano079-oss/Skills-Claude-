@@ -1,0 +1,15 @@
+{
+ "id": "cf634825-8be7-4d54-9b6f-341ae367d62c",
+ "name": "marketing-demand-acquisition",
+ "namespace": "@alirezarezvani/claude-skills/marketing-demand-acquisition",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/marketing-demand-acquisition",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/marketing-skill/marketing-demand-acquisition/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

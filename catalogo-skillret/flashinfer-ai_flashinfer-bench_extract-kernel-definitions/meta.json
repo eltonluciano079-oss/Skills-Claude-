@@ -1,0 +1,15 @@
+{
+ "id": "bc2f196e-3a60-4bcc-adbb-8492d5d3d0f6",
+ "name": "extract-kernel-definitions",
+ "namespace": "@flashinfer-ai/flashinfer-bench/extract-kernel-definitions",
+ "author": "flashinfer-ai",
+ "license": "apache-2.0",
+ "repo": "flashinfer-ai/flashinfer-bench",
+ "source_url": "https://github.com/flashinfer-ai/flashinfer-bench/tree/main/.claude/skills/extract-kernel-definitions",
+ "raw_url": "https://raw.githubusercontent.com/flashinfer-ai/flashinfer-bench/main/.claude/skills/extract-kernel-definitions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

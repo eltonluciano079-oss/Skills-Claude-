@@ -1,0 +1,15 @@
+{
+ "id": "1db10133-d753-4786-8a7d-f38fd6408a30",
+ "name": "clinical-trial-design-patterns",
+ "namespace": "@choxos/ClinicalTrialAgent/clinical-trial-design-patterns",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ClinicalTrialAgent",
+ "source_url": "https://github.com/choxos/ClinicalTrialAgent/tree/main/plugins/clinical-trial-simulation/skills/clinical-trial-design-patterns",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ClinicalTrialAgent/main/plugins/clinical-trial-simulation/skills/clinical-trial-design-patterns/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

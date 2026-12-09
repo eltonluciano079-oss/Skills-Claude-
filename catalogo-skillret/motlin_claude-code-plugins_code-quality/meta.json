@@ -1,0 +1,15 @@
+{
+ "id": "91adea13-bf51-4995-a857-10deee3abf58",
+ "name": "code-quality",
+ "namespace": "@motlin/claude-code-plugins/code-quality",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/code/skills/code-quality",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/code/skills/code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

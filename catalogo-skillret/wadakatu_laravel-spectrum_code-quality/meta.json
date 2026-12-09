@@ -1,0 +1,15 @@
+{
+ "id": "f86e1c2f-f35b-43c4-a46b-f1c160f3f1f9",
+ "name": "code-quality",
+ "namespace": "@wadakatu/laravel-spectrum/code-quality",
+ "author": "wadakatu",
+ "license": "mit",
+ "repo": "wadakatu/laravel-spectrum",
+ "source_url": "https://github.com/wadakatu/laravel-spectrum/tree/main/.claude/skills/code-quality",
+ "raw_url": "https://raw.githubusercontent.com/wadakatu/laravel-spectrum/main/.claude/skills/code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

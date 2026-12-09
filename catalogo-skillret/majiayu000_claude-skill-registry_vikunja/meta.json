@@ -1,0 +1,15 @@
+{
+ "id": "4ec7bade-3709-4864-806b-31b506bac0a0",
+ "name": "vikunja",
+ "namespace": "@majiayu000/claude-skill-registry/vikunja",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/vikunja",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/vikunja/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

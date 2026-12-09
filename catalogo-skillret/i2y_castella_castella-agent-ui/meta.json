@@ -1,0 +1,15 @@
+{
+ "id": "ccdcfe76-78dc-4fa2-8a03-3bf2ca569e6f",
+ "name": "castella-agent-ui",
+ "namespace": "@i2y/castella/castella-agent-ui",
+ "author": "i2y",
+ "license": "mit",
+ "repo": "i2y/castella",
+ "source_url": "https://github.com/i2y/castella/tree/main/skills/castella-agent-ui",
+ "raw_url": "https://raw.githubusercontent.com/i2y/castella/main/skills/castella-agent-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "177abaa3-1fff-4fed-96d0-2ad9402367af",
+ "name": "renewal-playbooks",
+ "namespace": "@gtmagents/gtm-agents/renewal-playbooks",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/renewal-orchestration/skills/renewal-playbooks",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/renewal-orchestration/skills/renewal-playbooks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

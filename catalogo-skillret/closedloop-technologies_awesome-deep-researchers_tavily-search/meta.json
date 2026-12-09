@@ -1,0 +1,15 @@
+{
+ "id": "587915ef-8d3c-41ef-8588-023515e03338",
+ "name": "tavily-search",
+ "namespace": "@closedloop-technologies/awesome-deep-researchers/tavily-search",
+ "author": "closedloop-technologies",
+ "license": "mit",
+ "repo": "closedloop-technologies/awesome-deep-researchers",
+ "source_url": "https://github.com/closedloop-technologies/awesome-deep-researchers/tree/main/.claude/skills/tavily-search",
+ "raw_url": "https://raw.githubusercontent.com/closedloop-technologies/awesome-deep-researchers/main/.claude/skills/tavily-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

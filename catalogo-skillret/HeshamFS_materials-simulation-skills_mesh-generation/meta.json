@@ -1,0 +1,15 @@
+{
+ "id": "4d7078b0-24b4-44e9-a906-7f9a8e3a6b01",
+ "name": "mesh-generation",
+ "namespace": "@HeshamFS/materials-simulation-skills/mesh-generation",
+ "author": "HeshamFS",
+ "license": "apache-2.0",
+ "repo": "HeshamFS/materials-simulation-skills",
+ "source_url": "https://github.com/HeshamFS/materials-simulation-skills/tree/main/skills/core-numerical/mesh-generation",
+ "raw_url": "https://raw.githubusercontent.com/HeshamFS/materials-simulation-skills/main/skills/core-numerical/mesh-generation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

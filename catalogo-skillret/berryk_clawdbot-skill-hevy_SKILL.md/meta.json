@@ -1,0 +1,15 @@
+{
+ "id": "578b6bcc-116f-4190-9f06-6aa8f87ea653",
+ "name": "hevy",
+ "namespace": "@berryk/clawdbot-skill-hevy/SKILL.md",
+ "author": "berryk",
+ "license": "mit",
+ "repo": "berryk/clawdbot-skill-hevy",
+ "source_url": "https://github.com/berryk/clawdbot-skill-hevy/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/berryk/clawdbot-skill-hevy/master/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d4273257-d64d-4d86-b764-9589f2faf936",
+ "name": "daily-report",
+ "namespace": "@majiayu000/claude-skill-registry/daily-report",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/daily-report",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/daily-report/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

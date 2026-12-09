@@ -1,0 +1,15 @@
+{
+ "id": "e3d0a881-fde5-46f0-9e36-405bff92f991",
+ "name": "peggy",
+ "namespace": "@mcclowes/omg/peggy",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/omg",
+ "source_url": "https://github.com/mcclowes/omg/tree/main/.claude/skills/peggy",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/omg/main/.claude/skills/peggy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

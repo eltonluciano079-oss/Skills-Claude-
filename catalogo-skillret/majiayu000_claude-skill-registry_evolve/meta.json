@@ -1,0 +1,15 @@
+{
+ "id": "00c4388e-90a6-4fdd-aa9a-38dc958a1aa1",
+ "name": "evolve",
+ "namespace": "@majiayu000/claude-skill-registry/evolve",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/evolve",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/evolve/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

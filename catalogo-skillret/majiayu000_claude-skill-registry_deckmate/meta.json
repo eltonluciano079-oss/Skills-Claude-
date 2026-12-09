@@ -1,0 +1,15 @@
+{
+ "id": "be0f04cf-c314-4134-a475-6290a26aae50",
+ "name": "deckmate",
+ "namespace": "@majiayu000/claude-skill-registry/deckmate",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/deckmate",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/deckmate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "39d2dc9b-f846-489e-ad36-18e1702773a1",
+ "name": "shell-expert",
+ "namespace": "@laurigates/claude-plugins/shell-expert",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/tools-plugin/skills/shell-expert",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/tools-plugin/skills/shell-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

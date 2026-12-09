@@ -1,0 +1,15 @@
+{
+ "id": "9eb2e34f-0f66-4da2-88d7-a8576f1e18d7",
+ "name": "Migration Planning",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/migration-planning",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/59-architecture-decision/migration-planning",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/59-architecture-decision/migration-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "devops_infra"
+}

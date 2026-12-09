@@ -1,0 +1,15 @@
+{
+ "id": "7771158c-a903-4b35-8f6c-edaf502f37d8",
+ "name": "cc-devflow-orchestrator",
+ "namespace": "@Dimon94/cc-devflow/cc-devflow-orchestrator",
+ "author": "Dimon94",
+ "license": "mit",
+ "repo": "Dimon94/cc-devflow",
+ "source_url": "https://github.com/Dimon94/cc-devflow/tree/main/.claude/skills/cc-devflow-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/Dimon94/cc-devflow/main/.claude/skills/cc-devflow-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

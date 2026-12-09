@@ -1,0 +1,15 @@
+{
+ "id": "46448e8c-c17d-4f7e-bf1f-cac3f8dc8b9e",
+ "name": "create-inspect-task",
+ "namespace": "@niznik-dev/cruijff_kit/create-inspect-task",
+ "author": "niznik-dev",
+ "license": "mit",
+ "repo": "niznik-dev/cruijff_kit",
+ "source_url": "https://github.com/niznik-dev/cruijff_kit/tree/main/.claude/skills/create-inspect-task",
+ "raw_url": "https://raw.githubusercontent.com/niznik-dev/cruijff_kit/main/.claude/skills/create-inspect-task/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

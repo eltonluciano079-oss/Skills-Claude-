@@ -1,0 +1,15 @@
+{
+ "id": "c0ffb0c4-a472-4873-83f4-fe4326a5a615",
+ "name": "doc-auditor",
+ "namespace": "@majiayu000/claude-skill-registry/doc-auditor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/doc-auditor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/doc-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

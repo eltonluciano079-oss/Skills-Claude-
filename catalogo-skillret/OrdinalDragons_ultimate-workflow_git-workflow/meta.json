@@ -1,0 +1,15 @@
+{
+ "id": "34646f5e-f48c-4067-9447-2ace9de6d249",
+ "name": "git-workflow",
+ "namespace": "@OrdinalDragons/ultimate-workflow/git-workflow",
+ "author": "OrdinalDragons",
+ "license": "mit",
+ "repo": "OrdinalDragons/ultimate-workflow",
+ "source_url": "https://github.com/OrdinalDragons/ultimate-workflow/tree/main/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/OrdinalDragons/ultimate-workflow/main/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "888117c3-4678-4371-9443-212e2c3e58c7",
+ "name": "web-fetch",
+ "namespace": "@0xBigBoss/claude-code/web-fetch",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/web-fetch",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/web-fetch/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

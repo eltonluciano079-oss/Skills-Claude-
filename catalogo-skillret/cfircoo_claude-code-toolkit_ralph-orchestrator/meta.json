@@ -1,0 +1,15 @@
+{
+ "id": "f62e900e-a8de-4838-acba-4313dbf27b2e",
+ "name": "ralph-orchestrator",
+ "namespace": "@cfircoo/claude-code-toolkit/ralph-orchestrator",
+ "author": "cfircoo",
+ "license": "mit",
+ "repo": "cfircoo/claude-code-toolkit",
+ "source_url": "https://github.com/cfircoo/claude-code-toolkit/tree/main/skills/ralph-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/cfircoo/claude-code-toolkit/main/skills/ralph-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

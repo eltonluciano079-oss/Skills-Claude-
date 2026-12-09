@@ -1,0 +1,15 @@
+{
+ "id": "bb61b328-1382-4bde-bb17-11a4dbeff56d",
+ "name": "gastown",
+ "namespace": "@numman-ali/n-skills/gastown",
+ "author": "numman-ali",
+ "license": "apache-2.0",
+ "repo": "numman-ali/n-skills",
+ "source_url": "https://github.com/numman-ali/n-skills/tree/main/skills/tools/gastown/skills/gastown",
+ "raw_url": "https://raw.githubusercontent.com/numman-ali/n-skills/main/skills/tools/gastown/skills/gastown/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

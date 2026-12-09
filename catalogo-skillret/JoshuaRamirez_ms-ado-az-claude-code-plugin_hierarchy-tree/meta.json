@@ -1,0 +1,15 @@
+{
+ "id": "598a2c71-7901-4a8f-a52d-ab85a6ec3faf",
+ "name": "hierarchy-tree",
+ "namespace": "@JoshuaRamirez/ms-ado-az-claude-code-plugin/hierarchy-tree",
+ "author": "JoshuaRamirez",
+ "license": "mit",
+ "repo": "JoshuaRamirez/ms-ado-az-claude-code-plugin",
+ "source_url": "https://github.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/tree/master/skills/hierarchy-tree",
+ "raw_url": "https://raw.githubusercontent.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/master/skills/hierarchy-tree/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

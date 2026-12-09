@@ -1,0 +1,15 @@
+{
+ "id": "a42cc679-9db3-4f26-b327-66d2a7a0fd61",
+ "name": "sixhats",
+ "namespace": "@neurofoo/agent-skills/sixhats",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/sixhats",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/sixhats/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

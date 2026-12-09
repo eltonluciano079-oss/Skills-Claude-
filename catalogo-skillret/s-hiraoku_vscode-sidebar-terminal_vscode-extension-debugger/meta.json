@@ -1,0 +1,15 @@
+{
+ "id": "eceaf6c4-0e73-4580-9999-9fa2a959af81",
+ "name": "vscode-extension-debugger",
+ "namespace": "@s-hiraoku/vscode-sidebar-terminal/vscode-extension-debugger",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/vscode-sidebar-terminal",
+ "source_url": "https://github.com/s-hiraoku/vscode-sidebar-terminal/tree/main/.claude/skills/vscode-extension-debugger",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/vscode-sidebar-terminal/main/.claude/skills/vscode-extension-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

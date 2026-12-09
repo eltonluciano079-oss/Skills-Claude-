@@ -1,0 +1,15 @@
+{
+ "id": "1454d144-f943-4f29-b5db-0eb539ec5037",
+ "name": "recall-reasoning",
+ "namespace": "@parcadei/Continuous-Claude-v3/recall-reasoning",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/recall-reasoning",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/recall-reasoning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cf66fd2c-31fc-424e-8f7f-7bae79d6ba96",
+ "name": "edge-cases",
+ "namespace": "@SprocketLab/slop-code-bench/edge-cases",
+ "author": "SprocketLab",
+ "license": "mit",
+ "repo": "SprocketLab/slop-code-bench",
+ "source_url": "https://github.com/SprocketLab/slop-code-bench/tree/main/.claude/skills/edge-cases",
+ "raw_url": "https://raw.githubusercontent.com/SprocketLab/slop-code-bench/main/.claude/skills/edge-cases/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

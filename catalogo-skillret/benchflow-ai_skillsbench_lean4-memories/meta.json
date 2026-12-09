@@ -1,0 +1,15 @@
+{
+ "id": "4d1acf31-347c-4c0c-aa44-0667276e3b0f",
+ "name": "lean4-memories",
+ "namespace": "@benchflow-ai/skillsbench/lean4-memories",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/lean4-proof/environment/skills/lean4-memories",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/lean4-proof/environment/skills/lean4-memories/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "99e818d1-3bad-4b76-8ace-dfe68dc09d63",
+ "name": "shadergraph-editor",
+ "namespace": "@tomkrikorian/visionOSAgents/shadergraph-editor",
+ "author": "tomkrikorian",
+ "license": "mit",
+ "repo": "tomkrikorian/visionOSAgents",
+ "source_url": "https://github.com/tomkrikorian/visionOSAgents/tree/main/skills/shadergraph-editor",
+ "raw_url": "https://raw.githubusercontent.com/tomkrikorian/visionOSAgents/main/skills/shadergraph-editor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

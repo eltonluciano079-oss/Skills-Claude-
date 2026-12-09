@@ -1,0 +1,15 @@
+{
+ "id": "7d56ba84-3e1d-4f6a-a410-4e796dacb407",
+ "name": "Version Controlling Global Configuration",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/version-control-config",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/version-control-config",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/version-control-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

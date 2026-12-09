@@ -1,0 +1,15 @@
+{
+ "id": "deef6904-284a-4a9d-9c52-8bf89ea757d4",
+ "name": "dbt-materializations",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/dbt-materializations",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/dbt-materializations",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/dbt-materializations/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d9eba0ac-a6c8-4650-b5b2-a3a279092962",
+ "name": "naming-analyzer",
+ "namespace": "@CuriousLearner/devkit/naming-analyzer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/naming-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/naming-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

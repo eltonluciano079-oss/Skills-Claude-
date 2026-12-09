@@ -1,0 +1,15 @@
+{
+ "id": "4aef3abb-1c32-431a-aab5-6c505b0388c5",
+ "name": "strix-halo-setup",
+ "namespace": "@ianbarber/strix-halo-skills/strix-halo-setup",
+ "author": "ianbarber",
+ "license": "mit",
+ "repo": "ianbarber/strix-halo-skills",
+ "source_url": "https://github.com/ianbarber/strix-halo-skills/tree/main/.claude/skills/strix-halo-setup",
+ "raw_url": "https://raw.githubusercontent.com/ianbarber/strix-halo-skills/main/.claude/skills/strix-halo-setup/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

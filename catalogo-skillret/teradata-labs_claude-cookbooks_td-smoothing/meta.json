@@ -1,0 +1,15 @@
+{
+ "id": "04d658a8-d9f3-4743-ab69-f54613245841",
+ "name": "td-smoothing",
+ "namespace": "@teradata-labs/claude-cookbooks/td-smoothing",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-smoothing",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-smoothing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

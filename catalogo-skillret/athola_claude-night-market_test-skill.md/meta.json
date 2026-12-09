@@ -1,0 +1,15 @@
+{
+ "id": "f40df780-1a6f-47a3-a0a5-c1c79ece2ba2",
+ "name": "test-skill",
+ "namespace": "@athola/claude-night-market/test-skill.md",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/abstract/commands/test-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/abstract/commands/test-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

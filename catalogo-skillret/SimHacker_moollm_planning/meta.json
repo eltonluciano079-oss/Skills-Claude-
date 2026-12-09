@@ -1,0 +1,15 @@
+{
+ "id": "d520f9f0-feda-4539-990d-813b9e55b34c",
+ "name": "planning",
+ "namespace": "@SimHacker/moollm/planning",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/planning",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

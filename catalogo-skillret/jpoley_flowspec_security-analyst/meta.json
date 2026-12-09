@@ -1,0 +1,15 @@
+{
+ "id": "fbc7ba42-9d36-4f34-99c1-7032d5cbdf2e",
+ "name": "security-analyst",
+ "namespace": "@jpoley/flowspec/security-analyst",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/.claude/skills/security-analyst",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/.claude/skills/security-analyst/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

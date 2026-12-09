@@ -1,0 +1,15 @@
+{
+ "id": "613293cc-3c13-46c9-afda-869271c64e84",
+ "name": "blog-proofreading",
+ "namespace": "@majiayu000/claude-skill-registry/blog-proofreading",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/blog-proofreading",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/blog-proofreading/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

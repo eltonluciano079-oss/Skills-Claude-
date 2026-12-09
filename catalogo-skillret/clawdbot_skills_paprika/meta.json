@@ -1,0 +1,15 @@
+{
+ "id": "c0e9c939-eb69-4a41-9480-3df2561a0779",
+ "name": "paprika",
+ "namespace": "@clawdbot/skills/paprika",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mjrussell/paprika",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mjrussell/paprika/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

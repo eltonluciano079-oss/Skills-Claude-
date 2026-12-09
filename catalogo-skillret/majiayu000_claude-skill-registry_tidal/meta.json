@@ -1,0 +1,15 @@
+{
+ "id": "bfa2bd6f-334b-45a8-82cc-8f391241bc31",
+ "name": "tidal",
+ "namespace": "@majiayu000/claude-skill-registry/tidal",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tidal",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tidal/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

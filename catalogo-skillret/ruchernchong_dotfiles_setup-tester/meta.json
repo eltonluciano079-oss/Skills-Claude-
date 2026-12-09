@@ -1,0 +1,15 @@
+{
+ "id": "20dd8779-33c5-43c2-950e-5f12622d6309",
+ "name": "setup-tester",
+ "namespace": "@ruchernchong/dotfiles/setup-tester",
+ "author": "ruchernchong",
+ "license": "mit",
+ "repo": "ruchernchong/dotfiles",
+ "source_url": "https://github.com/ruchernchong/dotfiles/tree/main/.claude/skills/setup-tester",
+ "raw_url": "https://raw.githubusercontent.com/ruchernchong/dotfiles/main/.claude/skills/setup-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

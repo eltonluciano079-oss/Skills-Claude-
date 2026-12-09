@@ -1,0 +1,15 @@
+{
+ "id": "ae7823ca-8445-4ab0-9eb3-3656c37981c3",
+ "name": "lightning-2025-features",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/lightning-2025-features",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/salesforce-master/skills/lightning-2025-features",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/salesforce-master/skills/lightning-2025-features/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "573b3def-b974-40c8-9cf9-657a58eb6f86",
+ "name": "aot-guru",
+ "namespace": "@finos/morphir-dotnet/aot-guru",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir-dotnet",
+ "source_url": "https://github.com/finos/morphir-dotnet/tree/main/.claude/skills/aot-guru",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir-dotnet/main/.claude/skills/aot-guru/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

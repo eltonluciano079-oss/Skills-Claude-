@@ -1,0 +1,15 @@
+{
+ "id": "cca1f9d6-dcf7-45ae-99ee-199cb625b49d",
+ "name": "init-article",
+ "namespace": "@hiroppy/site/init-article",
+ "author": "hiroppy",
+ "license": "mit",
+ "repo": "hiroppy/site",
+ "source_url": "https://github.com/hiroppy/site/tree/main/.claude/skills/init-article",
+ "raw_url": "https://raw.githubusercontent.com/hiroppy/site/main/.claude/skills/init-article/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a06dea0c-1a04-44d8-84d7-f4b9207d27a7",
+ "name": "hypothesis-strategies",
+ "namespace": "@majiayu000/claude-skill-registry/hypothesis-strategies",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/hypothesis-strategies",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/hypothesis-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

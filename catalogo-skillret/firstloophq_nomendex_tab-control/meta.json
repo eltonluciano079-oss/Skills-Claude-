@@ -1,0 +1,15 @@
+{
+ "id": "70f8f27f-c385-4b03-9f09-2fb2ed40f34f",
+ "name": "tab-control",
+ "namespace": "@firstloophq/nomendex/tab-control",
+ "author": "firstloophq",
+ "license": "mit",
+ "repo": "firstloophq/nomendex",
+ "source_url": "https://github.com/firstloophq/nomendex/tree/main/.claude/skills/tab-control",
+ "raw_url": "https://raw.githubusercontent.com/firstloophq/nomendex/main/.claude/skills/tab-control/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

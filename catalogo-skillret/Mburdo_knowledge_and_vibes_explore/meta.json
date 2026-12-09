@@ -1,0 +1,15 @@
+{
+ "id": "62808e5d-898c-4131-9d55-7875005102ca",
+ "name": "explore",
+ "namespace": "@Mburdo/knowledge_and_vibes/explore",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/explore",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/explore/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b2de4422-7b8f-4e03-a1a7-be6ae1c16a90",
+ "name": "architecture",
+ "namespace": "@jakoss/RSSVibe/architecture",
+ "author": "jakoss",
+ "license": "mit",
+ "repo": "jakoss/RSSVibe",
+ "source_url": "https://github.com/jakoss/RSSVibe/tree/main/.claude/skills/architecture",
+ "raw_url": "https://raw.githubusercontent.com/jakoss/RSSVibe/main/.claude/skills/architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

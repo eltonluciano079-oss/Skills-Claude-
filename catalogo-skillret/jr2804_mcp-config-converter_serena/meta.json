@@ -1,0 +1,15 @@
+{
+ "id": "c4a002b6-1105-455a-bba5-e339aa88b4c7",
+ "name": "serena",
+ "namespace": "@jr2804/mcp-config-converter/serena",
+ "author": "jr2804",
+ "license": "mit",
+ "repo": "jr2804/mcp-config-converter",
+ "source_url": "https://github.com/jr2804/mcp-config-converter/tree/main/.claude/skills/tool_usage/serena",
+ "raw_url": "https://raw.githubusercontent.com/jr2804/mcp-config-converter/main/.claude/skills/tool_usage/serena/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

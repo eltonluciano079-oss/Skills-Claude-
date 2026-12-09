@@ -1,0 +1,15 @@
+{
+ "id": "71efa632-a119-49a6-93a2-7067e7d1d7ab",
+ "name": "dependency-mapping",
+ "namespace": "@amattas/agentic-coding/dependency-mapping",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/dependency-mapping",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/dependency-mapping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

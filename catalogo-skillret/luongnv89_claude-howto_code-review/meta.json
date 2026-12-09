@@ -1,0 +1,15 @@
+{
+ "id": "ef2a3c89-8998-435b-bdfe-a6db41028dd0",
+ "name": "code-review-specialist",
+ "namespace": "@luongnv89/claude-howto/code-review",
+ "author": "luongnv89",
+ "license": "mit",
+ "repo": "luongnv89/claude-howto",
+ "source_url": "https://github.com/luongnv89/claude-howto/tree/main/03-skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/luongnv89/claude-howto/main/03-skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

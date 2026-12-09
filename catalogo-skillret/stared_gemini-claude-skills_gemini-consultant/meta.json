@@ -1,0 +1,15 @@
+{
+ "id": "93fdf285-9c90-43b9-aafa-5507c7cb4203",
+ "name": "gemini-consultant",
+ "namespace": "@stared/gemini-claude-skills/gemini-consultant",
+ "author": "stared",
+ "license": "mit",
+ "repo": "stared/gemini-claude-skills",
+ "source_url": "https://github.com/stared/gemini-claude-skills/tree/main/skills/gemini-consultant",
+ "raw_url": "https://raw.githubusercontent.com/stared/gemini-claude-skills/main/skills/gemini-consultant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

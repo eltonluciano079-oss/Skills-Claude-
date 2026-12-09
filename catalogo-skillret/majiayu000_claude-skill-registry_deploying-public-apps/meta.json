@@ -1,0 +1,15 @@
+{
+ "id": "a3b91390-d87e-43ac-9ab4-1be7df7d3b30",
+ "name": "deploying-public-apps",
+ "namespace": "@majiayu000/claude-skill-registry/deploying-public-apps",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/deploying-public-apps",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/deploying-public-apps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

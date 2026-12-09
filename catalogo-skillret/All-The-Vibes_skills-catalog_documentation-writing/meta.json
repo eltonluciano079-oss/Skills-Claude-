@@ -1,0 +1,15 @@
+{
+ "id": "20b91065-c1cc-4298-b435-546129f7d719",
+ "name": "documentation-writing",
+ "namespace": "@All-The-Vibes/skills-catalog/documentation-writing",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/core/documentation-writing",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/core/documentation-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

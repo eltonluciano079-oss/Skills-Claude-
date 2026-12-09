@@ -1,0 +1,15 @@
+{
+ "id": "282b5554-1be3-4584-842e-e2a05e151b53",
+ "name": "build-test-auto",
+ "namespace": "@takutakahashi/claude-code-plugins/build-test-auto",
+ "author": "takutakahashi",
+ "license": "mit",
+ "repo": "takutakahashi/claude-code-plugins",
+ "source_url": "https://github.com/takutakahashi/claude-code-plugins/tree/main/plugins/build-test-tools/skills/build-test-auto",
+ "raw_url": "https://raw.githubusercontent.com/takutakahashi/claude-code-plugins/main/plugins/build-test-tools/skills/build-test-auto/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

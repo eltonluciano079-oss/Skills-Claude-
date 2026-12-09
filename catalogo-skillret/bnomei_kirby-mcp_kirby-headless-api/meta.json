@@ -1,0 +1,15 @@
+{
+ "id": "e8a7e81e-d42c-4f13-b399-7b8ca597c620",
+ "name": "kirby-headless-api",
+ "namespace": "@bnomei/kirby-mcp/kirby-headless-api",
+ "author": "bnomei",
+ "license": "mit",
+ "repo": "bnomei/kirby-mcp",
+ "source_url": "https://github.com/bnomei/kirby-mcp/tree/main/skills/kirby-headless-api",
+ "raw_url": "https://raw.githubusercontent.com/bnomei/kirby-mcp/main/skills/kirby-headless-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

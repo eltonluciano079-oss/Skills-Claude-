@@ -1,0 +1,15 @@
+{
+ "id": "8bdf407a-faa2-4069-b8a1-7c4a96258975",
+ "name": "physics-validator",
+ "namespace": "@omriwen/PRISM/physics-validator",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/physics-validator",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/physics-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

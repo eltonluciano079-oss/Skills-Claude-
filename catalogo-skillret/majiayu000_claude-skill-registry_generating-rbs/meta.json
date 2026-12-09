@@ -1,0 +1,15 @@
+{
+ "id": "a2802ed2-84c3-43e7-857c-9047f84a634b",
+ "name": "generating-rbs",
+ "namespace": "@majiayu000/claude-skill-registry/generating-rbs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/generating-rbs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/generating-rbs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

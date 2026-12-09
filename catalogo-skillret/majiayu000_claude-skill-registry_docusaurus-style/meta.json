@@ -1,0 +1,15 @@
+{
+ "id": "c88771f0-8a61-4550-a282-930b46e57288",
+ "name": "docusaurus-style",
+ "namespace": "@majiayu000/claude-skill-registry/docusaurus-style",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/docusaurus-style",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/docusaurus-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

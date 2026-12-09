@@ -1,0 +1,15 @@
+{
+ "id": "181a8e83-5ab3-4438-8cee-7d8e19e65d59",
+ "name": "context-init",
+ "namespace": "@KevinVitale/context-commit/context-init",
+ "author": "KevinVitale",
+ "license": "mit",
+ "repo": "KevinVitale/context-commit",
+ "source_url": "https://github.com/KevinVitale/context-commit/tree/master/skills/context-init",
+ "raw_url": "https://raw.githubusercontent.com/KevinVitale/context-commit/master/skills/context-init/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

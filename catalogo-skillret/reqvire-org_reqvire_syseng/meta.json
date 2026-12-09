@@ -1,0 +1,15 @@
+{
+ "id": "58a3bb81-8e88-4b62-ad35-658ba5312ae6",
+ "name": "System Engineer",
+ "namespace": "@reqvire-org/reqvire/syseng",
+ "author": "reqvire-org",
+ "license": "apache-2.0",
+ "repo": "reqvire-org/reqvire",
+ "source_url": "https://github.com/reqvire-org/reqvire/tree/main/claude-plugins/skills/syseng",
+ "raw_url": "https://raw.githubusercontent.com/reqvire-org/reqvire/main/claude-plugins/skills/syseng/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "systems"
+}

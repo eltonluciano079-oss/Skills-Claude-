@@ -1,0 +1,15 @@
+{
+ "id": "8b65e6a7-b0e5-4c87-b521-4403711847a3",
+ "name": "devops",
+ "namespace": "@tomas-u/claude-skills/devops",
+ "author": "tomas-u",
+ "license": "mit",
+ "repo": "tomas-u/claude-skills",
+ "source_url": "https://github.com/tomas-u/claude-skills/tree/main/devops",
+ "raw_url": "https://raw.githubusercontent.com/tomas-u/claude-skills/main/devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

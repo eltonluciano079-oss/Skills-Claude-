@@ -1,0 +1,15 @@
+{
+ "id": "3e1e257d-dd49-4286-a7da-b643478efa55",
+ "name": "Resource Analysis",
+ "namespace": "@openshift-eng/ai-helpers/resource-analysis",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/sosreport/skills/resource-analysis",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/sosreport/skills/resource-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1340c5d1-7064-4567-a24d-c53e216a8dbf",
+ "name": "architecture-diagram",
+ "namespace": "@Cocoon-AI/architecture-diagram-generator/architecture-diagram",
+ "author": "Cocoon-AI",
+ "license": "mit",
+ "repo": "Cocoon-AI/architecture-diagram-generator",
+ "source_url": "https://github.com/Cocoon-AI/architecture-diagram-generator/tree/main/architecture-diagram",
+ "raw_url": "https://raw.githubusercontent.com/Cocoon-AI/architecture-diagram-generator/main/architecture-diagram/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

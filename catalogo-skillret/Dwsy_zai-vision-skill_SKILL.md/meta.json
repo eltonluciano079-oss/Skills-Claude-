@@ -1,0 +1,15 @@
+{
+ "id": "d6c7bb00-b363-4bd1-982e-d1cd99810f27",
+ "name": "zai-vision",
+ "namespace": "@Dwsy/zai-vision-skill/SKILL.md",
+ "author": "Dwsy",
+ "license": "mit",
+ "repo": "Dwsy/zai-vision-skill",
+ "source_url": "https://github.com/Dwsy/zai-vision-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Dwsy/zai-vision-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

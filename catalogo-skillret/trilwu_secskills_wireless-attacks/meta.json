@@ -1,0 +1,15 @@
+{
+ "id": "226bde50-2014-4e44-b52a-33a0fb3f7f36",
+ "name": "attacking-wireless-networks",
+ "namespace": "@trilwu/secskills/wireless-attacks",
+ "author": "trilwu",
+ "license": "mit",
+ "repo": "trilwu/secskills",
+ "source_url": "https://github.com/trilwu/secskills/tree/main/secskills/skills/wireless-attacks",
+ "raw_url": "https://raw.githubusercontent.com/trilwu/secskills/main/secskills/skills/wireless-attacks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

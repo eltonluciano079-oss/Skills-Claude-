@@ -1,0 +1,15 @@
+{
+ "id": "e8421e16-ffa5-45cc-89a5-df8312d44677",
+ "name": "debugging",
+ "namespace": "@mandersogit/brynhild-harness/debugging",
+ "author": "mandersogit",
+ "license": "mit",
+ "repo": "mandersogit/brynhild-harness",
+ "source_url": "https://github.com/mandersogit/brynhild-harness/tree/main/tests/fixtures/plugins/test-complete/skills/debugging",
+ "raw_url": "https://raw.githubusercontent.com/mandersogit/brynhild-harness/main/tests/fixtures/plugins/test-complete/skills/debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ef98b784-bc24-4aaa-b213-758165d02d77",
+ "name": "performance-analyzer",
+ "namespace": "@andronics/claude-plugin-css-pro/performance-analyzer",
+ "author": "andronics",
+ "license": "mit",
+ "repo": "andronics/claude-plugin-css-pro",
+ "source_url": "https://github.com/andronics/claude-plugin-css-pro/tree/main/skills/performance-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/andronics/claude-plugin-css-pro/main/skills/performance-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

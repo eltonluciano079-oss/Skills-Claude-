@@ -1,0 +1,15 @@
+{
+ "id": "ecc04324-c54c-464a-90b7-a36bf01ece8b",
+ "name": "git-adr",
+ "namespace": "@zircote/git-adr/git-adr",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/git-adr",
+ "source_url": "https://github.com/zircote/git-adr/tree/main/skills/git-adr",
+ "raw_url": "https://raw.githubusercontent.com/zircote/git-adr/main/skills/git-adr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

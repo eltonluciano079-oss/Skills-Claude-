@@ -1,0 +1,15 @@
+{
+ "id": "c71427d4-e0f8-4daa-b879-bdb2bdfdb50e",
+ "name": "rebase-assistant",
+ "namespace": "@jMerta/codex-skills/rebase-assistant",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/rebase-assistant",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/rebase-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

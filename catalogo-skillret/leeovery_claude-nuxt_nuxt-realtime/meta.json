@@ -1,0 +1,15 @@
+{
+ "id": "a3948f7b-0ca2-4b6d-8dc6-3cdc10b070f1",
+ "name": "nuxt-realtime",
+ "namespace": "@leeovery/claude-nuxt/nuxt-realtime",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-nuxt",
+ "source_url": "https://github.com/leeovery/claude-nuxt/tree/main/skills/nuxt-realtime",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-nuxt/main/skills/nuxt-realtime/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

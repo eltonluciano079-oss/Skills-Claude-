@@ -1,0 +1,15 @@
+{
+ "id": "8f0e6fef-c3b6-40d5-a3dc-4ffdc1acdabe",
+ "name": "AWS Ecosystem",
+ "namespace": "@motoki317/dotfiles/aws-ecosystem",
+ "author": "motoki317",
+ "license": "mit",
+ "repo": "motoki317/dotfiles",
+ "source_url": "https://github.com/motoki317/dotfiles/tree/main/.claude/skills/aws-ecosystem",
+ "raw_url": "https://raw.githubusercontent.com/motoki317/dotfiles/main/.claude/skills/aws-ecosystem/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

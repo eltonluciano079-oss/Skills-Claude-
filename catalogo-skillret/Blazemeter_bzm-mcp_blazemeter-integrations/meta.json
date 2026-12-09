@@ -1,0 +1,15 @@
+{
+ "id": "22f7ecff-0621-4e43-be8e-d2acabae7bf6",
+ "name": "blazemeter-integrations",
+ "namespace": "@Blazemeter/bzm-mcp/blazemeter-integrations",
+ "author": "Blazemeter",
+ "license": "apache-2.0",
+ "repo": "Blazemeter/bzm-mcp",
+ "source_url": "https://github.com/Blazemeter/bzm-mcp/tree/main/resources/skills/blazemeter-integrations",
+ "raw_url": "https://raw.githubusercontent.com/Blazemeter/bzm-mcp/main/resources/skills/blazemeter-integrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

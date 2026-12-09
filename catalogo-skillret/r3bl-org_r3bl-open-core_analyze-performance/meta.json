@@ -1,0 +1,15 @@
+{
+ "id": "5b27f3bb-c085-45fa-a421-c7519d4679e0",
+ "name": "analyze-performance",
+ "namespace": "@r3bl-org/r3bl-open-core/analyze-performance",
+ "author": "r3bl-org",
+ "license": "apache-2.0",
+ "repo": "r3bl-org/r3bl-open-core",
+ "source_url": "https://github.com/r3bl-org/r3bl-open-core/tree/main/.claude/skills/analyze-performance",
+ "raw_url": "https://raw.githubusercontent.com/r3bl-org/r3bl-open-core/main/.claude/skills/analyze-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

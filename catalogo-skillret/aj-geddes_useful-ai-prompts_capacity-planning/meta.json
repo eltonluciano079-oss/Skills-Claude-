@@ -1,0 +1,15 @@
+{
+ "id": "18e45a10-4ef1-40d3-82e9-54fa51095299",
+ "name": "capacity-planning",
+ "namespace": "@aj-geddes/useful-ai-prompts/capacity-planning",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/capacity-planning",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/capacity-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

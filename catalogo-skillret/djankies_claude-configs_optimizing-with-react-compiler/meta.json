@@ -1,0 +1,15 @@
+{
+ "id": "2d08c4f7-2575-4923-81e9-a497edc396c2",
+ "name": "optimizing-with-react-compiler",
+ "namespace": "@djankies/claude-configs/optimizing-with-react-compiler",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/optimizing-with-react-compiler",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/optimizing-with-react-compiler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

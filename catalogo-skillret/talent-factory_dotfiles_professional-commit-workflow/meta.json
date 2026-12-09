@@ -1,0 +1,15 @@
+{
+ "id": "de62cea9-232f-4485-ab9c-7b2fc5269c5a",
+ "name": "professional-commit-workflow",
+ "namespace": "@talent-factory/dotfiles/professional-commit-workflow",
+ "author": "talent-factory",
+ "license": "mit",
+ "repo": "talent-factory/dotfiles",
+ "source_url": "https://github.com/talent-factory/dotfiles/tree/develop/agents/claude/skills/professional-commit-workflow",
+ "raw_url": "https://raw.githubusercontent.com/talent-factory/dotfiles/develop/agents/claude/skills/professional-commit-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

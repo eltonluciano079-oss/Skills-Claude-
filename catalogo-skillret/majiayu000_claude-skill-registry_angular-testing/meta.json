@@ -1,0 +1,15 @@
+{
+ "id": "b05e4d81-0e5c-4a4c-b62b-50ea7e16c74b",
+ "name": "angular-testing",
+ "namespace": "@majiayu000/claude-skill-registry/angular-testing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/angular-testing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/angular-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

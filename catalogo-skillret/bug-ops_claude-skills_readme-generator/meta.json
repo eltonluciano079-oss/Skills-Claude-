@@ -1,0 +1,15 @@
+{
+ "id": "939c91bb-837d-4ad2-a84a-97a7746f85df",
+ "name": "readme-generator",
+ "namespace": "@bug-ops/claude-skills/readme-generator",
+ "author": "bug-ops",
+ "license": "mit",
+ "repo": "bug-ops/claude-skills",
+ "source_url": "https://github.com/bug-ops/claude-skills/tree/main/skills/readme-generator",
+ "raw_url": "https://raw.githubusercontent.com/bug-ops/claude-skills/main/skills/readme-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "77cf7c6f-8dc3-44cd-9c1e-6cc0e41119f5",
+ "name": "render-output",
+ "namespace": "@rayk/lucid-toolkit/render-output",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/plugins/luc/skills/render-output",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/plugins/luc/skills/render-output/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

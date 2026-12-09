@@ -1,0 +1,15 @@
+{
+ "id": "c55dfc9f-7afc-4c8d-9a54-f916b7b5fc3b",
+ "name": "lit-component",
+ "namespace": "@majiayu000/claude-skill-registry/lit-component",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/lit-component",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/lit-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

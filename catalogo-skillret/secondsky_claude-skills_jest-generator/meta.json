@@ -1,0 +1,15 @@
+{
+ "id": "614e901c-f536-46d1-8cde-3311e16a2112",
+ "name": "jest-generator",
+ "namespace": "@secondsky/claude-skills/jest-generator",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/jest-generator/skills/jest-generator",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/jest-generator/skills/jest-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7425223c-5018-4722-a4f1-6dd9acf96172",
+ "name": "sales",
+ "namespace": "@travisjneuman/.claude/sales",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/sales",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/sales/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

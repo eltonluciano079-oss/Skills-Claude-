@@ -1,0 +1,15 @@
+{
+ "id": "3a33dafc-1e8d-41fc-a8e2-73a77323c6ec",
+ "name": "orcaflex-code-check",
+ "namespace": "@majiayu000/claude-skill-registry/orcaflex-code-check",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/orcaflex-code-check",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/orcaflex-code-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

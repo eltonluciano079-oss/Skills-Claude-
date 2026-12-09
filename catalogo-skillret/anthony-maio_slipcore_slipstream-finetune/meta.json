@@ -1,0 +1,15 @@
+{
+ "id": "c142878e-0490-4e57-83b3-22739914d198",
+ "name": "slipstream-finetune",
+ "namespace": "@anthony-maio/slipcore/slipstream-finetune",
+ "author": "anthony-maio",
+ "license": "mit",
+ "repo": "anthony-maio/slipcore",
+ "source_url": "https://github.com/anthony-maio/slipcore/tree/master/skills/slipstream-finetune",
+ "raw_url": "https://raw.githubusercontent.com/anthony-maio/slipcore/master/skills/slipstream-finetune/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

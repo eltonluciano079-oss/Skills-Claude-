@@ -1,0 +1,15 @@
+{
+ "id": "cabc59df-980f-4ef0-bc77-85950f46c248",
+ "name": "n8n-expression-syntax",
+ "namespace": "@czlonkowski/n8n-skills/n8n-expression-syntax",
+ "author": "czlonkowski",
+ "license": "mit",
+ "repo": "czlonkowski/n8n-skills",
+ "source_url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-expression-syntax",
+ "raw_url": "https://raw.githubusercontent.com/czlonkowski/n8n-skills/main/skills/n8n-expression-syntax/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

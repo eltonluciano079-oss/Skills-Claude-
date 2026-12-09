@@ -1,0 +1,15 @@
+{
+ "id": "c5c09f6b-90af-4e04-b792-306d94534e44",
+ "name": "chartjs-tooltips",
+ "namespace": "@majiayu000/claude-skill-registry/chartjs-tooltips",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/chartjs-tooltips",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/chartjs-tooltips/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "aaae6ad9-8486-4856-b2af-4790eb7822fa",
+ "name": "tailwindcss-animations",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/tailwindcss-animations",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/tailwindcss-master/skills/tailwindcss-animations",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/tailwindcss-master/skills/tailwindcss-animations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

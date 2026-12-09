@@ -1,0 +1,15 @@
+{
+ "id": "eb47302e-65d1-4a85-8905-263e63a01f8b",
+ "name": "architecture",
+ "namespace": "@carlheath/ogmios/architecture",
+ "author": "carlheath",
+ "license": "mit",
+ "repo": "carlheath/ogmios",
+ "source_url": "https://github.com/carlheath/ogmios/tree/main/.claude/skills/architecture",
+ "raw_url": "https://raw.githubusercontent.com/carlheath/ogmios/main/.claude/skills/architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

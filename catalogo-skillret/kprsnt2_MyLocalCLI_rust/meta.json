@@ -1,0 +1,15 @@
+{
+ "id": "d5138899-0e13-44f7-9d41-44ffdd974869",
+ "name": "rust",
+ "namespace": "@kprsnt2/MyLocalCLI/rust",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/rust",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/rust/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

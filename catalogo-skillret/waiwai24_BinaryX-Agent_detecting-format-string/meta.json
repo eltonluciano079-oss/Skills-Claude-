@@ -1,0 +1,15 @@
+{
+ "id": "c3b746bc-e68f-482e-9a8f-4a7d930dbd4d",
+ "name": "detecting-format-string",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-format-string",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-format-string",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-format-string/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

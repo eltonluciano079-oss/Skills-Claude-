@@ -1,0 +1,15 @@
+{
+ "id": "1d0c1899-50ca-487f-bfd7-a9a631300877",
+ "name": "insightpulse-deepnote-data-lab",
+ "namespace": "@jgtolentino/opex/insightpulse-deepnote-data-lab",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/agents/skills/insightpulse-deepnote-data-lab",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/agents/skills/insightpulse-deepnote-data-lab/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

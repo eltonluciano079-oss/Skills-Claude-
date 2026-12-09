@@ -1,0 +1,15 @@
+{
+ "id": "58f6082e-83b9-49d4-9ac3-73e2d3946c99",
+ "name": "devflow-constitution-quick-ref",
+ "namespace": "@majiayu000/claude-skill-registry/devflow-constitution-quick-ref",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/devflow-constitution-quick-ref",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/devflow-constitution-quick-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "08f2ae3e-90f3-4ad9-8fa0-af6cf4d84c42",
+ "name": "pytest-generator",
+ "namespace": "@matteocervelli/llms/pytest-generator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/pytest-generator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/pytest-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7f8b1c15-7071-45e3-96be-dd3741a23c53",
+ "name": "trading-core",
+ "namespace": "@marketcalls/openalgo-claude-plugin/trading-core",
+ "author": "marketcalls",
+ "license": "mit",
+ "repo": "marketcalls/openalgo-claude-plugin",
+ "source_url": "https://github.com/marketcalls/openalgo-claude-plugin/tree/main/plugins/openalgo-python/skills/trading-core",
+ "raw_url": "https://raw.githubusercontent.com/marketcalls/openalgo-claude-plugin/main/plugins/openalgo-python/skills/trading-core/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

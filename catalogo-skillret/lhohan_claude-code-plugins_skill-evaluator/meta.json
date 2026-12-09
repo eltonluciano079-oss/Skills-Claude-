@@ -1,0 +1,15 @@
+{
+ "id": "1cc7263d-a85d-4c29-bc0c-42f3af266277",
+ "name": "skill-evaluator",
+ "namespace": "@lhohan/claude-code-plugins/skill-evaluator",
+ "author": "lhohan",
+ "license": "mit",
+ "repo": "lhohan/claude-code-plugins",
+ "source_url": "https://github.com/lhohan/claude-code-plugins/tree/main/skill-evaluator/skills/skill-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/lhohan/claude-code-plugins/main/skill-evaluator/skills/skill-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

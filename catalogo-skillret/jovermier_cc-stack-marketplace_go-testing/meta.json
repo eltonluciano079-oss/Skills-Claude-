@@ -1,0 +1,15 @@
+{
+ "id": "c01a378d-793e-4699-a9ad-25836670649e",
+ "name": "go-testing",
+ "namespace": "@jovermier/cc-stack-marketplace/go-testing",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/cc-stack-marketplace",
+ "source_url": "https://github.com/jovermier/cc-stack-marketplace/tree/main/plugins/cc-go/skills/go-testing",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/cc-stack-marketplace/main/plugins/cc-go/skills/go-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

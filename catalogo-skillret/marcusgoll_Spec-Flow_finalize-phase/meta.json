@@ -1,0 +1,15 @@
+{
+ "id": "10d77ff5-f457-4490-a70c-8f7a51ebe90b",
+ "name": "finalize-phase",
+ "namespace": "@marcusgoll/Spec-Flow/finalize-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/finalize-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/finalize-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

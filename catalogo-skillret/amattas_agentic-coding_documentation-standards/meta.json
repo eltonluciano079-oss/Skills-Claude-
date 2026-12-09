@@ -1,0 +1,15 @@
+{
+ "id": "c9635f31-0dc9-403f-b1f7-1515282055a9",
+ "name": "documentation-standards",
+ "namespace": "@amattas/agentic-coding/documentation-standards",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

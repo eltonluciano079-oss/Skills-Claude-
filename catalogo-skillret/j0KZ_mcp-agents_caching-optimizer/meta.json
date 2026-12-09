@@ -1,0 +1,15 @@
+{
+ "id": "4d8987b9-41b7-420e-8743-aceb85391ba6",
+ "name": "caching-optimizer",
+ "namespace": "@j0KZ/mcp-agents/caching-optimizer",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/caching-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/caching-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

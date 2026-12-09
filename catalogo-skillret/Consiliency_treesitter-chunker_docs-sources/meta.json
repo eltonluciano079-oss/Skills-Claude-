@@ -1,0 +1,15 @@
+{
+ "id": "fad3f79e-3391-423d-bfa0-ff22c02d7c5e",
+ "name": "docs-sources",
+ "namespace": "@Consiliency/treesitter-chunker/docs-sources",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/docs-sources",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/docs-sources/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

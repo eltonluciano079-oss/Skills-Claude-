@@ -1,0 +1,15 @@
+{
+ "id": "2fad8f6c-1ee6-4304-9e86-4afb64a5fa92",
+ "name": "Backend Models",
+ "namespace": "@EIS-ITS/vss-cli/backend-models",
+ "author": "EIS-ITS",
+ "license": "mit",
+ "repo": "EIS-ITS/vss-cli",
+ "source_url": "https://github.com/EIS-ITS/vss-cli/tree/main/.claude/skills/backend-models",
+ "raw_url": "https://raw.githubusercontent.com/EIS-ITS/vss-cli/main/.claude/skills/backend-models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

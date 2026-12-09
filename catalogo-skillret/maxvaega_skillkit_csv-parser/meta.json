@@ -1,0 +1,15 @@
+{
+ "id": "cbe540da-cb78-48ab-b45f-01a3638b1255",
+ "name": "csv-parser",
+ "namespace": "@maxvaega/skillkit/csv-parser",
+ "author": "maxvaega",
+ "license": "mit",
+ "repo": "maxvaega/skillkit",
+ "source_url": "https://github.com/maxvaega/skillkit/tree/main/examples/skills/example-plugin/skills/csv-parser",
+ "raw_url": "https://raw.githubusercontent.com/maxvaega/skillkit/main/examples/skills/example-plugin/skills/csv-parser/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

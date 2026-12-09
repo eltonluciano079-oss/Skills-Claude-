@@ -1,0 +1,15 @@
+{
+ "id": "906af633-d8a1-4561-9cf1-90d2ba9973fe",
+ "name": "Translating Technical Articles",
+ "namespace": "@majiayu000/claude-skill-registry/translate-article",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/translate-article",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/translate-article/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

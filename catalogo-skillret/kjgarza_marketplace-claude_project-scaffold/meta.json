@@ -1,0 +1,15 @@
+{
+ "id": "ac544aa9-7c43-48d3-b7a7-4215862cfee6",
+ "name": "project-scaffold",
+ "namespace": "@kjgarza/marketplace-claude/project-scaffold",
+ "author": "kjgarza",
+ "license": "mit",
+ "repo": "kjgarza/marketplace-claude",
+ "source_url": "https://github.com/kjgarza/marketplace-claude/tree/main/plugins/kjgarza-base/skills/project-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/kjgarza/marketplace-claude/main/plugins/kjgarza-base/skills/project-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

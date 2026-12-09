@@ -1,0 +1,15 @@
+{
+ "id": "e41c307f-bbc4-49ca-8f63-d527af9e2b5a",
+ "name": "extracting-form-fields",
+ "namespace": "@jhs/Chatfield/extracting-form-fields",
+ "author": "jhs",
+ "license": "apache-2.0",
+ "repo": "jhs/Chatfield",
+ "source_url": "https://github.com/jhs/Chatfield/tree/main/Claude/filling-pdf-forms/skills/extracting-form-fields",
+ "raw_url": "https://raw.githubusercontent.com/jhs/Chatfield/main/Claude/filling-pdf-forms/skills/extracting-form-fields/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

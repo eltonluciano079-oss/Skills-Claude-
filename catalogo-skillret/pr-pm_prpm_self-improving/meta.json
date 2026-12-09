@@ -1,0 +1,15 @@
+{
+ "id": "30a46af3-9192-4181-8e87-15f2055077b0",
+ "name": "self-improving",
+ "namespace": "@pr-pm/prpm/self-improving",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/self-improving",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/self-improving/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

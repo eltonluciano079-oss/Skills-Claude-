@@ -1,0 +1,15 @@
+{
+ "id": "ea3f11b7-6e68-4a99-a4ac-0dd738b1655e",
+ "name": "vibe-matcher",
+ "namespace": "@erichowens/some_claude_skills/vibe-matcher",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/vibe-matcher",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/vibe-matcher/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "39e42488-accb-4e34-b1bb-395b7654f642",
+ "name": "Bun Workers",
+ "namespace": "@secondsky/claude-skills/bun-workers",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-workers",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-workers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

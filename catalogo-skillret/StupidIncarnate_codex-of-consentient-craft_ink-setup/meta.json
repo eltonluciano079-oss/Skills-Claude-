@@ -1,0 +1,15 @@
+{
+ "id": "74132f42-5e2b-4e41-8ca1-3aa8cba98805",
+ "name": "ink-setup",
+ "namespace": "@StupidIncarnate/codex-of-consentient-craft/ink-setup",
+ "author": "StupidIncarnate",
+ "license": "mit",
+ "repo": "StupidIncarnate/codex-of-consentient-craft",
+ "source_url": "https://github.com/StupidIncarnate/codex-of-consentient-craft/tree/master/.claude/skills/ink-setup",
+ "raw_url": "https://raw.githubusercontent.com/StupidIncarnate/codex-of-consentient-craft/master/.claude/skills/ink-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

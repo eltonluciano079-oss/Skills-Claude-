@@ -1,0 +1,15 @@
+{
+ "id": "dafef39a-cae1-48fe-9d3b-b6a8b74be0ec",
+ "name": "timestamp-echo",
+ "namespace": "@holsee/conjure/timestamp-echo",
+ "author": "holsee",
+ "license": "apache-2.0",
+ "repo": "holsee/conjure",
+ "source_url": "https://github.com/holsee/conjure/tree/main/examples/skills/timestamp-echo",
+ "raw_url": "https://raw.githubusercontent.com/holsee/conjure/main/examples/skills/timestamp-echo/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

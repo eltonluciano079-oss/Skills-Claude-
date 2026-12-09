@@ -1,0 +1,15 @@
+{
+ "id": "3b79b839-a27f-4b17-8b9d-f08821c8d57f",
+ "name": "compare-erb-js",
+ "namespace": "@rubys/showcase/skill.md",
+ "author": "rubys",
+ "license": "mit",
+ "repo": "rubys/showcase",
+ "source_url": "https://github.com/rubys/showcase/tree/main/.claude/skills/compare-erb-js/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/rubys/showcase/main/.claude/skills/compare-erb-js/skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

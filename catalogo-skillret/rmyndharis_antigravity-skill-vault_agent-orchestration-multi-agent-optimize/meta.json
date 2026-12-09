@@ -1,0 +1,15 @@
+{
+ "id": "e3ad66e4-08bd-4b76-9397-6c341e0d588d",
+ "name": "agent-orchestration-multi-agent-optimize",
+ "namespace": "@rmyndharis/antigravity-skill-vault/agent-orchestration-multi-agent-optimize",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skill-vault",
+ "source_url": "https://github.com/rmyndharis/antigravity-skill-vault/tree/main/skills/agent-orchestration-multi-agent-optimize",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skill-vault/main/skills/agent-orchestration-multi-agent-optimize/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7f6ebaf5-c2e0-411f-836e-6c2ee89e9ec6",
+ "name": "quillbot",
+ "namespace": "@majiayu000/claude-skill-registry/quillbot",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/quillbot",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/quillbot/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f59c45ed-e3f4-473a-936a-13474e7cf609",
+ "name": "full-compliance-check",
+ "namespace": "@majiayu000/claude-skill-registry/full-compliance-check",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/full-compliance-check",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/full-compliance-check/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

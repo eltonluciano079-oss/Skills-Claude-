@@ -1,0 +1,15 @@
+{
+ "id": "b9cd37ae-b098-462b-926a-271645e1fc89",
+ "name": "optimistic-review",
+ "namespace": "@southgateai/theunfinishablemap/optimistic-review",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/optimistic-review",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/optimistic-review/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "product_design"
+}

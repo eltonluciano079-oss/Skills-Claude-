@@ -1,0 +1,15 @@
+{
+ "id": "97688d3a-55f6-4541-9348-acd3bd77b4b3",
+ "name": "genai-acceptance-review",
+ "namespace": "@Robotti-io/copilot-security-instructions/genai-acceptance-review",
+ "author": "Robotti-io",
+ "license": "apache-2.0",
+ "repo": "Robotti-io/copilot-security-instructions",
+ "source_url": "https://github.com/Robotti-io/copilot-security-instructions/tree/main/skills/genai-acceptance-review",
+ "raw_url": "https://raw.githubusercontent.com/Robotti-io/copilot-security-instructions/main/skills/genai-acceptance-review/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

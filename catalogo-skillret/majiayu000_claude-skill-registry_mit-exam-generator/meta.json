@@ -1,0 +1,15 @@
+{
+ "id": "51dc6900-db55-4af7-8b9e-46a579c70668",
+ "name": "mit-exam-generator",
+ "namespace": "@majiayu000/claude-skill-registry/mit-exam-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/mit-exam-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/mit-exam-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

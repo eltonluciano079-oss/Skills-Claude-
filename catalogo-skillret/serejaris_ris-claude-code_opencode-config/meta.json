@@ -1,0 +1,15 @@
+{
+ "id": "4f4a8df7-37a5-4eb3-95f1-557be07f489c",
+ "name": "opencode-config",
+ "namespace": "@serejaris/ris-claude-code/opencode-config",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/opencode-config",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/opencode-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

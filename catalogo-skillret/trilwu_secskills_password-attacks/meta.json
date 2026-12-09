@@ -1,0 +1,15 @@
+{
+ "id": "4319d845-fb8f-4f1b-9e48-ca74f3425936",
+ "name": "cracking-passwords",
+ "namespace": "@trilwu/secskills/password-attacks",
+ "author": "trilwu",
+ "license": "mit",
+ "repo": "trilwu/secskills",
+ "source_url": "https://github.com/trilwu/secskills/tree/main/secskills/skills/password-attacks",
+ "raw_url": "https://raw.githubusercontent.com/trilwu/secskills/main/secskills/skills/password-attacks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

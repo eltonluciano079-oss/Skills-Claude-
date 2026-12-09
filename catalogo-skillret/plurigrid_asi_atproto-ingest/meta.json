@@ -1,0 +1,15 @@
+{
+ "id": "a346c528-f5a2-4b89-a034-5b4af1025f45",
+ "name": "atproto-ingest",
+ "namespace": "@plurigrid/asi/atproto-ingest",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/atproto-ingest",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/atproto-ingest/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

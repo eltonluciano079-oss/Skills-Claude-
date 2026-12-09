@@ -1,0 +1,15 @@
+{
+ "id": "83d69eaa-80ce-40a4-94b4-deff9a8f9fd8",
+ "name": "vibe-research",
+ "namespace": "@KhazP/vibe-coding-prompt-template/vibe-research",
+ "author": "KhazP",
+ "license": "mit",
+ "repo": "KhazP/vibe-coding-prompt-template",
+ "source_url": "https://github.com/KhazP/vibe-coding-prompt-template/tree/main/.claude/skills/vibe-research",
+ "raw_url": "https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/.claude/skills/vibe-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

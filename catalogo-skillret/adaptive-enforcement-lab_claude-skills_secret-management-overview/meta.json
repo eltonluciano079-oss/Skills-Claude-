@@ -1,0 +1,15 @@
+{
+ "id": "8921999e-77d0-4b43-9577-c785b4f079fe",
+ "name": "secret-management-overview",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/secret-management-overview",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/secret-management-overview",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/secret-management-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "document",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

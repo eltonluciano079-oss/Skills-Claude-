@@ -1,0 +1,15 @@
+{
+ "id": "ce38db94-d118-47e4-be07-52b2e555823a",
+ "name": "dc-cube-definition",
+ "namespace": "@cliftonc/drizzle-cube-plugin/dc-cube-definition",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/drizzle-cube-plugin",
+ "source_url": "https://github.com/cliftonc/drizzle-cube-plugin/tree/main/skills/dc-cube-definition",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/drizzle-cube-plugin/main/skills/dc-cube-definition/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

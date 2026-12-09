@@ -1,0 +1,15 @@
+{
+ "id": "641d7c18-619c-4293-a32a-4b3011379372",
+ "name": "update-pr",
+ "namespace": "@propstreet/claude-powerpack/update-pr",
+ "author": "propstreet",
+ "license": "mit",
+ "repo": "propstreet/claude-powerpack",
+ "source_url": "https://github.com/propstreet/claude-powerpack/tree/main/skills/update-pr",
+ "raw_url": "https://raw.githubusercontent.com/propstreet/claude-powerpack/main/skills/update-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

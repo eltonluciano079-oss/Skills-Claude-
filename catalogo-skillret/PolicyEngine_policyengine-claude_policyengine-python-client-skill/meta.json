@@ -1,0 +1,15 @@
+{
+ "id": "1c158113-9f19-43a2-867a-95829d5cd79d",
+ "name": "policyengine-python-client",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-python-client-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/tools-and-apis/policyengine-python-client-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/tools-and-apis/policyengine-python-client-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

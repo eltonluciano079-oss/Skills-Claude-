@@ -1,0 +1,15 @@
+{
+ "id": "6a42d2e1-850c-4ef5-969d-7101f63d34d1",
+ "name": "navigation-menus",
+ "namespace": "@majiayu000/claude-skill-registry/navigation-menus",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/navigation-menus",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/navigation-menus/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

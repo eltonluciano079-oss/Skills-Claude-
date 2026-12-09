@@ -1,0 +1,15 @@
+{
+ "id": "ba9b73f4-dcfa-46ac-959f-ab85a9a32e63",
+ "name": "scouting-report-builder",
+ "namespace": "@OneWave-AI/claude-skills/scouting-report-builder",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/scouting-report-builder",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/scouting-report-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

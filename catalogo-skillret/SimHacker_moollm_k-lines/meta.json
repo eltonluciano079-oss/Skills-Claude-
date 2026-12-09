@@ -1,0 +1,15 @@
+{
+ "id": "81e2de8c-919c-42f3-a6d8-15c31591cd85",
+ "name": "protocol",
+ "namespace": "@SimHacker/moollm/k-lines",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/k-lines",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/k-lines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

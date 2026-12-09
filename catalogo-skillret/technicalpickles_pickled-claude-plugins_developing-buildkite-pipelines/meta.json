@@ -1,0 +1,15 @@
+{
+ "id": "fb30432c-9f38-4d49-b31c-b248aa229928",
+ "name": "developing-buildkite-pipelines",
+ "namespace": "@technicalpickles/pickled-claude-plugins/developing-buildkite-pipelines",
+ "author": "technicalpickles",
+ "license": "mit",
+ "repo": "technicalpickles/pickled-claude-plugins",
+ "source_url": "https://github.com/technicalpickles/pickled-claude-plugins/tree/main/plugins/ci-cd-tools/skills/developing-buildkite-pipelines",
+ "raw_url": "https://raw.githubusercontent.com/technicalpickles/pickled-claude-plugins/main/plugins/ci-cd-tools/skills/developing-buildkite-pipelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

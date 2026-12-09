@@ -1,0 +1,15 @@
+{
+ "id": "8c8b27ce-eb99-49c0-97a0-b6ce7ce91696",
+ "name": "webhook-integration",
+ "namespace": "@aj-geddes/useful-ai-prompts/webhook-integration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/webhook-integration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/webhook-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

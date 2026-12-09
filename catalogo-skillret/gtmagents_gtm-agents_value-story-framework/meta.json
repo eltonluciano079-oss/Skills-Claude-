@@ -1,0 +1,15 @@
+{
+ "id": "b5228992-e608-4b1d-8996-18a34a495d2a",
+ "name": "value-story-framework",
+ "namespace": "@gtmagents/gtm-agents/value-story-framework",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/enterprise-sales/skills/value-story-framework",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/enterprise-sales/skills/value-story-framework/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

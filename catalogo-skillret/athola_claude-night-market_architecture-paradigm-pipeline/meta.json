@@ -1,0 +1,15 @@
+{
+ "id": "50720c11-b05f-413f-8aff-a173ad2051ef",
+ "name": "architecture-paradigm-pipeline",
+ "namespace": "@athola/claude-night-market/architecture-paradigm-pipeline",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/archetypes/skills/architecture-paradigm-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/archetypes/skills/architecture-paradigm-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

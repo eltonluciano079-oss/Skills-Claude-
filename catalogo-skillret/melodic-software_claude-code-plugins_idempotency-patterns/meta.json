@@ -1,0 +1,15 @@
+{
+ "id": "083df084-75f0-4afa-ab7b-0606ed870836",
+ "name": "idempotency-patterns",
+ "namespace": "@melodic-software/claude-code-plugins/idempotency-patterns",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/idempotency-patterns",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/idempotency-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

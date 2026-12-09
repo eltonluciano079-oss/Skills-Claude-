@@ -1,0 +1,15 @@
+{
+ "id": "83d20d7f-b541-4fad-8218-2c688d8908b6",
+ "name": "council-review",
+ "namespace": "@amiable-dev/llm-council/council-review",
+ "author": "amiable-dev",
+ "license": "mit",
+ "repo": "amiable-dev/llm-council",
+ "source_url": "https://github.com/amiable-dev/llm-council/tree/master/.github/skills/council-review",
+ "raw_url": "https://raw.githubusercontent.com/amiable-dev/llm-council/master/.github/skills/council-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

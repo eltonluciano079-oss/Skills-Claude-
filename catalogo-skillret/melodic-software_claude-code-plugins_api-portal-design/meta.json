@@ -1,0 +1,15 @@
+{
+ "id": "460dcde4-75d8-467e-af5a-adb791f82008",
+ "name": "api-portal-design",
+ "namespace": "@melodic-software/claude-code-plugins/api-portal-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/documentation-standards/skills/api-portal-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/documentation-standards/skills/api-portal-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

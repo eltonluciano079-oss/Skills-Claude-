@@ -1,0 +1,15 @@
+{
+ "id": "bd3c7bfc-9f93-44a9-beda-9e03401feb8c",
+ "name": "obsidian2epub",
+ "namespace": "@Unintendedsideeffects/Agents/obsidian2epub",
+ "author": "Unintendedsideeffects",
+ "license": "mit",
+ "repo": "Unintendedsideeffects/Agents",
+ "source_url": "https://github.com/Unintendedsideeffects/Agents/tree/main/skills/obsidian2epub",
+ "raw_url": "https://raw.githubusercontent.com/Unintendedsideeffects/Agents/main/skills/obsidian2epub/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

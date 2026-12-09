@@ -1,0 +1,15 @@
+{
+ "id": "b016261f-b430-439c-96e0-548230ffeb27",
+ "name": "rust-dev-guidelines",
+ "namespace": "@ocn/zk-activity/rust-dev-guidelines",
+ "author": "ocn",
+ "license": "mit",
+ "repo": "ocn/zk-activity",
+ "source_url": "https://github.com/ocn/zk-activity/tree/main/.claude/skills/rust-dev-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/ocn/zk-activity/main/.claude/skills/rust-dev-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

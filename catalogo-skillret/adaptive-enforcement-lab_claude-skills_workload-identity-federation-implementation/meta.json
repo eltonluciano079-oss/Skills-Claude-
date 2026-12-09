@@ -1,0 +1,15 @@
+{
+ "id": "0641248d-a658-4b2e-a6cd-65767a8426aa",
+ "name": "workload-identity-federation-implementation",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/workload-identity-federation-implementation",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/workload-identity-federation-implementation",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/workload-identity-federation-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

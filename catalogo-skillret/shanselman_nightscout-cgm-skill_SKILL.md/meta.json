@@ -1,0 +1,15 @@
+{
+ "id": "ae06da96-d74b-484a-a7ca-1a1b3975cba8",
+ "name": "nightscout-cgm",
+ "namespace": "@shanselman/nightscout-cgm-skill/SKILL.md",
+ "author": "shanselman",
+ "license": "mit",
+ "repo": "shanselman/nightscout-cgm-skill",
+ "source_url": "https://github.com/shanselman/nightscout-cgm-skill/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/shanselman/nightscout-cgm-skill/master/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

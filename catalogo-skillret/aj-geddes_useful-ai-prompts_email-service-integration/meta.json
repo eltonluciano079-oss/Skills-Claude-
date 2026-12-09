@@ -1,0 +1,15 @@
+{
+ "id": "64f16153-619e-453a-a882-314ab6b0d98e",
+ "name": "email-service-integration",
+ "namespace": "@aj-geddes/useful-ai-prompts/email-service-integration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/email-service-integration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/email-service-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

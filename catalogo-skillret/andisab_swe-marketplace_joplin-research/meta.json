@@ -1,0 +1,15 @@
+{
+ "id": "33682800-c773-4022-b1a3-b1c2ee2b2931",
+ "name": "joplin-research",
+ "namespace": "@andisab/swe-marketplace/joplin-research",
+ "author": "andisab",
+ "license": "mit",
+ "repo": "andisab/swe-marketplace",
+ "source_url": "https://github.com/andisab/swe-marketplace/tree/main/plugins/research-team/skills/joplin-research",
+ "raw_url": "https://raw.githubusercontent.com/andisab/swe-marketplace/main/plugins/research-team/skills/joplin-research/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

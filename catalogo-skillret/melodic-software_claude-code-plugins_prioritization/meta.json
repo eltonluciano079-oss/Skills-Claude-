@@ -1,0 +1,15 @@
+{
+ "id": "be393c98-1756-40a3-87ba-9469e009cf0c",
+ "name": "prioritization",
+ "namespace": "@melodic-software/claude-code-plugins/prioritization",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/prioritization",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/prioritization/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "product_design"
+}

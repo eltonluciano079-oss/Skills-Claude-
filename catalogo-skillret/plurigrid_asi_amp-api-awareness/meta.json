@@ -1,0 +1,15 @@
+{
+ "id": "16769ffc-142c-4d1b-90cf-a3fda5911799",
+ "name": "amp-api-awareness",
+ "namespace": "@plurigrid/asi/amp-api-awareness",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/amp-api-awareness",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/amp-api-awareness/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

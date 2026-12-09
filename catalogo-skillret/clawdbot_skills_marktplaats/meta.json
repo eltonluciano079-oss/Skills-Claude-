@@ -1,0 +1,15 @@
+{
+ "id": "cd9640ae-f6bf-4da0-810d-6277efb4179b",
+ "name": "marktplaats",
+ "namespace": "@clawdbot/skills/marktplaats",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pvoo/marktplaats",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pvoo/marktplaats/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

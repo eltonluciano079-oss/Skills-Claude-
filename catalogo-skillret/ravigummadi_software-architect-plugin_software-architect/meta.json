@@ -1,0 +1,15 @@
+{
+ "id": "df56e1f2-b9a0-40e6-80f6-dbdcbb492831",
+ "name": "software-architect",
+ "namespace": "@ravigummadi/software-architect-plugin/software-architect",
+ "author": "ravigummadi",
+ "license": "mit",
+ "repo": "ravigummadi/software-architect-plugin",
+ "source_url": "https://github.com/ravigummadi/software-architect-plugin/tree/main/skills/software-architect",
+ "raw_url": "https://raw.githubusercontent.com/ravigummadi/software-architect-plugin/main/skills/software-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

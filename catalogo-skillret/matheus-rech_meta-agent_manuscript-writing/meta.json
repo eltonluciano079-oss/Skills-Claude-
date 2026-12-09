@@ -1,0 +1,15 @@
+{
+ "id": "c2acba4a-515d-479f-b419-b5ec7a9f5d63",
+ "name": "manuscript-writing",
+ "namespace": "@matheus-rech/meta-agent/manuscript-writing",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent",
+ "source_url": "https://github.com/matheus-rech/meta-agent/tree/main/.claude/skills/manuscript-writing",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent/main/.claude/skills/manuscript-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

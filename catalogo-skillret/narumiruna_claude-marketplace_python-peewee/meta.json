@@ -1,0 +1,15 @@
+{
+ "id": "b98932c8-8b06-4237-916f-759ce03fbd63",
+ "name": "python-peewee",
+ "namespace": "@narumiruna/claude-marketplace/python-peewee",
+ "author": "narumiruna",
+ "license": "mit",
+ "repo": "narumiruna/claude-marketplace",
+ "source_url": "https://github.com/narumiruna/claude-marketplace/tree/main/skills/python-peewee",
+ "raw_url": "https://raw.githubusercontent.com/narumiruna/claude-marketplace/main/skills/python-peewee/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

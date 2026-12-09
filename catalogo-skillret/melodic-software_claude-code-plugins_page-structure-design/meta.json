@@ -1,0 +1,15 @@
+{
+ "id": "5572ef75-f9d8-4435-ba55-34a93a4c2d8c",
+ "name": "page-structure-design",
+ "namespace": "@melodic-software/claude-code-plugins/page-structure-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/content-management-system/skills/page-structure-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/content-management-system/skills/page-structure-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

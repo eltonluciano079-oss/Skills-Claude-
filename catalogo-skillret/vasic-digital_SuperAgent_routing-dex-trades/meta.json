@@ -1,0 +1,15 @@
+{
+ "id": "cc7dcc66-a139-4b5c-a195-c04d3de78791",
+ "name": "routing-dex-trades",
+ "namespace": "@vasic-digital/SuperAgent/routing-dex-trades",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/crypto/dex-aggregator-router/routing-dex-trades",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/crypto/dex-aggregator-router/routing-dex-trades/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

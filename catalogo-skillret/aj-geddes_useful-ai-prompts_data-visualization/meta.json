@@ -1,0 +1,15 @@
+{
+ "id": "f947718d-333e-49c5-9240-91225a2e3655",
+ "name": "Data Visualization",
+ "namespace": "@aj-geddes/useful-ai-prompts/data-visualization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/data-visualization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/data-visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

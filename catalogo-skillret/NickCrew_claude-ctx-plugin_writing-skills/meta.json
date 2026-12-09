@@ -1,0 +1,15 @@
+{
+ "id": "0db22273-275d-481d-b210-83807de0b311",
+ "name": "writing-skills",
+ "namespace": "@NickCrew/claude-ctx-plugin/writing-skills",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/writing-skills",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/writing-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

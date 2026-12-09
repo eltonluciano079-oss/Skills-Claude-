@@ -1,0 +1,15 @@
+{
+ "id": "5de37816-770e-4272-9419-f470c707d965",
+ "name": "prompt-writer",
+ "namespace": "@rp1-run/rp1/prompt-writer",
+ "author": "rp1-run",
+ "license": "apache-2.0",
+ "repo": "rp1-run/rp1",
+ "source_url": "https://github.com/rp1-run/rp1/tree/main/plugins/utils/skills/prompt-writer",
+ "raw_url": "https://raw.githubusercontent.com/rp1-run/rp1/main/plugins/utils/skills/prompt-writer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

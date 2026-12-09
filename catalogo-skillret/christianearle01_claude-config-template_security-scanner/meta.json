@@ -1,0 +1,15 @@
+{
+ "id": "a0c84c3a-d116-4adc-85f6-66a8cd21e372",
+ "name": "security-scanner",
+ "namespace": "@christianearle01/claude-config-template/security-scanner",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/security-scanner",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/security-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

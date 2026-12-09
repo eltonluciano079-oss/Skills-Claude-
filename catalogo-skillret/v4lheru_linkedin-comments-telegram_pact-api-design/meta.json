@@ -1,0 +1,15 @@
+{
+ "id": "41ad0ffb-6f5e-4942-ab51-3073c92eacd9",
+ "name": "pact-api-design",
+ "namespace": "@v4lheru/linkedin-comments-telegram/pact-api-design",
+ "author": "v4lheru",
+ "license": "mit",
+ "repo": "v4lheru/linkedin-comments-telegram",
+ "source_url": "https://github.com/v4lheru/linkedin-comments-telegram/tree/main/.claude/skills/pact-api-design",
+ "raw_url": "https://raw.githubusercontent.com/v4lheru/linkedin-comments-telegram/main/.claude/skills/pact-api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7ca349f9-a7be-4f18-aa23-9ec22204b704",
+ "name": "empathic-expressions",
+ "namespace": "@SimHacker/moollm/empathic-expressions",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/empathic-expressions",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/empathic-expressions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

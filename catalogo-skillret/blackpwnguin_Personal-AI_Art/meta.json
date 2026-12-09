@@ -1,0 +1,15 @@
+{
+ "id": "24fb61c9-aa1e-4d06-9fa9-5cebeb08ba67",
+ "name": "art",
+ "namespace": "@blackpwnguin/Personal-AI/Art",
+ "author": "blackpwnguin",
+ "license": "mit",
+ "repo": "blackpwnguin/Personal-AI",
+ "source_url": "https://github.com/blackpwnguin/Personal-AI/tree/main/.claude/skills/Art",
+ "raw_url": "https://raw.githubusercontent.com/blackpwnguin/Personal-AI/main/.claude/skills/Art/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

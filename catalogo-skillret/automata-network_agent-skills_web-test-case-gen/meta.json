@@ -1,0 +1,15 @@
+{
+ "id": "2945a4e6-0244-4b78-b7c6-55a9af4d3121",
+ "name": "web-test-case-gen",
+ "namespace": "@automata-network/agent-skills/web-test-case-gen",
+ "author": "automata-network",
+ "license": "mit",
+ "repo": "automata-network/agent-skills",
+ "source_url": "https://github.com/automata-network/agent-skills/tree/main/web-test-case-gen",
+ "raw_url": "https://raw.githubusercontent.com/automata-network/agent-skills/main/web-test-case-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

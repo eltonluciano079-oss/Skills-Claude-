@@ -1,0 +1,15 @@
+{
+ "id": "a1044e97-a3c1-4802-bc18-7f65a32a67aa",
+ "name": "multi-source-data-merger",
+ "namespace": "@majiayu000/claude-skill-registry/multi-source-data-merger",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/multi-source-data-merger",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/multi-source-data-merger/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

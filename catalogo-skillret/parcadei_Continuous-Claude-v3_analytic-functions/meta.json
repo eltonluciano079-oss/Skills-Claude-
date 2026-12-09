@@ -1,0 +1,15 @@
+{
+ "id": "b4fa3e67-6e79-455d-a3ef-b82dd321fb82",
+ "name": "analytic-functions",
+ "namespace": "@parcadei/Continuous-Claude-v3/analytic-functions",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/complex-analysis/analytic-functions",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/complex-analysis/analytic-functions/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

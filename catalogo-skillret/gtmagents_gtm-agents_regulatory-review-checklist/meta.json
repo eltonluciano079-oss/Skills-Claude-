@@ -1,0 +1,15 @@
+{
+ "id": "5fc5b1c4-256d-4a0a-9743-77dc7bca9f79",
+ "name": "regulatory-review-checklist",
+ "namespace": "@gtmagents/gtm-agents/regulatory-review-checklist",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/healthcare-marketing/skills/regulatory-review-checklist",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/healthcare-marketing/skills/regulatory-review-checklist/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

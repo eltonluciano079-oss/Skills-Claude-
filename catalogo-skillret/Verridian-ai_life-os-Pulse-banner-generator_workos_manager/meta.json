@@ -1,0 +1,15 @@
+{
+ "id": "4c4b0486-781d-4970-b30b-c5f86eee9a6e",
+ "name": "WorkOS Manager",
+ "namespace": "@Verridian-ai/life-os-Pulse-banner-generator/workos_manager",
+ "author": "Verridian-ai",
+ "license": "apache-2.0",
+ "repo": "Verridian-ai/life-os-Pulse-banner-generator",
+ "source_url": "https://github.com/Verridian-ai/life-os-Pulse-banner-generator/tree/main/.claude/skills/workos_manager",
+ "raw_url": "https://raw.githubusercontent.com/Verridian-ai/life-os-Pulse-banner-generator/main/.claude/skills/workos_manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

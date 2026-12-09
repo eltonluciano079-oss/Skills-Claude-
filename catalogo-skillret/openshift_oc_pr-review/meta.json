@@ -1,0 +1,15 @@
+{
+ "id": "480da141-1ee9-4e3c-a0e0-ff5b3c6258ac",
+ "name": "PR Review",
+ "namespace": "@openshift/oc/pr-review",
+ "author": "openshift",
+ "license": "apache-2.0",
+ "repo": "openshift/oc",
+ "source_url": "https://github.com/openshift/oc/tree/main/.claude/skills/pr-review",
+ "raw_url": "https://raw.githubusercontent.com/openshift/oc/main/.claude/skills/pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

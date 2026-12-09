@@ -1,0 +1,15 @@
+{
+ "id": "53f016cf-0461-4746-acaf-583a1e1b36ea",
+ "name": "gh-sub-issue",
+ "namespace": "@codekiln/langstar/gh-sub-issue",
+ "author": "codekiln",
+ "license": "mit",
+ "repo": "codekiln/langstar",
+ "source_url": "https://github.com/codekiln/langstar/tree/main/.claude/skills/gh-sub-issue",
+ "raw_url": "https://raw.githubusercontent.com/codekiln/langstar/main/.claude/skills/gh-sub-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

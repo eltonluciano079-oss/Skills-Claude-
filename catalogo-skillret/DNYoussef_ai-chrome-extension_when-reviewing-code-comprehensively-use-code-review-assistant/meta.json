@@ -1,0 +1,15 @@
+{
+ "id": "92b64ae7-cc35-4274-b2bd-4022dc3f8509",
+ "name": "when-reviewing-code-comprehensively-use-code-review-assistant",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-reviewing-code-comprehensively-use-code-review-assistant",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/testing-quality/when-reviewing-code-comprehensively-use-code-review-assistant",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/testing-quality/when-reviewing-code-comprehensively-use-code-review-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

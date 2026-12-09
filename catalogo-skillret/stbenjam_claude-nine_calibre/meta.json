@@ -1,0 +1,15 @@
+{
+ "id": "dedad214-4048-40f9-9a0f-1b7f0ccd3103",
+ "name": "calibre",
+ "namespace": "@stbenjam/claude-nine/calibre",
+ "author": "stbenjam",
+ "license": "mit",
+ "repo": "stbenjam/claude-nine",
+ "source_url": "https://github.com/stbenjam/claude-nine/tree/main/plugins/books/skills/calibre",
+ "raw_url": "https://raw.githubusercontent.com/stbenjam/claude-nine/main/plugins/books/skills/calibre/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "database"
+}

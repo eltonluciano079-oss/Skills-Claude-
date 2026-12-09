@@ -1,0 +1,15 @@
+{
+ "id": "d4a5538a-5c73-4ef5-8887-abc0dabc752a",
+ "name": "dart-rules",
+ "namespace": "@jhosm/Dart-ACDC/dart-rules",
+ "author": "jhosm",
+ "license": "mit",
+ "repo": "jhosm/Dart-ACDC",
+ "source_url": "https://github.com/jhosm/Dart-ACDC/tree/main/.agent/skills/dart-rules",
+ "raw_url": "https://raw.githubusercontent.com/jhosm/Dart-ACDC/main/.agent/skills/dart-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

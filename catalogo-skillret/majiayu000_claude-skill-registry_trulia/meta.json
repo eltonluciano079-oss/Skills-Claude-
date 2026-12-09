@@ -1,0 +1,15 @@
+{
+ "id": "6400d8fd-ce3f-4c71-a6bb-7aeb25814919",
+ "name": "trulia",
+ "namespace": "@majiayu000/claude-skill-registry/trulia",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/trulia",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/trulia/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

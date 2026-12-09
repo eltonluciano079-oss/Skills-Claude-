@@ -1,0 +1,15 @@
+{
+ "id": "d861d3e0-4d83-4593-8cdf-c740faec6703",
+ "name": "review-bugs",
+ "namespace": "@doodledood/codex-workflow/review-bugs",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/skills/review-bugs",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/skills/review-bugs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

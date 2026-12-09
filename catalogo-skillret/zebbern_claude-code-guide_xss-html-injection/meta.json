@@ -1,0 +1,15 @@
+{
+ "id": "b5ff63d1-1c81-48fd-8b06-6dc59b18af4a",
+ "name": "Cross-Site Scripting and HTML Injection Testing",
+ "namespace": "@zebbern/claude-code-guide/xss-html-injection",
+ "author": "zebbern",
+ "license": "mit",
+ "repo": "zebbern/claude-code-guide",
+ "source_url": "https://github.com/zebbern/claude-code-guide/tree/main/skills/xss-html-injection",
+ "raw_url": "https://raw.githubusercontent.com/zebbern/claude-code-guide/main/skills/xss-html-injection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "security"
+}

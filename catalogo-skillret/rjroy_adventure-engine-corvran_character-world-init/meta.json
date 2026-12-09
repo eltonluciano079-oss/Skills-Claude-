@@ -1,0 +1,15 @@
+{
+ "id": "81a190e7-082e-4a22-9fa5-5666d2ac791f",
+ "name": "character-world-init",
+ "namespace": "@rjroy/adventure-engine-corvran/character-world-init",
+ "author": "rjroy",
+ "license": "mit",
+ "repo": "rjroy/adventure-engine-corvran",
+ "source_url": "https://github.com/rjroy/adventure-engine-corvran/tree/master/corvran/skills/character-world-init",
+ "raw_url": "https://raw.githubusercontent.com/rjroy/adventure-engine-corvran/master/corvran/skills/character-world-init/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

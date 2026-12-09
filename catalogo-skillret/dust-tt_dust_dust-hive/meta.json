@@ -1,0 +1,15 @@
+{
+ "id": "24ce000d-86a1-4cb7-b38e-7d8a82c66d06",
+ "name": "dust-hive",
+ "namespace": "@dust-tt/dust/dust-hive",
+ "author": "dust-tt",
+ "license": "mit",
+ "repo": "dust-tt/dust",
+ "source_url": "https://github.com/dust-tt/dust/tree/main/x/henry/dust-hive/.claude/skills/dust-hive",
+ "raw_url": "https://raw.githubusercontent.com/dust-tt/dust/main/x/henry/dust-hive/.claude/skills/dust-hive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

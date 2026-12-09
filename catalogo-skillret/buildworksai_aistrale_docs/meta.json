@@ -1,0 +1,15 @@
+{
+ "id": "273adf45-c0eb-48ae-9537-0f0f6a3ee7d7",
+ "name": "responsive-design",
+ "namespace": "@buildworksai/aistrale/docs",
+ "author": "buildworksai",
+ "license": "apache-2.0",
+ "repo": "buildworksai/aistrale",
+ "source_url": "https://github.com/buildworksai/aistrale/tree/main/docs",
+ "raw_url": "https://raw.githubusercontent.com/buildworksai/aistrale/main/docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2c257dd1-e978-492e-8a81-7dcea401aa38",
+ "name": "contact-hunter",
+ "namespace": "@OneWave-AI/claude-skills/contact-hunter",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/contact-hunter",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/contact-hunter/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

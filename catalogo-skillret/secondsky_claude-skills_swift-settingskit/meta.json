@@ -1,0 +1,15 @@
+{
+ "id": "45529ce9-953f-4f76-827d-4c1ef7bee278",
+ "name": "swift-settingskit",
+ "namespace": "@secondsky/claude-skills/swift-settingskit",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/swift-settingskit/skills/swift-settingskit",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/swift-settingskit/skills/swift-settingskit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

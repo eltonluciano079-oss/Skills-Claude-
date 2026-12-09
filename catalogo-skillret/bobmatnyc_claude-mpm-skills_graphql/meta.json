@@ -1,0 +1,15 @@
+{
+ "id": "ac6625ca-00f2-44ca-a4d7-073466f61b73",
+ "name": "graphql",
+ "namespace": "@bobmatnyc/claude-mpm-skills/graphql",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/universal/data/graphql",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/universal/data/graphql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

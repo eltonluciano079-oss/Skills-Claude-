@@ -1,0 +1,15 @@
+{
+ "id": "45531f08-004c-4609-a79a-984ef7485094",
+ "name": "use-case-2.0",
+ "namespace": "@melodic-software/claude-code-plugins/use-case-2.0",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/requirements-elicitation/skills/use-case-2.0",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/requirements-elicitation/skills/use-case-2.0/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

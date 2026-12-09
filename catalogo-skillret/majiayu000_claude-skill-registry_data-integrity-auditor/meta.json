@@ -1,0 +1,15 @@
+{
+ "id": "97662f78-440c-4e81-b9f9-5841233e6a0d",
+ "name": "data-integrity-auditor",
+ "namespace": "@majiayu000/claude-skill-registry/data-integrity-auditor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/data-integrity-auditor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/data-integrity-auditor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

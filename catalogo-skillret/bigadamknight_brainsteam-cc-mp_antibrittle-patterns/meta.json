@@ -1,0 +1,15 @@
+{
+ "id": "96ba6e25-da44-4a64-b83c-4a6b84206ea6",
+ "name": "antibrittle-patterns",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/antibrittle-patterns",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/antibrittle-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/antibrittle-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

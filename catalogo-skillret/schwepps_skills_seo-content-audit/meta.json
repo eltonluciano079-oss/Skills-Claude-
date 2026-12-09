@@ -1,0 +1,15 @@
+{
+ "id": "a1d50494-16d2-405d-83a1-6542d6607fa6",
+ "name": "seo-content-audit",
+ "namespace": "@schwepps/skills/seo-content-audit",
+ "author": "schwepps",
+ "license": "mit",
+ "repo": "schwepps/skills",
+ "source_url": "https://github.com/schwepps/skills/tree/main/seo-content-audit",
+ "raw_url": "https://raw.githubusercontent.com/schwepps/skills/main/seo-content-audit/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

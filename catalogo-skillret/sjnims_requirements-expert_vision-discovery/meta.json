@@ -1,0 +1,15 @@
+{
+ "id": "96fa4196-e48b-46f4-b66f-1e9e3508eedd",
+ "name": "vision-discovery",
+ "namespace": "@sjnims/requirements-expert/vision-discovery",
+ "author": "sjnims",
+ "license": "mit",
+ "repo": "sjnims/requirements-expert",
+ "source_url": "https://github.com/sjnims/requirements-expert/tree/main/plugins/requirements-expert/skills/vision-discovery",
+ "raw_url": "https://raw.githubusercontent.com/sjnims/requirements-expert/main/plugins/requirements-expert/skills/vision-discovery/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

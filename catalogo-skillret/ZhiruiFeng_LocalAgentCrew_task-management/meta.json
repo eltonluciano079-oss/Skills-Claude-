@@ -1,0 +1,15 @@
+{
+ "id": "181bc68e-6ccf-449a-bd25-d3e5d5c08d8c",
+ "name": "task-management",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/task-management",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/task-management",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/task-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

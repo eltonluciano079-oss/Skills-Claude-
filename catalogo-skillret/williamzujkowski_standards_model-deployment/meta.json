@@ -1,0 +1,15 @@
+{
+ "id": "dfb3b7f5-3421-4822-9965-a2eaaf05f619",
+ "name": "model-deployment",
+ "namespace": "@williamzujkowski/standards/model-deployment",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/ml-ai/model-deployment",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/ml-ai/model-deployment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ee88dc9-2c1e-4cd0-a783-f6633f732a13",
+ "name": "Bun Next.js",
+ "namespace": "@secondsky/claude-skills/bun-nextjs",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-nextjs",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-nextjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

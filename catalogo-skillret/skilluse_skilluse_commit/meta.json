@@ -1,0 +1,15 @@
+{
+ "id": "bbc5cbc1-a8d5-4dac-ada4-4d33b45652d8",
+ "name": "commit",
+ "namespace": "@skilluse/skilluse/commit",
+ "author": "skilluse",
+ "license": "mit",
+ "repo": "skilluse/skilluse",
+ "source_url": "https://github.com/skilluse/skilluse/tree/main/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/skilluse/skilluse/main/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "abec9d67-4821-4e4b-9aa7-f5648b0807d3",
+ "name": "wordpress-content-manager",
+ "namespace": "@majiayu000/claude-skill-registry/wordpress-content-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/wordpress-content-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/wordpress-content-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

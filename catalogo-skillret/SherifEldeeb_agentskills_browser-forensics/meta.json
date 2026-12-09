@@ -1,0 +1,15 @@
+{
+ "id": "45148cf2-a343-45ba-bd85-ac19c5847dea",
+ "name": "browser-forensics",
+ "namespace": "@SherifEldeeb/agentskills/browser-forensics",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/forensics/browser-forensics",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/forensics/browser-forensics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

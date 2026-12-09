@@ -1,0 +1,15 @@
+{
+ "id": "67b09aeb-c864-4839-90fd-14be67c3e94c",
+ "name": "flow-nexus-swarm",
+ "namespace": "@ruvnet/ruvector/flow-nexus-swarm",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/ruvector",
+ "source_url": "https://github.com/ruvnet/ruvector/tree/main/.claude/skills/flow-nexus-swarm",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/ruvector/main/.claude/skills/flow-nexus-swarm/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

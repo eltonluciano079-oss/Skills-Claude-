@@ -1,0 +1,15 @@
+{
+ "id": "a164f9e9-6f94-4a45-b7b0-58b02384e8c8",
+ "name": "agent-native-reviewer",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/agent-native-reviewer",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/agents/review/agent-native-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/agents/review/agent-native-reviewer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

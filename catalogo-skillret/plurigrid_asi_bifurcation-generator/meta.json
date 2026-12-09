@@ -1,0 +1,15 @@
+{
+ "id": "44293629-f921-46b5-8559-67340c761657",
+ "name": "bifurcation-generator",
+ "namespace": "@plurigrid/asi/bifurcation-generator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/bifurcation-generator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/bifurcation-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5abeda19-4778-4772-a7b9-45ad871ae2ee",
+ "name": "pairwise-ma-methodology",
+ "namespace": "@choxos/ITC-agents/pairwise-ma-methodology",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ITC-agents",
+ "source_url": "https://github.com/choxos/ITC-agents/tree/main/plugins/itc-modelling/skills/pairwise-ma-methodology",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ITC-agents/main/plugins/itc-modelling/skills/pairwise-ma-methodology/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

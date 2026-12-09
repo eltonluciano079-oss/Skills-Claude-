@@ -1,0 +1,15 @@
+{
+ "id": "9ef336a9-cb93-44c2-a1b4-02f16a0fa65b",
+ "name": "ultrawork",
+ "namespace": "@Yeachan-Heo/oh-my-claude-sisyphus/ultrawork",
+ "author": "Yeachan-Heo",
+ "license": "mit",
+ "repo": "Yeachan-Heo/oh-my-claude-sisyphus",
+ "source_url": "https://github.com/Yeachan-Heo/oh-my-claude-sisyphus/tree/main/skills/ultrawork",
+ "raw_url": "https://raw.githubusercontent.com/Yeachan-Heo/oh-my-claude-sisyphus/main/skills/ultrawork/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

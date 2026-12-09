@@ -1,0 +1,15 @@
+{
+ "id": "f48fa9a5-b626-42a4-8b23-3b3544c2ab6a",
+ "name": "snark-testing",
+ "namespace": "@mjohngreene/nockup-prover/snark-testing",
+ "author": "mjohngreene",
+ "license": "mit",
+ "repo": "mjohngreene/nockup-prover",
+ "source_url": "https://github.com/mjohngreene/nockup-prover/tree/master/.claude/skills/snark-testing",
+ "raw_url": "https://raw.githubusercontent.com/mjohngreene/nockup-prover/master/.claude/skills/snark-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6a3c1891-3495-4842-8e5e-1f6ed8479b90",
+ "name": "project-migrate",
+ "namespace": "@majiayu000/claude-skill-registry/project-migrate",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/project-migrate",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/project-migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a58e0e2c-6bb9-43e7-9fbb-7c7ea5d7b983",
+ "name": "create-skill",
+ "namespace": "@aucun6352/project-cheat-sheet/create-skill.md",
+ "author": "aucun6352",
+ "license": "mit",
+ "repo": "aucun6352/project-cheat-sheet",
+ "source_url": "https://github.com/aucun6352/project-cheat-sheet/tree/main/plugins/creator-suite/commands/create-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/aucun6352/project-cheat-sheet/main/plugins/creator-suite/commands/create-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

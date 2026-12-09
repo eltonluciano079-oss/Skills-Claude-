@@ -1,0 +1,15 @@
+{
+ "id": "c770165a-7ad2-41c0-85ca-912fd3aa960a",
+ "name": "prowler-mcp",
+ "namespace": "@prowler-cloud/prowler/prowler-mcp",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/prowler-mcp",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/prowler-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

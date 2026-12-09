@@ -1,0 +1,15 @@
+{
+ "id": "d2e71379-e501-4cb3-8af0-2aaa8ea868bf",
+ "name": "sql-splitter",
+ "namespace": "@HelgeSverre/sql-splitter/sql-splitter",
+ "author": "HelgeSverre",
+ "license": "mit",
+ "repo": "HelgeSverre/sql-splitter",
+ "source_url": "https://github.com/HelgeSverre/sql-splitter/tree/main/skills/sql-splitter",
+ "raw_url": "https://raw.githubusercontent.com/HelgeSverre/sql-splitter/main/skills/sql-splitter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "database"
+}

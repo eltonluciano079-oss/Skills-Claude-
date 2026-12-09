@@ -1,0 +1,15 @@
+{
+ "id": "c5be7990-b70f-4930-b2f7-90b44615e49e",
+ "name": "ctx:help",
+ "namespace": "@Shakes-tzd/contextune/intent-recognition",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/skills/intent-recognition",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/skills/intent-recognition/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

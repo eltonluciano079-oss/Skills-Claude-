@@ -1,0 +1,15 @@
+{
+ "id": "2769ccc8-88ee-4a19-a105-d81fb6224f37",
+ "name": "gh-cli",
+ "namespace": "@JamesPrial/go-reddit-api-wrapper/gh-cli",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/go-reddit-api-wrapper",
+ "source_url": "https://github.com/JamesPrial/go-reddit-api-wrapper/tree/main/.claude/skills/gh-cli",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/go-reddit-api-wrapper/main/.claude/skills/gh-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

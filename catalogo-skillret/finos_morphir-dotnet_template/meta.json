@@ -1,0 +1,15 @@
+{
+ "id": "1420a337-99e7-46d5-bb5c-164773968c2b",
+ "name": "{guru-id}",
+ "namespace": "@finos/morphir-dotnet/template",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir-dotnet",
+ "source_url": "https://github.com/finos/morphir-dotnet/tree/main/.claude/skills/template",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir-dotnet/main/.claude/skills/template/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3a02552a-8ec0-4233-8047-7c47630d173b",
+ "name": "experience-record",
+ "namespace": "@hscspring/create-vibe-app/experience-record",
+ "author": "hscspring",
+ "license": "apache-2.0",
+ "repo": "hscspring/create-vibe-app",
+ "source_url": "https://github.com/hscspring/create-vibe-app/tree/main/src/create_vibe_app/templates/vibe-default/skill/experience-record",
+ "raw_url": "https://raw.githubusercontent.com/hscspring/create-vibe-app/main/src/create_vibe_app/templates/vibe-default/skill/experience-record/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "775b48af-a7fb-4f5e-a61c-f682cee26dd9",
+ "name": "dbt-projects-snowflake-setup",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/dbt-projects-snowflake-setup",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/dbt-projects-snowflake-setup",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/dbt-projects-snowflake-setup/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

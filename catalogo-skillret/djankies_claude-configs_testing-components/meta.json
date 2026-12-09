@@ -1,0 +1,15 @@
+{
+ "id": "85fa509c-3260-498a-ad7d-747e16d2fb19",
+ "name": "testing-components",
+ "namespace": "@djankies/claude-configs/testing-components",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/testing-components",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/testing-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

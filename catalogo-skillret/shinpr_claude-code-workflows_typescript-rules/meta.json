@@ -1,0 +1,15 @@
+{
+ "id": "8efb5ea8-8c24-4dcb-9231-4ed5a5b4c23f",
+ "name": "typescript-rules",
+ "namespace": "@shinpr/claude-code-workflows/typescript-rules",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/typescript-rules",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/typescript-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

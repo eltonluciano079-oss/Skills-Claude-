@@ -1,0 +1,15 @@
+{
+ "id": "e8e70b70-2950-45b5-a19a-aebabb6ed078",
+ "name": "objective",
+ "namespace": "@dagster-io/erk/objective",
+ "author": "dagster-io",
+ "license": "mit",
+ "repo": "dagster-io/erk",
+ "source_url": "https://github.com/dagster-io/erk/tree/master/.claude/skills/objective",
+ "raw_url": "https://raw.githubusercontent.com/dagster-io/erk/master/.claude/skills/objective/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

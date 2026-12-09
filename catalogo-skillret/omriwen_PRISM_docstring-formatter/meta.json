@@ -1,0 +1,15 @@
+{
+ "id": "f36ed05b-76b3-474b-8f36-a1e0a557a2ac",
+ "name": "docstring-formatter",
+ "namespace": "@omriwen/PRISM/docstring-formatter",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/docstring-formatter",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/docstring-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

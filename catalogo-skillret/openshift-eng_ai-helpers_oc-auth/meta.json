@@ -1,0 +1,15 @@
+{
+ "id": "30ed2897-fcb2-443a-ad13-a124c751a3bb",
+ "name": "OC Authentication Helper",
+ "namespace": "@openshift-eng/ai-helpers/oc-auth",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/ci/skills/oc-auth",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/ci/skills/oc-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

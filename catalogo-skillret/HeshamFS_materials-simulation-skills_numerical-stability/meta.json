@@ -1,0 +1,15 @@
+{
+ "id": "2f35940e-94f2-4294-91d0-f19fa0e60700",
+ "name": "numerical-stability",
+ "namespace": "@HeshamFS/materials-simulation-skills/numerical-stability",
+ "author": "HeshamFS",
+ "license": "apache-2.0",
+ "repo": "HeshamFS/materials-simulation-skills",
+ "source_url": "https://github.com/HeshamFS/materials-simulation-skills/tree/main/skills/core-numerical/numerical-stability",
+ "raw_url": "https://raw.githubusercontent.com/HeshamFS/materials-simulation-skills/main/skills/core-numerical/numerical-stability/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

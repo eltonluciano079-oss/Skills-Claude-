@@ -1,0 +1,15 @@
+{
+ "id": "8e713e01-6c11-4303-b3ac-92857d090c2c",
+ "name": "database-patterns",
+ "namespace": "@Zate/cc-plugins/database-patterns",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/database-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/database-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "395dbc6b-fd27-4bb0-9a3e-30f581b46664",
+ "name": "docusaurus-config",
+ "namespace": "@codatio/codat-docs/docusaurus-config",
+ "author": "codatio",
+ "license": "apache-2.0",
+ "repo": "codatio/codat-docs",
+ "source_url": "https://github.com/codatio/codat-docs/tree/main/.claude/skills/docusaurus-config",
+ "raw_url": "https://raw.githubusercontent.com/codatio/codat-docs/main/.claude/skills/docusaurus-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

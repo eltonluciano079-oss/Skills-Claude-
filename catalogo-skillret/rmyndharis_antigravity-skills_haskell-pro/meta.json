@@ -1,0 +1,15 @@
+{
+ "id": "1f2b17fd-c8fc-44a2-9678-3e69b9a5e881",
+ "name": "haskell-pro",
+ "namespace": "@rmyndharis/antigravity-skills/haskell-pro",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/haskell-pro",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/haskell-pro/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

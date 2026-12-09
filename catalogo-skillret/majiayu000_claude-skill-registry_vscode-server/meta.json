@@ -1,0 +1,15 @@
+{
+ "id": "d906b3ba-19f9-4eae-8773-86b4ce6a692b",
+ "name": "vscode-server",
+ "namespace": "@majiayu000/claude-skill-registry/vscode-server",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/vscode-server",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/vscode-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f920d25-f430-40a4-a136-c0f1e6571c5a",
+ "name": "command-audit",
+ "namespace": "@majiayu000/claude-skill-registry/command-audit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/command-audit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/command-audit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

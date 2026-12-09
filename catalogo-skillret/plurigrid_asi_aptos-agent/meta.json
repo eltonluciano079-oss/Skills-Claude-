@@ -1,0 +1,15 @@
+{
+ "id": "9d2586a3-af7f-4d9b-8fdc-40661bab111f",
+ "name": "aptos-agent",
+ "namespace": "@plurigrid/asi/aptos-agent",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/aptos-agent",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/aptos-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

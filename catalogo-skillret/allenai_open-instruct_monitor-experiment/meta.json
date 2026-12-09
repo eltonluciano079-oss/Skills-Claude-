@@ -1,0 +1,15 @@
+{
+ "id": "801f5a29-8698-4a67-a100-4b4c022c2fe7",
+ "name": "monitor-experiment",
+ "namespace": "@allenai/open-instruct/monitor-experiment",
+ "author": "allenai",
+ "license": "apache-2.0",
+ "repo": "allenai/open-instruct",
+ "source_url": "https://github.com/allenai/open-instruct/tree/main/.claude/skills/monitor-experiment",
+ "raw_url": "https://raw.githubusercontent.com/allenai/open-instruct/main/.claude/skills/monitor-experiment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

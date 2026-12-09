@@ -1,0 +1,15 @@
+{
+ "id": "8712c273-fcf3-40f7-9e1c-b6fbb87ee792",
+ "name": "vercel-deploy",
+ "namespace": "@majiayu000/claude-skill-registry/vercel-deploy-claimable",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/vercel-deploy-claimable",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/vercel-deploy-claimable/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

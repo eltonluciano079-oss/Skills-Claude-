@@ -1,0 +1,15 @@
+{
+ "id": "1b668e95-7c03-455d-82c5-4fec78bbe603",
+ "name": "git-reference-manager",
+ "namespace": "@IndenScale/Typedown/git-reference-manager",
+ "author": "IndenScale",
+ "license": "mit",
+ "repo": "IndenScale/Typedown",
+ "source_url": "https://github.com/IndenScale/Typedown/tree/main/skills/git-reference-manager",
+ "raw_url": "https://raw.githubusercontent.com/IndenScale/Typedown/main/skills/git-reference-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

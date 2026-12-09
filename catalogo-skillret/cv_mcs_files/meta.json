@@ -1,0 +1,15 @@
+{
+ "id": "4aec94e1-4b34-4818-ab8c-f710acb25940",
+ "name": "mcs-control",
+ "namespace": "@cv/mcs/files",
+ "author": "cv",
+ "license": "mit",
+ "repo": "cv/mcs",
+ "source_url": "https://github.com/cv/mcs/tree/main/internal/skill/files",
+ "raw_url": "https://raw.githubusercontent.com/cv/mcs/main/internal/skill/files/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

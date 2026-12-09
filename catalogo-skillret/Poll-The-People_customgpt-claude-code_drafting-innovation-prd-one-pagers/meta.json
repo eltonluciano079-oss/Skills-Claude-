@@ -1,0 +1,15 @@
+{
+ "id": "1ec6bbc9-a141-4785-8a43-990b8d249cd5",
+ "name": "drafting-innovation-prd-one-pagers",
+ "namespace": "@Poll-The-People/customgpt-claude-code/drafting-innovation-prd-one-pagers",
+ "author": "Poll-The-People",
+ "license": "mit",
+ "repo": "Poll-The-People/customgpt-claude-code",
+ "source_url": "https://github.com/Poll-The-People/customgpt-claude-code/tree/main/.claude/skills/drafting-innovation-prd-one-pagers",
+ "raw_url": "https://raw.githubusercontent.com/Poll-The-People/customgpt-claude-code/main/.claude/skills/drafting-innovation-prd-one-pagers/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

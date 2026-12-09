@@ -1,0 +1,15 @@
+{
+ "id": "b029308a-2116-44ed-81a2-ddd162b89bf8",
+ "name": "renaming-services",
+ "namespace": "@coollabsio/coolify-docs/renaming-services",
+ "author": "coollabsio",
+ "license": "apache-2.0",
+ "repo": "coollabsio/coolify-docs",
+ "source_url": "https://github.com/coollabsio/coolify-docs/tree/v4.x/.claude/skills/renaming-services",
+ "raw_url": "https://raw.githubusercontent.com/coollabsio/coolify-docs/v4.x/.claude/skills/renaming-services/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "refactor",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a119c264-7390-4bf2-aa6f-7f1401a6104c",
+ "name": "chinese-zotero-import",
+ "namespace": "@majiayu000/claude-skill-registry/chinese-zotero-import",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/chinese-zotero-import",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/chinese-zotero-import/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3fd72a3e-a903-4383-9a50-b54bf2fc462b",
+ "name": "specification-validation",
+ "namespace": "@majiayu000/claude-skill-registry/specification-validation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/specification-validation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/specification-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

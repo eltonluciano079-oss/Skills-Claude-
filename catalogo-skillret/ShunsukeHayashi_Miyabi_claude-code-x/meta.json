@@ -1,0 +1,15 @@
+{
+ "id": "5acecd78-21bd-4191-8798-7eeb6a4b1e97",
+ "name": "Claude Code X - Autonomous Execution Subagent",
+ "namespace": "@ShunsukeHayashi/Miyabi/claude-code-x",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/packages/mcp-bundle/claude-plugins/miyabi-skills/skills/claude-code-x",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/packages/mcp-bundle/claude-plugins/miyabi-skills/skills/claude-code-x/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

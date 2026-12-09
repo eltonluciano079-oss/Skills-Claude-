@@ -1,0 +1,15 @@
+{
+ "id": "18f5b6ad-e1e9-45f7-904b-ca4c4d96f33c",
+ "name": "stars-we-prefer",
+ "namespace": "@block/ai-rules/stars-we-prefer",
+ "author": "block",
+ "license": "apache-2.0",
+ "repo": "block/ai-rules",
+ "source_url": "https://github.com/block/ai-rules/tree/main/Example/ai-rules/skills/stars-we-prefer",
+ "raw_url": "https://raw.githubusercontent.com/block/ai-rules/main/Example/ai-rules/skills/stars-we-prefer/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

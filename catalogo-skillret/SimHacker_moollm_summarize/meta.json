@@ -1,0 +1,15 @@
+{
+ "id": "d9778110-3afc-46a5-8515-98ab6b31406b",
+ "name": "summarize",
+ "namespace": "@SimHacker/moollm/summarize",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/summarize",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/summarize/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

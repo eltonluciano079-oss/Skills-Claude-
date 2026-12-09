@@ -1,0 +1,15 @@
+{
+ "id": "e347aba8-ef1a-4371-a655-a97d8bce91fa",
+ "name": "validating-setup-commands",
+ "namespace": "@arittr/spectacular/validating-setup-commands",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/validating-setup-commands",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/validating-setup-commands/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

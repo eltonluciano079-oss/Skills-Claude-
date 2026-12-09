@@ -1,0 +1,15 @@
+{
+ "id": "45820a4c-b5cd-485c-a280-a02791ed3096",
+ "name": "deepchem",
+ "namespace": "@lifangda/claude-plugins/deepchem",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/cheminformatics/deepchem",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/cheminformatics/deepchem/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

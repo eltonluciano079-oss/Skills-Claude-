@@ -1,0 +1,15 @@
+{
+ "id": "cbd63de7-8f09-44aa-8182-6fee8aae5fdc",
+ "name": "ab-test-setup",
+ "namespace": "@TerminalSkills/skills/ab-test-setup",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ab-test-setup",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ab-test-setup/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

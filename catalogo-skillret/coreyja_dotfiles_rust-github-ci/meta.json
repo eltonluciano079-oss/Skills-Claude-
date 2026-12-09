@@ -1,0 +1,15 @@
+{
+ "id": "02701bae-c7d7-4c81-a946-50cab0b8db59",
+ "name": "rust-github-ci",
+ "namespace": "@coreyja/dotfiles/rust-github-ci",
+ "author": "coreyja",
+ "license": "mit",
+ "repo": "coreyja/dotfiles",
+ "source_url": "https://github.com/coreyja/dotfiles/tree/main/.claude/skills/rust-github-ci",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/dotfiles/main/.claude/skills/rust-github-ci/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "395430b7-8b3d-4248-9827-33f2b0f49395",
+ "name": "redteam-plugin-development",
+ "namespace": "@promptfoo/promptfoo/skill.md",
+ "author": "promptfoo",
+ "license": "mit",
+ "repo": "promptfoo/promptfoo",
+ "source_url": "https://github.com/promptfoo/promptfoo/tree/main/.claude/skills/redteam-plugin-development/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/promptfoo/promptfoo/main/.claude/skills/redteam-plugin-development/skill.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

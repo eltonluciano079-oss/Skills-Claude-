@@ -1,0 +1,15 @@
+{
+ "id": "596bba1b-336c-457b-b0a8-006a6fcede41",
+ "name": "qdrant-vector-search",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/qdrant",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/15-rag/qdrant",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/15-rag/qdrant/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

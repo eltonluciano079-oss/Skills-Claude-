@@ -1,0 +1,15 @@
+{
+ "id": "824c90af-0d53-4279-9b28-2e0baa42258d",
+ "name": "tbd",
+ "namespace": "@jlevy/tbd/tbd",
+ "author": "jlevy",
+ "license": "mit",
+ "repo": "jlevy/tbd",
+ "source_url": "https://github.com/jlevy/tbd/tree/main/.claude/skills/tbd",
+ "raw_url": "https://raw.githubusercontent.com/jlevy/tbd/main/.claude/skills/tbd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

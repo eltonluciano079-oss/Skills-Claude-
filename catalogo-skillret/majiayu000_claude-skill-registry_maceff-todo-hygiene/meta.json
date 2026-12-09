@@ -1,0 +1,15 @@
+{
+ "id": "d32128ab-b904-422c-b4e7-2456549facd7",
+ "name": "maceff-todo-hygiene",
+ "namespace": "@majiayu000/claude-skill-registry/maceff-todo-hygiene",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/maceff-todo-hygiene",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/maceff-todo-hygiene/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

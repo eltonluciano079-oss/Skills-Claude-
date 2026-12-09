@@ -1,0 +1,15 @@
+{
+ "id": "5b933902-e22b-46a5-b052-4416a8fce57f",
+ "name": "commit",
+ "namespace": "@davila7/claude-code-templates/commit",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/sentry/commit",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/sentry/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

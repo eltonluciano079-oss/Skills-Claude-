@@ -1,0 +1,15 @@
+{
+ "id": "a7ea49bb-d7db-4a68-bfef-acce9a6e4c27",
+ "name": "Managing Cross-Repository Configuration",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/cross-repo-config",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/cross-repo-config",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/cross-repo-config/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

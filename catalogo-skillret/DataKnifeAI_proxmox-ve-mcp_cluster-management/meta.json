@@ -1,0 +1,15 @@
+{
+ "id": "5083b307-24a7-4e81-a0a7-1a994c986a67",
+ "name": "cluster-management",
+ "namespace": "@DataKnifeAI/proxmox-ve-mcp/cluster-management",
+ "author": "DataKnifeAI",
+ "license": "mit",
+ "repo": "DataKnifeAI/proxmox-ve-mcp",
+ "source_url": "https://github.com/DataKnifeAI/proxmox-ve-mcp/tree/main/.github/skills/cluster-management",
+ "raw_url": "https://raw.githubusercontent.com/DataKnifeAI/proxmox-ve-mcp/main/.github/skills/cluster-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

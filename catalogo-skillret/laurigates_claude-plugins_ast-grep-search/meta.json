@@ -1,0 +1,15 @@
+{
+ "id": "4fe27a1c-dbf3-4366-b899-c5fef09e3e17",
+ "name": "ast-grep Search",
+ "namespace": "@laurigates/claude-plugins/ast-grep-search",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/code-quality-plugin/skills/ast-grep-search",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/code-quality-plugin/skills/ast-grep-search/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

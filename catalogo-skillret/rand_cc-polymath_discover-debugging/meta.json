@@ -1,0 +1,15 @@
+{
+ "id": "527fecb5-f5b1-4aae-85ec-f6057cf26590",
+ "name": "discover-debugging",
+ "namespace": "@rand/cc-polymath/discover-debugging",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-debugging",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9ab9419a-ef1b-444b-8f84-b0847055f3ac",
+ "name": "authoring-user-stories",
+ "namespace": "@deepeshBodh/human-in-loop/authoring-user-stories",
+ "author": "deepeshBodh",
+ "license": "mit",
+ "repo": "deepeshBodh/human-in-loop",
+ "source_url": "https://github.com/deepeshBodh/human-in-loop/tree/main/plugins/humaninloop/skills/authoring-user-stories",
+ "raw_url": "https://raw.githubusercontent.com/deepeshBodh/human-in-loop/main/plugins/humaninloop/skills/authoring-user-stories/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

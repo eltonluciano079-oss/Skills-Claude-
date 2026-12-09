@@ -1,0 +1,15 @@
+{
+ "id": "9bde400c-d24f-48be-9782-cb683b16e265",
+ "name": "lasalle-invariance",
+ "namespace": "@plurigrid/asi/lasalle-invariance",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/lasalle-invariance",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/lasalle-invariance/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cb17a332-9711-498d-af85-c7ccc4d810fe",
+ "name": "github-copilot-agent-tips-and-tricks",
+ "namespace": "@githubnext/gh-aw/github-copilot-agent-tips-and-tricks",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/github-copilot-agent-tips-and-tricks",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/github-copilot-agent-tips-and-tricks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

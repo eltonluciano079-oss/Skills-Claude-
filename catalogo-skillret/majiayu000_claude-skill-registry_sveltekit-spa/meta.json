@@ -1,0 +1,15 @@
+{
+ "id": "1b91b614-ccd8-476a-abd8-1339c0faa1a7",
+ "name": "sveltekit-spa",
+ "namespace": "@majiayu000/claude-skill-registry/sveltekit-spa",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sveltekit-spa",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sveltekit-spa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

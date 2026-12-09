@@ -1,0 +1,15 @@
+{
+ "id": "52b5a95c-f7f5-4a55-a782-8e0ff37a7e9f",
+ "name": "threat-model-generator",
+ "namespace": "@patricio0312rev/skillset/threat-model-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/security/threat-model-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/security/threat-model-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

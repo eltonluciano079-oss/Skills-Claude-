@@ -1,0 +1,15 @@
+{
+ "id": "c7f0177c-1d11-49a4-97ba-71fb444c4287",
+ "name": "spec-validation",
+ "namespace": "@jmanhype/speckit/spec-validation",
+ "author": "jmanhype",
+ "license": "mit",
+ "repo": "jmanhype/speckit",
+ "source_url": "https://github.com/jmanhype/speckit/tree/main/.claude/skills/spec-validation",
+ "raw_url": "https://raw.githubusercontent.com/jmanhype/speckit/main/.claude/skills/spec-validation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

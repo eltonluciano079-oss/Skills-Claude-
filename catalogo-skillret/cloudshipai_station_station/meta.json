@@ -1,0 +1,15 @@
+{
+ "id": "5c80b3d1-a702-465c-86d5-2d84a5ccb728",
+ "name": "station",
+ "namespace": "@cloudshipai/station/station",
+ "author": "cloudshipai",
+ "license": "apache-2.0",
+ "repo": "cloudshipai/station",
+ "source_url": "https://github.com/cloudshipai/station/tree/main/claude-code-plugin/skills/station",
+ "raw_url": "https://raw.githubusercontent.com/cloudshipai/station/main/claude-code-plugin/skills/station/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

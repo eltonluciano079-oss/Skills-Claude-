@@ -1,0 +1,15 @@
+{
+ "id": "2da3301b-fa07-4c61-bb49-29a27147b25e",
+ "name": "atlas-full",
+ "namespace": "@ajstack22/StackMap/atlas-full",
+ "author": "ajstack22",
+ "license": "mit",
+ "repo": "ajstack22/StackMap",
+ "source_url": "https://github.com/ajstack22/StackMap/tree/main/atlas-skills-generic/atlas-full",
+ "raw_url": "https://raw.githubusercontent.com/ajstack22/StackMap/main/atlas-skills-generic/atlas-full/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

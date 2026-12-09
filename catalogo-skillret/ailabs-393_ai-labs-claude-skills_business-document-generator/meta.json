@@ -1,0 +1,15 @@
+{
+ "id": "354fca8a-e4d7-4941-b1a1-a0469de38ac9",
+ "name": "business-document-generator",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/business-document-generator",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/business-document-generator",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/business-document-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

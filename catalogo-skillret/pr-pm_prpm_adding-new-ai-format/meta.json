@@ -1,0 +1,15 @@
+{
+ "id": "a65aaffc-cd2d-4feb-ac95-a6dc956bccff",
+ "name": "adding-new-ai-format",
+ "namespace": "@pr-pm/prpm/adding-new-ai-format",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/adding-new-ai-format",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/adding-new-ai-format/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

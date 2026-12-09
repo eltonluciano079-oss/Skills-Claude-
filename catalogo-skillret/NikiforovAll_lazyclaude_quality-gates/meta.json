@@ -1,0 +1,15 @@
+{
+ "id": "308a70ad-2ee8-4647-894c-7e983ddbd356",
+ "name": "quality-gates",
+ "namespace": "@NikiforovAll/lazyclaude/quality-gates",
+ "author": "NikiforovAll",
+ "license": "mit",
+ "repo": "NikiforovAll/lazyclaude",
+ "source_url": "https://github.com/NikiforovAll/lazyclaude/tree/main/.claude/skills/quality-gates",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/lazyclaude/main/.claude/skills/quality-gates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

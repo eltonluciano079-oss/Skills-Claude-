@@ -1,0 +1,15 @@
+{
+ "id": "ac1d4d1a-4b96-4097-8da9-c4ce02830eae",
+ "name": "space-entities-expert",
+ "namespace": "@Official-MoonDao/LORS/space-entities",
+ "author": "Official-MoonDao",
+ "license": "mit",
+ "repo": "Official-MoonDao/LORS",
+ "source_url": "https://github.com/Official-MoonDao/LORS/tree/main/skills/space-entities",
+ "raw_url": "https://raw.githubusercontent.com/Official-MoonDao/LORS/main/skills/space-entities/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

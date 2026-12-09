@@ -1,0 +1,15 @@
+{
+ "id": "c2bd920b-b253-4f59-aa01-1d6fc7b49645",
+ "name": "mflux-debugging",
+ "namespace": "@filipstrand/mflux/mflux-debugging",
+ "author": "filipstrand",
+ "license": "mit",
+ "repo": "filipstrand/mflux",
+ "source_url": "https://github.com/filipstrand/mflux/tree/main/.cursor/skills/mflux-debugging",
+ "raw_url": "https://raw.githubusercontent.com/filipstrand/mflux/main/.cursor/skills/mflux-debugging/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

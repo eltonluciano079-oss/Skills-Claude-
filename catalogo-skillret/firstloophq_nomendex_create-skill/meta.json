@@ -1,0 +1,15 @@
+{
+ "id": "8103d275-6cf6-480e-9d0e-5fc51902cfa0",
+ "name": "create-skill",
+ "namespace": "@firstloophq/nomendex/create-skill",
+ "author": "firstloophq",
+ "license": "mit",
+ "repo": "firstloophq/nomendex",
+ "source_url": "https://github.com/firstloophq/nomendex/tree/main/.claude/skills/create-skill",
+ "raw_url": "https://raw.githubusercontent.com/firstloophq/nomendex/main/.claude/skills/create-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

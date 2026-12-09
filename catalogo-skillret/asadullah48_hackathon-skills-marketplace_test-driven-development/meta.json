@@ -1,0 +1,15 @@
+{
+ "id": "5bca2dda-2a5e-471f-9b41-7b2eae64bf1d",
+ "name": "test-driven-development",
+ "namespace": "@asadullah48/hackathon-skills-marketplace/test-driven-development",
+ "author": "asadullah48",
+ "license": "mit",
+ "repo": "asadullah48/hackathon-skills-marketplace",
+ "source_url": "https://github.com/asadullah48/hackathon-skills-marketplace/tree/main/skills/development-workflows/test-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/asadullah48/hackathon-skills-marketplace/main/skills/development-workflows/test-driven-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

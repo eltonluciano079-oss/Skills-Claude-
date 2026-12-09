@@ -1,0 +1,15 @@
+{
+ "id": "8d3822d4-3453-4a6c-82e8-d09236007041",
+ "name": "convert-elm-elixir",
+ "namespace": "@majiayu000/claude-skill-registry/convert-elm-elixir",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convert-elm-elixir",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convert-elm-elixir/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1046beb3-2b50-4882-9a2c-a4e5e997d723",
+ "name": "local-eks-development",
+ "namespace": "@Lobbi-Docs/claude/local-eks-development",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/aws-eks-helm-keycloak/skills/local-eks-development",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/aws-eks-helm-keycloak/skills/local-eks-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

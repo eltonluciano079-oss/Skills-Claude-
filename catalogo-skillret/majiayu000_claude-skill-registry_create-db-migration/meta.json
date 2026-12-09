@@ -1,0 +1,15 @@
+{
+ "id": "df3c7014-3c54-4b23-8237-f565cafb4f6b",
+ "name": "create-db-migration",
+ "namespace": "@majiayu000/claude-skill-registry/create-db-migration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/create-db-migration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/create-db-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

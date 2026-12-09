@@ -1,0 +1,15 @@
+{
+ "id": "b0579f1a-6145-4a8c-b86b-a74924707ce1",
+ "name": "team-topology-design",
+ "namespace": "@majiayu000/claude-skill-registry/team-topology-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/team-topology-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/team-topology-design/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

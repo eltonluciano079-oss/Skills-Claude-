@@ -1,0 +1,15 @@
+{
+ "id": "d97d9b53-284c-4f5b-b1fa-727ab1d7ead8",
+ "name": "blender-animation",
+ "namespace": "@TerminalSkills/skills/blender-animation",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/blender-animation",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/blender-animation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

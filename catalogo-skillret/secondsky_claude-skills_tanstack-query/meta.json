@@ -1,0 +1,15 @@
+{
+ "id": "23739cdb-d971-433e-b8d5-a377fed0f2ef",
+ "name": "tanstack-query",
+ "namespace": "@secondsky/claude-skills/tanstack-query",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/tanstack-query/skills/tanstack-query",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

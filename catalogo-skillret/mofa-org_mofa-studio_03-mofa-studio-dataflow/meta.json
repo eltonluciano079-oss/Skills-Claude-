@@ -1,0 +1,15 @@
+{
+ "id": "63dae19b-7a3f-4187-bbe5-767f60d052d4",
+ "name": "03-mofa-studio-dataflow",
+ "namespace": "@mofa-org/mofa-studio/03-mofa-studio-dataflow",
+ "author": "mofa-org",
+ "license": "apache-2.0",
+ "repo": "mofa-org/mofa-studio",
+ "source_url": "https://github.com/mofa-org/mofa-studio/tree/main/skills/03-mofa-studio-dataflow",
+ "raw_url": "https://raw.githubusercontent.com/mofa-org/mofa-studio/main/skills/03-mofa-studio-dataflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

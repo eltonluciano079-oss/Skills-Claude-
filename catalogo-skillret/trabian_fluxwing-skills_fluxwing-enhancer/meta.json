@@ -1,0 +1,15 @@
+{
+ "id": "d5478bb3-6d76-4429-882a-ebcbd302c2a3",
+ "name": "Fluxwing Enhancer",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-enhancer",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-enhancer",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-enhancer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

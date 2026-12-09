@@ -1,0 +1,15 @@
+{
+ "id": "26a3c04a-9034-4fd7-ab31-51d74c2370bc",
+ "name": "agentuity-cli-cloud-env-import",
+ "namespace": "@majiayu000/claude-skill-registry/agentuity-cli-cloud-env-import",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/agentuity-cli-cloud-env-import",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/agentuity-cli-cloud-env-import/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

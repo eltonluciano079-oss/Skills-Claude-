@@ -1,0 +1,15 @@
+{
+ "id": "c5e1857f-f249-4a72-b95c-ee70b46878bc",
+ "name": "git-workflow-manager",
+ "namespace": "@serejaris/ris-claude-code/git-workflow-manager",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/git-workflow-manager",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/git-workflow-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

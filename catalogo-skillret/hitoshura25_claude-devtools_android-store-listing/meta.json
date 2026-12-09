@@ -1,0 +1,15 @@
+{
+ "id": "f631dff1-b598-41ab-aefc-a1fd6933a75c",
+ "name": "android-store-listing",
+ "namespace": "@hitoshura25/claude-devtools/android-store-listing",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-store-listing",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-store-listing/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "mobile"
+}

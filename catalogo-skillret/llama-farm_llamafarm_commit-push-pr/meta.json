@@ -1,0 +1,15 @@
+{
+ "id": "79acc841-ca20-402e-8b56-6697fd19287d",
+ "name": "commit-push-pr",
+ "namespace": "@llama-farm/llamafarm/commit-push-pr",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/commit-push-pr",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/commit-push-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

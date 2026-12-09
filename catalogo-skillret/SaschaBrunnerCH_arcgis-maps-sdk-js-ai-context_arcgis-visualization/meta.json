@@ -1,0 +1,15 @@
+{
+ "id": "9e58102b-9c25-4af4-bed9-e75bc2a47d8d",
+ "name": "arcgis-visualization",
+ "namespace": "@SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context/arcgis-visualization",
+ "author": "SaschaBrunnerCH",
+ "license": "mit",
+ "repo": "SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context",
+ "source_url": "https://github.com/SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context/tree/master/contexts/4.34/skills/arcgis-visualization",
+ "raw_url": "https://raw.githubusercontent.com/SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context/master/contexts/4.34/skills/arcgis-visualization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

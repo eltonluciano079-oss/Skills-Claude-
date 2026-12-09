@@ -1,0 +1,15 @@
+{
+ "id": "ee79b245-3d47-4fbd-a4b8-ab03f9095ed4",
+ "name": "systematic-review",
+ "namespace": "@poemswe/co-researcher/systematic-review",
+ "author": "poemswe",
+ "license": "mit",
+ "repo": "poemswe/co-researcher",
+ "source_url": "https://github.com/poemswe/co-researcher/tree/main/skills/systematic-review",
+ "raw_url": "https://raw.githubusercontent.com/poemswe/co-researcher/main/skills/systematic-review/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

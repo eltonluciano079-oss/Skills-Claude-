@@ -1,0 +1,15 @@
+{
+ "id": "9b49a0f5-29a0-44c8-af67-b2f7296b1454",
+ "name": "epistemic-rendering",
+ "namespace": "@SyntaxAsSpiral/zk-context-vault/epistemic-rendering",
+ "author": "SyntaxAsSpiral",
+ "license": "mit",
+ "repo": "SyntaxAsSpiral/zk-context-vault",
+ "source_url": "https://github.com/SyntaxAsSpiral/zk-context-vault/tree/master/skills/epistemic-rendering",
+ "raw_url": "https://raw.githubusercontent.com/SyntaxAsSpiral/zk-context-vault/master/skills/epistemic-rendering/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

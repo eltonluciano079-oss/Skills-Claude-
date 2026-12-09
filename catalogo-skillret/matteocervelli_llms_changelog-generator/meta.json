@@ -1,0 +1,15 @@
+{
+ "id": "8b5f3b79-a9dc-4627-b5c4-512af6fc033f",
+ "name": "changelog-generator",
+ "namespace": "@matteocervelli/llms/changelog-generator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/changelog-generator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/changelog-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

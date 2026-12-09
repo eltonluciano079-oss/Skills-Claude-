@@ -1,0 +1,15 @@
+{
+ "id": "2c8851b2-e130-41ed-ac9c-946ea36dd84a",
+ "name": "pr-reviewer",
+ "namespace": "@Lordjiggy/claude-code-marketplace/pr-reviewer",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/devops/pr-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/devops/pr-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

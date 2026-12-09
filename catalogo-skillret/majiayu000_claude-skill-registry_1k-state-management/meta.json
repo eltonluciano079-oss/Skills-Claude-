@@ -1,0 +1,15 @@
+{
+ "id": "3727b3ea-66c8-49c6-bf4e-ea9bdc114db8",
+ "name": "1k-state-management",
+ "namespace": "@majiayu000/claude-skill-registry/1k-state-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/1k-state-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/1k-state-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

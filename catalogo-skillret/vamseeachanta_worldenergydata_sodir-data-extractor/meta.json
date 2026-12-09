@@ -1,0 +1,15 @@
+{
+ "id": "5380a25b-8af2-4da0-a91f-df1f98749d07",
+ "name": "sodir-data-extractor",
+ "namespace": "@vamseeachanta/worldenergydata/sodir-data-extractor",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/sodir-data-extractor",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/sodir-data-extractor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

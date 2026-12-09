@@ -1,0 +1,15 @@
+{
+ "id": "d6a34161-8890-4afd-9dfb-f4b328a3c9e1",
+ "name": "reviewing-tailwind-patterns",
+ "namespace": "@djankies/claude-configs/reviewing-tailwind-patterns",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/tailwind-4/skills/reviewing-tailwind-patterns",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/tailwind-4/skills/reviewing-tailwind-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

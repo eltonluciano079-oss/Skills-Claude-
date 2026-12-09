@@ -1,0 +1,15 @@
+{
+ "id": "1d5616f6-04bd-46ed-aeb9-859001f5bb17",
+ "name": "opa-pod-security-templates",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/opa-pod-security-templates",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/opa-pod-security-templates",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/opa-pod-security-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

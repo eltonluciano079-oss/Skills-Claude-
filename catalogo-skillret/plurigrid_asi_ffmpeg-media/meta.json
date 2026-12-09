@@ -1,0 +1,15 @@
+{
+ "id": "56ee8d2f-3ba2-4199-bcd4-ad74b1ea13ea",
+ "name": "ffmpeg-media",
+ "namespace": "@plurigrid/asi/ffmpeg-media",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ffmpeg-media",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ffmpeg-media/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

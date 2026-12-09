@@ -1,0 +1,15 @@
+{
+ "id": "cdf33e07-e5e5-470f-86cd-6f1987ce48c2",
+ "name": "bug-triage",
+ "namespace": "@jMerta/codex-skills/bug-triage",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/bug-triage",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/bug-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

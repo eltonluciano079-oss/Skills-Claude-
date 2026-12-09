@@ -1,0 +1,15 @@
+{
+ "id": "2800e9cb-3456-42c3-a3ee-c77f7cda31e2",
+ "name": "audio-production",
+ "namespace": "@travisjneuman/.claude/audio-production",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/audio-production",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/audio-production/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

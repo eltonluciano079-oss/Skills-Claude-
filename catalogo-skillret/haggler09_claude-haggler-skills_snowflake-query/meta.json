@@ -1,0 +1,15 @@
+{
+ "id": "019d0b05-6fd5-4ecb-9848-fbcd598fd164",
+ "name": "snowflake-query",
+ "namespace": "@haggler09/claude-haggler-skills/snowflake-query",
+ "author": "haggler09",
+ "license": "mit",
+ "repo": "haggler09/claude-haggler-skills",
+ "source_url": "https://github.com/haggler09/claude-haggler-skills/tree/master/skills/snowflake-query",
+ "raw_url": "https://raw.githubusercontent.com/haggler09/claude-haggler-skills/master/skills/snowflake-query/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

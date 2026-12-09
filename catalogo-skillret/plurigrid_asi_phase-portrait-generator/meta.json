@@ -1,0 +1,15 @@
+{
+ "id": "ec06e7e5-585b-46da-938c-9bf64ca9da65",
+ "name": "phase-portrait-generator",
+ "namespace": "@plurigrid/asi/phase-portrait-generator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/phase-portrait-generator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/phase-portrait-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

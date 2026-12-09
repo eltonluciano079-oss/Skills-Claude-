@@ -1,0 +1,15 @@
+{
+ "id": "bebc434f-d795-4fb6-bb86-a889a1b9dc74",
+ "name": "reclaim-tasks",
+ "namespace": "@benjaminjackson/reclaim-skills/reclaim-tasks",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/reclaim-skills",
+ "source_url": "https://github.com/benjaminjackson/reclaim-skills/tree/main/reclaim-tasks",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/reclaim-skills/main/reclaim-tasks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

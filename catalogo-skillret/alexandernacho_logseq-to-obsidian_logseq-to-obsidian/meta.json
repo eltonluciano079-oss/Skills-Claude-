@@ -1,0 +1,15 @@
+{
+ "id": "46a80d0d-1b4e-47ac-8b8e-e53b237d5203",
+ "name": "logseq-to-obsidian",
+ "namespace": "@alexandernacho/logseq-to-obsidian/logseq-to-obsidian",
+ "author": "alexandernacho",
+ "license": "mit",
+ "repo": "alexandernacho/logseq-to-obsidian",
+ "source_url": "https://github.com/alexandernacho/logseq-to-obsidian/tree/main/.claude/skills/logseq-to-obsidian",
+ "raw_url": "https://raw.githubusercontent.com/alexandernacho/logseq-to-obsidian/main/.claude/skills/logseq-to-obsidian/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

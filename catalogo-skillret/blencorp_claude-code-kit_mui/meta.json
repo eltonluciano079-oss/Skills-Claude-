@@ -1,0 +1,15 @@
+{
+ "id": "6317a346-f9aa-412a-8e71-8ff1b4d60c08",
+ "name": "mui",
+ "namespace": "@blencorp/claude-code-kit/mui",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/mui/skills/mui",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/mui/skills/mui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

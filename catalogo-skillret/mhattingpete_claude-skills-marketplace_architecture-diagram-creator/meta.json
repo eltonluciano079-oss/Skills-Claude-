@@ -1,0 +1,15 @@
+{
+ "id": "be3c2263-6dc8-424d-96d2-d978fd8d255f",
+ "name": "architecture-diagram-creator",
+ "namespace": "@mhattingpete/claude-skills-marketplace/architecture-diagram-creator",
+ "author": "mhattingpete",
+ "license": "apache-2.0",
+ "repo": "mhattingpete/claude-skills-marketplace",
+ "source_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/visual-documentation-plugin/skills/architecture-diagram-creator",
+ "raw_url": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/visual-documentation-plugin/skills/architecture-diagram-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

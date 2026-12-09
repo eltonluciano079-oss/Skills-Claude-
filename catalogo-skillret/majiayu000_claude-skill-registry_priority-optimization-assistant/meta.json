@@ -1,0 +1,15 @@
+{
+ "id": "52f415ed-31f3-41a2-843c-2031c77ff8fb",
+ "name": "priority-optimization-assistant",
+ "namespace": "@majiayu000/claude-skill-registry/priority-optimization-assistant",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/priority-optimization-assistant",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/priority-optimization-assistant/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

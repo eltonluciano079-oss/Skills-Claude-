@@ -1,0 +1,15 @@
+{
+ "id": "f5438dad-49eb-4d20-b407-3cc9ca9f8765",
+ "name": "koan-vector-migration",
+ "namespace": "@sylin-org/koan-framework/vector-migration",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/vector-migration",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/vector-migration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

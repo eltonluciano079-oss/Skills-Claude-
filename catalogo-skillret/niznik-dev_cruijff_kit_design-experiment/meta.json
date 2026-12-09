@@ -1,0 +1,15 @@
+{
+ "id": "6a217d3f-c5b8-4d3a-afa6-2f3ac8142166",
+ "name": "design-experiment",
+ "namespace": "@niznik-dev/cruijff_kit/design-experiment",
+ "author": "niznik-dev",
+ "license": "mit",
+ "repo": "niznik-dev/cruijff_kit",
+ "source_url": "https://github.com/niznik-dev/cruijff_kit/tree/main/.claude/skills/design-experiment",
+ "raw_url": "https://raw.githubusercontent.com/niznik-dev/cruijff_kit/main/.claude/skills/design-experiment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

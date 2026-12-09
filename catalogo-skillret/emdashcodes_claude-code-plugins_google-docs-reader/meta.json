@@ -1,0 +1,15 @@
+{
+ "id": "2897d4e7-dba1-4783-a8de-2a05c76705e1",
+ "name": "google-docs-reader",
+ "namespace": "@emdashcodes/claude-code-plugins/google-docs-reader",
+ "author": "emdashcodes",
+ "license": "mit",
+ "repo": "emdashcodes/claude-code-plugins",
+ "source_url": "https://github.com/emdashcodes/claude-code-plugins/tree/trunk/plugins/google-docs-reader/skills/google-docs-reader",
+ "raw_url": "https://raw.githubusercontent.com/emdashcodes/claude-code-plugins/trunk/plugins/google-docs-reader/skills/google-docs-reader/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

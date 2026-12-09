@@ -1,0 +1,15 @@
+{
+ "id": "107a2c23-513e-449a-9a17-96945fc040e4",
+ "name": "world-memory-worlding",
+ "namespace": "@plurigrid/asi/world-memory-worlding",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/world-memory-worlding",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/world-memory-worlding/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

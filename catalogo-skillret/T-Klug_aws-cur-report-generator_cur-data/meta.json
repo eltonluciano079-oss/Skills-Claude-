@@ -1,0 +1,15 @@
+{
+ "id": "2d2a8b86-07b5-4061-add4-8f6f1fd3ed68",
+ "name": "cur-data",
+ "namespace": "@T-Klug/aws-cur-report-generator/cur-data",
+ "author": "T-Klug",
+ "license": "mit",
+ "repo": "T-Klug/aws-cur-report-generator",
+ "source_url": "https://github.com/T-Klug/aws-cur-report-generator/tree/main/.claude/skills/cur-data",
+ "raw_url": "https://raw.githubusercontent.com/T-Klug/aws-cur-report-generator/main/.claude/skills/cur-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

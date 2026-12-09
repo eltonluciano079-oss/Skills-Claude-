@@ -1,0 +1,15 @@
+{
+ "id": "b8e85410-bb31-4dd1-b698-1b7ed86ae2fa",
+ "name": "repo-doc-auditor",
+ "namespace": "@ogprotege/Skills/repo-doc-auditor",
+ "author": "ogprotege",
+ "license": "mit",
+ "repo": "ogprotege/Skills",
+ "source_url": "https://github.com/ogprotege/Skills/tree/main/Categories/Documentation/repo-doc-auditor",
+ "raw_url": "https://raw.githubusercontent.com/ogprotege/Skills/main/Categories/Documentation/repo-doc-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

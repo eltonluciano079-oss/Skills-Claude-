@@ -1,0 +1,15 @@
+{
+ "id": "b130b146-13d9-4d6a-8138-219c1cdf4e69",
+ "name": "lark-bot-integration",
+ "namespace": "@codatta/ai-content-studio/lark-bot-integration",
+ "author": "codatta",
+ "license": "mit",
+ "repo": "codatta/ai-content-studio",
+ "source_url": "https://github.com/codatta/ai-content-studio/tree/main/skills/lark-bot-integration",
+ "raw_url": "https://raw.githubusercontent.com/codatta/ai-content-studio/main/skills/lark-bot-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "deploy",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

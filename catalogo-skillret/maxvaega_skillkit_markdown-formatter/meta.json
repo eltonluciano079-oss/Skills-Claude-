@@ -1,0 +1,15 @@
+{
+ "id": "abccd92c-ae59-4587-bb04-8f203e9e6aae",
+ "name": "markdown-formatter",
+ "namespace": "@maxvaega/skillkit/markdown-formatter",
+ "author": "maxvaega",
+ "license": "mit",
+ "repo": "maxvaega/skillkit",
+ "source_url": "https://github.com/maxvaega/skillkit/tree/main/examples/skills/markdown-formatter",
+ "raw_url": "https://raw.githubusercontent.com/maxvaega/skillkit/main/examples/skills/markdown-formatter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

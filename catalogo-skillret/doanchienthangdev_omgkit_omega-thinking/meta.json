@@ -1,0 +1,15 @@
+{
+ "id": "35da310d-25c6-4b7d-b5d0-7839ee8f7189",
+ "name": "thinking-in-omega-modes",
+ "namespace": "@doanchienthangdev/omgkit/omega-thinking",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/omega/omega-thinking",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/omega/omega-thinking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7549d948-dd7a-466e-8eba-299998f7308a",
+ "name": "octave-compression",
+ "namespace": "@majiayu000/claude-skill-registry/octave-compression",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/octave-compression",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/octave-compression/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "refactor",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

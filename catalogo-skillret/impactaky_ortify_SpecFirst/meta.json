@@ -1,0 +1,15 @@
+{
+ "id": "aeeb55ae-d32a-4825-bfd5-27cefaa6083f",
+ "name": "SpecFirst",
+ "namespace": "@impactaky/ortify/SpecFirst",
+ "author": "impactaky",
+ "license": "apache-2.0",
+ "repo": "impactaky/ortify",
+ "source_url": "https://github.com/impactaky/ortify/tree/main/.claude/skills/SpecFirst",
+ "raw_url": "https://raw.githubusercontent.com/impactaky/ortify/main/.claude/skills/SpecFirst/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

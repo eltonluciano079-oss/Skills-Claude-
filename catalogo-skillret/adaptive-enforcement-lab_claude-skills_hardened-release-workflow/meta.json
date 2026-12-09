@@ -1,0 +1,15 @@
+{
+ "id": "22ba03e6-93d1-4997-8406-0dc514be8520",
+ "name": "hardened-release-workflow",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/hardened-release-workflow",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/hardened-release-workflow",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/hardened-release-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "928dfa9c-3015-4937-8820-2dc5441d7ab9",
+ "name": "scrcpy-option-ui-builder",
+ "namespace": "@Codertainment/scrcpy_buddy/scrcpy-option-ui-builder",
+ "author": "Codertainment",
+ "license": "apache-2.0",
+ "repo": "Codertainment/scrcpy_buddy",
+ "source_url": "https://github.com/Codertainment/scrcpy_buddy/tree/main/.claude/skills/scrcpy-option-ui-builder",
+ "raw_url": "https://raw.githubusercontent.com/Codertainment/scrcpy_buddy/main/.claude/skills/scrcpy-option-ui-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

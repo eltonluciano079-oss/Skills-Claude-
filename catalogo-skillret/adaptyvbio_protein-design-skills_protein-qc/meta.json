@@ -1,0 +1,15 @@
+{
+ "id": "af8db7a6-8dda-4cab-b92b-be632eb0f3a8",
+ "name": "protein-qc",
+ "namespace": "@adaptyvbio/protein-design-skills/protein-qc",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/protein-qc",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/protein-qc/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

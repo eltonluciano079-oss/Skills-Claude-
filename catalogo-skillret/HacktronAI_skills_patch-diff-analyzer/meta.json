@@ -1,0 +1,15 @@
+{
+ "id": "1cc1bd72-d471-4198-b607-ade489d0e1d4",
+ "name": "patch-diff-analyzer",
+ "namespace": "@HacktronAI/skills/patch-diff-analyzer",
+ "author": "HacktronAI",
+ "license": "mit",
+ "repo": "HacktronAI/skills",
+ "source_url": "https://github.com/HacktronAI/skills/tree/main/patch-diff-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/HacktronAI/skills/main/patch-diff-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

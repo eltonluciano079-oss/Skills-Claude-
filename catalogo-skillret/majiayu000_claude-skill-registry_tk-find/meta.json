@@ -1,0 +1,15 @@
+{
+ "id": "75d476b7-7abb-4180-9428-b17700fc238d",
+ "name": "tk-find",
+ "namespace": "@majiayu000/claude-skill-registry/tk-find",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/tk-find",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/tk-find/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

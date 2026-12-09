@@ -1,0 +1,15 @@
+{
+ "id": "1f96e3bd-b7ba-4d82-ae10-e1c118934ae5",
+ "name": "kubernetes",
+ "namespace": "@kprsnt2/MyLocalCLI/kubernetes",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/kubernetes",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/kubernetes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

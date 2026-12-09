@@ -1,0 +1,15 @@
+{
+ "id": "9adb2e2d-bd1a-44de-9108-f2fc08483b46",
+ "name": "spec-metadata",
+ "namespace": "@jeffh/claude-plugins/spec-metadata",
+ "author": "jeffh",
+ "license": "apache-2.0",
+ "repo": "jeffh/claude-plugins",
+ "source_url": "https://github.com/jeffh/claude-plugins/tree/main/humanlayer/skills/spec-metadata",
+ "raw_url": "https://raw.githubusercontent.com/jeffh/claude-plugins/main/humanlayer/skills/spec-metadata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

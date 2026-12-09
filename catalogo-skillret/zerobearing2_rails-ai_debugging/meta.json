@@ -1,0 +1,15 @@
+{
+ "id": "3945fccc-7b82-4ad5-93e6-31f5351a9162",
+ "name": "rails-ai:debugging-rails",
+ "namespace": "@zerobearing2/rails-ai/debugging",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/debugging",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

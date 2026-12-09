@@ -1,0 +1,15 @@
+{
+ "id": "0c73761b-2a81-4ee4-bcd6-05f6d62130a1",
+ "name": "whisper",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/whisper",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/18-multimodal/whisper",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/18-multimodal/whisper/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "23bc089e-738e-47ed-ae2a-3b7b099c1556",
+ "name": "config-schema-migrator",
+ "namespace": "@blueman82/ai-counsel/config-schema-migrator",
+ "author": "blueman82",
+ "license": "mit",
+ "repo": "blueman82/ai-counsel",
+ "source_url": "https://github.com/blueman82/ai-counsel/tree/main/.claude/skills/config-schema-migrator",
+ "raw_url": "https://raw.githubusercontent.com/blueman82/ai-counsel/main/.claude/skills/config-schema-migrator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

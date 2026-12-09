@@ -1,0 +1,15 @@
+{
+ "id": "fd1bb0d4-0070-40c6-b022-430a69f59d4b",
+ "name": "critical-opalescence",
+ "namespace": "@plurigrid/asi/critical-opalescence",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/critical-opalescence",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/critical-opalescence/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

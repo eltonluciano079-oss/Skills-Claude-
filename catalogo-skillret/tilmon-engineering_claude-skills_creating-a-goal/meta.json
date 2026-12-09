@@ -1,0 +1,15 @@
+{
+ "id": "2030c28f-ed26-426c-aa02-74c36b1303b4",
+ "name": "creating-a-goal",
+ "namespace": "@tilmon-engineering/claude-skills/creating-a-goal",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/creating-a-goal",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/creating-a-goal/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

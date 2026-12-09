@@ -1,0 +1,15 @@
+{
+ "id": "800debc5-c284-48fc-a331-6f1ea7dcf652",
+ "name": "winning-avg-corewars",
+ "namespace": "@majiayu000/claude-skill-registry/winning-avg-corewars",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/winning-avg-corewars",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/winning-avg-corewars/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

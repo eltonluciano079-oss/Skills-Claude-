@@ -1,0 +1,15 @@
+{
+ "id": "5221030b-8195-4a4d-a80e-ea624b9e8271",
+ "name": "Write Noridoc",
+ "namespace": "@majiayu000/claude-skill-registry/write-noridoc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/write-noridoc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/write-noridoc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

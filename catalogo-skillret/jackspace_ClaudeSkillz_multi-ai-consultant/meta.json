@@ -1,0 +1,15 @@
+{
+ "id": "0ad27ec4-7f8b-49a3-b89d-c140c3630091",
+ "name": "Multi-AI Consultant",
+ "namespace": "@jackspace/ClaudeSkillz/multi-ai-consultant",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/multi-ai-consultant",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/multi-ai-consultant/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

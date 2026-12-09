@@ -1,0 +1,15 @@
+{
+ "id": "5db90888-e3e0-4744-bcfd-bceee0386ddd",
+ "name": "eslint-plugin-configs",
+ "namespace": "@anchildress1/awesome-github-copilot/eslint-plugin-configuring",
+ "author": "anchildress1",
+ "license": "mit",
+ "repo": "anchildress1/awesome-github-copilot",
+ "source_url": "https://github.com/anchildress1/awesome-github-copilot/tree/main/skills/eslint-plugin-configuring",
+ "raw_url": "https://raw.githubusercontent.com/anchildress1/awesome-github-copilot/main/skills/eslint-plugin-configuring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

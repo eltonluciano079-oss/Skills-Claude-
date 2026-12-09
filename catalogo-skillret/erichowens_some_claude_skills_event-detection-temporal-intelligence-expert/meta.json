@@ -1,0 +1,15 @@
+{
+ "id": "952ac37c-beca-47d1-a9af-2d64114fcedb",
+ "name": "event-detection-temporal-intelligence-expert",
+ "namespace": "@erichowens/some_claude_skills/event-detection-temporal-intelligence-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/event-detection-temporal-intelligence-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/event-detection-temporal-intelligence-expert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

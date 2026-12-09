@@ -1,0 +1,15 @@
+{
+ "id": "eba36bc0-1f65-4b76-ba8c-df0989d3f367",
+ "name": "Security Scan Policy",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/security-scan-policy",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/68-quality-gates-ci-policies/security-scan-policy",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/68-quality-gates-ci-policies/security-scan-policy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "security"
+}

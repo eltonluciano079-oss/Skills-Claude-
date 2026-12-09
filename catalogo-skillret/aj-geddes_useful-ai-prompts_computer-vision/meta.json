@@ -1,0 +1,15 @@
+{
+ "id": "b4173ef4-63f7-42f5-8c0c-ad4d3ea5f282",
+ "name": "Computer Vision",
+ "namespace": "@aj-geddes/useful-ai-prompts/computer-vision",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/computer-vision",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/computer-vision/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

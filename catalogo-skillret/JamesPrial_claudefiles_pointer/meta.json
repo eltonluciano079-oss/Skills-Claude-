@@ -1,0 +1,15 @@
+{
+ "id": "8f25d0e9-aebb-4d60-83cf-ebba76139660",
+ "name": "go-nil-pointer",
+ "namespace": "@JamesPrial/claudefiles/pointer",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/nil/pointer",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/nil/pointer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f35d3ea4-4ee0-4929-a1ba-05f074e306b6",
+ "name": "critical-thinking-partner",
+ "namespace": "@campbellmcgregor/claude-skills-repo/critical-thinking-partner",
+ "author": "campbellmcgregor",
+ "license": "mit",
+ "repo": "campbellmcgregor/claude-skills-repo",
+ "source_url": "https://github.com/campbellmcgregor/claude-skills-repo/tree/main/critical-thinking-partner",
+ "raw_url": "https://raw.githubusercontent.com/campbellmcgregor/claude-skills-repo/main/critical-thinking-partner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

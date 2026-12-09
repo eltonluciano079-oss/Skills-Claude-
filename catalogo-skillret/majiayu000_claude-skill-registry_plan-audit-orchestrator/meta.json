@@ -1,0 +1,15 @@
+{
+ "id": "5d5c0417-b4cd-47a1-bffd-b90c5b09783e",
+ "name": "plan-audit-orchestrator",
+ "namespace": "@majiayu000/claude-skill-registry/plan-audit-orchestrator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/plan-audit-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/plan-audit-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

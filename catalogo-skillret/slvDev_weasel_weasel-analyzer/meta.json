@@ -1,0 +1,15 @@
+{
+ "id": "0c55ee26-9c53-4ca4-8ef2-ebb37983829d",
+ "name": "weasel-analyzer",
+ "namespace": "@slvDev/weasel/weasel-analyzer",
+ "author": "slvDev",
+ "license": "mit",
+ "repo": "slvDev/weasel",
+ "source_url": "https://github.com/slvDev/weasel/tree/main/weasel/skills/weasel-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/slvDev/weasel/main/weasel/skills/weasel-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

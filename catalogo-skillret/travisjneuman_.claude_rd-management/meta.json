@@ -1,0 +1,15 @@
+{
+ "id": "a7509232-6b1a-4dd7-b6ed-79282313f411",
+ "name": "rd-management",
+ "namespace": "@travisjneuman/.claude/rd-management",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/rd-management",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/rd-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

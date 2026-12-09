@@ -1,0 +1,15 @@
+{
+ "id": "0fa3f75b-5cc6-49d0-bd06-73abcaf0a8c3",
+ "name": "ga4",
+ "namespace": "@clawdbot/skills/ga4",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jdrhyne/ga4",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jdrhyne/ga4/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

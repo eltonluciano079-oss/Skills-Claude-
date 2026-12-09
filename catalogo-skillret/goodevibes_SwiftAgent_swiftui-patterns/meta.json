@@ -1,0 +1,15 @@
+{
+ "id": "dd200b55-9a2c-4d43-80bc-21208db40929",
+ "name": "swiftui-patterns",
+ "namespace": "@goodevibes/SwiftAgent/swiftui-patterns",
+ "author": "goodevibes",
+ "license": "mit",
+ "repo": "goodevibes/SwiftAgent",
+ "source_url": "https://github.com/goodevibes/SwiftAgent/tree/main/.github/skills/swiftui-patterns",
+ "raw_url": "https://raw.githubusercontent.com/goodevibes/SwiftAgent/main/.github/skills/swiftui-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

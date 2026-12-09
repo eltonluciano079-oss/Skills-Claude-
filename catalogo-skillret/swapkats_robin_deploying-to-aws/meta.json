@@ -1,0 +1,15 @@
+{
+ "id": "7d6131dd-9397-453e-ad86-59506213a100",
+ "name": "deploying-to-aws",
+ "namespace": "@swapkats/robin/deploying-to-aws",
+ "author": "swapkats",
+ "license": "mit",
+ "repo": "swapkats/robin",
+ "source_url": "https://github.com/swapkats/robin/tree/main/skills/deploying-to-aws",
+ "raw_url": "https://raw.githubusercontent.com/swapkats/robin/main/skills/deploying-to-aws/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

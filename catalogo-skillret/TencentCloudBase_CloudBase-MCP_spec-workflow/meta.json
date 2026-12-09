@@ -1,0 +1,15 @@
+{
+ "id": "24dc0b0f-cfe4-40b1-ae1f-60c2575b80ec",
+ "name": "spec-workflow",
+ "namespace": "@TencentCloudBase/CloudBase-MCP/spec-workflow",
+ "author": "TencentCloudBase",
+ "license": "mit",
+ "repo": "TencentCloudBase/CloudBase-MCP",
+ "source_url": "https://github.com/TencentCloudBase/CloudBase-MCP/tree/main/config/.claude/skills/spec-workflow",
+ "raw_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-MCP/main/config/.claude/skills/spec-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e6ea6638-d83c-46bf-8708-1e674b8c8722",
+ "name": "teach-impeccable",
+ "namespace": "@pbakaus/impeccable/teach-impeccable",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.agents/skills/teach-impeccable",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/teach-impeccable/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

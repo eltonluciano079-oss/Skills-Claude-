@@ -1,0 +1,15 @@
+{
+ "id": "ae90d3ff-e5fa-49c9-a2d5-59656d06c3bb",
+ "name": "inbound-lead-qualifier",
+ "namespace": "@OneWave-AI/claude-skills/inbound-lead-qualifier",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/inbound-lead-qualifier",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/inbound-lead-qualifier/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ae2c35c2-43b6-4ac6-a1a5-c5bba78f5488",
+ "name": "internet-research-orchestrator",
+ "namespace": "@ahmedibrahim085/Multi-Agent-Research-System/internet-research-orchestrator",
+ "author": "ahmedibrahim085",
+ "license": "mit",
+ "repo": "ahmedibrahim085/Multi-Agent-Research-System",
+ "source_url": "https://github.com/ahmedibrahim085/Multi-Agent-Research-System/tree/main/.claude/skills/internet-research-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/ahmedibrahim085/Multi-Agent-Research-System/main/.claude/skills/internet-research-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

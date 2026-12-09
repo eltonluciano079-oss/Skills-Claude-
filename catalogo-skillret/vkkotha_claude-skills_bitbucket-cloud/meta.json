@@ -1,0 +1,15 @@
+{
+ "id": "22ffa267-f655-47a7-b392-69a639c3f34c",
+ "name": "bitbucket-cloud",
+ "namespace": "@vkkotha/claude-skills/bitbucket-cloud",
+ "author": "vkkotha",
+ "license": "mit",
+ "repo": "vkkotha/claude-skills",
+ "source_url": "https://github.com/vkkotha/claude-skills/tree/main/bitbucket-plugin/skills/bitbucket-cloud",
+ "raw_url": "https://raw.githubusercontent.com/vkkotha/claude-skills/main/bitbucket-plugin/skills/bitbucket-cloud/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

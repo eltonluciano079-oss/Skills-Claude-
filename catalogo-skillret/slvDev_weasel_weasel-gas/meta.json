@@ -1,0 +1,15 @@
+{
+ "id": "815963d4-056d-45b0-9697-62dd4cbf9d1e",
+ "name": "weasel-gas",
+ "namespace": "@slvDev/weasel/weasel-gas",
+ "author": "slvDev",
+ "license": "mit",
+ "repo": "slvDev/weasel",
+ "source_url": "https://github.com/slvDev/weasel/tree/main/weasel/skills/weasel-gas",
+ "raw_url": "https://raw.githubusercontent.com/slvDev/weasel/main/weasel/skills/weasel-gas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "798a1d39-3268-4a70-a861-b5c9767c1fba",
+ "name": "websearch-quick",
+ "namespace": "@thomasholknielsen/claude-code-config/websearch-quick",
+ "author": "thomasholknielsen",
+ "license": "mit",
+ "repo": "thomasholknielsen/claude-code-config",
+ "source_url": "https://github.com/thomasholknielsen/claude-code-config/tree/master/skills/websearch-quick",
+ "raw_url": "https://raw.githubusercontent.com/thomasholknielsen/claude-code-config/master/skills/websearch-quick/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

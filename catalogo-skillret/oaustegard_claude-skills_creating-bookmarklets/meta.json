@@ -1,0 +1,15 @@
+{
+ "id": "34712331-75d4-4638-955b-ee7ea397b07a",
+ "name": "creating-bookmarklets",
+ "namespace": "@oaustegard/claude-skills/creating-bookmarklets",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/creating-bookmarklets",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/creating-bookmarklets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

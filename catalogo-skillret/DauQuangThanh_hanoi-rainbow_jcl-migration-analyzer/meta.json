@@ -1,0 +1,15 @@
+{
+ "id": "2ccc4601-d97f-4839-9f20-7f7e82e69beb",
+ "name": "jcl-migration-analyzer",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/jcl-migration-analyzer",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/jcl-migration-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/jcl-migration-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

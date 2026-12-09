@@ -1,0 +1,15 @@
+{
+ "id": "8f6465f1-0de9-4ff0-a75d-99cdc6d2a8a1",
+ "name": "strava",
+ "namespace": "@openclaw/skills/strava",
+ "author": "openclaw",
+ "license": "mit",
+ "repo": "openclaw/skills",
+ "source_url": "https://github.com/openclaw/skills/tree/main/skills/bohdanpodvirnyi/strava",
+ "raw_url": "https://raw.githubusercontent.com/openclaw/skills/main/skills/bohdanpodvirnyi/strava/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

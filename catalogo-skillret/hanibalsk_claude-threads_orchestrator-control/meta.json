@@ -1,0 +1,15 @@
+{
+ "id": "a2c7eb8d-731d-4717-8890-8ed40ea365bf",
+ "name": "orchestrator-control-skill",
+ "namespace": "@hanibalsk/claude-threads/orchestrator-control",
+ "author": "hanibalsk",
+ "license": "mit",
+ "repo": "hanibalsk/claude-threads",
+ "source_url": "https://github.com/hanibalsk/claude-threads/tree/main/skills/orchestrator-control",
+ "raw_url": "https://raw.githubusercontent.com/hanibalsk/claude-threads/main/skills/orchestrator-control/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

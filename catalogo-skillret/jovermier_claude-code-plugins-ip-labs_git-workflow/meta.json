@@ -1,0 +1,15 @@
+{
+ "id": "7674198c-49cf-4a5c-9f07-cb5159e7de36",
+ "name": "git-workflow",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/git-workflow",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

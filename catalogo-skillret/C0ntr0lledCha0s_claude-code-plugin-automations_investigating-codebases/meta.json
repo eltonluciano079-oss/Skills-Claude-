@@ -1,0 +1,15 @@
+{
+ "id": "dd3762c8-a8a1-46d3-8023-ffed092e82f4",
+ "name": "investigating-codebases",
+ "namespace": "@C0ntr0lledCha0s/claude-code-plugin-automations/investigating-codebases",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/claude-code-plugin-automations",
+ "source_url": "https://github.com/C0ntr0lledCha0s/claude-code-plugin-automations/tree/main/research-agent/skills/investigating-codebases",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/claude-code-plugin-automations/main/research-agent/skills/investigating-codebases/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

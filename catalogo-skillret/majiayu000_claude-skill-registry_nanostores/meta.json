@@ -1,0 +1,15 @@
+{
+ "id": "98b067b6-880e-456c-acec-8babbd9ddf57",
+ "name": "nanostores",
+ "namespace": "@majiayu000/claude-skill-registry/nanostores",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/nanostores",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/nanostores/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

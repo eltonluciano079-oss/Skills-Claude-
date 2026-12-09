@@ -1,0 +1,15 @@
+{
+ "id": "b3167840-1362-4f02-8430-7a43ddb87fd1",
+ "name": "nutritional-specialist",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/nutritional-specialist",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/nutritional-specialist",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/nutritional-specialist/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

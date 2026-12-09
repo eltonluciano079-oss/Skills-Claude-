@@ -1,0 +1,15 @@
+{
+ "id": "3dd46b10-b9c8-420b-93bc-399e02c76804",
+ "name": "clean-code-dotnet",
+ "namespace": "@thapaliyabikendra/ai-artifacts/clean-code-dotnet",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/clean-code-dotnet",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/clean-code-dotnet/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

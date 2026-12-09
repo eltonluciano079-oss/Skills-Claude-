@@ -1,0 +1,15 @@
+{
+ "id": "a97079ac-180f-4dcf-af43-f15f24d76c48",
+ "name": "Feature Plan",
+ "namespace": "@onmyway133/claude-code-plugins/feature-plan",
+ "author": "onmyway133",
+ "license": "mit",
+ "repo": "onmyway133/claude-code-plugins",
+ "source_url": "https://github.com/onmyway133/claude-code-plugins/tree/main/plugins/super/skills/feature-plan",
+ "raw_url": "https://raw.githubusercontent.com/onmyway133/claude-code-plugins/main/plugins/super/skills/feature-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "49ef344c-70fd-4f7c-9482-976f9fa52fdf",
+ "name": "snapshot",
+ "namespace": "@greenstevester/fastlane-skill/snapshot",
+ "author": "greenstevester",
+ "license": "mit",
+ "repo": "greenstevester/fastlane-skill",
+ "source_url": "https://github.com/greenstevester/fastlane-skill/tree/main/skills/snapshot",
+ "raw_url": "https://raw.githubusercontent.com/greenstevester/fastlane-skill/main/skills/snapshot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "mobile"
+}

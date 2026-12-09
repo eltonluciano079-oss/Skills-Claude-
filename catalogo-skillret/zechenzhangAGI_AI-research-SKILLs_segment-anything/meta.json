@@ -1,0 +1,15 @@
+{
+ "id": "6fa00c2d-34ee-4458-85e3-e79c7471a1a1",
+ "name": "segment-anything-model",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/segment-anything",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/18-multimodal/segment-anything",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/18-multimodal/segment-anything/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

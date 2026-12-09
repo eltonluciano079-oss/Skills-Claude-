@@ -1,0 +1,15 @@
+{
+ "id": "aa516ce6-1488-400d-a26d-2a55f60c29d0",
+ "name": "session-context",
+ "namespace": "@vieko/create-sessions-dir/session-context",
+ "author": "vieko",
+ "license": "mit",
+ "repo": "vieko/create-sessions-dir",
+ "source_url": "https://github.com/vieko/create-sessions-dir/tree/main/templates/claude/skills/session-context",
+ "raw_url": "https://raw.githubusercontent.com/vieko/create-sessions-dir/main/templates/claude/skills/session-context/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "450a2a47-b2df-4b58-9a01-73a8ac51df2d",
+ "name": "ecto-migration-helper",
+ "namespace": "@mkreyman/bmad-elixir/ecto-migration-helper",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/ecto-migration-helper",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/ecto-migration-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e183246b-64ec-4a2c-97a9-446399ea91f0",
+ "name": "world-generation",
+ "namespace": "@SimHacker/moollm/world-generation",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/world-generation",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/world-generation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

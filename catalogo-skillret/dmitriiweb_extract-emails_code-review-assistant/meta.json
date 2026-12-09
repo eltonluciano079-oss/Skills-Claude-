@@ -1,0 +1,15 @@
+{
+ "id": "8ebc46ed-9085-433a-8fa2-3222076ffef8",
+ "name": "code-review-assistant",
+ "namespace": "@dmitriiweb/extract-emails/code-review-assistant",
+ "author": "dmitriiweb",
+ "license": "mit",
+ "repo": "dmitriiweb/extract-emails",
+ "source_url": "https://github.com/dmitriiweb/extract-emails/tree/main/.codex/skills/code-review-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dmitriiweb/extract-emails/main/.codex/skills/code-review-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

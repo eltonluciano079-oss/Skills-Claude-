@@ -1,0 +1,15 @@
+{
+ "id": "3f032d2b-cf74-4988-9770-bc7923a16915",
+ "name": "frontend-design",
+ "namespace": "@ShieldBattery/ShieldBattery/frontend-design",
+ "author": "ShieldBattery",
+ "license": "mit",
+ "repo": "ShieldBattery/ShieldBattery",
+ "source_url": "https://github.com/ShieldBattery/ShieldBattery/tree/master/.claude/skills/frontend-design",
+ "raw_url": "https://raw.githubusercontent.com/ShieldBattery/ShieldBattery/master/.claude/skills/frontend-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

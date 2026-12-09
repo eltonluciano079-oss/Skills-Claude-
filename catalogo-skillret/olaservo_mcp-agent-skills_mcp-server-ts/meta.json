@@ -1,0 +1,15 @@
+{
+ "id": "965ba90e-9a23-4d03-9f79-4d5eecd56f64",
+ "name": "mcp-server-ts",
+ "namespace": "@olaservo/mcp-agent-skills/mcp-server-ts",
+ "author": "olaservo",
+ "license": "apache-2.0",
+ "repo": "olaservo/mcp-agent-skills",
+ "source_url": "https://github.com/olaservo/mcp-agent-skills/tree/main/skills/mcp-server-ts",
+ "raw_url": "https://raw.githubusercontent.com/olaservo/mcp-agent-skills/main/skills/mcp-server-ts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

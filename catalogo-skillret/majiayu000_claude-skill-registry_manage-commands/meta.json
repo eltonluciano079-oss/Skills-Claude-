@@ -1,0 +1,15 @@
+{
+ "id": "495ac06a-04a7-443c-b4ce-bf9cb69e1742",
+ "name": "manage-commands",
+ "namespace": "@majiayu000/claude-skill-registry/manage-commands",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/manage-commands",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/manage-commands/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

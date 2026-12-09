@@ -1,0 +1,15 @@
+{
+ "id": "d08dec3d-d6bb-4778-b237-c447fc4208c3",
+ "name": "runtime",
+ "namespace": "@SimHacker/moollm/runtime",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/runtime",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/runtime/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cb0e88f3-0082-466f-bfb2-6fabcf1153c5",
+ "name": "macronix",
+ "namespace": "@Cantara/lib-electronic-components/macronix",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/macronix",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/macronix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2df8a75d-2c89-40ae-81e0-8614d1549dfe",
+ "name": "Building Blocks",
+ "namespace": "@adobe/helix-website/building-blocks",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/building-blocks",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/building-blocks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

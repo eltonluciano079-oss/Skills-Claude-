@@ -1,0 +1,15 @@
+{
+ "id": "c64980ea-c3c1-49a7-878d-a94481fb73c4",
+ "name": "designing-architecture",
+ "namespace": "@CloudAI-X/opencode-workflow/designing-architecture",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/opencode-workflow",
+ "source_url": "https://github.com/CloudAI-X/opencode-workflow/tree/main/skills/designing-architecture",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/opencode-workflow/main/skills/designing-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

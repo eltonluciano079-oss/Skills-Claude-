@@ -1,0 +1,15 @@
+{
+ "id": "8280a948-e697-4f62-a3da-069010d862b7",
+ "name": "vue",
+ "namespace": "@dallay/cvix/vue",
+ "author": "dallay",
+ "license": "mit",
+ "repo": "dallay/cvix",
+ "source_url": "https://github.com/dallay/cvix/tree/main/.agents/skills/vue",
+ "raw_url": "https://raw.githubusercontent.com/dallay/cvix/main/.agents/skills/vue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

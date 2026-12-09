@@ -1,0 +1,15 @@
+{
+ "id": "e701a357-685c-4c00-8cad-e59059196cc5",
+ "name": "staging-deployment-phase",
+ "namespace": "@marcusgoll/Spec-Flow/staging-deployment-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/staging-deployment-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/staging-deployment-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

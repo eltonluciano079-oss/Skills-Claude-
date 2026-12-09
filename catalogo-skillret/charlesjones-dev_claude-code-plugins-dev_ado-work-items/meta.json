@@ -1,0 +1,15 @@
+{
+ "id": "c268db1b-f680-4d74-8160-98cfebbe93e0",
+ "name": "Azure DevOps Work Items",
+ "namespace": "@charlesjones-dev/claude-code-plugins-dev/ado-work-items",
+ "author": "charlesjones-dev",
+ "license": "mit",
+ "repo": "charlesjones-dev/claude-code-plugins-dev",
+ "source_url": "https://github.com/charlesjones-dev/claude-code-plugins-dev/tree/main/plugins/ai-ado/skills/ado-work-items",
+ "raw_url": "https://raw.githubusercontent.com/charlesjones-dev/claude-code-plugins-dev/main/plugins/ai-ado/skills/ado-work-items/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

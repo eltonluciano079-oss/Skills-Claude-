@@ -1,0 +1,15 @@
+{
+ "id": "87a119cb-316b-40d7-9370-3117956a1a02",
+ "name": "newsletter",
+ "namespace": "@Salesably/salesably-marketplace/newsletter",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/marketing-skills/skills/newsletter",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/marketing-skills/skills/newsletter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

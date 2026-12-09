@@ -1,0 +1,15 @@
+{
+ "id": "1ff4cdc1-a296-4229-a20a-a50086f9554f",
+ "name": "sdd-requirements",
+ "namespace": "@yi-john-huang/sdd-mcp/sdd-requirements",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/sdd-requirements",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/sdd-requirements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

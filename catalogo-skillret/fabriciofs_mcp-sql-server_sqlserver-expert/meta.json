@@ -1,0 +1,15 @@
+{
+ "id": "f15727b3-c170-4ea8-8f5d-ead0a11b071a",
+ "name": "sqlserver-expert",
+ "namespace": "@fabriciofs/mcp-sql-server/sqlserver-expert",
+ "author": "fabriciofs",
+ "license": "mit",
+ "repo": "fabriciofs/mcp-sql-server",
+ "source_url": "https://github.com/fabriciofs/mcp-sql-server/tree/main/.claude/skills/sqlserver-expert",
+ "raw_url": "https://raw.githubusercontent.com/fabriciofs/mcp-sql-server/main/.claude/skills/sqlserver-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

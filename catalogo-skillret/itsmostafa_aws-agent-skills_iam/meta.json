@@ -1,0 +1,15 @@
+{
+ "id": "308d99d3-8af8-48d9-965a-136ab46d55a5",
+ "name": "iam",
+ "namespace": "@itsmostafa/aws-agent-skills/iam",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/iam",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/iam/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

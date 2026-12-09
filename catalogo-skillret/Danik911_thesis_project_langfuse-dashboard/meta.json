@@ -1,0 +1,15 @@
+{
+ "id": "6cc469eb-760b-4682-a805-03f049b159c4",
+ "name": "langfuse-dashboard",
+ "namespace": "@Danik911/thesis_project/langfuse-dashboard",
+ "author": "Danik911",
+ "license": "apache-2.0",
+ "repo": "Danik911/thesis_project",
+ "source_url": "https://github.com/Danik911/thesis_project/tree/main/.claude/skills/langfuse-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/Danik911/thesis_project/main/.claude/skills/langfuse-dashboard/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

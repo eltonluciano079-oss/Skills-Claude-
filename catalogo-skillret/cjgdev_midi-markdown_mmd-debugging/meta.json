@@ -1,0 +1,15 @@
+{
+ "id": "ca767b20-592a-46cc-951b-477ac407fd41",
+ "name": "mmd-debugging",
+ "namespace": "@cjgdev/midi-markdown/mmd-debugging",
+ "author": "cjgdev",
+ "license": "mit",
+ "repo": "cjgdev/midi-markdown",
+ "source_url": "https://github.com/cjgdev/midi-markdown/tree/main/.claude/skills/mmd-debugging",
+ "raw_url": "https://raw.githubusercontent.com/cjgdev/midi-markdown/main/.claude/skills/mmd-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

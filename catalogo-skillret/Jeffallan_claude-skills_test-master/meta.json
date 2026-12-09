@@ -1,0 +1,15 @@
+{
+ "id": "abd3d16b-18b6-4306-ad77-507a41c7d188",
+ "name": "Test Master",
+ "namespace": "@Jeffallan/claude-skills/test-master",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/test-master",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/test-master/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

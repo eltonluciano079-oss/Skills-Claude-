@@ -1,0 +1,15 @@
+{
+ "id": "da172f6c-7dee-4918-9f21-e28b01a3b513",
+ "name": "commit",
+ "namespace": "@AdemKao/ai-cowork/commit",
+ "author": "AdemKao",
+ "license": "mit",
+ "repo": "AdemKao/ai-cowork",
+ "source_url": "https://github.com/AdemKao/ai-cowork/tree/main/.ai/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/AdemKao/ai-cowork/main/.ai/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f1183a99-dd98-49ce-b384-27a32c1b8e69",
+ "name": "verify-implementation",
+ "namespace": "@eveld/claude/verify-implementation",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/verify-implementation",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/verify-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9012e035-03a4-48cb-a752-785374a14774",
+ "name": "managing-hooks",
+ "namespace": "@thoeltig/claude-code-toolkit/managing-hooks",
+ "author": "thoeltig",
+ "license": "mit",
+ "repo": "thoeltig/claude-code-toolkit",
+ "source_url": "https://github.com/thoeltig/claude-code-toolkit/tree/main/plugins/claude-code-capabilities/skills/managing-hooks",
+ "raw_url": "https://raw.githubusercontent.com/thoeltig/claude-code-toolkit/main/plugins/claude-code-capabilities/skills/managing-hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

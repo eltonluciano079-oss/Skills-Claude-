@@ -1,0 +1,15 @@
+{
+ "id": "8b3ae1bc-13af-4fde-9dc5-9a50f1ea586b",
+ "name": "vimfinity-bindings",
+ "namespace": "@jcaw/talon_config/vimfinity-bindings",
+ "author": "jcaw",
+ "license": "mit",
+ "repo": "jcaw/talon_config",
+ "source_url": "https://github.com/jcaw/talon_config/tree/master/.claude/skills/vimfinity-bindings",
+ "raw_url": "https://raw.githubusercontent.com/jcaw/talon_config/master/.claude/skills/vimfinity-bindings/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

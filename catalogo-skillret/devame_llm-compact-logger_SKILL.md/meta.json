@@ -1,0 +1,15 @@
+{
+ "id": "b6b6bd47-9a92-4db6-b278-0aeab70412a4",
+ "name": "llm-compact-logger-analysis",
+ "namespace": "@devame/llm-compact-logger/SKILL.md",
+ "author": "devame",
+ "license": "mit",
+ "repo": "devame/llm-compact-logger",
+ "source_url": "https://github.com/devame/llm-compact-logger/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/devame/llm-compact-logger/master/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

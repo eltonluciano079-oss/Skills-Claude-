@@ -1,0 +1,15 @@
+{
+ "id": "9519f8c4-6dc5-444b-8067-643af8816d78",
+ "name": "ptk-styling",
+ "namespace": "@majiayu000/claude-skill-registry/ptk-styling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ptk-styling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ptk-styling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

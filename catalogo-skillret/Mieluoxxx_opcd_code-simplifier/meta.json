@@ -1,0 +1,15 @@
+{
+ "id": "591f114a-23da-497c-b01d-0b888e92f626",
+ "name": "code-simplifier",
+ "namespace": "@Mieluoxxx/opcd/code-simplifier",
+ "author": "Mieluoxxx",
+ "license": "mit",
+ "repo": "Mieluoxxx/opcd",
+ "source_url": "https://github.com/Mieluoxxx/opcd/tree/opencode/.opencode/skill/code-simplifier",
+ "raw_url": "https://raw.githubusercontent.com/Mieluoxxx/opcd/opencode/.opencode/skill/code-simplifier/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

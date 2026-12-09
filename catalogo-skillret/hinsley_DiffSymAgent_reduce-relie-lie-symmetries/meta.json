@@ -1,0 +1,15 @@
+{
+ "id": "9ac6b0d8-f029-4c09-a263-c55c9f18d8c6",
+ "name": "reduce-relie-lie-symmetries",
+ "namespace": "@hinsley/DiffSymAgent/reduce-relie-lie-symmetries",
+ "author": "hinsley",
+ "license": "mit",
+ "repo": "hinsley/DiffSymAgent",
+ "source_url": "https://github.com/hinsley/DiffSymAgent/tree/main/skills/reduce-relie-lie-symmetries",
+ "raw_url": "https://raw.githubusercontent.com/hinsley/DiffSymAgent/main/skills/reduce-relie-lie-symmetries/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

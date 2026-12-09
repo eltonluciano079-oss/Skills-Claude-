@@ -1,0 +1,15 @@
+{
+ "id": "147243ae-ba51-485e-a5c4-e25a57ad55f9",
+ "name": "bugs-fundamentals",
+ "namespace": "@choxos/BayesianAgent/bugs-fundamentals",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/BayesianAgent",
+ "source_url": "https://github.com/choxos/BayesianAgent/tree/main/plugins/bayesian-modeling/skills/bugs-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/choxos/BayesianAgent/main/plugins/bayesian-modeling/skills/bugs-fundamentals/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

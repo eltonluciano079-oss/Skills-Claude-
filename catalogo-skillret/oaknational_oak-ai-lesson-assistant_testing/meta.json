@@ -1,0 +1,15 @@
+{
+ "id": "ced8948d-b894-41d8-9b59-512edc2b947a",
+ "name": "testing",
+ "namespace": "@oaknational/oak-ai-lesson-assistant/testing",
+ "author": "oaknational",
+ "license": "mit",
+ "repo": "oaknational/oak-ai-lesson-assistant",
+ "source_url": "https://github.com/oaknational/oak-ai-lesson-assistant/tree/main/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/oaknational/oak-ai-lesson-assistant/main/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ca6b55f6-a49b-42ba-ad45-70d03e7d1e59",
+ "name": "structural-stability",
+ "namespace": "@plurigrid/asi/structural-stability",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/structural-stability",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/structural-stability/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

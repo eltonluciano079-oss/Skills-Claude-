@@ -1,0 +1,15 @@
+{
+ "id": "f6958558-2563-41c0-bbf9-17d259f0c716",
+ "name": "sitrep-coordinator",
+ "namespace": "@hummbl-dev/hummbl-claude-skills/sitrep-coordinator",
+ "author": "hummbl-dev",
+ "license": "mit",
+ "repo": "hummbl-dev/hummbl-claude-skills",
+ "source_url": "https://github.com/hummbl-dev/hummbl-claude-skills/tree/main/sitrep-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/hummbl-dev/hummbl-claude-skills/main/sitrep-coordinator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

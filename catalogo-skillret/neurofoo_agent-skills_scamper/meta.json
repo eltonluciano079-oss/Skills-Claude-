@@ -1,0 +1,15 @@
+{
+ "id": "7924f2e3-ec3d-4683-81f3-1d642ade0c30",
+ "name": "scamper",
+ "namespace": "@neurofoo/agent-skills/scamper",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/scamper",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/scamper/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

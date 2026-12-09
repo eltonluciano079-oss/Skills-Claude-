@@ -1,0 +1,15 @@
+{
+ "id": "710ef1af-498d-41e2-99aa-f0b786db8aa1",
+ "name": "testing-patterns",
+ "namespace": "@groupzer0/vs-code-agents/testing-patterns",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "99b1708d-6e4f-4e86-aee9-0d2f35d6fbb8",
+ "name": "open-source-project-templates",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/open-source-project-templates",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/build/skills/open-source-project-templates",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/build/skills/open-source-project-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

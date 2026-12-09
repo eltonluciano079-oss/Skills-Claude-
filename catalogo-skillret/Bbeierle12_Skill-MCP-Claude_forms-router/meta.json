@@ -1,0 +1,15 @@
+{
+ "id": "dd36cf5d-4206-40c2-8c2c-1ee0f842a3f1",
+ "name": "forms-router",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/forms-router",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/forms-router",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/forms-router/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

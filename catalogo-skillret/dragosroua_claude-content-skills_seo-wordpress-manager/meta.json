@@ -1,0 +1,15 @@
+{
+ "id": "97900f38-9daf-4ea8-8c58-48121b4f3224",
+ "name": "seo-wordpress-manager",
+ "namespace": "@dragosroua/claude-content-skills/seo-wordpress-manager",
+ "author": "dragosroua",
+ "license": "mit",
+ "repo": "dragosroua/claude-content-skills",
+ "source_url": "https://github.com/dragosroua/claude-content-skills/tree/main/skills/seo-wordpress-manager",
+ "raw_url": "https://raw.githubusercontent.com/dragosroua/claude-content-skills/main/skills/seo-wordpress-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bcce2aa5-5a38-47bb-80dc-b29a202719e2",
+ "name": "sf-soql",
+ "namespace": "@majiayu000/claude-skill-registry/sf-soql",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sf-soql",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sf-soql/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "database"
+}

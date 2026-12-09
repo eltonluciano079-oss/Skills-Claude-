@@ -1,0 +1,15 @@
+{
+ "id": "ebcba0ea-a1e7-4658-9387-c8b8c60decae",
+ "name": "code-style-guide",
+ "namespace": "@OpenHands/software-agent-sdk/code-style-guide",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/software-agent-sdk",
+ "source_url": "https://github.com/OpenHands/software-agent-sdk/tree/main/examples/05_skills_and_plugins/01_loading_agentskills/example_skills/code-style-guide",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/software-agent-sdk/main/examples/05_skills_and_plugins/01_loading_agentskills/example_skills/code-style-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

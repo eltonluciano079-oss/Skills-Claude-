@@ -1,0 +1,15 @@
+{
+ "id": "46255111-2969-49c2-935f-918423841c51",
+ "name": "reasoning-counterfactual",
+ "namespace": "@majiayu000/claude-skill-registry/reasoning-counterfactual",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/reasoning-counterfactual",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/reasoning-counterfactual/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

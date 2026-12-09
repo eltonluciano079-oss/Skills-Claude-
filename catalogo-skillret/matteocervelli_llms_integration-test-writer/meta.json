@@ -1,0 +1,15 @@
+{
+ "id": "7a755a76-ace1-47ad-acda-b6ec224fbaa6",
+ "name": "integration-test-writer",
+ "namespace": "@matteocervelli/llms/integration-test-writer",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/integration-test-writer",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/integration-test-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

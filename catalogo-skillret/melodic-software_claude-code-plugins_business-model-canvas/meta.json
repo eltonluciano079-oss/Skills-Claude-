@@ -1,0 +1,15 @@
+{
+ "id": "9d23240e-2cc5-4aec-a700-3173ecd1d0a2",
+ "name": "business-model-canvas",
+ "namespace": "@melodic-software/claude-code-plugins/business-model-canvas",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/business-model-canvas",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/business-model-canvas/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

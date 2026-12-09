@@ -1,0 +1,15 @@
+{
+ "id": "8627e4bb-29cf-4e61-9027-543b2a0c768c",
+ "name": "write",
+ "namespace": "@jongwony/epistemic-protocols/write",
+ "author": "jongwony",
+ "license": "mit",
+ "repo": "jongwony/epistemic-protocols",
+ "source_url": "https://github.com/jongwony/epistemic-protocols/tree/main/write/skills/write",
+ "raw_url": "https://raw.githubusercontent.com/jongwony/epistemic-protocols/main/write/skills/write/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

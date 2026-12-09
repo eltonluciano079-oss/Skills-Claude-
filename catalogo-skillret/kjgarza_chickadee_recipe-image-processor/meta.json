@@ -1,0 +1,15 @@
+{
+ "id": "03a0adfa-5495-4f26-b668-c21e00c854d8",
+ "name": "recipe-image-processor",
+ "namespace": "@kjgarza/chickadee/recipe-image-processor",
+ "author": "kjgarza",
+ "license": "mit",
+ "repo": "kjgarza/chickadee",
+ "source_url": "https://github.com/kjgarza/chickadee/tree/main/.claude/skills/recipe-image-processor",
+ "raw_url": "https://raw.githubusercontent.com/kjgarza/chickadee/main/.claude/skills/recipe-image-processor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

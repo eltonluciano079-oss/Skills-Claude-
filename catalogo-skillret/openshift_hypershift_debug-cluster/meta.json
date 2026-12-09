@@ -1,0 +1,15 @@
+{
+ "id": "f727e48b-160a-4682-92b7-ad267621497a",
+ "name": "Debug Cluster",
+ "namespace": "@openshift/hypershift/debug-cluster",
+ "author": "openshift",
+ "license": "apache-2.0",
+ "repo": "openshift/hypershift",
+ "source_url": "https://github.com/openshift/hypershift/tree/main/.claude/skills/debug-cluster",
+ "raw_url": "https://raw.githubusercontent.com/openshift/hypershift/main/.claude/skills/debug-cluster/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "21a35e2c-a4e7-4055-843f-158f906b1589",
+ "name": "compress-session",
+ "namespace": "@joshuacook/motoko/compress-session",
+ "author": "joshuacook",
+ "license": "mit",
+ "repo": "joshuacook/motoko",
+ "source_url": "https://github.com/joshuacook/motoko/tree/main/.claude/skills/compress-session",
+ "raw_url": "https://raw.githubusercontent.com/joshuacook/motoko/main/.claude/skills/compress-session/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

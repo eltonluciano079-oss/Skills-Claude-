@@ -1,0 +1,15 @@
+{
+ "id": "3002062d-a53a-4583-940a-ddda939b8e17",
+ "name": "xc-console",
+ "namespace": "@robinmordasiewicz/f5xc-console/xc-console",
+ "author": "robinmordasiewicz",
+ "license": "mit",
+ "repo": "robinmordasiewicz/f5xc-console",
+ "source_url": "https://github.com/robinmordasiewicz/f5xc-console/tree/main/skills/xc-console",
+ "raw_url": "https://raw.githubusercontent.com/robinmordasiewicz/f5xc-console/main/skills/xc-console/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "265e1604-0d3a-48dd-80cf-ab31d977202a",
+ "name": "node-review",
+ "namespace": "@Narcis13/workscript/node-review",
+ "author": "Narcis13",
+ "license": "mit",
+ "repo": "Narcis13/workscript",
+ "source_url": "https://github.com/Narcis13/workscript/tree/main/.claude/skills/node-review",
+ "raw_url": "https://raw.githubusercontent.com/Narcis13/workscript/main/.claude/skills/node-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "36cf799e-0969-410c-ad69-f8c09e17b237",
+ "name": "design-system-context",
+ "namespace": "@HermeticOrmus/LibreUIUX-Claude-Code/design-system-context",
+ "author": "HermeticOrmus",
+ "license": "mit",
+ "repo": "HermeticOrmus/LibreUIUX-Claude-Code",
+ "source_url": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/tree/main/plugins/context-management/skills/design-system-context",
+ "raw_url": "https://raw.githubusercontent.com/HermeticOrmus/LibreUIUX-Claude-Code/main/plugins/context-management/skills/design-system-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "880f8cc4-580d-4838-80c4-b19e6c8f8f2b",
+ "name": "onboard",
+ "namespace": "@pbakaus/impeccable/onboard",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.agents/skills/onboard",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/onboard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

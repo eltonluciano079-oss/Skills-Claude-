@@ -1,0 +1,15 @@
+{
+ "id": "bed03882-721d-49e2-920f-22e6c70c9af5",
+ "name": "uv",
+ "namespace": "@s2005/uv-skill/SKILL.md",
+ "author": "s2005",
+ "license": "mit",
+ "repo": "s2005/uv-skill",
+ "source_url": "https://github.com/s2005/uv-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/s2005/uv-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

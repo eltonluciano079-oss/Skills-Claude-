@@ -1,0 +1,15 @@
+{
+ "id": "6ac711ec-2e0c-4ac8-bba3-133fdf800506",
+ "name": "podcast",
+ "namespace": "@sgasser/claude-skill-podcast/podcast",
+ "author": "sgasser",
+ "license": "mit",
+ "repo": "sgasser/claude-skill-podcast",
+ "source_url": "https://github.com/sgasser/claude-skill-podcast/tree/main/podcast",
+ "raw_url": "https://raw.githubusercontent.com/sgasser/claude-skill-podcast/main/podcast/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

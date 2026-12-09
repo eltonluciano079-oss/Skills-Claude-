@@ -1,0 +1,15 @@
+{
+ "id": "7ebf7bbe-72d5-4d22-a929-2677c9376d06",
+ "name": "convert-roc-fsharp",
+ "namespace": "@majiayu000/claude-skill-registry/convert-roc-fsharp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convert-roc-fsharp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convert-roc-fsharp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

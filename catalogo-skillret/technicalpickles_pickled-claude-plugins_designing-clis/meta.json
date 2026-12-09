@@ -1,0 +1,15 @@
+{
+ "id": "74700a3d-0482-4a00-845b-0124dc302efb",
+ "name": "designing-clis",
+ "namespace": "@technicalpickles/pickled-claude-plugins/designing-clis",
+ "author": "technicalpickles",
+ "license": "mit",
+ "repo": "technicalpickles/pickled-claude-plugins",
+ "source_url": "https://github.com/technicalpickles/pickled-claude-plugins/tree/main/plugins/dev-tools/skills/designing-clis",
+ "raw_url": "https://raw.githubusercontent.com/technicalpickles/pickled-claude-plugins/main/plugins/dev-tools/skills/designing-clis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

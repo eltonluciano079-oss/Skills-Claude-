@@ -1,0 +1,15 @@
+{
+ "id": "5089accd-9b53-4a41-b99f-51e2e087ee35",
+ "name": "doc-verification",
+ "namespace": "@Kuadrant/dns-operator/doc-verification",
+ "author": "Kuadrant",
+ "license": "apache-2.0",
+ "repo": "Kuadrant/dns-operator",
+ "source_url": "https://github.com/Kuadrant/dns-operator/tree/main/.claude/skills/doc-verification",
+ "raw_url": "https://raw.githubusercontent.com/Kuadrant/dns-operator/main/.claude/skills/doc-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

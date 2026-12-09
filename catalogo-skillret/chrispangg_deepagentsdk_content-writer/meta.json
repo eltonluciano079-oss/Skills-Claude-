@@ -1,0 +1,15 @@
+{
+ "id": "fcea85a8-21cc-4ebe-b74b-27d7ebafce7d",
+ "name": "content-writer",
+ "namespace": "@chrispangg/deepagentsdk/content-writer",
+ "author": "chrispangg",
+ "license": "mit",
+ "repo": "chrispangg/deepagentsdk",
+ "source_url": "https://github.com/chrispangg/deepagentsdk/tree/main/.claude/skills/content-writer",
+ "raw_url": "https://raw.githubusercontent.com/chrispangg/deepagentsdk/main/.claude/skills/content-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

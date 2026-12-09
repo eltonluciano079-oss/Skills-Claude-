@@ -1,0 +1,15 @@
+{
+ "id": "33acdaae-85da-49ed-99f8-01d8ac765246",
+ "name": "task-breakdown",
+ "namespace": "@ak-eyther/model-project/task-breakdown",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/plugins/atharva-superpowers/skills/task-breakdown",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/plugins/atharva-superpowers/skills/task-breakdown/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

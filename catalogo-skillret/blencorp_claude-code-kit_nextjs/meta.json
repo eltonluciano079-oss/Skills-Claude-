@@ -1,0 +1,15 @@
+{
+ "id": "b5e384d5-48ea-4398-ae0b-530c1d1d4aef",
+ "name": "nextjs",
+ "namespace": "@blencorp/claude-code-kit/nextjs",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/nextjs/skills/nextjs",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/nextjs/skills/nextjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b2e70ad1-839d-44f8-8557-8856afca4632",
+ "name": "event-store-design",
+ "namespace": "@wshobson/agents/event-store-design",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/event-store-design",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/backend-development/skills/event-store-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

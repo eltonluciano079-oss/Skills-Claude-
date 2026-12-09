@@ -1,0 +1,15 @@
+{
+ "id": "2e4d4ea9-7292-41c8-8ad2-8fd8c44645d2",
+ "name": "axiom-ios-data",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-data",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-data",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-data/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

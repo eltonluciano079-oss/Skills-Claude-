@@ -1,0 +1,15 @@
+{
+ "id": "90bb8d96-2d3d-4f63-a1c5-db0c9f41333a",
+ "name": "railway-docs",
+ "namespace": "@davila7/claude-code-templates/railway-docs",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/railway/railway-docs",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/railway/railway-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

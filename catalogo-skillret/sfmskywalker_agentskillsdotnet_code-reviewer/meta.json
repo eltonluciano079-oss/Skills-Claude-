@@ -1,0 +1,15 @@
+{
+ "id": "95e92495-5081-41ac-a208-5ad132ab7d55",
+ "name": "code-reviewer",
+ "namespace": "@sfmskywalker/agentskillsdotnet/code-reviewer",
+ "author": "sfmskywalker",
+ "license": "mit",
+ "repo": "sfmskywalker/agentskillsdotnet",
+ "source_url": "https://github.com/sfmskywalker/agentskillsdotnet/tree/main/fixtures/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/sfmskywalker/agentskillsdotnet/main/fixtures/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

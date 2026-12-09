@@ -1,0 +1,15 @@
+{
+ "id": "795fd0d6-4108-4521-b864-d0ce9fcdf5c4",
+ "name": "search-knowledge",
+ "namespace": "@mischasigtermans/raymond-says/search-knowledge",
+ "author": "mischasigtermans",
+ "license": "mit",
+ "repo": "mischasigtermans/raymond-says",
+ "source_url": "https://github.com/mischasigtermans/raymond-says/tree/main/skills/search-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/mischasigtermans/raymond-says/main/skills/search-knowledge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

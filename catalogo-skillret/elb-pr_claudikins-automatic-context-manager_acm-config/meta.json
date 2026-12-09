@@ -1,0 +1,15 @@
+{
+ "id": "d9195f82-151a-40f7-a197-994c8df79f27",
+ "name": "acm-config",
+ "namespace": "@elb-pr/claudikins-automatic-context-manager/acm-config",
+ "author": "elb-pr",
+ "license": "mit",
+ "repo": "elb-pr/claudikins-automatic-context-manager",
+ "source_url": "https://github.com/elb-pr/claudikins-automatic-context-manager/tree/main/skills/acm-config",
+ "raw_url": "https://raw.githubusercontent.com/elb-pr/claudikins-automatic-context-manager/main/skills/acm-config/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

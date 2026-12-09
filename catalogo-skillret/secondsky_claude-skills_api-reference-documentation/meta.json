@@ -1,0 +1,15 @@
+{
+ "id": "4ac62532-fb80-40f8-be11-fdb7ad197a35",
+ "name": "api-reference-documentation",
+ "namespace": "@secondsky/claude-skills/api-reference-documentation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-reference-documentation/skills/api-reference-documentation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-reference-documentation/skills/api-reference-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

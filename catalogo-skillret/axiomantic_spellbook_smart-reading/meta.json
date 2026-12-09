@@ -1,0 +1,15 @@
+{
+ "id": "a0aea881-2590-4177-a9d4-567e3310e180",
+ "name": "smart-reading",
+ "namespace": "@axiomantic/spellbook/smart-reading",
+ "author": "axiomantic",
+ "license": "mit",
+ "repo": "axiomantic/spellbook",
+ "source_url": "https://github.com/axiomantic/spellbook/tree/main/skills/smart-reading",
+ "raw_url": "https://raw.githubusercontent.com/axiomantic/spellbook/main/skills/smart-reading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

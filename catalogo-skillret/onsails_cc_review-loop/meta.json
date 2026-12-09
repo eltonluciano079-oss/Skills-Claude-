@@ -1,0 +1,15 @@
+{
+ "id": "d321d2f8-89d3-4d9c-853d-b63aacf9885e",
+ "name": "review-loop",
+ "namespace": "@onsails/cc/review-loop",
+ "author": "onsails",
+ "license": "mit",
+ "repo": "onsails/cc",
+ "source_url": "https://github.com/onsails/cc/tree/master/review-loop/skills/review-loop",
+ "raw_url": "https://raw.githubusercontent.com/onsails/cc/master/review-loop/skills/review-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

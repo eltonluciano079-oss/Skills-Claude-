@@ -1,0 +1,15 @@
+{
+ "id": "975e8789-6b0b-467f-a806-5f7608142d78",
+ "name": "claude-hook-writer",
+ "namespace": "@pr-pm/prpm/claude-hook-writer",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/claude-hook-writer",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/claude-hook-writer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

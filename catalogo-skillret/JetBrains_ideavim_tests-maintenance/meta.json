@@ -1,0 +1,15 @@
+{
+ "id": "6fcc680b-d093-47e4-8eff-9dee7d2506bf",
+ "name": "tests-maintenance",
+ "namespace": "@JetBrains/ideavim/tests-maintenance",
+ "author": "JetBrains",
+ "license": "mit",
+ "repo": "JetBrains/ideavim",
+ "source_url": "https://github.com/JetBrains/ideavim/tree/master/.claude/skills/tests-maintenance",
+ "raw_url": "https://raw.githubusercontent.com/JetBrains/ideavim/master/.claude/skills/tests-maintenance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

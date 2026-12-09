@@ -1,0 +1,15 @@
+{
+ "id": "d5b06a9c-fdfc-48ef-b945-0d3dd5a8c52d",
+ "name": "axiom-sqlitedata-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-sqlitedata-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-sqlitedata-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-sqlitedata-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

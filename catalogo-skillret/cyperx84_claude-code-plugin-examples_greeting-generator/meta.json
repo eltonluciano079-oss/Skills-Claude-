@@ -1,0 +1,15 @@
+{
+ "id": "5a1e76ec-a8d2-47dc-9654-b4c7d6a0f7d7",
+ "name": "Greeting Generator",
+ "namespace": "@cyperx84/claude-code-plugin-examples/greeting-generator",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/01-beginner/hello-plugin/skills/greeting-generator",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/01-beginner/hello-plugin/skills/greeting-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

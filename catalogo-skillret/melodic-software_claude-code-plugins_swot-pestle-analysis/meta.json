@@ -1,0 +1,15 @@
+{
+ "id": "3cda047e-614c-4057-a7c7-246a1a1e6a68",
+ "name": "swot-pestle-analysis",
+ "namespace": "@melodic-software/claude-code-plugins/swot-pestle-analysis",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/swot-pestle-analysis",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/swot-pestle-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

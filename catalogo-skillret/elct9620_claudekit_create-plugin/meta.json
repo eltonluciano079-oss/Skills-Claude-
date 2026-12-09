@@ -1,0 +1,15 @@
+{
+ "id": "10b1a59f-3539-4363-a179-f7957d62a6c5",
+ "name": "Create Claude Plugin",
+ "namespace": "@elct9620/claudekit/create-plugin",
+ "author": "elct9620",
+ "license": "mit",
+ "repo": "elct9620/claudekit",
+ "source_url": "https://github.com/elct9620/claudekit/tree/main/.claude/skills/create-plugin",
+ "raw_url": "https://raw.githubusercontent.com/elct9620/claudekit/main/.claude/skills/create-plugin/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

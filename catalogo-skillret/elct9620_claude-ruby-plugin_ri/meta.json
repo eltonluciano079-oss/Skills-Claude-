@@ -1,0 +1,15 @@
+{
+ "id": "b858fc1b-8eff-4489-8835-0bac8a96dd1e",
+ "name": "Ruby Information",
+ "namespace": "@elct9620/claude-ruby-plugin/ri",
+ "author": "elct9620",
+ "license": "mit",
+ "repo": "elct9620/claude-ruby-plugin",
+ "source_url": "https://github.com/elct9620/claude-ruby-plugin/tree/main/skills/ri",
+ "raw_url": "https://raw.githubusercontent.com/elct9620/claude-ruby-plugin/main/skills/ri/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

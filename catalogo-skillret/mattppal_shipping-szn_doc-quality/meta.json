@@ -1,0 +1,15 @@
+{
+ "id": "9bdb7e7f-25ac-40b9-89fb-277358d759a3",
+ "name": "doc-quality",
+ "namespace": "@mattppal/shipping-szn/doc-quality",
+ "author": "mattppal",
+ "license": "mit",
+ "repo": "mattppal/shipping-szn",
+ "source_url": "https://github.com/mattppal/shipping-szn/tree/main/.rulesync/skills/doc-quality",
+ "raw_url": "https://raw.githubusercontent.com/mattppal/shipping-szn/main/.rulesync/skills/doc-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

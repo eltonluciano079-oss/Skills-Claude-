@@ -1,0 +1,15 @@
+{
+ "id": "4ac4139e-1913-4b30-bfff-7d408207a05b",
+ "name": "eptr2-market-operations",
+ "namespace": "@Tideseed/eptr2/eptr2-market-operations",
+ "author": "Tideseed",
+ "license": "apache-2.0",
+ "repo": "Tideseed/eptr2",
+ "source_url": "https://github.com/Tideseed/eptr2/tree/main/.claude/skills/eptr2-market-operations",
+ "raw_url": "https://raw.githubusercontent.com/Tideseed/eptr2/main/.claude/skills/eptr2-market-operations/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

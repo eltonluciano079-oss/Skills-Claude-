@@ -1,0 +1,15 @@
+{
+ "id": "9283a292-0ff5-4d45-892a-edf979663a42",
+ "name": "data-profiler",
+ "namespace": "@fusionet24/AISkills/data-profiler",
+ "author": "fusionet24",
+ "license": "mit",
+ "repo": "fusionet24/AISkills",
+ "source_url": "https://github.com/fusionet24/AISkills/tree/main/skills/data-profiler",
+ "raw_url": "https://raw.githubusercontent.com/fusionet24/AISkills/main/skills/data-profiler/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

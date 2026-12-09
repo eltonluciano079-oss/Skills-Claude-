@@ -1,0 +1,15 @@
+{
+ "id": "92570707-ac48-4e63-8502-bd210a6a65c2",
+ "name": "ag2",
+ "namespace": "@TerminalSkills/skills/ag2",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ag2",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ag2/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

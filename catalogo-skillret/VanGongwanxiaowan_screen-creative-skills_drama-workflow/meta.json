@@ -1,0 +1,15 @@
+{
+ "id": "1e34b8b8-a1d5-4faa-983d-614e8c055d12",
+ "name": "drama-workflow",
+ "namespace": "@VanGongwanxiaowan/screen-creative-skills/drama-workflow",
+ "author": "VanGongwanxiaowan",
+ "license": "mit",
+ "repo": "VanGongwanxiaowan/screen-creative-skills",
+ "source_url": "https://github.com/VanGongwanxiaowan/screen-creative-skills/tree/master/english-version/category/workflow/drama-workflow",
+ "raw_url": "https://raw.githubusercontent.com/VanGongwanxiaowan/screen-creative-skills/master/english-version/category/workflow/drama-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

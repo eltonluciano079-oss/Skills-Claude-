@@ -1,0 +1,15 @@
+{
+ "id": "db67507c-d857-48c4-94d7-bd1d94fafaf7",
+ "name": "generate-vanilla-source",
+ "namespace": "@sharo-jef/sharoutils/generate-vanilla-source",
+ "author": "sharo-jef",
+ "license": "mit",
+ "repo": "sharo-jef/sharoutils",
+ "source_url": "https://github.com/sharo-jef/sharoutils/tree/master/.claude/skills/generate-vanilla-source",
+ "raw_url": "https://raw.githubusercontent.com/sharo-jef/sharoutils/master/.claude/skills/generate-vanilla-source/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "923da2a0-7263-4fa7-afa8-57897cc1c9be",
+ "name": "app-intents",
+ "namespace": "@majiayu000/claude-skill-registry/app-intents",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/app-intents",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/app-intents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

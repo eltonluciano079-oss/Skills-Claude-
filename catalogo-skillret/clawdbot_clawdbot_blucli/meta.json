@@ -1,0 +1,15 @@
+{
+ "id": "57a41ebe-b671-4050-95b5-ea53e1794b0c",
+ "name": "blucli",
+ "namespace": "@clawdbot/clawdbot/blucli",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/blucli",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/blucli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

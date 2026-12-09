@@ -1,0 +1,15 @@
+{
+ "id": "55a38756-47e9-4398-bf11-81eb2f1da0ba",
+ "name": "workflow-define",
+ "namespace": "@majiayu000/claude-skill-registry/workflow-define",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/workflow-define",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/workflow-define/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

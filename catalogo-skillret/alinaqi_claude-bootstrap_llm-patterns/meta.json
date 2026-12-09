@@ -1,0 +1,15 @@
+{
+ "id": "bd362e7d-2717-4cec-ab9c-73e727a93a2a",
+ "name": "llm-patterns",
+ "namespace": "@alinaqi/claude-bootstrap/llm-patterns",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/llm-patterns",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/llm-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

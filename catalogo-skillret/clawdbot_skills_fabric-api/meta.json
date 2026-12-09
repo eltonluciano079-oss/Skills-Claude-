@@ -1,0 +1,15 @@
+{
+ "id": "35b437fa-3e80-4588-97bf-a3c4d2ab9189",
+ "name": "fabric-api",
+ "namespace": "@clawdbot/skills/fabric-api",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/tristanmanchester/fabric-api",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/tristanmanchester/fabric-api/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

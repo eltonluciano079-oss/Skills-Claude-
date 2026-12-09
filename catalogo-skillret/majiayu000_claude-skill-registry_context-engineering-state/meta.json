@@ -1,0 +1,15 @@
+{
+ "id": "ffdfd87a-5200-44a6-a48c-df5b50f4e2f9",
+ "name": "context-engineering-state",
+ "namespace": "@majiayu000/claude-skill-registry/context-engineering-state",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/context-engineering-state",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/context-engineering-state/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

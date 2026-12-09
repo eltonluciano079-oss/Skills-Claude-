@@ -1,0 +1,15 @@
+{
+ "id": "45fde002-0712-463f-8aab-a620fd61f58e",
+ "name": "infographic-item-creator",
+ "namespace": "@majiayu000/claude-skill-registry/infographic-item-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/infographic-item-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/infographic-item-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

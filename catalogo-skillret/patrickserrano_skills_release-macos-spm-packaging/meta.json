@@ -1,0 +1,15 @@
+{
+ "id": "97058cef-b636-44df-85ab-cd4b48d99c34",
+ "name": "macos-spm-app-packaging",
+ "namespace": "@patrickserrano/skills/release-macos-spm-packaging",
+ "author": "patrickserrano",
+ "license": "mit",
+ "repo": "patrickserrano/skills",
+ "source_url": "https://github.com/patrickserrano/skills/tree/main/skills/release-macos-spm-packaging",
+ "raw_url": "https://raw.githubusercontent.com/patrickserrano/skills/main/skills/release-macos-spm-packaging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "systems"
+}

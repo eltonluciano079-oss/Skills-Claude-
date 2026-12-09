@@ -1,0 +1,15 @@
+{
+ "id": "71bbd196-36d8-4798-ac00-b26f68468286",
+ "name": "monty-code-review",
+ "namespace": "@DiversioTeam/claude-plugins/monty-code-review",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/claude-plugins",
+ "source_url": "https://github.com/DiversioTeam/claude-plugins/tree/main/plugins/monty-code-review/skills/monty-code-review",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/claude-plugins/main/plugins/monty-code-review/skills/monty-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

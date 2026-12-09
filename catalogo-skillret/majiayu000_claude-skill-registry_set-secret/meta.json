@@ -1,0 +1,15 @@
+{
+ "id": "0277d92f-7241-449c-8b36-8efe6f30b358",
+ "name": "set-secret",
+ "namespace": "@majiayu000/claude-skill-registry/set-secret",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/set-secret",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/set-secret/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

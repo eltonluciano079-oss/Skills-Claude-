@@ -1,0 +1,15 @@
+{
+ "id": "2319ffd0-8847-4072-a824-622215426da6",
+ "name": "zai-cli",
+ "namespace": "@numman-ali/zai-cli/zai-cli",
+ "author": "numman-ali",
+ "license": "mit",
+ "repo": "numman-ali/zai-cli",
+ "source_url": "https://github.com/numman-ali/zai-cli/tree/main/skills/zai-cli",
+ "raw_url": "https://raw.githubusercontent.com/numman-ali/zai-cli/main/skills/zai-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7dcfb5e1-73b8-4191-957a-561615e3add3",
+ "name": "cdp-lite-adapter",
+ "namespace": "@secordio/tools/cdp-lite-adapter",
+ "author": "secordio",
+ "license": "mit",
+ "repo": "secordio/tools",
+ "source_url": "https://github.com/secordio/tools/tree/main/user-explorer/skills/cdp-lite-adapter",
+ "raw_url": "https://raw.githubusercontent.com/secordio/tools/main/user-explorer/skills/cdp-lite-adapter/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

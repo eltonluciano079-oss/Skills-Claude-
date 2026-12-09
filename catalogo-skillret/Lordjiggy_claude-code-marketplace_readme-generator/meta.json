@@ -1,0 +1,15 @@
+{
+ "id": "ae302bcf-b498-49d9-b8c3-884fb4bc9bc7",
+ "name": "readme-generator",
+ "namespace": "@Lordjiggy/claude-code-marketplace/readme-generator",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/documentation/readme-generator",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/documentation/readme-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

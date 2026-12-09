@@ -1,0 +1,15 @@
+{
+ "id": "e69c3196-0079-4c81-98c0-8bd60f9854e6",
+ "name": "power-flow-data",
+ "namespace": "@benchflow-ai/skillsbench/power-flow-data",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/grid-dispatch-operator/environment/skills/power-flow-data",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/grid-dispatch-operator/environment/skills/power-flow-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

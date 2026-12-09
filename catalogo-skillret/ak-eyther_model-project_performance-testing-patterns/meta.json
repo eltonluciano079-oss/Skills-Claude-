@@ -1,0 +1,15 @@
+{
+ "id": "14437f8d-9589-4e1c-b635-f76742fc2125",
+ "name": "performance-testing-patterns",
+ "namespace": "@ak-eyther/model-project/performance-testing-patterns",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/plugins/harshit-superpowers/skills/performance-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/plugins/harshit-superpowers/skills/performance-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3ed874f4-6f62-4108-aec5-fe30fac86ebd",
+ "name": "Git Commit with Auto-Changelog",
+ "namespace": "@majiayu000/claude-skill-registry/git-commit-with-auto-changelog",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/git-commit-with-auto-changelog",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/git-commit-with-auto-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

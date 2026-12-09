@@ -1,0 +1,15 @@
+{
+ "id": "4d72c722-ddb3-4ada-aebb-c060648400b6",
+ "name": "PostgreSQL Performance Optimization",
+ "namespace": "@bobmatnyc/mcp-skillset/postgresql-optimization",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/mcp-skillset",
+ "source_url": "https://github.com/bobmatnyc/mcp-skillset/tree/main/docs/skill-templates/postgresql-optimization",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/mcp-skillset/main/docs/skill-templates/postgresql-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

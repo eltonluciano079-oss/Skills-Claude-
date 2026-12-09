@@ -1,0 +1,15 @@
+{
+ "id": "04d6c92b-6dc3-4f26-8e7b-6d9578da4d67",
+ "name": "options-analysis",
+ "namespace": "@ralphbean/claude-code-plugins/options-analysis",
+ "author": "ralphbean",
+ "license": "mit",
+ "repo": "ralphbean/claude-code-plugins",
+ "source_url": "https://github.com/ralphbean/claude-code-plugins/tree/main/plugins/options-analysis/skills/options-analysis",
+ "raw_url": "https://raw.githubusercontent.com/ralphbean/claude-code-plugins/main/plugins/options-analysis/skills/options-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

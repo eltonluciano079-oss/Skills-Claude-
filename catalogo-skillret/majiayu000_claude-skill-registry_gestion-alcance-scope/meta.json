@@ -1,0 +1,15 @@
+{
+ "id": "61a03f8c-b3cb-4a61-a871-5eae640eb058",
+ "name": "gestion-alcance-scope",
+ "namespace": "@majiayu000/claude-skill-registry/gestion-alcance-scope",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gestion-alcance-scope",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gestion-alcance-scope/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7b8eaad3-40fb-4ec5-99b4-473a37b2d7b1",
+ "name": "Roadmap Planning Expert",
+ "namespace": "@AndresNaza/claude-plugins/roadmap-planning",
+ "author": "AndresNaza",
+ "license": "mit",
+ "repo": "AndresNaza/claude-plugins",
+ "source_url": "https://github.com/AndresNaza/claude-plugins/tree/main/roadmap-planner/skills/roadmap-planning",
+ "raw_url": "https://raw.githubusercontent.com/AndresNaza/claude-plugins/main/roadmap-planner/skills/roadmap-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b8b292bc-3f44-401f-a5ab-7be87f455712",
+ "name": "dockerfile-optimizer",
+ "namespace": "@patricio0312rev/skills/dockerfile-optimizer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/ci-cd/dockerfile-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/ci-cd/dockerfile-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

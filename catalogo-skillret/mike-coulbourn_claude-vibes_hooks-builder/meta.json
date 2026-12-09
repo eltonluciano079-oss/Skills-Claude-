@@ -1,0 +1,15 @@
+{
+ "id": "21789880-ca2d-4b68-83bf-dbed7c344587",
+ "name": "hooks-builder",
+ "namespace": "@mike-coulbourn/claude-vibes/hooks-builder",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/hooks-builder",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/hooks-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

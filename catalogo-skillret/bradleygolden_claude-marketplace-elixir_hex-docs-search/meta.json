@@ -1,0 +1,15 @@
+{
+ "id": "96aa58a0-af17-49db-b0a9-511bc3d450db",
+ "name": "hex-docs-search",
+ "namespace": "@bradleygolden/claude-marketplace-elixir/hex-docs-search",
+ "author": "bradleygolden",
+ "license": "mit",
+ "repo": "bradleygolden/claude-marketplace-elixir",
+ "source_url": "https://github.com/bradleygolden/claude-marketplace-elixir/tree/main/plugins/core/skills/hex-docs-search",
+ "raw_url": "https://raw.githubusercontent.com/bradleygolden/claude-marketplace-elixir/main/plugins/core/skills/hex-docs-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

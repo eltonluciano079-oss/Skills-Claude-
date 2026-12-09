@@ -1,0 +1,15 @@
+{
+ "id": "05802d4b-835c-460d-9c73-af2f26683f11",
+ "name": "testing-assistant",
+ "namespace": "@always-further/claude-extensions/testing-assistant",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/testing-assistant",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/testing-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

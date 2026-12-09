@@ -1,0 +1,15 @@
+{
+ "id": "6567ec65-4b90-418d-a80a-ad1e61f8a667",
+ "name": "prowler-api",
+ "namespace": "@prowler-cloud/prowler/prowler-api",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/prowler-api",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/prowler-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "security"
+}

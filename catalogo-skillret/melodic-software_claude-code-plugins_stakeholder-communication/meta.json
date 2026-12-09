@@ -1,0 +1,15 @@
+{
+ "id": "4c23062b-002b-4c84-aa08-d5cc3189cc43",
+ "name": "stakeholder-communication",
+ "namespace": "@melodic-software/claude-code-plugins/stakeholder-communication",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/stakeholder-communication",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/stakeholder-communication/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

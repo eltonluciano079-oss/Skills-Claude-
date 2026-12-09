@@ -1,0 +1,15 @@
+{
+ "id": "5b0f2d84-076c-4f23-948d-620deef09e3c",
+ "name": "shift-left-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/shift-left-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/shift-left-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/shift-left-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

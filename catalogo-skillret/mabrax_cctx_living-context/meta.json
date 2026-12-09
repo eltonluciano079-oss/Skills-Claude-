@@ -1,0 +1,15 @@
+{
+ "id": "ffe2cdfe-8187-4081-8233-ac55d201e8ee",
+ "name": "living-context",
+ "namespace": "@mabrax/cctx/living-context",
+ "author": "mabrax",
+ "license": "mit",
+ "repo": "mabrax/cctx",
+ "source_url": "https://github.com/mabrax/cctx/tree/main/plugin/skills/living-context",
+ "raw_url": "https://raw.githubusercontent.com/mabrax/cctx/main/plugin/skills/living-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

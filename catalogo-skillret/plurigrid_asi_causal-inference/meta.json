@@ -1,0 +1,15 @@
+{
+ "id": "4f2581f9-8de5-4010-9442-f37c1a981af9",
+ "name": "causal-inference",
+ "namespace": "@plurigrid/asi/causal-inference",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/causal-inference",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/causal-inference/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "26c490ec-2c95-4726-b194-a0d645378be9",
+ "name": "skill-export",
+ "namespace": "@majiayu000/claude-skill-registry/skill-export",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/skill-export",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/skill-export/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

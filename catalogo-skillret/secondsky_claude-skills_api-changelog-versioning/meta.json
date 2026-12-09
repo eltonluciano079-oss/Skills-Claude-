@@ -1,0 +1,15 @@
+{
+ "id": "58da24ab-4cb4-48ad-b106-cab641c4df6d",
+ "name": "api-changelog-versioning",
+ "namespace": "@secondsky/claude-skills/api-changelog-versioning",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-changelog-versioning/skills/api-changelog-versioning",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-changelog-versioning/skills/api-changelog-versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

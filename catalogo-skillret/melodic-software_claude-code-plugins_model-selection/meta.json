@@ -1,0 +1,15 @@
+{
+ "id": "6810557d-4aa2-4d1a-a04d-e0ed11042f0d",
+ "name": "model-selection",
+ "namespace": "@melodic-software/claude-code-plugins/model-selection",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/model-selection",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/model-selection/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

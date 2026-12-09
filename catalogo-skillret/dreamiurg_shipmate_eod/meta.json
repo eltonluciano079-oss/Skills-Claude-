@@ -1,0 +1,15 @@
+{
+ "id": "05687b96-9470-4a34-9b5b-cc3ef7033191",
+ "name": "eod",
+ "namespace": "@dreamiurg/shipmate/eod",
+ "author": "dreamiurg",
+ "license": "mit",
+ "repo": "dreamiurg/shipmate",
+ "source_url": "https://github.com/dreamiurg/shipmate/tree/main/skills/eod",
+ "raw_url": "https://raw.githubusercontent.com/dreamiurg/shipmate/main/skills/eod/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

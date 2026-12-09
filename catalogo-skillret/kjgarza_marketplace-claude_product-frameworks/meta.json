@@ -1,0 +1,15 @@
+{
+ "id": "eca044f9-6d95-4441-874e-527e10d4a791",
+ "name": "product-frameworks-for-design-and-management",
+ "namespace": "@kjgarza/marketplace-claude/product-frameworks",
+ "author": "kjgarza",
+ "license": "mit",
+ "repo": "kjgarza/marketplace-claude",
+ "source_url": "https://github.com/kjgarza/marketplace-claude/tree/main/plugins/kjgarza-product/skills/product-frameworks",
+ "raw_url": "https://raw.githubusercontent.com/kjgarza/marketplace-claude/main/plugins/kjgarza-product/skills/product-frameworks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

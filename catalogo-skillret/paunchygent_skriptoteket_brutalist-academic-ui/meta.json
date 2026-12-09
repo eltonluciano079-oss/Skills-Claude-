@@ -1,0 +1,15 @@
+{
+ "id": "442612d6-afe1-4b4e-b71e-615a7cc4e37d",
+ "name": "brutalist-academic-ui",
+ "namespace": "@paunchygent/skriptoteket/brutalist-academic-ui",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/brutalist-academic-ui",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/brutalist-academic-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

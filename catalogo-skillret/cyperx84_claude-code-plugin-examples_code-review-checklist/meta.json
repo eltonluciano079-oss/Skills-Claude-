@@ -1,0 +1,15 @@
+{
+ "id": "bd63afb8-c88e-44cd-951c-856e4d2f7243",
+ "name": "Code Review Checklist",
+ "namespace": "@cyperx84/claude-code-plugin-examples/code-review-checklist",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/04-real-world/pr-reviewer-plugin/skills/code-review-checklist",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/04-real-world/pr-reviewer-plugin/skills/code-review-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

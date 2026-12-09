@@ -1,0 +1,15 @@
+{
+ "id": "d1b213e4-fb2d-46c5-b204-f0c43f0e2ece",
+ "name": "ask-questions-if-underspecified",
+ "namespace": "@smartfrog/opencode-froggy/ask-questions-if-underspecified",
+ "author": "smartfrog",
+ "license": "mit",
+ "repo": "smartfrog/opencode-froggy",
+ "source_url": "https://github.com/smartfrog/opencode-froggy/tree/main/skill/ask-questions-if-underspecified",
+ "raw_url": "https://raw.githubusercontent.com/smartfrog/opencode-froggy/main/skill/ask-questions-if-underspecified/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

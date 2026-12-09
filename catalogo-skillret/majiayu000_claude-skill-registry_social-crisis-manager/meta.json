@@ -1,0 +1,15 @@
+{
+ "id": "4450baff-148b-4aab-b099-4577ab4a6a1a",
+ "name": "Social Crisis Manager",
+ "namespace": "@majiayu000/claude-skill-registry/social-crisis-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/social-crisis-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/social-crisis-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

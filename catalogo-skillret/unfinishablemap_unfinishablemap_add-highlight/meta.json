@@ -1,0 +1,15 @@
+{
+ "id": "bf4a944f-d882-44c6-a6d6-20d819e0e38d",
+ "name": "add-highlight",
+ "namespace": "@unfinishablemap/unfinishablemap/add-highlight",
+ "author": "unfinishablemap",
+ "license": "mit",
+ "repo": "unfinishablemap/unfinishablemap",
+ "source_url": "https://github.com/unfinishablemap/unfinishablemap/tree/main/.claude/skills/add-highlight",
+ "raw_url": "https://raw.githubusercontent.com/unfinishablemap/unfinishablemap/main/.claude/skills/add-highlight/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

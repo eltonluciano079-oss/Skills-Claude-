@@ -1,0 +1,15 @@
+{
+ "id": "9cf9931d-af4d-4d9c-8c44-935ce79e2aaf",
+ "name": "context7",
+ "namespace": "@erwinkn/pulse-ui/context7",
+ "author": "erwinkn",
+ "license": "mit",
+ "repo": "erwinkn/pulse-ui",
+ "source_url": "https://github.com/erwinkn/pulse-ui/tree/main/.claude/skills/context7",
+ "raw_url": "https://raw.githubusercontent.com/erwinkn/pulse-ui/main/.claude/skills/context7/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

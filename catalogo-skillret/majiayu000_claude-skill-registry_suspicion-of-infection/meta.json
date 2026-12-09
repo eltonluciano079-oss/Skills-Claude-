@@ -1,0 +1,15 @@
+{
+ "id": "ab4c0780-416d-47ad-bba0-64f883df0fa0",
+ "name": "suspicion-of-infection",
+ "namespace": "@majiayu000/claude-skill-registry/suspicion-of-infection",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/suspicion-of-infection",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/suspicion-of-infection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

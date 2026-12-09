@@ -1,0 +1,15 @@
+{
+ "id": "1669d77c-baae-4980-91a6-a84909fae05c",
+ "name": "zed-logs",
+ "namespace": "@joelreymont/banjo/zed-logs",
+ "author": "joelreymont",
+ "license": "mit",
+ "repo": "joelreymont/banjo",
+ "source_url": "https://github.com/joelreymont/banjo/tree/master/.claude/skills/zed-logs",
+ "raw_url": "https://raw.githubusercontent.com/joelreymont/banjo/master/.claude/skills/zed-logs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

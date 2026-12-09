@@ -1,0 +1,15 @@
+{
+ "id": "2bbaf042-3562-4bfc-b93a-c01f7dcf563c",
+ "name": "npm-search",
+ "namespace": "@yokuze/aix-config/npm-search",
+ "author": "yokuze",
+ "license": "mit",
+ "repo": "yokuze/aix-config",
+ "source_url": "https://github.com/yokuze/aix-config/tree/main/skills/npm-search",
+ "raw_url": "https://raw.githubusercontent.com/yokuze/aix-config/main/skills/npm-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

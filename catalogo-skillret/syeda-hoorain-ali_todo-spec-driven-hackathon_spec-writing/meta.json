@@ -1,0 +1,15 @@
+{
+ "id": "3487e48f-d487-4cce-8f16-17bbc1c6bae6",
+ "name": "specification-writing-skill",
+ "namespace": "@syeda-hoorain-ali/todo-spec-driven-hackathon/spec-writing",
+ "author": "syeda-hoorain-ali",
+ "license": "mit",
+ "repo": "syeda-hoorain-ali/todo-spec-driven-hackathon",
+ "source_url": "https://github.com/syeda-hoorain-ali/todo-spec-driven-hackathon/tree/main/.claude/skills/spec-writing",
+ "raw_url": "https://raw.githubusercontent.com/syeda-hoorain-ali/todo-spec-driven-hackathon/main/.claude/skills/spec-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

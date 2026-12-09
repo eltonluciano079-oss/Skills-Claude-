@@ -1,0 +1,15 @@
+{
+ "id": "8cc1d2ef-32ba-4ec9-a470-90d848d56258",
+ "name": "generators",
+ "namespace": "@rshankras/claude-code-apple-skills/generators",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/generators",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/generators/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "mobile"
+}

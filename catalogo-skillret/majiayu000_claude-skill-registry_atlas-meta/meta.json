@@ -1,0 +1,15 @@
+{
+ "id": "973eb4a9-fc3a-4266-ba88-169b7a1a4b23",
+ "name": "atlas-meta",
+ "namespace": "@majiayu000/claude-skill-registry/atlas-meta",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/atlas-meta",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/atlas-meta/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

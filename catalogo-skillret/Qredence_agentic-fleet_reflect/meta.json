@@ -1,0 +1,15 @@
+{
+ "id": "fe4d6d38-7bb3-4489-958a-119ced96db2f",
+ "name": "reflect",
+ "namespace": "@Qredence/agentic-fleet/reflect",
+ "author": "Qredence",
+ "license": "mit",
+ "repo": "Qredence/agentic-fleet",
+ "source_url": "https://github.com/Qredence/agentic-fleet/tree/main/.fleet/context/system/reflect",
+ "raw_url": "https://raw.githubusercontent.com/Qredence/agentic-fleet/main/.fleet/context/system/reflect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

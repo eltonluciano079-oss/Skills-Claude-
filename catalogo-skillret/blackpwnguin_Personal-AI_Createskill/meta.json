@@ -1,0 +1,15 @@
+{
+ "id": "761dd4d8-7975-47f5-a763-21c0f98adc50",
+ "name": "Createskill",
+ "namespace": "@blackpwnguin/Personal-AI/Createskill",
+ "author": "blackpwnguin",
+ "license": "mit",
+ "repo": "blackpwnguin/Personal-AI",
+ "source_url": "https://github.com/blackpwnguin/Personal-AI/tree/main/.claude/skills/Createskill",
+ "raw_url": "https://raw.githubusercontent.com/blackpwnguin/Personal-AI/main/.claude/skills/Createskill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

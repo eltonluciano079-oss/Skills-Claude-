@@ -1,0 +1,15 @@
+{
+ "id": "d9decd2d-b95f-4e64-a0da-be521be5f14c",
+ "name": "RHDH Backend Dynamic Plugin Bootstrap",
+ "namespace": "@kadel/claude-plugins/rhdh-backend-dynamic-plugin",
+ "author": "kadel",
+ "license": "mit",
+ "repo": "kadel/claude-plugins",
+ "source_url": "https://github.com/kadel/claude-plugins/tree/main/plugins/rhdh-plugin-dev/skills/rhdh-backend-dynamic-plugin",
+ "raw_url": "https://raw.githubusercontent.com/kadel/claude-plugins/main/plugins/rhdh-plugin-dev/skills/rhdh-backend-dynamic-plugin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

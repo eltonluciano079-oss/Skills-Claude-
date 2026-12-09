@@ -1,0 +1,15 @@
+{
+ "id": "e7efbc8e-a54e-44f5-b76c-8e88f1a9b4b2",
+ "name": "risk-of-bias",
+ "namespace": "@matheus-rech/meta-agent/risk-of-bias",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent",
+ "source_url": "https://github.com/matheus-rech/meta-agent/tree/main/.claude/skills/risk-of-bias",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent/main/.claude/skills/risk-of-bias/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

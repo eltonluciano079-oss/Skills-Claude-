@@ -1,0 +1,15 @@
+{
+ "id": "e2142b48-78c0-451f-bd91-c3947a743cad",
+ "name": "agent-fullstack-developer",
+ "namespace": "@Tony363/SuperClaude/agent-fullstack-developer",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/agent-fullstack-developer",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/agent-fullstack-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

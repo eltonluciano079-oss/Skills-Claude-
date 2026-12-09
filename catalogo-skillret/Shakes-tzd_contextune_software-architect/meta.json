@@ -1,0 +1,15 @@
+{
+ "id": "5da40966-c0a6-4e0a-9a1d-831f7d497a60",
+ "name": "ctx:architect",
+ "namespace": "@Shakes-tzd/contextune/software-architect",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/skills/software-architect",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/skills/software-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

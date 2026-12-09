@@ -1,0 +1,15 @@
+{
+ "id": "9c9f14f4-8fcc-45fd-b811-93a898ca0773",
+ "name": "font-pairing-suggester",
+ "namespace": "@OneWave-AI/claude-skills/font-pairing-suggester",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/font-pairing-suggester",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/font-pairing-suggester/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

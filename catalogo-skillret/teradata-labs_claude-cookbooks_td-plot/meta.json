@@ -1,0 +1,15 @@
+{
+ "id": "7e40f139-5002-4f22-9aea-cc239611c81f",
+ "name": "td-plot",
+ "namespace": "@teradata-labs/claude-cookbooks/td-plot",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-plot",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-plot/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

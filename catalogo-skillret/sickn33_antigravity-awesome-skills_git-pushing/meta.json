@@ -1,0 +1,15 @@
+{
+ "id": "3bce4c52-3d27-48f3-93eb-b49f541426f6",
+ "name": "git-pushing",
+ "namespace": "@sickn33/antigravity-awesome-skills/git-pushing",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/git-pushing",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/git-pushing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

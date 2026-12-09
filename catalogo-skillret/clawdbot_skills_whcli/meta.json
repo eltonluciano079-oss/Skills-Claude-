@@ -1,0 +1,15 @@
+{
+ "id": "9dc16570-3471-46d8-8779-2d57a1d03ec8",
+ "name": "whcli",
+ "namespace": "@clawdbot/skills/whcli",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pasogott/whcli",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pasogott/whcli/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

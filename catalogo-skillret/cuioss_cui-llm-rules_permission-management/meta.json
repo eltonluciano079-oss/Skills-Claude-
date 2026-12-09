@@ -1,0 +1,15 @@
+{
+ "id": "5219071f-a12e-4873-b2ba-a518d9823f48",
+ "name": "permission-management",
+ "namespace": "@cuioss/cui-llm-rules/permission-management",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-utility-commands/skills/permission-management",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-utility-commands/skills/permission-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

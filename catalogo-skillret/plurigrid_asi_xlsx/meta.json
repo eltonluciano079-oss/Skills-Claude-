@@ -1,0 +1,15 @@
+{
+ "id": "5c69e644-729d-465a-84e6-e1a176524f5d",
+ "name": "xlsx",
+ "namespace": "@plurigrid/asi/xlsx",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/xlsx",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/xlsx/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8a8db899-2448-4507-a2c4-45654f76db3f",
+ "name": "snowtower-maintainer",
+ "namespace": "@majiayu000/claude-skill-registry/snowtower-maintainer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/snowtower-maintainer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/snowtower-maintainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

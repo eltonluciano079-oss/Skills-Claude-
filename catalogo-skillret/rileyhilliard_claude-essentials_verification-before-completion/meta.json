@@ -1,0 +1,15 @@
+{
+ "id": "aa3a8d37-8c41-4458-9de8-c9afe30b6f17",
+ "name": "verification-before-completion",
+ "namespace": "@rileyhilliard/claude-essentials/verification-before-completion",
+ "author": "rileyhilliard",
+ "license": "mit",
+ "repo": "rileyhilliard/claude-essentials",
+ "source_url": "https://github.com/rileyhilliard/claude-essentials/tree/main/plugins/ce/skills/verification-before-completion",
+ "raw_url": "https://raw.githubusercontent.com/rileyhilliard/claude-essentials/main/plugins/ce/skills/verification-before-completion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

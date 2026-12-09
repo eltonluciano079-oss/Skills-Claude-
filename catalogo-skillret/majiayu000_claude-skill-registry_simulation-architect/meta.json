@@ -1,0 +1,15 @@
+{
+ "id": "39ab1afd-d47e-4d9e-b996-709dc21a7438",
+ "name": "simulation-architect",
+ "namespace": "@majiayu000/claude-skill-registry/simulation-architect",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/simulation-architect",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/simulation-architect/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

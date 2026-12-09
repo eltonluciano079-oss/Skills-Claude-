@@ -1,0 +1,15 @@
+{
+ "id": "6bf541c1-7bf1-4adc-9a49-e1034757382f",
+ "name": "Standup",
+ "namespace": "@banjoey/FORGE/skill.md",
+ "author": "banjoey",
+ "license": "mit",
+ "repo": "banjoey/FORGE",
+ "source_url": "https://github.com/banjoey/FORGE/tree/main/.claude/skills/Standup/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/banjoey/FORGE/main/.claude/skills/Standup/skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

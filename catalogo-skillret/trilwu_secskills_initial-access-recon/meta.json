@@ -1,0 +1,15 @@
+{
+ "id": "6d94d83e-59de-4d2f-ab0a-04f01826505c",
+ "name": "performing-reconnaissance",
+ "namespace": "@trilwu/secskills/initial-access-recon",
+ "author": "trilwu",
+ "license": "mit",
+ "repo": "trilwu/secskills",
+ "source_url": "https://github.com/trilwu/secskills/tree/main/secskills/skills/initial-access-recon",
+ "raw_url": "https://raw.githubusercontent.com/trilwu/secskills/main/secskills/skills/initial-access-recon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

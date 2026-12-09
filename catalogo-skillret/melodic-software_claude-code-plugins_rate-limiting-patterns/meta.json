@@ -1,0 +1,15 @@
+{
+ "id": "aed53c6b-9098-42fd-8078-5862ea5bca3b",
+ "name": "rate-limiting-patterns",
+ "namespace": "@melodic-software/claude-code-plugins/rate-limiting-patterns",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/rate-limiting-patterns",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/rate-limiting-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

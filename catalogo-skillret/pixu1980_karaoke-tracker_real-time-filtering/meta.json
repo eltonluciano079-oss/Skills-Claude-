@@ -1,0 +1,15 @@
+{
+ "id": "36bf72e7-826b-4210-ab81-81a91776e036",
+ "name": "real-time-filtering",
+ "namespace": "@pixu1980/karaoke-tracker/real-time-filtering",
+ "author": "pixu1980",
+ "license": "mit",
+ "repo": "pixu1980/karaoke-tracker",
+ "source_url": "https://github.com/pixu1980/karaoke-tracker/tree/master/.ai/skills/real-time-filtering",
+ "raw_url": "https://raw.githubusercontent.com/pixu1980/karaoke-tracker/master/.ai/skills/real-time-filtering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

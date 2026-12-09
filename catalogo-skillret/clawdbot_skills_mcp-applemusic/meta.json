@@ -1,0 +1,15 @@
+{
+ "id": "e2c84285-26bd-4eb1-9667-eb3b1790e440",
+ "name": "apple-music",
+ "namespace": "@clawdbot/skills/mcp-applemusic",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/epheterson/mcp-applemusic",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/epheterson/mcp-applemusic/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "82914af5-21b0-4f69-bb27-0f84c94ea24a",
+ "name": "payment-integration",
+ "namespace": "@doanchienthangdev/omgkit/payment-integration",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/integrations/payment-integration",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/integrations/payment-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

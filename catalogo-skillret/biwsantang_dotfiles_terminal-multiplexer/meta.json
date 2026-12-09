@@ -1,0 +1,15 @@
+{
+ "id": "c243ccb9-ed3f-4660-9dcd-42b7de0bde91",
+ "name": "Terminal Pane & Tab Management",
+ "namespace": "@biwsantang/dotfiles/terminal-multiplexer",
+ "author": "biwsantang",
+ "license": "mit",
+ "repo": "biwsantang/dotfiles",
+ "source_url": "https://github.com/biwsantang/dotfiles/tree/main/claude/.claude/skills/terminal-multiplexer",
+ "raw_url": "https://raw.githubusercontent.com/biwsantang/dotfiles/main/claude/.claude/skills/terminal-multiplexer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

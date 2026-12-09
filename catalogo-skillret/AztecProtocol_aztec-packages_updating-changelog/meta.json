@@ -1,0 +1,15 @@
+{
+ "id": "cb36163f-84bf-463d-ac93-ece49c395c62",
+ "name": "updating-changelog",
+ "namespace": "@AztecProtocol/aztec-packages/updating-changelog",
+ "author": "AztecProtocol",
+ "license": "apache-2.0",
+ "repo": "AztecProtocol/aztec-packages",
+ "source_url": "https://github.com/AztecProtocol/aztec-packages/tree/next/.claude/skills/updating-changelog",
+ "raw_url": "https://raw.githubusercontent.com/AztecProtocol/aztec-packages/next/.claude/skills/updating-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

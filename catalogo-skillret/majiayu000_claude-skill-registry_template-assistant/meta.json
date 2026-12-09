@@ -1,0 +1,15 @@
+{
+ "id": "e25b01ee-0a01-4255-9778-3794fa899a08",
+ "name": "template-assistant",
+ "namespace": "@majiayu000/claude-skill-registry/template-assistant",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/template-assistant",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/template-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

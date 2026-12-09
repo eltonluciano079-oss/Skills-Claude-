@@ -1,0 +1,15 @@
+{
+ "id": "608ed0ef-3781-4978-aa34-9a61980f4b51",
+ "name": "skill-usage",
+ "namespace": "@mgood/claude-skill-usage/SKILL.md",
+ "author": "mgood",
+ "license": "mit",
+ "repo": "mgood/claude-skill-usage",
+ "source_url": "https://github.com/mgood/claude-skill-usage/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/mgood/claude-skill-usage/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

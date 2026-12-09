@@ -1,0 +1,15 @@
+{
+ "id": "f1b6de6c-2e57-4d0b-84b5-c356741aab4d",
+ "name": "read-diagrams",
+ "namespace": "@ChrisKG32/microflash/read-diagrams",
+ "author": "ChrisKG32",
+ "license": "mit",
+ "repo": "ChrisKG32/microflash",
+ "source_url": "https://github.com/ChrisKG32/microflash/tree/main/.opencode/skill/read-diagrams",
+ "raw_url": "https://raw.githubusercontent.com/ChrisKG32/microflash/main/.opencode/skill/read-diagrams/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

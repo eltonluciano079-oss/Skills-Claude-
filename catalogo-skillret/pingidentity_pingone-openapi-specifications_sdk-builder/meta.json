@@ -1,0 +1,15 @@
+{
+ "id": "65e7c1ce-7197-4c5f-99ed-1684c2e51044",
+ "name": "sdk-builder",
+ "namespace": "@pingidentity/pingone-openapi-specifications/sdk-builder",
+ "author": "pingidentity",
+ "license": "apache-2.0",
+ "repo": "pingidentity/pingone-openapi-specifications",
+ "source_url": "https://github.com/pingidentity/pingone-openapi-specifications/tree/main/.github/skills/sdk-builder",
+ "raw_url": "https://raw.githubusercontent.com/pingidentity/pingone-openapi-specifications/main/.github/skills/sdk-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

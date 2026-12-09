@@ -1,0 +1,15 @@
+{
+ "id": "6d753269-6e5f-4f1a-a667-c7c74b36d4b1",
+ "name": "todoist-cli",
+ "namespace": "@buddyh/claude-code-skills/todoist-cli",
+ "author": "buddyh",
+ "license": "mit",
+ "repo": "buddyh/claude-code-skills",
+ "source_url": "https://github.com/buddyh/claude-code-skills/tree/main/todoist-cli",
+ "raw_url": "https://raw.githubusercontent.com/buddyh/claude-code-skills/main/todoist-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

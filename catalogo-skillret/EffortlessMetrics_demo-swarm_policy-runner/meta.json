@@ -1,0 +1,15 @@
+{
+ "id": "dbf151c2-a4ba-4118-bbdf-72f4bab860bb",
+ "name": "policy-runner",
+ "namespace": "@EffortlessMetrics/demo-swarm/policy-runner",
+ "author": "EffortlessMetrics",
+ "license": "apache-2.0",
+ "repo": "EffortlessMetrics/demo-swarm",
+ "source_url": "https://github.com/EffortlessMetrics/demo-swarm/tree/main/.claude/skills/policy-runner",
+ "raw_url": "https://raw.githubusercontent.com/EffortlessMetrics/demo-swarm/main/.claude/skills/policy-runner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

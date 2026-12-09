@@ -1,0 +1,15 @@
+{
+ "id": "9d39155c-0092-4ff0-8815-367601ae2c94",
+ "name": "backend-mvp-guardrails",
+ "namespace": "@victorGPT/vibeusage/backend-mvp-guardrails",
+ "author": "victorGPT",
+ "license": "mit",
+ "repo": "victorGPT/vibeusage",
+ "source_url": "https://github.com/victorGPT/vibeusage/tree/main/docs/skills/backend-mvp-guardrails",
+ "raw_url": "https://raw.githubusercontent.com/victorGPT/vibeusage/main/docs/skills/backend-mvp-guardrails/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

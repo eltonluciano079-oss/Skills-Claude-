@@ -1,0 +1,15 @@
+{
+ "id": "a9e4e66a-70f1-4143-9fda-1552682cf4d2",
+ "name": "gcp-bq-data-export",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/gcp-bq-data-export",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/gcp-bq-data-export",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/gcp-bq-data-export/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "deploy",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

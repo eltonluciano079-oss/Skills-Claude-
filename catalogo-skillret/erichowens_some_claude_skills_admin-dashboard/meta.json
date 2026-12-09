@@ -1,0 +1,15 @@
+{
+ "id": "9965f89f-716b-407e-8021-14e602f31e5c",
+ "name": "admin-dashboard",
+ "namespace": "@erichowens/some_claude_skills/admin-dashboard",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/admin-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/admin-dashboard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

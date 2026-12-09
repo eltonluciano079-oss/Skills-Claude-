@@ -1,0 +1,15 @@
+{
+ "id": "54298248-0a36-4d7e-9c10-e3829c1f6d85",
+ "name": "accessibility-testing",
+ "namespace": "@conorluddy/xclaude-plugin/accessibility-testing",
+ "author": "conorluddy",
+ "license": "mit",
+ "repo": "conorluddy/xclaude-plugin",
+ "source_url": "https://github.com/conorluddy/xclaude-plugin/tree/main/skills/accessibility-testing",
+ "raw_url": "https://raw.githubusercontent.com/conorluddy/xclaude-plugin/main/skills/accessibility-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

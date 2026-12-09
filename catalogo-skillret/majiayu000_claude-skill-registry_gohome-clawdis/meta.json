@@ -1,0 +1,15 @@
+{
+ "id": "abaeb12d-a003-4de0-9bef-77fe841c2ef0",
+ "name": "gohome-clawdis",
+ "namespace": "@majiayu000/claude-skill-registry/gohome-clawdis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/gohome-clawdis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/gohome-clawdis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "test",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

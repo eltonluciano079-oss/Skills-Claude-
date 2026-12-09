@@ -1,0 +1,15 @@
+{
+ "id": "c04b459f-2040-4625-a6f6-9dc8f5cf4edc",
+ "name": "reviewing-hook-patterns",
+ "namespace": "@djankies/claude-configs/reviewing-hook-patterns",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/reviewing-hook-patterns",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/reviewing-hook-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

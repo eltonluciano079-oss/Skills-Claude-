@@ -1,0 +1,15 @@
+{
+ "id": "adf61676-2aaf-47c5-b6c0-7ba478217fbd",
+ "name": "penetration-testing",
+ "namespace": "@aj-geddes/useful-ai-prompts/penetration-testing",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/penetration-testing",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/penetration-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

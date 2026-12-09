@@ -1,0 +1,15 @@
+{
+ "id": "af1f32f4-f3bf-4d33-b485-1b336939fffa",
+ "name": "Linux Bash",
+ "namespace": "@oriolrius/pki-manager-web/linux-bash",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/linux-bash",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/linux-bash/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

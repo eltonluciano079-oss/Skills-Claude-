@@ -1,0 +1,15 @@
+{
+ "id": "7203d533-bcf6-4041-b33c-09d947fc62fa",
+ "name": "daisyui",
+ "namespace": "@bobmatnyc/claude-mpm-skills/daisyui",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/ui/components/daisyui",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/ui/components/daisyui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

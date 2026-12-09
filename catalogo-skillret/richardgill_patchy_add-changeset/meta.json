@@ -1,0 +1,15 @@
+{
+ "id": "02330958-2730-4c09-8e9c-b06a0147230a",
+ "name": "add-changeset",
+ "namespace": "@richardgill/patchy/add-changeset",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/patchy",
+ "source_url": "https://github.com/richardgill/patchy/tree/main/.claude/skills/add-changeset",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/patchy/main/.claude/skills/add-changeset/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

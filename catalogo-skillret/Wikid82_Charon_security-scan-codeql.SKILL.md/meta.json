@@ -1,0 +1,15 @@
+{
+ "id": "fd8b4aa3-5c97-493b-b4e2-1b51854462a3",
+ "name": "security-scan-codeql",
+ "namespace": "@Wikid82/Charon/security-scan-codeql.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/security-scan-codeql.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/security-scan-codeql.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

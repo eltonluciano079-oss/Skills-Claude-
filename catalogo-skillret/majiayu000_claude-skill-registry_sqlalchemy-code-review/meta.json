@@ -1,0 +1,15 @@
+{
+ "id": "42dd5d95-a2bd-488c-8050-898773805918",
+ "name": "sqlalchemy-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/sqlalchemy-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sqlalchemy-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sqlalchemy-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "database"
+}

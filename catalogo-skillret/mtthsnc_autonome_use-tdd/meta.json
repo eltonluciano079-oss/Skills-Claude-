@@ -1,0 +1,15 @@
+{
+ "id": "6c92bee5-56e3-4d7a-bb1d-6b367b97e0c3",
+ "name": "use-tdd",
+ "namespace": "@mtthsnc/autonome/use-tdd",
+ "author": "mtthsnc",
+ "license": "mit",
+ "repo": "mtthsnc/autonome",
+ "source_url": "https://github.com/mtthsnc/autonome/tree/main/skills/use-tdd",
+ "raw_url": "https://raw.githubusercontent.com/mtthsnc/autonome/main/skills/use-tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

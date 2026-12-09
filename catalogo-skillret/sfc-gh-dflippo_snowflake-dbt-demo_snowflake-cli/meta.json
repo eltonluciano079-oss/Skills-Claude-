@@ -1,0 +1,15 @@
+{
+ "id": "b2f9e386-5f40-46b1-8be2-fe96cefd3e78",
+ "name": "snowflake-cli",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/snowflake-cli",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/snowflake-cli",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/snowflake-cli/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

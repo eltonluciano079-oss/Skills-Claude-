@@ -1,0 +1,15 @@
+{
+ "id": "4375b609-7eb6-454d-87fc-c5b0893be0dc",
+ "name": "scope-analyst",
+ "namespace": "@mcart13/skills/scope-analyst",
+ "author": "mcart13",
+ "license": "mit",
+ "repo": "mcart13/skills",
+ "source_url": "https://github.com/mcart13/skills/tree/main/project-templates/codex-skills/scope-analyst",
+ "raw_url": "https://raw.githubusercontent.com/mcart13/skills/main/project-templates/codex-skills/scope-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

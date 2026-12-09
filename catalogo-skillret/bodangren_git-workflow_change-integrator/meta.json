@@ -1,0 +1,15 @@
+{
+ "id": "26630e91-c6f5-4dcc-abb4-d0eeb29dc86e",
+ "name": "change-integrator",
+ "namespace": "@bodangren/git-workflow/change-integrator",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/.claude/skills/change-integrator",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/.claude/skills/change-integrator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

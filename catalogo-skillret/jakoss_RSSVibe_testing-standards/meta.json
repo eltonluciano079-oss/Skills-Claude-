@@ -1,0 +1,15 @@
+{
+ "id": "19456575-4b90-4ebe-8651-8292eb9de044",
+ "name": "testing-standards",
+ "namespace": "@jakoss/RSSVibe/testing-standards",
+ "author": "jakoss",
+ "license": "mit",
+ "repo": "jakoss/RSSVibe",
+ "source_url": "https://github.com/jakoss/RSSVibe/tree/main/.claude/skills/testing-standards",
+ "raw_url": "https://raw.githubusercontent.com/jakoss/RSSVibe/main/.claude/skills/testing-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

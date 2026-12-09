@@ -1,0 +1,15 @@
+{
+ "id": "07875fd9-e387-4588-91c0-a15b3aab5f3b",
+ "name": "lifecycle-mapping",
+ "namespace": "@gtmagents/gtm-agents/lifecycle-mapping",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/marketing-automation/skills/lifecycle-mapping",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/marketing-automation/skills/lifecycle-mapping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "21d81e43-e0ca-479b-99e7-7b4a0616239e",
+ "name": "codebase-documenter",
+ "namespace": "@mhattingpete/claude-skills-marketplace/codebase-documenter",
+ "author": "mhattingpete",
+ "license": "apache-2.0",
+ "repo": "mhattingpete/claude-skills-marketplace",
+ "source_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/productivity-skills-plugin/skills/codebase-documenter",
+ "raw_url": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/productivity-skills-plugin/skills/codebase-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d082a892-c3d1-4304-b297-e6e3338597e5",
+ "name": "Commit Message Generator",
+ "namespace": "@mkaczkowski/ai-command-library/commit-helper",
+ "author": "mkaczkowski",
+ "license": "mit",
+ "repo": "mkaczkowski/ai-command-library",
+ "source_url": "https://github.com/mkaczkowski/ai-command-library/tree/main/plugins/common/skills/commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/mkaczkowski/ai-command-library/main/plugins/common/skills/commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

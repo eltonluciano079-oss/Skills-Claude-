@@ -1,0 +1,15 @@
+{
+ "id": "4ffffe90-c54a-47e3-89dd-f66957f14f16",
+ "name": "Wheels Refactoring",
+ "namespace": "@wheels-dev/wheels/wheels-refactoring",
+ "author": "wheels-dev",
+ "license": "apache-2.0",
+ "repo": "wheels-dev/wheels",
+ "source_url": "https://github.com/wheels-dev/wheels/tree/develop/examples/tweet/.claude/skills/wheels-refactoring",
+ "raw_url": "https://raw.githubusercontent.com/wheels-dev/wheels/develop/examples/tweet/.claude/skills/wheels-refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

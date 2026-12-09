@@ -1,0 +1,15 @@
+{
+ "id": "7f616b6e-f389-42e8-8523-edcd4edcef6a",
+ "name": "d20-rules",
+ "namespace": "@rjroy/adventure-engine-corvran/d20-rules",
+ "author": "rjroy",
+ "license": "mit",
+ "repo": "rjroy/adventure-engine-corvran",
+ "source_url": "https://github.com/rjroy/adventure-engine-corvran/tree/master/d20-system/skills/d20-rules",
+ "raw_url": "https://raw.githubusercontent.com/rjroy/adventure-engine-corvran/master/d20-system/skills/d20-rules/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

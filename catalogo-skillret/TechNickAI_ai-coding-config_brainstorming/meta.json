@@ -1,0 +1,15 @@
+{
+ "id": "ad866f36-56bb-4056-ad52-cb0df825179c",
+ "name": "brainstorming",
+ "namespace": "@TechNickAI/ai-coding-config/brainstorming",
+ "author": "TechNickAI",
+ "license": "mit",
+ "repo": "TechNickAI/ai-coding-config",
+ "source_url": "https://github.com/TechNickAI/ai-coding-config/tree/main/plugins/core/skills/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/TechNickAI/ai-coding-config/main/plugins/core/skills/brainstorming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

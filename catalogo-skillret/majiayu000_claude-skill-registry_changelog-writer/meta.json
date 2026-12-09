@@ -1,0 +1,15 @@
+{
+ "id": "9c6b5760-dd45-4eca-9bb4-008b9f98ca95",
+ "name": "changelog-writer",
+ "namespace": "@majiayu000/claude-skill-registry/changelog-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/changelog-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/changelog-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

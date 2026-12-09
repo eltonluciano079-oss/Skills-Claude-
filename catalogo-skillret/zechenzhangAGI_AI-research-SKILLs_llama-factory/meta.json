@@ -1,0 +1,15 @@
+{
+ "id": "0e300c01-b540-4f6c-9459-7ed45dd11eca",
+ "name": "llama-factory",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/llama-factory",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/03-fine-tuning/llama-factory",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/03-fine-tuning/llama-factory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

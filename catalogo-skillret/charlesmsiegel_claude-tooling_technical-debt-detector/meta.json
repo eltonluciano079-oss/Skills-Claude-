@@ -1,0 +1,15 @@
+{
+ "id": "2e096d66-d1d9-4f6a-95c7-c5a320f936ab",
+ "name": "technical-debt-detector",
+ "namespace": "@charlesmsiegel/claude-tooling/technical-debt-detector",
+ "author": "charlesmsiegel",
+ "license": "mit",
+ "repo": "charlesmsiegel/claude-tooling",
+ "source_url": "https://github.com/charlesmsiegel/claude-tooling/tree/main/skills/technical-debt-detector",
+ "raw_url": "https://raw.githubusercontent.com/charlesmsiegel/claude-tooling/main/skills/technical-debt-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

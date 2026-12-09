@@ -1,0 +1,15 @@
+{
+ "id": "2d7a1d6d-5b5d-4f3f-8a07-01692c06a96e",
+ "name": "ai-sdk-ui",
+ "namespace": "@secondsky/claude-skills/ai-sdk-ui",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/ai-sdk-ui/skills/ai-sdk-ui",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/ai-sdk-ui/skills/ai-sdk-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

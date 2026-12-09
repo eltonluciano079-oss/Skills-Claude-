@@ -1,0 +1,15 @@
+{
+ "id": "32a3bba5-f981-4443-bf67-04486f4b1d6d",
+ "name": "goal-tracking",
+ "namespace": "@ballred/obsidian-claude-pkm/goal-tracking",
+ "author": "ballred",
+ "license": "mit",
+ "repo": "ballred/obsidian-claude-pkm",
+ "source_url": "https://github.com/ballred/obsidian-claude-pkm/tree/main/vault-template/.claude/skills/goal-tracking",
+ "raw_url": "https://raw.githubusercontent.com/ballred/obsidian-claude-pkm/main/vault-template/.claude/skills/goal-tracking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

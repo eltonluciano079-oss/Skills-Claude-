@@ -1,0 +1,15 @@
+{
+ "id": "daacefd0-3995-4e93-8c53-c56ad575c78c",
+ "name": "Global Coding Style",
+ "namespace": "@coreyja/coreyja.com/global-coding-style",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/global-coding-style",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/global-coding-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

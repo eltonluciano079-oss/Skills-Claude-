@@ -1,0 +1,15 @@
+{
+ "id": "6de5212b-e5ea-4380-bbec-d4715855235e",
+ "name": "ppt",
+ "namespace": "@majiayu000/claude-skill-registry/ppt",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/ppt",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/ppt/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

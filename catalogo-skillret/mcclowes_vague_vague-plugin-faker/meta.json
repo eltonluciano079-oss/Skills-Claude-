@@ -1,0 +1,15 @@
+{
+ "id": "8adef952-7372-420a-843b-4eecdcd9a802",
+ "name": "faker",
+ "namespace": "@mcclowes/vague/vague-plugin-faker",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/vague-plugin-faker",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/vague-plugin-faker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

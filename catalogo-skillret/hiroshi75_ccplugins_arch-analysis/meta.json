@@ -1,0 +1,15 @@
+{
+ "id": "5519e1ab-9a69-4b5b-b223-d8ccf8a97130",
+ "name": "arch-analysis",
+ "namespace": "@hiroshi75/ccplugins/arch-analysis",
+ "author": "hiroshi75",
+ "license": "mit",
+ "repo": "hiroshi75/ccplugins",
+ "source_url": "https://github.com/hiroshi75/ccplugins/tree/main/langgraph-master-plugin/skills/arch-analysis",
+ "raw_url": "https://raw.githubusercontent.com/hiroshi75/ccplugins/main/langgraph-master-plugin/skills/arch-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

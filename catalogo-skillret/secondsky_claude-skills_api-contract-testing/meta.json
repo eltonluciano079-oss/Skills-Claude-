@@ -1,0 +1,15 @@
+{
+ "id": "286dd809-14af-494a-b284-e37d109d11f5",
+ "name": "api-contract-testing",
+ "namespace": "@secondsky/claude-skills/api-contract-testing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-contract-testing/skills/api-contract-testing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-contract-testing/skills/api-contract-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

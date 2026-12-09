@@ -1,0 +1,15 @@
+{
+ "id": "e55d1757-91f0-4abc-a6a1-1e5431b0488c",
+ "name": "ultimate-research",
+ "namespace": "@majiayu000/claude-skill-registry/ultimate-research",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ultimate-research",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ultimate-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

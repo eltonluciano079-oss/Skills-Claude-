@@ -1,0 +1,15 @@
+{
+ "id": "8ea25256-05a3-4854-b5f4-8ab615dd83f1",
+ "name": "custom-agents",
+ "namespace": "@githubnext/gh-aw/custom-agents",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/custom-agents",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/custom-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

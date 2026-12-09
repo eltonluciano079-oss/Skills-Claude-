@@ -1,0 +1,15 @@
+{
+ "id": "1da549d2-fd56-4a12-8768-d4302eb6a8b4",
+ "name": "versioning-dashboard",
+ "namespace": "@gtmagents/gtm-agents/versioning-dashboard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/technical-writing/skills/versioning-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/technical-writing/skills/versioning-dashboard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

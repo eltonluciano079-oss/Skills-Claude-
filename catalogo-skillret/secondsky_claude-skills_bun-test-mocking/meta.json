@@ -1,0 +1,15 @@
+{
+ "id": "de3dbe0f-194a-433a-87c6-f29b0e3065f4",
+ "name": "Bun Test Mocking",
+ "namespace": "@secondsky/claude-skills/bun-test-mocking",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-test-mocking",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-test-mocking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

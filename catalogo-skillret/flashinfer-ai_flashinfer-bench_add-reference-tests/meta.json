@@ -1,0 +1,15 @@
+{
+ "id": "926651e4-2f9c-4593-aa88-123d33190c65",
+ "name": "add-reference-tests",
+ "namespace": "@flashinfer-ai/flashinfer-bench/add-reference-tests",
+ "author": "flashinfer-ai",
+ "license": "apache-2.0",
+ "repo": "flashinfer-ai/flashinfer-bench",
+ "source_url": "https://github.com/flashinfer-ai/flashinfer-bench/tree/main/.claude/skills/add-reference-tests",
+ "raw_url": "https://raw.githubusercontent.com/flashinfer-ai/flashinfer-bench/main/.claude/skills/add-reference-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "ai_agents"
+}

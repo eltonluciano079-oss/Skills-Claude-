@@ -1,0 +1,15 @@
+{
+ "id": "0604bd34-69e0-4572-9c15-feaad59acd99",
+ "name": "code-review",
+ "namespace": "@Nice-Wolf-Studio/agent-github-skills/code-review",
+ "author": "Nice-Wolf-Studio",
+ "license": "mit",
+ "repo": "Nice-Wolf-Studio/agent-github-skills",
+ "source_url": "https://github.com/Nice-Wolf-Studio/agent-github-skills/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/Nice-Wolf-Studio/agent-github-skills/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

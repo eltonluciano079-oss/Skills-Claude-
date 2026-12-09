@@ -1,0 +1,15 @@
+{
+ "id": "1222a492-15d7-4119-809f-5fd0c4399616",
+ "name": "google-workspace",
+ "namespace": "@krishagel/geoffrey/google-workspace",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/google-workspace",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/google-workspace/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

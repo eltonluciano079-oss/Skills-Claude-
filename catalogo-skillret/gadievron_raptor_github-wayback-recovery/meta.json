@@ -1,0 +1,15 @@
+{
+ "id": "5e4c85dd-247f-4923-8396-6a76e617a60a",
+ "name": "github-wayback-recovery",
+ "namespace": "@gadievron/raptor/github-wayback-recovery",
+ "author": "gadievron",
+ "license": "mit",
+ "repo": "gadievron/raptor",
+ "source_url": "https://github.com/gadievron/raptor/tree/main/.claude/skills/oss-forensics/github-wayback-recovery",
+ "raw_url": "https://raw.githubusercontent.com/gadievron/raptor/main/.claude/skills/oss-forensics/github-wayback-recovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

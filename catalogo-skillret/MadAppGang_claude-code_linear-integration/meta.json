@@ -1,0 +1,15 @@
+{
+ "id": "16db673e-fb11-4f88-97cf-f18ae3c6ec3d",
+ "name": "linear-integration",
+ "namespace": "@MadAppGang/claude-code/linear-integration",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/autopilot/skills/linear-integration",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/autopilot/skills/linear-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

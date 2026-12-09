@@ -1,0 +1,15 @@
+{
+ "id": "1f713a1b-268f-4a8d-aee2-d83b50f975f6",
+ "name": "sms-development",
+ "namespace": "@Rytass/Utils/sms-development",
+ "author": "Rytass",
+ "license": "mit",
+ "repo": "Rytass/Utils",
+ "source_url": "https://github.com/Rytass/Utils/tree/main/.claude/skills/sms-development",
+ "raw_url": "https://raw.githubusercontent.com/Rytass/Utils/main/.claude/skills/sms-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

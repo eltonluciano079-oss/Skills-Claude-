@@ -1,0 +1,15 @@
+{
+ "id": "aab311ea-8c19-4c3c-818c-5e7dc7f79c71",
+ "name": "github-cli",
+ "namespace": "@Pedro-Jose-da-Rocha-Mendonca/Devflow/github-cli",
+ "author": "Pedro-Jose-da-Rocha-Mendonca",
+ "license": "mit",
+ "repo": "Pedro-Jose-da-Rocha-Mendonca/Devflow",
+ "source_url": "https://github.com/Pedro-Jose-da-Rocha-Mendonca/Devflow/tree/main/.claude/skills/github-cli",
+ "raw_url": "https://raw.githubusercontent.com/Pedro-Jose-da-Rocha-Mendonca/Devflow/main/.claude/skills/github-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

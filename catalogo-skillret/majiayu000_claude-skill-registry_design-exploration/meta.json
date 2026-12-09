@@ -1,0 +1,15 @@
+{
+ "id": "2dcbce77-ded7-4aaf-8be8-af72f40c2efe",
+ "name": "design-exploration",
+ "namespace": "@majiayu000/claude-skill-registry/design-exploration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/design-exploration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/design-exploration/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

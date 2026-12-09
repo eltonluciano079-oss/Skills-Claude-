@@ -1,0 +1,15 @@
+{
+ "id": "1f1fb2f7-d9e3-4c8d-85cc-fd36d08174d1",
+ "name": "clip-aware-embeddings",
+ "namespace": "@erichowens/some_claude_skills/clip-aware-embeddings",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/clip-aware-embeddings",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/clip-aware-embeddings/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

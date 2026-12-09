@@ -1,0 +1,15 @@
+{
+ "id": "2a94a509-88e8-4b01-9259-0917a0f4c033",
+ "name": "tag-based-search",
+ "namespace": "@majiayu000/claude-skill-registry/tag-based-search",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/tag-based-search",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/tag-based-search/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

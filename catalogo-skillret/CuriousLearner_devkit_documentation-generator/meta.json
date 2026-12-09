@@ -1,0 +1,15 @@
+{
+ "id": "45a4bce9-7f17-41ed-97de-3f2448efaca0",
+ "name": "documentation-generator",
+ "namespace": "@CuriousLearner/devkit/documentation-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/documentation-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/documentation-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9adb46d8-777f-4fc9-b0e9-6e9219eef119",
+ "name": "peer-review",
+ "namespace": "@K-Dense-AI/claude-scientific-writer/peer-review",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-writer",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-writer/tree/main/skills/peer-review",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-writer/main/skills/peer-review/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

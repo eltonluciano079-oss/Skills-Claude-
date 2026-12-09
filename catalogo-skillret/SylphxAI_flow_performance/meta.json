@@ -1,0 +1,15 @@
+{
+ "id": "6ad85809-5aa4-4dea-b17c-180b1a0f0b9a",
+ "name": "performance",
+ "namespace": "@SylphxAI/flow/performance",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/performance",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

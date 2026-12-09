@@ -1,0 +1,15 @@
+{
+ "id": "e8ad49be-2607-48c7-a759-46b7eaf78339",
+ "name": "codebase-architecture-analysis",
+ "namespace": "@thomasgauvin/claude-agent-sdk-in-cloudflare-containers/codebase-architecture-analysis",
+ "author": "thomasgauvin",
+ "license": "mit",
+ "repo": "thomasgauvin/claude-agent-sdk-in-cloudflare-containers",
+ "source_url": "https://github.com/thomasgauvin/claude-agent-sdk-in-cloudflare-containers/tree/main/container/.claude/skills/codebase-architecture-analysis",
+ "raw_url": "https://raw.githubusercontent.com/thomasgauvin/claude-agent-sdk-in-cloudflare-containers/main/container/.claude/skills/codebase-architecture-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

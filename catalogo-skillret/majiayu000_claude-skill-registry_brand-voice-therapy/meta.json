@@ -1,0 +1,15 @@
+{
+ "id": "922a4bf1-9a27-4820-85bf-157eefbc3b04",
+ "name": "brand-voice-therapy",
+ "namespace": "@majiayu000/claude-skill-registry/brand-voice-therapy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/brand-voice-therapy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/brand-voice-therapy/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

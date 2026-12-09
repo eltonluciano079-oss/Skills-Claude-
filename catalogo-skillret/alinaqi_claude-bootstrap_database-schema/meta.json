@@ -1,0 +1,15 @@
+{
+ "id": "2c772926-4906-42ce-ac64-3ebabcbdebfd",
+ "name": "database-schema",
+ "namespace": "@alinaqi/claude-bootstrap/database-schema",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/database-schema",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/database-schema/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

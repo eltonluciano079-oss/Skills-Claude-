@@ -1,0 +1,15 @@
+{
+ "id": "1ab14078-8f23-4c4c-b03c-8441501e832d",
+ "name": "lading-preflight",
+ "namespace": "@DataDog/lading/lading-preflight",
+ "author": "DataDog",
+ "license": "mit",
+ "repo": "DataDog/lading",
+ "source_url": "https://github.com/DataDog/lading/tree/main/.claude/skills/lading-preflight",
+ "raw_url": "https://raw.githubusercontent.com/DataDog/lading/main/.claude/skills/lading-preflight/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

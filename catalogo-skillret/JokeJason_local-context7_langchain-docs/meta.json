@@ -1,0 +1,15 @@
+{
+ "id": "45f8d5cc-6faa-42c8-a274-cbbe57c30df1",
+ "name": "langchain-docs",
+ "namespace": "@JokeJason/local-context7/langchain-docs",
+ "author": "JokeJason",
+ "license": "mit",
+ "repo": "JokeJason/local-context7",
+ "source_url": "https://github.com/JokeJason/local-context7/tree/main/dotfiles/codex/skills/langchain-docs",
+ "raw_url": "https://raw.githubusercontent.com/JokeJason/local-context7/main/dotfiles/codex/skills/langchain-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

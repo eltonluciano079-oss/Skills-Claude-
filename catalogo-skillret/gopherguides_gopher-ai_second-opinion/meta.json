@@ -1,0 +1,15 @@
+{
+ "id": "ab5a5176-29d0-4ac7-bd3d-ceb6988c385b",
+ "name": "second-opinion",
+ "namespace": "@gopherguides/gopher-ai/second-opinion",
+ "author": "gopherguides",
+ "license": "mit",
+ "repo": "gopherguides/gopher-ai",
+ "source_url": "https://github.com/gopherguides/gopher-ai/tree/main/plugins/llm-tools/skills/second-opinion",
+ "raw_url": "https://raw.githubusercontent.com/gopherguides/gopher-ai/main/plugins/llm-tools/skills/second-opinion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

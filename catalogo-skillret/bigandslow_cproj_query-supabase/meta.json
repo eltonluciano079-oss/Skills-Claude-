@@ -1,0 +1,15 @@
+{
+ "id": "4d45950f-2a5d-4b16-b062-e4bc129a5124",
+ "name": "Query Supabase Database",
+ "namespace": "@bigandslow/cproj/query-supabase",
+ "author": "bigandslow",
+ "license": "mit",
+ "repo": "bigandslow/cproj",
+ "source_url": "https://github.com/bigandslow/cproj/tree/main/.claude/skills/query-supabase",
+ "raw_url": "https://raw.githubusercontent.com/bigandslow/cproj/main/.claude/skills/query-supabase/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "search",
+ "primary_object": "database",
+ "domain": "database"
+}

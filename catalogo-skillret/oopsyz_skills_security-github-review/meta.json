@@ -1,0 +1,15 @@
+{
+ "id": "2f51a159-3c10-44bf-a5f5-5824323fd959",
+ "name": "security-github-review",
+ "namespace": "@oopsyz/skills/security-github-review",
+ "author": "oopsyz",
+ "license": "apache-2.0",
+ "repo": "oopsyz/skills",
+ "source_url": "https://github.com/oopsyz/skills/tree/main/security-github-review",
+ "raw_url": "https://raw.githubusercontent.com/oopsyz/skills/main/security-github-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "90c88c3c-a391-4018-a60b-03f415d8a09a",
+ "name": "brand-naming-strategies",
+ "namespace": "@majiayu000/claude-skill-registry/brand-naming-strategies",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/brand-naming-strategies",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/brand-naming-strategies/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7b0b2924-54b0-44c5-a811-1d2c19271cb4",
+ "name": "Feature Flags and Progressive Delivery",
+ "namespace": "@doanchienthangdev/omgkit/feature-flags",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/devops/feature-flags",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/devops/feature-flags/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

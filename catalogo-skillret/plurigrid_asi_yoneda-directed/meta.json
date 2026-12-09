@@ -1,0 +1,15 @@
+{
+ "id": "34dae809-80f6-4a85-b57f-6ba8e4cc167c",
+ "name": "yoneda-directed",
+ "namespace": "@plurigrid/asi/yoneda-directed",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/yoneda-directed",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/yoneda-directed/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

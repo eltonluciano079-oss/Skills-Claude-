@@ -1,0 +1,15 @@
+{
+ "id": "0d9152b2-0378-4300-b5b4-418612c0256a",
+ "name": "tdd-reference",
+ "namespace": "@jackspace/ClaudeSkillz/skill.md",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/tdd-reference/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/tdd-reference/skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

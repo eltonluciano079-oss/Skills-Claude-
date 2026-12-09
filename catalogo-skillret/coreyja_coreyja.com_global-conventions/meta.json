@@ -1,0 +1,15 @@
+{
+ "id": "a96976ac-b414-46b4-9cd3-a082b12bd963",
+ "name": "Global Conventions",
+ "namespace": "@coreyja/coreyja.com/global-conventions",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/global-conventions",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/global-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

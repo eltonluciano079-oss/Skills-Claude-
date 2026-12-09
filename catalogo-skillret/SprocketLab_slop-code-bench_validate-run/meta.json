@@ -1,0 +1,15 @@
+{
+ "id": "a7a0fdf7-bb0d-4dbd-a66a-3adcf566508c",
+ "name": "validate-run",
+ "namespace": "@SprocketLab/slop-code-bench/validate-run",
+ "author": "SprocketLab",
+ "license": "mit",
+ "repo": "SprocketLab/slop-code-bench",
+ "source_url": "https://github.com/SprocketLab/slop-code-bench/tree/main/.claude/skills/validate-run",
+ "raw_url": "https://raw.githubusercontent.com/SprocketLab/slop-code-bench/main/.claude/skills/validate-run/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

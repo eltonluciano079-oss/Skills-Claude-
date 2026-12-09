@@ -1,0 +1,15 @@
+{
+ "id": "f6b52dc8-6609-49a6-90bf-8a05347d2f5f",
+ "name": "qwen-delegation",
+ "namespace": "@athola/claude-night-market/qwen-delegation",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/conjure/skills/qwen-delegation",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/conjure/skills/qwen-delegation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

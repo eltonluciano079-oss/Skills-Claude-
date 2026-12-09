@@ -1,0 +1,15 @@
+{
+ "id": "1b972b2d-a16c-4aad-9e53-f5025ea33be5",
+ "name": "worktrees",
+ "namespace": "@richardgill/nix/worktrees",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/nix",
+ "source_url": "https://github.com/richardgill/nix/tree/main/built/ai-agents/opencode/skills/worktrees",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/nix/main/built/ai-agents/opencode/skills/worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

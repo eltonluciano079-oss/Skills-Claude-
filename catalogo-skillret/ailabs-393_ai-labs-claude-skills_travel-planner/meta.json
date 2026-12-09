@@ -1,0 +1,15 @@
+{
+ "id": "bf3f6619-7f67-4708-be96-6bf8a50fe334",
+ "name": "travel-planner",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/travel-planner",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/travel-planner",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/travel-planner/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

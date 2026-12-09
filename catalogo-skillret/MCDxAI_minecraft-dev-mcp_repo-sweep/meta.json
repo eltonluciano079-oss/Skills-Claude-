@@ -1,0 +1,15 @@
+{
+ "id": "3c015209-b5d4-46b8-b3a2-3a1d7a912bfc",
+ "name": "repo-sweep",
+ "namespace": "@MCDxAI/minecraft-dev-mcp/repo-sweep",
+ "author": "MCDxAI",
+ "license": "mit",
+ "repo": "MCDxAI/minecraft-dev-mcp",
+ "source_url": "https://github.com/MCDxAI/minecraft-dev-mcp/tree/main/.claude/skills/repo-sweep",
+ "raw_url": "https://raw.githubusercontent.com/MCDxAI/minecraft-dev-mcp/main/.claude/skills/repo-sweep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d56847b3-3c22-4add-b055-8fe913192f67",
+ "name": "git-workflow",
+ "namespace": "@abdullah1854/MCPGateway/git-workflow",
+ "author": "abdullah1854",
+ "license": "mit",
+ "repo": "abdullah1854/MCPGateway",
+ "source_url": "https://github.com/abdullah1854/MCPGateway/tree/main/.agents/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/abdullah1854/MCPGateway/main/.agents/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

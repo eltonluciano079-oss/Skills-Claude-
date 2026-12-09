@@ -1,0 +1,15 @@
+{
+ "id": "e9af2fef-9755-4aa8-a065-d1a0c33597a8",
+ "name": "topsail-ci",
+ "namespace": "@openshift-psap/topsail/topsail-ci",
+ "author": "openshift-psap",
+ "license": "apache-2.0",
+ "repo": "openshift-psap/topsail",
+ "source_url": "https://github.com/openshift-psap/topsail/tree/main/.claude/skills/topsail-ci",
+ "raw_url": "https://raw.githubusercontent.com/openshift-psap/topsail/main/.claude/skills/topsail-ci/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

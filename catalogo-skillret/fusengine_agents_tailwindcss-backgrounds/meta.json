@@ -1,0 +1,15 @@
+{
+ "id": "abf8afaf-5e01-471c-98f1-f1b6a36dba8b",
+ "name": "tailwindcss-backgrounds",
+ "namespace": "@fusengine/agents/tailwindcss-backgrounds",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-backgrounds",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-backgrounds/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

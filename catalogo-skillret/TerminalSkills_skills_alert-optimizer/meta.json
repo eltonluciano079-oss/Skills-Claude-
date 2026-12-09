@@ -1,0 +1,15 @@
+{
+ "id": "ff9f4593-7ba3-4509-a1dd-24f32639423a",
+ "name": "alert-optimizer",
+ "namespace": "@TerminalSkills/skills/alert-optimizer",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/alert-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/alert-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "68c25ac4-526a-4f42-b076-c4a54e95ad4e",
+ "name": "dh-adversaries",
+ "namespace": "@majiayu000/claude-skill-registry/dh-adversaries",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/dh-adversaries",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/dh-adversaries/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

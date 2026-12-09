@@ -1,0 +1,15 @@
+{
+ "id": "ec174793-19b1-4ca0-b60f-94624da84599",
+ "name": "api-security-checker",
+ "namespace": "@armanzeroeight/fastagent-plugins/api-security-checker",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/backend-developer/skills/api-security-checker",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/backend-developer/skills/api-security-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "security"
+}

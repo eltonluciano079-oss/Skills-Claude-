@@ -1,0 +1,15 @@
+{
+ "id": "3c230dfd-d98f-41d4-948d-41a03386c23e",
+ "name": "redaction-tool",
+ "namespace": "@CaseMark/redaction-tool/.skill",
+ "author": "CaseMark",
+ "license": "apache-2.0",
+ "repo": "CaseMark/redaction-tool",
+ "source_url": "https://github.com/CaseMark/redaction-tool/tree/main/.skill",
+ "raw_url": "https://raw.githubusercontent.com/CaseMark/redaction-tool/main/.skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "security"
+}

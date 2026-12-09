@@ -1,0 +1,15 @@
+{
+ "id": "fe28e7a3-60a5-442a-b0b3-04cebbffdc4b",
+ "name": "Processing Media",
+ "namespace": "@doanchienthangdev/omgkit/media-processing",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/tools/media-processing",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/tools/media-processing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

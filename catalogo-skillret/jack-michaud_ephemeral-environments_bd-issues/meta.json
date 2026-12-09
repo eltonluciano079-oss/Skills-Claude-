@@ -1,0 +1,15 @@
+{
+ "id": "c1cee5f3-dabe-4eae-b29f-71f5f27ab8c5",
+ "name": "bd-issues",
+ "namespace": "@jack-michaud/ephemeral-environments/bd-issues",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/ephemeral-environments",
+ "source_url": "https://github.com/jack-michaud/ephemeral-environments/tree/main/.claude/skills/bd-issues",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/ephemeral-environments/main/.claude/skills/bd-issues/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

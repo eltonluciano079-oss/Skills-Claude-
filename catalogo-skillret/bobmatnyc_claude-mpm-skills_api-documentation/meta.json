@@ -1,0 +1,15 @@
+{
+ "id": "03bcfa1d-3600-42bf-84e5-9c62f5e53a8b",
+ "name": "api-documentation",
+ "namespace": "@bobmatnyc/claude-mpm-skills/api-documentation",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/web/api-documentation",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/web/api-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3ef9ec15-f539-4d71-990a-3a615ba6bf4e",
+ "name": "axolotl",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/axolotl",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/03-fine-tuning/axolotl",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/03-fine-tuning/axolotl/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

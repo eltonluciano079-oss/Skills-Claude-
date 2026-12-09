@@ -1,0 +1,15 @@
+{
+ "id": "f0274a8c-2223-44b3-8e7e-131a65f55d7c",
+ "name": "context7-search",
+ "namespace": "@barrychen38/agent-context7-skill/context7",
+ "author": "barrychen38",
+ "license": "mit",
+ "repo": "barrychen38/agent-context7-skill",
+ "source_url": "https://github.com/barrychen38/agent-context7-skill/tree/main/skills/context7",
+ "raw_url": "https://raw.githubusercontent.com/barrychen38/agent-context7-skill/main/skills/context7/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

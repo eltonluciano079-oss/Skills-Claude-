@@ -1,0 +1,15 @@
+{
+ "id": "8b22c40a-8688-4e16-af51-17ed310b365d",
+ "name": "diagnose-with-must-gather",
+ "namespace": "@mpryc/ai-agents-and-skills/diagnose-with-must-gather",
+ "author": "mpryc",
+ "license": "mit",
+ "repo": "mpryc/ai-agents-and-skills",
+ "source_url": "https://github.com/mpryc/ai-agents-and-skills/tree/master/claude/oadp-operator/skills/operations/diagnose-with-must-gather",
+ "raw_url": "https://raw.githubusercontent.com/mpryc/ai-agents-and-skills/master/claude/oadp-operator/skills/operations/diagnose-with-must-gather/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

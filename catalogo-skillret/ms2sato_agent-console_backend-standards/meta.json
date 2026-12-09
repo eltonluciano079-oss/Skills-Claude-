@@ -1,0 +1,15 @@
+{
+ "id": "f417050d-a1e6-48ec-8f2c-ba5870c6ced3",
+ "name": "backend-standards",
+ "namespace": "@ms2sato/agent-console/backend-standards",
+ "author": "ms2sato",
+ "license": "mit",
+ "repo": "ms2sato/agent-console",
+ "source_url": "https://github.com/ms2sato/agent-console/tree/main/.claude/skills/backend-standards",
+ "raw_url": "https://raw.githubusercontent.com/ms2sato/agent-console/main/.claude/skills/backend-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6a9f2982-5c65-4d10-b090-659937c66595",
+ "name": "claude-md-author",
+ "namespace": "@petekp/claude-code-setup/claude-md-author",
+ "author": "petekp",
+ "license": "mit",
+ "repo": "petekp/claude-code-setup",
+ "source_url": "https://github.com/petekp/claude-code-setup/tree/main/skills/claude-md-author",
+ "raw_url": "https://raw.githubusercontent.com/petekp/claude-code-setup/main/skills/claude-md-author/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

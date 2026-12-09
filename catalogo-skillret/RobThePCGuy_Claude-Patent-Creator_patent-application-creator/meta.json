@@ -1,0 +1,15 @@
+{
+ "id": "de38408e-1823-4b41-91ae-8080afa99fd7",
+ "name": "patent-application-creator",
+ "namespace": "@RobThePCGuy/Claude-Patent-Creator/patent-application-creator",
+ "author": "RobThePCGuy",
+ "license": "mit",
+ "repo": "RobThePCGuy/Claude-Patent-Creator",
+ "source_url": "https://github.com/RobThePCGuy/Claude-Patent-Creator/tree/main/skills/patent-application-creator",
+ "raw_url": "https://raw.githubusercontent.com/RobThePCGuy/Claude-Patent-Creator/main/skills/patent-application-creator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

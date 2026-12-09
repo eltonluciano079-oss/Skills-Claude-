@@ -1,0 +1,15 @@
+{
+ "id": "9aa205f3-b1bd-443f-85b6-d46d34c13d3c",
+ "name": "youth-safety-review",
+ "namespace": "@ncssm-robotics/ftc-claude/youth-safety-review",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/.claude/skills/youth-safety-review",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/.claude/skills/youth-safety-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

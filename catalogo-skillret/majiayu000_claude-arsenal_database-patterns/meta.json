@@ -1,0 +1,15 @@
+{
+ "id": "7c8abd01-c5eb-4d90-8ad9-f2ef640dff16",
+ "name": "database-patterns",
+ "namespace": "@majiayu000/claude-arsenal/database-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/database-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/database-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

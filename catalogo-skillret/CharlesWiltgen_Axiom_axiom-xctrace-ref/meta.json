@@ -1,0 +1,15 @@
+{
+ "id": "3801681f-e349-400f-ab2d-aa36c90affe8",
+ "name": "axiom-xctrace-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-xctrace-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-xctrace-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-xctrace-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

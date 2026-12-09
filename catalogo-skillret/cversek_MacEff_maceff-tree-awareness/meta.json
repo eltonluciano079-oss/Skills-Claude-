@@ -1,0 +1,15 @@
+{
+ "id": "ad90bfc7-98bd-4e1a-8206-ae5e184b0340",
+ "name": "maceff-tree-awareness",
+ "namespace": "@cversek/MacEff/maceff-tree-awareness",
+ "author": "cversek",
+ "license": "mit",
+ "repo": "cversek/MacEff",
+ "source_url": "https://github.com/cversek/MacEff/tree/main/framework/skills/maceff-tree-awareness",
+ "raw_url": "https://raw.githubusercontent.com/cversek/MacEff/main/framework/skills/maceff-tree-awareness/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

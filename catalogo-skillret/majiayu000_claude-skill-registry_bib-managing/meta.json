@@ -1,0 +1,15 @@
+{
+ "id": "56d65bf8-9588-46cc-bf83-112fd4552bf9",
+ "name": "bib-managing",
+ "namespace": "@majiayu000/claude-skill-registry/bib-managing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/bib-managing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/bib-managing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "27b0f1ad-ffb6-4575-bd54-7c8583cdc6fe",
+ "name": "component-docs",
+ "namespace": "@sgcarstrends/sgcarstrends/component-docs",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/component-docs",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/component-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

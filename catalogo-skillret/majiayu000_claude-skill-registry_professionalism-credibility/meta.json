@@ -1,0 +1,15 @@
+{
+ "id": "f6738302-814d-4597-b578-a34757caefc5",
+ "name": "professionalism-credibility",
+ "namespace": "@majiayu000/claude-skill-registry/professionalism-credibility",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/professionalism-credibility",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/professionalism-credibility/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

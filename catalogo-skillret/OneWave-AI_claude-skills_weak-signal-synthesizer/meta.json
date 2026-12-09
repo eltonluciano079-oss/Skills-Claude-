@@ -1,0 +1,15 @@
+{
+ "id": "ba58915d-f718-4149-ac3a-340342ec89f2",
+ "name": "weak-signal-synthesizer",
+ "namespace": "@OneWave-AI/claude-skills/weak-signal-synthesizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/weak-signal-synthesizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/weak-signal-synthesizer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

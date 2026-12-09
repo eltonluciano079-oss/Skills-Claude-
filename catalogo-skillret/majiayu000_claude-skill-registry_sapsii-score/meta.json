@@ -1,0 +1,15 @@
+{
+ "id": "6a88b8fe-d1f7-4274-ba86-63fb6617a846",
+ "name": "sapsii-score",
+ "namespace": "@majiayu000/claude-skill-registry/sapsii-score",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sapsii-score",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sapsii-score/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

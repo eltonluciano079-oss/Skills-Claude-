@@ -1,0 +1,15 @@
+{
+ "id": "9ac84b7a-4dd2-4db3-8684-856f4d744b92",
+ "name": "policyengine-testing-patterns",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-testing-patterns-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/technical-patterns/policyengine-testing-patterns-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/technical-patterns/policyengine-testing-patterns-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f2cd2280-5cc0-46b8-8624-4b03cf459b80",
+ "name": "graph-skills",
+ "namespace": "@Token-Eater/skills-marketplace/graph-skills",
+ "author": "Token-Eater",
+ "license": "mit",
+ "repo": "Token-Eater/skills-marketplace",
+ "source_url": "https://github.com/Token-Eater/skills-marketplace/tree/main/skills/graph-skills",
+ "raw_url": "https://raw.githubusercontent.com/Token-Eater/skills-marketplace/main/skills/graph-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

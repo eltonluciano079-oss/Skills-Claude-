@@ -1,0 +1,15 @@
+{
+ "id": "57a49493-f7a5-463d-a2e7-637c951a9d03",
+ "name": "dialogue-craft",
+ "namespace": "@bybren-llc/wtfb-projects-template/dialogue-craft",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.claude/skills/dialogue-craft",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.claude/skills/dialogue-craft/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "99e813cf-e83b-4878-a354-de03d5ef4f08",
+ "name": "precommit-setup",
+ "namespace": "@athola/claude-night-market/precommit-setup",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/attune/skills/precommit-setup",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/attune/skills/precommit-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

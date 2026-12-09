@@ -1,0 +1,15 @@
+{
+ "id": "37c160bd-5eb2-45ea-88e6-157441bd0bd4",
+ "name": "luigi-task-generator",
+ "namespace": "@majiayu000/claude-skill-registry/luigi-task-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/luigi-task-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/luigi-task-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "975b00b2-b911-4b51-aec7-f2af89f8a20b",
+ "name": "app-marketing-copy",
+ "namespace": "@ckorhonen/claude-skills/app-marketing-copy",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/app-marketing-copy",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/app-marketing-copy/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

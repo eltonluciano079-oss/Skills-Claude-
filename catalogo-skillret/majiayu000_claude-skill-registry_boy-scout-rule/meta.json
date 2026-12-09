@@ -1,0 +1,15 @@
+{
+ "id": "07f4eddf-91c8-41f7-98ae-7c718c5892a8",
+ "name": "boy-scout-rule",
+ "namespace": "@majiayu000/claude-skill-registry/boy-scout-rule",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/boy-scout-rule",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/boy-scout-rule/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

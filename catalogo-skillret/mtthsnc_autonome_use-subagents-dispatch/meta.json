@@ -1,0 +1,15 @@
+{
+ "id": "f284ca71-d466-4303-8569-c097866da0ad",
+ "name": "use-subagents-dispatch",
+ "namespace": "@mtthsnc/autonome/use-subagents-dispatch",
+ "author": "mtthsnc",
+ "license": "mit",
+ "repo": "mtthsnc/autonome",
+ "source_url": "https://github.com/mtthsnc/autonome/tree/main/skills/use-subagents-dispatch",
+ "raw_url": "https://raw.githubusercontent.com/mtthsnc/autonome/main/skills/use-subagents-dispatch/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

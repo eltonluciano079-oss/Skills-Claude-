@@ -1,0 +1,15 @@
+{
+ "id": "90caa291-f78a-42c1-ad09-82339730ff92",
+ "name": "kpi-dashboard-design",
+ "namespace": "@wshobson/agents/kpi-dashboard-design",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/business-analytics/skills/kpi-dashboard-design",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

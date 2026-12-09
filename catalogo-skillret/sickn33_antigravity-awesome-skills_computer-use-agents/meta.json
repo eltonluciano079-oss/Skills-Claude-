@@ -1,0 +1,15 @@
+{
+ "id": "7b6fa639-f19d-4f4c-9279-6c4d37fcef71",
+ "name": "computer-use-agents",
+ "namespace": "@sickn33/antigravity-awesome-skills/computer-use-agents",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/computer-use-agents",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/computer-use-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

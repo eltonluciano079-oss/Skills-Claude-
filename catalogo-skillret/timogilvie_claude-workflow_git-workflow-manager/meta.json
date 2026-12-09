@@ -1,0 +1,15 @@
+{
+ "id": "764f3866-7159-435a-aa8a-7f4256a8c5ea",
+ "name": "git-workflow-manager",
+ "namespace": "@timogilvie/claude-workflow/git-workflow-manager",
+ "author": "timogilvie",
+ "license": "mit",
+ "repo": "timogilvie/claude-workflow",
+ "source_url": "https://github.com/timogilvie/claude-workflow/tree/main/skills/git-workflow-manager",
+ "raw_url": "https://raw.githubusercontent.com/timogilvie/claude-workflow/main/skills/git-workflow-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

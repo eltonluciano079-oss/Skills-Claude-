@@ -1,0 +1,15 @@
+{
+ "id": "1ace3170-0036-456d-9c50-4262b7a3a4f2",
+ "name": "excel-pivot-wizard",
+ "namespace": "@vasic-digital/SuperAgent/excel-pivot-wizard",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/business-tools/excel-analyst-pro/excel-pivot-wizard",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/business-tools/excel-analyst-pro/excel-pivot-wizard/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

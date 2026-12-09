@@ -1,0 +1,15 @@
+{
+ "id": "cade7ff4-234b-41a7-a369-efc5b374f501",
+ "name": "yolo",
+ "namespace": "@10K-Digital/lovable-claude-code/yolo",
+ "author": "10K-Digital",
+ "license": "mit",
+ "repo": "10K-Digital/lovable-claude-code",
+ "source_url": "https://github.com/10K-Digital/lovable-claude-code/tree/main/plugins/lovable/skills/yolo",
+ "raw_url": "https://raw.githubusercontent.com/10K-Digital/lovable-claude-code/main/plugins/lovable/skills/yolo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

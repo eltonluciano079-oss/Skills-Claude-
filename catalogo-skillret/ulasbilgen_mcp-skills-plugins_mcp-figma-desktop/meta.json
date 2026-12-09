@@ -1,0 +1,15 @@
+{
+ "id": "dcd4ce59-0140-406f-87f9-d11729faad12",
+ "name": "mcp-figma-desktop",
+ "namespace": "@ulasbilgen/mcp-skills-plugins/mcp-figma-desktop",
+ "author": "ulasbilgen",
+ "license": "mit",
+ "repo": "ulasbilgen/mcp-skills-plugins",
+ "source_url": "https://github.com/ulasbilgen/mcp-skills-plugins/tree/main/figma-desktop-plugin/skills/mcp-figma-desktop",
+ "raw_url": "https://raw.githubusercontent.com/ulasbilgen/mcp-skills-plugins/main/figma-desktop-plugin/skills/mcp-figma-desktop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

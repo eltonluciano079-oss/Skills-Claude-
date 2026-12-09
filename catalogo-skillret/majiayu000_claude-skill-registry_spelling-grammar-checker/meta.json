@@ -1,0 +1,15 @@
+{
+ "id": "25ebb579-2980-4dec-8e10-7d92b487a4eb",
+ "name": "spelling-grammar-checker",
+ "namespace": "@majiayu000/claude-skill-registry/spelling-grammar-checker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/spelling-grammar-checker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/spelling-grammar-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

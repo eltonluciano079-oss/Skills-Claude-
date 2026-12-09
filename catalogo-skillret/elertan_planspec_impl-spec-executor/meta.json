@@ -1,0 +1,15 @@
+{
+ "id": "62d071eb-924d-4bf1-a204-0b48c092de0f",
+ "name": "impl-spec-executor",
+ "namespace": "@elertan/planspec/impl-spec-executor",
+ "author": "elertan",
+ "license": "mit",
+ "repo": "elertan/planspec",
+ "source_url": "https://github.com/elertan/planspec/tree/main/skills/impl-spec-executor",
+ "raw_url": "https://raw.githubusercontent.com/elertan/planspec/main/skills/impl-spec-executor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

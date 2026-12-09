@@ -1,0 +1,15 @@
+{
+ "id": "3f575e4d-aa8c-4ddd-8edf-06648e8c122a",
+ "name": "hooks",
+ "namespace": "@parcadei/Continuous-Claude-v3/hooks",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/hooks",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

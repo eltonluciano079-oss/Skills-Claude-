@@ -1,0 +1,15 @@
+{
+ "id": "6f8eb6f9-d5f7-43b6-95a8-f7b156ce0030",
+ "name": "memory",
+ "namespace": "@houfu/lavender-ledger/memory",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/lavender-ledger",
+ "source_url": "https://github.com/houfu/lavender-ledger/tree/main/skills/memory",
+ "raw_url": "https://raw.githubusercontent.com/houfu/lavender-ledger/main/skills/memory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

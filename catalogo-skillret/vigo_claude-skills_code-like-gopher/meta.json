@@ -1,0 +1,15 @@
+{
+ "id": "2e17563c-e2fe-45c1-9797-076e8697ef73",
+ "name": "code-like-gopher",
+ "namespace": "@vigo/claude-skills/code-like-gopher",
+ "author": "vigo",
+ "license": "mit",
+ "repo": "vigo/claude-skills",
+ "source_url": "https://github.com/vigo/claude-skills/tree/main/code-like-gopher",
+ "raw_url": "https://raw.githubusercontent.com/vigo/claude-skills/main/code-like-gopher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

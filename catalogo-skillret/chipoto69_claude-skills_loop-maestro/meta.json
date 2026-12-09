@@ -1,0 +1,15 @@
+{
+ "id": "c79b6eca-c2b0-4fa2-aaf0-4ae8011cca82",
+ "name": "loop-maestro",
+ "namespace": "@chipoto69/claude-skills/loop-maestro",
+ "author": "chipoto69",
+ "license": "mit",
+ "repo": "chipoto69/claude-skills",
+ "source_url": "https://github.com/chipoto69/claude-skills/tree/main/loop-maestro",
+ "raw_url": "https://raw.githubusercontent.com/chipoto69/claude-skills/main/loop-maestro/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

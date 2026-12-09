@@ -1,0 +1,15 @@
+{
+ "id": "f5a0154e-a538-4260-bfbb-9e4562b4d98a",
+ "name": "gitlab-matrix-expressions",
+ "namespace": "@mreimbold/agent-skills/gitlab-matrix-expressions",
+ "author": "mreimbold",
+ "license": "mit",
+ "repo": "mreimbold/agent-skills",
+ "source_url": "https://github.com/mreimbold/agent-skills/tree/main/skills/gitlab-matrix-expressions",
+ "raw_url": "https://raw.githubusercontent.com/mreimbold/agent-skills/main/skills/gitlab-matrix-expressions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

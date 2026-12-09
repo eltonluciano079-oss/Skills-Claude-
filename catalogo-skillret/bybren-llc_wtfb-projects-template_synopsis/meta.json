@@ -1,0 +1,15 @@
+{
+ "id": "877e8d4a-1e94-4c9b-8288-ad0e1699f222",
+ "name": "synopsis",
+ "namespace": "@bybren-llc/wtfb-projects-template/synopsis",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.claude/skills/synopsis",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.claude/skills/synopsis/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

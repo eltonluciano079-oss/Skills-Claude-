@@ -1,0 +1,15 @@
+{
+ "id": "1c41a953-5764-481b-b014-7150c35305a7",
+ "name": "astro-v6-upgrade",
+ "namespace": "@majiayu000/claude-skill-registry/astro-v6-upgrade",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/astro-v6-upgrade",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/astro-v6-upgrade/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

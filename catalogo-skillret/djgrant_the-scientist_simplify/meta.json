@@ -1,0 +1,15 @@
+{
+ "id": "80aac1c1-bc43-4745-b263-823300939e93",
+ "name": "simplify",
+ "namespace": "@djgrant/the-scientist/simplify",
+ "author": "djgrant",
+ "license": "mit",
+ "repo": "djgrant/the-scientist",
+ "source_url": "https://github.com/djgrant/the-scientist/tree/main/skill/simplify",
+ "raw_url": "https://raw.githubusercontent.com/djgrant/the-scientist/main/skill/simplify/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

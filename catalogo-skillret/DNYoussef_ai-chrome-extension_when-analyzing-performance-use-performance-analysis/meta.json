@@ -1,0 +1,15 @@
+{
+ "id": "60d8d27b-e521-4a92-8301-848075bed628",
+ "name": "when-analyzing-performance-use-performance-analysis",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-analyzing-performance-use-performance-analysis",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/performance/when-analyzing-performance-use-performance-analysis",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/performance/when-analyzing-performance-use-performance-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

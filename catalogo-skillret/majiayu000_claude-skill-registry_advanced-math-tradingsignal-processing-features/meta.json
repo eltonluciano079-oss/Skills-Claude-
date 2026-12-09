@@ -1,0 +1,15 @@
+{
+ "id": "bec68070-1ca4-4103-b3fa-b68ea393d459",
+ "name": "advanced-math-trading/signal-processing-features",
+ "namespace": "@majiayu000/claude-skill-registry/advanced-math-tradingsignal-processing-features",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/advanced-math-tradingsignal-processing-features",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/advanced-math-tradingsignal-processing-features/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

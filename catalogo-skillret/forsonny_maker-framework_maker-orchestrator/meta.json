@@ -1,0 +1,15 @@
+{
+ "id": "540da931-6d06-45e2-9487-cbab9a4b9f7c",
+ "name": "maker-orchestrator",
+ "namespace": "@forsonny/maker-framework/maker-orchestrator",
+ "author": "forsonny",
+ "license": "mit",
+ "repo": "forsonny/maker-framework",
+ "source_url": "https://github.com/forsonny/maker-framework/tree/main/skills/maker-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/forsonny/maker-framework/main/skills/maker-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

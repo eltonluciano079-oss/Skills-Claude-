@@ -1,0 +1,15 @@
+{
+ "id": "ae47ed35-7fa1-40e0-9064-0bed5e68e911",
+ "name": "wsc-chronicle",
+ "namespace": "@majiayu000/claude-skill-registry/wsc-chronicle",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/wsc-chronicle",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/wsc-chronicle/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

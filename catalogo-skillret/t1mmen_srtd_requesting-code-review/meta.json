@@ -1,0 +1,15 @@
+{
+ "id": "34dcbee7-5ad9-495d-816c-6ca85a694537",
+ "name": "requesting-code-review",
+ "namespace": "@t1mmen/srtd/requesting-code-review",
+ "author": "t1mmen",
+ "license": "mit",
+ "repo": "t1mmen/srtd",
+ "source_url": "https://github.com/t1mmen/srtd/tree/main/.claude/skills/requesting-code-review",
+ "raw_url": "https://raw.githubusercontent.com/t1mmen/srtd/main/.claude/skills/requesting-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

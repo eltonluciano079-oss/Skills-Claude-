@@ -1,0 +1,15 @@
+{
+ "id": "ed4ff595-c509-4d3c-989c-6a0b2ec32175",
+ "name": "release-post",
+ "namespace": "@posit-dev/skills/release-post",
+ "author": "posit-dev",
+ "license": "mit",
+ "repo": "posit-dev/skills",
+ "source_url": "https://github.com/posit-dev/skills/tree/main/open-source/release-post",
+ "raw_url": "https://raw.githubusercontent.com/posit-dev/skills/main/open-source/release-post/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

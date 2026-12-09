@@ -1,0 +1,15 @@
+{
+ "id": "2e025820-69b7-4d8d-9e30-66e48f39864d",
+ "name": "flow-next-setup",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-setup",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-setup",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

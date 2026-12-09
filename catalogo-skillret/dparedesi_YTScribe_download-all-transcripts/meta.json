@@ -1,0 +1,15 @@
+{
+ "id": "cc7cd3cb-62f2-4777-bea6-dfd0ee5da1af",
+ "name": "download-all-transcripts",
+ "namespace": "@dparedesi/YTScribe/download-all-transcripts",
+ "author": "dparedesi",
+ "license": "mit",
+ "repo": "dparedesi/YTScribe",
+ "source_url": "https://github.com/dparedesi/YTScribe/tree/main/.agent/skills/download-all-transcripts",
+ "raw_url": "https://raw.githubusercontent.com/dparedesi/YTScribe/main/.agent/skills/download-all-transcripts/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

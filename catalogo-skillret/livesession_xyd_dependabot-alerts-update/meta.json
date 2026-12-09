@@ -1,0 +1,15 @@
+{
+ "id": "130dd645-44e0-408f-90fa-56cd3ad81c91",
+ "name": "dependabot-alerts-update",
+ "namespace": "@livesession/xyd/dependabot-alerts-update",
+ "author": "livesession",
+ "license": "mit",
+ "repo": "livesession/xyd",
+ "source_url": "https://github.com/livesession/xyd/tree/master/.claude/skills/dependabot-alerts-update",
+ "raw_url": "https://raw.githubusercontent.com/livesession/xyd/master/.claude/skills/dependabot-alerts-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

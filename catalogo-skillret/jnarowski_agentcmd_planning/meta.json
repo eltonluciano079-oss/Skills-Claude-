@@ -1,0 +1,15 @@
+{
+ "id": "f933e791-1568-4c9e-bf79-73d2629737f9",
+ "name": "planning",
+ "namespace": "@jnarowski/agentcmd/planning",
+ "author": "jnarowski",
+ "license": "mit",
+ "repo": "jnarowski/agentcmd",
+ "source_url": "https://github.com/jnarowski/agentcmd/tree/main/.claude/skills/planning",
+ "raw_url": "https://raw.githubusercontent.com/jnarowski/agentcmd/main/.claude/skills/planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

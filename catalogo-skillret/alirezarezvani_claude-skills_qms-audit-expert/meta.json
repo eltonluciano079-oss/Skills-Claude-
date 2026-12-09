@@ -1,0 +1,15 @@
+{
+ "id": "5bfe28b9-5107-45f2-832d-2da829f2ff9f",
+ "name": "qms-audit-expert",
+ "namespace": "@alirezarezvani/claude-skills/qms-audit-expert",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/qms-audit-expert",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/qms-audit-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

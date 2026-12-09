@@ -1,0 +1,15 @@
+{
+ "id": "bfe04ee4-927f-4920-9b6d-154c892ce1e5",
+ "name": "fal-model-guide",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/fal-model-guide",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/fal-ai-master/skills/fal-model-guide",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/fal-ai-master/skills/fal-model-guide/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

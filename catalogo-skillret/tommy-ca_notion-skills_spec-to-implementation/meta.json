@@ -1,0 +1,15 @@
+{
+ "id": "27ef2fdb-4389-48bc-a3c2-f89d31a3248c",
+ "name": "spec-to-implementation",
+ "namespace": "@tommy-ca/notion-skills/spec-to-implementation",
+ "author": "tommy-ca",
+ "license": "mit",
+ "repo": "tommy-ca/notion-skills",
+ "source_url": "https://github.com/tommy-ca/notion-skills/tree/main/plugins/notion-skills/skills/spec-to-implementation",
+ "raw_url": "https://raw.githubusercontent.com/tommy-ca/notion-skills/main/plugins/notion-skills/skills/spec-to-implementation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

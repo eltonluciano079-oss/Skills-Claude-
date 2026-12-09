@@ -1,0 +1,15 @@
+{
+ "id": "104830bd-bb51-4e92-81e8-cc5a6c3ee0a1",
+ "name": "rust-repository",
+ "namespace": "@gar-ai/mallorn/rust-patterns-repository",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-patterns-repository",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-patterns-repository/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e2aebe8e-eb53-4080-998a-66ea3c9a5440",
+ "name": "confluent-ksqldb",
+ "namespace": "@majiayu000/claude-skill-registry/confluent-ksqldb",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/confluent-ksqldb",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/confluent-ksqldb/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

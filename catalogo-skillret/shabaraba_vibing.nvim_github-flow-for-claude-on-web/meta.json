@@ -1,0 +1,15 @@
+{
+ "id": "2caf5c47-a989-4f24-9023-66f72ca6cf73",
+ "name": "github-flow-for-claude-on-web",
+ "namespace": "@shabaraba/vibing.nvim/github-flow-for-claude-on-web",
+ "author": "shabaraba",
+ "license": "mit",
+ "repo": "shabaraba/vibing.nvim",
+ "source_url": "https://github.com/shabaraba/vibing.nvim/tree/main/.claude/skills/github-flow-for-claude-on-web",
+ "raw_url": "https://raw.githubusercontent.com/shabaraba/vibing.nvim/main/.claude/skills/github-flow-for-claude-on-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

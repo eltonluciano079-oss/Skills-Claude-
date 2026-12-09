@@ -1,0 +1,15 @@
+{
+ "id": "edd31b9b-0e54-473a-912c-ceac93da765d",
+ "name": "channel-pacing-guardrails",
+ "namespace": "@gtmagents/gtm-agents/channel-pacing-guardrails",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/marketing-analytics/skills/channel-pacing-guardrails",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/marketing-analytics/skills/channel-pacing-guardrails/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

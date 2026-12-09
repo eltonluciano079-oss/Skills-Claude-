@@ -1,0 +1,15 @@
+{
+ "id": "56465d61-ec4c-4aaf-b67f-5f7b60d43072",
+ "name": "content-variants",
+ "namespace": "@gtmagents/gtm-agents/content-variants",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/personalization-engine/skills/content-variants",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/personalization-engine/skills/content-variants/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cfccdf3f-4d3f-4389-b682-494d3707aa74",
+ "name": "starting-an-iteration",
+ "namespace": "@tilmon-engineering/claude-skills/starting-an-iteration",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/starting-an-iteration",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/starting-an-iteration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

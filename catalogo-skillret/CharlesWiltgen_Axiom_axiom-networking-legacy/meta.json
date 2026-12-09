@@ -1,0 +1,15 @@
+{
+ "id": "9752f133-aef3-446f-a134-0301678d638a",
+ "name": "axiom-networking-legacy",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-networking-legacy",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-networking-legacy",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-networking-legacy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

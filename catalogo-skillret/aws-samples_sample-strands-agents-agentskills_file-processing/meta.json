@@ -1,0 +1,15 @@
+{
+ "id": "1061f846-8bed-43f7-84ad-b27e9714fad3",
+ "name": "file-processing",
+ "namespace": "@aws-samples/sample-strands-agents-agentskills/file-processing",
+ "author": "aws-samples",
+ "license": "mit",
+ "repo": "aws-samples/sample-strands-agents-agentskills",
+ "source_url": "https://github.com/aws-samples/sample-strands-agents-agentskills/tree/main/skills/file-processing",
+ "raw_url": "https://raw.githubusercontent.com/aws-samples/sample-strands-agents-agentskills/main/skills/file-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

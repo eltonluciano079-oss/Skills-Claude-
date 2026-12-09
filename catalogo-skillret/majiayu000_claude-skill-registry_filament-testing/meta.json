@@ -1,0 +1,15 @@
+{
+ "id": "5fd5f306-fddb-4112-86bc-4a88fe272399",
+ "name": "filament-testing",
+ "namespace": "@majiayu000/claude-skill-registry/filament-testing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/filament-testing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/filament-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "38a83d95-088b-4b45-afde-1e533c87c48a",
+ "name": "requesting-code-review",
+ "namespace": "@alexsandrocruz/ZenPowers/requesting-code-review",
+ "author": "alexsandrocruz",
+ "license": "mit",
+ "repo": "alexsandrocruz/ZenPowers",
+ "source_url": "https://github.com/alexsandrocruz/ZenPowers/tree/main/skills/requesting-code-review",
+ "raw_url": "https://raw.githubusercontent.com/alexsandrocruz/ZenPowers/main/skills/requesting-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

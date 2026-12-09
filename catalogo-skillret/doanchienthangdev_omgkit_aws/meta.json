@@ -1,0 +1,15 @@
+{
+ "id": "45ff3c4f-9a98-4581-a1e1-dd9d398f2d4f",
+ "name": "Deploying to AWS",
+ "namespace": "@doanchienthangdev/omgkit/aws",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/devops/aws",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/devops/aws/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

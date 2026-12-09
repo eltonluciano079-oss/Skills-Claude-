@@ -1,0 +1,15 @@
+{
+ "id": "63486ac5-7eb7-4bfc-8da8-5500c7793a9d",
+ "name": "devlog-harvester",
+ "namespace": "@chipoto69/claude-skills/devlog-harvester",
+ "author": "chipoto69",
+ "license": "mit",
+ "repo": "chipoto69/claude-skills",
+ "source_url": "https://github.com/chipoto69/claude-skills/tree/main/devlog-harvester",
+ "raw_url": "https://raw.githubusercontent.com/chipoto69/claude-skills/main/devlog-harvester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

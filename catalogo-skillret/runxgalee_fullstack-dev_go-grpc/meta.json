@@ -1,0 +1,15 @@
+{
+ "id": "9a6ed9d7-a711-40b8-9b84-d9155299d425",
+ "name": "go-grpc",
+ "namespace": "@runxgalee/fullstack-dev/go-grpc",
+ "author": "runxgalee",
+ "license": "mit",
+ "repo": "runxgalee/fullstack-dev",
+ "source_url": "https://github.com/runxgalee/fullstack-dev/tree/main/plugins/onboarding/skills/go-grpc",
+ "raw_url": "https://raw.githubusercontent.com/runxgalee/fullstack-dev/main/plugins/onboarding/skills/go-grpc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

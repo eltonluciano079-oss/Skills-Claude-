@@ -1,0 +1,15 @@
+{
+ "id": "555e0c6c-4068-4972-b09e-1c1c5afadb72",
+ "name": "german-professional",
+ "namespace": "@bennoloeffler/maude-claude-vunds-plugins/german-professional",
+ "author": "bennoloeffler",
+ "license": "mit",
+ "repo": "bennoloeffler/maude-claude-vunds-plugins",
+ "source_url": "https://github.com/bennoloeffler/maude-claude-vunds-plugins/tree/main/plugins/linkedin-assistant/skills/german-professional",
+ "raw_url": "https://raw.githubusercontent.com/bennoloeffler/maude-claude-vunds-plugins/main/plugins/linkedin-assistant/skills/german-professional/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "42511492-94e6-4f20-b9a0-9c0ddebeb826",
+ "name": "contract-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/contract-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/contract-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/contract-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

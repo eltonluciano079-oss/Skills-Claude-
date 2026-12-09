@@ -1,0 +1,15 @@
+{
+ "id": "515b6190-f284-405c-baaf-f7d58f3a641c",
+ "name": "effect-time-tracing-logging",
+ "namespace": "@mepuka/crate/effect-time-tracing-logging",
+ "author": "mepuka",
+ "license": "mit",
+ "repo": "mepuka/crate",
+ "source_url": "https://github.com/mepuka/crate/tree/adjunct_new/.claude/skills/effect-time-tracing-logging",
+ "raw_url": "https://raw.githubusercontent.com/mepuka/crate/adjunct_new/.claude/skills/effect-time-tracing-logging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

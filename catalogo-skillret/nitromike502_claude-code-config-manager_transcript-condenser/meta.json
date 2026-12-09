@@ -1,0 +1,15 @@
+{
+ "id": "010aab8d-9795-421c-97fa-199682913155",
+ "name": "transcript-condenser",
+ "namespace": "@nitromike502/claude-code-config-manager/transcript-condenser",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/claude-code-config-manager",
+ "source_url": "https://github.com/nitromike502/claude-code-config-manager/tree/main/.claude/skills/transcript-condenser",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/claude-code-config-manager/main/.claude/skills/transcript-condenser/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

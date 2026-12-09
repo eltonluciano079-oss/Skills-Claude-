@@ -1,0 +1,15 @@
+{
+ "id": "1bcfd225-fada-43b1-adde-c76beaf71309",
+ "name": "reporting-pipelines",
+ "namespace": "@bobmatnyc/claude-mpm-skills/reporting-pipelines",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/data/reporting-pipelines",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/data/reporting-pipelines/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d19fec6a-efb6-4b7a-b151-6dda371fb35d",
+ "name": "skill-python-research",
+ "namespace": "@majiayu000/claude-skill-registry/skill-python-research",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/skill-python-research",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/skill-python-research/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

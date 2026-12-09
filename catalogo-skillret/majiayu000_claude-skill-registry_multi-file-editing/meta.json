@@ -1,0 +1,15 @@
+{
+ "id": "8c09bb1a-7225-49e9-9026-ec403857042a",
+ "name": "multi-file-editing",
+ "namespace": "@majiayu000/claude-skill-registry/multi-file-editing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/multi-file-editing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/multi-file-editing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

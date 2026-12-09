@@ -1,0 +1,15 @@
+{
+ "id": "8ac441a5-2b81-4000-9d8b-0e587988e119",
+ "name": "jira-syntax",
+ "namespace": "@netresearch/jira-skill/jira-syntax",
+ "author": "netresearch",
+ "license": "mit",
+ "repo": "netresearch/jira-skill",
+ "source_url": "https://github.com/netresearch/jira-skill/tree/main/skills/jira-syntax",
+ "raw_url": "https://raw.githubusercontent.com/netresearch/jira-skill/main/skills/jira-syntax/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

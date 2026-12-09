@@ -1,0 +1,15 @@
+{
+ "id": "e3f1f820-9e0e-4720-8b4d-72a4a93e139b",
+ "name": "ai-elements",
+ "namespace": "@laguagu/claude-code-nextjs-skills/ai-elements",
+ "author": "laguagu",
+ "license": "mit",
+ "repo": "laguagu/claude-code-nextjs-skills",
+ "source_url": "https://github.com/laguagu/claude-code-nextjs-skills/tree/main/skills/ai-elements",
+ "raw_url": "https://raw.githubusercontent.com/laguagu/claude-code-nextjs-skills/main/skills/ai-elements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

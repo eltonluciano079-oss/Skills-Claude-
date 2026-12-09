@@ -1,0 +1,15 @@
+{
+ "id": "1986cd8f-d62a-476d-8120-fcd1447419ab",
+ "name": "ansible-interactive",
+ "namespace": "@sigridjineth/hello-ansible-skills/ansible-interactive",
+ "author": "sigridjineth",
+ "license": "mit",
+ "repo": "sigridjineth/hello-ansible-skills",
+ "source_url": "https://github.com/sigridjineth/hello-ansible-skills/tree/main/skills/ansible-interactive",
+ "raw_url": "https://raw.githubusercontent.com/sigridjineth/hello-ansible-skills/main/skills/ansible-interactive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

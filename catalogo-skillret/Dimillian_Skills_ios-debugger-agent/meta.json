@@ -1,0 +1,15 @@
+{
+ "id": "49ceb5e0-df8e-42fc-9709-f6c59297b0e2",
+ "name": "ios-debugger-agent",
+ "namespace": "@Dimillian/Skills/ios-debugger-agent",
+ "author": "Dimillian",
+ "license": "mit",
+ "repo": "Dimillian/Skills",
+ "source_url": "https://github.com/Dimillian/Skills/tree/main/ios-debugger-agent",
+ "raw_url": "https://raw.githubusercontent.com/Dimillian/Skills/main/ios-debugger-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

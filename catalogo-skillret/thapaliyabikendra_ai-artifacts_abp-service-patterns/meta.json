@@ -1,0 +1,15 @@
+{
+ "id": "fddbc1d1-e377-4f5e-a74d-328bb94129ab",
+ "name": "abp-service-patterns",
+ "namespace": "@thapaliyabikendra/ai-artifacts/abp-service-patterns",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/abp-service-patterns",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/abp-service-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

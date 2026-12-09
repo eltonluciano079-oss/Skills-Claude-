@@ -1,0 +1,15 @@
+{
+ "id": "2ce6f569-5628-4236-a8a4-6afdda77ad1d",
+ "name": "campaign-manager",
+ "namespace": "@adaptyvbio/protein-design-skills/campaign-manager",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/campaign-manager",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/campaign-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

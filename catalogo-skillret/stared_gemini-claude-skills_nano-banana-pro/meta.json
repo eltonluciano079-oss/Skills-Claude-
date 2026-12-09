@@ -1,0 +1,15 @@
+{
+ "id": "173f2b2f-8625-42ed-99a0-36449667e58b",
+ "name": "nano-banana-pro",
+ "namespace": "@stared/gemini-claude-skills/nano-banana-pro",
+ "author": "stared",
+ "license": "mit",
+ "repo": "stared/gemini-claude-skills",
+ "source_url": "https://github.com/stared/gemini-claude-skills/tree/main/skills/nano-banana-pro",
+ "raw_url": "https://raw.githubusercontent.com/stared/gemini-claude-skills/main/skills/nano-banana-pro/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

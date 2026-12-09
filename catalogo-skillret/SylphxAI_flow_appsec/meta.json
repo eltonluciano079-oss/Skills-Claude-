@@ -1,0 +1,15 @@
+{
+ "id": "de0b3f0e-1070-4fd7-a0b3-0569ae469ce5",
+ "name": "appsec",
+ "namespace": "@SylphxAI/flow/appsec",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/appsec",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/appsec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

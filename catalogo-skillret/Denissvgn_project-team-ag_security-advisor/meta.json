@@ -1,0 +1,15 @@
+{
+ "id": "fb78fbb5-aa14-4946-adbe-8782acc8f931",
+ "name": "security-advisor",
+ "namespace": "@Denissvgn/project-team-ag/security-advisor",
+ "author": "Denissvgn",
+ "license": "mit",
+ "repo": "Denissvgn/project-team-ag",
+ "source_url": "https://github.com/Denissvgn/project-team-ag/tree/main/.agent/skills/security-advisor",
+ "raw_url": "https://raw.githubusercontent.com/Denissvgn/project-team-ag/main/.agent/skills/security-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

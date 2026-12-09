@@ -1,0 +1,15 @@
+{
+ "id": "6c0d7e16-9311-4582-901a-5bd3aaaf3786",
+ "name": "multi-tenant-postgres",
+ "namespace": "@raphaelmansuy/k8s-agent-stack/multi-tenant-postgres",
+ "author": "raphaelmansuy",
+ "license": "apache-2.0",
+ "repo": "raphaelmansuy/k8s-agent-stack",
+ "source_url": "https://github.com/raphaelmansuy/k8s-agent-stack/tree/main/archive/skills/multi-tenant-postgres",
+ "raw_url": "https://raw.githubusercontent.com/raphaelmansuy/k8s-agent-stack/main/archive/skills/multi-tenant-postgres/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

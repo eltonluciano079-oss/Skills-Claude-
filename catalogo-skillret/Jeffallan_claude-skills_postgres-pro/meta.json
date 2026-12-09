@@ -1,0 +1,15 @@
+{
+ "id": "2bc9d246-5ffc-4891-886b-c2a429fc5ed2",
+ "name": "postgres-pro",
+ "namespace": "@Jeffallan/claude-skills/postgres-pro",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/postgres-pro",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/postgres-pro/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

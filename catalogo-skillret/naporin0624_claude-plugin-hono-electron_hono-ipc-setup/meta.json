@@ -1,0 +1,15 @@
+{
+ "id": "174e184e-b744-4e57-8a57-19f01c46bd39",
+ "name": "hono-ipc-setup",
+ "namespace": "@naporin0624/claude-plugin-hono-electron/hono-ipc-setup",
+ "author": "naporin0624",
+ "license": "mit",
+ "repo": "naporin0624/claude-plugin-hono-electron",
+ "source_url": "https://github.com/naporin0624/claude-plugin-hono-electron/tree/main/skills/hono-ipc-setup",
+ "raw_url": "https://raw.githubusercontent.com/naporin0624/claude-plugin-hono-electron/main/skills/hono-ipc-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

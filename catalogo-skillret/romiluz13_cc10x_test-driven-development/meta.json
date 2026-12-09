@@ -1,0 +1,15 @@
+{
+ "id": "a388ca75-5593-44b9-aaef-ab63cd503f98",
+ "name": "test-driven-development",
+ "namespace": "@romiluz13/cc10x/test-driven-development",
+ "author": "romiluz13",
+ "license": "mit",
+ "repo": "romiluz13/cc10x",
+ "source_url": "https://github.com/romiluz13/cc10x/tree/main/plugins/cc10x/skills/test-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/romiluz13/cc10x/main/plugins/cc10x/skills/test-driven-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fd3715a9-657d-43da-afb0-b308d09db69b",
+ "name": "performance-optimisation",
+ "namespace": "@nicholasgriffintn/claude-code/performance-optimisation",
+ "author": "nicholasgriffintn",
+ "license": "apache-2.0",
+ "repo": "nicholasgriffintn/claude-code",
+ "source_url": "https://github.com/nicholasgriffintn/claude-code/tree/main/skills/performance-optimisation",
+ "raw_url": "https://raw.githubusercontent.com/nicholasgriffintn/claude-code/main/skills/performance-optimisation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

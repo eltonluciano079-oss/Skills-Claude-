@@ -1,0 +1,15 @@
+{
+ "id": "3c959bea-34b7-4ea4-8101-3d6757845ead",
+ "name": "pdf-reading",
+ "namespace": "@pondevelopment/llm-training/pdf-reading",
+ "author": "pondevelopment",
+ "license": "mit",
+ "repo": "pondevelopment/llm-training",
+ "source_url": "https://github.com/pondevelopment/llm-training/tree/main/.github/skills/pdf-reading",
+ "raw_url": "https://raw.githubusercontent.com/pondevelopment/llm-training/main/.github/skills/pdf-reading/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

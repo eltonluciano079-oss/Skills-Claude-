@@ -1,0 +1,15 @@
+{
+ "id": "af6b7c52-775f-4efb-ba1c-88861fe6f9d9",
+ "name": "github-cli-patterns",
+ "namespace": "@JacobPEvans/ai-assistant-instructions/github-cli-patterns",
+ "author": "JacobPEvans",
+ "license": "apache-2.0",
+ "repo": "JacobPEvans/ai-assistant-instructions",
+ "source_url": "https://github.com/JacobPEvans/ai-assistant-instructions/tree/main/agentsmd/skills/github-cli-patterns",
+ "raw_url": "https://raw.githubusercontent.com/JacobPEvans/ai-assistant-instructions/main/agentsmd/skills/github-cli-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

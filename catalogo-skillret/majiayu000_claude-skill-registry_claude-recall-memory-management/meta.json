@@ -1,0 +1,15 @@
+{
+ "id": "9ec27363-9571-48d4-81bb-91236d4e35f9",
+ "name": "claude-recall-memory-management",
+ "namespace": "@majiayu000/claude-skill-registry/claude-recall-memory-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/claude-recall-memory-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/claude-recall-memory-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

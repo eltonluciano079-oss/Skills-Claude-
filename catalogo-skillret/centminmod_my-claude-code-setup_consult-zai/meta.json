@@ -1,0 +1,15 @@
+{
+ "id": "4cc54373-66b2-496c-a01c-fc6ec1ffcbf1",
+ "name": "consult-zai",
+ "namespace": "@centminmod/my-claude-code-setup/consult-zai",
+ "author": "centminmod",
+ "license": "mit",
+ "repo": "centminmod/my-claude-code-setup",
+ "source_url": "https://github.com/centminmod/my-claude-code-setup/tree/master/.claude/skills/consult-zai",
+ "raw_url": "https://raw.githubusercontent.com/centminmod/my-claude-code-setup/master/.claude/skills/consult-zai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

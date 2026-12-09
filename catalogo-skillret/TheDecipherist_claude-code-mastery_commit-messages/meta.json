@@ -1,0 +1,15 @@
+{
+ "id": "55b9b1fa-5894-4645-823f-84167c9e83e9",
+ "name": "commit-messages",
+ "namespace": "@TheDecipherist/claude-code-mastery/commit-messages",
+ "author": "TheDecipherist",
+ "license": "mit",
+ "repo": "TheDecipherist/claude-code-mastery",
+ "source_url": "https://github.com/TheDecipherist/claude-code-mastery/tree/main/skills/commit-messages",
+ "raw_url": "https://raw.githubusercontent.com/TheDecipherist/claude-code-mastery/main/skills/commit-messages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fa47547b-30c9-4628-aedf-a9de631415ca",
+ "name": "3d-games",
+ "namespace": "@xenitV1/Antigravity-Workflows/3d-games",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/game-development/3d-games",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/game-development/3d-games/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

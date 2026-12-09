@@ -1,0 +1,15 @@
+{
+ "id": "8b432787-64fe-4cec-aa19-bca461d416b8",
+ "name": "glassdoor",
+ "namespace": "@majiayu000/claude-skill-registry/glassdoor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/glassdoor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/glassdoor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "configure",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

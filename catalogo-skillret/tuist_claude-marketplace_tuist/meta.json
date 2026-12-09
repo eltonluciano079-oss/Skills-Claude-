@@ -1,0 +1,15 @@
+{
+ "id": "5cf5057b-5003-40f1-9dc1-02375b5afa33",
+ "name": "tuist",
+ "namespace": "@tuist/claude-marketplace/tuist",
+ "author": "tuist",
+ "license": "mit",
+ "repo": "tuist/claude-marketplace",
+ "source_url": "https://github.com/tuist/claude-marketplace/tree/main/plugins/xcode/skills/tuist",
+ "raw_url": "https://raw.githubusercontent.com/tuist/claude-marketplace/main/plugins/xcode/skills/tuist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8675fcee-944b-4127-93dd-78af886f25cb",
+ "name": "context-update",
+ "namespace": "@fractalswift/opencode-context-manager/context-update",
+ "author": "fractalswift",
+ "license": "mit",
+ "repo": "fractalswift/opencode-context-manager",
+ "source_url": "https://github.com/fractalswift/opencode-context-manager/tree/main/assets/skill/context-update",
+ "raw_url": "https://raw.githubusercontent.com/fractalswift/opencode-context-manager/main/assets/skill/context-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

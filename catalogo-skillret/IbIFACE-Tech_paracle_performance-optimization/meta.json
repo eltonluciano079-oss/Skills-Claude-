@@ -1,0 +1,15 @@
+{
+ "id": "2a77e560-f437-4e87-a4c1-063b659899cf",
+ "name": "performance-optimization",
+ "namespace": "@IbIFACE-Tech/paracle/performance-optimization",
+ "author": "IbIFACE-Tech",
+ "license": "apache-2.0",
+ "repo": "IbIFACE-Tech/paracle",
+ "source_url": "https://github.com/IbIFACE-Tech/paracle/tree/main/.claude/skills/performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/IbIFACE-Tech/paracle/main/.claude/skills/performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

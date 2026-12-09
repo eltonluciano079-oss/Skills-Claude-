@@ -1,0 +1,15 @@
+{
+ "id": "538c5eaf-0e38-4abf-8838-7c99abda8347",
+ "name": "cui-java-unit-testing",
+ "namespace": "@cuioss/cui-llm-rules/cui-java-unit-testing",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-java-expert/skills/cui-java-unit-testing",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-java-expert/skills/cui-java-unit-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

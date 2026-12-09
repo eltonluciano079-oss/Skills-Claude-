@@ -1,0 +1,15 @@
+{
+ "id": "350d8104-8cb0-44dc-95d5-408dfe17d30c",
+ "name": "security-audit",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/security-audit",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/security-audit",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/security-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

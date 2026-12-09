@@ -1,0 +1,15 @@
+{
+ "id": "228de570-dc44-4b49-aead-8353453e7e81",
+ "name": "activerecord",
+ "namespace": "@bastos/ruby-plugin-marketplace/activerecord",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/ruby-plugin-marketplace",
+ "source_url": "https://github.com/bastos/ruby-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/activerecord",
+ "raw_url": "https://raw.githubusercontent.com/bastos/ruby-plugin-marketplace/main/plugins/ruby-on-rails/skills/activerecord/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "78a14e54-bd89-4925-8bf6-5ab7cee8c990",
+ "name": "code-structure",
+ "namespace": "@xdg/xdg-claude/code-structure",
+ "author": "xdg",
+ "license": "apache-2.0",
+ "repo": "xdg/xdg-claude",
+ "source_url": "https://github.com/xdg/xdg-claude/tree/main/context-efficient-tools/skills/code-structure",
+ "raw_url": "https://raw.githubusercontent.com/xdg/xdg-claude/main/context-efficient-tools/skills/code-structure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

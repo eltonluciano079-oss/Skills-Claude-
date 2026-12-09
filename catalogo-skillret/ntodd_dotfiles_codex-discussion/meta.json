@@ -1,0 +1,15 @@
+{
+ "id": "5d004c77-115c-467f-aedd-20406c614ac1",
+ "name": "codex-discussion",
+ "namespace": "@ntodd/dotfiles/codex-discussion",
+ "author": "ntodd",
+ "license": "mit",
+ "repo": "ntodd/dotfiles",
+ "source_url": "https://github.com/ntodd/dotfiles/tree/main/claude/skills/codex-discussion",
+ "raw_url": "https://raw.githubusercontent.com/ntodd/dotfiles/main/claude/skills/codex-discussion/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

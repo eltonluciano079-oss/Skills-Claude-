@@ -1,0 +1,15 @@
+{
+ "id": "9d29a4d9-d108-4794-8ffe-f7f326674c37",
+ "name": "news-summary",
+ "namespace": "@clawdbot/skills/news-summary",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/joargp/news-summary",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/joargp/news-summary/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

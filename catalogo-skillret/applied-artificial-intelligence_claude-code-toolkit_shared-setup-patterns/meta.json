@@ -1,0 +1,15 @@
+{
+ "id": "b47d5ff4-03e0-4372-91d8-f6aeb59e524c",
+ "name": "shared-setup-patterns",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/shared-setup-patterns",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/plugins/setup/skills/shared-setup-patterns",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/plugins/setup/skills/shared-setup-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

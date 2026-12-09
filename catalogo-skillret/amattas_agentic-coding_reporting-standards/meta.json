@@ -1,0 +1,15 @@
+{
+ "id": "4e22c5a4-01d8-404e-aaab-3f05217d7b44",
+ "name": "reporting-standards",
+ "namespace": "@amattas/agentic-coding/reporting-standards",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/reporting-standards",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/reporting-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "security"
+}

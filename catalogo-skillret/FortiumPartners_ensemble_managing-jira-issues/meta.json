@@ -1,0 +1,15 @@
+{
+ "id": "7b9450da-e3cf-4d96-8704-dfd412b7daf7",
+ "name": "managing-jira-issues",
+ "namespace": "@FortiumPartners/ensemble/managing-jira-issues",
+ "author": "FortiumPartners",
+ "license": "mit",
+ "repo": "FortiumPartners/ensemble",
+ "source_url": "https://github.com/FortiumPartners/ensemble/tree/main/packages/infrastructure/skills/managing-jira-issues",
+ "raw_url": "https://raw.githubusercontent.com/FortiumPartners/ensemble/main/packages/infrastructure/skills/managing-jira-issues/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

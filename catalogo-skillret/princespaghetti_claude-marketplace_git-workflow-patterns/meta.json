@@ -1,0 +1,15 @@
+{
+ "id": "dde110b8-ac11-43fc-95b6-1beebebc1411",
+ "name": "git-workflow-patterns",
+ "namespace": "@princespaghetti/claude-marketplace/git-workflow-patterns",
+ "author": "princespaghetti",
+ "license": "mit",
+ "repo": "princespaghetti/claude-marketplace",
+ "source_url": "https://github.com/princespaghetti/claude-marketplace/tree/main/learnfrompast/skills/git-workflow-patterns",
+ "raw_url": "https://raw.githubusercontent.com/princespaghetti/claude-marketplace/main/learnfrompast/skills/git-workflow-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

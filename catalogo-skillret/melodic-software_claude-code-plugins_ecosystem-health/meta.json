@@ -1,0 +1,15 @@
+{
+ "id": "7858f9cd-4ece-45e8-beb6-f60010ba4270",
+ "name": "ecosystem-health",
+ "namespace": "@melodic-software/claude-code-plugins/ecosystem-health",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/claude-ecosystem/skills/ecosystem-health",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/claude-ecosystem/skills/ecosystem-health/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

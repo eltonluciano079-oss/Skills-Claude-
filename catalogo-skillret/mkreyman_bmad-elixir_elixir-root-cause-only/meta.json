@@ -1,0 +1,15 @@
+{
+ "id": "4f6c16eb-5e0e-4761-8d6c-cf3dddaed234",
+ "name": "elixir-root-cause-only",
+ "namespace": "@mkreyman/bmad-elixir/elixir-root-cause-only",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/elixir-root-cause-only",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/elixir-root-cause-only/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

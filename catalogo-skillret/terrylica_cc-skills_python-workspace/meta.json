@@ -1,0 +1,15 @@
+{
+ "id": "c232cd7b-bd6a-4319-93ef-d0ff77f00388",
+ "name": "python-workspace",
+ "namespace": "@terrylica/cc-skills/python-workspace",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/mql5/skills/python-workspace",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/mql5/skills/python-workspace/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

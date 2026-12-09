@@ -1,0 +1,15 @@
+{
+ "id": "56c130d0-ae2d-496a-bfca-366b3a2bbe7d",
+ "name": "PAI",
+ "namespace": "@zmre/nix-pai/CORE",
+ "author": "zmre",
+ "license": "mit",
+ "repo": "zmre/nix-pai",
+ "source_url": "https://github.com/zmre/nix-pai/tree/main/claude/skills/CORE",
+ "raw_url": "https://raw.githubusercontent.com/zmre/nix-pai/main/claude/skills/CORE/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "51aecf97-7886-4d42-9d33-226ad5ee0403",
+ "name": "guardrails-safety",
+ "namespace": "@doanchienthangdev/omgkit/guardrails-safety",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ai-engineering/guardrails-safety",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ai-engineering/guardrails-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

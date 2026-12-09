@@ -1,0 +1,15 @@
+{
+ "id": "64818a9e-20a3-4b6f-bbae-cc3a8124c4c3",
+ "name": "differentiation-schemes",
+ "namespace": "@HeshamFS/materials-simulation-skills/differentiation-schemes",
+ "author": "HeshamFS",
+ "license": "apache-2.0",
+ "repo": "HeshamFS/materials-simulation-skills",
+ "source_url": "https://github.com/HeshamFS/materials-simulation-skills/tree/main/skills/core-numerical/differentiation-schemes",
+ "raw_url": "https://raw.githubusercontent.com/HeshamFS/materials-simulation-skills/main/skills/core-numerical/differentiation-schemes/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

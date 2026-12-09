@@ -1,0 +1,15 @@
+{
+ "id": "64c6b762-5dad-42ff-967a-c236da8b3d5c",
+ "name": "immersive-visuals-router",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/immersive-visuals-router",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/immersive-visuals-router",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/immersive-visuals-router/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "web_frontend"
+}

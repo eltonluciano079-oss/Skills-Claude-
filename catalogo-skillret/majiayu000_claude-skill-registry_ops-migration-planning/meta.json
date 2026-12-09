@@ -1,0 +1,15 @@
+{
+ "id": "08074737-4786-4994-9fb4-186a7d81bbe8",
+ "name": "ops-migration-planning",
+ "namespace": "@majiayu000/claude-skill-registry/ops-migration-planning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ops-migration-planning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ops-migration-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b5b8f45d-cc98-4eff-b46a-291a8fcbbe05",
+ "name": "unity-catalog-governance",
+ "namespace": "@vivekgana/databricks-platform-marketplace/unity-catalog-governance",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-governance/skills/unity-catalog-governance",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-governance/skills/unity-catalog-governance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

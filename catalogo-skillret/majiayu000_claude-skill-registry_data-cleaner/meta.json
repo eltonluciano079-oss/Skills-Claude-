@@ -1,0 +1,15 @@
+{
+ "id": "cf7ea497-fa4e-4ae6-aa59-ccceb4b934b6",
+ "name": "Data Cleaner",
+ "namespace": "@majiayu000/claude-skill-registry/data-cleaner",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/data-cleaner",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/data-cleaner/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

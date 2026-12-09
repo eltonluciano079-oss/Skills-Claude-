@@ -1,0 +1,15 @@
+{
+ "id": "fe576d68-22ef-49e6-9721-9606e9f01669",
+ "name": "doe-suite-experiments",
+ "namespace": "@pps-lab/artemis/doe-suite-experiments",
+ "author": "pps-lab",
+ "license": "apache-2.0",
+ "repo": "pps-lab/artemis",
+ "source_url": "https://github.com/pps-lab/artemis/tree/main/.claude/skills/doe-suite-experiments",
+ "raw_url": "https://raw.githubusercontent.com/pps-lab/artemis/main/.claude/skills/doe-suite-experiments/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

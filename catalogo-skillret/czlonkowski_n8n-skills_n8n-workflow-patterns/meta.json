@@ -1,0 +1,15 @@
+{
+ "id": "ea88083c-e418-49f8-bc60-f84bd4a8aff9",
+ "name": "n8n-workflow-patterns",
+ "namespace": "@czlonkowski/n8n-skills/n8n-workflow-patterns",
+ "author": "czlonkowski",
+ "license": "mit",
+ "repo": "czlonkowski/n8n-skills",
+ "source_url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns",
+ "raw_url": "https://raw.githubusercontent.com/czlonkowski/n8n-skills/main/skills/n8n-workflow-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

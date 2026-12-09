@@ -1,0 +1,15 @@
+{
+ "id": "53a3084d-4a9b-4b04-98c4-f4ad43faa71c",
+ "name": "vault-gaps",
+ "namespace": "@majiayu000/claude-skill-registry/find-gaps",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/find-gaps",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/find-gaps/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

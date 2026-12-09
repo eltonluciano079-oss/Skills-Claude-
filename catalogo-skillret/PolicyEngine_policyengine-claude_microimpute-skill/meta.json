@@ -1,0 +1,15 @@
+{
+ "id": "5d3329b0-038b-4eaa-ac6d-eebb38455c10",
+ "name": "microimpute",
+ "namespace": "@PolicyEngine/policyengine-claude/microimpute-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/data-science/microimpute-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/data-science/microimpute-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

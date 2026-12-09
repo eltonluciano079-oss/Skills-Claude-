@@ -1,0 +1,15 @@
+{
+ "id": "ff7daefe-74fa-4776-bf46-fc18984daef1",
+ "name": "Browser Testing Patterns",
+ "namespace": "@tommymorgan/claude-plugins/browser-testing-patterns",
+ "author": "tommymorgan",
+ "license": "mit",
+ "repo": "tommymorgan/claude-plugins",
+ "source_url": "https://github.com/tommymorgan/claude-plugins/tree/main/tommymorgan/testing/skills/browser-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/tommymorgan/claude-plugins/main/tommymorgan/testing/skills/browser-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

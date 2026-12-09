@@ -1,0 +1,15 @@
+{
+ "id": "0f79aa7d-15f7-4b9d-a3f0-e1189b953701",
+ "name": "simple-gemini",
+ "namespace": "@VCnoC/Claude-Code-Zen-mcp-Skill-Work/simple-gemini",
+ "author": "VCnoC",
+ "license": "apache-2.0",
+ "repo": "VCnoC/Claude-Code-Zen-mcp-Skill-Work",
+ "source_url": "https://github.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/tree/main/skills/simple-gemini",
+ "raw_url": "https://raw.githubusercontent.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/main/skills/simple-gemini/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "02f5e9cb-e97d-445f-a93e-cce3bc0da687",
+ "name": "ibm-mainframe",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/ibm-mainframe",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/ibm-mainframe",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/ibm-mainframe/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

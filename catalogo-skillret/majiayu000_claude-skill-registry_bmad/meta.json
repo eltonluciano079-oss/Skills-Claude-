@@ -1,0 +1,15 @@
+{
+ "id": "5fb25977-8416-4580-adfe-7d69244be084",
+ "name": "bmad",
+ "namespace": "@majiayu000/claude-skill-registry/bmad",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/bmad",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/bmad/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

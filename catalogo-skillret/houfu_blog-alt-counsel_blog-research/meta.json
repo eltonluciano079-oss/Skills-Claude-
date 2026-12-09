@@ -1,0 +1,15 @@
+{
+ "id": "920aae56-88a2-4e74-9bc3-c6f4cdeb11a3",
+ "name": "blog-research",
+ "namespace": "@houfu/blog-alt-counsel/blog-research",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/blog-alt-counsel",
+ "source_url": "https://github.com/houfu/blog-alt-counsel/tree/main/.claude/skills/blog-research",
+ "raw_url": "https://raw.githubusercontent.com/houfu/blog-alt-counsel/main/.claude/skills/blog-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "49f99290-df9e-4750-874b-37da5733765c",
+ "name": "markdowntown-testing",
+ "namespace": "@joelklabo/markdowntown-cli/markdowntown-testing",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/markdowntown-testing",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/markdowntown-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

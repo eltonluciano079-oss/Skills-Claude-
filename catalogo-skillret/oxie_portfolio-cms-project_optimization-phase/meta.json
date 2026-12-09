@@ -1,0 +1,15 @@
+{
+ "id": "65fd381c-78f3-45ce-9b54-0e1902db9e31",
+ "name": "optimization-phase",
+ "namespace": "@oxie/portfolio-cms-project/optimization-phase",
+ "author": "oxie",
+ "license": "mit",
+ "repo": "oxie/portfolio-cms-project",
+ "source_url": "https://github.com/oxie/portfolio-cms-project/tree/main/.claude/skills/optimization-phase",
+ "raw_url": "https://raw.githubusercontent.com/oxie/portfolio-cms-project/main/.claude/skills/optimization-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

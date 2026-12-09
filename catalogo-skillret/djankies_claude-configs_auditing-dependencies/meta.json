@@ -1,0 +1,15 @@
+{
+ "id": "310a7de4-6f35-442c-a1e2-4b9d74a1a3fb",
+ "name": "auditing-dependencies",
+ "namespace": "@djankies/claude-configs/auditing-dependencies",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/auditing-dependencies",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/auditing-dependencies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

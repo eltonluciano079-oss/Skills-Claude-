@@ -1,0 +1,15 @@
+{
+ "id": "8932e956-b8a5-400c-ba79-be8e8fdd7854",
+ "name": "changelog-generator",
+ "namespace": "@kbrdn1/dotfiles/changelog-generator",
+ "author": "kbrdn1",
+ "license": "mit",
+ "repo": "kbrdn1/dotfiles",
+ "source_url": "https://github.com/kbrdn1/dotfiles/tree/main/dot_claude/skills/changelog-generator",
+ "raw_url": "https://raw.githubusercontent.com/kbrdn1/dotfiles/main/dot_claude/skills/changelog-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9eef0c41-4d6a-486c-8809-e3c6fc1639d9",
+ "name": "EdgarTools",
+ "namespace": "@dgunning/edgartools/core",
+ "author": "dgunning",
+ "license": "mit",
+ "repo": "dgunning/edgartools",
+ "source_url": "https://github.com/dgunning/edgartools/tree/main/edgar/ai/skills/core",
+ "raw_url": "https://raw.githubusercontent.com/dgunning/edgartools/main/edgar/ai/skills/core/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

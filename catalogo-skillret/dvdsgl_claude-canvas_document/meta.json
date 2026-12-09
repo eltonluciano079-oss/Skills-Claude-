@@ -1,0 +1,15 @@
+{
+ "id": "986ff81a-75a0-41d0-b17b-2c536bbef6f8",
+ "name": "document",
+ "namespace": "@dvdsgl/claude-canvas/document",
+ "author": "dvdsgl",
+ "license": "mit",
+ "repo": "dvdsgl/claude-canvas",
+ "source_url": "https://github.com/dvdsgl/claude-canvas/tree/main/canvas/skills/document",
+ "raw_url": "https://raw.githubusercontent.com/dvdsgl/claude-canvas/main/canvas/skills/document/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

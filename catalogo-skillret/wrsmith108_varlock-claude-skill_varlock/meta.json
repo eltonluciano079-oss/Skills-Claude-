@@ -1,0 +1,15 @@
+{
+ "id": "00f85abd-8ca8-4a7f-a9ba-e275175428b0",
+ "name": "varlock",
+ "namespace": "@wrsmith108/varlock-claude-skill/varlock",
+ "author": "wrsmith108",
+ "license": "mit",
+ "repo": "wrsmith108/varlock-claude-skill",
+ "source_url": "https://github.com/wrsmith108/varlock-claude-skill/tree/main/skills/varlock",
+ "raw_url": "https://raw.githubusercontent.com/wrsmith108/varlock-claude-skill/main/skills/varlock/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a01cc137-4b92-4f24-8e00-f0d39ce0da84",
+ "name": "drupal-config-mgmt",
+ "namespace": "@majiayu000/claude-skill-registry/drupal-config-mgmt",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/drupal-config-mgmt",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/drupal-config-mgmt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

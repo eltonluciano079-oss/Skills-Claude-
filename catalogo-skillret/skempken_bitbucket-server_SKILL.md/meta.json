@@ -1,0 +1,15 @@
+{
+ "id": "76c1101c-b658-4ad5-a798-cfbfea2f9870",
+ "name": "bitbucket-server",
+ "namespace": "@skempken/bitbucket-server/SKILL.md",
+ "author": "skempken",
+ "license": "mit",
+ "repo": "skempken/bitbucket-server",
+ "source_url": "https://github.com/skempken/bitbucket-server/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/skempken/bitbucket-server/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

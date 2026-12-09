@@ -1,0 +1,15 @@
+{
+ "id": "3863314a-531c-4648-ae6d-f0948388a8a7",
+ "name": "quality-manager-qmr",
+ "namespace": "@alirezarezvani/claude-skills/quality-manager-qmr",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/quality-manager-qmr",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/quality-manager-qmr/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

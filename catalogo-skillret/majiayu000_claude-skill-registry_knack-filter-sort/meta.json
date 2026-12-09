@@ -1,0 +1,15 @@
+{
+ "id": "03485b21-3f70-4637-85e4-02199de205cc",
+ "name": "Knack Filter Sort",
+ "namespace": "@majiayu000/claude-skill-registry/knack-filter-sort",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/knack-filter-sort",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/knack-filter-sort/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

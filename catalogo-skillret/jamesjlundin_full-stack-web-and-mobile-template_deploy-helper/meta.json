@@ -1,0 +1,15 @@
+{
+ "id": "b7981730-fffe-4aee-aeef-7c2f457c88c3",
+ "name": "deploy-helper",
+ "namespace": "@jamesjlundin/full-stack-web-and-mobile-template/deploy-helper",
+ "author": "jamesjlundin",
+ "license": "mit",
+ "repo": "jamesjlundin/full-stack-web-and-mobile-template",
+ "source_url": "https://github.com/jamesjlundin/full-stack-web-and-mobile-template/tree/main/.claude/skills/deploy-helper",
+ "raw_url": "https://raw.githubusercontent.com/jamesjlundin/full-stack-web-and-mobile-template/main/.claude/skills/deploy-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

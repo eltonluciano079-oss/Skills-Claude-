@@ -1,0 +1,15 @@
+{
+ "id": "e1a12158-6c63-472e-8a12-55f966fb9071",
+ "name": "pandas-pro",
+ "namespace": "@Jeffallan/claude-skills/pandas-pro",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/pandas-pro",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/pandas-pro/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

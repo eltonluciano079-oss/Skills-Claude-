@@ -1,0 +1,15 @@
+{
+ "id": "10c64162-98d5-4969-ab33-95c851aeccc6",
+ "name": "uniswap",
+ "namespace": "@ApeWorX/skills/uniswap",
+ "author": "ApeWorX",
+ "license": "apache-2.0",
+ "repo": "ApeWorX/skills",
+ "source_url": "https://github.com/ApeWorX/skills/tree/main/protocols/uniswap",
+ "raw_url": "https://raw.githubusercontent.com/ApeWorX/skills/main/protocols/uniswap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "763689a7-6bb7-40d3-ae65-707aa8a4a2ad",
+ "name": "aoc-solution-review",
+ "namespace": "@krwenholz/adventofcode-2025/aoc-solution-review",
+ "author": "krwenholz",
+ "license": "mit",
+ "repo": "krwenholz/adventofcode-2025",
+ "source_url": "https://github.com/krwenholz/adventofcode-2025/tree/main/.agents/skills/aoc-solution-review",
+ "raw_url": "https://raw.githubusercontent.com/krwenholz/adventofcode-2025/main/.agents/skills/aoc-solution-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

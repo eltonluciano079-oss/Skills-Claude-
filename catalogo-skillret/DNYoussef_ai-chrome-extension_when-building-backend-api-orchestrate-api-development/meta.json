@@ -1,0 +1,15 @@
+{
+ "id": "9e6e7428-e906-492e-97f0-cdddf3fc379f",
+ "name": "when-building-backend-api-orchestrate-api-development",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-building-backend-api-orchestrate-api-development",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/when-building-backend-api-orchestrate-api-development",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/when-building-backend-api-orchestrate-api-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

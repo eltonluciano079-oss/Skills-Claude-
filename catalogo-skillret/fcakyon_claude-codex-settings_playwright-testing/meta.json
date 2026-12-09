@@ -1,0 +1,15 @@
+{
+ "id": "02bcc5ed-1c61-4e78-9d4f-eec212efb066",
+ "name": "playwright-testing",
+ "namespace": "@fcakyon/claude-codex-settings/playwright-testing",
+ "author": "fcakyon",
+ "license": "apache-2.0",
+ "repo": "fcakyon/claude-codex-settings",
+ "source_url": "https://github.com/fcakyon/claude-codex-settings/tree/main/plugins/playwright-tools/skills/playwright-testing",
+ "raw_url": "https://raw.githubusercontent.com/fcakyon/claude-codex-settings/main/plugins/playwright-tools/skills/playwright-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

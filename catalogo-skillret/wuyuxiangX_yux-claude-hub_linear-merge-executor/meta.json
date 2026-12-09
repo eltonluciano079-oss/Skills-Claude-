@@ -1,0 +1,15 @@
+{
+ "id": "fba8991d-a8e2-4f51-9a4a-4129c4862655",
+ "name": "linear-merge-executor",
+ "namespace": "@wuyuxiangX/yux-claude-hub/linear-merge-executor",
+ "author": "wuyuxiangX",
+ "license": "mit",
+ "repo": "wuyuxiangX/yux-claude-hub",
+ "source_url": "https://github.com/wuyuxiangX/yux-claude-hub/tree/main/plugins/yux-linear-workflow/skills/linear-merge-executor",
+ "raw_url": "https://raw.githubusercontent.com/wuyuxiangX/yux-claude-hub/main/plugins/yux-linear-workflow/skills/linear-merge-executor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

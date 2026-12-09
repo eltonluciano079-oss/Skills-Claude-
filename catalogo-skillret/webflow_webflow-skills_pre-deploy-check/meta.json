@@ -1,0 +1,15 @@
+{
+ "id": "f495b728-3d18-47da-a9da-173242965908",
+ "name": "webflow-code-component:pre-deploy-check",
+ "namespace": "@webflow/webflow-skills/pre-deploy-check",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-code-component-skills/skills/pre-deploy-check",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-code-component-skills/skills/pre-deploy-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

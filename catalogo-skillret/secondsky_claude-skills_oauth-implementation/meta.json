@@ -1,0 +1,15 @@
+{
+ "id": "6a4405eb-bc49-42d6-bf7a-d96a912ea261",
+ "name": "oauth-implementation",
+ "namespace": "@secondsky/claude-skills/oauth-implementation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/oauth-implementation/skills/oauth-implementation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/oauth-implementation/skills/oauth-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

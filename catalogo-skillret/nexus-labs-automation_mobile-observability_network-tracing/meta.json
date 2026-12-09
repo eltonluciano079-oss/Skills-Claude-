@@ -1,0 +1,15 @@
+{
+ "id": "920cd6f4-5ed6-4e14-8f27-5f5f3c7d6d15",
+ "name": "network-tracing",
+ "namespace": "@nexus-labs-automation/mobile-observability/network-tracing",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/mobile-observability",
+ "source_url": "https://github.com/nexus-labs-automation/mobile-observability/tree/main/skills/network-tracing",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/mobile-observability/main/skills/network-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

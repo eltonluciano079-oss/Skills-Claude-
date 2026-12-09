@@ -1,0 +1,15 @@
+{
+ "id": "7bc4994c-2f7a-4c27-b593-020baed86c46",
+ "name": "test-blocked-fixture",
+ "namespace": "@basher83/agent-auditor/test-blocked-fixture",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/agent-auditor",
+ "source_url": "https://github.com/basher83/agent-auditor/tree/main/skills/test-blocked-fixture",
+ "raw_url": "https://raw.githubusercontent.com/basher83/agent-auditor/main/skills/test-blocked-fixture/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7c4288f6-915c-43f4-8b2b-ef003199d59c",
+ "name": "weaviate-local-setup",
+ "namespace": "@saskinosie/weaviate-claude-skills/weaviate-local-setup",
+ "author": "saskinosie",
+ "license": "mit",
+ "repo": "saskinosie/weaviate-claude-skills",
+ "source_url": "https://github.com/saskinosie/weaviate-claude-skills/tree/main/weaviate-local-setup",
+ "raw_url": "https://raw.githubusercontent.com/saskinosie/weaviate-claude-skills/main/weaviate-local-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

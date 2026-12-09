@@ -1,0 +1,15 @@
+{
+ "id": "ffb5818f-3b1d-4b34-af39-7e50040700f4",
+ "name": "nemo-evaluator-sdk",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/nemo-evaluator",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/11-evaluation/nemo-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/11-evaluation/nemo-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

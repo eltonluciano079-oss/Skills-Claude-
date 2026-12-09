@@ -1,0 +1,15 @@
+{
+ "id": "841feda6-f2e8-4457-917c-c8a98daffdbc",
+ "name": "connectedness",
+ "namespace": "@parcadei/Continuous-Claude-v3/connectedness",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/connectedness",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/topology/connectedness/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

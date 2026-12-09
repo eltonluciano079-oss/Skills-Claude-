@@ -1,0 +1,15 @@
+{
+ "id": "4087b99f-968c-4a22-97a5-2d788007be97",
+ "name": "file-upload-handling",
+ "namespace": "@aj-geddes/useful-ai-prompts/file-upload-handling",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/file-upload-handling",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/file-upload-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

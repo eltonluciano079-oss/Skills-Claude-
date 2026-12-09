@@ -1,0 +1,15 @@
+{
+ "id": "48db39ee-acb7-4d1a-8273-950ad17f6b0d",
+ "name": "industry-pulse",
+ "namespace": "@majiayu000/claude-skill-registry/industry-pulse",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/industry-pulse",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/industry-pulse/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

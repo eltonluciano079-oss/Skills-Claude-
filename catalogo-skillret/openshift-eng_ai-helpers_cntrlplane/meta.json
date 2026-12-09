@@ -1,0 +1,15 @@
+{
+ "id": "e0371732-0122-41c4-8b24-f919ea85b41f",
+ "name": "CNTRLPLANE Jira Conventions",
+ "namespace": "@openshift-eng/ai-helpers/cntrlplane",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/cntrlplane",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/cntrlplane/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

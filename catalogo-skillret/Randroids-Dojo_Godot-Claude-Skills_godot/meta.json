@@ -1,0 +1,15 @@
+{
+ "id": "35394946-d416-472e-a287-bc74ea4daf77",
+ "name": "godot",
+ "namespace": "@Randroids-Dojo/Godot-Claude-Skills/godot",
+ "author": "Randroids-Dojo",
+ "license": "mit",
+ "repo": "Randroids-Dojo/Godot-Claude-Skills",
+ "source_url": "https://github.com/Randroids-Dojo/Godot-Claude-Skills/tree/main/skills/godot",
+ "raw_url": "https://raw.githubusercontent.com/Randroids-Dojo/Godot-Claude-Skills/main/skills/godot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

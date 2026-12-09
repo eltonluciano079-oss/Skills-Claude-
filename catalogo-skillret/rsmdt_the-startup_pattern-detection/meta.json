@@ -1,0 +1,15 @@
+{
+ "id": "8bd0a293-a5eb-4209-81eb-aefe737c1337",
+ "name": "pattern-detection",
+ "namespace": "@rsmdt/the-startup/pattern-detection",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/cross-cutting/pattern-detection",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/cross-cutting/pattern-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

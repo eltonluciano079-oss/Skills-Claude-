@@ -1,0 +1,15 @@
+{
+ "id": "05715afe-5401-4445-b2e2-b4e7bf1c87f8",
+ "name": "Deprecation Handler",
+ "namespace": "@alienfast/claude/deprecation-handler",
+ "author": "alienfast",
+ "license": "mit",
+ "repo": "alienfast/claude",
+ "source_url": "https://github.com/alienfast/claude/tree/main/skills/deprecation-handler",
+ "raw_url": "https://raw.githubusercontent.com/alienfast/claude/main/skills/deprecation-handler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

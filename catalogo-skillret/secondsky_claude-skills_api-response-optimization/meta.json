@@ -1,0 +1,15 @@
+{
+ "id": "f3b5a1fd-1a3d-41fa-b404-91ca73fcad77",
+ "name": "api-response-optimization",
+ "namespace": "@secondsky/claude-skills/api-response-optimization",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-response-optimization/skills/api-response-optimization",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-response-optimization/skills/api-response-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

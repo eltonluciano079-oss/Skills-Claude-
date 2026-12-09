@@ -1,0 +1,15 @@
+{
+ "id": "8deab791-eb0a-40c9-bea9-bf3804c2ea62",
+ "name": "extensibility-advisor",
+ "namespace": "@squirrelsoft-dev/claude-builder/extensibility-advisor",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/skills/extensibility-advisor",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/skills/extensibility-advisor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

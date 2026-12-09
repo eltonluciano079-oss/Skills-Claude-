@@ -1,0 +1,15 @@
+{
+ "id": "a4c5f64b-09a8-4875-b3c5-8946253a7d4d",
+ "name": "td-glm",
+ "namespace": "@teradata-labs/claude-cookbooks/td-glm",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-glm",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-glm/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

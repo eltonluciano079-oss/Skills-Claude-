@@ -1,0 +1,15 @@
+{
+ "id": "04f93b8c-a35b-4ed9-b7ba-6b0e0f7bcb08",
+ "name": "hook-management",
+ "namespace": "@melodic-software/claude-code-plugins/hook-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/claude-ecosystem/skills/hook-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/claude-ecosystem/skills/hook-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

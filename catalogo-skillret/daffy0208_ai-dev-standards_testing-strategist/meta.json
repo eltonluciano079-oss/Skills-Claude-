@@ -1,0 +1,15 @@
+{
+ "id": "5eb50dbb-13a5-4e98-ae2d-e99db4b49c91",
+ "name": "Testing Strategist",
+ "namespace": "@daffy0208/ai-dev-standards/testing-strategist",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/testing-strategist",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/testing-strategist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

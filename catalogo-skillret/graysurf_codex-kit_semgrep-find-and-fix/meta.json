@@ -1,0 +1,15 @@
+{
+ "id": "a3a334d6-7e2c-4673-93c2-e009d5ecdf3a",
+ "name": "semgrep-find-and-fix",
+ "namespace": "@graysurf/codex-kit/semgrep-find-and-fix",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/automation/semgrep-find-and-fix",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/automation/semgrep-find-and-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

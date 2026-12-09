@@ -1,0 +1,15 @@
+{
+ "id": "f2105fae-9164-46af-aa64-17e9fa821347",
+ "name": "granola",
+ "namespace": "@clawdbot/skills/granola",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/scald/granola",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/scald/granola/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

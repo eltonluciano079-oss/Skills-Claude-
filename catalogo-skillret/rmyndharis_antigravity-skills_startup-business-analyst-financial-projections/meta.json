@@ -1,0 +1,15 @@
+{
+ "id": "a71fce5c-d8fd-4de6-8769-4553f996cbc0",
+ "name": "startup-business-analyst-financial-projections",
+ "namespace": "@rmyndharis/antigravity-skills/startup-business-analyst-financial-projections",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/startup-business-analyst-financial-projections",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/startup-business-analyst-financial-projections/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

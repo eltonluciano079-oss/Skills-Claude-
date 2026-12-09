@@ -1,0 +1,15 @@
+{
+ "id": "1bfe7b51-9ff2-483b-99ff-5868b5789bc4",
+ "name": "studio-db",
+ "namespace": "@genlayerlabs/genlayer-studio/studio-db",
+ "author": "genlayerlabs",
+ "license": "mit",
+ "repo": "genlayerlabs/genlayer-studio",
+ "source_url": "https://github.com/genlayerlabs/genlayer-studio/tree/main/.claude/skills/studio-db",
+ "raw_url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-studio/main/.claude/skills/studio-db/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

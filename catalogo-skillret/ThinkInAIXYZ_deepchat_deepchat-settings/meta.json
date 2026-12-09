@@ -1,0 +1,15 @@
+{
+ "id": "24866d07-5237-44c9-adc8-b079b03cf4eb",
+ "name": "deepchat-settings",
+ "namespace": "@ThinkInAIXYZ/deepchat/deepchat-settings",
+ "author": "ThinkInAIXYZ",
+ "license": "apache-2.0",
+ "repo": "ThinkInAIXYZ/deepchat",
+ "source_url": "https://github.com/ThinkInAIXYZ/deepchat/tree/dev/resources/skills/deepchat-settings",
+ "raw_url": "https://raw.githubusercontent.com/ThinkInAIXYZ/deepchat/dev/resources/skills/deepchat-settings/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

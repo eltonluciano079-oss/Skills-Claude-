@@ -1,0 +1,15 @@
+{
+ "id": "31e17f39-f4db-42ac-a9b1-c25b2eaa394d",
+ "name": "summarize",
+ "namespace": "@clawdbot/clawdbot/summarize",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/summarize",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/summarize/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

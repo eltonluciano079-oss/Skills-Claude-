@@ -1,0 +1,15 @@
+{
+ "id": "ea40a5d5-251d-432f-8fdc-c854c69d828a",
+ "name": "software-frontend",
+ "namespace": "@vasilyu1983/AI-Agents-public/software-frontend",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/software-frontend",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/software-frontend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

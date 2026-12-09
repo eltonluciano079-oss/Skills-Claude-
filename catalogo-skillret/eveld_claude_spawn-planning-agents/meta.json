@@ -1,0 +1,15 @@
+{
+ "id": "c70d821c-d6c0-4156-9604-09a49c6e0c8f",
+ "name": "spawn-planning-agents",
+ "namespace": "@eveld/claude/spawn-planning-agents",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/spawn-planning-agents",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/spawn-planning-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

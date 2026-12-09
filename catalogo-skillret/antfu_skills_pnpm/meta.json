@@ -1,0 +1,15 @@
+{
+ "id": "32dcedc8-9704-4fce-bec3-9ad0c5654757",
+ "name": "pnpm",
+ "namespace": "@antfu/skills/pnpm",
+ "author": "antfu",
+ "license": "mit",
+ "repo": "antfu/skills",
+ "source_url": "https://github.com/antfu/skills/tree/main/skills/pnpm",
+ "raw_url": "https://raw.githubusercontent.com/antfu/skills/main/skills/pnpm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

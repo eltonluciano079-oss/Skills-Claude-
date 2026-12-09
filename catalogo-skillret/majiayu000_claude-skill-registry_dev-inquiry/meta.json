@@ -1,0 +1,15 @@
+{
+ "id": "a7df6933-3f8b-4350-bf65-0c2c6a95b0f6",
+ "name": "dev-inquiry",
+ "namespace": "@majiayu000/claude-skill-registry/dev-inquiry",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dev-inquiry",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dev-inquiry/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b4f7d2c2-bb45-4b12-8be1-c20eb6be3ed9",
+ "name": "managing-temp-scripts",
+ "namespace": "@mbruhler/claude-orchestration/managing-temp-scripts",
+ "author": "mbruhler",
+ "license": "mit",
+ "repo": "mbruhler/claude-orchestration",
+ "source_url": "https://github.com/mbruhler/claude-orchestration/tree/main/skills/managing-temp-scripts",
+ "raw_url": "https://raw.githubusercontent.com/mbruhler/claude-orchestration/main/skills/managing-temp-scripts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

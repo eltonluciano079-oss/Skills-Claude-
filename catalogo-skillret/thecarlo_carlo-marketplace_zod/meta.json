@@ -1,0 +1,15 @@
+{
+ "id": "75156f20-488c-4fb8-b38b-82cc591a47b3",
+ "name": "zod",
+ "namespace": "@thecarlo/carlo-marketplace/zod",
+ "author": "thecarlo",
+ "license": "mit",
+ "repo": "thecarlo/carlo-marketplace",
+ "source_url": "https://github.com/thecarlo/carlo-marketplace/tree/master/plugins/zod/skills/zod",
+ "raw_url": "https://raw.githubusercontent.com/thecarlo/carlo-marketplace/master/plugins/zod/skills/zod/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

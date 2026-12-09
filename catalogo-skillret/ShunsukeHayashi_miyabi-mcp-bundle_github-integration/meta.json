@@ -1,0 +1,15 @@
+{
+ "id": "afebc4a4-60b7-4e08-9bdc-0e906a77ee8c",
+ "name": "github-integration",
+ "namespace": "@ShunsukeHayashi/miyabi-mcp-bundle/github-integration",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/miyabi-mcp-bundle",
+ "source_url": "https://github.com/ShunsukeHayashi/miyabi-mcp-bundle/tree/main/.claude/skills/github-integration",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/miyabi-mcp-bundle/main/.claude/skills/github-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "58729d58-0be6-4a2e-84c6-609fb5ffd1a4",
+ "name": "quick-quality-check",
+ "namespace": "@DNYoussef/ai-chrome-extension/quick-quality-check",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/quick-quality-check",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/quick-quality-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

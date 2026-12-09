@@ -1,0 +1,15 @@
+{
+ "id": "7717eded-9f05-486c-a87f-62820203bd59",
+ "name": "flui-architecture-expert",
+ "namespace": "@majiayu000/claude-skill-registry/flui-architecture-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/flui-architecture-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/flui-architecture-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "33f35f52-c117-4cf5-a9c1-33fbc0fef10f",
+ "name": "braiins-api-mapper",
+ "namespace": "@majiayu000/claude-skill-registry/braiins-api-mapper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/braiins-api-mapper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/braiins-api-mapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

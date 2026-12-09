@@ -1,0 +1,15 @@
+{
+ "id": "563da582-59a2-470d-bc51-2c7ddda0dc43",
+ "name": "create-hooks",
+ "namespace": "@glittercowboy/taches-cc-resources/create-hooks",
+ "author": "glittercowboy",
+ "license": "mit",
+ "repo": "glittercowboy/taches-cc-resources",
+ "source_url": "https://github.com/glittercowboy/taches-cc-resources/tree/main/skills/create-hooks",
+ "raw_url": "https://raw.githubusercontent.com/glittercowboy/taches-cc-resources/main/skills/create-hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a12355b4-fdc2-4258-8da6-91bafa3dd475",
+ "name": "skill-axel-core",
+ "namespace": "@apiksdev/axel-core/skill-axel-core",
+ "author": "apiksdev",
+ "license": "apache-2.0",
+ "repo": "apiksdev/axel-core",
+ "source_url": "https://github.com/apiksdev/axel-core/tree/master/skills/skill-axel-core",
+ "raw_url": "https://raw.githubusercontent.com/apiksdev/axel-core/master/skills/skill-axel-core/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

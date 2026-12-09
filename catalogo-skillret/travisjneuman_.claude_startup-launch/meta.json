@@ -1,0 +1,15 @@
+{
+ "id": "4446fdfe-f622-436c-aec7-5e9bf73ca790",
+ "name": "startup-launch",
+ "namespace": "@travisjneuman/.claude/startup-launch",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/startup-launch",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/startup-launch/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

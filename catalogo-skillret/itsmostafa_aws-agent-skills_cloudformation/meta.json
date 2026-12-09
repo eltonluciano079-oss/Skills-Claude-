@@ -1,0 +1,15 @@
+{
+ "id": "3e653da9-167a-4c64-8612-b1baca2d8c11",
+ "name": "cloudformation",
+ "namespace": "@itsmostafa/aws-agent-skills/cloudformation",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/cloudformation",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/cloudformation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "48b23650-5fe1-44e2-a3a4-05ee569da917",
+ "name": "querying-granola",
+ "namespace": "@asterlabs-ai/querying-granola/querying-granola",
+ "author": "asterlabs-ai",
+ "license": "mit",
+ "repo": "asterlabs-ai/querying-granola",
+ "source_url": "https://github.com/asterlabs-ai/querying-granola/tree/main/skills/querying-granola",
+ "raw_url": "https://raw.githubusercontent.com/asterlabs-ai/querying-granola/main/skills/querying-granola/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

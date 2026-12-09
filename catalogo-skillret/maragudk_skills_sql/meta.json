@@ -1,0 +1,15 @@
+{
+ "id": "146615e7-eede-4687-9b46-c57b575f1323",
+ "name": "sql",
+ "namespace": "@maragudk/skills/sql",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/sql",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/sql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

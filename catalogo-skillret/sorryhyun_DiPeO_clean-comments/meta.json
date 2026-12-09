@@ -1,0 +1,15 @@
+{
+ "id": "3a07f9d5-bb2b-4331-a1f8-2461af05d1cc",
+ "name": "clean-comments",
+ "namespace": "@sorryhyun/DiPeO/clean-comments",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/clean-comments",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/clean-comments/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

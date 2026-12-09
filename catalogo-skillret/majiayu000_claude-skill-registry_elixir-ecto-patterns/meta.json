@@ -1,0 +1,15 @@
+{
+ "id": "a2cf2b1c-6283-4f8d-9c3a-53179acfeefd",
+ "name": "elixir-ecto-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/elixir-ecto-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/elixir-ecto-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/elixir-ecto-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

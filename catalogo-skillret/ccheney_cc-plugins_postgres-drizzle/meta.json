@@ -1,0 +1,15 @@
+{
+ "id": "577c1552-a33c-4174-a7da-c9683f914908",
+ "name": "postgres-drizzle",
+ "namespace": "@ccheney/cc-plugins/postgres-drizzle",
+ "author": "ccheney",
+ "license": "mit",
+ "repo": "ccheney/cc-plugins",
+ "source_url": "https://github.com/ccheney/cc-plugins/tree/main/skills/postgres-drizzle",
+ "raw_url": "https://raw.githubusercontent.com/ccheney/cc-plugins/main/skills/postgres-drizzle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ae3e5692-4ff3-400a-be8b-fcf7402f540a",
+ "name": "markitdown",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/markitdown",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/markitdown",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/markitdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "13c8802b-27b1-41a7-afe8-c1b35a691410",
+ "name": "github-sync",
+ "namespace": "@majiayu000/claude-skill-registry/github-sync",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/github-sync",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/github-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d7fa7215-e3fd-42ea-8e87-7cfc014e3a65",
+ "name": "create-adrs",
+ "namespace": "@majiayu000/claude-skill-registry/create-adrs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/create-adrs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/create-adrs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

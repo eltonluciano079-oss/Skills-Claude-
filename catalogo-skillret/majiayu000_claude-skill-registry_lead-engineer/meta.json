@@ -1,0 +1,15 @@
+{
+ "id": "98b448af-c801-4418-8b8b-1a5877921af5",
+ "name": "lead-engineer",
+ "namespace": "@majiayu000/claude-skill-registry/lead-engineer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/lead-engineer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/lead-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ae69934e-89f7-4396-9270-688ae4460030",
+ "name": "brand-guidelines",
+ "namespace": "@j0KZ/mcp-agents/brand-guidelines",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/brand-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/brand-guidelines/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "product_design"
+}

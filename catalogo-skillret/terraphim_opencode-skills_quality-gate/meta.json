@@ -1,0 +1,15 @@
+{
+ "id": "365289ec-bfc6-4653-9fa1-84d5a7122ac2",
+ "name": "quality-gate",
+ "namespace": "@terraphim/opencode-skills/quality-gate",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/quality-gate",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/quality-gate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

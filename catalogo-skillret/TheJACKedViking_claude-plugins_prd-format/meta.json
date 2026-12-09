@@ -1,0 +1,15 @@
+{
+ "id": "792a6294-4989-4ff6-8504-ca9b6a78ebc0",
+ "name": "prd-format",
+ "namespace": "@TheJACKedViking/claude-plugins/prd-format",
+ "author": "TheJACKedViking",
+ "license": "mit",
+ "repo": "TheJACKedViking/claude-plugins",
+ "source_url": "https://github.com/TheJACKedViking/claude-plugins/tree/main/plugins/work/skills/prd-format",
+ "raw_url": "https://raw.githubusercontent.com/TheJACKedViking/claude-plugins/main/plugins/work/skills/prd-format/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

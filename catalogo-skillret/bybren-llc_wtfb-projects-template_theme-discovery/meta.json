@@ -1,0 +1,15 @@
+{
+ "id": "2ef180d6-f82f-4fcb-9022-a9d630c2aa0b",
+ "name": "theme-discovery",
+ "namespace": "@bybren-llc/wtfb-projects-template/theme-discovery",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.claude/skills/theme-discovery",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.claude/skills/theme-discovery/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

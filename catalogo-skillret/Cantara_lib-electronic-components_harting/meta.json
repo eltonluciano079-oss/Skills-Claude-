@@ -1,0 +1,15 @@
+{
+ "id": "844b0b73-ce78-42c7-96fe-c67079a8e734",
+ "name": "harting",
+ "namespace": "@Cantara/lib-electronic-components/harting",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/harting",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/harting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

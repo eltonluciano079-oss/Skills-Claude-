@@ -1,0 +1,15 @@
+{
+ "id": "f8752eaf-48b7-403b-b5d9-95163ec2cbc8",
+ "name": "brainstorming",
+ "namespace": "@bostonaholic/rpikit/brainstorming",
+ "author": "bostonaholic",
+ "license": "mit",
+ "repo": "bostonaholic/rpikit",
+ "source_url": "https://github.com/bostonaholic/rpikit/tree/main/skills/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/bostonaholic/rpikit/main/skills/brainstorming/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a4afbde9-65de-4058-b744-1d966ed8261a",
+ "name": "offline-claude-code-guide",
+ "namespace": "@motlin/claude-code-plugins/offline-claude-code-guide",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/offline-claude-code-guide/skills/offline-claude-code-guide",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/offline-claude-code-guide/skills/offline-claude-code-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

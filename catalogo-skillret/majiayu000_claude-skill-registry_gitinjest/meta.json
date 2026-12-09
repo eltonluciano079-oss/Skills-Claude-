@@ -1,0 +1,15 @@
+{
+ "id": "da824ab2-93e3-4664-9a12-5fb842f90a18",
+ "name": "gitinjest",
+ "namespace": "@majiayu000/claude-skill-registry/gitinjest",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/gitinjest",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/gitinjest/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

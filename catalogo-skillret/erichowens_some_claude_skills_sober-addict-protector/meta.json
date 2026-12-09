@@ -1,0 +1,15 @@
+{
+ "id": "d8444b91-180a-48bc-9608-e8e63fcafeb8",
+ "name": "sober-addict-protector",
+ "namespace": "@erichowens/some_claude_skills/sober-addict-protector",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/sober-addict-protector",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/sober-addict-protector/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

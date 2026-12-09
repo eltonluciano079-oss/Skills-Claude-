@@ -1,0 +1,15 @@
+{
+ "id": "c3161545-401f-4ab4-810a-8fcfff5fb6ea",
+ "name": "slack-chat",
+ "namespace": "@mikesmullin/slack/SKILL.md",
+ "author": "mikesmullin",
+ "license": "mit",
+ "repo": "mikesmullin/slack",
+ "source_url": "https://github.com/mikesmullin/slack/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/mikesmullin/slack/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

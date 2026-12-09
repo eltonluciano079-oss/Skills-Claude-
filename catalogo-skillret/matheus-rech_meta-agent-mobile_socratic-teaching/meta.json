@@ -1,0 +1,15 @@
+{
+ "id": "54ec29c1-acfe-4606-b1a8-d2237cb3defb",
+ "name": "socratic-teaching",
+ "namespace": "@matheus-rech/meta-agent-mobile/socratic-teaching",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent-mobile",
+ "source_url": "https://github.com/matheus-rech/meta-agent-mobile/tree/meta/agentskills/socratic-teaching",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent-mobile/meta/agentskills/socratic-teaching/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

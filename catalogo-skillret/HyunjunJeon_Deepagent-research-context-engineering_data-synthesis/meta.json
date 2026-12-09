@@ -1,0 +1,15 @@
+{
+ "id": "c8cab3cf-f56b-4eaf-a8d0-bae57e0399e0",
+ "name": "data-synthesis",
+ "namespace": "@HyunjunJeon/Deepagent-research-context-engineering/data-synthesis",
+ "author": "HyunjunJeon",
+ "license": "mit",
+ "repo": "HyunjunJeon/Deepagent-research-context-engineering",
+ "source_url": "https://github.com/HyunjunJeon/Deepagent-research-context-engineering/tree/main/skills/data-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/HyunjunJeon/Deepagent-research-context-engineering/main/skills/data-synthesis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

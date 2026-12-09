@@ -1,0 +1,15 @@
+{
+ "id": "a47df6e3-0300-46d4-b60a-65a9fe52eb4e",
+ "name": "castella-core",
+ "namespace": "@i2y/castella/castella-core",
+ "author": "i2y",
+ "license": "mit",
+ "repo": "i2y/castella",
+ "source_url": "https://github.com/i2y/castella/tree/main/skills/castella-core",
+ "raw_url": "https://raw.githubusercontent.com/i2y/castella/main/skills/castella-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

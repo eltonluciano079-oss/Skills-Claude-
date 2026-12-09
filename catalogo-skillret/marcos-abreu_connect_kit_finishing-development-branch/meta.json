@@ -1,0 +1,15 @@
+{
+ "id": "e1ef05bb-d26f-41d5-9a14-a3d5c4692fe6",
+ "name": "finishing-development-branch",
+ "namespace": "@marcos-abreu/connect_kit/finishing-development-branch",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/finishing-development-branch",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/finishing-development-branch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

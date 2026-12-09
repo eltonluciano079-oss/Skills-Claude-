@@ -1,0 +1,15 @@
+{
+ "id": "1f54f026-f775-43d7-ae2f-7b3afa776f5d",
+ "name": "developer",
+ "namespace": "@githubnext/gh-aw/developer",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/developer",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

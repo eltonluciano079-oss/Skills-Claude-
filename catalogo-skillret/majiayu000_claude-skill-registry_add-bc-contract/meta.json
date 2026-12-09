@@ -1,0 +1,15 @@
+{
+ "id": "0e23e872-038c-41c7-9d54-f51ffe977a96",
+ "name": "add-bc-contract",
+ "namespace": "@majiayu000/claude-skill-registry/add-bc-contract",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/add-bc-contract",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/add-bc-contract/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

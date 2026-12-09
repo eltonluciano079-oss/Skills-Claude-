@@ -1,0 +1,15 @@
+{
+ "id": "9f6686f8-1fc0-41a7-9724-6bfef117895f",
+ "name": "agentica-infrastructure",
+ "namespace": "@parcadei/Continuous-Claude-v3/agentica-infrastructure",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/agentica-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/agentica-infrastructure/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

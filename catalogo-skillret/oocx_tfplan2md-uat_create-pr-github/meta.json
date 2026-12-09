@@ -1,0 +1,15 @@
+{
+ "id": "b6a8ec24-1240-4262-b402-4f87d7e32027",
+ "name": "create-pr-github",
+ "namespace": "@oocx/tfplan2md-uat/create-pr-github",
+ "author": "oocx",
+ "license": "mit",
+ "repo": "oocx/tfplan2md-uat",
+ "source_url": "https://github.com/oocx/tfplan2md-uat/tree/uat/workflow-uat-automation-uat-20251227080443/.github/skills/create-pr-github",
+ "raw_url": "https://raw.githubusercontent.com/oocx/tfplan2md-uat/uat/workflow-uat-automation-uat-20251227080443/.github/skills/create-pr-github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

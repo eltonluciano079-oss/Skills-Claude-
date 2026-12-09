@@ -1,0 +1,15 @@
+{
+ "id": "d2304b30-0c46-4167-b15d-7b11b7844d4a",
+ "name": "learn-on",
+ "namespace": "@0xrdan/claude-router/learn-on",
+ "author": "0xrdan",
+ "license": "mit",
+ "repo": "0xrdan/claude-router",
+ "source_url": "https://github.com/0xrdan/claude-router/tree/main/.claude-plugin/skills/learn-on",
+ "raw_url": "https://raw.githubusercontent.com/0xrdan/claude-router/main/.claude-plugin/skills/learn-on/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

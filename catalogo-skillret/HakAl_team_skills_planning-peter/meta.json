@@ -1,0 +1,15 @@
+{
+ "id": "e0ec1692-6e52-4dbe-85ac-4a71939963d8",
+ "name": "planning-peter",
+ "namespace": "@HakAl/team_skills/planning-peter",
+ "author": "HakAl",
+ "license": "mit",
+ "repo": "HakAl/team_skills",
+ "source_url": "https://github.com/HakAl/team_skills/tree/master/planning-peter",
+ "raw_url": "https://raw.githubusercontent.com/HakAl/team_skills/master/planning-peter/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

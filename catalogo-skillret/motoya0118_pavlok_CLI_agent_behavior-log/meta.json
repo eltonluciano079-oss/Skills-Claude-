@@ -1,0 +1,15 @@
+{
+ "id": "04e0de84-b7cd-4d51-b2fb-1f5deca2a82c",
+ "name": "behavior-log",
+ "namespace": "@motoya0118/pavlok_CLI_agent/behavior-log",
+ "author": "motoya0118",
+ "license": "apache-2.0",
+ "repo": "motoya0118/pavlok_CLI_agent",
+ "source_url": "https://github.com/motoya0118/pavlok_CLI_agent/tree/main/.codex/skills/behavior-log",
+ "raw_url": "https://raw.githubusercontent.com/motoya0118/pavlok_CLI_agent/main/.codex/skills/behavior-log/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

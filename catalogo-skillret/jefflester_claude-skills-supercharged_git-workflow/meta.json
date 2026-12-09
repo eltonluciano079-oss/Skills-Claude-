@@ -1,0 +1,15 @@
+{
+ "id": "0db1b06f-063d-4d07-b636-5a3ecd03420a",
+ "name": "git-workflow",
+ "namespace": "@jefflester/claude-skills-supercharged/git-workflow",
+ "author": "jefflester",
+ "license": "mit",
+ "repo": "jefflester/claude-skills-supercharged",
+ "source_url": "https://github.com/jefflester/claude-skills-supercharged/tree/main/.claude/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/jefflester/claude-skills-supercharged/main/.claude/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

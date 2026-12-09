@@ -1,0 +1,15 @@
+{
+ "id": "bd7f084f-4b69-4242-ad96-a37b31ecc4b3",
+ "name": "vscode",
+ "namespace": "@badlogic/pi-skills/vscode",
+ "author": "badlogic",
+ "license": "mit",
+ "repo": "badlogic/pi-skills",
+ "source_url": "https://github.com/badlogic/pi-skills/tree/main/vscode",
+ "raw_url": "https://raw.githubusercontent.com/badlogic/pi-skills/main/vscode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

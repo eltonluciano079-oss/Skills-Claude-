@@ -1,0 +1,15 @@
+{
+ "id": "a698c0ac-6d8f-4b4a-a45f-ef6171ae822e",
+ "name": "game-designer",
+ "namespace": "@majiayu000/claude-skill-registry/game-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/game-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/game-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

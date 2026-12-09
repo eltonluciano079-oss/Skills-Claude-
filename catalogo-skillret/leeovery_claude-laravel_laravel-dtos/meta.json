@@ -1,0 +1,15 @@
+{
+ "id": "57fc1fed-025c-4ab2-a352-85302d3d49d3",
+ "name": "laravel-dtos",
+ "namespace": "@leeovery/claude-laravel/laravel-dtos",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-dtos",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-dtos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c121a33f-2400-426f-be08-29e7c6d2cc9d",
+ "name": "ios-ux-prototype",
+ "namespace": "@tddworks/claude-skills/ios-ux-prototype",
+ "author": "tddworks",
+ "license": "apache-2.0",
+ "repo": "tddworks/claude-skills",
+ "source_url": "https://github.com/tddworks/claude-skills/tree/main/skills/ios-ux-prototype",
+ "raw_url": "https://raw.githubusercontent.com/tddworks/claude-skills/main/skills/ios-ux-prototype/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

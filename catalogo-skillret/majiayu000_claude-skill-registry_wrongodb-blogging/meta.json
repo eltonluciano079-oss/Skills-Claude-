@@ -1,0 +1,15 @@
+{
+ "id": "80c5272b-2eff-4c64-90bc-05f603b8fcb4",
+ "name": "wrongodb-blogging",
+ "namespace": "@majiayu000/claude-skill-registry/wrongodb-blogging",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/wrongodb-blogging",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/wrongodb-blogging/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

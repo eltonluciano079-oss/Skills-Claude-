@@ -1,0 +1,15 @@
+{
+ "id": "2a2de227-93a2-4e68-bc55-a8f3107ccb25",
+ "name": "security-review",
+ "namespace": "@djx-y-z/liboqs_dart/security-review",
+ "author": "djx-y-z",
+ "license": "mit",
+ "repo": "djx-y-z/liboqs_dart",
+ "source_url": "https://github.com/djx-y-z/liboqs_dart/tree/main/.claude/skills/security-review",
+ "raw_url": "https://raw.githubusercontent.com/djx-y-z/liboqs_dart/main/.claude/skills/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

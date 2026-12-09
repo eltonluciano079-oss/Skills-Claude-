@@ -1,0 +1,15 @@
+{
+ "id": "65c27807-3df7-4b14-93de-0ca5da15e7aa",
+ "name": "stacked-pr",
+ "namespace": "@elliotsteene/polypy/stacked-pr",
+ "author": "elliotsteene",
+ "license": "mit",
+ "repo": "elliotsteene/polypy",
+ "source_url": "https://github.com/elliotsteene/polypy/tree/main/.claude/skills/stacked-pr",
+ "raw_url": "https://raw.githubusercontent.com/elliotsteene/polypy/main/.claude/skills/stacked-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

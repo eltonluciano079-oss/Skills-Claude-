@@ -1,0 +1,15 @@
+{
+ "id": "bf29c828-4e3c-4cc9-919d-b424bc56e3b9",
+ "name": "market-scenario-modeler",
+ "namespace": "@gtmagents/gtm-agents/market-scenario-modeler",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/market-research/skills/market-scenario-modeler",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/market-research/skills/market-scenario-modeler/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

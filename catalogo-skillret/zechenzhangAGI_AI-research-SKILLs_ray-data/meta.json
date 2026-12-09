@@ -1,0 +1,15 @@
+{
+ "id": "dec83c72-0d2d-4bca-a680-0b2d441690df",
+ "name": "ray-data",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/ray-data",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/05-data-processing/ray-data",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/05-data-processing/ray-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

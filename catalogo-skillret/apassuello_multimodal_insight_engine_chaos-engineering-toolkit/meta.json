@@ -1,0 +1,15 @@
+{
+ "id": "9df31b77-1674-4915-b257-85545e62fb0f",
+ "name": "conducting-chaos-engineering",
+ "namespace": "@apassuello/multimodal_insight_engine/chaos-engineering-toolkit",
+ "author": "apassuello",
+ "license": "mit",
+ "repo": "apassuello/multimodal_insight_engine",
+ "source_url": "https://github.com/apassuello/multimodal_insight_engine/tree/main/.claude/skills/chaos-engineering-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/apassuello/multimodal_insight_engine/main/.claude/skills/chaos-engineering-toolkit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "test",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

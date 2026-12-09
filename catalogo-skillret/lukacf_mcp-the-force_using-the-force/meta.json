@@ -1,0 +1,15 @@
+{
+ "id": "35d12ec1-1d0b-4031-80dd-7de108db29df",
+ "name": "using-the-force",
+ "namespace": "@lukacf/mcp-the-force/using-the-force",
+ "author": "lukacf",
+ "license": "mit",
+ "repo": "lukacf/mcp-the-force",
+ "source_url": "https://github.com/lukacf/mcp-the-force/tree/main/.claude/skills/using-the-force",
+ "raw_url": "https://raw.githubusercontent.com/lukacf/mcp-the-force/main/.claude/skills/using-the-force/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

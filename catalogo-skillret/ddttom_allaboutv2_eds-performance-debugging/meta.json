@@ -1,0 +1,15 @@
+{
+ "id": "700bc462-6c90-456f-9b67-eb3508099680",
+ "name": "eds-performance-debugging",
+ "namespace": "@ddttom/allaboutv2/eds-performance-debugging",
+ "author": "ddttom",
+ "license": "apache-2.0",
+ "repo": "ddttom/allaboutv2",
+ "source_url": "https://github.com/ddttom/allaboutv2/tree/main/.claude/skills/eds-performance-debugging",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/allaboutv2/main/.claude/skills/eds-performance-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "650225ec-eb7f-41e5-af11-63583a65c64f",
+ "name": "reflexion",
+ "namespace": "@jongwony/epistemic-protocols/reflexion",
+ "author": "jongwony",
+ "license": "mit",
+ "repo": "jongwony/epistemic-protocols",
+ "source_url": "https://github.com/jongwony/epistemic-protocols/tree/main/reflexion/skills/reflexion",
+ "raw_url": "https://raw.githubusercontent.com/jongwony/epistemic-protocols/main/reflexion/skills/reflexion/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

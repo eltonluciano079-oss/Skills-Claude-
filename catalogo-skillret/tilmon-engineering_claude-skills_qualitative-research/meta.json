@@ -1,0 +1,15 @@
+{
+ "id": "925c7258-a90e-42c7-90dd-390aac71cd57",
+ "name": "qualitative-research",
+ "namespace": "@tilmon-engineering/claude-skills/qualitative-research",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/datapeeker/skills/qualitative-research",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/datapeeker/skills/qualitative-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

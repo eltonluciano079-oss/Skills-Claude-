@@ -1,0 +1,15 @@
+{
+ "id": "d1b9851e-bed0-4c76-b231-a664310949d8",
+ "name": "save-plan",
+ "namespace": "@majiayu000/claude-skill-registry/save-plan",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/save-plan",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/save-plan/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

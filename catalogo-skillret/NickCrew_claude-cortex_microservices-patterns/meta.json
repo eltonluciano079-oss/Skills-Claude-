@@ -1,0 +1,15 @@
+{
+ "id": "29fe8253-ec9f-4578-a9ef-4d1383957730",
+ "name": "microservices-patterns",
+ "namespace": "@NickCrew/claude-cortex/microservices-patterns",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/microservices-patterns",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/microservices-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

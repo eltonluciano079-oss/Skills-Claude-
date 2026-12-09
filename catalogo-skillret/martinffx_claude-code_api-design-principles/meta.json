@@ -1,0 +1,15 @@
+{
+ "id": "193a3adf-b664-4ddd-913b-e18afa679227",
+ "name": "api-design-principles",
+ "namespace": "@martinffx/claude-code/api-design-principles",
+ "author": "martinffx",
+ "license": "mit",
+ "repo": "martinffx/claude-code",
+ "source_url": "https://github.com/martinffx/claude-code/tree/main/skills/api-design-principles",
+ "raw_url": "https://raw.githubusercontent.com/martinffx/claude-code/main/skills/api-design-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

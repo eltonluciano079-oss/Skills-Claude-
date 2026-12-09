@@ -1,0 +1,15 @@
+{
+ "id": "579a0ef7-7440-4bc7-9bf0-3f2271c8ecfb",
+ "name": "clickhouse-cloud-connection",
+ "namespace": "@terrylica/gapless-crypto-clickhouse/clickhouse-cloud-connection",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/gapless-crypto-clickhouse",
+ "source_url": "https://github.com/terrylica/gapless-crypto-clickhouse/tree/main/skills/clickhouse-cloud-connection",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/gapless-crypto-clickhouse/main/skills/clickhouse-cloud-connection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

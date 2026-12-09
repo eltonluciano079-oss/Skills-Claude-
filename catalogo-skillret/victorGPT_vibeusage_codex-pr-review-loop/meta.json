@@ -1,0 +1,15 @@
+{
+ "id": "02cc5738-c76d-4e25-a44a-3d7b2267389a",
+ "name": "codex-pr-review-loop",
+ "namespace": "@victorGPT/vibeusage/codex-pr-review-loop",
+ "author": "victorGPT",
+ "license": "mit",
+ "repo": "victorGPT/vibeusage",
+ "source_url": "https://github.com/victorGPT/vibeusage/tree/main/docs/skills/codex-pr-review-loop",
+ "raw_url": "https://raw.githubusercontent.com/victorGPT/vibeusage/main/docs/skills/codex-pr-review-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

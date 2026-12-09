@@ -1,0 +1,15 @@
+{
+ "id": "fe9bd3ea-a167-4a50-86b3-001906e27839",
+ "name": "large-skill",
+ "namespace": "@AINative-Studio/AINativeStudio-IDE/large-skill",
+ "author": "AINative-Studio",
+ "license": "mit",
+ "repo": "AINative-Studio/AINativeStudio-IDE",
+ "source_url": "https://github.com/AINative-Studio/AINativeStudio-IDE/tree/main/ainative-studio/src/vs/workbench/contrib/ainative/test/common/fixtures/skills/large-skill",
+ "raw_url": "https://raw.githubusercontent.com/AINative-Studio/AINativeStudio-IDE/main/ainative-studio/src/vs/workbench/contrib/ainative/test/common/fixtures/skills/large-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

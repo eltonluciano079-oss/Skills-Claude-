@@ -1,0 +1,15 @@
+{
+ "id": "ad7c6423-7d2a-49e1-8af8-b0651da4a744",
+ "name": "diagramming",
+ "namespace": "@majiayu000/claude-skill-registry/diagramming",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/diagramming",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/diagramming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

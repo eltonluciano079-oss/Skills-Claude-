@@ -1,0 +1,15 @@
+{
+ "id": "12a32ed2-c3dd-43ca-b407-eec31f8500c2",
+ "name": "specification-refiner",
+ "namespace": "@ddunnock/claude-plugins/specification-refiner",
+ "author": "ddunnock",
+ "license": "mit",
+ "repo": "ddunnock/claude-plugins",
+ "source_url": "https://github.com/ddunnock/claude-plugins/tree/main/skills/specification-refiner",
+ "raw_url": "https://raw.githubusercontent.com/ddunnock/claude-plugins/main/skills/specification-refiner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

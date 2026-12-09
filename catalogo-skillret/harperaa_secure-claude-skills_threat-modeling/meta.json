@@ -1,0 +1,15 @@
+{
+ "id": "da2b0c40-4338-45a4-b834-35b75db9ee87",
+ "name": "security-prompts-threat-modeling",
+ "namespace": "@harperaa/secure-claude-skills/threat-modeling",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-prompts/threat-modeling",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-prompts/threat-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

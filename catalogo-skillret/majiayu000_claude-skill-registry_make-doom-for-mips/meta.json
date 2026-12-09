@@ -1,0 +1,15 @@
+{
+ "id": "8f6fc6df-0aa3-4e35-874e-863ef4f513a6",
+ "name": "make-doom-for-mips",
+ "namespace": "@majiayu000/claude-skill-registry/make-doom-for-mips",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/make-doom-for-mips",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/make-doom-for-mips/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b5c6b895-054e-49de-9159-067ff1ed49f8",
+ "name": "graph-easy",
+ "namespace": "@terrylica/cc-skills/graph-easy",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/itp/skills/graph-easy",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/itp/skills/graph-easy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

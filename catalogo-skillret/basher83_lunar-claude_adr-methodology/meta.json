@@ -1,0 +1,15 @@
+{
+ "id": "d13337b0-eef7-47f0-b0da-e1a7cf4b992a",
+ "name": "adr-methodology",
+ "namespace": "@basher83/lunar-claude/adr-methodology",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/homelab/adr-assistant/skills/adr-methodology",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/homelab/adr-assistant/skills/adr-methodology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

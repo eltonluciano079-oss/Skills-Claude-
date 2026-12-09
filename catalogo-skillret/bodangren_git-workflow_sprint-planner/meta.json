@@ -1,0 +1,15 @@
+{
+ "id": "7ac8bddd-debb-49c5-9526-7e806a548b8a",
+ "name": "sprint-planner",
+ "namespace": "@bodangren/git-workflow/sprint-planner",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/skills/sprint-planner",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/skills/sprint-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

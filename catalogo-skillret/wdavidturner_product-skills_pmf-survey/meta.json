@@ -1,0 +1,15 @@
+{
+ "id": "eb5e65ff-bbf4-40b9-9067-5a6862e644ea",
+ "name": "pmf-survey",
+ "namespace": "@wdavidturner/product-skills/pmf-survey",
+ "author": "wdavidturner",
+ "license": "mit",
+ "repo": "wdavidturner/product-skills",
+ "source_url": "https://github.com/wdavidturner/product-skills/tree/main/skills/pmf-survey",
+ "raw_url": "https://raw.githubusercontent.com/wdavidturner/product-skills/main/skills/pmf-survey/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

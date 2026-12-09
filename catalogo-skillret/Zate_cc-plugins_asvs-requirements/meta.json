@@ -1,0 +1,15 @@
+{
+ "id": "d50d5a9b-bacc-4add-83d4-ae752d19012d",
+ "name": "asvs-requirements",
+ "namespace": "@Zate/cc-plugins/asvs-requirements",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/security/skills/asvs-requirements",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/security/skills/asvs-requirements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

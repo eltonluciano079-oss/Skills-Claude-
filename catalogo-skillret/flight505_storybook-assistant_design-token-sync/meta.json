@@ -1,0 +1,15 @@
+{
+ "id": "621176aa-bbee-41f5-afec-e6f4f73b4168",
+ "name": "Bidirectional Design Token Sync",
+ "namespace": "@flight505/storybook-assistant/design-token-sync",
+ "author": "flight505",
+ "license": "mit",
+ "repo": "flight505/storybook-assistant",
+ "source_url": "https://github.com/flight505/storybook-assistant/tree/main/skills/design-token-sync",
+ "raw_url": "https://raw.githubusercontent.com/flight505/storybook-assistant/main/skills/design-token-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "537741eb-734a-401a-8329-394ba8d5f334",
+ "name": "playwright-test",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/playwright-test",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/playwright/skills/playwright-test",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/playwright/skills/playwright-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

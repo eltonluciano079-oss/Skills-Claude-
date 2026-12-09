@@ -1,0 +1,15 @@
+{
+ "id": "d39d81cf-7511-4c67-b309-bb42daf51bf5",
+ "name": "orchestrator-developer",
+ "namespace": "@parallax-ai-llc/claude-orchestrator/orchestrator-developer",
+ "author": "parallax-ai-llc",
+ "license": "mit",
+ "repo": "parallax-ai-llc/claude-orchestrator",
+ "source_url": "https://github.com/parallax-ai-llc/claude-orchestrator/tree/main/src/skills/orchestrator-developer",
+ "raw_url": "https://raw.githubusercontent.com/parallax-ai-llc/claude-orchestrator/main/src/skills/orchestrator-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4d320280-7472-4d4e-a4ad-e21e258842fd",
+ "name": "aks-automatic-2025",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/aks-automatic-2025",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/azure-master/skills/aks-automatic-2025",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/azure-master/skills/aks-automatic-2025/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

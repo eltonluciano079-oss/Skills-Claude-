@@ -1,0 +1,15 @@
+{
+ "id": "0f80027b-be21-4ec0-a535-90b18cafb040",
+ "name": "multi-model-discovery",
+ "namespace": "@majiayu000/claude-skill-registry/multi-model-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/multi-model-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/multi-model-discovery/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

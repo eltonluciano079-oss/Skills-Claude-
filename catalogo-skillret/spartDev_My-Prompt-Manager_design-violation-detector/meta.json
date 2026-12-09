@@ -1,0 +1,15 @@
+{
+ "id": "f3c0dd5b-a2f6-4121-a333-c083daf7a5c7",
+ "name": "Design System Violation Detector",
+ "namespace": "@spartDev/My-Prompt-Manager/design-violation-detector",
+ "author": "spartDev",
+ "license": "mit",
+ "repo": "spartDev/My-Prompt-Manager",
+ "source_url": "https://github.com/spartDev/My-Prompt-Manager/tree/main/.claude/skills/design-violation-detector",
+ "raw_url": "https://raw.githubusercontent.com/spartDev/My-Prompt-Manager/main/.claude/skills/design-violation-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

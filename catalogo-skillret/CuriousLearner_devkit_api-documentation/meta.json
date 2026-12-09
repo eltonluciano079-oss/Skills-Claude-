@@ -1,0 +1,15 @@
+{
+ "id": "bd531eed-bfe5-4927-afdd-037de6755ea7",
+ "name": "api-documentation",
+ "namespace": "@CuriousLearner/devkit/api-documentation",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/api-documentation",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/api-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

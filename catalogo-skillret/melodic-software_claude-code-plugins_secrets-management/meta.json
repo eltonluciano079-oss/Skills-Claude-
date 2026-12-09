@@ -1,0 +1,15 @@
+{
+ "id": "4319db51-7da2-40ce-984c-941eebbbcbd7",
+ "name": "secrets-management",
+ "namespace": "@melodic-software/claude-code-plugins/secrets-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/secrets-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/secrets-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

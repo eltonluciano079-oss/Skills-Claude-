@@ -1,0 +1,15 @@
+{
+ "id": "849a7c6b-808e-4eb7-bf12-b2b2d89836b2",
+ "name": "budget-optimizer",
+ "namespace": "@OneWave-AI/claude-skills/budget-optimizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/budget-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/budget-optimizer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

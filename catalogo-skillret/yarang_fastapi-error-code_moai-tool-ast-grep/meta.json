@@ -1,0 +1,15 @@
+{
+ "id": "595f63e2-4886-4d4c-9382-045848179a7a",
+ "name": "moai-tool-ast-grep",
+ "namespace": "@yarang/fastapi-error-code/moai-tool-ast-grep",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-tool-ast-grep",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-tool-ast-grep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

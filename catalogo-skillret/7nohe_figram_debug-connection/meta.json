@@ -1,0 +1,15 @@
+{
+ "id": "c68d3001-743a-4189-9fcc-93188b67f10c",
+ "name": "debug-connection",
+ "namespace": "@7nohe/figram/debug-connection",
+ "author": "7nohe",
+ "license": "mit",
+ "repo": "7nohe/figram",
+ "source_url": "https://github.com/7nohe/figram/tree/main/.claude/skills/debug-connection",
+ "raw_url": "https://raw.githubusercontent.com/7nohe/figram/main/.claude/skills/debug-connection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

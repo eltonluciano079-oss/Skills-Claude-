@@ -1,0 +1,15 @@
+{
+ "id": "84260e80-8727-4554-9171-b22599822cc4",
+ "name": "verify-tests-fail-without-fix",
+ "namespace": "@dotnet/maui/verify-tests-fail-without-fix",
+ "author": "dotnet",
+ "license": "mit",
+ "repo": "dotnet/maui",
+ "source_url": "https://github.com/dotnet/maui/tree/main/.github/skills/verify-tests-fail-without-fix",
+ "raw_url": "https://raw.githubusercontent.com/dotnet/maui/main/.github/skills/verify-tests-fail-without-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

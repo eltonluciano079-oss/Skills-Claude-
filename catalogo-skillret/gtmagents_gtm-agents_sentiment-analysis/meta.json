@@ -1,0 +1,15 @@
+{
+ "id": "b49e4e16-a467-4bd3-a9d6-9285209c0568",
+ "name": "sentiment-analysis",
+ "namespace": "@gtmagents/gtm-agents/sentiment-analysis",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/community-orchestration/skills/sentiment-analysis",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/community-orchestration/skills/sentiment-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "38d7b6d3-833f-429e-a3fd-c33df4b86c30",
+ "name": "quill-export",
+ "namespace": "@emdashcodes/claude-code-plugins/quill-export",
+ "author": "emdashcodes",
+ "license": "mit",
+ "repo": "emdashcodes/claude-code-plugins",
+ "source_url": "https://github.com/emdashcodes/claude-code-plugins/tree/trunk/plugins/quill-export/skills/quill-export",
+ "raw_url": "https://raw.githubusercontent.com/emdashcodes/claude-code-plugins/trunk/plugins/quill-export/skills/quill-export/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bf20e0ea-9966-4e17-91fe-e851c62248ff",
+ "name": "api-debugging",
+ "namespace": "@christianearle01/claude-config-template/api-debugging",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/api-debugging",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/api-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

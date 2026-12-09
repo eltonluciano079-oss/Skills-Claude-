@@ -1,0 +1,15 @@
+{
+ "id": "7b4501ce-56ba-464f-9a18-cde0310074dc",
+ "name": "tech-stack-architect",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/tech-stack-architect",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/tech-stack-architect",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/tech-stack-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

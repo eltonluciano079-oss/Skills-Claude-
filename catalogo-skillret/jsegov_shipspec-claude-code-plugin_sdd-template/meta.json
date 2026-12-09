@@ -1,0 +1,15 @@
+{
+ "id": "45e77733-a4e8-47bb-9b9b-4c66971d4340",
+ "name": "sdd-template",
+ "namespace": "@jsegov/shipspec-claude-code-plugin/sdd-template",
+ "author": "jsegov",
+ "license": "mit",
+ "repo": "jsegov/shipspec-claude-code-plugin",
+ "source_url": "https://github.com/jsegov/shipspec-claude-code-plugin/tree/main/skills/sdd-template",
+ "raw_url": "https://raw.githubusercontent.com/jsegov/shipspec-claude-code-plugin/main/skills/sdd-template/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

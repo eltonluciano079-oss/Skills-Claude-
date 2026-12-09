@@ -1,0 +1,15 @@
+{
+ "id": "37e00ae3-2f2b-4599-8a30-5a713df1a3ef",
+ "name": "agent-memory-systems",
+ "namespace": "@davila7/claude-code-templates/agent-memory-systems",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/agent-memory-systems",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/agent-memory-systems/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5e30ee2e-5f36-4f56-bf91-03753a3e2e8d",
+ "name": "patterns-technical-decisions",
+ "namespace": "@deepeshBodh/human-in-loop/patterns-technical-decisions",
+ "author": "deepeshBodh",
+ "license": "mit",
+ "repo": "deepeshBodh/human-in-loop",
+ "source_url": "https://github.com/deepeshBodh/human-in-loop/tree/main/plugins/humaninloop/skills/patterns-technical-decisions",
+ "raw_url": "https://raw.githubusercontent.com/deepeshBodh/human-in-loop/main/plugins/humaninloop/skills/patterns-technical-decisions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

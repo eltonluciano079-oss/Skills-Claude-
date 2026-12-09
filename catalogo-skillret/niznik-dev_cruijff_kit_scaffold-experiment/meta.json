@@ -1,0 +1,15 @@
+{
+ "id": "0dd3aa7c-1aa9-413a-992a-531bcd957f54",
+ "name": "scaffold-experiment",
+ "namespace": "@niznik-dev/cruijff_kit/scaffold-experiment",
+ "author": "niznik-dev",
+ "license": "mit",
+ "repo": "niznik-dev/cruijff_kit",
+ "source_url": "https://github.com/niznik-dev/cruijff_kit/tree/main/.claude/skills/scaffold-experiment",
+ "raw_url": "https://raw.githubusercontent.com/niznik-dev/cruijff_kit/main/.claude/skills/scaffold-experiment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

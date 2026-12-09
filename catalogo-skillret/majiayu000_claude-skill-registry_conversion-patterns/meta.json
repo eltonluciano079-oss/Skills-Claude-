@@ -1,0 +1,15 @@
+{
+ "id": "9da4386e-0fce-42ff-ae35-0db859ad9e8f",
+ "name": "conversion-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/conversion-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/conversion-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/conversion-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

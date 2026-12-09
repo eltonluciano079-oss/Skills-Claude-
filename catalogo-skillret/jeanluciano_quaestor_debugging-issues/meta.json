@@ -1,0 +1,15 @@
+{
+ "id": "f055427a-2bec-45ab-af53-deac6234ddfe",
+ "name": "Debugging Issues",
+ "namespace": "@jeanluciano/quaestor/debugging-issues",
+ "author": "jeanluciano",
+ "license": "mit",
+ "repo": "jeanluciano/quaestor",
+ "source_url": "https://github.com/jeanluciano/quaestor/tree/main/src/quaestor/skills/debugging-issues",
+ "raw_url": "https://raw.githubusercontent.com/jeanluciano/quaestor/main/src/quaestor/skills/debugging-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

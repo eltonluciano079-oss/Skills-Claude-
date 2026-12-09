@@ -1,0 +1,15 @@
+{
+ "id": "8a828525-f159-44e3-a63e-179e3b1e998a",
+ "name": "help",
+ "namespace": "@parcadei/Continuous-Claude-v3/help",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/help",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/help/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

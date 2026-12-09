@@ -1,0 +1,15 @@
+{
+ "id": "48bc3bfd-bf30-44f3-b0a6-a40a03917ff6",
+ "name": "curriculum-package-web",
+ "namespace": "@majiayu000/claude-skill-registry/curriculum-package-web",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/curriculum-package-web",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/curriculum-package-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

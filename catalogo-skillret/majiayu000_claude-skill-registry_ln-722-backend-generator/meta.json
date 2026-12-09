@@ -1,0 +1,15 @@
+{
+ "id": "c9dfca02-2a23-4487-95b4-08beeb07dd44",
+ "name": "ln-722-backend-generator",
+ "namespace": "@majiayu000/claude-skill-registry/ln-722-backend-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-722-backend-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-722-backend-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

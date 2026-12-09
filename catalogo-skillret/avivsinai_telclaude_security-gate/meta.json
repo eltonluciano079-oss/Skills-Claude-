@@ -1,0 +1,15 @@
+{
+ "id": "346ae8d3-cd7c-4b6b-9c35-18d3e98ddb40",
+ "name": "security-gate",
+ "namespace": "@avivsinai/telclaude/security-gate",
+ "author": "avivsinai",
+ "license": "mit",
+ "repo": "avivsinai/telclaude",
+ "source_url": "https://github.com/avivsinai/telclaude/tree/main/.claude/skills/security-gate",
+ "raw_url": "https://raw.githubusercontent.com/avivsinai/telclaude/main/.claude/skills/security-gate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

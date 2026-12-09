@@ -1,0 +1,15 @@
+{
+ "id": "46b5fbc6-7cbc-4a82-9a39-9a6587a9e21b",
+ "name": "pr-gfm-validator",
+ "namespace": "@terrylica/cc-skills/pr-gfm-validator",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/gh-tools/skills/pr-gfm-validator",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/gh-tools/skills/pr-gfm-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

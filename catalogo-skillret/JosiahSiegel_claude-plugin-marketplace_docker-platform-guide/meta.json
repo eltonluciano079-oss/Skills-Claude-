@@ -1,0 +1,15 @@
+{
+ "id": "0e630cdc-b80d-4664-bdba-12672d8b0271",
+ "name": "docker-platform-guide",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/docker-platform-guide",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/docker-master/skills/docker-platform-guide",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/docker-master/skills/docker-platform-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

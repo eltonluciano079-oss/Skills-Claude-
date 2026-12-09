@@ -1,0 +1,15 @@
+{
+ "id": "e002866d-6dfe-45e2-b94d-d6cab891cca6",
+ "name": "search-content",
+ "namespace": "@majiayu000/claude-skill-registry/search-content",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/search-content",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/search-content/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

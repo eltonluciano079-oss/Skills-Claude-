@@ -1,0 +1,15 @@
+{
+ "id": "4f90e657-56a3-4e2d-b3ca-58521a1a7bda",
+ "name": "cat",
+ "namespace": "@plurigrid/asi/cat",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/cat",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/cat/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

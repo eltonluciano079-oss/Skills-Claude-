@@ -1,0 +1,15 @@
+{
+ "id": "0f83d94e-7292-42b0-9df1-155409649ef8",
+ "name": "graphql-expert",
+ "namespace": "@travisjneuman/.claude/graphql-expert",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/graphql-expert",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/graphql-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

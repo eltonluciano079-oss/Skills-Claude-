@@ -1,0 +1,15 @@
+{
+ "id": "a15a04bf-96c0-46eb-b894-0fc0936a8488",
+ "name": "lyapunov-stability",
+ "namespace": "@plurigrid/asi/lyapunov-stability",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/lyapunov-stability",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/lyapunov-stability/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

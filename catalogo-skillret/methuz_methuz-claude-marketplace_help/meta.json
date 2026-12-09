@@ -1,0 +1,15 @@
+{
+ "id": "7f58a715-18a4-4b9f-b932-bce704920fb2",
+ "name": "help",
+ "namespace": "@methuz/methuz-claude-marketplace/help",
+ "author": "methuz",
+ "license": "mit",
+ "repo": "methuz/methuz-claude-marketplace",
+ "source_url": "https://github.com/methuz/methuz-claude-marketplace/tree/main/plugins/clickup-workflow/skills/help",
+ "raw_url": "https://raw.githubusercontent.com/methuz/methuz-claude-marketplace/main/plugins/clickup-workflow/skills/help/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

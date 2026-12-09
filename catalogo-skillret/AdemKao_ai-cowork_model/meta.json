@@ -1,0 +1,15 @@
+{
+ "id": "99cd344a-c457-41e1-bab9-7327c185058b",
+ "name": "laravel-model",
+ "namespace": "@AdemKao/ai-cowork/model",
+ "author": "AdemKao",
+ "license": "mit",
+ "repo": "AdemKao/ai-cowork",
+ "source_url": "https://github.com/AdemKao/ai-cowork/tree/main/.ai/stacks/php-laravel/skills/model",
+ "raw_url": "https://raw.githubusercontent.com/AdemKao/ai-cowork/main/.ai/stacks/php-laravel/skills/model/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "50889128-3dbc-4635-9243-bf85e4d1312d",
+ "name": "research-external",
+ "namespace": "@parcadei/Continuous-Claude-v3/research-external",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/research-external",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/research-external/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

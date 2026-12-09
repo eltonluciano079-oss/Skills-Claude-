@@ -1,0 +1,15 @@
+{
+ "id": "1e50e4db-7ad0-4258-8444-5f4c3754f9b8",
+ "name": "rust-ml-huggingface-porting",
+ "namespace": "@gar-ai/mallorn/skill.md",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-ml-huggingface-porting/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-ml-huggingface-porting/skill.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

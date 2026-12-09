@@ -1,0 +1,15 @@
+{
+ "id": "88d8894d-5c2d-4497-a2fb-d3d73e88013d",
+ "name": "parameter-optimization",
+ "namespace": "@HeshamFS/materials-simulation-skills/parameter-optimization",
+ "author": "HeshamFS",
+ "license": "apache-2.0",
+ "repo": "HeshamFS/materials-simulation-skills",
+ "source_url": "https://github.com/HeshamFS/materials-simulation-skills/tree/main/skills/simulation-workflow/parameter-optimization",
+ "raw_url": "https://raw.githubusercontent.com/HeshamFS/materials-simulation-skills/main/skills/simulation-workflow/parameter-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

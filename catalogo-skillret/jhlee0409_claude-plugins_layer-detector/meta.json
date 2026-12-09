@@ -1,0 +1,15 @@
+{
+ "id": "b38d836f-c1a6-4e23-8eb5-22de72f4d617",
+ "name": "layer-detector",
+ "namespace": "@jhlee0409/claude-plugins/layer-detector",
+ "author": "jhlee0409",
+ "license": "mit",
+ "repo": "jhlee0409/claude-plugins",
+ "source_url": "https://github.com/jhlee0409/claude-plugins/tree/main/plugins/fsd-architect/skills/layer-detector",
+ "raw_url": "https://raw.githubusercontent.com/jhlee0409/claude-plugins/main/plugins/fsd-architect/skills/layer-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

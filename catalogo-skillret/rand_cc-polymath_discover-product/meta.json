@@ -1,0 +1,15 @@
+{
+ "id": "1611aa09-c82e-4561-8892-c3186785d605",
+ "name": "discover-product",
+ "namespace": "@rand/cc-polymath/discover-product",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-product",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-product/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "product_design"
+}

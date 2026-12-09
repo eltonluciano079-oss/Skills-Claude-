@@ -1,0 +1,15 @@
+{
+ "id": "3b59f901-6529-4032-910f-6befc9466487",
+ "name": "subagent-generator",
+ "namespace": "@squirrelsoft-dev/claude-builder/subagent-generator",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/skills/subagent-generator",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/skills/subagent-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

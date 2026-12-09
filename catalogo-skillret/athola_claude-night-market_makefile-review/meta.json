@@ -1,0 +1,15 @@
+{
+ "id": "e18eea67-f148-44b3-961d-34436cc4d62e",
+ "name": "makefile-review",
+ "namespace": "@athola/claude-night-market/makefile-review",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/pensive/skills/makefile-review",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/pensive/skills/makefile-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

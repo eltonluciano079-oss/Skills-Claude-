@@ -1,0 +1,15 @@
+{
+ "id": "ec147873-3d96-40e2-a6a3-7f2339c5c1da",
+ "name": "product-analyst",
+ "namespace": "@daffy0208/ai-dev-standards/product-analyst",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/product-analyst",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/product-analyst/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "12397c63-c2e6-442f-bec5-edb04b3041e2",
+ "name": "academic-search",
+ "namespace": "@HyunjunJeon/Deepagent-research-context-engineering/academic-search",
+ "author": "HyunjunJeon",
+ "license": "mit",
+ "repo": "HyunjunJeon/Deepagent-research-context-engineering",
+ "source_url": "https://github.com/HyunjunJeon/Deepagent-research-context-engineering/tree/main/skills/academic-search",
+ "raw_url": "https://raw.githubusercontent.com/HyunjunJeon/Deepagent-research-context-engineering/main/skills/academic-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "611a9339-c2d9-4517-bfdd-bb44785a10a7",
+ "name": "agent-integrator",
+ "namespace": "@bodangren/git-workflow/agent-integrator",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/.claude/skills/agent-integrator",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/.claude/skills/agent-integrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

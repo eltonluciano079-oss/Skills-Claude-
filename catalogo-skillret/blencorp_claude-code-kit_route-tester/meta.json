@@ -1,0 +1,15 @@
+{
+ "id": "12e30792-6212-4f01-8884-c51b830ef8d6",
+ "name": "route-tester",
+ "namespace": "@blencorp/claude-code-kit/route-tester",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/core/skills/route-tester",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/core/skills/route-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c0b44dd2-4cfa-4c0a-a659-e9f2ff46b1a6",
+ "name": "sync-tour",
+ "namespace": "@jsboige/roo-extensions/sync-tour",
+ "author": "jsboige",
+ "license": "mit",
+ "repo": "jsboige/roo-extensions",
+ "source_url": "https://github.com/jsboige/roo-extensions/tree/main/.claude/skills/sync-tour",
+ "raw_url": "https://raw.githubusercontent.com/jsboige/roo-extensions/main/.claude/skills/sync-tour/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

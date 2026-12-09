@@ -1,0 +1,15 @@
+{
+ "id": "24d4a000-71de-47aa-874c-b81dd27356d2",
+ "name": "framework:make:factory",
+ "namespace": "@atournayre/claude-marketplace/make-factory",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/framework/skills/make-factory",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/framework/skills/make-factory/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

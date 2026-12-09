@@ -1,0 +1,15 @@
+{
+ "id": "34d24171-4a98-42e9-8a50-cfe1fb2fca24",
+ "name": "design-system-creation",
+ "namespace": "@aj-geddes/useful-ai-prompts/design-system-creation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/design-system-creation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/design-system-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

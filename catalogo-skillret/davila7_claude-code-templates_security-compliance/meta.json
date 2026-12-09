@@ -1,0 +1,15 @@
+{
+ "id": "9b5dc27a-57ce-455d-a1e7-bbca8066c1e1",
+ "name": "security-compliance",
+ "namespace": "@davila7/claude-code-templates/security-compliance",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/security-compliance",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/development/security-compliance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

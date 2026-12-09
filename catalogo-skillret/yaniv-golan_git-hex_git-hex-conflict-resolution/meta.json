@@ -1,0 +1,15 @@
+{
+ "id": "9f3ecf04-81f3-4aa1-bd7d-3f15613c4cf9",
+ "name": "git-hex-conflict-resolution",
+ "namespace": "@yaniv-golan/git-hex/git-hex-conflict-resolution",
+ "author": "yaniv-golan",
+ "license": "mit",
+ "repo": "yaniv-golan/git-hex",
+ "source_url": "https://github.com/yaniv-golan/git-hex/tree/main/skills/git-hex-conflict-resolution",
+ "raw_url": "https://raw.githubusercontent.com/yaniv-golan/git-hex/main/skills/git-hex-conflict-resolution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

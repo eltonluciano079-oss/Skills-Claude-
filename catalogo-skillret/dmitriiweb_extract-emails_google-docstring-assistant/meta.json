@@ -1,0 +1,15 @@
+{
+ "id": "f910f9de-eefb-4e08-bc78-5956c3bf50e8",
+ "name": "google-docstring-assistant",
+ "namespace": "@dmitriiweb/extract-emails/google-docstring-assistant",
+ "author": "dmitriiweb",
+ "license": "mit",
+ "repo": "dmitriiweb/extract-emails",
+ "source_url": "https://github.com/dmitriiweb/extract-emails/tree/main/.codex/skills/google-docstring-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dmitriiweb/extract-emails/main/.codex/skills/google-docstring-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

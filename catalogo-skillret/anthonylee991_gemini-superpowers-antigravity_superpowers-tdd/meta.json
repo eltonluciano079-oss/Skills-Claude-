@@ -1,0 +1,15 @@
+{
+ "id": "a9c7dc5f-57e1-46ef-8998-46495893d29c",
+ "name": "superpowers-tdd",
+ "namespace": "@anthonylee991/gemini-superpowers-antigravity/superpowers-tdd",
+ "author": "anthonylee991",
+ "license": "mit",
+ "repo": "anthonylee991/gemini-superpowers-antigravity",
+ "source_url": "https://github.com/anthonylee991/gemini-superpowers-antigravity/tree/main/.agent/skills/superpowers-tdd",
+ "raw_url": "https://raw.githubusercontent.com/anthonylee991/gemini-superpowers-antigravity/main/.agent/skills/superpowers-tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

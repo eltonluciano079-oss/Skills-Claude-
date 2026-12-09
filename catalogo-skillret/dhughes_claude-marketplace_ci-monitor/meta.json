@@ -1,0 +1,15 @@
+{
+ "id": "af62e086-83be-4a52-a8a3-02f72fd9136a",
+ "name": "ci-monitor",
+ "namespace": "@dhughes/claude-marketplace/ci-monitor",
+ "author": "dhughes",
+ "license": "mit",
+ "repo": "dhughes/claude-marketplace",
+ "source_url": "https://github.com/dhughes/claude-marketplace/tree/main/plugins/ci-monitor/skills/ci-monitor",
+ "raw_url": "https://raw.githubusercontent.com/dhughes/claude-marketplace/main/plugins/ci-monitor/skills/ci-monitor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

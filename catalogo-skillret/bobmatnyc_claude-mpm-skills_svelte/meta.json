@@ -1,0 +1,15 @@
+{
+ "id": "db97cbab-6639-4b22-9ce1-790e2f4a8116",
+ "name": "svelte",
+ "namespace": "@bobmatnyc/claude-mpm-skills/svelte",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/svelte",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/svelte/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

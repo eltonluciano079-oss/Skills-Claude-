@@ -1,0 +1,15 @@
+{
+ "id": "1be27d93-835a-4c48-9cdc-045ddbe15c5a",
+ "name": "smart-contract-security-review",
+ "namespace": "@scalus3/scalus/smart-contract-security-review",
+ "author": "scalus3",
+ "license": "apache-2.0",
+ "repo": "scalus3/scalus",
+ "source_url": "https://github.com/scalus3/scalus/tree/master/scalus-skills/smart-contract-security-review",
+ "raw_url": "https://raw.githubusercontent.com/scalus3/scalus/master/scalus-skills/smart-contract-security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

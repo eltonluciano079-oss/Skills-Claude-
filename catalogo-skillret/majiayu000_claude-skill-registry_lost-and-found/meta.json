@@ -1,0 +1,15 @@
+{
+ "id": "2794cb99-6b43-4915-bed2-a7c27f476aae",
+ "name": "lost-and-found",
+ "namespace": "@majiayu000/claude-skill-registry/lost-and-found",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/lost-and-found",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/lost-and-found/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

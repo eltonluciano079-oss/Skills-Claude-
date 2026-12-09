@@ -1,0 +1,15 @@
+{
+ "id": "220e3d17-d348-42c0-a804-b02f9a6fe1fd",
+ "name": "UI Integration",
+ "namespace": "@constellos/claude-code-plugins/ui-integration",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ui-integration",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ui-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0bcd0648-7ebc-4002-9051-a8d67a215914",
+ "name": "ux-writing",
+ "namespace": "@content-designer/ux-writing-skill/SKILL.md",
+ "author": "content-designer",
+ "license": "mit",
+ "repo": "content-designer/ux-writing-skill",
+ "source_url": "https://github.com/content-designer/ux-writing-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/content-designer/ux-writing-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

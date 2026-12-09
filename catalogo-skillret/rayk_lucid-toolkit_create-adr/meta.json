@@ -1,0 +1,15 @@
+{
+ "id": "e409ad60-c72b-4777-9c1b-a7dced787b11",
+ "name": "create-adr",
+ "namespace": "@rayk/lucid-toolkit/create-adr",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/plugins/architect/skills/create-adr",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/plugins/architect/skills/create-adr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f066b204-aac3-4b9c-9f77-aca4de07bc63",
+ "name": "calendar",
+ "namespace": "@dvdsgl/claude-canvas/calendar",
+ "author": "dvdsgl",
+ "license": "mit",
+ "repo": "dvdsgl/claude-canvas",
+ "source_url": "https://github.com/dvdsgl/claude-canvas/tree/main/canvas/skills/calendar",
+ "raw_url": "https://raw.githubusercontent.com/dvdsgl/claude-canvas/main/canvas/skills/calendar/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7c587dc5-9587-4181-91b1-7a95644144b7",
+ "name": "lead-scoring",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/lead-scoring",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/lead-gen/lead-scoring",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/lead-gen/lead-scoring/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

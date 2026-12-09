@@ -1,0 +1,15 @@
+{
+ "id": "997be230-8bf0-4828-b035-5c8b989e8a4c",
+ "name": "telegram-cli",
+ "namespace": "@miolamio/agent-skills/telegram-cli",
+ "author": "miolamio",
+ "license": "mit",
+ "repo": "miolamio/agent-skills",
+ "source_url": "https://github.com/miolamio/agent-skills/tree/main/skills/telegram-cli",
+ "raw_url": "https://raw.githubusercontent.com/miolamio/agent-skills/main/skills/telegram-cli/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

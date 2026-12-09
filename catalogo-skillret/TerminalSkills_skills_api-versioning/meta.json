@@ -1,0 +1,15 @@
+{
+ "id": "e17c595f-85af-4a15-bd7c-c9ed46802936",
+ "name": "api-versioning",
+ "namespace": "@TerminalSkills/skills/api-versioning",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/api-versioning",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/api-versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

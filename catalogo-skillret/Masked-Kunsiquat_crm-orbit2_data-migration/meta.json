@@ -1,0 +1,15 @@
+{
+ "id": "e0afc410-badc-4b09-8a0e-86706b0401aa",
+ "name": "data-migration",
+ "namespace": "@Masked-Kunsiquat/crm-orbit2/data-migration",
+ "author": "Masked-Kunsiquat",
+ "license": "mit",
+ "repo": "Masked-Kunsiquat/crm-orbit2",
+ "source_url": "https://github.com/Masked-Kunsiquat/crm-orbit2/tree/master/.codex/skills/data-migration",
+ "raw_url": "https://raw.githubusercontent.com/Masked-Kunsiquat/crm-orbit2/master/.codex/skills/data-migration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

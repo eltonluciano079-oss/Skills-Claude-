@@ -1,0 +1,15 @@
+{
+ "id": "a3c47620-f313-453c-921a-2f684ae1aad7",
+ "name": "dependency-doctor",
+ "namespace": "@j0KZ/mcp-agents/dependency-doctor",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/docs/universal-skills/dependency-doctor",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/docs/universal-skills/dependency-doctor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

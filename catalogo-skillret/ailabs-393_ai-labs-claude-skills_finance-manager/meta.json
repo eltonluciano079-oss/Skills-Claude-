@@ -1,0 +1,15 @@
+{
+ "id": "afa126d6-062e-4de7-a89a-ebb532ccdfd0",
+ "name": "finance-manager",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/finance-manager",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/finance-manager",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/finance-manager/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

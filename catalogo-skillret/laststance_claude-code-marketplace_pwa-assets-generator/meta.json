@@ -1,0 +1,15 @@
+{
+ "id": "35788aee-ed21-4a89-b923-69b66c3ba070",
+ "name": "pwa-assets-generator",
+ "namespace": "@laststance/claude-code-marketplace/pwa-assets-generator",
+ "author": "laststance",
+ "license": "mit",
+ "repo": "laststance/claude-code-marketplace",
+ "source_url": "https://github.com/laststance/claude-code-marketplace/tree/main/pwa-assets-generator/skills/pwa-assets-generator",
+ "raw_url": "https://raw.githubusercontent.com/laststance/claude-code-marketplace/main/pwa-assets-generator/skills/pwa-assets-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

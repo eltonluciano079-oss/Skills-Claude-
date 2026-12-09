@@ -1,0 +1,15 @@
+{
+ "id": "a48e2f4e-b68e-4d13-83c0-492479165466",
+ "name": "research",
+ "namespace": "@krishagel/geoffrey/research",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

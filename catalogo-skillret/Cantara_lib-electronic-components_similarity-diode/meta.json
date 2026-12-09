@@ -1,0 +1,15 @@
+{
+ "id": "9343aee7-3153-4312-bde4-f80fc90fa4cd",
+ "name": "similarity-diode",
+ "namespace": "@Cantara/lib-electronic-components/similarity-diode",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/similarity-diode",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/similarity-diode/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "931a2594-ab77-470a-a536-84c6149ecd5b",
+ "name": "irish-takeaway",
+ "namespace": "@clawdbot/skills/irish-takeaway",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/cotyledonlab/irish-takeaway",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/cotyledonlab/irish-takeaway/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

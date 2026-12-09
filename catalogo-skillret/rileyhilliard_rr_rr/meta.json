@@ -1,0 +1,15 @@
+{
+ "id": "c1e58205-c2a2-4678-9fac-7e6103460d3f",
+ "name": "rr",
+ "namespace": "@rileyhilliard/rr/rr",
+ "author": "rileyhilliard",
+ "license": "mit",
+ "repo": "rileyhilliard/rr",
+ "source_url": "https://github.com/rileyhilliard/rr/tree/main/plugins/rr/skills/rr",
+ "raw_url": "https://raw.githubusercontent.com/rileyhilliard/rr/main/plugins/rr/skills/rr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

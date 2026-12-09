@@ -1,0 +1,15 @@
+{
+ "id": "dd3eb830-60cd-4a89-9471-21a98b52b1e3",
+ "name": "lastfm",
+ "namespace": "@clawdbot/skills/lastfm",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/gumadeiras/lastfm",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/gumadeiras/lastfm/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

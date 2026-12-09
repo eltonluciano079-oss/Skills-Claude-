@@ -1,0 +1,15 @@
+{
+ "id": "b074186d-af0b-4060-862f-9dfa5ff1f047",
+ "name": "buck2-test-workflow",
+ "namespace": "@thoughtpolice/a/buck2-test-workflow",
+ "author": "thoughtpolice",
+ "license": "apache-2.0",
+ "repo": "thoughtpolice/a",
+ "source_url": "https://github.com/thoughtpolice/a/tree/canon/.claude/skills/buck2-test-workflow",
+ "raw_url": "https://raw.githubusercontent.com/thoughtpolice/a/canon/.claude/skills/buck2-test-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

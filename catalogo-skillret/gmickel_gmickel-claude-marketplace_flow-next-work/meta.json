@@ -1,0 +1,15 @@
+{
+ "id": "795cdd52-0c77-4ab9-ba21-d011d0ce0b7a",
+ "name": "flow-next-work",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-work",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-work",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-work/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

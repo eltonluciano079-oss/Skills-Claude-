@@ -1,0 +1,15 @@
+{
+ "id": "57e8eaf3-bd8a-4a87-abfd-05406d31b206",
+ "name": "orchestrator-complete-task",
+ "namespace": "@OmerMachluf/vscode-copilot-chat/orchestrator-complete-task",
+ "author": "OmerMachluf",
+ "license": "mit",
+ "repo": "OmerMachluf/vscode-copilot-chat",
+ "source_url": "https://github.com/OmerMachluf/vscode-copilot-chat/tree/main/assets/skills/orchestrator-complete-task",
+ "raw_url": "https://raw.githubusercontent.com/OmerMachluf/vscode-copilot-chat/main/assets/skills/orchestrator-complete-task/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

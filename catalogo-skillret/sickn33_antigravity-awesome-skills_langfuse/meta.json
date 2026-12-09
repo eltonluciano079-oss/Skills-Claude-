@@ -1,0 +1,15 @@
+{
+ "id": "8d9a2f22-49ca-4d55-a490-ac97725aa05c",
+ "name": "langfuse",
+ "namespace": "@sickn33/antigravity-awesome-skills/langfuse",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/langfuse",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/langfuse/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

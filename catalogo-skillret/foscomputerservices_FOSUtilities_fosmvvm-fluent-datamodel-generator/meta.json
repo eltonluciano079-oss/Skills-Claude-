@@ -1,0 +1,15 @@
+{
+ "id": "408cc8a8-7f43-4434-8810-cbfa2546a482",
+ "name": "fosmvvm-fluent-datamodel-generator",
+ "namespace": "@foscomputerservices/FOSUtilities/fosmvvm-fluent-datamodel-generator",
+ "author": "foscomputerservices",
+ "license": "apache-2.0",
+ "repo": "foscomputerservices/FOSUtilities",
+ "source_url": "https://github.com/foscomputerservices/FOSUtilities/tree/main/.claude/skills/fosmvvm-fluent-datamodel-generator",
+ "raw_url": "https://raw.githubusercontent.com/foscomputerservices/FOSUtilities/main/.claude/skills/fosmvvm-fluent-datamodel-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "99430a1f-531e-402e-b078-dbd4327831e9",
+ "name": "code-comments",
+ "namespace": "@rp1-run/rp1/code-comments",
+ "author": "rp1-run",
+ "license": "apache-2.0",
+ "repo": "rp1-run/rp1",
+ "source_url": "https://github.com/rp1-run/rp1/tree/main/plugins/base/skills/code-comments",
+ "raw_url": "https://raw.githubusercontent.com/rp1-run/rp1/main/plugins/base/skills/code-comments/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

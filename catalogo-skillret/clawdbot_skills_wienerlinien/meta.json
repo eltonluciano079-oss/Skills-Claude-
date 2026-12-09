@@ -1,0 +1,15 @@
+{
+ "id": "c14fde0f-d4b6-47b8-ad83-bbcc5c981b31",
+ "name": "wienerlinien",
+ "namespace": "@clawdbot/skills/wienerlinien",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/hjanuschka/wienerlinien",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/hjanuschka/wienerlinien/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

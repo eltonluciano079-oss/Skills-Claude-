@@ -1,0 +1,15 @@
+{
+ "id": "b4578c3d-cf66-469e-a22b-70c72fc12057",
+ "name": "design-system-starter",
+ "namespace": "@ArieGoldkin/ai-agent-hub/design-system-starter",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/design-system-starter",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/design-system-starter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

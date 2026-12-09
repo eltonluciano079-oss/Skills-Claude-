@@ -1,0 +1,15 @@
+{
+ "id": "749196e9-96b1-4650-90d7-f277cbfb4c6d",
+ "name": "web-perf",
+ "namespace": "@majiayu000/claude-skill-registry/web-perf",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/web-perf",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/web-perf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

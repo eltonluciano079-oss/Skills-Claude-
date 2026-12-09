@@ -1,0 +1,15 @@
+{
+ "id": "4ad8bcaf-a6fe-46ab-9584-eb057255623c",
+ "name": "migration-guide-creator",
+ "namespace": "@majiayu000/claude-skill-registry/migration-guide-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/migration-guide-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/migration-guide-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

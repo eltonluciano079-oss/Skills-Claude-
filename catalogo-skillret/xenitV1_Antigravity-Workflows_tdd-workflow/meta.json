@@ -1,0 +1,15 @@
+{
+ "id": "f9ae68ec-dd59-4c96-9d29-2739d7a078db",
+ "name": "tdd-workflow",
+ "namespace": "@xenitV1/Antigravity-Workflows/tdd-workflow",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/tdd-workflow",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/tdd-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

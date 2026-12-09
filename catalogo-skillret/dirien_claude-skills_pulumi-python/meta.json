@@ -1,0 +1,15 @@
+{
+ "id": "2b83b27d-34e2-493c-b055-1a0b40c1025b",
+ "name": "pulumi-python",
+ "namespace": "@dirien/claude-skills/pulumi-python",
+ "author": "dirien",
+ "license": "mit",
+ "repo": "dirien/claude-skills",
+ "source_url": "https://github.com/dirien/claude-skills/tree/main/pulumi-python",
+ "raw_url": "https://raw.githubusercontent.com/dirien/claude-skills/main/pulumi-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

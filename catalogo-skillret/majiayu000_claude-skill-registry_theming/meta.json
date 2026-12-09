@@ -1,0 +1,15 @@
+{
+ "id": "5946f5c2-fe6a-49fe-8fc4-092fbe6f5410",
+ "name": "theming",
+ "namespace": "@majiayu000/claude-skill-registry/theming",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/theming",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/theming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "58a83b14-7d7b-4b65-8931-b08fb50b3694",
+ "name": "submit-issue",
+ "namespace": "@washanhanzi/connectrpc-axum/submit-issue",
+ "author": "washanhanzi",
+ "license": "mit",
+ "repo": "washanhanzi/connectrpc-axum",
+ "source_url": "https://github.com/washanhanzi/connectrpc-axum/tree/main/.claude/skills/submit-issue",
+ "raw_url": "https://raw.githubusercontent.com/washanhanzi/connectrpc-axum/main/.claude/skills/submit-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

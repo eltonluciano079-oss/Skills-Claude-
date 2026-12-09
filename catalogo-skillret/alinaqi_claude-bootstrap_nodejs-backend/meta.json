@@ -1,0 +1,15 @@
+{
+ "id": "e038a6a4-a35d-42a6-a6ee-4d66930f7d73",
+ "name": "nodejs-backend",
+ "namespace": "@alinaqi/claude-bootstrap/nodejs-backend",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/nodejs-backend",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/nodejs-backend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

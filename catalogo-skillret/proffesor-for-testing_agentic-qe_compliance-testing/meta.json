@@ -1,0 +1,15 @@
+{
+ "id": "14e7c111-ce2f-4c6a-a7e4-aa5a45e86e73",
+ "name": "compliance-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/compliance-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/compliance-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/compliance-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "security"
+}

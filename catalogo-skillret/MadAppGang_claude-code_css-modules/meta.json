@@ -1,0 +1,15 @@
+{
+ "id": "932ebb90-2280-430d-a342-e6668b8a6dbb",
+ "name": "css-modules",
+ "namespace": "@MadAppGang/claude-code/css-modules",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/dev/skills/frontend/css-modules",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/dev/skills/frontend/css-modules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

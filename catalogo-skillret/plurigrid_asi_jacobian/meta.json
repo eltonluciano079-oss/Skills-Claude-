@@ -1,0 +1,15 @@
+{
+ "id": "10756ed8-37cf-4610-8e4f-ccf3115993d1",
+ "name": "jacobian",
+ "namespace": "@plurigrid/asi/jacobian",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/jacobian",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/jacobian/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

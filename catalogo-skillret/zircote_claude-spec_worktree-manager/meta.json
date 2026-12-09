@@ -1,0 +1,15 @@
+{
+ "id": "4f23de56-74ec-444e-8bc4-c932107cd76b",
+ "name": "worktree-manager",
+ "namespace": "@zircote/claude-spec/worktree-manager",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/claude-spec",
+ "source_url": "https://github.com/zircote/claude-spec/tree/main/skills/worktree-manager",
+ "raw_url": "https://raw.githubusercontent.com/zircote/claude-spec/main/skills/worktree-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e545ba33-0134-42d2-84c7-d1ec2bd02b5c",
+ "name": "docs-creating-by-example-tutorials",
+ "namespace": "@wahidyankf/open-sharia-enterprise/docs-creating-by-example-tutorials",
+ "author": "wahidyankf",
+ "license": "mit",
+ "repo": "wahidyankf/open-sharia-enterprise",
+ "source_url": "https://github.com/wahidyankf/open-sharia-enterprise/tree/main/.claude/skills/docs-creating-by-example-tutorials",
+ "raw_url": "https://raw.githubusercontent.com/wahidyankf/open-sharia-enterprise/main/.claude/skills/docs-creating-by-example-tutorials/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

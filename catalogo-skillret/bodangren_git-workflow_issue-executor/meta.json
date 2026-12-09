@@ -1,0 +1,15 @@
+{
+ "id": "47b5e6ab-30e8-412f-b708-41d4d3c27757",
+ "name": "issue-executor",
+ "namespace": "@bodangren/git-workflow/issue-executor",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/.claude/skills/issue-executor",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/.claude/skills/issue-executor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

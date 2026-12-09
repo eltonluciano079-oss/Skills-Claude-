@@ -1,0 +1,15 @@
+{
+ "id": "9b736af7-610f-4762-b0f3-b4704cb28d9b",
+ "name": "refine-requirements",
+ "namespace": "@majiayu000/claude-skill-registry/refine-requirements",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/refine-requirements",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/refine-requirements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c99240c3-a979-42c9-8bd9-9f5b6add8e80",
+ "name": "rate-limiting-abuse-protection",
+ "namespace": "@patricio0312rev/skillset/rate-limiting-abuse-protection",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/backend/rate-limiting-abuse-protection",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/backend/rate-limiting-abuse-protection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

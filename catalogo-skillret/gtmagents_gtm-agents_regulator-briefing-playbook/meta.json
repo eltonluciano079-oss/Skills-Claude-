@@ -1,0 +1,15 @@
+{
+ "id": "00216048-a679-484e-ab5a-9008dc07ead7",
+ "name": "regulator-briefing-playbook",
+ "namespace": "@gtmagents/gtm-agents/regulator-briefing-playbook",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/financial-services/skills/regulator-briefing-playbook",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/financial-services/skills/regulator-briefing-playbook/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

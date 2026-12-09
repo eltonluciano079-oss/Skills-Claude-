@@ -1,0 +1,15 @@
+{
+ "id": "437d0129-970b-4459-a611-af3baed0b4be",
+ "name": "commit-message",
+ "namespace": "@openshift-pipelines/pipelines-as-code/commit-message",
+ "author": "openshift-pipelines",
+ "license": "apache-2.0",
+ "repo": "openshift-pipelines/pipelines-as-code",
+ "source_url": "https://github.com/openshift-pipelines/pipelines-as-code/tree/main/.claude/skills/commit-message",
+ "raw_url": "https://raw.githubusercontent.com/openshift-pipelines/pipelines-as-code/main/.claude/skills/commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

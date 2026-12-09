@@ -1,0 +1,15 @@
+{
+ "id": "d2e9fb36-bb50-48ac-9f5c-155b8827d0e3",
+ "name": "systematic-debugging",
+ "namespace": "@heyitsnoah/claudesidian/systematic-debugging",
+ "author": "heyitsnoah",
+ "license": "mit",
+ "repo": "heyitsnoah/claudesidian",
+ "source_url": "https://github.com/heyitsnoah/claudesidian/tree/main/.claude/skills/systematic-debugging",
+ "raw_url": "https://raw.githubusercontent.com/heyitsnoah/claudesidian/main/.claude/skills/systematic-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

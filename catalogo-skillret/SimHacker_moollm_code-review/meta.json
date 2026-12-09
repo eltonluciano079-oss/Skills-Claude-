@@ -1,0 +1,15 @@
+{
+ "id": "f6cbdc09-80f5-4718-85e9-1ed2ed8dca8a",
+ "name": "code-review",
+ "namespace": "@SimHacker/moollm/code-review",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

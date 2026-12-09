@@ -1,0 +1,15 @@
+{
+ "id": "075ae579-4ddd-4644-acdd-8cdcf89cda76",
+ "name": "hammer-benchmark-report",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-benchmark-report",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-benchmark-report",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-benchmark-report/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

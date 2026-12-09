@@ -1,0 +1,15 @@
+{
+ "id": "b5762a05-add4-44a3-acfa-2c1c6fe795c3",
+ "name": "code-reviewer",
+ "namespace": "@nodnarbnitram/claude-code-extensions/code-reviewer",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

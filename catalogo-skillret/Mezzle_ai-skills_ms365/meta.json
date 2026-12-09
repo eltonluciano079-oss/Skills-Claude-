@@ -1,0 +1,15 @@
+{
+ "id": "912f3188-5920-4c66-94c4-8bfcbf86ecf5",
+ "name": "ms365",
+ "namespace": "@Mezzle/ai-skills/ms365",
+ "author": "Mezzle",
+ "license": "mit",
+ "repo": "Mezzle/ai-skills",
+ "source_url": "https://github.com/Mezzle/ai-skills/tree/main/ms365",
+ "raw_url": "https://raw.githubusercontent.com/Mezzle/ai-skills/main/ms365/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

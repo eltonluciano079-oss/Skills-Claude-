@@ -1,0 +1,15 @@
+{
+ "id": "0b2f0a22-9cec-4da3-9fb0-ad2290a4d423",
+ "name": "npm-workspaces",
+ "namespace": "@mcclowes/omg/npm-workspaces",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/omg",
+ "source_url": "https://github.com/mcclowes/omg/tree/main/.claude/skills/npm-workspaces",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/omg/main/.claude/skills/npm-workspaces/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

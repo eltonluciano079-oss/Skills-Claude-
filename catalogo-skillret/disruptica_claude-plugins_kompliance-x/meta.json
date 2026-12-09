@@ -1,0 +1,15 @@
+{
+ "id": "f405be70-20b5-4da0-8714-61db9f76dab8",
+ "name": "kompliance-x",
+ "namespace": "@disruptica/claude-plugins/kompliance-x",
+ "author": "disruptica",
+ "license": "mit",
+ "repo": "disruptica/claude-plugins",
+ "source_url": "https://github.com/disruptica/claude-plugins/tree/main/skills/kompliance-x",
+ "raw_url": "https://raw.githubusercontent.com/disruptica/claude-plugins/main/skills/kompliance-x/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

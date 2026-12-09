@@ -1,0 +1,15 @@
+{
+ "id": "f9de93b9-0f49-4d7d-8a39-099750496199",
+ "name": "composable-rust-web",
+ "namespace": "@jonathanbelolo/composable-rust/composable-rust-web",
+ "author": "jonathanbelolo",
+ "license": "apache-2.0",
+ "repo": "jonathanbelolo/composable-rust",
+ "source_url": "https://github.com/jonathanbelolo/composable-rust/tree/main/.claude/skills/composable-rust-web",
+ "raw_url": "https://raw.githubusercontent.com/jonathanbelolo/composable-rust/main/.claude/skills/composable-rust-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

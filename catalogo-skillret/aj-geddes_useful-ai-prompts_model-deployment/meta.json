@@ -1,0 +1,15 @@
+{
+ "id": "c6b8d46b-e562-4b7c-97bf-e7db3aaa4a16",
+ "name": "Model Deployment",
+ "namespace": "@aj-geddes/useful-ai-prompts/model-deployment",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/model-deployment",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/model-deployment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

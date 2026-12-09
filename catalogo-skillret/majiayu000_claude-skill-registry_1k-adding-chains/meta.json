@@ -1,0 +1,15 @@
+{
+ "id": "5c80dcb4-0b29-485c-a73e-69586f5ab7c3",
+ "name": "1k-adding-chains",
+ "namespace": "@majiayu000/claude-skill-registry/1k-adding-chains",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/1k-adding-chains",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/1k-adding-chains/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

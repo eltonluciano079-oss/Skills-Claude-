@@ -1,0 +1,15 @@
+{
+ "id": "eb362186-9f44-46fe-b84f-a0da9c7d3282",
+ "name": "grey-haven-tdd-typescript",
+ "namespace": "@greyhaven-ai/claude-code-config/tdd-typescript",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/core/skills/tdd-typescript",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/core/skills/tdd-typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

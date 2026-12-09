@@ -1,0 +1,15 @@
+{
+ "id": "f9e864fd-5739-48a8-9b3a-b7db6be0892a",
+ "name": "code-analyze",
+ "namespace": "@GiantCroissant-Lunar/pigeon-pea/code-analyze",
+ "author": "GiantCroissant-Lunar",
+ "license": "mit",
+ "repo": "GiantCroissant-Lunar/pigeon-pea",
+ "source_url": "https://github.com/GiantCroissant-Lunar/pigeon-pea/tree/main/.agent/skills/code-analyze",
+ "raw_url": "https://raw.githubusercontent.com/GiantCroissant-Lunar/pigeon-pea/main/.agent/skills/code-analyze/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

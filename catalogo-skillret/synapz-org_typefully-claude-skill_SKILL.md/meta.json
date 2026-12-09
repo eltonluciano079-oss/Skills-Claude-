@@ -1,0 +1,15 @@
+{
+ "id": "b5de530d-48d9-4ee5-b6f8-537a84b90c81",
+ "name": "typefully",
+ "namespace": "@synapz-org/typefully-claude-skill/SKILL.md",
+ "author": "synapz-org",
+ "license": "mit",
+ "repo": "synapz-org/typefully-claude-skill",
+ "source_url": "https://github.com/synapz-org/typefully-claude-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/synapz-org/typefully-claude-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

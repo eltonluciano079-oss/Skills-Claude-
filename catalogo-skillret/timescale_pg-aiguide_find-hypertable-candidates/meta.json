@@ -1,0 +1,15 @@
+{
+ "id": "a7f45cc9-805b-4e38-b6b2-b2c1ef8714a0",
+ "name": "find-hypertable-candidates",
+ "namespace": "@timescale/pg-aiguide/find-hypertable-candidates",
+ "author": "timescale",
+ "license": "apache-2.0",
+ "repo": "timescale/pg-aiguide",
+ "source_url": "https://github.com/timescale/pg-aiguide/tree/main/skills/find-hypertable-candidates",
+ "raw_url": "https://raw.githubusercontent.com/timescale/pg-aiguide/main/skills/find-hypertable-candidates/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "94ebeaee-653c-41f2-ad78-2d79b5429822",
+ "name": "mermaid-diagram-generator",
+ "namespace": "@patricio0312rev/skills/mermaid-diagram-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/foundation/mermaid-diagram-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/foundation/mermaid-diagram-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

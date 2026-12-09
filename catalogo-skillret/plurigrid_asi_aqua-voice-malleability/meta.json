@@ -1,0 +1,15 @@
+{
+ "id": "d204c6e4-c7f7-4f4d-9939-66b09c109aac",
+ "name": "aqua-voice-malleability",
+ "namespace": "@plurigrid/asi/aqua-voice-malleability",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/aqua-voice-malleability",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/aqua-voice-malleability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

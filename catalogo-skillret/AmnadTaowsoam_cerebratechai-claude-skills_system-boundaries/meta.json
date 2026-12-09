@@ -1,0 +1,15 @@
+{
+ "id": "e6b6537c-2b81-4d5e-91f2-0d91fb39f6e6",
+ "name": "System Boundaries",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/system-boundaries",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/59-architecture-decision/system-boundaries",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/59-architecture-decision/system-boundaries/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

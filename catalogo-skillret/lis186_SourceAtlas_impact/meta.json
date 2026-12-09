@@ -1,0 +1,15 @@
+{
+ "id": "f8d4d149-48a5-43fd-8c3d-e44f3051bbea",
+ "name": "impact",
+ "namespace": "@lis186/SourceAtlas/impact",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/commands/impact",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/commands/impact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

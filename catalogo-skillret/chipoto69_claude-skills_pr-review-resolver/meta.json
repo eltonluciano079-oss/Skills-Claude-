@@ -1,0 +1,15 @@
+{
+ "id": "c221c815-4037-4eac-b8d2-781f63b0a2f0",
+ "name": "pr-review-resolver",
+ "namespace": "@chipoto69/claude-skills/pr-review-resolver",
+ "author": "chipoto69",
+ "license": "mit",
+ "repo": "chipoto69/claude-skills",
+ "source_url": "https://github.com/chipoto69/claude-skills/tree/main/pr-review-resolver",
+ "raw_url": "https://raw.githubusercontent.com/chipoto69/claude-skills/main/pr-review-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

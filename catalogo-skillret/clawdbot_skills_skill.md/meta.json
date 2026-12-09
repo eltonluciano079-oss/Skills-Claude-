@@ -1,0 +1,15 @@
+{
+ "id": "e6fd3ecf-9c98-4f81-9fc4-0a706c958a14",
+ "name": "fizzy",
+ "namespace": "@clawdbot/skills/skill.md",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/portavion/fizzy/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/portavion/fizzy/skill.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

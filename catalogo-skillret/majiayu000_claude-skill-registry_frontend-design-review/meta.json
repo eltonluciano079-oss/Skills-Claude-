@@ -1,0 +1,15 @@
+{
+ "id": "b5413057-cb3a-40fa-9b9d-da8aaf693fe5",
+ "name": "frontend-design-review",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-design-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/frontend-design-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/frontend-design-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

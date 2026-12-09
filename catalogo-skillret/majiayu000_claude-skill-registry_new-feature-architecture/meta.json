@@ -1,0 +1,15 @@
+{
+ "id": "2f9b353d-3f72-4ca1-82e9-95dd49c0cdd8",
+ "name": "new-feature-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/new-feature-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/new-feature-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/new-feature-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

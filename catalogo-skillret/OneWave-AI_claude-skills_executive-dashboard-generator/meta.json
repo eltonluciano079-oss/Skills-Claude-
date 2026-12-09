@@ -1,0 +1,15 @@
+{
+ "id": "fd9ff75b-e468-4df6-ad6e-4c4c4b2971e6",
+ "name": "executive-dashboard-generator",
+ "namespace": "@OneWave-AI/claude-skills/executive-dashboard-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/executive-dashboard-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/executive-dashboard-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

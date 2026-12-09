@@ -1,0 +1,15 @@
+{
+ "id": "2eb04ac2-bc5b-42e7-9b5f-618f911b7c57",
+ "name": "project-management",
+ "namespace": "@fx/cc/project-management",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/project-management",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/project-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

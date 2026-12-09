@@ -1,0 +1,15 @@
+{
+ "id": "0566b3b6-f8df-427f-8e0d-54482b02e0a2",
+ "name": "explain-code",
+ "namespace": "@zbruhnke/claude-code-starter/explain-code",
+ "author": "zbruhnke",
+ "license": "mit",
+ "repo": "zbruhnke/claude-code-starter",
+ "source_url": "https://github.com/zbruhnke/claude-code-starter/tree/main/.claude/skills/explain-code",
+ "raw_url": "https://raw.githubusercontent.com/zbruhnke/claude-code-starter/main/.claude/skills/explain-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

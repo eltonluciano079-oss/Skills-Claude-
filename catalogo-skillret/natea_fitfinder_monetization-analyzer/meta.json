@@ -1,0 +1,15 @@
+{
+ "id": "d84eaf91-d2b9-4ec4-b1d8-7dec9fe4ffaa",
+ "name": "monetization-analyzer",
+ "namespace": "@natea/fitfinder/monetization-analyzer",
+ "author": "natea",
+ "license": "mit",
+ "repo": "natea/fitfinder",
+ "source_url": "https://github.com/natea/fitfinder/tree/main/.claude/skills/monetization-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/natea/fitfinder/main/.claude/skills/monetization-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

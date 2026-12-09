@@ -1,0 +1,15 @@
+{
+ "id": "dcc1d5b8-6c7a-451e-ad48-69f51cbd6fd3",
+ "name": "close-feature-pr",
+ "namespace": "@graysurf/codex-kit/close-feature-pr",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/workflows/pr/feature/close-feature-pr",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/workflows/pr/feature/close-feature-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

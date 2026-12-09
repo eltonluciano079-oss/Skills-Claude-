@@ -1,0 +1,15 @@
+{
+ "id": "6f6ce8be-1f46-4213-acde-1e38b88e9ece",
+ "name": "swiftui-advanced",
+ "namespace": "@johnrogers/claude-swift-engineering/swiftui-advanced",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/swiftui-advanced",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/swiftui-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

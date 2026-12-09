@@ -1,0 +1,15 @@
+{
+ "id": "49e17732-316a-4e2c-aeff-5a5855d0d57b",
+ "name": "ndk",
+ "namespace": "@Cantara/lib-electronic-components/ndk",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/ndk",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/ndk/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

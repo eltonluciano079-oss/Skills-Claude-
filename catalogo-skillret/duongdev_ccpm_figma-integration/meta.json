@@ -1,0 +1,15 @@
+{
+ "id": "e6689179-b444-4aa1-9daa-68e2a8c1a9a0",
+ "name": "figma-integration",
+ "namespace": "@duongdev/ccpm/figma-integration",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/figma-integration",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/figma-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

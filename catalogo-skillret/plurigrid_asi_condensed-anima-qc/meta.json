@@ -1,0 +1,15 @@
+{
+ "id": "4b2ce37e-79bf-408c-a7c2-a695bd97544d",
+ "name": "condensed-anima-qc",
+ "namespace": "@plurigrid/asi/condensed-anima-qc",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/condensed-anima-qc",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/condensed-anima-qc/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

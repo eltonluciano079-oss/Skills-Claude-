@@ -1,0 +1,15 @@
+{
+ "id": "ce15c642-a038-4a04-8af0-b9953589f0dd",
+ "name": "php-pro",
+ "namespace": "@Jeffallan/claude-skills/php-pro",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/php-pro",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/php-pro/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

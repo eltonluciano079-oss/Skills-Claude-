@@ -1,0 +1,15 @@
+{
+ "id": "c20b62d8-a820-44bc-9b5a-11a8c335af16",
+ "name": "credentials",
+ "namespace": "@alinaqi/claude-bootstrap/credentials",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/credentials",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/credentials/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

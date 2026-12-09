@@ -1,0 +1,15 @@
+{
+ "id": "37659a44-669d-48e5-833e-067008a80e02",
+ "name": "work-item-handler",
+ "namespace": "@majiayu000/claude-skill-registry/work-item-handler",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/work-item-handler",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/work-item-handler/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

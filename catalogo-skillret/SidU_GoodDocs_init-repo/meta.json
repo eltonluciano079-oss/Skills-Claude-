@@ -1,0 +1,15 @@
+{
+ "id": "4273b753-ac56-4fee-aa41-ba769d997ccf",
+ "name": "init-repo",
+ "namespace": "@SidU/GoodDocs/init-repo",
+ "author": "SidU",
+ "license": "mit",
+ "repo": "SidU/GoodDocs",
+ "source_url": "https://github.com/SidU/GoodDocs/tree/main/.codex/skills/init-repo",
+ "raw_url": "https://raw.githubusercontent.com/SidU/GoodDocs/main/.codex/skills/init-repo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

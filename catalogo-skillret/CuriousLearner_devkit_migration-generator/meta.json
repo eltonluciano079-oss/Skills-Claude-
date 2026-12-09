@@ -1,0 +1,15 @@
+{
+ "id": "ec78020a-8c49-4ba0-97f4-b9e1c14bf61a",
+ "name": "migration-generator",
+ "namespace": "@CuriousLearner/devkit/migration-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/migration-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/migration-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "database"
+}

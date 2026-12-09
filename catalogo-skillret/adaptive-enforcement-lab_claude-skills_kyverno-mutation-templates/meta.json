@@ -1,0 +1,15 @@
+{
+ "id": "bd2759cf-90eb-4d9f-a6a3-a3612d19e4ae",
+ "name": "kyverno-mutation-templates",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/kyverno-mutation-templates",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/kyverno-mutation-templates",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/kyverno-mutation-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

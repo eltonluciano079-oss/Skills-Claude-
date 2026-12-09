@@ -1,0 +1,15 @@
+{
+ "id": "102015af-9da3-48bb-8f25-5edbe9aafcf3",
+ "name": "kolmogorov-compression",
+ "namespace": "@plurigrid/asi/kolmogorov-compression",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/kolmogorov-compression",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/kolmogorov-compression/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

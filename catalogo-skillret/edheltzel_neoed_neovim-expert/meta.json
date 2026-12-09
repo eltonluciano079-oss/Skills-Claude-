@@ -1,0 +1,15 @@
+{
+ "id": "e7f87ea4-d2f1-4bbf-93b9-0000359f9393",
+ "name": "neovim-expert",
+ "namespace": "@edheltzel/neoed/neovim-expert",
+ "author": "edheltzel",
+ "license": "apache-2.0",
+ "repo": "edheltzel/neoed",
+ "source_url": "https://github.com/edheltzel/neoed/tree/master/.claude/skills/neovim-expert",
+ "raw_url": "https://raw.githubusercontent.com/edheltzel/neoed/master/.claude/skills/neovim-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

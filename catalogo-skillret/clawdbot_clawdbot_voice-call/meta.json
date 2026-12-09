@@ -1,0 +1,15 @@
+{
+ "id": "c3d4862c-6233-46c9-8c77-ff6f81089029",
+ "name": "voice-call",
+ "namespace": "@clawdbot/clawdbot/voice-call",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/voice-call",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/voice-call/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

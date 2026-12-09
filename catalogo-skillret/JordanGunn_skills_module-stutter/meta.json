@@ -1,0 +1,15 @@
+{
+ "id": "c588695b-d38f-478f-9387-b68cc4a86bbe",
+ "name": "refactor-module-stutter",
+ "namespace": "@JordanGunn/skills/module-stutter",
+ "author": "JordanGunn",
+ "license": "mit",
+ "repo": "JordanGunn/skills",
+ "source_url": "https://github.com/JordanGunn/skills/tree/master/skills/refactor/module-stutter",
+ "raw_url": "https://raw.githubusercontent.com/JordanGunn/skills/master/skills/refactor/module-stutter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

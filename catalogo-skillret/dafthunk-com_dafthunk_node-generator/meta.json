@@ -1,0 +1,15 @@
+{
+ "id": "e69f9870-69bc-4151-af50-b04a9d5faa10",
+ "name": "node-generator",
+ "namespace": "@dafthunk-com/dafthunk/node-generator",
+ "author": "dafthunk-com",
+ "license": "mit",
+ "repo": "dafthunk-com/dafthunk",
+ "source_url": "https://github.com/dafthunk-com/dafthunk/tree/main/.claude/skills/node-generator",
+ "raw_url": "https://raw.githubusercontent.com/dafthunk-com/dafthunk/main/.claude/skills/node-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

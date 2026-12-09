@@ -1,0 +1,15 @@
+{
+ "id": "d39de235-7039-48d0-8e0f-1c0b1c59cece",
+ "name": "form-validation",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/form-validation",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/form-validation",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/form-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

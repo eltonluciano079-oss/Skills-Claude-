@@ -1,0 +1,15 @@
+{
+ "id": "ab2b0a82-3d97-4a56-8855-03552749a74c",
+ "name": "engagement-analytics",
+ "namespace": "@gtmagents/gtm-agents/engagement-analytics",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/webinar-automation/skills/engagement-analytics",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/webinar-automation/skills/engagement-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

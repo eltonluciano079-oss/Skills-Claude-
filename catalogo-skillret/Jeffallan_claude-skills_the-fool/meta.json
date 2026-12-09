@@ -1,0 +1,15 @@
+{
+ "id": "7291d364-5d2b-445f-ae7f-246173f962e0",
+ "name": "the-fool",
+ "namespace": "@Jeffallan/claude-skills/the-fool",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/the-fool",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/the-fool/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

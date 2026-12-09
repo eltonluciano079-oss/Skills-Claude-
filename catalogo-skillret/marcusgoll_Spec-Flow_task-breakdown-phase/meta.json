@@ -1,0 +1,15 @@
+{
+ "id": "9f041d92-0808-4a46-a5d8-bf8b308bc640",
+ "name": "task-breakdown-phase",
+ "namespace": "@marcusgoll/Spec-Flow/task-breakdown-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/task-breakdown-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/task-breakdown-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

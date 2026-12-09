@@ -1,0 +1,15 @@
+{
+ "id": "6a3b88f3-da59-475e-9236-a2ce21d3e8c1",
+ "name": "prd-v05-risk-discovery-interview",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v05-risk-discovery-interview",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v05-risk-discovery-interview",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v05-risk-discovery-interview/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

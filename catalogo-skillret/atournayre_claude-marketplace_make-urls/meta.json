@@ -1,0 +1,15 @@
+{
+ "id": "eb9435e1-fb6e-4e5e-8980-c0a266284e0a",
+ "name": "framework:make:urls",
+ "namespace": "@atournayre/claude-marketplace/make-urls",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/framework/skills/make-urls",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/framework/skills/make-urls/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

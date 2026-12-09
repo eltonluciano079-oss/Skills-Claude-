@@ -1,0 +1,15 @@
+{
+ "id": "9180302d-5fec-47fa-8bd0-2cc378fe0946",
+ "name": "markdown-writer",
+ "namespace": "@robertbagge/claude-starter/markdown-writer",
+ "author": "robertbagge",
+ "license": "mit",
+ "repo": "robertbagge/claude-starter",
+ "source_url": "https://github.com/robertbagge/claude-starter/tree/main/.claude/skills/markdown-writer",
+ "raw_url": "https://raw.githubusercontent.com/robertbagge/claude-starter/main/.claude/skills/markdown-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

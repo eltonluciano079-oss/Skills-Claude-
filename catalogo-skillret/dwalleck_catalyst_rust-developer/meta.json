@@ -1,0 +1,15 @@
+{
+ "id": "d07d7149-b654-4db6-963a-e4cf00341eae",
+ "name": "rust-developer",
+ "namespace": "@dwalleck/catalyst/rust-developer",
+ "author": "dwalleck",
+ "license": "mit",
+ "repo": "dwalleck/catalyst",
+ "source_url": "https://github.com/dwalleck/catalyst/tree/main/.claude/skills/rust-developer",
+ "raw_url": "https://raw.githubusercontent.com/dwalleck/catalyst/main/.claude/skills/rust-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

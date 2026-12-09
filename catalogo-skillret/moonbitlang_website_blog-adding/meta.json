@@ -1,0 +1,15 @@
+{
+ "id": "a2f1d4d9-6db6-4fee-b8fb-c89e6c83b2de",
+ "name": "blog-adding",
+ "namespace": "@moonbitlang/website/blog-adding",
+ "author": "moonbitlang",
+ "license": "apache-2.0",
+ "repo": "moonbitlang/website",
+ "source_url": "https://github.com/moonbitlang/website/tree/main/.codex/skills/blog-adding",
+ "raw_url": "https://raw.githubusercontent.com/moonbitlang/website/main/.codex/skills/blog-adding/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

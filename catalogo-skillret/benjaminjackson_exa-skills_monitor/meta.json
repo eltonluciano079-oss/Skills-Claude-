@@ -1,0 +1,15 @@
+{
+ "id": "77c78044-ebac-40e2-ac0b-04b3e16cbb1f",
+ "name": "exa-websets-monitor",
+ "namespace": "@benjaminjackson/exa-skills/monitor",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/exa-skills",
+ "source_url": "https://github.com/benjaminjackson/exa-skills/tree/main/exa-websets/skills/monitor",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/exa-skills/main/exa-websets/skills/monitor/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

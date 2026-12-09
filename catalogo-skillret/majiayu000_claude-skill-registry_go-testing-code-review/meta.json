@@ -1,0 +1,15 @@
+{
+ "id": "04c7c471-5868-4237-af45-b796e56d17f2",
+ "name": "go-testing-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/go-testing-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/go-testing-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/go-testing-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

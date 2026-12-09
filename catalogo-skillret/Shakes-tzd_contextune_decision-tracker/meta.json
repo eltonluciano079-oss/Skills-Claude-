@@ -1,0 +1,15 @@
+{
+ "id": "c7203b10-f843-43e8-9da7-90b898743c60",
+ "name": "decision-tracker",
+ "namespace": "@Shakes-tzd/contextune/decision-tracker",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/skills/decision-tracker",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/skills/decision-tracker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

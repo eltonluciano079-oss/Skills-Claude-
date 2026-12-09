@@ -1,0 +1,15 @@
+{
+ "id": "dff4e545-76af-49b6-a939-3f0877765605",
+ "name": "role",
+ "namespace": "@joshuacook/motoko/role",
+ "author": "joshuacook",
+ "license": "mit",
+ "repo": "joshuacook/motoko",
+ "source_url": "https://github.com/joshuacook/motoko/tree/main/.claude/skills/role",
+ "raw_url": "https://raw.githubusercontent.com/joshuacook/motoko/main/.claude/skills/role/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

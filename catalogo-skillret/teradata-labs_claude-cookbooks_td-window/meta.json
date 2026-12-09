@@ -1,0 +1,15 @@
+{
+ "id": "330d1bf0-5b6a-4b44-818c-e0a80dfe8975",
+ "name": "td-window",
+ "namespace": "@teradata-labs/claude-cookbooks/td-window",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-window",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-window/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

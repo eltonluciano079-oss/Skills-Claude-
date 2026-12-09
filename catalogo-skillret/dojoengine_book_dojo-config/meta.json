@@ -1,0 +1,15 @@
+{
+ "id": "0ced3482-bf11-4637-b403-98cc68d2bfaa",
+ "name": "dojo-config",
+ "namespace": "@dojoengine/book/dojo-config",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/book",
+ "source_url": "https://github.com/dojoengine/book/tree/main/skills/dojo-config",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/book/main/skills/dojo-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

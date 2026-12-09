@@ -1,0 +1,15 @@
+{
+ "id": "397fb785-dd64-433d-8887-fd4eadb68e2c",
+ "name": "oscal-catalog-provider",
+ "namespace": "@majiayu000/claude-skill-registry/oscal-catalog-provider",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/oscal-catalog-provider",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/oscal-catalog-provider/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "544abba0-bd16-4697-9f15-2ed06ca54242",
+ "name": "shadertoy",
+ "namespace": "@majiayu000/claude-skill-registry/shadertoy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/shadertoy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/shadertoy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

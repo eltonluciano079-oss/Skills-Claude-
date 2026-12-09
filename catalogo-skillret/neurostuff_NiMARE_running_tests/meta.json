@@ -1,0 +1,15 @@
+{
+ "id": "cb46dd43-38bb-4d42-b0c9-3825db68a653",
+ "name": "running tests",
+ "namespace": "@neurostuff/NiMARE/running_tests",
+ "author": "neurostuff",
+ "license": "mit",
+ "repo": "neurostuff/NiMARE",
+ "source_url": "https://github.com/neurostuff/NiMARE/tree/main/.skills/running_tests",
+ "raw_url": "https://raw.githubusercontent.com/neurostuff/NiMARE/main/.skills/running_tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

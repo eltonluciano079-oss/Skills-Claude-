@@ -1,0 +1,15 @@
+{
+ "id": "df92c5d6-af71-458e-89d9-9e1c25d2c7fb",
+ "name": "retrospective-base",
+ "namespace": "@ZachBeta/claude-as-coach/retrospective-base",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/skills/retrospective-base",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/skills/retrospective-base/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

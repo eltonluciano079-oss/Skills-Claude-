@@ -1,0 +1,15 @@
+{
+ "id": "9b2023ad-13bc-4d25-a05d-22714dc90b6c",
+ "name": "apscheduler",
+ "namespace": "@bossjones/logging-lab/apscheduler",
+ "author": "bossjones",
+ "license": "mit",
+ "repo": "bossjones/logging-lab",
+ "source_url": "https://github.com/bossjones/logging-lab/tree/main/.claude/skills/apscheduler",
+ "raw_url": "https://raw.githubusercontent.com/bossjones/logging-lab/main/.claude/skills/apscheduler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

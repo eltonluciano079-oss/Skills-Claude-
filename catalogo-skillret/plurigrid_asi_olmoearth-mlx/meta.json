@@ -1,0 +1,15 @@
+{
+ "id": "7a72dc89-9026-4827-8388-c9819bd28c7d",
+ "name": "olmoearth-mlx",
+ "namespace": "@plurigrid/asi/olmoearth-mlx",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/olmoearth-mlx",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/olmoearth-mlx/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

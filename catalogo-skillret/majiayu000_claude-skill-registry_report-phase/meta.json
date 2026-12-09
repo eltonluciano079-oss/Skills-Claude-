@@ -1,0 +1,15 @@
+{
+ "id": "41086104-9ff2-4999-8aa6-73560529b985",
+ "name": "report-phase",
+ "namespace": "@majiayu000/claude-skill-registry/report-phase",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/report-phase",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/report-phase/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

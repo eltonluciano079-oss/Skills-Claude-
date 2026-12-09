@@ -1,0 +1,15 @@
+{
+ "id": "c1ae9699-a59e-4272-8ba0-e73d2cdcfa8c",
+ "name": "api-tracing",
+ "namespace": "@nexus-labs-automation/web-observability/api-tracing",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/api-tracing",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/api-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

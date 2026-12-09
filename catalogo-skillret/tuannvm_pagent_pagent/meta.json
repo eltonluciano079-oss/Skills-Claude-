@@ -1,0 +1,15 @@
+{
+ "id": "d254c472-d4a3-4910-8aea-77557abffbda",
+ "name": "pagent",
+ "namespace": "@tuannvm/pagent/pagent",
+ "author": "tuannvm",
+ "license": "mit",
+ "repo": "tuannvm/pagent",
+ "source_url": "https://github.com/tuannvm/pagent/tree/main/.claude/skills/pagent",
+ "raw_url": "https://raw.githubusercontent.com/tuannvm/pagent/main/.claude/skills/pagent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

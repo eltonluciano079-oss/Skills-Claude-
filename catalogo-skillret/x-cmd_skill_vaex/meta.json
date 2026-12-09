@@ -1,0 +1,15 @@
+{
+ "id": "ec292c15-c9bb-4b6e-8aeb-69b31d65b5a7",
+ "name": "vaex",
+ "namespace": "@x-cmd/skill/vaex",
+ "author": "x-cmd",
+ "license": "apache-2.0",
+ "repo": "x-cmd/skill",
+ "source_url": "https://github.com/x-cmd/skill/tree/main/data/k-dense-ai/vaex",
+ "raw_url": "https://raw.githubusercontent.com/x-cmd/skill/main/data/k-dense-ai/vaex/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

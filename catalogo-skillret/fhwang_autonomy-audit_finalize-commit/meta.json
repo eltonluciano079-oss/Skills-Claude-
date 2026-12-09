@@ -1,0 +1,15 @@
+{
+ "id": "98ce8665-a111-48e4-b3b6-be2a0b5f2623",
+ "name": "finalize-commit",
+ "namespace": "@fhwang/autonomy-audit/finalize-commit",
+ "author": "fhwang",
+ "license": "mit",
+ "repo": "fhwang/autonomy-audit",
+ "source_url": "https://github.com/fhwang/autonomy-audit/tree/main/.claude/skills/finalize-commit",
+ "raw_url": "https://raw.githubusercontent.com/fhwang/autonomy-audit/main/.claude/skills/finalize-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

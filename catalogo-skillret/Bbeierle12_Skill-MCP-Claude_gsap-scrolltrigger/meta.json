@@ -1,0 +1,15 @@
+{
+ "id": "7c92ca3b-426d-4a67-8269-cbd27911b233",
+ "name": "gsap-scrolltrigger",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/gsap-scrolltrigger",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/gsap-scrolltrigger",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/gsap-scrolltrigger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

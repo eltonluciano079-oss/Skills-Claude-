@@ -1,0 +1,15 @@
+{
+ "id": "6b6eb413-6696-4d1c-97a6-2db40aafe4d5",
+ "name": "site-reliability-engineer",
+ "namespace": "@erichowens/some_claude_skills/site-reliability-engineer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/site-reliability-engineer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/site-reliability-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

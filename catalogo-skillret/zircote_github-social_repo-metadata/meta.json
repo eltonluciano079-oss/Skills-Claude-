@@ -1,0 +1,15 @@
+{
+ "id": "f7e0800a-7fd4-4f48-bef7-0b2388254221",
+ "name": "Repository Metadata Generator",
+ "namespace": "@zircote/github-social/repo-metadata",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/github-social",
+ "source_url": "https://github.com/zircote/github-social/tree/main/skills/repo-metadata",
+ "raw_url": "https://raw.githubusercontent.com/zircote/github-social/main/skills/repo-metadata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

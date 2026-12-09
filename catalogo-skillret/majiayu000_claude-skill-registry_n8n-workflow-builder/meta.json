@@ -1,0 +1,15 @@
+{
+ "id": "b3f4f441-cf91-40cd-82ce-fd6c6eaf62bc",
+ "name": "n8n-workflow-builder",
+ "namespace": "@majiayu000/claude-skill-registry/n8n-workflow-builder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/n8n-workflow-builder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/n8n-workflow-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

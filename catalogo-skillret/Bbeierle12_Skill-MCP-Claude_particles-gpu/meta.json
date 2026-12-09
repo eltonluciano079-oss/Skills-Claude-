@@ -1,0 +1,15 @@
+{
+ "id": "0e94e68b-d44f-478c-ad6f-ab74f280e61c",
+ "name": "particles-gpu",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/particles-gpu",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/particles-gpu",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/particles-gpu/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f519a3a2-237d-4546-9620-87e1ab474966",
+ "name": "documentation-update",
+ "namespace": "@geoffjay/claude-plugins/documentation-update",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/claude-plugin/skills/documentation-update",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/claude-plugin/skills/documentation-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

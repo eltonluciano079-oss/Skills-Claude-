@@ -1,0 +1,15 @@
+{
+ "id": "dc167e6b-bbfa-407c-bd2c-ef7d37054484",
+ "name": "workflow/resolve-escalation",
+ "namespace": "@venikman/fpf-foundry/resolve-escalation",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/design/skills/workflow/resolve-escalation",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/design/skills/workflow/resolve-escalation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

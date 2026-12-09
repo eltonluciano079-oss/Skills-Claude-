@@ -1,0 +1,15 @@
+{
+ "id": "888b0383-ccf8-42c0-8eae-697f0b8a7481",
+ "name": "pact-backend-patterns",
+ "namespace": "@v4lheru/linkedin-comments-telegram/pact-backend-patterns",
+ "author": "v4lheru",
+ "license": "mit",
+ "repo": "v4lheru/linkedin-comments-telegram",
+ "source_url": "https://github.com/v4lheru/linkedin-comments-telegram/tree/main/.claude/skills/pact-backend-patterns",
+ "raw_url": "https://raw.githubusercontent.com/v4lheru/linkedin-comments-telegram/main/.claude/skills/pact-backend-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

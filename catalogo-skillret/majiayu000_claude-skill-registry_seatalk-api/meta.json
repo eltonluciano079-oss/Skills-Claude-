@@ -1,0 +1,15 @@
+{
+ "id": "bfedc0ad-ff9b-4400-a834-94ef66aecac0",
+ "name": "seatalk-api",
+ "namespace": "@majiayu000/claude-skill-registry/seatalk-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/seatalk-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/seatalk-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

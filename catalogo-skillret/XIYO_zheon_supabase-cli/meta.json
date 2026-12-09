@@ -1,0 +1,15 @@
+{
+ "id": "689bba2e-5f8a-42f9-aa25-ad974dcaff67",
+ "name": "supabase-cli",
+ "namespace": "@XIYO/zheon/supabase-cli",
+ "author": "XIYO",
+ "license": "mit",
+ "repo": "XIYO/zheon",
+ "source_url": "https://github.com/XIYO/zheon/tree/main/.claude/skills/supabase-cli",
+ "raw_url": "https://raw.githubusercontent.com/XIYO/zheon/main/.claude/skills/supabase-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

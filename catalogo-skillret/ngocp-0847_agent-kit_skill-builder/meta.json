@@ -1,0 +1,15 @@
+{
+ "id": "05611ddd-8f1b-4fcb-991c-7bcb76ac3560",
+ "name": "skill-builder",
+ "namespace": "@ngocp-0847/agent-kit/skill-builder",
+ "author": "ngocp-0847",
+ "license": "mit",
+ "repo": "ngocp-0847/agent-kit",
+ "source_url": "https://github.com/ngocp-0847/agent-kit/tree/master/templates/skills/skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/ngocp-0847/agent-kit/master/templates/skills/skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

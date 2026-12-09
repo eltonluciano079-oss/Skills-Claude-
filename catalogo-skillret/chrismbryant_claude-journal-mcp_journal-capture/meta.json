@@ -1,0 +1,15 @@
+{
+ "id": "cfdd89a2-1092-4eeb-98b3-e97ff56f9684",
+ "name": "journal-capture",
+ "namespace": "@chrismbryant/claude-journal-mcp/journal-capture",
+ "author": "chrismbryant",
+ "license": "mit",
+ "repo": "chrismbryant/claude-journal-mcp",
+ "source_url": "https://github.com/chrismbryant/claude-journal-mcp/tree/main/skills/journal-capture",
+ "raw_url": "https://raw.githubusercontent.com/chrismbryant/claude-journal-mcp/main/skills/journal-capture/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

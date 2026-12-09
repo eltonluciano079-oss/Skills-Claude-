@@ -1,0 +1,15 @@
+{
+ "id": "ed9b27c5-e1b1-4cad-a712-c9e49e1b376f",
+ "name": "react:components",
+ "namespace": "@google-labs-code/stitch-skills/react-components",
+ "author": "google-labs-code",
+ "license": "apache-2.0",
+ "repo": "google-labs-code/stitch-skills",
+ "source_url": "https://github.com/google-labs-code/stitch-skills/tree/main/skills/react-components",
+ "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/skills/react-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

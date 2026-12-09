@@ -1,0 +1,15 @@
+{
+ "id": "eee0eee1-ac12-49b8-b0f5-9ddf0ad314d5",
+ "name": "Playwright E2E Testing",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/playwright-e2e-testing-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/playwright-e2e-testing-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/playwright-e2e-testing-skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

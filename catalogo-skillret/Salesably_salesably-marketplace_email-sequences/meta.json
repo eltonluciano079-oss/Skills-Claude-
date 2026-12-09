@@ -1,0 +1,15 @@
+{
+ "id": "7081ee5a-3c3d-4696-8a4a-e7eccb9ff67d",
+ "name": "email-sequences",
+ "namespace": "@Salesably/salesably-marketplace/email-sequences",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/marketing-skills/skills/email-sequences",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/marketing-skills/skills/email-sequences/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

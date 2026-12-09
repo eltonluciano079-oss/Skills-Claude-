@@ -1,0 +1,15 @@
+{
+ "id": "2c8b2560-eda8-46fc-90a5-18af9f72a415",
+ "name": "Unity Scene Optimizer",
+ "namespace": "@Dev-GOM/claude-code-marketplace/unity-scene-optimizer",
+ "author": "Dev-GOM",
+ "license": "apache-2.0",
+ "repo": "Dev-GOM/claude-code-marketplace",
+ "source_url": "https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/unity-dev-toolkit/skills/unity-scene-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/Dev-GOM/claude-code-marketplace/main/plugins/unity-dev-toolkit/skills/unity-scene-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

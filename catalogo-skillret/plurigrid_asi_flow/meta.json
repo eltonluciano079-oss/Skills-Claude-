@@ -1,0 +1,15 @@
+{
+ "id": "02bf699b-0b6c-4f4f-a924-551a5c852dee",
+ "name": "flow",
+ "namespace": "@plurigrid/asi/flow",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/flow",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/flow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

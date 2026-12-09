@@ -1,0 +1,15 @@
+{
+ "id": "9fb656a2-10ec-4a62-9a09-2e953cc1a917",
+ "name": "graphql-mutations",
+ "namespace": "@jovermier/cc-stack-marketplace/graphql-mutations",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/cc-stack-marketplace",
+ "source_url": "https://github.com/jovermier/cc-stack-marketplace/tree/main/plugins/cc-graphql/skills/graphql-mutations",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/cc-stack-marketplace/main/plugins/cc-graphql/skills/graphql-mutations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

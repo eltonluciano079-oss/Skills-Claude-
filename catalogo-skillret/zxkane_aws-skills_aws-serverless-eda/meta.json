@@ -1,0 +1,15 @@
+{
+ "id": "d917b50d-a900-4bac-b6c4-d5585d9d9ef3",
+ "name": "aws-serverless-eda",
+ "namespace": "@zxkane/aws-skills/aws-serverless-eda",
+ "author": "zxkane",
+ "license": "mit",
+ "repo": "zxkane/aws-skills",
+ "source_url": "https://github.com/zxkane/aws-skills/tree/main/plugins/serverless-eda/skills/aws-serverless-eda",
+ "raw_url": "https://raw.githubusercontent.com/zxkane/aws-skills/main/plugins/serverless-eda/skills/aws-serverless-eda/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

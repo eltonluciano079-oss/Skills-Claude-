@@ -1,0 +1,15 @@
+{
+ "id": "7de0e824-f4f2-49ed-ba1e-ba7527425de3",
+ "name": "linting-codebase",
+ "namespace": "@LerianStudio/ring/linting-codebase",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/linting-codebase",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/linting-codebase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

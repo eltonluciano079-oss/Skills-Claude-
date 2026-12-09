@@ -1,0 +1,15 @@
+{
+ "id": "fa20de0c-4622-4a54-a049-dc63f447f207",
+ "name": "collaborating-with-claude-code",
+ "namespace": "@ZhenHuangLab/collaborating-with-claude-code/SKILL.md",
+ "author": "ZhenHuangLab",
+ "license": "mit",
+ "repo": "ZhenHuangLab/collaborating-with-claude-code",
+ "source_url": "https://github.com/ZhenHuangLab/collaborating-with-claude-code/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/ZhenHuangLab/collaborating-with-claude-code/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

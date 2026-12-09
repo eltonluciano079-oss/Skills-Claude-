@@ -1,0 +1,15 @@
+{
+ "id": "b92bd8eb-4b9e-4262-92b3-f5478866f737",
+ "name": "elisp",
+ "namespace": "@plurigrid/asi/elisp",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/elisp",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/elisp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

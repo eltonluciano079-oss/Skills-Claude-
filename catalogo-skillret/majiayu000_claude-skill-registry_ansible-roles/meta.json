@@ -1,0 +1,15 @@
+{
+ "id": "14b72403-ee2e-41d4-a39d-62b8dc88cf00",
+ "name": "ansible-roles",
+ "namespace": "@majiayu000/claude-skill-registry/ansible-roles",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ansible-roles",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ansible-roles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

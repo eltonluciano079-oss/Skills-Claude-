@@ -1,0 +1,15 @@
+{
+ "id": "9d4e7915-7b1d-4bec-ab9c-91fb3daac737",
+ "name": "awf-debug-tools",
+ "namespace": "@githubnext/gh-aw-firewall/awf-debug-tools",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw-firewall",
+ "source_url": "https://github.com/githubnext/gh-aw-firewall/tree/main/.claude/skills/awf-debug-tools",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw-firewall/main/.claude/skills/awf-debug-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

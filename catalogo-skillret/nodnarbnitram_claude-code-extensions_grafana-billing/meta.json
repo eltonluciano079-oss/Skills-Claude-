@@ -1,0 +1,15 @@
+{
+ "id": "a5de18cd-d1fa-408c-b87c-21f0a48c2222",
+ "name": "grafana-billing",
+ "namespace": "@nodnarbnitram/claude-code-extensions/grafana-billing",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/grafana-billing",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/grafana-billing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

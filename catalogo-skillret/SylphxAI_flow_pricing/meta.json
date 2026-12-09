@@ -1,0 +1,15 @@
+{
+ "id": "87f8d6df-075e-4475-bd9d-e31be79a33f1",
+ "name": "pricing",
+ "namespace": "@SylphxAI/flow/pricing",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/pricing",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/pricing/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

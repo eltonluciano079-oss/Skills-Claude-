@@ -1,0 +1,15 @@
+{
+ "id": "0295f67e-bfe0-4a60-be67-312a37840f79",
+ "name": "doc-validator",
+ "namespace": "@poindexter12/waypoint/doc-validator",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/waypoint",
+ "source_url": "https://github.com/poindexter12/waypoint/tree/main/claire/skills/doc-validator",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/waypoint/main/claire/skills/doc-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

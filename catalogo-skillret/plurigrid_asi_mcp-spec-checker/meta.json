@@ -1,0 +1,15 @@
+{
+ "id": "0a0d6dd2-864f-4a1a-91ae-306d74bbbbc9",
+ "name": "mcp-spec-checker",
+ "namespace": "@plurigrid/asi/mcp-spec-checker",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/mcp-spec-checker",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/mcp-spec-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

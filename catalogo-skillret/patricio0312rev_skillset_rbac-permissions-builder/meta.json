@@ -1,0 +1,15 @@
+{
+ "id": "f4c0bdd8-4d0c-4c0c-92cd-f0ef89dcf60d",
+ "name": "rbac-permissions-builder",
+ "namespace": "@patricio0312rev/skillset/rbac-permissions-builder",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/backend/rbac-permissions-builder",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/backend/rbac-permissions-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "462b1506-d08a-44d0-82db-82b7f22c1bbc",
+ "name": "reviewing-Objectstar",
+ "namespace": "@JohnnyVicious/objectstar-skill/ostar",
+ "author": "JohnnyVicious",
+ "license": "apache-2.0",
+ "repo": "JohnnyVicious/objectstar-skill",
+ "source_url": "https://github.com/JohnnyVicious/objectstar-skill/tree/main/.claude/skills/ostar",
+ "raw_url": "https://raw.githubusercontent.com/JohnnyVicious/objectstar-skill/main/.claude/skills/ostar/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

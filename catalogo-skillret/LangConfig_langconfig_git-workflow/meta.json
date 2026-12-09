@@ -1,0 +1,15 @@
+{
+ "id": "799a8bff-9eb0-452e-a44c-7a7af0515405",
+ "name": "git-workflow",
+ "namespace": "@LangConfig/langconfig/git-workflow",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

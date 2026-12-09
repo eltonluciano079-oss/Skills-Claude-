@@ -1,0 +1,15 @@
+{
+ "id": "345fb7e4-d30c-412a-91b2-dfd91a743660",
+ "name": "Fluxwing Screenshot Importer",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-screenshot-importer",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-screenshot-importer",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-screenshot-importer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

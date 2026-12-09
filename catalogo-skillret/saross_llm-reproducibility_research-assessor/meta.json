@@ -1,0 +1,15 @@
+{
+ "id": "718e05b8-6a3e-45e2-9ca2-a770bcb24c64",
+ "name": "research-assessor",
+ "namespace": "@saross/llm-reproducibility/research-assessor",
+ "author": "saross",
+ "license": "apache-2.0",
+ "repo": "saross/llm-reproducibility",
+ "source_url": "https://github.com/saross/llm-reproducibility/tree/main/archive/extraction-system-skill-duplicate/research-assessor",
+ "raw_url": "https://raw.githubusercontent.com/saross/llm-reproducibility/main/archive/extraction-system-skill-duplicate/research-assessor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

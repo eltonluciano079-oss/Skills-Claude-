@@ -1,0 +1,15 @@
+{
+ "id": "3ab543f6-7c0f-412d-9074-6dd47785b703",
+ "name": "firestore-service",
+ "namespace": "@janisto/fastapi-playground/firestore-service",
+ "author": "janisto",
+ "license": "mit",
+ "repo": "janisto/fastapi-playground",
+ "source_url": "https://github.com/janisto/fastapi-playground/tree/main/.github/skills/firestore-service",
+ "raw_url": "https://raw.githubusercontent.com/janisto/fastapi-playground/main/.github/skills/firestore-service/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d234d879-cc7c-49ce-a7e1-3ba716eb0f8d",
+ "name": "vscode_integration",
+ "namespace": "@Zazzles2908/Mini-Agent_ACP/vscode_integration",
+ "author": "Zazzles2908",
+ "license": "mit",
+ "repo": "Zazzles2908/Mini-Agent_ACP",
+ "source_url": "https://github.com/Zazzles2908/Mini-Agent_ACP/tree/main/mini_agent/skills/vscode_integration",
+ "raw_url": "https://raw.githubusercontent.com/Zazzles2908/Mini-Agent_ACP/main/mini_agent/skills/vscode_integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

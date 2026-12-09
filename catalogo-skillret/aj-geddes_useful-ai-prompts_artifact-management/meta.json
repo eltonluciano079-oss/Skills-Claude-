@@ -1,0 +1,15 @@
+{
+ "id": "2c80ad00-963c-41ca-a675-be4a4371d6cb",
+ "name": "artifact-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/artifact-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/artifact-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/artifact-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

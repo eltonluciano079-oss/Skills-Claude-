@@ -1,0 +1,15 @@
+{
+ "id": "ca031867-bd43-4a88-a304-d1fe749162c2",
+ "name": "bom-generator",
+ "namespace": "@wedsamuel1230/arduino-skills/bom-generator",
+ "author": "wedsamuel1230",
+ "license": "mit",
+ "repo": "wedsamuel1230/arduino-skills",
+ "source_url": "https://github.com/wedsamuel1230/arduino-skills/tree/main/skills/bom-generator",
+ "raw_url": "https://raw.githubusercontent.com/wedsamuel1230/arduino-skills/main/skills/bom-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "systems"
+}

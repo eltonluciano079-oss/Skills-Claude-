@@ -1,0 +1,15 @@
+{
+ "id": "02ed87b3-e969-4525-8806-1b481c25358d",
+ "name": "gtm-wizard-architecture",
+ "namespace": "@MathewJoseph1993/gtm-wizard/gtm-wizard-architecture",
+ "author": "MathewJoseph1993",
+ "license": "mit",
+ "repo": "MathewJoseph1993/gtm-wizard",
+ "source_url": "https://github.com/MathewJoseph1993/gtm-wizard/tree/main/.claude/skills/gtm-wizard-architecture",
+ "raw_url": "https://raw.githubusercontent.com/MathewJoseph1993/gtm-wizard/main/.claude/skills/gtm-wizard-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

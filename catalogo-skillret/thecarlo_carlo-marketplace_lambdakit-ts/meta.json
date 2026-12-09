@@ -1,0 +1,15 @@
+{
+ "id": "3b0cf4f7-d1de-47fa-8268-af9ba9c90581",
+ "name": "lambdakit-ts",
+ "namespace": "@thecarlo/carlo-marketplace/lambdakit-ts",
+ "author": "thecarlo",
+ "license": "mit",
+ "repo": "thecarlo/carlo-marketplace",
+ "source_url": "https://github.com/thecarlo/carlo-marketplace/tree/master/plugins/lambdakit-ts/skills/lambdakit-ts",
+ "raw_url": "https://raw.githubusercontent.com/thecarlo/carlo-marketplace/master/plugins/lambdakit-ts/skills/lambdakit-ts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

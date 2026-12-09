@@ -1,0 +1,15 @@
+{
+ "id": "5ff444e9-ff9f-4b1e-9485-fb9d2ed34d20",
+ "name": "boundary-value-problems",
+ "namespace": "@parcadei/Continuous-Claude-v3/boundary-value-problems",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/odes-pdes/boundary-value-problems",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/odes-pdes/boundary-value-problems/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

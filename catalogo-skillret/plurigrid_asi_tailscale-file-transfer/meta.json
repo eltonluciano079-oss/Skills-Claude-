@@ -1,0 +1,15 @@
+{
+ "id": "638bdc82-ba4b-435e-a498-d2687a6c0a7d",
+ "name": "tailscale-file-transfer",
+ "namespace": "@plurigrid/asi/tailscale-file-transfer",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/tailscale-file-transfer",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/tailscale-file-transfer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

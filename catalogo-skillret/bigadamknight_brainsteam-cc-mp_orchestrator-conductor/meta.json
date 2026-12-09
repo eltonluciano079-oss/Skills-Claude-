@@ -1,0 +1,15 @@
+{
+ "id": "76e13077-8257-4f66-9983-a775e1fbc8e5",
+ "name": "orchestrator-conductor",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/orchestrator-conductor",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/orchestrator-conductor",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/orchestrator-conductor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

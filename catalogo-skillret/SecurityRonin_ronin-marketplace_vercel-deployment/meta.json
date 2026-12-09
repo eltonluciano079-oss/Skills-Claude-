@@ -1,0 +1,15 @@
+{
+ "id": "adff65d5-81fa-4b8d-9137-563c42e7d256",
+ "name": "vercel-deployment",
+ "namespace": "@SecurityRonin/ronin-marketplace/vercel-deployment",
+ "author": "SecurityRonin",
+ "license": "mit",
+ "repo": "SecurityRonin/ronin-marketplace",
+ "source_url": "https://github.com/SecurityRonin/ronin-marketplace/tree/main/plugins/deployment-skills/skills/vercel-deployment",
+ "raw_url": "https://raw.githubusercontent.com/SecurityRonin/ronin-marketplace/main/plugins/deployment-skills/skills/vercel-deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

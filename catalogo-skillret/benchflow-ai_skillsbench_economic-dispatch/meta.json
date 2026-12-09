@@ -1,0 +1,15 @@
+{
+ "id": "93495131-805b-45ec-ab41-d43faf1c0bf1",
+ "name": "economic-dispatch",
+ "namespace": "@benchflow-ai/skillsbench/economic-dispatch",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/energy-market-pricing/environment/skills/economic-dispatch",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/energy-market-pricing/environment/skills/economic-dispatch/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

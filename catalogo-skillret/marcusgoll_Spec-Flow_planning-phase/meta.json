@@ -1,0 +1,15 @@
+{
+ "id": "9678a956-d524-4097-b733-3002fb875af3",
+ "name": "planning-phase",
+ "namespace": "@marcusgoll/Spec-Flow/planning-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/planning-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/planning-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

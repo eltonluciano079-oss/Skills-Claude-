@@ -1,0 +1,15 @@
+{
+ "id": "7a0e2baf-42a9-4965-a548-0b6e27a6afdb",
+ "name": "security-scan-local",
+ "namespace": "@gar-ai/mallorn/security-scan-local",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/security-scan-local",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/security-scan-local/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

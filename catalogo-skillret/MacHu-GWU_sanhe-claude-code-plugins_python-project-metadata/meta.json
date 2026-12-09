@@ -1,0 +1,15 @@
+{
+ "id": "bccffbb5-3a59-4aae-a7a5-f939bef40754",
+ "name": "python-project-metadata",
+ "namespace": "@MacHu-GWU/sanhe-claude-code-plugins/python-project-metadata",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/sanhe-claude-code-plugins",
+ "source_url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins/tree/main/plugins/python/sanhe-py-best-practices/skills/python-project-metadata",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/sanhe-claude-code-plugins/main/plugins/python/sanhe-py-best-practices/skills/python-project-metadata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

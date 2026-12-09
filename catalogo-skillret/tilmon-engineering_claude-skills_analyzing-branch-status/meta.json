@@ -1,0 +1,15 @@
+{
+ "id": "9bdb267f-871a-4257-b69f-de8de7976655",
+ "name": "analyzing-branch-status",
+ "namespace": "@tilmon-engineering/claude-skills/analyzing-branch-status",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/analyzing-branch-status",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/analyzing-branch-status/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

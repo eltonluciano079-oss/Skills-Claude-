@@ -1,0 +1,15 @@
+{
+ "id": "4c8f2cb3-6830-4c64-81da-e272b63581d6",
+ "name": "github-initiative-pulse",
+ "namespace": "@athola/claude-night-market/github-initiative-pulse",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/minister/skills/github-initiative-pulse",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/minister/skills/github-initiative-pulse/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b5697dd6-b4c4-4054-bc08-2d1b4eafb0a5",
+ "name": "adr-roadmap",
+ "namespace": "@majiayu000/claude-skill-registry/adr-roadmap",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/adr-roadmap",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/adr-roadmap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

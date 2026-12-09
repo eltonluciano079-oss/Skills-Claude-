@@ -1,0 +1,15 @@
+{
+ "id": "9cc9b0a8-bf45-4ef1-becd-a45c4fdb731d",
+ "name": "security-audit",
+ "namespace": "@Consiliency/treesitter-chunker/security-audit",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/security-audit",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/security-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

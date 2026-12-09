@@ -1,0 +1,15 @@
+{
+ "id": "1d727d95-24fd-47a0-8421-5d9756b43ab6",
+ "name": "ticketmaster-api",
+ "namespace": "@aeonbridge/ab-anthropic-claude-skills/ticketmaster",
+ "author": "aeonbridge",
+ "license": "mit",
+ "repo": "aeonbridge/ab-anthropic-claude-skills",
+ "source_url": "https://github.com/aeonbridge/ab-anthropic-claude-skills/tree/main/output/ticketmaster",
+ "raw_url": "https://raw.githubusercontent.com/aeonbridge/ab-anthropic-claude-skills/main/output/ticketmaster/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

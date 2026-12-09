@@ -1,0 +1,15 @@
+{
+ "id": "0a9ad061-7662-49f9-ae0d-a35c7757738b",
+ "name": "add-dependency",
+ "namespace": "@AnySoftKeyboard/janus/add-dependency",
+ "author": "AnySoftKeyboard",
+ "license": "apache-2.0",
+ "repo": "AnySoftKeyboard/janus",
+ "source_url": "https://github.com/AnySoftKeyboard/janus/tree/main/.claude/skills/add-dependency",
+ "raw_url": "https://raw.githubusercontent.com/AnySoftKeyboard/janus/main/.claude/skills/add-dependency/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

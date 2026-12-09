@@ -1,0 +1,15 @@
+{
+ "id": "b3b214f8-4465-48fc-a4a1-d3214e148202",
+ "name": "exa-answer",
+ "namespace": "@benjaminjackson/exa-skills/answer",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/exa-skills",
+ "source_url": "https://github.com/benjaminjackson/exa-skills/tree/main/exa-core/skills/answer",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/exa-skills/main/exa-core/skills/answer/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

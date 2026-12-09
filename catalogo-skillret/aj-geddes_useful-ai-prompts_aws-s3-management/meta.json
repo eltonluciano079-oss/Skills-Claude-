@@ -1,0 +1,15 @@
+{
+ "id": "cfba1fb4-5e41-4f24-b162-3ff1933f70e0",
+ "name": "aws-s3-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/aws-s3-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/aws-s3-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/aws-s3-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

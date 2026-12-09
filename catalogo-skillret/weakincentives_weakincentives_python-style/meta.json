@@ -1,0 +1,15 @@
+{
+ "id": "034370c5-e28a-47ff-9646-0b2680804209",
+ "name": "python-style",
+ "namespace": "@weakincentives/weakincentives/python-style",
+ "author": "weakincentives",
+ "license": "apache-2.0",
+ "repo": "weakincentives/weakincentives",
+ "source_url": "https://github.com/weakincentives/weakincentives/tree/main/demo-skills/python-style",
+ "raw_url": "https://raw.githubusercontent.com/weakincentives/weakincentives/main/demo-skills/python-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

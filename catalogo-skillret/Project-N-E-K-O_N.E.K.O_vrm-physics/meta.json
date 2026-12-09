@@ -1,0 +1,15 @@
+{
+ "id": "172cb0db-ac9b-4198-9c86-8d15301efc2d",
+ "name": "vrm-springbone-physics",
+ "namespace": "@Project-N-E-K-O/N.E.K.O/vrm-physics",
+ "author": "Project-N-E-K-O",
+ "license": "mit",
+ "repo": "Project-N-E-K-O/N.E.K.O",
+ "source_url": "https://github.com/Project-N-E-K-O/N.E.K.O/tree/main/.agent/skills/vrm-physics",
+ "raw_url": "https://raw.githubusercontent.com/Project-N-E-K-O/N.E.K.O/main/.agent/skills/vrm-physics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1ce5a625-5832-4141-836b-6c3e0a7e1942",
+ "name": "convex-development",
+ "namespace": "@majiayu000/claude-skill-registry/convex-development",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/convex-development",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/convex-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

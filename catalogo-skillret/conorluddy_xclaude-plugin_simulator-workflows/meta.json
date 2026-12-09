@@ -1,0 +1,15 @@
+{
+ "id": "e5299931-f7cf-43de-8b69-f5bc7219b6ac",
+ "name": "simulator-workflows",
+ "namespace": "@conorluddy/xclaude-plugin/simulator-workflows",
+ "author": "conorluddy",
+ "license": "mit",
+ "repo": "conorluddy/xclaude-plugin",
+ "source_url": "https://github.com/conorluddy/xclaude-plugin/tree/main/skills/simulator-workflows",
+ "raw_url": "https://raw.githubusercontent.com/conorluddy/xclaude-plugin/main/skills/simulator-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "mobile"
+}

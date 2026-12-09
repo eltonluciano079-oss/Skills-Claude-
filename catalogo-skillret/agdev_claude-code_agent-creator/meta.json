@@ -1,0 +1,15 @@
+{
+ "id": "be6cf653-6095-49f1-b0f1-8a2b91565582",
+ "name": "agent-creator",
+ "namespace": "@agdev/claude-code/agent-creator",
+ "author": "agdev",
+ "license": "mit",
+ "repo": "agdev/claude-code",
+ "source_url": "https://github.com/agdev/claude-code/tree/main/skills/agent-creator",
+ "raw_url": "https://raw.githubusercontent.com/agdev/claude-code/main/skills/agent-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

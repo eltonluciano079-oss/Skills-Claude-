@@ -1,0 +1,15 @@
+{
+ "id": "cc470633-5fc6-413e-a4a8-65d5b5ddbbe9",
+ "name": "axiom-cloud-sync-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-cloud-sync-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-cloud-sync-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-cloud-sync-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "mobile"
+}

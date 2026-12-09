@@ -1,0 +1,15 @@
+{
+ "id": "a1d69817-b4b5-4233-bdc2-de6d829972a6",
+ "name": "router-stats",
+ "namespace": "@0xrdan/claude-router/router-stats",
+ "author": "0xrdan",
+ "license": "mit",
+ "repo": "0xrdan/claude-router",
+ "source_url": "https://github.com/0xrdan/claude-router/tree/main/.claude-plugin/skills/router-stats",
+ "raw_url": "https://raw.githubusercontent.com/0xrdan/claude-router/main/.claude-plugin/skills/router-stats/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

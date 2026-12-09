@@ -1,0 +1,15 @@
+{
+ "id": "22c7fb47-4241-40d1-957c-7bc278fd22e6",
+ "name": "room",
+ "namespace": "@SimHacker/moollm/room",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/room",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/room/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

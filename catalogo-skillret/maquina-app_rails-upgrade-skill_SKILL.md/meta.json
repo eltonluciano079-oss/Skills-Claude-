@@ -1,0 +1,15 @@
+{
+ "id": "141b4e83-a346-48c0-b5f9-81ca33c5a5ed",
+ "name": "rails-upgrade-assistant",
+ "namespace": "@maquina-app/rails-upgrade-skill/SKILL.md",
+ "author": "maquina-app",
+ "license": "mit",
+ "repo": "maquina-app/rails-upgrade-skill",
+ "source_url": "https://github.com/maquina-app/rails-upgrade-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/maquina-app/rails-upgrade-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

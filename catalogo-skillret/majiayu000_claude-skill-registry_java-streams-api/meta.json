@@ -1,0 +1,15 @@
+{
+ "id": "762455e3-0205-4a45-b8c5-53fb09fea6ea",
+ "name": "java-streams-api",
+ "namespace": "@majiayu000/claude-skill-registry/java-streams-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/java-streams-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/java-streams-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

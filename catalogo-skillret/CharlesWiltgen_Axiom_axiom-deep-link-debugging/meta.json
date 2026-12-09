@@ -1,0 +1,15 @@
+{
+ "id": "3cb59565-d15a-4be2-a7db-eaf4ccfd57cd",
+ "name": "axiom-deep-link-debugging",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-deep-link-debugging",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-deep-link-debugging",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-deep-link-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

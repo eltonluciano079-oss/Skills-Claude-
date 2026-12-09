@@ -1,0 +1,15 @@
+{
+ "id": "2f1f7b22-dd85-42b7-add8-efd4d68e96bc",
+ "name": "frontend-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/frontend-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/frontend-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1be2b3e2-8a87-412b-bc53-6b7de7908970",
+ "name": "ai-doc-first-framework",
+ "namespace": "@arcaneum/ai-doc-first-dev-template/.ai",
+ "author": "arcaneum",
+ "license": "mit",
+ "repo": "arcaneum/ai-doc-first-dev-template",
+ "source_url": "https://github.com/arcaneum/ai-doc-first-dev-template/tree/master/.ai",
+ "raw_url": "https://raw.githubusercontent.com/arcaneum/ai-doc-first-dev-template/master/.ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

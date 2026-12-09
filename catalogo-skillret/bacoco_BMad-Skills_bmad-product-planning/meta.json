@@ -1,0 +1,15 @@
+{
+ "id": "fa845f65-5e49-4b8d-8c88-3933a9ea2069",
+ "name": "bmad-product-planning",
+ "namespace": "@bacoco/BMad-Skills/bmad-product-planning",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-product-planning",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-product-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

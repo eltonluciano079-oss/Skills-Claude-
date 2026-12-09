@@ -1,0 +1,15 @@
+{
+ "id": "83d7a72e-ca93-48b0-9ab8-d05b1c8ead29",
+ "name": "design-thinking",
+ "namespace": "@melodic-software/claude-code-plugins/design-thinking",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/design-thinking",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/design-thinking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

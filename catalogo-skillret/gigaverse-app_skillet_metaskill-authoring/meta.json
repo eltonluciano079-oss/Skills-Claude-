@@ -1,0 +1,15 @@
+{
+ "id": "7f8c3f91-4043-4b87-a930-19dd9b4f1b4f",
+ "name": "metaskill-authoring",
+ "namespace": "@gigaverse-app/skillet/metaskill-authoring",
+ "author": "gigaverse-app",
+ "license": "mit",
+ "repo": "gigaverse-app/skillet",
+ "source_url": "https://github.com/gigaverse-app/skillet/tree/main/metaskill/skills/metaskill-authoring",
+ "raw_url": "https://raw.githubusercontent.com/gigaverse-app/skillet/main/metaskill/skills/metaskill-authoring/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

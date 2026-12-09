@@ -1,0 +1,15 @@
+{
+ "id": "4e39ed64-9393-462f-9ea2-3d76103110fe",
+ "name": "gitlab",
+ "namespace": "@lucacri/Claude-Gitlab-documentation/gitlab",
+ "author": "lucacri",
+ "license": "apache-2.0",
+ "repo": "lucacri/Claude-Gitlab-documentation",
+ "source_url": "https://github.com/lucacri/Claude-Gitlab-documentation/tree/main/gitlab-documentation-skill/skills/gitlab",
+ "raw_url": "https://raw.githubusercontent.com/lucacri/Claude-Gitlab-documentation/main/gitlab-documentation-skill/skills/gitlab/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

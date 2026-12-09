@@ -1,0 +1,15 @@
+{
+ "id": "a1b28142-10be-4b27-ad6d-15a19901c8fe",
+ "name": "aws-rds-database",
+ "namespace": "@aj-geddes/useful-ai-prompts/aws-rds-database",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/aws-rds-database",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/aws-rds-database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "database",
+ "domain": "database"
+}

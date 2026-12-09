@@ -1,0 +1,15 @@
+{
+ "id": "d73c8e9c-10d9-4351-b019-9606ce929377",
+ "name": "sales-forecast-builder",
+ "namespace": "@OneWave-AI/claude-skills/sales-forecast-builder",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-forecast-builder",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-forecast-builder/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dbac7a0f-1f50-4722-b839-286cef0036a8",
+ "name": "legislative-flattener",
+ "namespace": "@cri-matthew/legislative-flattener-skill/SKILL.md",
+ "author": "cri-matthew",
+ "license": "mit",
+ "repo": "cri-matthew/legislative-flattener-skill",
+ "source_url": "https://github.com/cri-matthew/legislative-flattener-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/cri-matthew/legislative-flattener-skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3807c97f-6096-4f76-8d2b-254b817e6238",
+ "name": "qlty-check",
+ "namespace": "@parcadei/Continuous-Claude-v2/qlty-check",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v2",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v2/tree/main/.claude/skills/qlty-check",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v2/main/.claude/skills/qlty-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

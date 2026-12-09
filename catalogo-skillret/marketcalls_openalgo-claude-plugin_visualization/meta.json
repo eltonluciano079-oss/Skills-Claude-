@@ -1,0 +1,15 @@
+{
+ "id": "a2bfd564-3c21-48d1-b19d-ec2cdb07197c",
+ "name": "visualization",
+ "namespace": "@marketcalls/openalgo-claude-plugin/visualization",
+ "author": "marketcalls",
+ "license": "mit",
+ "repo": "marketcalls/openalgo-claude-plugin",
+ "source_url": "https://github.com/marketcalls/openalgo-claude-plugin/tree/main/plugins/openalgo-python/skills/visualization",
+ "raw_url": "https://raw.githubusercontent.com/marketcalls/openalgo-claude-plugin/main/plugins/openalgo-python/skills/visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

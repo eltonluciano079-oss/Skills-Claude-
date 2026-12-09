@@ -1,0 +1,15 @@
+{
+ "id": "315c02a2-d23e-4b9e-bb94-40473e7aad28",
+ "name": "nowait-reasoning-optimizer",
+ "namespace": "@davila7/claude-code-templates/nowait",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/productivity/nowait",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/productivity/nowait/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

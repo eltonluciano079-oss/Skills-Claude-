@@ -1,0 +1,15 @@
+{
+ "id": "2a1bb3ae-118e-4cfe-9bb1-7362479fbb97",
+ "name": "pr-review",
+ "namespace": "@jamesjlundin/full-stack-web-and-mobile-template/pr-review",
+ "author": "jamesjlundin",
+ "license": "mit",
+ "repo": "jamesjlundin/full-stack-web-and-mobile-template",
+ "source_url": "https://github.com/jamesjlundin/full-stack-web-and-mobile-template/tree/main/.claude/skills/pr-review",
+ "raw_url": "https://raw.githubusercontent.com/jamesjlundin/full-stack-web-and-mobile-template/main/.claude/skills/pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

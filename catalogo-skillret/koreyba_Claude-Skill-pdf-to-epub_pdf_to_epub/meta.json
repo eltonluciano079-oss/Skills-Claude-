@@ -1,0 +1,15 @@
+{
+ "id": "f479e5a4-74a5-4e9e-ba8b-e23caa779104",
+ "name": "convert-pdf-to-epub",
+ "namespace": "@koreyba/Claude-Skill-pdf-to-epub/pdf_to_epub",
+ "author": "koreyba",
+ "license": "mit",
+ "repo": "koreyba/Claude-Skill-pdf-to-epub",
+ "source_url": "https://github.com/koreyba/Claude-Skill-pdf-to-epub/tree/master/pdf_to_epub",
+ "raw_url": "https://raw.githubusercontent.com/koreyba/Claude-Skill-pdf-to-epub/master/pdf_to_epub/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

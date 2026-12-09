@@ -1,0 +1,15 @@
+{
+ "id": "05a90b24-98b6-44eb-8a91-df932bb3906f",
+ "name": "api-design",
+ "namespace": "@majiayu000/claude-arsenal/api-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/api-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

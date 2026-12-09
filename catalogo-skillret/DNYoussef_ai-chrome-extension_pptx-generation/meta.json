@@ -1,0 +1,15 @@
+{
+ "id": "c4cb6c30-6de1-41dd-b59a-25d8965f8f5d",
+ "name": "pptx-generation",
+ "namespace": "@DNYoussef/ai-chrome-extension/pptx-generation",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/pptx-generation",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/pptx-generation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

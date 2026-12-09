@@ -1,0 +1,15 @@
+{
+ "id": "26f2913a-7152-43eb-b6eb-eca257d65bef",
+ "name": "granola",
+ "namespace": "@varadhjain/granola-claude-plugin/granola",
+ "author": "varadhjain",
+ "license": "mit",
+ "repo": "varadhjain/granola-claude-plugin",
+ "source_url": "https://github.com/varadhjain/granola-claude-plugin/tree/main/skills/granola",
+ "raw_url": "https://raw.githubusercontent.com/varadhjain/granola-claude-plugin/main/skills/granola/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

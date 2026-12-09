@@ -1,0 +1,15 @@
+{
+ "id": "fcb8f48d-33e7-429d-a513-4ba8167332c8",
+ "name": "architect",
+ "namespace": "@wtthornton/TappsCodingAgents/architect",
+ "author": "wtthornton",
+ "license": "mit",
+ "repo": "wtthornton/TappsCodingAgents",
+ "source_url": "https://github.com/wtthornton/TappsCodingAgents/tree/main/.claude/skills/architect",
+ "raw_url": "https://raw.githubusercontent.com/wtthornton/TappsCodingAgents/main/.claude/skills/architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

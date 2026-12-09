@@ -1,0 +1,15 @@
+{
+ "id": "ed510858-1b27-40cf-b0d9-ee8ff273b391",
+ "name": "nodejs-package-json",
+ "namespace": "@majiayu000/claude-skill-registry/nodejs-package-json",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/nodejs-package-json",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/nodejs-package-json/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

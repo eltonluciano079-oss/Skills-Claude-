@@ -1,0 +1,15 @@
+{
+ "id": "7da7dbd9-41e5-4e8b-9ba8-35275e11487a",
+ "name": "c4-modeling",
+ "namespace": "@Consiliency/treesitter-chunker/c4-modeling",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/c4-modeling",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/c4-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

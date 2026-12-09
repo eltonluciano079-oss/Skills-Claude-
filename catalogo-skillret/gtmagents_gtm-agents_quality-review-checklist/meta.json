@@ -1,0 +1,15 @@
+{
+ "id": "5288c841-3e49-4a87-8d21-3070102463ac",
+ "name": "quality-review-checklist",
+ "namespace": "@gtmagents/gtm-agents/quality-review-checklist",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/technical-writing/skills/quality-review-checklist",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/technical-writing/skills/quality-review-checklist/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

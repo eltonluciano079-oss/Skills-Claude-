@@ -1,0 +1,15 @@
+{
+ "id": "ed2fbc01-20c4-46b8-9c4e-30ad91535c4d",
+ "name": "prompt-optimizer",
+ "namespace": "@staruhub/ClaudeSkills/prompt-optimizer",
+ "author": "staruhub",
+ "license": "mit",
+ "repo": "staruhub/ClaudeSkills",
+ "source_url": "https://github.com/staruhub/ClaudeSkills/tree/main/skills/prompt-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/staruhub/ClaudeSkills/main/skills/prompt-optimizer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

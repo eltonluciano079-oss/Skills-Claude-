@@ -1,0 +1,15 @@
+{
+ "id": "f7716945-f279-47bf-97e8-1814764fdb1c",
+ "name": "td-resample",
+ "namespace": "@teradata-labs/claude-cookbooks/td-resample",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-resample",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-resample/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

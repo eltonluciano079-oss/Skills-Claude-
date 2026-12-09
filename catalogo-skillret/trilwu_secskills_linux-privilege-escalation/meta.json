@@ -1,0 +1,15 @@
+{
+ "id": "31991c1d-a7c2-486b-95ce-d276c7eae330",
+ "name": "escalating-linux-privileges",
+ "namespace": "@trilwu/secskills/linux-privilege-escalation",
+ "author": "trilwu",
+ "license": "mit",
+ "repo": "trilwu/secskills",
+ "source_url": "https://github.com/trilwu/secskills/tree/main/secskills/skills/linux-privilege-escalation",
+ "raw_url": "https://raw.githubusercontent.com/trilwu/secskills/main/secskills/skills/linux-privilege-escalation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

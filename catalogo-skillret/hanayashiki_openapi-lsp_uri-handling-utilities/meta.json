@@ -1,0 +1,15 @@
+{
+ "id": "5ff3c267-992c-4437-9276-43bb68f64277",
+ "name": "uri-handling-utilities",
+ "namespace": "@hanayashiki/openapi-lsp/uri-handling-utilities",
+ "author": "hanayashiki",
+ "license": "mit",
+ "repo": "hanayashiki/openapi-lsp",
+ "source_url": "https://github.com/hanayashiki/openapi-lsp/tree/master/.claude/skills/uri-handling-utilities",
+ "raw_url": "https://raw.githubusercontent.com/hanayashiki/openapi-lsp/master/.claude/skills/uri-handling-utilities/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

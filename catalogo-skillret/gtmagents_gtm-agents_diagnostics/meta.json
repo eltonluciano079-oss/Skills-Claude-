@@ -1,0 +1,15 @@
+{
+ "id": "ef7550bf-3db9-48f4-9f71-58524860e03c",
+ "name": "diagnostics",
+ "namespace": "@gtmagents/gtm-agents/diagnostics",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/seo-workflow-orchestration/skills/diagnostics",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/seo-workflow-orchestration/skills/diagnostics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

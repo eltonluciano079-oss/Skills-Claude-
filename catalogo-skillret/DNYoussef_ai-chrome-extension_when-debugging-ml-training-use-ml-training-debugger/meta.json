@@ -1,0 +1,15 @@
+{
+ "id": "ed046743-98f6-4ae0-a7b6-72bb9462e5c0",
+ "name": "when-debugging-ml-training-use-ml-training-debugger",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-debugging-ml-training-use-ml-training-debugger",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/machine-learning/when-debugging-ml-training-use-ml-training-debugger",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/machine-learning/when-debugging-ml-training-use-ml-training-debugger/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

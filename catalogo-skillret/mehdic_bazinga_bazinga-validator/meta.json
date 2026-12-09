@@ -1,0 +1,15 @@
+{
+ "id": "a4a5a268-98d6-4e12-b380-0c9599e75e69",
+ "name": "bazinga-validator",
+ "namespace": "@mehdic/bazinga/bazinga-validator",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/bazinga-validator",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/bazinga-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

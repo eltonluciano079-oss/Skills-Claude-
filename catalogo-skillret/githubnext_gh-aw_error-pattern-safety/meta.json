@@ -1,0 +1,15 @@
+{
+ "id": "cf6b6f9f-1ede-451b-9a54-a1f3b832dadd",
+ "name": "error-pattern-safety",
+ "namespace": "@githubnext/gh-aw/error-pattern-safety",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/error-pattern-safety",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/error-pattern-safety/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9c92bbe4-28ee-4b69-9937-e917a4f7be44",
+ "name": "monitor-sessions",
+ "namespace": "@teradata-labs/claude-cookbooks/monitor-sessions",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/operations/workloadmanagement/monitoring/monitor-sessions",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/operations/workloadmanagement/monitoring/monitor-sessions/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "db9efcd2-aa44-403a-9904-972ee418f6fc",
+ "name": "frontend-philosophy",
+ "namespace": "@kdcokenny/opencode-workspace/frontend-philosophy",
+ "author": "kdcokenny",
+ "license": "mit",
+ "repo": "kdcokenny/opencode-workspace",
+ "source_url": "https://github.com/kdcokenny/opencode-workspace/tree/main/src/skill/frontend-philosophy",
+ "raw_url": "https://raw.githubusercontent.com/kdcokenny/opencode-workspace/main/src/skill/frontend-philosophy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

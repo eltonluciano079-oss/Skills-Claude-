@@ -1,0 +1,15 @@
+{
+ "id": "c4aec837-2bb0-4c88-8a00-bb1a590fb3d5",
+ "name": "prd-management",
+ "namespace": "@jpoutrin/product-forge/prd-management",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/prd-management",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/prd-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

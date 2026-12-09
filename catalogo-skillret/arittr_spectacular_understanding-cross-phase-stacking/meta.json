@@ -1,0 +1,15 @@
+{
+ "id": "0a8d7146-03f3-4a5a-a214-75d5126bc73c",
+ "name": "understanding-cross-phase-stacking",
+ "namespace": "@arittr/spectacular/understanding-cross-phase-stacking",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/understanding-cross-phase-stacking",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/understanding-cross-phase-stacking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

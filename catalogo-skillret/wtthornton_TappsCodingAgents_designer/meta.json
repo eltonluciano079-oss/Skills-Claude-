@@ -1,0 +1,15 @@
+{
+ "id": "10f649d5-a3a0-4894-b8e8-3099ab11a8ca",
+ "name": "designer",
+ "namespace": "@wtthornton/TappsCodingAgents/designer",
+ "author": "wtthornton",
+ "license": "mit",
+ "repo": "wtthornton/TappsCodingAgents",
+ "source_url": "https://github.com/wtthornton/TappsCodingAgents/tree/main/.claude/skills/designer",
+ "raw_url": "https://raw.githubusercontent.com/wtthornton/TappsCodingAgents/main/.claude/skills/designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

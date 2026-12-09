@@ -1,0 +1,15 @@
+{
+ "id": "0d1ff2d8-b24e-4cec-ada1-f37d60cab948",
+ "name": "documentation-standards",
+ "namespace": "@nitromike502/meckert-claude-code-marketplace/documentation-standards",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/meckert-claude-code-marketplace",
+ "source_url": "https://github.com/nitromike502/meckert-claude-code-marketplace/tree/main/plugins/docs-management/skills/documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/meckert-claude-code-marketplace/main/plugins/docs-management/skills/documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

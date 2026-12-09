@@ -1,0 +1,15 @@
+{
+ "id": "9471e9ec-31cd-4dc9-b431-71a563f67500",
+ "name": "prompt-engineering",
+ "namespace": "@Phauks/Grimbound/prompt-engineering",
+ "author": "Phauks",
+ "license": "mit",
+ "repo": "Phauks/Grimbound",
+ "source_url": "https://github.com/Phauks/Grimbound/tree/main/.claude/skills/prompt-engineering",
+ "raw_url": "https://raw.githubusercontent.com/Phauks/Grimbound/main/.claude/skills/prompt-engineering/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

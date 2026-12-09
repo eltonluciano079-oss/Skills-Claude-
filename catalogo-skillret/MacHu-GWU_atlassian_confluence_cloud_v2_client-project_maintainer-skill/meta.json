@@ -1,0 +1,15 @@
+{
+ "id": "19c4d9f7-70f0-4138-ab42-883a3b8afeb6",
+ "name": "maintainer-skill",
+ "namespace": "@MacHu-GWU/atlassian_confluence_cloud_v2_client-project/maintainer-skill",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/atlassian_confluence_cloud_v2_client-project",
+ "source_url": "https://github.com/MacHu-GWU/atlassian_confluence_cloud_v2_client-project/tree/main/.claude/skills/maintainer-skill",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/atlassian_confluence_cloud_v2_client-project/main/.claude/skills/maintainer-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

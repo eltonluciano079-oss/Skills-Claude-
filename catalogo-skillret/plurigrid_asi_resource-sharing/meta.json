@@ -1,0 +1,15 @@
+{
+ "id": "27598587-9ea0-4c8f-929d-64bdec9f4ef1",
+ "name": "resource-sharing",
+ "namespace": "@plurigrid/asi/resource-sharing",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/resource-sharing",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/resource-sharing/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

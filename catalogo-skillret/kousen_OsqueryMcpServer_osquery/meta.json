@@ -1,0 +1,15 @@
+{
+ "id": "7ed99163-8e1f-47f9-bf58-8f7da2679fdf",
+ "name": "osquery",
+ "namespace": "@kousen/OsqueryMcpServer/osquery",
+ "author": "kousen",
+ "license": "mit",
+ "repo": "kousen/OsqueryMcpServer",
+ "source_url": "https://github.com/kousen/OsqueryMcpServer/tree/main/.claude/skills/osquery",
+ "raw_url": "https://raw.githubusercontent.com/kousen/OsqueryMcpServer/main/.claude/skills/osquery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

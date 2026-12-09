@@ -1,0 +1,15 @@
+{
+ "id": "f52ea545-4a3c-414b-b5db-cc4bb77e02c7",
+ "name": "vueuse-functions",
+ "namespace": "@antfu/skills/vueuse-functions",
+ "author": "antfu",
+ "license": "mit",
+ "repo": "antfu/skills",
+ "source_url": "https://github.com/antfu/skills/tree/main/skills/vueuse-functions",
+ "raw_url": "https://raw.githubusercontent.com/antfu/skills/main/skills/vueuse-functions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

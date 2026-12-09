@@ -1,0 +1,15 @@
+{
+ "id": "98933b9b-a240-4a62-a040-e83d129f7470",
+ "name": "identification-theory",
+ "namespace": "@Data-Wise/claude-plugins/identification-theory",
+ "author": "Data-Wise",
+ "license": "mit",
+ "repo": "Data-Wise/claude-plugins",
+ "source_url": "https://github.com/Data-Wise/claude-plugins/tree/main/statistical-research/skills/mathematical/identification-theory",
+ "raw_url": "https://raw.githubusercontent.com/Data-Wise/claude-plugins/main/statistical-research/skills/mathematical/identification-theory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

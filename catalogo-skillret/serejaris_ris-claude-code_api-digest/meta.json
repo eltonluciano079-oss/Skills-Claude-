@@ -1,0 +1,15 @@
+{
+ "id": "fa766128-c332-4224-b9af-634a1b938cd5",
+ "name": "api-digest",
+ "namespace": "@serejaris/ris-claude-code/api-digest",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/api-digest",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/api-digest/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

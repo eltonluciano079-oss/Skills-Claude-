@@ -1,0 +1,15 @@
+{
+ "id": "89a36066-b7bc-4575-a07e-165ad5f7a0b7",
+ "name": "diagram-generator",
+ "namespace": "@whanyu1212/artifact-foundry/diagram-generator",
+ "author": "whanyu1212",
+ "license": "mit",
+ "repo": "whanyu1212/artifact-foundry",
+ "source_url": "https://github.com/whanyu1212/artifact-foundry/tree/main/.claude/skills/diagram-generator",
+ "raw_url": "https://raw.githubusercontent.com/whanyu1212/artifact-foundry/main/.claude/skills/diagram-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

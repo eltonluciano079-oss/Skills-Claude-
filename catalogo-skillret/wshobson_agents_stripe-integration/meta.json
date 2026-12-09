@@ -1,0 +1,15 @@
+{
+ "id": "de4bcf37-4d28-4bb5-a109-7c44169c8a42",
+ "name": "stripe-integration",
+ "namespace": "@wshobson/agents/stripe-integration",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/payment-processing/skills/stripe-integration",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/payment-processing/skills/stripe-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "08501199-c326-4f70-8550-3a6be1d8563b",
+ "name": "email",
+ "namespace": "@JinFanZheng/kode-sdk-csharp/email",
+ "author": "JinFanZheng",
+ "license": "mit",
+ "repo": "JinFanZheng/kode-sdk-csharp",
+ "source_url": "https://github.com/JinFanZheng/kode-sdk-csharp/tree/main/examples/Kode.Agent.WebApiAssistant/skills/email",
+ "raw_url": "https://raw.githubusercontent.com/JinFanZheng/kode-sdk-csharp/main/examples/Kode.Agent.WebApiAssistant/skills/email/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

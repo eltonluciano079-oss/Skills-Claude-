@@ -1,0 +1,15 @@
+{
+ "id": "8d528f24-bebe-4086-8d4e-8bd204f71ced",
+ "name": "skills_sync",
+ "namespace": "@CheekyCodexConjurer/aera-chart-engine/skills_sync",
+ "author": "CheekyCodexConjurer",
+ "license": "mit",
+ "repo": "CheekyCodexConjurer/aera-chart-engine",
+ "source_url": "https://github.com/CheekyCodexConjurer/aera-chart-engine/tree/main/.codex/skills/skills_sync",
+ "raw_url": "https://raw.githubusercontent.com/CheekyCodexConjurer/aera-chart-engine/main/.codex/skills/skills_sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

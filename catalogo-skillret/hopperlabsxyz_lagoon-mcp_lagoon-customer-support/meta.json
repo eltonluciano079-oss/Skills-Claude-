@@ -1,0 +1,15 @@
+{
+ "id": "8aa24255-ec34-4f3b-bd23-8671038f4a9b",
+ "name": "lagoon-customer-support",
+ "namespace": "@hopperlabsxyz/lagoon-mcp/lagoon-customer-support",
+ "author": "hopperlabsxyz",
+ "license": "apache-2.0",
+ "repo": "hopperlabsxyz/lagoon-mcp",
+ "source_url": "https://github.com/hopperlabsxyz/lagoon-mcp/tree/main/skills/lagoon-customer-support",
+ "raw_url": "https://raw.githubusercontent.com/hopperlabsxyz/lagoon-mcp/main/skills/lagoon-customer-support/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

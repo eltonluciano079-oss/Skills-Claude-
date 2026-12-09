@@ -1,0 +1,15 @@
+{
+ "id": "832f6966-edd6-44b9-a692-2873b5a1ea3c",
+ "name": "cache-observability",
+ "namespace": "@nexus-labs-automation/backend-observability/cache-observability",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/backend-observability",
+ "source_url": "https://github.com/nexus-labs-automation/backend-observability/tree/main/skills/cache-observability",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/backend-observability/main/skills/cache-observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0c8307e5-424b-4826-b6b8-07245661f704",
+ "name": "grocery-shopping",
+ "namespace": "@natea/ExoMind/grocery-shopping",
+ "author": "natea",
+ "license": "mit",
+ "repo": "natea/ExoMind",
+ "source_url": "https://github.com/natea/ExoMind/tree/main/skills/grocery-shopping",
+ "raw_url": "https://raw.githubusercontent.com/natea/ExoMind/main/skills/grocery-shopping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "71c4c8fe-0b3e-44d6-9c64-0acd3d8a616a",
+ "name": "cache-components",
+ "namespace": "@vercel/next.js/cache-components",
+ "author": "vercel",
+ "license": "mit",
+ "repo": "vercel/next.js",
+ "source_url": "https://github.com/vercel/next.js/tree/canary/.claude-plugin/plugins/cache-components/skills/cache-components",
+ "raw_url": "https://raw.githubusercontent.com/vercel/next.js/canary/.claude-plugin/plugins/cache-components/skills/cache-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "07b11868-d8c3-4729-866e-a90fc7a09237",
+ "name": "kirby-routing-and-representations",
+ "namespace": "@bnomei/kirby-mcp/kirby-routing-and-representations",
+ "author": "bnomei",
+ "license": "mit",
+ "repo": "bnomei/kirby-mcp",
+ "source_url": "https://github.com/bnomei/kirby-mcp/tree/main/skills/kirby-routing-and-representations",
+ "raw_url": "https://raw.githubusercontent.com/bnomei/kirby-mcp/main/skills/kirby-routing-and-representations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

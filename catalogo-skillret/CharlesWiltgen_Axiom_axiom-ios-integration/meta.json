@@ -1,0 +1,15 @@
+{
+ "id": "610860bd-f780-4b96-9d03-ed6baa67638e",
+ "name": "axiom-ios-integration",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-integration",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-integration",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

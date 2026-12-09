@@ -1,0 +1,15 @@
+{
+ "id": "6ec8f9ca-b75c-49bc-88a9-3bb9fa70d0d7",
+ "name": "foia-requests",
+ "namespace": "@jamditis/claude-skills-journalism/foia-requests",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/foia-requests",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/foia-requests/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

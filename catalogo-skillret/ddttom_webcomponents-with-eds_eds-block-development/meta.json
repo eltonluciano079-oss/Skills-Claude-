@@ -1,0 +1,15 @@
+{
+ "id": "5620e8d3-e5e8-4e3b-902b-4a8acc2fe4d2",
+ "name": "eds-block-development",
+ "namespace": "@ddttom/webcomponents-with-eds/eds-block-development",
+ "author": "ddttom",
+ "license": "mit",
+ "repo": "ddttom/webcomponents-with-eds",
+ "source_url": "https://github.com/ddttom/webcomponents-with-eds/tree/main/.claude/skills/eds-block-development",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/webcomponents-with-eds/main/.claude/skills/eds-block-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

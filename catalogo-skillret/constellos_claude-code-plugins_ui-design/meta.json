@@ -1,0 +1,15 @@
+{
+ "id": "1d51cadd-0de0-4ede-bfbc-966b3859084f",
+ "name": "UI Design",
+ "namespace": "@constellos/claude-code-plugins/ui-design",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ui-design",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ui-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

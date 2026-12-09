@@ -1,0 +1,15 @@
+{
+ "id": "d2c4b81b-d7a7-49f6-8e11-f47cdfc2609b",
+ "name": "hooks-builder",
+ "namespace": "@bsamiee/Parametric_Portal/hooks-builder",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/hooks-builder",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/hooks-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

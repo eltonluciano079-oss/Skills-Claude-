@@ -1,0 +1,15 @@
+{
+ "id": "7f120ef4-0d79-4779-b27c-579b4372270d",
+ "name": "prd-v02-product-type-classification",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v02-product-type-classification",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v02-product-type-classification",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v02-product-type-classification/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

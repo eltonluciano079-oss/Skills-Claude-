@@ -1,0 +1,15 @@
+{
+ "id": "3930a6b1-d154-45e7-875a-165842d217fd",
+ "name": "prompt",
+ "namespace": "@TonyCasey/lisa/prompt",
+ "author": "TonyCasey",
+ "license": "mit",
+ "repo": "TonyCasey/lisa",
+ "source_url": "https://github.com/TonyCasey/lisa/tree/main/src/project/.lisa/skills/prompt",
+ "raw_url": "https://raw.githubusercontent.com/TonyCasey/lisa/main/src/project/.lisa/skills/prompt/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

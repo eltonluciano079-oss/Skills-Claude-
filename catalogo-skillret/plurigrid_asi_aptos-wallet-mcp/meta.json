@@ -1,0 +1,15 @@
+{
+ "id": "6cb729bd-82f3-4d6d-bca9-a9393ee6539e",
+ "name": "aptos-wallet-mcp",
+ "namespace": "@plurigrid/asi/aptos-wallet-mcp",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/aptos-wallet-mcp",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/aptos-wallet-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

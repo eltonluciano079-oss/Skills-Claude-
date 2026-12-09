@@ -1,0 +1,15 @@
+{
+ "id": "69fc7695-665e-4084-842a-af759118ac1c",
+ "name": "gitbook-assistant",
+ "namespace": "@Lightprotocol/developer-content/.SKILL.md",
+ "author": "Lightprotocol",
+ "license": "apache-2.0",
+ "repo": "Lightprotocol/developer-content",
+ "source_url": "https://github.com/Lightprotocol/developer-content/tree/main/.claude/skills/gitbook-assistant/.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Lightprotocol/developer-content/main/.claude/skills/gitbook-assistant/.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dd0c47f4-c932-49ab-b8c7-10ad0025e9f4",
+ "name": "beautiful-prose",
+ "namespace": "@EricGrill/agents-skills-plugins/beautiful-prose",
+ "author": "EricGrill",
+ "license": "mit",
+ "repo": "EricGrill/agents-skills-plugins",
+ "source_url": "https://github.com/EricGrill/agents-skills-plugins/tree/main/plugins/beautiful-prose",
+ "raw_url": "https://raw.githubusercontent.com/EricGrill/agents-skills-plugins/main/plugins/beautiful-prose/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bc367e39-9e6e-4660-977e-dca7a8c8cb0f",
+ "name": "openapi-design",
+ "namespace": "@melodic-software/claude-code-plugins/openapi-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/formal-specification/skills/openapi-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/formal-specification/skills/openapi-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

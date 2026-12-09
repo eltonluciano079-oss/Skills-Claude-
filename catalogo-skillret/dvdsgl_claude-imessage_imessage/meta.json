@@ -1,0 +1,15 @@
+{
+ "id": "a42328b1-9b92-42e5-abe7-02496f45a862",
+ "name": "imessage",
+ "namespace": "@dvdsgl/claude-imessage/imessage",
+ "author": "dvdsgl",
+ "license": "mit",
+ "repo": "dvdsgl/claude-imessage",
+ "source_url": "https://github.com/dvdsgl/claude-imessage/tree/main/skills/imessage",
+ "raw_url": "https://raw.githubusercontent.com/dvdsgl/claude-imessage/main/skills/imessage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

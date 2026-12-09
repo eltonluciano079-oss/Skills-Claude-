@@ -1,0 +1,15 @@
+{
+ "id": "9b701759-a6e0-4ddc-83b2-4db897202ac4",
+ "name": "project-docs",
+ "namespace": "@jjmartres/opencode/project-docs",
+ "author": "jjmartres",
+ "license": "mit",
+ "repo": "jjmartres/opencode",
+ "source_url": "https://github.com/jjmartres/opencode/tree/main/opencode/skill/project-docs",
+ "raw_url": "https://raw.githubusercontent.com/jjmartres/opencode/main/opencode/skill/project-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bded5eab-b108-4455-adb2-df64bb607115",
+ "name": "obstruction-learning",
+ "namespace": "@plurigrid/asi/obstruction-learning",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/obstruction-learning",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/obstruction-learning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

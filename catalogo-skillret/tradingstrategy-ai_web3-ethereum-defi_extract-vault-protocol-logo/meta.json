@@ -1,0 +1,15 @@
+{
+ "id": "b9756ff4-a7ab-40df-ab6a-7fcae8e8a125",
+ "name": "extract-vault-protocol-logo",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/extract-vault-protocol-logo",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/extract-vault-protocol-logo",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/extract-vault-protocol-logo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4ed5f485-dda2-46ae-99da-59be21255395",
+ "name": "pinpoint-typescript",
+ "namespace": "@timothyfroehlich/PinPoint-SkillEval/pinpoint-typescript",
+ "author": "timothyfroehlich",
+ "license": "apache-2.0",
+ "repo": "timothyfroehlich/PinPoint-SkillEval",
+ "source_url": "https://github.com/timothyfroehlich/PinPoint-SkillEval/tree/main/.claude/skills/pinpoint-typescript",
+ "raw_url": "https://raw.githubusercontent.com/timothyfroehlich/PinPoint-SkillEval/main/.claude/skills/pinpoint-typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

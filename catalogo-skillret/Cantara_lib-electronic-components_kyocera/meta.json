@@ -1,0 +1,15 @@
+{
+ "id": "dbb5e69c-2344-4a77-a463-a771f815cdf6",
+ "name": "kyocera",
+ "namespace": "@Cantara/lib-electronic-components/kyocera",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/kyocera",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/kyocera/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

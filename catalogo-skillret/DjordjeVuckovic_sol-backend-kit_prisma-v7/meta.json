@@ -1,0 +1,15 @@
+{
+ "id": "9a1a6158-b7a7-47f1-ae54-6e11069c993f",
+ "name": "prisma-v7",
+ "namespace": "@DjordjeVuckovic/sol-backend-kit/prisma-v7",
+ "author": "DjordjeVuckovic",
+ "license": "mit",
+ "repo": "DjordjeVuckovic/sol-backend-kit",
+ "source_url": "https://github.com/DjordjeVuckovic/sol-backend-kit/tree/main/apps/wallet-listener/.claude/skills/prisma-v7",
+ "raw_url": "https://raw.githubusercontent.com/DjordjeVuckovic/sol-backend-kit/main/apps/wallet-listener/.claude/skills/prisma-v7/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

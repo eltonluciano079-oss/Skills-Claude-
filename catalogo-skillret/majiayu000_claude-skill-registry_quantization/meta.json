@@ -1,0 +1,15 @@
+{
+ "id": "78fc6f1d-65d3-4441-9ea3-c721b322252f",
+ "name": "quantization",
+ "namespace": "@majiayu000/claude-skill-registry/quantization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/quantization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/quantization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

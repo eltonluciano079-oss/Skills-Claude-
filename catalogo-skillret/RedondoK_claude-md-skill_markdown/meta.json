@@ -1,0 +1,15 @@
+{
+ "id": "ee58fe9f-d565-4988-ac9f-29aa956314f5",
+ "name": "markdown",
+ "namespace": "@RedondoK/claude-md-skill/markdown",
+ "author": "RedondoK",
+ "license": "mit",
+ "repo": "RedondoK/claude-md-skill",
+ "source_url": "https://github.com/RedondoK/claude-md-skill/tree/main/markdown",
+ "raw_url": "https://raw.githubusercontent.com/RedondoK/claude-md-skill/main/markdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

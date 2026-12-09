@@ -1,0 +1,15 @@
+{
+ "id": "0f7d10b5-1c20-4920-8153-4403890d97b7",
+ "name": "creating-articles",
+ "namespace": "@artsy/artsy.github.io/creating-articles",
+ "author": "artsy",
+ "license": "mit",
+ "repo": "artsy/artsy.github.io",
+ "source_url": "https://github.com/artsy/artsy.github.io/tree/source/.claude/skills/creating-articles",
+ "raw_url": "https://raw.githubusercontent.com/artsy/artsy.github.io/source/.claude/skills/creating-articles/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

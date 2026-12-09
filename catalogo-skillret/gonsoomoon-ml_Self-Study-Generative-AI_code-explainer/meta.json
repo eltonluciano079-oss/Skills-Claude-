@@ -1,0 +1,15 @@
+{
+ "id": "bbcd40b0-22fe-41c3-b9a0-1dde43d8c19c",
+ "name": "code-explainer",
+ "namespace": "@gonsoomoon-ml/Self-Study-Generative-AI/code-explainer",
+ "author": "gonsoomoon-ml",
+ "license": "mit",
+ "repo": "gonsoomoon-ml/Self-Study-Generative-AI",
+ "source_url": "https://github.com/gonsoomoon-ml/Self-Study-Generative-AI/tree/main/lab/23_claude_skill/.claude/skills/code-explainer",
+ "raw_url": "https://raw.githubusercontent.com/gonsoomoon-ml/Self-Study-Generative-AI/main/lab/23_claude_skill/.claude/skills/code-explainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

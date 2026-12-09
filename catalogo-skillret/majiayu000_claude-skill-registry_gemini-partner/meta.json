@@ -1,0 +1,15 @@
+{
+ "id": "95ebc3fb-2613-405f-92dc-d1e5f0305a7e",
+ "name": "gemini-partner",
+ "namespace": "@majiayu000/claude-skill-registry/gemini-partner",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/gemini-partner",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/gemini-partner/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

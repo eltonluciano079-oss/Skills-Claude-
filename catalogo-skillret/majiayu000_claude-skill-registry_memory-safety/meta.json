@@ -1,0 +1,15 @@
+{
+ "id": "3104b7a1-c226-40ae-8279-c52ee41d4ff0",
+ "name": "security/memory-safety",
+ "namespace": "@majiayu000/claude-skill-registry/memory-safety",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/memory-safety",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/memory-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

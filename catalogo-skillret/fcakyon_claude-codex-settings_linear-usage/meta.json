@@ -1,0 +1,15 @@
+{
+ "id": "ce51147d-189b-4bdf-b78e-aaab66661680",
+ "name": "linear-usage",
+ "namespace": "@fcakyon/claude-codex-settings/linear-usage",
+ "author": "fcakyon",
+ "license": "apache-2.0",
+ "repo": "fcakyon/claude-codex-settings",
+ "source_url": "https://github.com/fcakyon/claude-codex-settings/tree/main/plugins/linear-tools/skills/linear-usage",
+ "raw_url": "https://raw.githubusercontent.com/fcakyon/claude-codex-settings/main/plugins/linear-tools/skills/linear-usage/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

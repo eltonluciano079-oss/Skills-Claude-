@@ -1,0 +1,15 @@
+{
+ "id": "4ad143fa-2d58-4620-b92b-442555d8f0bb",
+ "name": "reviewing-type-safety",
+ "namespace": "@djankies/claude-configs/reviewing-type-safety",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/reviewing-type-safety",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/reviewing-type-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

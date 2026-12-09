@@ -1,0 +1,15 @@
+{
+ "id": "55063ded-4661-46b9-84ef-a75eee782d2e",
+ "name": "schema-compute",
+ "namespace": "@majiayu000/claude-skill-registry/schema-compute",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/schema-compute",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/schema-compute/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

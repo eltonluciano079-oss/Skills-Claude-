@@ -1,0 +1,15 @@
+{
+ "id": "f1a6bcc7-54c7-463f-8f8d-a8f8ad724b1a",
+ "name": "nestjs-guards-interceptors",
+ "namespace": "@majiayu000/claude-skill-registry/nestjs-guards-interceptors",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/nestjs-guards-interceptors",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/nestjs-guards-interceptors/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

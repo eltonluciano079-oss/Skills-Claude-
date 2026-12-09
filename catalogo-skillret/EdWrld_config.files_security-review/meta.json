@@ -1,0 +1,15 @@
+{
+ "id": "2d43f34e-a0a0-4828-ad8c-5d672e79d58d",
+ "name": "security-review",
+ "namespace": "@EdWrld/config.files/security-review",
+ "author": "EdWrld",
+ "license": "mit",
+ "repo": "EdWrld/config.files",
+ "source_url": "https://github.com/EdWrld/config.files/tree/master/skills/security-review",
+ "raw_url": "https://raw.githubusercontent.com/EdWrld/config.files/master/skills/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "23a7b482-d6ad-42bc-b54b-2a6bebde16c2",
+ "name": "quarkus-native-test",
+ "namespace": "@quarkiverse/quarkus-hivemq-client/quarkus-native-test",
+ "author": "quarkiverse",
+ "license": "apache-2.0",
+ "repo": "quarkiverse/quarkus-hivemq-client",
+ "source_url": "https://github.com/quarkiverse/quarkus-hivemq-client/tree/main/.claude/skills/quarkus-native-test",
+ "raw_url": "https://raw.githubusercontent.com/quarkiverse/quarkus-hivemq-client/main/.claude/skills/quarkus-native-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

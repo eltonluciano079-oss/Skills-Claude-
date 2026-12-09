@@ -1,0 +1,15 @@
+{
+ "id": "dc022ff9-c811-45bf-a106-9425771cf90f",
+ "name": "extract-transcripts",
+ "namespace": "@0xBigBoss/claude-code/extract-transcripts",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/extract-transcripts",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/extract-transcripts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

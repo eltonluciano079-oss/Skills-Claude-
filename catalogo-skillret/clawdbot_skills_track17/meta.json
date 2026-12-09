@@ -1,0 +1,15 @@
+{
+ "id": "be5d96fd-3329-42de-b6f8-f74aa7f1c720",
+ "name": "track17",
+ "namespace": "@clawdbot/skills/track17",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/tristanmanchester/track17",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/tristanmanchester/track17/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

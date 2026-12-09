@@ -1,0 +1,15 @@
+{
+ "id": "067dbfa8-e6e5-42cb-a75f-b644919a0fa5",
+ "name": "sqlmesh",
+ "namespace": "@jpoutrin/product-forge/sqlmesh",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/devops-data/skills/sqlmesh",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/devops-data/skills/sqlmesh/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

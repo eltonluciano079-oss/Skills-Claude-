@@ -1,0 +1,15 @@
+{
+ "id": "33cc54da-2d7b-4d22-9700-2185ebe67a56",
+ "name": "prd",
+ "namespace": "@clawdbot/skills/prd",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/bjesuiter/prd",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/bjesuiter/prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

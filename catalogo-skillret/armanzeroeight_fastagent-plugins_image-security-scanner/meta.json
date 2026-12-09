@@ -1,0 +1,15 @@
+{
+ "id": "088ea9de-f27a-46fb-b056-40f551bc208d",
+ "name": "image-security-scanner",
+ "namespace": "@armanzeroeight/fastagent-plugins/image-security-scanner",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/docker-toolkit/skills/image-security-scanner",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/docker-toolkit/skills/image-security-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

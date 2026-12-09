@@ -1,0 +1,15 @@
+{
+ "id": "66f2905a-0852-4ca2-b4d5-16a67750a666",
+ "name": "risk-management",
+ "namespace": "@travisjneuman/.claude/risk-management",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/risk-management",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/risk-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

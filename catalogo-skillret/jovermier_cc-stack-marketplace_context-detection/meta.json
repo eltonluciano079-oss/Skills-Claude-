@@ -1,0 +1,15 @@
+{
+ "id": "9655c8b5-9d79-44e1-a180-d247c80d17a9",
+ "name": "context-detection",
+ "namespace": "@jovermier/cc-stack-marketplace/context-detection",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/cc-stack-marketplace",
+ "source_url": "https://github.com/jovermier/cc-stack-marketplace/tree/main/plugins/skillsmp/skills/context-detection",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/cc-stack-marketplace/main/plugins/skillsmp/skills/context-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

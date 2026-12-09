@@ -1,0 +1,15 @@
+{
+ "id": "b2b04759-33b7-4bcc-8fe7-f4c595f6309e",
+ "name": "github-actions",
+ "namespace": "@JohnnyVicious/copilot-cli-examples/github-actions",
+ "author": "JohnnyVicious",
+ "license": "apache-2.0",
+ "repo": "JohnnyVicious/copilot-cli-examples",
+ "source_url": "https://github.com/JohnnyVicious/copilot-cli-examples/tree/main/.claude/skills/github-actions",
+ "raw_url": "https://raw.githubusercontent.com/JohnnyVicious/copilot-cli-examples/main/.claude/skills/github-actions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bdb7a452-6198-46e5-b492-0f27ae81e8da",
+ "name": "curriculum-alignment-kit",
+ "namespace": "@gtmagents/gtm-agents/curriculum-alignment-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/edtech-growth/skills/curriculum-alignment-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/edtech-growth/skills/curriculum-alignment-kit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

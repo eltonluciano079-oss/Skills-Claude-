@@ -1,0 +1,15 @@
+{
+ "id": "a6478faa-9eed-463a-bdca-e9ccd63c14a0",
+ "name": "design-documentation",
+ "namespace": "@jasonkneen/kiro/design-documentation",
+ "author": "jasonkneen",
+ "license": "mit",
+ "repo": "jasonkneen/kiro",
+ "source_url": "https://github.com/jasonkneen/kiro/tree/main/skills/design-documentation",
+ "raw_url": "https://raw.githubusercontent.com/jasonkneen/kiro/main/skills/design-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

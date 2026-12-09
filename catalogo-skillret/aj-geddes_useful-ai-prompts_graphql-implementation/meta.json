@@ -1,0 +1,15 @@
+{
+ "id": "24893656-ae50-4dd6-b376-15629550db39",
+ "name": "graphql-implementation",
+ "namespace": "@aj-geddes/useful-ai-prompts/graphql-implementation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/graphql-implementation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/graphql-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

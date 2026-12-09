@@ -1,0 +1,15 @@
+{
+ "id": "17133100-d023-411f-b84f-7468bde503fb",
+ "name": "weather-data",
+ "namespace": "@majiayu000/claude-skill-registry/weather-data",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/weather-data",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/weather-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

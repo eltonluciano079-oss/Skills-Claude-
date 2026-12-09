@@ -1,0 +1,15 @@
+{
+ "id": "847e2327-88dd-4a01-b853-c838150a9ee6",
+ "name": "ic",
+ "namespace": "@Cantara/lib-electronic-components/ic",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/ic",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/ic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

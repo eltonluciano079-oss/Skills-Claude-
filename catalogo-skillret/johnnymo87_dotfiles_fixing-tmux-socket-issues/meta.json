@@ -1,0 +1,15 @@
+{
+ "id": "73bdc0e2-f7d6-4367-87bb-24721d854417",
+ "name": "Fixing tmux Socket Issues",
+ "namespace": "@johnnymo87/dotfiles/fixing-tmux-socket-issues",
+ "author": "johnnymo87",
+ "license": "mit",
+ "repo": "johnnymo87/dotfiles",
+ "source_url": "https://github.com/johnnymo87/dotfiles/tree/main/.claude/skills/fixing-tmux-socket-issues",
+ "raw_url": "https://raw.githubusercontent.com/johnnymo87/dotfiles/main/.claude/skills/fixing-tmux-socket-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "19630b94-6dd4-4e6c-a3c8-58acdd017cc2",
+ "name": "trust-principles",
+ "namespace": "@majiayu000/claude-skill-registry/trust-principles",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/trust-principles",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/trust-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

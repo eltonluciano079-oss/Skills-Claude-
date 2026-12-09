@@ -1,0 +1,15 @@
+{
+ "id": "edd6049b-7cdd-442a-917e-2bd2cd079880",
+ "name": "mapbox-token-security",
+ "namespace": "@mapbox/mcp-devkit-server/mapbox-token-security",
+ "author": "mapbox",
+ "license": "mit",
+ "repo": "mapbox/mcp-devkit-server",
+ "source_url": "https://github.com/mapbox/mcp-devkit-server/tree/main/skills/mapbox-token-security",
+ "raw_url": "https://raw.githubusercontent.com/mapbox/mcp-devkit-server/main/skills/mapbox-token-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

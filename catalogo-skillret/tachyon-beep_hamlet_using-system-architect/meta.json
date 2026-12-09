@@ -1,0 +1,15 @@
+{
+ "id": "f7fb16f7-bc14-4062-a703-f632628839c3",
+ "name": "using-system-architect",
+ "namespace": "@tachyon-beep/hamlet/using-system-architect",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-architect/skills/using-system-architect",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-architect/skills/using-system-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

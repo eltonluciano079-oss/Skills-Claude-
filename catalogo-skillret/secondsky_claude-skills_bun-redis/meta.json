@@ -1,0 +1,15 @@
+{
+ "id": "a4c0246a-3f0c-406a-a9bb-1a98e5b89f6a",
+ "name": "Bun Redis",
+ "namespace": "@secondsky/claude-skills/bun-redis",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-redis",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-redis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "84d95a97-e2f5-4301-9aa1-6974a3eaef67",
+ "name": "recenter-reflect",
+ "namespace": "@majiayu000/claude-skill-registry/recenter-reflect",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/recenter-reflect",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/recenter-reflect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

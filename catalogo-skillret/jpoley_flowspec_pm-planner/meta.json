@@ -1,0 +1,15 @@
+{
+ "id": "6fa53a48-ecd0-4d8d-b564-c3aca60503e0",
+ "name": "pm-planner",
+ "namespace": "@jpoley/flowspec/pm-planner",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/.claude/skills/pm-planner",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/.claude/skills/pm-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5c388cb1-b696-4d03-8344-4a461ea7ab0e",
+ "name": "architecture-patterns",
+ "namespace": "@groupzer0/vs-code-agents/architecture-patterns",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/architecture-patterns",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/architecture-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

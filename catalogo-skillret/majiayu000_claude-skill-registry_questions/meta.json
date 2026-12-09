@@ -1,0 +1,15 @@
+{
+ "id": "297d8319-7f06-4bdd-803a-0d9e537d7915",
+ "name": "questions",
+ "namespace": "@majiayu000/claude-skill-registry/questions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/questions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/questions/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

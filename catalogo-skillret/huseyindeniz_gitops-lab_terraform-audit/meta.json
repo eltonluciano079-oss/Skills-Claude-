@@ -1,0 +1,15 @@
+{
+ "id": "c14e8b3d-eea5-4d28-ad85-94ad12779edb",
+ "name": "terraform-audit",
+ "namespace": "@huseyindeniz/gitops-lab/terraform-audit",
+ "author": "huseyindeniz",
+ "license": "mit",
+ "repo": "huseyindeniz/gitops-lab",
+ "source_url": "https://github.com/huseyindeniz/gitops-lab/tree/main/.claude/skills/terraform-audit",
+ "raw_url": "https://raw.githubusercontent.com/huseyindeniz/gitops-lab/main/.claude/skills/terraform-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

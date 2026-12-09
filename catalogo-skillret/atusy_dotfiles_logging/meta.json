@@ -1,0 +1,15 @@
+{
+ "id": "77040d7b-e254-4480-bae5-2a0f928682de",
+ "name": "logging",
+ "namespace": "@atusy/dotfiles/logging",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/dotfiles",
+ "source_url": "https://github.com/atusy/dotfiles/tree/main/dot_claude/skills/logging",
+ "raw_url": "https://raw.githubusercontent.com/atusy/dotfiles/main/dot_claude/skills/logging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

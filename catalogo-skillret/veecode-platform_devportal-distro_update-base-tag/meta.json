@@ -1,0 +1,15 @@
+{
+ "id": "746dcc15-ba96-4110-8fb1-36820170af9e",
+ "name": "update-base-tag",
+ "namespace": "@veecode-platform/devportal-distro/update-base-tag",
+ "author": "veecode-platform",
+ "license": "apache-2.0",
+ "repo": "veecode-platform/devportal-distro",
+ "source_url": "https://github.com/veecode-platform/devportal-distro/tree/main/.claude/skills/update-base-tag",
+ "raw_url": "https://raw.githubusercontent.com/veecode-platform/devportal-distro/main/.claude/skills/update-base-tag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c1ab7fe5-2c86-440a-b594-caa16dce6127",
+ "name": "managing-git",
+ "namespace": "@CloudAI-X/claude-workflow-v2/managing-git",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/managing-git",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/managing-git/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "79d6dc14-31ca-490a-8c41-8cf233255eac",
+ "name": "frontend-design",
+ "namespace": "@LangConfig/langconfig/frontend-design",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/frontend-design",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/frontend-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

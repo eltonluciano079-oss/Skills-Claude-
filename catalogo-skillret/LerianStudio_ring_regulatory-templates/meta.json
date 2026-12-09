@@ -1,0 +1,15 @@
+{
+ "id": "80246f76-02c7-4f16-b12e-e0b456b02f0f",
+ "name": "ring:regulatory-templates",
+ "namespace": "@LerianStudio/ring/regulatory-templates",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/finops-team/skills/regulatory-templates",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/finops-team/skills/regulatory-templates/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

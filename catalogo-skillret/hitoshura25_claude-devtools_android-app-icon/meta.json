@@ -1,0 +1,15 @@
+{
+ "id": "fc3d24a2-c075-40b9-9dd9-9bdc325c4520",
+ "name": "android-app-icon",
+ "namespace": "@hitoshura25/claude-devtools/android-app-icon",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-app-icon",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-app-icon/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "82757570-4630-4640-b700-71958446f97b",
+ "name": "xunit-mtp",
+ "namespace": "@majiayu000/claude-skill-registry/xunit-mtp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/xunit-mtp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/xunit-mtp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

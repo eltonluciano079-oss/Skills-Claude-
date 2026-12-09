@@ -1,0 +1,15 @@
+{
+ "id": "1d55e74d-1509-4fc7-9973-503def92c9c3",
+ "name": "td-train-test-split",
+ "namespace": "@teradata-labs/claude-cookbooks/td-train-test-split",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-train-test-split",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-train-test-split/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

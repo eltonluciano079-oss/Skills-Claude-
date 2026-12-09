@@ -1,0 +1,15 @@
+{
+ "id": "8a9501e5-3281-46f1-ad87-80261d699ab8",
+ "name": "acsets-algebraic-databases",
+ "namespace": "@plurigrid/asi/acsets",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/acsets",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/acsets/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "81660793-e9f1-42fc-b95e-58defcbb2ca8",
+ "name": "pdf",
+ "namespace": "@plurigrid/asi/pdf",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pdf",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pdf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

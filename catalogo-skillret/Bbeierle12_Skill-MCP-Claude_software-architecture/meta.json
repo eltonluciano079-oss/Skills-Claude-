@@ -1,0 +1,15 @@
+{
+ "id": "df486c5d-5454-4055-a53a-30f81afbbe5f",
+ "name": "software-architecture",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/software-architecture",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/software-architecture",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/software-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

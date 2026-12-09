@@ -1,0 +1,15 @@
+{
+ "id": "248dc0c9-8ec0-438f-8a0e-6e1a0e9b03e7",
+ "name": "ops-responder",
+ "namespace": "@majiayu000/claude-skill-registry/ops-responder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/ops-responder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/ops-responder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

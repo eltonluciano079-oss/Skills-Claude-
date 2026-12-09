@@ -1,0 +1,15 @@
+{
+ "id": "29b239ab-266b-4856-8c77-2377884939d7",
+ "name": "setup-claude-md",
+ "namespace": "@ambient-code/agentready/setup-claude-md",
+ "author": "ambient-code",
+ "license": "mit",
+ "repo": "ambient-code/agentready",
+ "source_url": "https://github.com/ambient-code/agentready/tree/main/.skills-proposals/setup-claude-md",
+ "raw_url": "https://raw.githubusercontent.com/ambient-code/agentready/main/.skills-proposals/setup-claude-md/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "74807c00-7d81-498f-b238-fb74ac3965b0",
+ "name": "skill-creator",
+ "namespace": "@jgardner04/claude-skills-skill/.claude-plugin",
+ "author": "jgardner04",
+ "license": "mit",
+ "repo": "jgardner04/claude-skills-skill",
+ "source_url": "https://github.com/jgardner04/claude-skills-skill/tree/main/.claude-plugin",
+ "raw_url": "https://raw.githubusercontent.com/jgardner04/claude-skills-skill/main/.claude-plugin/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

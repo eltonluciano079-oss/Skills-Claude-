@@ -1,0 +1,15 @@
+{
+ "id": "331f9a7c-828a-48a7-a73f-d5aedab207c4",
+ "name": "subagent",
+ "namespace": "@All-The-Vibes/skills-catalog/subagent",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/core/subagent",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/core/subagent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

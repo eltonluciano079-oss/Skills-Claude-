@@ -1,0 +1,15 @@
+{
+ "id": "53c0850c-12d3-49cf-9ded-de9da24d0dc9",
+ "name": "release",
+ "namespace": "@branchbox/branchbox/release",
+ "author": "branchbox",
+ "license": "mit",
+ "repo": "branchbox/branchbox",
+ "source_url": "https://github.com/branchbox/branchbox/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/branchbox/branchbox/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "076ffd31-853c-4fe6-885d-bf88f9e885eb",
+ "name": "install-oadp",
+ "namespace": "@mpryc/ai-agents-and-skills/install-oadp",
+ "author": "mpryc",
+ "license": "mit",
+ "repo": "mpryc/ai-agents-and-skills",
+ "source_url": "https://github.com/mpryc/ai-agents-and-skills/tree/master/claude/oadp-operator/skills/operations/install-oadp",
+ "raw_url": "https://raw.githubusercontent.com/mpryc/ai-agents-and-skills/master/claude/oadp-operator/skills/operations/install-oadp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

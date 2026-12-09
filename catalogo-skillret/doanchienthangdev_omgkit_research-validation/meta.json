@@ -1,0 +1,15 @@
+{
+ "id": "a3abd917-a645-4de5-abf2-8460f53c59d1",
+ "name": "research-validation",
+ "namespace": "@doanchienthangdev/omgkit/research-validation",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/methodology/research-validation",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/methodology/research-validation/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

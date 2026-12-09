@@ -1,0 +1,15 @@
+{
+ "id": "a4c3eb52-b9c4-4e61-9968-de24dce8840d",
+ "name": "sketch-release-ops",
+ "namespace": "@joelklabo/markdowntown-cli/sketch-release-ops",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/sketch-release-ops",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/sketch-release-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

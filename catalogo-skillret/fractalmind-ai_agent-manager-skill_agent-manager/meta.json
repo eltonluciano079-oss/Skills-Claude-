@@ -1,0 +1,15 @@
+{
+ "id": "da7caaaa-3a96-4483-911b-2e1f4ce41b8c",
+ "name": "agent-manager",
+ "namespace": "@fractalmind-ai/agent-manager-skill/agent-manager",
+ "author": "fractalmind-ai",
+ "license": "mit",
+ "repo": "fractalmind-ai/agent-manager-skill",
+ "source_url": "https://github.com/fractalmind-ai/agent-manager-skill/tree/main/agent-manager",
+ "raw_url": "https://raw.githubusercontent.com/fractalmind-ai/agent-manager-skill/main/agent-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

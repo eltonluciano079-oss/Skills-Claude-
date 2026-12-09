@@ -1,0 +1,15 @@
+{
+ "id": "8dc06ff4-9a81-46fd-b266-6cc04b13653b",
+ "name": "cdn-usage",
+ "namespace": "@majiayu000/claude-skill-registry/cdn-usage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/cdn-usage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/cdn-usage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

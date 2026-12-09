@@ -1,0 +1,15 @@
+{
+ "id": "f6104875-cf61-4dda-ade4-64a68864691e",
+ "name": "templ-htmx",
+ "namespace": "@homveloper/doodle/templ-htmx",
+ "author": "homveloper",
+ "license": "mit",
+ "repo": "homveloper/doodle",
+ "source_url": "https://github.com/homveloper/doodle/tree/main/.claude/skills/templ-skills/templ-htmx",
+ "raw_url": "https://raw.githubusercontent.com/homveloper/doodle/main/.claude/skills/templ-skills/templ-htmx/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

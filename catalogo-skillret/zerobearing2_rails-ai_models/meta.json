@@ -1,0 +1,15 @@
+{
+ "id": "36d8ac8f-723c-4547-a263-3145f5a38bd5",
+ "name": "rails-ai:models",
+ "namespace": "@zerobearing2/rails-ai/models",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/models",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

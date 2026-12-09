@@ -1,0 +1,15 @@
+{
+ "id": "00a5ba72-480a-44ba-8b17-14f53bb0097e",
+ "name": "context-security-resolver",
+ "namespace": "@majiayu000/claude-skill-registry/context-security-resolver",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/context-security-resolver",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/context-security-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9a7899bf-6380-4616-bb99-4cd0fc6290b4",
+ "name": "grey-haven-database-conventions",
+ "namespace": "@greyhaven-ai/claude-code-config/database-conventions",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/data-quality/skills/database-conventions",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/data-quality/skills/database-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

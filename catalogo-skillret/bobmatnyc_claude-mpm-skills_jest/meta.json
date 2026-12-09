@@ -1,0 +1,15 @@
+{
+ "id": "4db27e81-7a57-4dbb-9d69-77f748cddda1",
+ "name": "jest-typescript",
+ "namespace": "@bobmatnyc/claude-mpm-skills/jest",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/typescript/testing/jest",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/typescript/testing/jest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

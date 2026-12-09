@@ -1,0 +1,15 @@
+{
+ "id": "8f64176f-f7c6-463b-bc67-67a404a24cb8",
+ "name": "diagnostic-meta-analysis",
+ "namespace": "@matheus-rech/meta-agent-mobile/diagnostic-meta-analysis",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent-mobile",
+ "source_url": "https://github.com/matheus-rech/meta-agent-mobile/tree/meta/agentskills/diagnostic-meta-analysis",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent-mobile/meta/agentskills/diagnostic-meta-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

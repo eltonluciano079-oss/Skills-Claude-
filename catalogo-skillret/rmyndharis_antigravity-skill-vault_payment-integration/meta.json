@@ -1,0 +1,15 @@
+{
+ "id": "ef269b5f-1223-4be7-a3d5-cff05677bebf",
+ "name": "payment-integration",
+ "namespace": "@rmyndharis/antigravity-skill-vault/payment-integration",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skill-vault",
+ "source_url": "https://github.com/rmyndharis/antigravity-skill-vault/tree/main/skills/payment-integration",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skill-vault/main/skills/payment-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

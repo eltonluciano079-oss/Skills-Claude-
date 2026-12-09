@@ -1,0 +1,15 @@
+{
+ "id": "6f384108-03f4-43fb-9b96-09b4d0b7c61b",
+ "name": "Consolidation",
+ "namespace": "@majiayu000/claude-skill-registry/consolidation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/consolidation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/consolidation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "399ae889-9d44-49ad-b2eb-8649b0ad5027",
+ "name": "monorepo-navigation",
+ "namespace": "@leather-io/mono/monorepo-navigation",
+ "author": "leather-io",
+ "license": "mit",
+ "repo": "leather-io/mono",
+ "source_url": "https://github.com/leather-io/mono/tree/dev/.claude/skills/monorepo-navigation",
+ "raw_url": "https://raw.githubusercontent.com/leather-io/mono/dev/.claude/skills/monorepo-navigation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

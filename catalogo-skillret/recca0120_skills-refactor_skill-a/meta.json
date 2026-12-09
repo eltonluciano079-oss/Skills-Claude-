@@ -1,0 +1,15 @@
+{
+ "id": "af5c7469-38e3-4d2e-abd6-3aab94958e5a",
+ "name": "processing-documents",
+ "namespace": "@recca0120/skills-refactor/skill-a",
+ "author": "recca0120",
+ "license": "mit",
+ "repo": "recca0120/skills-refactor",
+ "source_url": "https://github.com/recca0120/skills-refactor/tree/main/examples/sample-skills/skill-a",
+ "raw_url": "https://raw.githubusercontent.com/recca0120/skills-refactor/main/examples/sample-skills/skill-a/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

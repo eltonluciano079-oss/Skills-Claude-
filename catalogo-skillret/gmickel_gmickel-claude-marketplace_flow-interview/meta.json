@@ -1,0 +1,15 @@
+{
+ "id": "3aa17c48-046c-492f-9a56-c456683f8db6",
+ "name": "flow-interview",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-interview",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/flow-interview",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/flow-interview/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

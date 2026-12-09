@@ -1,0 +1,15 @@
+{
+ "id": "e57a4fda-fc47-4815-859a-6bc39ca5f78f",
+ "name": "Workflow Adherence",
+ "namespace": "@seanspiesman/Agents-and-Workflows/workflow-adherence",
+ "author": "seanspiesman",
+ "license": "mit",
+ "repo": "seanspiesman/Agents-and-Workflows",
+ "source_url": "https://github.com/seanspiesman/Agents-and-Workflows/tree/main/custom-agents/skills/workflow-adherence",
+ "raw_url": "https://raw.githubusercontent.com/seanspiesman/Agents-and-Workflows/main/custom-agents/skills/workflow-adherence/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

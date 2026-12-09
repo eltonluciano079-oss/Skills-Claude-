@@ -1,0 +1,15 @@
+{
+ "id": "fd9db5f5-34e7-4b72-855e-c980cee694ed",
+ "name": "api-documenter",
+ "namespace": "@majiayu000/claude-skill-registry/api-documenter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/api-documenter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/api-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

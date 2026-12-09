@@ -1,0 +1,15 @@
+{
+ "id": "7e10aa86-1025-4d4c-bec6-75a175a78caa",
+ "name": "golang-http-frameworks",
+ "namespace": "@bobmatnyc/claude-mpm-skills/web",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/golang/web",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/golang/web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

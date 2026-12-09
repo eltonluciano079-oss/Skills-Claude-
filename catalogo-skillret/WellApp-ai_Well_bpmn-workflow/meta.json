@@ -1,0 +1,15 @@
+{
+ "id": "38ed7697-9ad4-4c79-8023-e5cb6601e6a5",
+ "name": "bpmn-workflow",
+ "namespace": "@WellApp-ai/Well/bpmn-workflow",
+ "author": "WellApp-ai",
+ "license": "mit",
+ "repo": "WellApp-ai/Well",
+ "source_url": "https://github.com/WellApp-ai/Well/tree/main/cursor-rules/skills/bpmn-workflow",
+ "raw_url": "https://raw.githubusercontent.com/WellApp-ai/Well/main/cursor-rules/skills/bpmn-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

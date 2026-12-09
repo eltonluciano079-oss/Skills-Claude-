@@ -1,0 +1,15 @@
+{
+ "id": "22bd8eaf-0b98-4920-80ea-86db4be65e01",
+ "name": "tmux-cli",
+ "namespace": "@pchalasani/claude-code-tools/tmux-cli",
+ "author": "pchalasani",
+ "license": "mit",
+ "repo": "pchalasani/claude-code-tools",
+ "source_url": "https://github.com/pchalasani/claude-code-tools/tree/main/plugins/tmux-cli/skills/tmux-cli",
+ "raw_url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/plugins/tmux-cli/skills/tmux-cli/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9a38846a-cb6f-434e-8294-857290ed0251",
+ "name": "log-reader",
+ "namespace": "@terrylica/cc-skills/log-reader",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/mql5/skills/log-reader",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/mql5/skills/log-reader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

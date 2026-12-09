@@ -1,0 +1,15 @@
+{
+ "id": "7c866f1d-254c-4f97-b155-5df9cfbb3786",
+ "name": "planning-with-files",
+ "namespace": "@jukasdrj/alexandria/planning-with-files",
+ "author": "jukasdrj",
+ "license": "mit",
+ "repo": "jukasdrj/alexandria",
+ "source_url": "https://github.com/jukasdrj/alexandria/tree/main/.claude/skills/planning-with-files",
+ "raw_url": "https://raw.githubusercontent.com/jukasdrj/alexandria/main/.claude/skills/planning-with-files/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

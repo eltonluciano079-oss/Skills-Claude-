@@ -1,0 +1,15 @@
+{
+ "id": "5b43aea0-1fb5-4e88-a6c1-7656be3b0264",
+ "name": "sparse-autoencoder-training",
+ "namespace": "@davila7/claude-code-templates/mechanistic-interpretability-saelens",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

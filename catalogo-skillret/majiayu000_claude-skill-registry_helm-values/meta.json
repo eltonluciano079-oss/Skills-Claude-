@@ -1,0 +1,15 @@
+{
+ "id": "5f0ac2a5-7fb3-45eb-9197-962002589c18",
+ "name": "helm-values",
+ "namespace": "@majiayu000/claude-skill-registry/helm-values",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/helm-values",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/helm-values/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7362a6d3-d237-440a-b50e-e2bd86811f6e",
+ "name": "ml-pipeline-automation",
+ "namespace": "@secondsky/claude-skills/ml-pipeline-automation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/ml-pipeline-automation/skills/ml-pipeline-automation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/ml-pipeline-automation/skills/ml-pipeline-automation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

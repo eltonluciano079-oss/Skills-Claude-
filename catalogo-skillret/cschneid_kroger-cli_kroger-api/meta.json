@@ -1,0 +1,15 @@
+{
+ "id": "2cb98e31-fbc1-4a1b-b97f-6a596117159f",
+ "name": "Kroger CLI Reference",
+ "namespace": "@cschneid/kroger-cli/kroger-api",
+ "author": "cschneid",
+ "license": "mit",
+ "repo": "cschneid/kroger-cli",
+ "source_url": "https://github.com/cschneid/kroger-cli/tree/main/claude-skill/kroger-api",
+ "raw_url": "https://raw.githubusercontent.com/cschneid/kroger-cli/main/claude-skill/kroger-api/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

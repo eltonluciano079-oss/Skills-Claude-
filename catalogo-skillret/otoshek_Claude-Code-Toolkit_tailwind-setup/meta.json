@@ -1,0 +1,15 @@
+{
+ "id": "4eb9bad6-cb1f-43b2-911b-fceab826fa85",
+ "name": "tailwind-setup",
+ "namespace": "@otoshek/Claude-Code-Toolkit/tailwind-setup",
+ "author": "otoshek",
+ "license": "apache-2.0",
+ "repo": "otoshek/Claude-Code-Toolkit",
+ "source_url": "https://github.com/otoshek/Claude-Code-Toolkit/tree/main/skills/tailwind-setup",
+ "raw_url": "https://raw.githubusercontent.com/otoshek/Claude-Code-Toolkit/main/skills/tailwind-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

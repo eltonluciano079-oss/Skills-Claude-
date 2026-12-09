@@ -1,0 +1,15 @@
+{
+ "id": "b2ae49cc-8df2-41bd-bb96-7db1d3ec07a5",
+ "name": "Kubernetes & Container Orchestration",
+ "namespace": "@FlexNetOS/ripple-env/kubernetes",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/kubernetes",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/kubernetes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

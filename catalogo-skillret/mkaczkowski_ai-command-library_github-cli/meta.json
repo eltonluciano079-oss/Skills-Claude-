@@ -1,0 +1,15 @@
+{
+ "id": "63c649e2-18ad-4f92-9500-f4aaa65d4c57",
+ "name": "github-cli-helper",
+ "namespace": "@mkaczkowski/ai-command-library/github-cli",
+ "author": "mkaczkowski",
+ "license": "mit",
+ "repo": "mkaczkowski/ai-command-library",
+ "source_url": "https://github.com/mkaczkowski/ai-command-library/tree/main/plugins/common/skills/github-cli",
+ "raw_url": "https://raw.githubusercontent.com/mkaczkowski/ai-command-library/main/plugins/common/skills/github-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

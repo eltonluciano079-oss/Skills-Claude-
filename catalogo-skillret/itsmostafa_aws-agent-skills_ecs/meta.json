@@ -1,0 +1,15 @@
+{
+ "id": "1774103b-248f-4bb1-9090-d09deb89b382",
+ "name": "ecs",
+ "namespace": "@itsmostafa/aws-agent-skills/ecs",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/ecs",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/ecs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

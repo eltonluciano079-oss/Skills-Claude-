@@ -1,0 +1,15 @@
+{
+ "id": "97fee442-28a8-4c3e-a10d-2d24559c4bec",
+ "name": "android-playstore-scan",
+ "namespace": "@hitoshura25/claude-devtools/android-playstore-scan",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-playstore-scan",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-playstore-scan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "mobile"
+}

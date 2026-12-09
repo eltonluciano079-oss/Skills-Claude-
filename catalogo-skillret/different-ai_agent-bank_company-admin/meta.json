@@ -1,0 +1,15 @@
+{
+ "id": "9f02f4b6-f17f-4c5a-a826-1ba4d36ca3e1",
+ "name": "company-admin",
+ "namespace": "@different-ai/agent-bank/company-admin",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/company-admin",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/company-admin/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

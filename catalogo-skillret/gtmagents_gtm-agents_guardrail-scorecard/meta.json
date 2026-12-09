@@ -1,0 +1,15 @@
+{
+ "id": "a25aebb6-c51b-4d76-9e1d-f105fd7c8fe0",
+ "name": "guardrail-scorecard",
+ "namespace": "@gtmagents/gtm-agents/guardrail-scorecard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/growth-experiments/skills/guardrail-scorecard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/growth-experiments/skills/guardrail-scorecard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

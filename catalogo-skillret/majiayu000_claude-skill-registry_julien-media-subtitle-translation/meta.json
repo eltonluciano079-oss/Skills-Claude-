@@ -1,0 +1,15 @@
+{
+ "id": "793bb868-13ad-48fd-84a6-51436a170505",
+ "name": "julien-media-subtitle-translation",
+ "namespace": "@majiayu000/claude-skill-registry/julien-media-subtitle-translation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/julien-media-subtitle-translation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/julien-media-subtitle-translation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

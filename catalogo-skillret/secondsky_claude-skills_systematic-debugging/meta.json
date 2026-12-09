@@ -1,0 +1,15 @@
+{
+ "id": "f073128f-f7f6-4575-b920-ca1f93c26de8",
+ "name": "systematic-debugging",
+ "namespace": "@secondsky/claude-skills/systematic-debugging",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/systematic-debugging/skills/systematic-debugging",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/systematic-debugging/skills/systematic-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

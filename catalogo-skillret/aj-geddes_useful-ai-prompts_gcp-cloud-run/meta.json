@@ -1,0 +1,15 @@
+{
+ "id": "69f6e9c3-caad-4e93-b119-aa6fdc7fdb72",
+ "name": "gcp-cloud-run",
+ "namespace": "@aj-geddes/useful-ai-prompts/gcp-cloud-run",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/gcp-cloud-run",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/gcp-cloud-run/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

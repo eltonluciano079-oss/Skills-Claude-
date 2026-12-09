@@ -1,0 +1,15 @@
+{
+ "id": "a249a0ac-aab9-4171-b440-5cd0e8a59acd",
+ "name": "skill-bm25-index-tool",
+ "namespace": "@dnvriend/bm25-index-tool/bm25-index-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/bm25-index-tool",
+ "source_url": "https://github.com/dnvriend/bm25-index-tool/tree/main/plugins/bm25-index-tool/skills/bm25-index-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/bm25-index-tool/main/plugins/bm25-index-tool/skills/bm25-index-tool/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

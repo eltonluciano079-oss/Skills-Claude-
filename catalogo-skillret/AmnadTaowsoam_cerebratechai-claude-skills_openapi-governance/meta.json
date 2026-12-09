@@ -1,0 +1,15 @@
+{
+ "id": "834150b8-c0a7-4a82-b20e-7e4ec8c0140b",
+ "name": "OpenAPI Governance",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/openapi-governance",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/51-contracts-governance/openapi-governance",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/51-contracts-governance/openapi-governance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

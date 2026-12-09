@@ -1,0 +1,15 @@
+{
+ "id": "53f11e29-34d3-4b7d-b838-36a72a291fc0",
+ "name": "context7-tools",
+ "namespace": "@bsamiee/Parametric_Portal/context7-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/context7-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/context7-tools/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

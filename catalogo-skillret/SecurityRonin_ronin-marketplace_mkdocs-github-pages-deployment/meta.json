@@ -1,0 +1,15 @@
+{
+ "id": "26504fdf-e9da-40e5-b60a-d143ac4dabb8",
+ "name": "mkdocs-github-pages-deployment",
+ "namespace": "@SecurityRonin/ronin-marketplace/mkdocs-github-pages-deployment",
+ "author": "SecurityRonin",
+ "license": "mit",
+ "repo": "SecurityRonin/ronin-marketplace",
+ "source_url": "https://github.com/SecurityRonin/ronin-marketplace/tree/main/plugins/docs-skills/skills/mkdocs-github-pages-deployment",
+ "raw_url": "https://raw.githubusercontent.com/SecurityRonin/ronin-marketplace/main/plugins/docs-skills/skills/mkdocs-github-pages-deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

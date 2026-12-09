@@ -1,0 +1,15 @@
+{
+ "id": "363fb6d3-e28d-42a8-b3ce-70555cf2c142",
+ "name": "web-performance-audit",
+ "namespace": "@aj-geddes/useful-ai-prompts/web-performance-audit",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/web-performance-audit",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/web-performance-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

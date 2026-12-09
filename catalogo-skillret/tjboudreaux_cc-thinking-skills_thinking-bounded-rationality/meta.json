@@ -1,0 +1,15 @@
+{
+ "id": "51b765dc-ba9a-4ed2-a136-236d9c0f746a",
+ "name": "thinking-bounded-rationality",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-bounded-rationality",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-bounded-rationality",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-bounded-rationality/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

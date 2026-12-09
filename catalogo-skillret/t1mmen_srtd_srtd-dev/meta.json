@@ -1,0 +1,15 @@
+{
+ "id": "e198e0b6-9629-440f-91ee-44ae7be8bd18",
+ "name": "srtd-dev",
+ "namespace": "@t1mmen/srtd/srtd-dev",
+ "author": "t1mmen",
+ "license": "mit",
+ "repo": "t1mmen/srtd",
+ "source_url": "https://github.com/t1mmen/srtd/tree/main/.claude/skills/srtd-dev",
+ "raw_url": "https://raw.githubusercontent.com/t1mmen/srtd/main/.claude/skills/srtd-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

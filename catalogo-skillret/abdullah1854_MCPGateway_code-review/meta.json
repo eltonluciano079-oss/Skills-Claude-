@@ -1,0 +1,15 @@
+{
+ "id": "1e2ac0e5-6687-4617-8db4-d38590cb6a31",
+ "name": "code-review",
+ "namespace": "@abdullah1854/MCPGateway/code-review",
+ "author": "abdullah1854",
+ "license": "mit",
+ "repo": "abdullah1854/MCPGateway",
+ "source_url": "https://github.com/abdullah1854/MCPGateway/tree/main/.agents/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/abdullah1854/MCPGateway/main/.agents/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

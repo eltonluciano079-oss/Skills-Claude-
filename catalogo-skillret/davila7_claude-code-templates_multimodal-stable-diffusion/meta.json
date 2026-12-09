@@ -1,0 +1,15 @@
+{
+ "id": "bb84ceda-8d58-4f7a-9979-43172cc4547b",
+ "name": "stable-diffusion-image-generation",
+ "namespace": "@davila7/claude-code-templates/multimodal-stable-diffusion",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/multimodal-stable-diffusion",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/multimodal-stable-diffusion/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

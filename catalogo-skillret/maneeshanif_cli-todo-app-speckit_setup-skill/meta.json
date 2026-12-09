@@ -1,0 +1,15 @@
+{
+ "id": "13869651-1235-4f44-b01b-2146c05f06b8",
+ "name": "setup-skill",
+ "namespace": "@maneeshanif/cli-todo-app-speckit/setup-skill",
+ "author": "maneeshanif",
+ "license": "mit",
+ "repo": "maneeshanif/cli-todo-app-speckit",
+ "source_url": "https://github.com/maneeshanif/cli-todo-app-speckit/tree/main/.claude/skills/setup-skill",
+ "raw_url": "https://raw.githubusercontent.com/maneeshanif/cli-todo-app-speckit/main/.claude/skills/setup-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

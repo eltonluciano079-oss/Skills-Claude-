@@ -1,0 +1,15 @@
+{
+ "id": "299903f8-a806-470f-bf86-a73c3816f541",
+ "name": "Project Evaluation",
+ "namespace": "@bjpl/california_puzzle_game/project-evaluation",
+ "author": "bjpl",
+ "license": "mit",
+ "repo": "bjpl/california_puzzle_game",
+ "source_url": "https://github.com/bjpl/california_puzzle_game/tree/main/.claude/skills/project-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/bjpl/california_puzzle_game/main/.claude/skills/project-evaluation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

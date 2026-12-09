@@ -1,0 +1,15 @@
+{
+ "id": "f83cdaa1-957a-4469-88ef-a9f155b9f4f1",
+ "name": "content-creation",
+ "namespace": "@eng618/eng618.github.io/content-creation",
+ "author": "eng618",
+ "license": "mit",
+ "repo": "eng618/eng618.github.io",
+ "source_url": "https://github.com/eng618/eng618.github.io/tree/develop/.agent/skills/content-creation",
+ "raw_url": "https://raw.githubusercontent.com/eng618/eng618.github.io/develop/.agent/skills/content-creation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "04e6b847-abb4-4793-8a52-7d71e9e4748c",
+ "name": "academic-research",
+ "namespace": "@orhoncan/oneshot-academic-research-skill/SKILL.md",
+ "author": "orhoncan",
+ "license": "mit",
+ "repo": "orhoncan/oneshot-academic-research-skill",
+ "source_url": "https://github.com/orhoncan/oneshot-academic-research-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/orhoncan/oneshot-academic-research-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

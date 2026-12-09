@@ -1,0 +1,15 @@
+{
+ "id": "f72ab292-4190-4c0d-97c3-9dc1b8b70d63",
+ "name": "Cohort Analysis",
+ "namespace": "@aj-geddes/useful-ai-prompts/cohort-analysis",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/cohort-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/cohort-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

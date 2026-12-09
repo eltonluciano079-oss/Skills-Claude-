@@ -1,0 +1,15 @@
+{
+ "id": "20a4d3d6-b4f7-42ef-94fc-0894415b5b79",
+ "name": "api-versioning-deprecation-planner",
+ "namespace": "@patricio0312rev/skillset/api-versioning-deprecation-planner",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/architecture/api-versioning-deprecation-planner",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/architecture/api-versioning-deprecation-planner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

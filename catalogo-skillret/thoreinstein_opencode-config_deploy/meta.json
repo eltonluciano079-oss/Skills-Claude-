@@ -1,0 +1,15 @@
+{
+ "id": "f56839c7-c59b-4114-9147-6667b3cb4283",
+ "name": "deploy",
+ "namespace": "@thoreinstein/opencode-config/deploy",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/deploy",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

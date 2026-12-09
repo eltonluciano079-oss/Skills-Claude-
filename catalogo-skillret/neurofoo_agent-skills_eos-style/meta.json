@@ -1,0 +1,15 @@
+{
+ "id": "8acd37f1-da11-4bb8-9418-e5df29595bf0",
+ "name": "eos-style",
+ "namespace": "@neurofoo/agent-skills/eos-style",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/eos-style",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/eos-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

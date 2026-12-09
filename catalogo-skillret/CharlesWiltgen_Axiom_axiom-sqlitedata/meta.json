@@ -1,0 +1,15 @@
+{
+ "id": "38e1746e-9540-4b89-bdf1-53f81bc26615",
+ "name": "axiom-sqlitedata",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-sqlitedata",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-sqlitedata",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-sqlitedata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

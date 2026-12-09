@@ -1,0 +1,15 @@
+{
+ "id": "4ad67b2f-3c1e-4abd-ae32-b923c60baac8",
+ "name": "permission-fix",
+ "namespace": "@majiayu000/claude-skill-registry/permission-fix",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/permission-fix",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/permission-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

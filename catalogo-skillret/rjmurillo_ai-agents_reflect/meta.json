@@ -1,0 +1,15 @@
+{
+ "id": "c96f71bc-d22a-474e-986b-303b56489e66",
+ "name": "reflect",
+ "namespace": "@rjmurillo/ai-agents/reflect",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/reflect",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/reflect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

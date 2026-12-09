@@ -1,0 +1,15 @@
+{
+ "id": "84e06e39-9bf3-4e5f-a2f6-2d67e6db3103",
+ "name": "bug-hunter",
+ "namespace": "@ShunsukeHayashi/ppal-skill-library/bug-hunter",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/ppal-skill-library",
+ "source_url": "https://github.com/ShunsukeHayashi/ppal-skill-library/tree/main/development/bug-hunter",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/ppal-skill-library/main/development/bug-hunter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

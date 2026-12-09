@@ -1,0 +1,15 @@
+{
+ "id": "b66456ea-cffc-4ba0-b426-99d1d66560c6",
+ "name": "rhetorical-analysis",
+ "namespace": "@bastien-gallay/rhetorical-analysis-skill/SKILL.md",
+ "author": "bastien-gallay",
+ "license": "mit",
+ "repo": "bastien-gallay/rhetorical-analysis-skill",
+ "source_url": "https://github.com/bastien-gallay/rhetorical-analysis-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/bastien-gallay/rhetorical-analysis-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

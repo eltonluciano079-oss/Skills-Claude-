@@ -1,0 +1,15 @@
+{
+ "id": "cc01621e-7e8c-4d6e-a666-e14fd2175ba3",
+ "name": "write-tip",
+ "namespace": "@getsentry/abacus/write-tip",
+ "author": "getsentry",
+ "license": "apache-2.0",
+ "repo": "getsentry/abacus",
+ "source_url": "https://github.com/getsentry/abacus/tree/main/.claude/skills/write-tip",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/abacus/main/.claude/skills/write-tip/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

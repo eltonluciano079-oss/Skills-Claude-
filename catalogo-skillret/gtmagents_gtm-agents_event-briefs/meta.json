@@ -1,0 +1,15 @@
+{
+ "id": "6e0ba08f-a531-45a7-9a40-2c99e0f604bb",
+ "name": "event-briefs",
+ "namespace": "@gtmagents/gtm-agents/event-briefs",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/event-marketing/skills/event-briefs",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/event-marketing/skills/event-briefs/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

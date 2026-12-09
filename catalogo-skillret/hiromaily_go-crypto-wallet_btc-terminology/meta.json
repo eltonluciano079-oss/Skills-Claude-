@@ -1,0 +1,15 @@
+{
+ "id": "fc4bffef-c634-4a29-b787-968aac7784f5",
+ "name": "btc-terminology",
+ "namespace": "@hiromaily/go-crypto-wallet/btc-terminology",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/btc-terminology",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/btc-terminology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

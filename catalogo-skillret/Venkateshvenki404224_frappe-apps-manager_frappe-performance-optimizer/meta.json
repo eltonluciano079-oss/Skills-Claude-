@@ -1,0 +1,15 @@
+{
+ "id": "753d7317-088e-45cb-852b-345999fe0904",
+ "name": "frappe-performance-optimizer",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-performance-optimizer",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-performance-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-performance-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

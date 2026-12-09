@@ -1,0 +1,15 @@
+{
+ "id": "170ec624-1619-4b9e-9b24-7297e4415aad",
+ "name": "AI SDK Documentation",
+ "namespace": "@malob/nixpkgs/ai-sdk-docs",
+ "author": "malob",
+ "license": "mit",
+ "repo": "malob/nixpkgs",
+ "source_url": "https://github.com/malob/nixpkgs/tree/master/configs/claude/plugins/ai-sdk/skills/ai-sdk-docs",
+ "raw_url": "https://raw.githubusercontent.com/malob/nixpkgs/master/configs/claude/plugins/ai-sdk/skills/ai-sdk-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

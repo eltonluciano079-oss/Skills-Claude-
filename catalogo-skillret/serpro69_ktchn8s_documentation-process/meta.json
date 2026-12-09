@@ -1,0 +1,15 @@
+{
+ "id": "d2b112fa-bcc9-46b9-9a9d-bdc8d7ce8912",
+ "name": "documentation-process",
+ "namespace": "@serpro69/ktchn8s/documentation-process",
+ "author": "serpro69",
+ "license": "mit",
+ "repo": "serpro69/ktchn8s",
+ "source_url": "https://github.com/serpro69/ktchn8s/tree/master/.claude/skills/documentation-process",
+ "raw_url": "https://raw.githubusercontent.com/serpro69/ktchn8s/master/.claude/skills/documentation-process/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

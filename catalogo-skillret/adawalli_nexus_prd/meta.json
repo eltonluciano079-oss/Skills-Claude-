@@ -1,0 +1,15 @@
+{
+ "id": "badafd0e-51a3-481a-bbe7-d64352ffec32",
+ "name": "prd",
+ "namespace": "@adawalli/nexus/prd",
+ "author": "adawalli",
+ "license": "mit",
+ "repo": "adawalli/nexus",
+ "source_url": "https://github.com/adawalli/nexus/tree/main/.claude/skills/prd",
+ "raw_url": "https://raw.githubusercontent.com/adawalli/nexus/main/.claude/skills/prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

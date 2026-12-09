@@ -1,0 +1,15 @@
+{
+ "id": "2276d480-1b1c-491f-ad8b-633165ef52bb",
+ "name": "terminal",
+ "namespace": "@runoshun/crew/terminal",
+ "author": "runoshun",
+ "license": "mit",
+ "repo": "runoshun/crew",
+ "source_url": "https://github.com/runoshun/crew/tree/main/.claude/skills/terminal",
+ "raw_url": "https://raw.githubusercontent.com/runoshun/crew/main/.claude/skills/terminal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

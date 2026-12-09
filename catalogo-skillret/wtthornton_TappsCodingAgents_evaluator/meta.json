@@ -1,0 +1,15 @@
+{
+ "id": "50440b85-5095-4ed1-b520-e5dd2be44f6d",
+ "name": "evaluator",
+ "namespace": "@wtthornton/TappsCodingAgents/evaluator",
+ "author": "wtthornton",
+ "license": "mit",
+ "repo": "wtthornton/TappsCodingAgents",
+ "source_url": "https://github.com/wtthornton/TappsCodingAgents/tree/main/tapps_agents/resources/claude/skills/evaluator",
+ "raw_url": "https://raw.githubusercontent.com/wtthornton/TappsCodingAgents/main/tapps_agents/resources/claude/skills/evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "89cfe957-6d74-47bb-b329-a89c14e397dc",
+ "name": "generating-commits",
+ "namespace": "@martinffx/claude-code/generating-commits",
+ "author": "martinffx",
+ "license": "mit",
+ "repo": "martinffx/claude-code",
+ "source_url": "https://github.com/martinffx/claude-code/tree/main/skills/generating-commits",
+ "raw_url": "https://raw.githubusercontent.com/martinffx/claude-code/main/skills/generating-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

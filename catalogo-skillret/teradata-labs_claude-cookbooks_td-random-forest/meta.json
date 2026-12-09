@@ -1,0 +1,15 @@
+{
+ "id": "f4a716a9-4f01-4d81-8c0d-ee2fb61948a2",
+ "name": "td-random-forest",
+ "namespace": "@teradata-labs/claude-cookbooks/td-random-forest",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-random-forest",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-random-forest/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

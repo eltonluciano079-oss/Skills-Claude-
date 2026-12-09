@@ -1,0 +1,15 @@
+{
+ "id": "fb1c1ccc-05e0-49c1-9d21-1db428a33beb",
+ "name": "Lua Testing Best Practices",
+ "namespace": "@skanehira/github-actions.nvim/lua-neovim-testing-best-practices",
+ "author": "skanehira",
+ "license": "mit",
+ "repo": "skanehira/github-actions.nvim",
+ "source_url": "https://github.com/skanehira/github-actions.nvim/tree/main/.claude/skills/lua-neovim-testing-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/skanehira/github-actions.nvim/main/.claude/skills/lua-neovim-testing-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "developer_tools"
+}

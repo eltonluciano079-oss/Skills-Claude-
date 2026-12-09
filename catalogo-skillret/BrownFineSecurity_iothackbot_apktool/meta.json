@@ -1,0 +1,15 @@
+{
+ "id": "a6ac5247-52c8-4b28-bc41-8da3d09a802c",
+ "name": "apktool",
+ "namespace": "@BrownFineSecurity/iothackbot/apktool",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/apktool",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/apktool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

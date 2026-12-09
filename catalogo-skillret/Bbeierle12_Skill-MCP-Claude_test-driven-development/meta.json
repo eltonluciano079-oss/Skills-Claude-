@@ -1,0 +1,15 @@
+{
+ "id": "bf54fbd3-5d50-4d20-9c81-b91fb71d7804",
+ "name": "test-driven-development",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/test-driven-development",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/test-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/test-driven-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

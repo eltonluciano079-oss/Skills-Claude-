@@ -1,0 +1,15 @@
+{
+ "id": "7632bf8d-a2b1-40bb-a0d8-e1f68f4568cc",
+ "name": "conventional-commit",
+ "namespace": "@poindexter12/claude-flow/conventional-commit",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/claude-flow",
+ "source_url": "https://github.com/poindexter12/claude-flow/tree/main/skills/conventional-commit",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/claude-flow/main/skills/conventional-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

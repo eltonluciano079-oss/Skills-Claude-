@@ -1,0 +1,15 @@
+{
+ "id": "b6b01b7d-0147-4b5a-91af-e920e2a8b3c6",
+ "name": "OhMyDebn",
+ "namespace": "@dougburks/ohmydebn/ohmydebn-skill",
+ "author": "dougburks",
+ "license": "mit",
+ "repo": "dougburks/ohmydebn",
+ "source_url": "https://github.com/dougburks/ohmydebn/tree/main/config/ohmydebn-skill",
+ "raw_url": "https://raw.githubusercontent.com/dougburks/ohmydebn/main/config/ohmydebn-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

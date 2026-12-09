@@ -1,0 +1,15 @@
+{
+ "id": "3c9295cd-7c8c-42e0-a013-6393bf784d81",
+ "name": "gemini-token-optimization",
+ "namespace": "@melodic-software/claude-code-plugins/gemini-token-optimization",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/gemini-token-optimization",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/gemini-token-optimization/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cb29918e-4b50-4d25-b149-c645ba7a791e",
+ "name": "ring:using-git-worktrees",
+ "namespace": "@LerianStudio/ring/using-git-worktrees",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/using-git-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/using-git-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

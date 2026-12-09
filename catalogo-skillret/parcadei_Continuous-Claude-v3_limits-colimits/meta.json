@@ -1,0 +1,15 @@
+{
+ "id": "8358ee6c-72eb-4a74-80a7-c70e8541c7bd",
+ "name": "limits-colimits",
+ "namespace": "@parcadei/Continuous-Claude-v3/limits-colimits",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/limits-colimits",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/category-theory/limits-colimits/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

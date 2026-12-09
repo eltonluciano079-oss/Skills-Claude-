@@ -1,0 +1,15 @@
+{
+ "id": "649303bc-81b0-45c7-b490-5b9894f31c7a",
+ "name": "codebase-classification",
+ "namespace": "@gptme/gptme/codebase-classification",
+ "author": "gptme",
+ "license": "mit",
+ "repo": "gptme/gptme",
+ "source_url": "https://github.com/gptme/gptme/tree/master/gptme/lessons/skills/codebase-classification",
+ "raw_url": "https://raw.githubusercontent.com/gptme/gptme/master/gptme/lessons/skills/codebase-classification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

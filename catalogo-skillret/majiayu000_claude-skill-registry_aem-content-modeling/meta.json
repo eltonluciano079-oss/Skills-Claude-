@@ -1,0 +1,15 @@
+{
+ "id": "292db139-7211-4b97-b53e-f2ab82af0719",
+ "name": "AEM Content Modeling",
+ "namespace": "@majiayu000/claude-skill-registry/aem-content-modeling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/aem-content-modeling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/aem-content-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

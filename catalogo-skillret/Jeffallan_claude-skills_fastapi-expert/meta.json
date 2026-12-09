@@ -1,0 +1,15 @@
+{
+ "id": "198bd296-1786-492b-9382-997b1f308766",
+ "name": "fastapi-expert",
+ "namespace": "@Jeffallan/claude-skills/fastapi-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/fastapi-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/fastapi-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

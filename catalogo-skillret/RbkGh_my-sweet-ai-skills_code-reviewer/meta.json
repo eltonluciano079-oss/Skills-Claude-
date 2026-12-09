@@ -1,0 +1,15 @@
+{
+ "id": "189ce7a6-2330-444e-86a0-0560dbc6c985",
+ "name": "code-reviewer",
+ "namespace": "@RbkGh/my-sweet-ai-skills/code-reviewer",
+ "author": "RbkGh",
+ "license": "mit",
+ "repo": "RbkGh/my-sweet-ai-skills",
+ "source_url": "https://github.com/RbkGh/my-sweet-ai-skills/tree/main/claude/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/RbkGh/my-sweet-ai-skills/main/claude/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

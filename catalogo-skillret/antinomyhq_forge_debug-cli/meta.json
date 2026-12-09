@@ -1,0 +1,15 @@
+{
+ "id": "bb30541a-3134-49ab-ba2a-a39c7cc3f4b5",
+ "name": "debug-cli",
+ "namespace": "@antinomyhq/forge/debug-cli",
+ "author": "antinomyhq",
+ "license": "apache-2.0",
+ "repo": "antinomyhq/forge",
+ "source_url": "https://github.com/antinomyhq/forge/tree/main/.forge/skills/debug-cli",
+ "raw_url": "https://raw.githubusercontent.com/antinomyhq/forge/main/.forge/skills/debug-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

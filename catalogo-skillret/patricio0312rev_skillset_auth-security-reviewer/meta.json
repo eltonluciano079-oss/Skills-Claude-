@@ -1,0 +1,15 @@
+{
+ "id": "291f3b33-433d-4415-9fb1-14d8d694f6d4",
+ "name": "auth-security-reviewer",
+ "namespace": "@patricio0312rev/skillset/auth-security-reviewer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/security/auth-security-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/security/auth-security-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

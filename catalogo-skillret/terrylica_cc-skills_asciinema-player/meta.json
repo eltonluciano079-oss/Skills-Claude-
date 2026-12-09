@@ -1,0 +1,15 @@
+{
+ "id": "a32bc16f-04bd-4004-a248-ec4d03782032",
+ "name": "asciinema-player",
+ "namespace": "@terrylica/cc-skills/asciinema-player",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/asciinema-tools/skills/asciinema-player",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/asciinema-tools/skills/asciinema-player/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

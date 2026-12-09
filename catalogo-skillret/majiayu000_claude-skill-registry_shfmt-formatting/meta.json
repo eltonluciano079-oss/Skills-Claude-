@@ -1,0 +1,15 @@
+{
+ "id": "c64f107e-b18d-451c-ade1-c523e82f6b69",
+ "name": "shfmt-formatting",
+ "namespace": "@majiayu000/claude-skill-registry/shfmt-formatting",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/shfmt-formatting",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/shfmt-formatting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

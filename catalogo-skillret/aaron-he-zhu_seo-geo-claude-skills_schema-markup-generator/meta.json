@@ -1,0 +1,15 @@
+{
+ "id": "40dffd67-1b57-4bba-b72e-33624c213931",
+ "name": "schema-markup-generator",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/schema-markup-generator",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/build/schema-markup-generator",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/build/schema-markup-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

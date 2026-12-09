@@ -1,0 +1,15 @@
+{
+ "id": "5df56202-0147-4ca2-8b69-68c4b89693a8",
+ "name": "segmentation",
+ "namespace": "@gtmagents/gtm-agents/segmentation",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/email-marketing/skills/segmentation",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/email-marketing/skills/segmentation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

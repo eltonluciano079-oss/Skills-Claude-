@@ -1,0 +1,15 @@
+{
+ "id": "a48946b2-3891-482b-b783-ffa7ee59ba84",
+ "name": "rails",
+ "namespace": "@doanchienthangdev/omgkit/rails",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frameworks/rails",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frameworks/rails/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

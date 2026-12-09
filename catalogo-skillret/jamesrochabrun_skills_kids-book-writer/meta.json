@@ -1,0 +1,15 @@
+{
+ "id": "197158ac-9783-4748-a683-f5959231096f",
+ "name": "kids-book-writer",
+ "namespace": "@jamesrochabrun/skills/kids-book-writer",
+ "author": "jamesrochabrun",
+ "license": "mit",
+ "repo": "jamesrochabrun/skills",
+ "source_url": "https://github.com/jamesrochabrun/skills/tree/main/skills/kids-book-writer",
+ "raw_url": "https://raw.githubusercontent.com/jamesrochabrun/skills/main/skills/kids-book-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

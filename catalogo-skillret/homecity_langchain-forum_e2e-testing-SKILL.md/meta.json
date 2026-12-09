@@ -1,0 +1,15 @@
+{
+ "id": "6abdecf2-2f1e-4234-a4ee-a5ffc4782d35",
+ "name": "e2e-testing",
+ "namespace": "@homecity/langchain-forum/e2e-testing-SKILL.md",
+ "author": "homecity",
+ "license": "mit",
+ "repo": "homecity/langchain-forum",
+ "source_url": "https://github.com/homecity/langchain-forum/tree/main/skills/testing/e2e-testing-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/homecity/langchain-forum/main/skills/testing/e2e-testing-SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

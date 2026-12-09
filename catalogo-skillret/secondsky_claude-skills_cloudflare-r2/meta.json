@@ -1,0 +1,15 @@
+{
+ "id": "240fcf1d-227f-45f2-9864-77b824ffe3fa",
+ "name": "cloudflare-r2",
+ "namespace": "@secondsky/claude-skills/cloudflare-r2",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-r2/skills/cloudflare-r2",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-r2/skills/cloudflare-r2/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

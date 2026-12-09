@@ -1,0 +1,15 @@
+{
+ "id": "95d55208-493f-4fa7-bc81-075c12fece96",
+ "name": "mflux-manual-testing",
+ "namespace": "@filipstrand/mflux/mflux-manual-testing",
+ "author": "filipstrand",
+ "license": "mit",
+ "repo": "filipstrand/mflux",
+ "source_url": "https://github.com/filipstrand/mflux/tree/main/.cursor/skills/mflux-manual-testing",
+ "raw_url": "https://raw.githubusercontent.com/filipstrand/mflux/main/.cursor/skills/mflux-manual-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

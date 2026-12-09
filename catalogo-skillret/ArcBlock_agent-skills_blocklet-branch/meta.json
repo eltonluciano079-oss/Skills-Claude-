@@ -1,0 +1,15 @@
+{
+ "id": "364aca74-829f-4345-9389-12e33a49b81a",
+ "name": "blocklet-branch",
+ "namespace": "@ArcBlock/agent-skills/blocklet-branch",
+ "author": "ArcBlock",
+ "license": "mit",
+ "repo": "ArcBlock/agent-skills",
+ "source_url": "https://github.com/ArcBlock/agent-skills/tree/main/plugins/blocklet/skills/blocklet-branch",
+ "raw_url": "https://raw.githubusercontent.com/ArcBlock/agent-skills/main/plugins/blocklet/skills/blocklet-branch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

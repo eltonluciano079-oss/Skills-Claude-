@@ -1,0 +1,15 @@
+{
+ "id": "61f885db-e0f3-424c-b541-7766200a20fe",
+ "name": "ring:writing-api-docs",
+ "namespace": "@LerianStudio/ring/writing-api-docs",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/tw-team/skills/writing-api-docs",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/tw-team/skills/writing-api-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

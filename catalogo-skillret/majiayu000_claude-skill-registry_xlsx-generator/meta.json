@@ -1,0 +1,15 @@
+{
+ "id": "9656e148-c90b-4cc6-8b56-af63a2d118f6",
+ "name": "xlsx-generator",
+ "namespace": "@majiayu000/claude-skill-registry/xlsx-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/xlsx-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/xlsx-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

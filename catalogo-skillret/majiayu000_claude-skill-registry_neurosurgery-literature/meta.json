@@ -1,0 +1,15 @@
+{
+ "id": "390fd178-a9c7-4cda-8dad-f970dc58f214",
+ "name": "neurosurgery-literature",
+ "namespace": "@majiayu000/claude-skill-registry/neurosurgery-literature",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/neurosurgery-literature",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/neurosurgery-literature/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

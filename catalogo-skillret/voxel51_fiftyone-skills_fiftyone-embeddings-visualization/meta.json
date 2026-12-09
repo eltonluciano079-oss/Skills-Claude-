@@ -1,0 +1,15 @@
+{
+ "id": "b3b84ab8-24c9-4380-bb45-ec39212ebf94",
+ "name": "fiftyone-embeddings-visualization",
+ "namespace": "@voxel51/fiftyone-skills/fiftyone-embeddings-visualization",
+ "author": "voxel51",
+ "license": "apache-2.0",
+ "repo": "voxel51/fiftyone-skills",
+ "source_url": "https://github.com/voxel51/fiftyone-skills/tree/main/skills/fiftyone-embeddings-visualization",
+ "raw_url": "https://raw.githubusercontent.com/voxel51/fiftyone-skills/main/skills/fiftyone-embeddings-visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8a8cfd20-940e-4d36-a27d-4874266ff14d",
+ "name": "website-to-vite-scraper",
+ "namespace": "@majiayu000/claude-skill-registry/website-to-vite-scraper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/website-to-vite-scraper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/website-to-vite-scraper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

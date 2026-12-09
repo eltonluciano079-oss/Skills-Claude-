@@ -1,0 +1,15 @@
+{
+ "id": "f92629b7-dbc5-46ce-bcdb-a32bef960f43",
+ "name": "math-review",
+ "namespace": "@athola/claude-night-market/math-review",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/pensive/skills/math-review",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/pensive/skills/math-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

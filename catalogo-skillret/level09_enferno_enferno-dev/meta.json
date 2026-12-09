@@ -1,0 +1,15 @@
+{
+ "id": "1b3de4a5-59f7-4da3-aa23-3fbbccdfb54e",
+ "name": "enferno-dev",
+ "namespace": "@level09/enferno/enferno-dev",
+ "author": "level09",
+ "license": "mit",
+ "repo": "level09/enferno",
+ "source_url": "https://github.com/level09/enferno/tree/master/.claude/skills/enferno-dev",
+ "raw_url": "https://raw.githubusercontent.com/level09/enferno/master/.claude/skills/enferno-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

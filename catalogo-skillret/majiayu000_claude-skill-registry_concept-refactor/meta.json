@@ -1,0 +1,15 @@
+{
+ "id": "07433d4a-c074-4c57-a4c7-47000e435295",
+ "name": "concept-refactor",
+ "namespace": "@majiayu000/claude-skill-registry/concept-refactor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/concept-refactor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/concept-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

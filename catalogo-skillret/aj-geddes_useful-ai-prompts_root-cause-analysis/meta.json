@@ -1,0 +1,15 @@
+{
+ "id": "29354bf5-9798-4c99-9d1d-7b75701351f7",
+ "name": "root-cause-analysis",
+ "namespace": "@aj-geddes/useful-ai-prompts/root-cause-analysis",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/root-cause-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/root-cause-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

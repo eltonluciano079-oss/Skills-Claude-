@@ -1,0 +1,15 @@
+{
+ "id": "2809f153-169c-4a54-a567-4f7b699b8359",
+ "name": "ai-product",
+ "namespace": "@sickn33/antigravity-awesome-skills/ai-product",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/ai-product",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/ai-product/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

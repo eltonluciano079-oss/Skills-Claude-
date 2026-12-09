@@ -1,0 +1,15 @@
+{
+ "id": "ad4f7dd8-332a-4bc5-ba6c-ced521a033c5",
+ "name": "Platform Integration (GitHub/GitLab)",
+ "namespace": "@evangelosmeklis/thufir/platform-integration",
+ "author": "evangelosmeklis",
+ "license": "mit",
+ "repo": "evangelosmeklis/thufir",
+ "source_url": "https://github.com/evangelosmeklis/thufir/tree/main/skills/platform-integration",
+ "raw_url": "https://raw.githubusercontent.com/evangelosmeklis/thufir/main/skills/platform-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

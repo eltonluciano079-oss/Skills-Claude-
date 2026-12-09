@@ -1,0 +1,15 @@
+{
+ "id": "84fbbb6a-e875-4876-99d4-5862db143bb1",
+ "name": "obsidian",
+ "namespace": "@kennyg/obsidian-skill/SKILL.md",
+ "author": "kennyg",
+ "license": "mit",
+ "repo": "kennyg/obsidian-skill",
+ "source_url": "https://github.com/kennyg/obsidian-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/kennyg/obsidian-skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

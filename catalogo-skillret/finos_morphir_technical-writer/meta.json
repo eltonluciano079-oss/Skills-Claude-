@@ -1,0 +1,15 @@
+{
+ "id": "cadaf9fc-ae8f-4259-9338-73b6528585a2",
+ "name": "technical-writer",
+ "namespace": "@finos/morphir/technical-writer",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir",
+ "source_url": "https://github.com/finos/morphir/tree/main/.claude/skills/technical-writer",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir/main/.claude/skills/technical-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

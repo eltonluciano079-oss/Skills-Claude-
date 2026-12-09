@@ -1,0 +1,15 @@
+{
+ "id": "bf2ae1bd-fa5d-425b-8b3e-a21b8ce9ff16",
+ "name": "plan-executor",
+ "namespace": "@bfreis/claude-mart/plan-executor",
+ "author": "bfreis",
+ "license": "mit",
+ "repo": "bfreis/claude-mart",
+ "source_url": "https://github.com/bfreis/claude-mart/tree/master/plugins/plan-exec/skills/plan-executor",
+ "raw_url": "https://raw.githubusercontent.com/bfreis/claude-mart/master/plugins/plan-exec/skills/plan-executor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

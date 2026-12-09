@@ -1,0 +1,15 @@
+{
+ "id": "0ace98ae-cb04-4369-9844-f92a3a27e0dd",
+ "name": "examples/json-formatter",
+ "namespace": "@while-basic/enact-template/skill.md",
+ "author": "while-basic",
+ "license": "apache-2.0",
+ "repo": "while-basic/enact-template",
+ "source_url": "https://github.com/while-basic/enact-template/tree/main/examples/tools/json-formatter/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/while-basic/enact-template/main/examples/tools/json-formatter/skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

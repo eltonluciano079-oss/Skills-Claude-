@@ -1,0 +1,15 @@
+{
+ "id": "e16af188-6d07-40c1-b336-c2ffb5a08dd3",
+ "name": "langchain-framework",
+ "namespace": "@bobmatnyc/claude-mpm-skills/langchain",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/ai/frameworks/langchain",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/ai/frameworks/langchain/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

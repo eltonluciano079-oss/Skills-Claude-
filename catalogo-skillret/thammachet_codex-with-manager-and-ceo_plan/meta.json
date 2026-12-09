@@ -1,0 +1,15 @@
+{
+ "id": "fb284704-2bcf-4df1-97d3-13587ba1fd15",
+ "name": "plan",
+ "namespace": "@thammachet/codex-with-manager-and-ceo/plan",
+ "author": "thammachet",
+ "license": "apache-2.0",
+ "repo": "thammachet/codex-with-manager-and-ceo",
+ "source_url": "https://github.com/thammachet/codex-with-manager-and-ceo/tree/main/codex-rs/core/src/skills/assets/samples/plan",
+ "raw_url": "https://raw.githubusercontent.com/thammachet/codex-with-manager-and-ceo/main/codex-rs/core/src/skills/assets/samples/plan/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

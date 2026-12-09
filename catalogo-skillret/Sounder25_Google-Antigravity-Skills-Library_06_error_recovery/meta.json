@@ -1,0 +1,15 @@
+{
+ "id": "3b59d12b-82ca-4f25-b8a5-ee47612083e9",
+ "name": "Error-State Recovery",
+ "namespace": "@Sounder25/Google-Antigravity-Skills-Library/06_error_recovery",
+ "author": "Sounder25",
+ "license": "apache-2.0",
+ "repo": "Sounder25/Google-Antigravity-Skills-Library",
+ "source_url": "https://github.com/Sounder25/Google-Antigravity-Skills-Library/tree/main/06_error_recovery",
+ "raw_url": "https://raw.githubusercontent.com/Sounder25/Google-Antigravity-Skills-Library/main/06_error_recovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

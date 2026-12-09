@@ -1,0 +1,15 @@
+{
+ "id": "4260e8d9-991c-4c69-b38e-08ecf7f9d4a8",
+ "name": "neo4j-cypher",
+ "namespace": "@rayk/lucid-toolkit/neo4j-cypher",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/plugins/impl-neo4j/skills/neo4j-cypher",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/plugins/impl-neo4j/skills/neo4j-cypher/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

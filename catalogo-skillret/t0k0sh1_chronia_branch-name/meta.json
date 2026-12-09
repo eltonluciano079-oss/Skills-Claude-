@@ -1,0 +1,15 @@
+{
+ "id": "5893d8fe-bc53-41da-a3e8-b2e96ee41874",
+ "name": "branch-name",
+ "namespace": "@t0k0sh1/chronia/branch-name",
+ "author": "t0k0sh1",
+ "license": "mit",
+ "repo": "t0k0sh1/chronia",
+ "source_url": "https://github.com/t0k0sh1/chronia/tree/main/.claude/skills/branch-name",
+ "raw_url": "https://raw.githubusercontent.com/t0k0sh1/chronia/main/.claude/skills/branch-name/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

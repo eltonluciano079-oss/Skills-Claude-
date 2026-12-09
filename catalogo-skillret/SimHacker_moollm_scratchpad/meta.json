@@ -1,0 +1,15 @@
+{
+ "id": "99f5d8f0-c376-4490-9878-37def39b0cb3",
+ "name": "scratchpad",
+ "namespace": "@SimHacker/moollm/scratchpad",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/scratchpad",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/scratchpad/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

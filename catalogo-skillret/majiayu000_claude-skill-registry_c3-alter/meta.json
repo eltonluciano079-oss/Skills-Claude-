@@ -1,0 +1,15 @@
+{
+ "id": "ac1bd49d-e6e8-4371-8030-dba1b424481f",
+ "name": "c3-alter",
+ "namespace": "@majiayu000/claude-skill-registry/c3-alter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/c3-alter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/c3-alter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

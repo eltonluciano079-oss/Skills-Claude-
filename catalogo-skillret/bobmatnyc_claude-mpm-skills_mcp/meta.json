@@ -1,0 +1,15 @@
+{
+ "id": "be36d6fb-293f-42b4-8106-645b889be0d9",
+ "name": "mcp",
+ "namespace": "@bobmatnyc/claude-mpm-skills/mcp",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/ai/protocols/mcp",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/ai/protocols/mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

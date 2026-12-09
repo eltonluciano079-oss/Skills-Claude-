@@ -1,0 +1,15 @@
+{
+ "id": "261497ec-44d2-4c4f-88a9-8f4db31c8410",
+ "name": "analysis",
+ "namespace": "@matteocervelli/llms/analysis",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/src/tools/skill_builder/templates/analysis",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/src/tools/skill_builder/templates/analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

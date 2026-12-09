@@ -1,0 +1,15 @@
+{
+ "id": "5239a862-d38e-48f6-b153-8175c9b332eb",
+ "name": "code-generator",
+ "namespace": "@jhlee0409/claude-plugins/code-generator",
+ "author": "jhlee0409",
+ "license": "mit",
+ "repo": "jhlee0409/claude-plugins",
+ "source_url": "https://github.com/jhlee0409/claude-plugins/tree/main/plugins/oas/skills/code-generator",
+ "raw_url": "https://raw.githubusercontent.com/jhlee0409/claude-plugins/main/plugins/oas/skills/code-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

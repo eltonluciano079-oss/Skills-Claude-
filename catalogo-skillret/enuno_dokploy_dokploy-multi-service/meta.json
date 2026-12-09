@@ -1,0 +1,15 @@
+{
+ "id": "59616c83-5c3c-4cae-8c80-6a3f6b9fb639",
+ "name": "dokploy-multi-service",
+ "namespace": "@enuno/dokploy/dokploy-multi-service",
+ "author": "enuno",
+ "license": "apache-2.0",
+ "repo": "enuno/dokploy",
+ "source_url": "https://github.com/enuno/dokploy/tree/main/.claude/skills/dokploy-multi-service",
+ "raw_url": "https://raw.githubusercontent.com/enuno/dokploy/main/.claude/skills/dokploy-multi-service/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

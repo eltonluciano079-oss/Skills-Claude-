@@ -1,0 +1,15 @@
+{
+ "id": "a2816ad4-5833-4f94-b1b1-35c3743a577f",
+ "name": "mflux-testing",
+ "namespace": "@filipstrand/mflux/mflux-testing",
+ "author": "filipstrand",
+ "license": "mit",
+ "repo": "filipstrand/mflux",
+ "source_url": "https://github.com/filipstrand/mflux/tree/main/.cursor/skills/mflux-testing",
+ "raw_url": "https://raw.githubusercontent.com/filipstrand/mflux/main/.cursor/skills/mflux-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

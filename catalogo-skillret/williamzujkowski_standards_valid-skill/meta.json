@@ -1,0 +1,15 @@
+{
+ "id": "74e18235-b090-4451-b32f-3debb98fd336",
+ "name": "valid-skill",
+ "namespace": "@williamzujkowski/standards/valid-skill",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/tests/scripts/fixtures/skills/valid-skill",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/tests/scripts/fixtures/skills/valid-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

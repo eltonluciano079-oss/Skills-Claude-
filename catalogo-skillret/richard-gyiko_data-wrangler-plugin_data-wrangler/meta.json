@@ -1,0 +1,15 @@
+{
+ "id": "34dd5e48-1007-487f-af77-927066c459fb",
+ "name": "data-wrangler",
+ "namespace": "@richard-gyiko/data-wrangler-plugin/data-wrangler",
+ "author": "richard-gyiko",
+ "license": "mit",
+ "repo": "richard-gyiko/data-wrangler-plugin",
+ "source_url": "https://github.com/richard-gyiko/data-wrangler-plugin/tree/main/skills/data-wrangler",
+ "raw_url": "https://raw.githubusercontent.com/richard-gyiko/data-wrangler-plugin/main/skills/data-wrangler/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

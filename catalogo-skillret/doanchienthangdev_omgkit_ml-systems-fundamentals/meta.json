@@ -1,0 +1,15 @@
+{
+ "id": "81c9033a-d222-4064-b473-ac57b9ed7fdd",
+ "name": "ml-systems-fundamentals",
+ "namespace": "@doanchienthangdev/omgkit/ml-systems-fundamentals",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/ml-systems-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/ml-systems-fundamentals/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

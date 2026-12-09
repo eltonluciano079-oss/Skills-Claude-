@@ -1,0 +1,15 @@
+{
+ "id": "687aaa3e-c821-49c1-bd74-c15c03de3be1",
+ "name": "git-workflow",
+ "namespace": "@hiromaily/go-crypto-wallet/git-workflow",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

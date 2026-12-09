@@ -1,0 +1,15 @@
+{
+ "id": "8f75322a-35c4-41a9-b267-863b162a1ede",
+ "name": "deep-researcher",
+ "namespace": "@lofcz/LLMTornado/deep-researcher",
+ "author": "lofcz",
+ "license": "mit",
+ "repo": "lofcz/LLMTornado",
+ "source_url": "https://github.com/lofcz/LLMTornado/tree/master/src/LlmTornado.Tests/Static/Files/Skills/deep-researcher",
+ "raw_url": "https://raw.githubusercontent.com/lofcz/LLMTornado/master/src/LlmTornado.Tests/Static/Files/Skills/deep-researcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

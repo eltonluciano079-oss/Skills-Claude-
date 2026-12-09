@@ -1,0 +1,15 @@
+{
+ "id": "1d1896cb-e925-44ed-8dbc-161797c1bb51",
+ "name": "react-state",
+ "namespace": "@fusengine/agents/react-state",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/react-expert/skills/react-state",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/react-expert/skills/react-state/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

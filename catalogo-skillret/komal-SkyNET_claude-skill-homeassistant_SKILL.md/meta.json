@@ -1,0 +1,15 @@
+{
+ "id": "b23efc41-7113-4824-bcfb-57c7a7a96ff6",
+ "name": "home-assistant-manager",
+ "namespace": "@komal-SkyNET/claude-skill-homeassistant/SKILL.md",
+ "author": "komal-SkyNET",
+ "license": "mit",
+ "repo": "komal-SkyNET/claude-skill-homeassistant",
+ "source_url": "https://github.com/komal-SkyNET/claude-skill-homeassistant/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/komal-SkyNET/claude-skill-homeassistant/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

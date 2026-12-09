@@ -1,0 +1,15 @@
+{
+ "id": "438fb186-bcff-463c-a8cc-8cd6a5b86d3a",
+ "name": "ddd-guide",
+ "namespace": "@drillan/amplifier-skills-plugin/ddd-guide",
+ "author": "drillan",
+ "license": "mit",
+ "repo": "drillan/amplifier-skills-plugin",
+ "source_url": "https://github.com/drillan/amplifier-skills-plugin/tree/main/skills/ddd-guide",
+ "raw_url": "https://raw.githubusercontent.com/drillan/amplifier-skills-plugin/main/skills/ddd-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

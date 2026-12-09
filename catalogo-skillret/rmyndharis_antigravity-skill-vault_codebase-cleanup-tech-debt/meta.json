@@ -1,0 +1,15 @@
+{
+ "id": "0f129fc3-b0fd-43bc-a6cc-6dacd374368a",
+ "name": "codebase-cleanup-tech-debt",
+ "namespace": "@rmyndharis/antigravity-skill-vault/codebase-cleanup-tech-debt",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skill-vault",
+ "source_url": "https://github.com/rmyndharis/antigravity-skill-vault/tree/main/skills/codebase-cleanup-tech-debt",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skill-vault/main/skills/codebase-cleanup-tech-debt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

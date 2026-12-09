@@ -1,0 +1,15 @@
+{
+ "id": "8d19a275-c5aa-4ba7-9e50-01c9aba5afb6",
+ "name": "convert-haskell-elm",
+ "namespace": "@majiayu000/claude-skill-registry/convert-haskell-elm",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convert-haskell-elm",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convert-haskell-elm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

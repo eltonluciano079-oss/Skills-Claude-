@@ -1,0 +1,15 @@
+{
+ "id": "bad055b9-4ead-4c66-917d-dc2c7cffe824",
+ "name": "docker-helper",
+ "namespace": "@CuriousLearner/devkit/docker-helper",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/docker-helper",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/docker-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

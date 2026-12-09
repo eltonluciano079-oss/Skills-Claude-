@@ -1,0 +1,15 @@
+{
+ "id": "dee10c5b-e88e-424e-9cb2-b1a8c0c65c03",
+ "name": "output-parsers",
+ "namespace": "@gradion-ai/freeact/output-parsers",
+ "author": "gradion-ai",
+ "license": "apache-2.0",
+ "repo": "gradion-ai/freeact",
+ "source_url": "https://github.com/gradion-ai/freeact/tree/main/freeact/agent/config/templates/skills/output-parsers",
+ "raw_url": "https://raw.githubusercontent.com/gradion-ai/freeact/main/freeact/agent/config/templates/skills/output-parsers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

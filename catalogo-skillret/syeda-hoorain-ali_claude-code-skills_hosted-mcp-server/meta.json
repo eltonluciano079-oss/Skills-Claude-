@@ -1,0 +1,15 @@
+{
+ "id": "3504fb5f-51df-4684-95ad-6605530a845f",
+ "name": "hosted-mcp-server",
+ "namespace": "@syeda-hoorain-ali/claude-code-skills/hosted-mcp-server",
+ "author": "syeda-hoorain-ali",
+ "license": "mit",
+ "repo": "syeda-hoorain-ali/claude-code-skills",
+ "source_url": "https://github.com/syeda-hoorain-ali/claude-code-skills/tree/main/openai-agents-mcp-server/skills/hosted-mcp-server",
+ "raw_url": "https://raw.githubusercontent.com/syeda-hoorain-ali/claude-code-skills/main/openai-agents-mcp-server/skills/hosted-mcp-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "eaa9a388-32f5-45cd-af1a-32fde3738b5e",
+ "name": "mole-mac-cleanup",
+ "namespace": "@clawdbot/skills/mole-mac-cleanup",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/bjesuiter/mole-mac-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/bjesuiter/mole-mac-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

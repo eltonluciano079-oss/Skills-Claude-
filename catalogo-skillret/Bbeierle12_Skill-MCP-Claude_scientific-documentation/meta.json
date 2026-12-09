@@ -1,0 +1,15 @@
+{
+ "id": "52a4e501-1438-423e-9f19-bd9d22a2cb4f",
+ "name": "scientific-documentation",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/scientific-documentation",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/scientific-documentation",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/scientific-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "59327ae2-bfbe-4032-8cc2-a51b68ab40c0",
+ "name": "receiving-code-reviews",
+ "namespace": "@doanchienthangdev/omgkit/receiving-code-review",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/methodology/receiving-code-review",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/methodology/receiving-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

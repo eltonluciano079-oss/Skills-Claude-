@@ -1,0 +1,15 @@
+{
+ "id": "d0ac2fff-4d37-4724-bdc7-e8c89d859a5b",
+ "name": "justfile-maturity-model",
+ "namespace": "@bryonjacob/aug/justfile-maturity-model",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-just/skills/justfile-maturity-model",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-just/skills/justfile-maturity-model/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

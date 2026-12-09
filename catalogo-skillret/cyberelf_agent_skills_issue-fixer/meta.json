@@ -1,0 +1,15 @@
+{
+ "id": "bb33822a-bc66-427e-8339-0160025dfee5",
+ "name": "issue-fixer",
+ "namespace": "@cyberelf/agent_skills/issue-fixer",
+ "author": "cyberelf",
+ "license": "mit",
+ "repo": "cyberelf/agent_skills",
+ "source_url": "https://github.com/cyberelf/agent_skills/tree/main/skills/issue-fixer",
+ "raw_url": "https://raw.githubusercontent.com/cyberelf/agent_skills/main/skills/issue-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

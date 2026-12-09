@@ -1,0 +1,15 @@
+{
+ "id": "caaf89d8-8303-4bde-b453-e39dc96e4c2c",
+ "name": "dockerfile-best-practices",
+ "namespace": "@majiayu000/claude-skill-registry/dockerfile-best-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/dockerfile-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/dockerfile-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

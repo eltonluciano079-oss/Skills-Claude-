@@ -1,0 +1,15 @@
+{
+ "id": "af0b5fa1-0784-418f-a17c-73d101373002",
+ "name": "trello-cli",
+ "namespace": "@marcosferr/trello-cli-ts/trello-cli",
+ "author": "marcosferr",
+ "license": "mit",
+ "repo": "marcosferr/trello-cli-ts",
+ "source_url": "https://github.com/marcosferr/trello-cli-ts/tree/main/.claude/skills/trello-cli",
+ "raw_url": "https://raw.githubusercontent.com/marcosferr/trello-cli-ts/main/.claude/skills/trello-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

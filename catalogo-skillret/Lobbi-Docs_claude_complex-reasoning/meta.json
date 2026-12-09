@@ -1,0 +1,15 @@
+{
+ "id": "cee04fbd-2148-4559-bb25-cc0f8925ce0c",
+ "name": "complex-reasoning",
+ "namespace": "@Lobbi-Docs/claude/complex-reasoning",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/complex-reasoning",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/complex-reasoning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

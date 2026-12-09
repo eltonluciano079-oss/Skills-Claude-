@@ -1,0 +1,15 @@
+{
+ "id": "6194e586-3bf3-47af-8d20-31bff8d77db1",
+ "name": "open-sets",
+ "namespace": "@parcadei/Continuous-Claude-v3/open-sets",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/open-sets",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/topology/open-sets/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

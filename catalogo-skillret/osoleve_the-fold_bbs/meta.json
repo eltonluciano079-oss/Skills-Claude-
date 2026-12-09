@@ -1,0 +1,15 @@
+{
+ "id": "1fcab4e8-3a6c-4648-8768-bbda6afc60cb",
+ "name": "bbs",
+ "namespace": "@osoleve/the-fold/bbs",
+ "author": "osoleve",
+ "license": "apache-2.0",
+ "repo": "osoleve/the-fold",
+ "source_url": "https://github.com/osoleve/the-fold/tree/main/.claude/skills/bbs",
+ "raw_url": "https://raw.githubusercontent.com/osoleve/the-fold/main/.claude/skills/bbs/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0e0cc012-07ee-4e1a-8e26-41d3df2338d6",
+ "name": "criticality-detector",
+ "namespace": "@plurigrid/asi/criticality-detector",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/criticality-detector",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/criticality-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

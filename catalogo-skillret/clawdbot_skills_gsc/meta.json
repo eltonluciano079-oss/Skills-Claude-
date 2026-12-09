@@ -1,0 +1,15 @@
+{
+ "id": "f87d6116-29a0-4b65-90ab-c1a784a7e977",
+ "name": "gsc",
+ "namespace": "@clawdbot/skills/gsc",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jdrhyne/gsc",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jdrhyne/gsc/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

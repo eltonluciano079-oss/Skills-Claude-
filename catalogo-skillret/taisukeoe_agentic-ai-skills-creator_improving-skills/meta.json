@@ -1,0 +1,15 @@
+{
+ "id": "fafeb5ec-032b-4fb1-8b2e-e2748ad5731d",
+ "name": "improving-skills",
+ "namespace": "@taisukeoe/agentic-ai-skills-creator/improving-skills",
+ "author": "taisukeoe",
+ "license": "apache-2.0",
+ "repo": "taisukeoe/agentic-ai-skills-creator",
+ "source_url": "https://github.com/taisukeoe/agentic-ai-skills-creator/tree/main/plugins/skills-helper/skills/improving-skills",
+ "raw_url": "https://raw.githubusercontent.com/taisukeoe/agentic-ai-skills-creator/main/plugins/skills-helper/skills/improving-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

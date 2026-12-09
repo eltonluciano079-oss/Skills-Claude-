@@ -1,0 +1,15 @@
+{
+ "id": "c3e05cc9-8d88-499e-bf1b-42998cf43b26",
+ "name": "designing-tests",
+ "namespace": "@CloudAI-X/opencode-workflow/designing-tests",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/opencode-workflow",
+ "source_url": "https://github.com/CloudAI-X/opencode-workflow/tree/main/skills/designing-tests",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/opencode-workflow/main/skills/designing-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

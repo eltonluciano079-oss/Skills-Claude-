@@ -1,0 +1,15 @@
+{
+ "id": "38062cdb-2693-442b-af08-b8b67c920b88",
+ "name": "resistor",
+ "namespace": "@Cantara/lib-electronic-components/resistor",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/resistor",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/resistor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

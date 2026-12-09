@@ -1,0 +1,15 @@
+{
+ "id": "ae3bf00e-7649-4df2-bef9-673b64577cd5",
+ "name": "patterns",
+ "namespace": "@langroid/langroid/patterns",
+ "author": "langroid",
+ "license": "mit",
+ "repo": "langroid/langroid",
+ "source_url": "https://github.com/langroid/langroid/tree/main/plugins/langroid/skills/patterns",
+ "raw_url": "https://raw.githubusercontent.com/langroid/langroid/main/plugins/langroid/skills/patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

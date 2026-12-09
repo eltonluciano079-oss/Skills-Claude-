@@ -1,0 +1,15 @@
+{
+ "id": "b3e38ecd-07be-4ae0-a54b-5bbe0a1962e9",
+ "name": "Creative Juices",
+ "namespace": "@yudame/ai-skills/creative-juices",
+ "author": "yudame",
+ "license": "mit",
+ "repo": "yudame/ai-skills",
+ "source_url": "https://github.com/yudame/ai-skills/tree/main/creative-juices",
+ "raw_url": "https://raw.githubusercontent.com/yudame/ai-skills/main/creative-juices/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

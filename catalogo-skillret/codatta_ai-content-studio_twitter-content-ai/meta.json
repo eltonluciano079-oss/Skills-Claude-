@@ -1,0 +1,15 @@
+{
+ "id": "3e7ffcd2-9601-48c8-93c4-06d61b23859f",
+ "name": "twitter-content-ai",
+ "namespace": "@codatta/ai-content-studio/twitter-content-ai",
+ "author": "codatta",
+ "license": "mit",
+ "repo": "codatta/ai-content-studio",
+ "source_url": "https://github.com/codatta/ai-content-studio/tree/main/skills/twitter-content-ai",
+ "raw_url": "https://raw.githubusercontent.com/codatta/ai-content-studio/main/skills/twitter-content-ai/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

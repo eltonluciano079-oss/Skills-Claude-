@@ -1,0 +1,15 @@
+{
+ "id": "b2ffb152-e9d1-40b1-a6d9-dccf6b513b07",
+ "name": "tutorial-updates",
+ "namespace": "@athola/claude-night-market/tutorial-updates",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/sanctum/skills/tutorial-updates",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/sanctum/skills/tutorial-updates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

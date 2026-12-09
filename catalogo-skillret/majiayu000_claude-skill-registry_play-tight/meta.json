@@ -1,0 +1,15 @@
+{
+ "id": "e2daad8c-00b2-4ae8-9187-91635af82cbf",
+ "name": "play-tight",
+ "namespace": "@majiayu000/claude-skill-registry/play-tight",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/play-tight",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/play-tight/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

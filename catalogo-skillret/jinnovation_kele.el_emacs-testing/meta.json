@@ -1,0 +1,15 @@
+{
+ "id": "c752920b-b2f9-4a07-b11f-5e3f026032da",
+ "name": "emacs-testing",
+ "namespace": "@jinnovation/kele.el/emacs-testing",
+ "author": "jinnovation",
+ "license": "apache-2.0",
+ "repo": "jinnovation/kele.el",
+ "source_url": "https://github.com/jinnovation/kele.el/tree/main/.claude/skills/emacs-testing",
+ "raw_url": "https://raw.githubusercontent.com/jinnovation/kele.el/main/.claude/skills/emacs-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

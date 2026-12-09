@@ -1,0 +1,15 @@
+{
+ "id": "e2bd017a-a739-40a2-a5b1-19f932d0a765",
+ "name": "presentation-design-enhancer",
+ "namespace": "@OneWave-AI/claude-skills/presentation-design-enhancer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/presentation-design-enhancer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/presentation-design-enhancer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

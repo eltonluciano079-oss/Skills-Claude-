@@ -1,0 +1,15 @@
+{
+ "id": "dd1e588d-eb57-44ee-952a-cb35788f79a5",
+ "name": "similarity-sensor",
+ "namespace": "@Cantara/lib-electronic-components/similarity-sensor",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/similarity-sensor",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/similarity-sensor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

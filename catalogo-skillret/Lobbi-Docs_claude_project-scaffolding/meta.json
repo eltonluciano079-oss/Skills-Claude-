@@ -1,0 +1,15 @@
+{
+ "id": "49909038-a7ec-4b00-a1cc-97ee07a88ebb",
+ "name": "project-scaffolding",
+ "namespace": "@Lobbi-Docs/claude/project-scaffolding",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/claude-code-templating-plugin/skills/project-scaffolding",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/claude-code-templating-plugin/skills/project-scaffolding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

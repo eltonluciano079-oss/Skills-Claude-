@@ -1,0 +1,15 @@
+{
+ "id": "cec205c6-edef-4062-b927-fcda78632e40",
+ "name": "bubbletea",
+ "namespace": "@GGPrompts/TFE/bubbletea",
+ "author": "GGPrompts",
+ "license": "mit",
+ "repo": "GGPrompts/TFE",
+ "source_url": "https://github.com/GGPrompts/TFE/tree/main/.claude/skills/bubbletea",
+ "raw_url": "https://raw.githubusercontent.com/GGPrompts/TFE/main/.claude/skills/bubbletea/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "55963cc9-3b41-465a-a282-303179afa556",
+ "name": "querying-gemini",
+ "namespace": "@costiash/CognivAgent/querying-gemini",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/.claude/skills/querying-gemini",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/.claude/skills/querying-gemini/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

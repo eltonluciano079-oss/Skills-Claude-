@@ -1,0 +1,15 @@
+{
+ "id": "5ce0e110-6bf9-4ec3-8601-6dc2e3b78a46",
+ "name": "gsap-router",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/gsap-router",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/gsap-router",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/gsap-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

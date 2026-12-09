@@ -1,0 +1,15 @@
+{
+ "id": "4559f307-b4c4-4192-b9f6-2f92eaf3681b",
+ "name": "llm-context-rule-creator",
+ "namespace": "@cyberchitta/llm-context.py/Skill.md",
+ "author": "cyberchitta",
+ "license": "apache-2.0",
+ "repo": "cyberchitta/llm-context.py",
+ "source_url": "https://github.com/cyberchitta/llm-context.py/tree/main/src/llm_context/lc_resources/skills/llm-context-rule-creator/Skill.md",
+ "raw_url": "https://raw.githubusercontent.com/cyberchitta/llm-context.py/main/src/llm_context/lc_resources/skills/llm-context-rule-creator/Skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

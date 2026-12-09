@@ -1,0 +1,15 @@
+{
+ "id": "393e4f40-59d3-41ee-b54b-20a50cf4f5a0",
+ "name": "pr-feedback",
+ "namespace": "@Zate/cc-plugins/pr-feedback",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/pr-feedback",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/pr-feedback/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

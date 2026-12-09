@@ -1,0 +1,15 @@
+{
+ "id": "937f696f-750b-4b15-921c-1c0c904bf243",
+ "name": "technical-specification",
+ "namespace": "@jpoutrin/product-forge/technical-specification",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/devops-data/skills/technical-specification",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/devops-data/skills/technical-specification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

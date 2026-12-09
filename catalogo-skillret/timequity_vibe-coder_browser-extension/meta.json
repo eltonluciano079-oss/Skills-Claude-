@@ -1,0 +1,15 @@
+{
+ "id": "69829a01-4e74-4d7c-a331-90b4ed4d4cb5",
+ "name": "browser-extension",
+ "namespace": "@timequity/vibe-coder/browser-extension",
+ "author": "timequity",
+ "license": "mit",
+ "repo": "timequity/vibe-coder",
+ "source_url": "https://github.com/timequity/vibe-coder/tree/main/skills/browser-extension",
+ "raw_url": "https://raw.githubusercontent.com/timequity/vibe-coder/main/skills/browser-extension/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

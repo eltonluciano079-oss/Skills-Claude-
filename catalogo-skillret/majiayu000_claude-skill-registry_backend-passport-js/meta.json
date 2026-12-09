@@ -1,0 +1,15 @@
+{
+ "id": "43bc202a-78cf-42b0-8d7b-1b990a4f92d5",
+ "name": "backend-passport-js",
+ "namespace": "@majiayu000/claude-skill-registry/backend-passport-js",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/backend-passport-js",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/backend-passport-js/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "72e30cad-5c7d-4799-b9f7-8dc53a057721",
+ "name": "writing-plans",
+ "namespace": "@rileyhilliard/claude-essentials/writing-plans",
+ "author": "rileyhilliard",
+ "license": "mit",
+ "repo": "rileyhilliard/claude-essentials",
+ "source_url": "https://github.com/rileyhilliard/claude-essentials/tree/main/plugins/ce/skills/writing-plans",
+ "raw_url": "https://raw.githubusercontent.com/rileyhilliard/claude-essentials/main/plugins/ce/skills/writing-plans/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

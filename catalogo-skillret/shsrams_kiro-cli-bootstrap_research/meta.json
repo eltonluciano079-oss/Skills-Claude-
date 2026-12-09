@@ -1,0 +1,15 @@
+{
+ "id": "15391635-270f-4f5a-ab7e-0a6e87ae142e",
+ "name": "Research Skill",
+ "namespace": "@shsrams/kiro-cli-bootstrap/research",
+ "author": "shsrams",
+ "license": "apache-2.0",
+ "repo": "shsrams/kiro-cli-bootstrap",
+ "source_url": "https://github.com/shsrams/kiro-cli-bootstrap/tree/main/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/shsrams/kiro-cli-bootstrap/main/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

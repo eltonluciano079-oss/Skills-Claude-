@@ -1,0 +1,15 @@
+{
+ "id": "0470a04e-e451-4c1a-808c-bdeceb2d4aca",
+ "name": "beestat",
+ "namespace": "@clawdbot/skills/beestat",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mjrussell/beestat",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mjrussell/beestat/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

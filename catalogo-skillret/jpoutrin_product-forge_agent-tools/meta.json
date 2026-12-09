@@ -1,0 +1,15 @@
+{
+ "id": "23342103-f0d3-4011-b995-a08b7d17f2f2",
+ "name": "agent-tools",
+ "namespace": "@jpoutrin/product-forge/agent-tools",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/agent-tools",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/agent-tools/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

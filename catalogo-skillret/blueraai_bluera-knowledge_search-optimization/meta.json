@@ -1,0 +1,15 @@
+{
+ "id": "57c558e3-3bdd-4da6-8e3f-f32908f32309",
+ "name": "search-optimization",
+ "namespace": "@blueraai/bluera-knowledge/search-optimization",
+ "author": "blueraai",
+ "license": "mit",
+ "repo": "blueraai/bluera-knowledge",
+ "source_url": "https://github.com/blueraai/bluera-knowledge/tree/main/skills/search-optimization",
+ "raw_url": "https://raw.githubusercontent.com/blueraai/bluera-knowledge/main/skills/search-optimization/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

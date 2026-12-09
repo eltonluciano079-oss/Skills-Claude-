@@ -1,0 +1,15 @@
+{
+ "id": "fc5594b6-786a-4e5c-b2dd-0418fe10dab8",
+ "name": "url-routing-patterns",
+ "namespace": "@melodic-software/claude-code-plugins/url-routing-patterns",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/content-management-system/skills/url-routing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/content-management-system/skills/url-routing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

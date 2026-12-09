@@ -1,0 +1,15 @@
+{
+ "id": "a050d955-d3e3-4466-83c5-f010378840a2",
+ "name": "git-worktree-remove",
+ "namespace": "@alex-popov-tech/.dotfiles/git-worktree-remove",
+ "author": "alex-popov-tech",
+ "license": "mit",
+ "repo": "alex-popov-tech/.dotfiles",
+ "source_url": "https://github.com/alex-popov-tech/.dotfiles/tree/master/claude/.claude/skills/git-worktree-remove",
+ "raw_url": "https://raw.githubusercontent.com/alex-popov-tech/.dotfiles/master/claude/.claude/skills/git-worktree-remove/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

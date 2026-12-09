@@ -1,0 +1,15 @@
+{
+ "id": "822bddaa-2365-4a1f-89cf-aa932212d5dd",
+ "name": "dspy",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/dspy",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/16-prompt-engineering/dspy",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/16-prompt-engineering/dspy/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

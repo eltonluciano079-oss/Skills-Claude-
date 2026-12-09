@@ -1,0 +1,15 @@
+{
+ "id": "db727383-69a7-4220-9ca5-1e403023d649",
+ "name": "background-agent-pings",
+ "namespace": "@parcadei/Continuous-Claude-v3/background-agent-pings",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/background-agent-pings",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/background-agent-pings/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

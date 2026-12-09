@@ -1,0 +1,15 @@
+{
+ "id": "4e60fefc-0e3a-4d0a-a93a-ada9005a49c7",
+ "name": "braintrust-analyze",
+ "namespace": "@parcadei/Continuous-Claude-v2/braintrust-analyze",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v2",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v2/tree/main/.claude/skills/braintrust-analyze",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v2/main/.claude/skills/braintrust-analyze/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

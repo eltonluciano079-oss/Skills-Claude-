@@ -1,0 +1,15 @@
+{
+ "id": "8d322592-e94a-4237-bf34-0410fc856665",
+ "name": "slash-command-creator",
+ "namespace": "@GzuPark/claude-plugin-pack/slash-command-creator",
+ "author": "GzuPark",
+ "license": "mit",
+ "repo": "GzuPark/claude-plugin-pack",
+ "source_url": "https://github.com/GzuPark/claude-plugin-pack/tree/main/plugins/creators/skills/slash-command-creator",
+ "raw_url": "https://raw.githubusercontent.com/GzuPark/claude-plugin-pack/main/plugins/creators/skills/slash-command-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2bdf9942-0510-4fa5-a840-3cc419947822",
+ "name": "containment",
+ "namespace": "@SherifEldeeb/agentskills/containment",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/cybersecurity/containment",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/cybersecurity/containment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "security"
+}

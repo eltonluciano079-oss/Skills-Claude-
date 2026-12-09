@@ -1,0 +1,15 @@
+{
+ "id": "cdb2a63c-d8df-419b-9372-0594bd6610f8",
+ "name": "gitlab",
+ "namespace": "@OpenHands/skills/gitlab",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/gitlab",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/gitlab/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

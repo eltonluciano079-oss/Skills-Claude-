@@ -1,0 +1,15 @@
+{
+ "id": "2793e555-3bf8-4364-9f8f-87e07aeca39d",
+ "name": "api-style-guide",
+ "namespace": "@gtmagents/gtm-agents/api-style-guide",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/technical-writing/skills/api-style-guide",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/technical-writing/skills/api-style-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

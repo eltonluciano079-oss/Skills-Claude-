@@ -1,0 +1,15 @@
+{
+ "id": "2f27607d-c39f-4fd6-85a0-4e6db642c3d4",
+ "name": "skill-creator",
+ "namespace": "@vinhnx/vtcode/skill-creator",
+ "author": "vinhnx",
+ "license": "mit",
+ "repo": "vinhnx/vtcode",
+ "source_url": "https://github.com/vinhnx/vtcode/tree/main/vtcode-core/src/skills/assets/samples/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/vinhnx/vtcode/main/vtcode-core/src/skills/assets/samples/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

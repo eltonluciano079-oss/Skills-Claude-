@@ -1,0 +1,15 @@
+{
+ "id": "43bf0001-5a9b-4963-add2-1d91c39f4592",
+ "name": "skill-creator",
+ "namespace": "@hscspring/create-vibe-app/skill-creator",
+ "author": "hscspring",
+ "license": "apache-2.0",
+ "repo": "hscspring/create-vibe-app",
+ "source_url": "https://github.com/hscspring/create-vibe-app/tree/main/src/create_vibe_app/templates/vibe-default/skill/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/hscspring/create-vibe-app/main/src/create_vibe_app/templates/vibe-default/skill/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

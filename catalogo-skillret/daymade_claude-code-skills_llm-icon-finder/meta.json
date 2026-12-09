@@ -1,0 +1,15 @@
+{
+ "id": "7870f003-93e8-46b0-8d21-aa1a5890b1ce",
+ "name": "llm-icon-finder",
+ "namespace": "@daymade/claude-code-skills/llm-icon-finder",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/llm-icon-finder",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/llm-icon-finder/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

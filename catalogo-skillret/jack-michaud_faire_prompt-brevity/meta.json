@@ -1,0 +1,15 @@
+{
+ "id": "73239d8a-7507-4d54-9c87-3275b290c09c",
+ "name": "Prompt Brevity Review",
+ "namespace": "@jack-michaud/faire/prompt-brevity",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/jack-software/skills/code-review/prompt-brevity",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/jack-software/skills/code-review/prompt-brevity/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

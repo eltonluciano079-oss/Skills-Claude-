@@ -1,0 +1,15 @@
+{
+ "id": "99e5313c-97a9-4bcc-acc3-a47905bc156e",
+ "name": "publish-skill",
+ "namespace": "@mahidalhan/claude-hacks/publish-skill",
+ "author": "mahidalhan",
+ "license": "mit",
+ "repo": "mahidalhan/claude-hacks",
+ "source_url": "https://github.com/mahidalhan/claude-hacks/tree/master/skills/publish-skill/skills/publish-skill",
+ "raw_url": "https://raw.githubusercontent.com/mahidalhan/claude-hacks/master/skills/publish-skill/skills/publish-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "deploy",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

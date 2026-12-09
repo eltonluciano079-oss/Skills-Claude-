@@ -1,0 +1,15 @@
+{
+ "id": "f755b1b9-8722-4280-a1b6-ef0131b05509",
+ "name": "form-vanilla",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/form-vanilla",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/form-vanilla",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/form-vanilla/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

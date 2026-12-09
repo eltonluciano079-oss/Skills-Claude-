@@ -1,0 +1,15 @@
+{
+ "id": "69d51c4c-9edf-4409-a877-ed72de698128",
+ "name": "super-coder",
+ "namespace": "@gitcoder27/trading-backtester-v1/super-coder",
+ "author": "gitcoder27",
+ "license": "mit",
+ "repo": "gitcoder27/trading-backtester-v1",
+ "source_url": "https://github.com/gitcoder27/trading-backtester-v1/tree/main/.agent/skills/super-coder",
+ "raw_url": "https://raw.githubusercontent.com/gitcoder27/trading-backtester-v1/main/.agent/skills/super-coder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

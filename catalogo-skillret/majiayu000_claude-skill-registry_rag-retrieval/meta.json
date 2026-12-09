@@ -1,0 +1,15 @@
+{
+ "id": "fd1cf739-1f38-4d08-882d-f40261001594",
+ "name": "rag-retrieval",
+ "namespace": "@majiayu000/claude-skill-registry/rag-retrieval",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/rag-retrieval",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/rag-retrieval/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

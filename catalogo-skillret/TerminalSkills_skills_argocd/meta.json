@@ -1,0 +1,15 @@
+{
+ "id": "c7e8a6cb-dead-4a8b-a7b5-d07d304451ca",
+ "name": "argocd",
+ "namespace": "@TerminalSkills/skills/argocd",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/argocd",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/argocd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

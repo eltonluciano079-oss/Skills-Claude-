@@ -1,0 +1,15 @@
+{
+ "id": "ad105f4b-6c02-4f62-9cf9-c6ae771ce20f",
+ "name": "Jira Issue Triage and Routing",
+ "namespace": "@Lobbi-Docs/claude/triage",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/jira-orchestrator/skills/triage",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/jira-orchestrator/skills/triage/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

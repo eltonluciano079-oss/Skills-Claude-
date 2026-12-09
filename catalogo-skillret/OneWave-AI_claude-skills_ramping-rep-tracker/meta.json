@@ -1,0 +1,15 @@
+{
+ "id": "229b036b-9fb5-4e95-8889-e702ae305a7e",
+ "name": "ramping-rep-tracker",
+ "namespace": "@OneWave-AI/claude-skills/ramping-rep-tracker",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/ramping-rep-tracker",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/ramping-rep-tracker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

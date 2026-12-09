@@ -1,0 +1,15 @@
+{
+ "id": "2858aed3-0a51-4fb5-9dc5-a444665c0063",
+ "name": "debug-vps-deployment",
+ "namespace": "@jayteealao/agent-skills/debug-vps-deployment",
+ "author": "jayteealao",
+ "license": "mit",
+ "repo": "jayteealao/agent-skills",
+ "source_url": "https://github.com/jayteealao/agent-skills/tree/master/plugins/daily-carry/skills/debug-vps-deployment",
+ "raw_url": "https://raw.githubusercontent.com/jayteealao/agent-skills/master/plugins/daily-carry/skills/debug-vps-deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

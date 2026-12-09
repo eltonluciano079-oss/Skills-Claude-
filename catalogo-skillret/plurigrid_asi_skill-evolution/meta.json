@@ -1,0 +1,15 @@
+{
+ "id": "8f686e98-1c9b-4560-94cc-55df814e5e5f",
+ "name": "skill-evolution",
+ "namespace": "@plurigrid/asi/skill-evolution",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/skill-evolution",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/skill-evolution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

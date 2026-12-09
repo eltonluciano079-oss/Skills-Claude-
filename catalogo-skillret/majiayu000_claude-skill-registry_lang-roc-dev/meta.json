@@ -1,0 +1,15 @@
+{
+ "id": "2e03a29f-8a6b-4da7-a273-e3151a33ec53",
+ "name": "lang-roc-dev",
+ "namespace": "@majiayu000/claude-skill-registry/lang-roc-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lang-roc-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lang-roc-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6fb1ebb0-a0cf-4505-a9b6-5ca6b2f4ee0b",
+ "name": "pie",
+ "namespace": "@pie-project/pie/pie",
+ "author": "pie-project",
+ "license": "apache-2.0",
+ "repo": "pie-project/pie",
+ "source_url": "https://github.com/pie-project/pie/tree/main/.agent/skills/pie",
+ "raw_url": "https://raw.githubusercontent.com/pie-project/pie/main/.agent/skills/pie/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

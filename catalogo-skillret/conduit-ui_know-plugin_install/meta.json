@@ -1,0 +1,15 @@
+{
+ "id": "f1f2a044-0fb9-4c46-9a03-ec5b8f5efbae",
+ "name": "know:install",
+ "namespace": "@conduit-ui/know-plugin/install",
+ "author": "conduit-ui",
+ "license": "mit",
+ "repo": "conduit-ui/know-plugin",
+ "source_url": "https://github.com/conduit-ui/know-plugin/tree/main/skills/install",
+ "raw_url": "https://raw.githubusercontent.com/conduit-ui/know-plugin/main/skills/install/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

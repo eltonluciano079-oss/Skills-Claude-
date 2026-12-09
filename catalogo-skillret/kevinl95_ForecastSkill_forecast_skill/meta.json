@@ -1,0 +1,15 @@
+{
+ "id": "fc7fa0ba-1814-4c3e-90bc-6e73743ee53f",
+ "name": "forecast-skill",
+ "namespace": "@kevinl95/ForecastSkill/forecast_skill",
+ "author": "kevinl95",
+ "license": "apache-2.0",
+ "repo": "kevinl95/ForecastSkill",
+ "source_url": "https://github.com/kevinl95/ForecastSkill/tree/main/forecast_skill",
+ "raw_url": "https://raw.githubusercontent.com/kevinl95/ForecastSkill/main/forecast_skill/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

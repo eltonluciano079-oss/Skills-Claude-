@@ -1,0 +1,15 @@
+{
+ "id": "2e1acbea-6c04-43a5-b2c9-774899189b1a",
+ "name": "clean-architecture",
+ "namespace": "@marcioaltoe/claude-craftkit/clean-architecture",
+ "author": "marcioaltoe",
+ "license": "mit",
+ "repo": "marcioaltoe/claude-craftkit",
+ "source_url": "https://github.com/marcioaltoe/claude-craftkit/tree/main/plugins/architecture-design/skills/clean-architecture",
+ "raw_url": "https://raw.githubusercontent.com/marcioaltoe/claude-craftkit/main/plugins/architecture-design/skills/clean-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

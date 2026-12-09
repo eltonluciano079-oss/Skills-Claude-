@@ -1,0 +1,15 @@
+{
+ "id": "499cbf25-1731-41b5-8b6d-ae34637f224d",
+ "name": "claude-code-optimizer",
+ "namespace": "@vbonk/claude-code-optimizer/SKILL.md",
+ "author": "vbonk",
+ "license": "mit",
+ "repo": "vbonk/claude-code-optimizer",
+ "source_url": "https://github.com/vbonk/claude-code-optimizer/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/vbonk/claude-code-optimizer/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ee7ab5dd-5a4d-447d-8af5-d058c4289794",
+ "name": "ln-001-standards-researcher",
+ "namespace": "@majiayu000/claude-skill-registry/ln-001-standards-researcher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-001-standards-researcher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-001-standards-researcher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

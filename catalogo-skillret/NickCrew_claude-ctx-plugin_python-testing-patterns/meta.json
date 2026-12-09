@@ -1,0 +1,15 @@
+{
+ "id": "0b68cc92-fe52-4038-aa73-9071125fb3d9",
+ "name": "python-testing-patterns",
+ "namespace": "@NickCrew/claude-ctx-plugin/python-testing-patterns",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/python-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/python-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ecedccf5-cf1e-4668-892e-d0b0747181a6",
+ "name": "document-creation",
+ "namespace": "@campbellmcgregor/claude-skills-repo/document-creation",
+ "author": "campbellmcgregor",
+ "license": "mit",
+ "repo": "campbellmcgregor/claude-skills-repo",
+ "source_url": "https://github.com/campbellmcgregor/claude-skills-repo/tree/main/document-creation",
+ "raw_url": "https://raw.githubusercontent.com/campbellmcgregor/claude-skills-repo/main/document-creation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

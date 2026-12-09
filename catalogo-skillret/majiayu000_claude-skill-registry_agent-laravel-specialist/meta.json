@@ -1,0 +1,15 @@
+{
+ "id": "1574a8e4-8b81-451b-9418-c6c0e26127bc",
+ "name": "agent-laravel-specialist",
+ "namespace": "@majiayu000/claude-skill-registry/agent-laravel-specialist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/agent-laravel-specialist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/agent-laravel-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

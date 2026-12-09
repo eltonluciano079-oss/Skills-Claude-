@@ -1,0 +1,15 @@
+{
+ "id": "f5b08798-c8a3-4547-be3e-3f6a0dd01db9",
+ "name": "copywriter",
+ "namespace": "@daffy0208/ai-dev-standards/copywriter",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/copywriter",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/copywriter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

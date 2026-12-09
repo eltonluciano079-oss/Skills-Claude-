@@ -1,0 +1,15 @@
+{
+ "id": "6d6d7fb2-b458-407d-b135-05ec050233c3",
+ "name": "get-block-number",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/get-block-number",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/get-block-number",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/get-block-number/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

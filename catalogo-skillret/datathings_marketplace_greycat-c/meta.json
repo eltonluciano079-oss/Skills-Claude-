@@ -1,0 +1,15 @@
+{
+ "id": "441add6c-0b7d-4ae4-b639-d7759cbb29d0",
+ "name": "greycat-c",
+ "namespace": "@datathings/marketplace/greycat-c",
+ "author": "datathings",
+ "license": "apache-2.0",
+ "repo": "datathings/marketplace",
+ "source_url": "https://github.com/datathings/marketplace/tree/main/plugins/greycat-c/skills/greycat-c",
+ "raw_url": "https://raw.githubusercontent.com/datathings/marketplace/main/plugins/greycat-c/skills/greycat-c/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

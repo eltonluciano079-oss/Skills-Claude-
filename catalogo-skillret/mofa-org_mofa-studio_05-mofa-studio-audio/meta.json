@@ -1,0 +1,15 @@
+{
+ "id": "1f000f23-048b-43be-9524-5c5bbf7f72f9",
+ "name": "05-mofa-studio-audio",
+ "namespace": "@mofa-org/mofa-studio/05-mofa-studio-audio",
+ "author": "mofa-org",
+ "license": "apache-2.0",
+ "repo": "mofa-org/mofa-studio",
+ "source_url": "https://github.com/mofa-org/mofa-studio/tree/main/skills/05-mofa-studio-audio",
+ "raw_url": "https://raw.githubusercontent.com/mofa-org/mofa-studio/main/skills/05-mofa-studio-audio/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

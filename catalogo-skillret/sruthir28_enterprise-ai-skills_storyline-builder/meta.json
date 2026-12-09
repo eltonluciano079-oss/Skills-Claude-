@@ -1,0 +1,15 @@
+{
+ "id": "a11fa93e-102f-4b58-9da3-8e52628ef751",
+ "name": "storyline-builder",
+ "namespace": "@sruthir28/enterprise-ai-skills/storyline-builder",
+ "author": "sruthir28",
+ "license": "mit",
+ "repo": "sruthir28/enterprise-ai-skills",
+ "source_url": "https://github.com/sruthir28/enterprise-ai-skills/tree/main/storyline-builder",
+ "raw_url": "https://raw.githubusercontent.com/sruthir28/enterprise-ai-skills/main/storyline-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

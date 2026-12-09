@@ -1,0 +1,15 @@
+{
+ "id": "7205ebc3-0b42-4d7f-9e46-a50eafa804d5",
+ "name": "0-finance-cli",
+ "namespace": "@different-ai/agent-bank/0-finance-cli",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/0-finance-cli",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/0-finance-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

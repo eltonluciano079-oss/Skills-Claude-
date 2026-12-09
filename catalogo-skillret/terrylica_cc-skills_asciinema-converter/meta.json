@@ -1,0 +1,15 @@
+{
+ "id": "73cf5608-620b-4b17-8829-6e3270de695c",
+ "name": "asciinema-converter",
+ "namespace": "@terrylica/cc-skills/asciinema-converter",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/asciinema-tools/skills/asciinema-converter",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/asciinema-tools/skills/asciinema-converter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

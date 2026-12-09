@@ -1,0 +1,15 @@
+{
+ "id": "0164c524-8a42-481d-a7a0-f915c2d46170",
+ "name": "Architecture Decision Records (ADR)",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/adr-templates",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/59-architecture-decision/adr-templates",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/59-architecture-decision/adr-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fe6aac5f-a70e-492f-9241-ee8c2e548f23",
+ "name": "android-playstore-setup",
+ "namespace": "@hitoshura25/claude-devtools/android-playstore-setup",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-playstore-setup",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-playstore-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

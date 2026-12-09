@@ -1,0 +1,15 @@
+{
+ "id": "77bfde39-2e7a-4cf3-ba01-8991a05d2b76",
+ "name": "meta-prompt-framework",
+ "namespace": "@seanchatmangpt/agile-protocol-specification/meta-prompt-framework",
+ "author": "seanchatmangpt",
+ "license": "mit",
+ "repo": "seanchatmangpt/agile-protocol-specification",
+ "source_url": "https://github.com/seanchatmangpt/agile-protocol-specification/tree/main/.claude/skills/meta-prompt-framework",
+ "raw_url": "https://raw.githubusercontent.com/seanchatmangpt/agile-protocol-specification/main/.claude/skills/meta-prompt-framework/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

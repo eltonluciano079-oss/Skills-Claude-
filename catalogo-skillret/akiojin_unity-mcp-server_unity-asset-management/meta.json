@@ -1,0 +1,15 @@
+{
+ "id": "2b4eccb8-9ceb-4841-aeaf-bf1b64360577",
+ "name": "unity-asset-management",
+ "namespace": "@akiojin/unity-mcp-server/unity-asset-management",
+ "author": "akiojin",
+ "license": "mit",
+ "repo": "akiojin/unity-mcp-server",
+ "source_url": "https://github.com/akiojin/unity-mcp-server/tree/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-asset-management",
+ "raw_url": "https://raw.githubusercontent.com/akiojin/unity-mcp-server/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-asset-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

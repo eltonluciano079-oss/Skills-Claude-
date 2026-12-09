@@ -1,0 +1,15 @@
+{
+ "id": "3b6b6738-a3d7-4b8e-bd75-864c15b448ad",
+ "name": "running-marketing-campaigns",
+ "namespace": "@SpillwaveSolutions/running-marketing-campaigns-agent-skill/SKILL.md",
+ "author": "SpillwaveSolutions",
+ "license": "mit",
+ "repo": "SpillwaveSolutions/running-marketing-campaigns-agent-skill",
+ "source_url": "https://github.com/SpillwaveSolutions/running-marketing-campaigns-agent-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/SpillwaveSolutions/running-marketing-campaigns-agent-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

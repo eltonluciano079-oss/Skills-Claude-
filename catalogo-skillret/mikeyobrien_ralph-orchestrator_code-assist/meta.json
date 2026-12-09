@@ -1,0 +1,15 @@
+{
+ "id": "1560824a-649e-4bab-9efe-884c56d9e507",
+ "name": "code-assist",
+ "namespace": "@mikeyobrien/ralph-orchestrator/code-assist",
+ "author": "mikeyobrien",
+ "license": "mit",
+ "repo": "mikeyobrien/ralph-orchestrator",
+ "source_url": "https://github.com/mikeyobrien/ralph-orchestrator/tree/main/.claude/skills/code-assist",
+ "raw_url": "https://raw.githubusercontent.com/mikeyobrien/ralph-orchestrator/main/.claude/skills/code-assist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

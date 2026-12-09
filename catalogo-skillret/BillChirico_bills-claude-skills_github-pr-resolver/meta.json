@@ -1,0 +1,15 @@
+{
+ "id": "d7b3fb0c-72bb-44de-bd4e-d00e1f481f01",
+ "name": "github-pr-resolver",
+ "namespace": "@BillChirico/bills-claude-skills/github-pr-resolver",
+ "author": "BillChirico",
+ "license": "mit",
+ "repo": "BillChirico/bills-claude-skills",
+ "source_url": "https://github.com/BillChirico/bills-claude-skills/tree/main/github-pr-resolver",
+ "raw_url": "https://raw.githubusercontent.com/BillChirico/bills-claude-skills/main/github-pr-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

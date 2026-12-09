@@ -1,0 +1,15 @@
+{
+ "id": "dcf0e299-4bc2-4ba6-be65-42a727d69907",
+ "name": "managing-git-workflow",
+ "namespace": "@ether-moon/skill-set/managing-git-workflow",
+ "author": "ether-moon",
+ "license": "mit",
+ "repo": "ether-moon/skill-set",
+ "source_url": "https://github.com/ether-moon/skill-set/tree/main/plugins/skill-set/skills/managing-git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/ether-moon/skill-set/main/plugins/skill-set/skills/managing-git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a9b5953b-edcc-4f09-b040-169ce0d19c21",
+ "name": "cloudflare-cron-triggers",
+ "namespace": "@secondsky/claude-skills/cloudflare-cron-triggers",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-cron-triggers/skills/cloudflare-cron-triggers",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-cron-triggers/skills/cloudflare-cron-triggers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

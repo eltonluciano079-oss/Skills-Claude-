@@ -1,0 +1,15 @@
+{
+ "id": "bdd891cc-5aa1-41da-8b04-06456b9c6460",
+ "name": "strongs-doctor",
+ "namespace": "@majiayu000/claude-skill-registry/strongs-doctor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/strongs-doctor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/strongs-doctor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

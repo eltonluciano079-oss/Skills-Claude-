@@ -1,0 +1,15 @@
+{
+ "id": "df62a9ea-40ec-4d34-85fb-d13e15cb95a2",
+ "name": "axiom-uikit-animation-debugging",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-uikit-animation-debugging",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-uikit-animation-debugging",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-uikit-animation-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

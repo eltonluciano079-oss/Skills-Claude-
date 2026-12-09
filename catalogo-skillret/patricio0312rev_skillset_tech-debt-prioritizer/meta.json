@@ -1,0 +1,15 @@
+{
+ "id": "bd16eed7-88fc-4788-9402-ee2e96988787",
+ "name": "tech-debt-prioritizer",
+ "namespace": "@patricio0312rev/skillset/tech-debt-prioritizer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/architecture/tech-debt-prioritizer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/architecture/tech-debt-prioritizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

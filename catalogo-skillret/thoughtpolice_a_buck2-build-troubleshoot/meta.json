@@ -1,0 +1,15 @@
+{
+ "id": "a509fc17-2d83-4d86-8e65-657be02bcfd5",
+ "name": "buck2-build-troubleshoot",
+ "namespace": "@thoughtpolice/a/buck2-build-troubleshoot",
+ "author": "thoughtpolice",
+ "license": "apache-2.0",
+ "repo": "thoughtpolice/a",
+ "source_url": "https://github.com/thoughtpolice/a/tree/canon/.claude/skills/buck2-build-troubleshoot",
+ "raw_url": "https://raw.githubusercontent.com/thoughtpolice/a/canon/.claude/skills/buck2-build-troubleshoot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

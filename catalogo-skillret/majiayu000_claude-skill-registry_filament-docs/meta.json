@@ -1,0 +1,15 @@
+{
+ "id": "9eddc49b-9f53-4bd1-a51c-c4805a549506",
+ "name": "filament-docs",
+ "namespace": "@majiayu000/claude-skill-registry/filament-docs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/filament-docs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/filament-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

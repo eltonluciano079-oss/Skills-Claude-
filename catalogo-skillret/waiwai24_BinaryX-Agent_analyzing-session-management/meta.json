@@ -1,0 +1,15 @@
+{
+ "id": "5287a6ca-73c1-43c9-b4a3-dd9f2ec24bea",
+ "name": "analyzing-session-management",
+ "namespace": "@waiwai24/BinaryX-Agent/analyzing-session-management",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/analyzing-session-management",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/analyzing-session-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

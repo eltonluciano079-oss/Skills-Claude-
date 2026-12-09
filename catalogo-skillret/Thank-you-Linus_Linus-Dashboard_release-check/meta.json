@@ -1,0 +1,15 @@
+{
+ "id": "ae3e1159-34f5-4873-a6d1-3ecc95758b62",
+ "name": "release-check",
+ "namespace": "@Thank-you-Linus/Linus-Dashboard/release-check",
+ "author": "Thank-you-Linus",
+ "license": "mit",
+ "repo": "Thank-you-Linus/Linus-Dashboard",
+ "source_url": "https://github.com/Thank-you-Linus/Linus-Dashboard/tree/main/.claude/skills/release-check",
+ "raw_url": "https://raw.githubusercontent.com/Thank-you-Linus/Linus-Dashboard/main/.claude/skills/release-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

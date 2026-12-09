@@ -1,0 +1,15 @@
+{
+ "id": "95e3d063-d01f-49c1-a43e-77583b1d19ac",
+ "name": "pr-creator",
+ "namespace": "@google-gemini/gemini-cli/pr-creator",
+ "author": "google-gemini",
+ "license": "apache-2.0",
+ "repo": "google-gemini/gemini-cli",
+ "source_url": "https://github.com/google-gemini/gemini-cli/tree/main/.gemini/skills/pr-creator",
+ "raw_url": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/.gemini/skills/pr-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

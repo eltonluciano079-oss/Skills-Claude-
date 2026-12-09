@@ -1,0 +1,15 @@
+{
+ "id": "d67a5840-1153-4686-98e1-2c26c54c1712",
+ "name": "Must-Gather Analyzer",
+ "namespace": "@openshift-eng/ai-helpers/must-gather-analyzer",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/must-gather/skills/must-gather-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/must-gather/skills/must-gather-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

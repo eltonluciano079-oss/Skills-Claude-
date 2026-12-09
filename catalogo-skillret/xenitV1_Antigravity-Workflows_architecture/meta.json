@@ -1,0 +1,15 @@
+{
+ "id": "8e22bcd9-3c71-49ee-a0b3-c1421e1d42fa",
+ "name": "architecture",
+ "namespace": "@xenitV1/Antigravity-Workflows/architecture",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/architecture",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

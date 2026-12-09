@@ -1,0 +1,15 @@
+{
+ "id": "9555745c-eed6-4dd2-be7b-75f00c0c8c0e",
+ "name": "playwright-mcp",
+ "namespace": "@JamesPrial/go-reddit-api-wrapper/playwright-mcp",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/go-reddit-api-wrapper",
+ "source_url": "https://github.com/JamesPrial/go-reddit-api-wrapper/tree/main/.claude/skills/playwright-mcp",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/go-reddit-api-wrapper/main/.claude/skills/playwright-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

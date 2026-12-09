@@ -1,0 +1,15 @@
+{
+ "id": "818706e9-a55e-4224-86ae-624e6a61ee5a",
+ "name": "Confidence Scoring",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/confidence-scoring",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/44-ai-governance/confidence-scoring",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/44-ai-governance/confidence-scoring/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

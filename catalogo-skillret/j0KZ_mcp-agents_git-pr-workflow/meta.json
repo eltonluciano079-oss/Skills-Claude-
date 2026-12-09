@@ -1,0 +1,15 @@
+{
+ "id": "b3a109a1-e757-49c9-9d49-4b90fc6054ef",
+ "name": "git-pr-workflow",
+ "namespace": "@j0KZ/mcp-agents/git-pr-workflow",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/git-pr-workflow",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/git-pr-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

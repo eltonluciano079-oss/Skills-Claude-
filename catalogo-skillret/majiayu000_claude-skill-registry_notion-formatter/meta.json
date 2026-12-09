@@ -1,0 +1,15 @@
+{
+ "id": "82575593-05b1-4970-9c3c-52534ab52e2e",
+ "name": "notion-formatter",
+ "namespace": "@majiayu000/claude-skill-registry/notion-formatter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/notion-formatter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/notion-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

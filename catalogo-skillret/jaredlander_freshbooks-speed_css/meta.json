@@ -1,0 +1,15 @@
+{
+ "id": "5dcbea27-2ec7-471d-8f94-6c2733dfb420",
+ "name": "css",
+ "namespace": "@jaredlander/freshbooks-speed/css",
+ "author": "jaredlander",
+ "license": "mit",
+ "repo": "jaredlander/freshbooks-speed",
+ "source_url": "https://github.com/jaredlander/freshbooks-speed/tree/main/.claude/skills/css",
+ "raw_url": "https://raw.githubusercontent.com/jaredlander/freshbooks-speed/main/.claude/skills/css/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

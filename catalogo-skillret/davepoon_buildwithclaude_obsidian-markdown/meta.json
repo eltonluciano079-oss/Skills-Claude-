@@ -1,0 +1,15 @@
+{
+ "id": "c3985f1f-2a2c-4652-a924-6a6139045239",
+ "name": "obsidian-markdown",
+ "namespace": "@davepoon/buildwithclaude/obsidian-markdown",
+ "author": "davepoon",
+ "license": "mit",
+ "repo": "davepoon/buildwithclaude",
+ "source_url": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/obsidian-skills/skills/obsidian-markdown",
+ "raw_url": "https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/obsidian-skills/skills/obsidian-markdown/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff92b46a-f4c5-480b-a8cb-3a1069e9220f",
+ "name": "ios-icon-fix",
+ "namespace": "@decentpaste/decentpaste/ios-icon-fix",
+ "author": "decentpaste",
+ "license": "apache-2.0",
+ "repo": "decentpaste/decentpaste",
+ "source_url": "https://github.com/decentpaste/decentpaste/tree/dev/.claude/skills/ios-icon-fix",
+ "raw_url": "https://raw.githubusercontent.com/decentpaste/decentpaste/dev/.claude/skills/ios-icon-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

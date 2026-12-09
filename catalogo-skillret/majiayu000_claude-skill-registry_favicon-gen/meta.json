@@ -1,0 +1,15 @@
+{
+ "id": "9c7baf2d-97d4-41d8-969e-e77a14da0e69",
+ "name": "favicon-gen",
+ "namespace": "@majiayu000/claude-skill-registry/favicon-gen",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/favicon-gen",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/favicon-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

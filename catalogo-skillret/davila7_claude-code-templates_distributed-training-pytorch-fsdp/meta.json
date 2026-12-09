@@ -1,0 +1,15 @@
+{
+ "id": "0d0a628c-b671-4c4e-a326-a1534e199bbd",
+ "name": "pytorch-fsdp",
+ "namespace": "@davila7/claude-code-templates/distributed-training-pytorch-fsdp",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/distributed-training-pytorch-fsdp",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/distributed-training-pytorch-fsdp/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

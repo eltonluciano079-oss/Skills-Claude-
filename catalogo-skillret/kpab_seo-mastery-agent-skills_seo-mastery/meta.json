@@ -1,0 +1,15 @@
+{
+ "id": "1bf5a020-319c-49ea-8eea-f26debe18afe",
+ "name": "seo-mastery",
+ "namespace": "@kpab/seo-mastery-agent-skills/seo-mastery",
+ "author": "kpab",
+ "license": "mit",
+ "repo": "kpab/seo-mastery-agent-skills",
+ "source_url": "https://github.com/kpab/seo-mastery-agent-skills/tree/main/.claude/skills/seo-mastery",
+ "raw_url": "https://raw.githubusercontent.com/kpab/seo-mastery-agent-skills/main/.claude/skills/seo-mastery/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f11c9a18-3f45-416d-af42-e6649e3dd3d7",
+ "name": "lagoon-portfolio-review",
+ "namespace": "@hopperlabsxyz/lagoon-mcp/lagoon-portfolio-review",
+ "author": "hopperlabsxyz",
+ "license": "apache-2.0",
+ "repo": "hopperlabsxyz/lagoon-mcp",
+ "source_url": "https://github.com/hopperlabsxyz/lagoon-mcp/tree/main/skills/lagoon-portfolio-review",
+ "raw_url": "https://raw.githubusercontent.com/hopperlabsxyz/lagoon-mcp/main/skills/lagoon-portfolio-review/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

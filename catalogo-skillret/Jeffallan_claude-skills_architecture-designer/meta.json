@@ -1,0 +1,15 @@
+{
+ "id": "8f41aa6b-f76a-4d42-9d66-abfc26c4649a",
+ "name": "architecture-designer",
+ "namespace": "@Jeffallan/claude-skills/architecture-designer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/architecture-designer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/architecture-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

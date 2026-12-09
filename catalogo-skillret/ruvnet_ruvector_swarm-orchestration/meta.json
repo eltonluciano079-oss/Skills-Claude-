@@ -1,0 +1,15 @@
+{
+ "id": "c9cc0d2f-88e3-4b8e-80aa-b6ee5060356b",
+ "name": "Swarm Orchestration",
+ "namespace": "@ruvnet/ruvector/swarm-orchestration",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/ruvector",
+ "source_url": "https://github.com/ruvnet/ruvector/tree/main/.claude/skills/swarm-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/ruvector/main/.claude/skills/swarm-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

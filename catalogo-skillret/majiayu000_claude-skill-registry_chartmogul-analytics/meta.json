@@ -1,0 +1,15 @@
+{
+ "id": "05a97c47-df41-4431-a38d-a05cf151c05c",
+ "name": "chartmogul-analytics",
+ "namespace": "@majiayu000/claude-skill-registry/chartmogul-analytics",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/chartmogul-analytics",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/chartmogul-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

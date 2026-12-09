@@ -1,0 +1,15 @@
+{
+ "id": "b95a7ae5-b602-4ba6-819a-653a3fedf3a0",
+ "name": "epson",
+ "namespace": "@Cantara/lib-electronic-components/epson",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/epson",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/epson/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

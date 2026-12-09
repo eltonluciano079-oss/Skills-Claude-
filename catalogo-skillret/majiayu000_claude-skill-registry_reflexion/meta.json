@@ -1,0 +1,15 @@
+{
+ "id": "5a30c7be-e974-4225-af42-62385bdabbfd",
+ "name": "reflexion",
+ "namespace": "@majiayu000/claude-skill-registry/reflexion",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/reflexion",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/reflexion/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

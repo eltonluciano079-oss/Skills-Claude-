@@ -1,0 +1,15 @@
+{
+ "id": "f941490d-2bd0-4b0c-aa81-d017baf7c3c8",
+ "name": "math-intuition-builder",
+ "namespace": "@parcadei/Continuous-Claude-v3/math-intuition-builder",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/math-intuition-builder",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/math-intuition-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

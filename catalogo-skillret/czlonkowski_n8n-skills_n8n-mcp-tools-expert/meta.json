@@ -1,0 +1,15 @@
+{
+ "id": "f15ae29a-fd36-492a-ade4-a621d98eb901",
+ "name": "n8n-mcp-tools-expert",
+ "namespace": "@czlonkowski/n8n-skills/n8n-mcp-tools-expert",
+ "author": "czlonkowski",
+ "license": "mit",
+ "repo": "czlonkowski/n8n-skills",
+ "source_url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-mcp-tools-expert",
+ "raw_url": "https://raw.githubusercontent.com/czlonkowski/n8n-skills/main/skills/n8n-mcp-tools-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

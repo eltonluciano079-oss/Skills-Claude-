@@ -1,0 +1,15 @@
+{
+ "id": "321e4a38-ffbe-467f-87ef-e2716583f1fe",
+ "name": "expert-routing",
+ "namespace": "@Harryoung/efka/expert-routing",
+ "author": "Harryoung",
+ "license": "apache-2.0",
+ "repo": "Harryoung/efka",
+ "source_url": "https://github.com/Harryoung/efka/tree/main/skills/expert-routing",
+ "raw_url": "https://raw.githubusercontent.com/Harryoung/efka/main/skills/expert-routing/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

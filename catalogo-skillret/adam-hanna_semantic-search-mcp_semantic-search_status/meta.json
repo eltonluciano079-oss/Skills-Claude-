@@ -1,0 +1,15 @@
+{
+ "id": "f3d911ee-3299-4481-b385-9384a5e04369",
+ "name": "semantic-search:status",
+ "namespace": "@adam-hanna/semantic-search-mcp/semantic-search:status",
+ "author": "adam-hanna",
+ "license": "mit",
+ "repo": "adam-hanna/semantic-search-mcp",
+ "source_url": "https://github.com/adam-hanna/semantic-search-mcp/tree/develop/src/semantic_search_mcp/skills/semantic-search:status",
+ "raw_url": "https://raw.githubusercontent.com/adam-hanna/semantic-search-mcp/develop/src/semantic_search_mcp/skills/semantic-search:status/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

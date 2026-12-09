@@ -1,0 +1,15 @@
+{
+ "id": "7f5bdda5-1436-41ce-83c4-c2aba7465e76",
+ "name": "panel-architecture",
+ "namespace": "@AllenNeuralDynamics/aind-analysis-framework-viz/panel-architecture",
+ "author": "AllenNeuralDynamics",
+ "license": "mit",
+ "repo": "AllenNeuralDynamics/aind-analysis-framework-viz",
+ "source_url": "https://github.com/AllenNeuralDynamics/aind-analysis-framework-viz/tree/main/.claude/skills/panel-architecture",
+ "raw_url": "https://raw.githubusercontent.com/AllenNeuralDynamics/aind-analysis-framework-viz/main/.claude/skills/panel-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

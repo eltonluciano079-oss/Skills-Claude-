@@ -1,0 +1,15 @@
+{
+ "id": "e102fc92-ccb0-46d1-9aa3-b4bdfc2b9aa6",
+ "name": "mission-payloads-researcher",
+ "namespace": "@Official-MoonDao/LORS/mission-payloads",
+ "author": "Official-MoonDao",
+ "license": "mit",
+ "repo": "Official-MoonDao/LORS",
+ "source_url": "https://github.com/Official-MoonDao/LORS/tree/main/skills/mission-payloads",
+ "raw_url": "https://raw.githubusercontent.com/Official-MoonDao/LORS/main/skills/mission-payloads/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

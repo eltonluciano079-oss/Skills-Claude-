@@ -1,0 +1,15 @@
+{
+ "id": "5e345671-9d42-4594-bb95-3a609a34cb51",
+ "name": "panda-css",
+ "namespace": "@majiayu000/claude-skill-registry/panda-css",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/panda-css",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/panda-css/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

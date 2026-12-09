@@ -1,0 +1,15 @@
+{
+ "id": "edbb4c76-2392-4f25-9936-cc0d2cbfa477",
+ "name": "sherlock-review",
+ "namespace": "@proffesor-for-testing/agentic-qe/sherlock-review",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/sherlock-review",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/sherlock-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

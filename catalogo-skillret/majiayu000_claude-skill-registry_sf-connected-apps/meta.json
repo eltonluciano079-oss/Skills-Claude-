@@ -1,0 +1,15 @@
+{
+ "id": "8702e175-9755-405a-baac-cd708afafe9c",
+ "name": "sf-connected-apps",
+ "namespace": "@majiayu000/claude-skill-registry/sf-connected-apps",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/sf-connected-apps",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/sf-connected-apps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

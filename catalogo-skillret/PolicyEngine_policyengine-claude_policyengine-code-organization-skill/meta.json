@@ -1,0 +1,15 @@
+{
+ "id": "5b2fa103-a6d1-41de-b971-aba2c0dd7edd",
+ "name": "policyengine-code-organization",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-code-organization-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/technical-patterns/policyengine-code-organization-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/technical-patterns/policyengine-code-organization-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

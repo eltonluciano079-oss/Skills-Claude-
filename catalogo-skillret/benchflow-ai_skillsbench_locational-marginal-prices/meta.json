@@ -1,0 +1,15 @@
+{
+ "id": "25ec3e06-8c17-4035-931f-af9a34829470",
+ "name": "locational-marginal-prices",
+ "namespace": "@benchflow-ai/skillsbench/locational-marginal-prices",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/energy-market-pricing/environment/skills/locational-marginal-prices",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/energy-market-pricing/environment/skills/locational-marginal-prices/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "13a8d2ed-b986-48b4-b05c-0216abeb5ac7",
+ "name": "skill-creator",
+ "namespace": "@fx/cc/skill-creator",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-meta/skills/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-meta/skills/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

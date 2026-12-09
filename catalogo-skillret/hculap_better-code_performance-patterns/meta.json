@@ -1,0 +1,15 @@
+{
+ "id": "754d9026-805e-4605-91cd-61f156bf0456",
+ "name": "performance-patterns",
+ "namespace": "@hculap/better-code/performance-patterns",
+ "author": "hculap",
+ "license": "mit",
+ "repo": "hculap/better-code",
+ "source_url": "https://github.com/hculap/better-code/tree/main/plugins/n1-optimizer/skills/performance-patterns",
+ "raw_url": "https://raw.githubusercontent.com/hculap/better-code/main/plugins/n1-optimizer/skills/performance-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

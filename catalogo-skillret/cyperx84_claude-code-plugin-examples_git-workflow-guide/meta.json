@@ -1,0 +1,15 @@
+{
+ "id": "7dc40177-68ea-44bd-8b34-8c794ff98801",
+ "name": "Git Workflow Guide",
+ "namespace": "@cyperx84/claude-code-plugin-examples/git-workflow-guide",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/01-beginner/git-helper-plugin/skills/git-workflow-guide",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/01-beginner/git-helper-plugin/skills/git-workflow-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

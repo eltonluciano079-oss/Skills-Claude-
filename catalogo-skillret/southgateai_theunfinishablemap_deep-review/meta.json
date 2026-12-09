@@ -1,0 +1,15 @@
+{
+ "id": "e6336c40-9683-4bd6-903d-a13d83cba348",
+ "name": "deep-review",
+ "namespace": "@southgateai/theunfinishablemap/deep-review",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/deep-review",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/deep-review/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

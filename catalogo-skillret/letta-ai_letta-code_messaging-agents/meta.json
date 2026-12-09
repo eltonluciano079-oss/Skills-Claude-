@@ -1,0 +1,15 @@
+{
+ "id": "1e162025-2dd7-4621-a642-ae363785d227",
+ "name": "messaging-agents",
+ "namespace": "@letta-ai/letta-code/messaging-agents",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta-code",
+ "source_url": "https://github.com/letta-ai/letta-code/tree/main/src/skills/builtin/messaging-agents",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta-code/main/src/skills/builtin/messaging-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

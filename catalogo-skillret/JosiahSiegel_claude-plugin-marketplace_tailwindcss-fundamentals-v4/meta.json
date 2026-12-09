@@ -1,0 +1,15 @@
+{
+ "id": "adeec5a7-d0ab-42e0-ab65-ef4ce5bca852",
+ "name": "tailwindcss-fundamentals-v4",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/tailwindcss-fundamentals-v4",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/tailwindcss-master/skills/tailwindcss-fundamentals-v4",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/tailwindcss-master/skills/tailwindcss-fundamentals-v4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "05154601-0233-42b2-ab1c-a5ae0924adbe",
+ "name": "secops-investigate",
+ "namespace": "@google/mcp-security/investigate",
+ "author": "google",
+ "license": "apache-2.0",
+ "repo": "google/mcp-security",
+ "source_url": "https://github.com/google/mcp-security/tree/main/extensions/google-secops/skills/investigate",
+ "raw_url": "https://raw.githubusercontent.com/google/mcp-security/main/extensions/google-secops/skills/investigate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

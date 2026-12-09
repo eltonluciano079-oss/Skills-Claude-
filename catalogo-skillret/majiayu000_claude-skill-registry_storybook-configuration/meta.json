@@ -1,0 +1,15 @@
+{
+ "id": "72802573-5152-463c-9869-13cb82e279a0",
+ "name": "storybook-configuration",
+ "namespace": "@majiayu000/claude-skill-registry/storybook-configuration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/storybook-configuration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/storybook-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "49c45e3d-d092-4ffc-995b-9d8fa66d68df",
+ "name": "task-clarity-scanner",
+ "namespace": "@majiayu000/claude-skill-registry/task-clarity-scanner",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/task-clarity-scanner",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/task-clarity-scanner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8d15b7f4-d9f8-498a-a43b-0f63d06006fc",
+ "name": "rails-ai:project-setup",
+ "namespace": "@zerobearing2/rails-ai/project-setup",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/project-setup",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/project-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

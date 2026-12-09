@@ -1,0 +1,15 @@
+{
+ "id": "6a78db98-8fdf-4aa8-a84e-d4693b9e48b4",
+ "name": "parallel-processing-patterns",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/parallel-processing-patterns",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/bash-master/skills/parallel-processing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/bash-master/skills/parallel-processing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

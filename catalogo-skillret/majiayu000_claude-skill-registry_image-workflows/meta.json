@@ -1,0 +1,15 @@
+{
+ "id": "70bff236-56f5-41df-917b-913b8ea7a9c2",
+ "name": "image-workflows",
+ "namespace": "@majiayu000/claude-skill-registry/image-workflows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/image-workflows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/image-workflows/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

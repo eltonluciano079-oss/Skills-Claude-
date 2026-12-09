@@ -1,0 +1,15 @@
+{
+ "id": "4663ea17-c12d-463b-a8dc-6f120e912f47",
+ "name": "python-development",
+ "namespace": "@laurigates/claude-plugins/python-development",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/python-plugin/skills/python-development",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/python-plugin/skills/python-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

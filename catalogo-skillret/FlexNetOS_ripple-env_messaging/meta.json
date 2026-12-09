@@ -1,0 +1,15 @@
+{
+ "id": "71e210ab-19be-4ad0-84ad-2465650b8178",
+ "name": "Messaging & Event Systems",
+ "namespace": "@FlexNetOS/ripple-env/messaging",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/messaging",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/messaging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

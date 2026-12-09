@@ -1,0 +1,15 @@
+{
+ "id": "e4a6b933-4c14-49ac-ad9b-87c9885a0067",
+ "name": "test-runner",
+ "namespace": "@EffortlessMetrics/demo-swarm/test-runner",
+ "author": "EffortlessMetrics",
+ "license": "apache-2.0",
+ "repo": "EffortlessMetrics/demo-swarm",
+ "source_url": "https://github.com/EffortlessMetrics/demo-swarm/tree/main/.claude/skills/test-runner",
+ "raw_url": "https://raw.githubusercontent.com/EffortlessMetrics/demo-swarm/main/.claude/skills/test-runner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "49b1fe3c-3335-4e84-8e55-ba8a63b67a12",
+ "name": "analyze-email",
+ "namespace": "@fatbobman/mail-mcp-bridge/analyze-email",
+ "author": "fatbobman",
+ "license": "mit",
+ "repo": "fatbobman/mail-mcp-bridge",
+ "source_url": "https://github.com/fatbobman/mail-mcp-bridge/tree/master/plugins/mail-attachment-analyzer/skills/analyze-email",
+ "raw_url": "https://raw.githubusercontent.com/fatbobman/mail-mcp-bridge/master/plugins/mail-attachment-analyzer/skills/analyze-email/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "76cadebf-ccab-4fc6-91f0-e43735ad02f8",
+ "name": "hammer-dependency-analyzer",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-dependency-analyzer",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-dependency-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-dependency-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

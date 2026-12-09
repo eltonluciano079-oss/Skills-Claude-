@@ -1,0 +1,15 @@
+{
+ "id": "2ac6c06b-974e-433a-a1fe-5f17867fa85b",
+ "name": "hono-routing",
+ "namespace": "@secondsky/claude-skills/hono-routing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/hono-routing/skills/hono-routing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/hono-routing/skills/hono-routing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

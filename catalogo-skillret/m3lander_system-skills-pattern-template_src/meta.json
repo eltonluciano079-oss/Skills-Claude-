@@ -1,0 +1,15 @@
+{
+ "id": "79c31c67-e5e7-4244-81ab-962ba93c57c5",
+ "name": "{{skill-name}}",
+ "namespace": "@m3lander/system-skills-pattern-template/src",
+ "author": "m3lander",
+ "license": "mit",
+ "repo": "m3lander/system-skills-pattern-template",
+ "source_url": "https://github.com/m3lander/system-skills-pattern-template/tree/main/src",
+ "raw_url": "https://raw.githubusercontent.com/m3lander/system-skills-pattern-template/main/src/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

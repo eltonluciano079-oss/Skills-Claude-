@@ -1,0 +1,15 @@
+{
+ "id": "5861378c-cffb-48ce-b87f-fd7edd0f136f",
+ "name": "creating-continue-packages",
+ "namespace": "@pr-pm/prpm/creating-continue-packages",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/creating-continue-packages",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/creating-continue-packages/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "11d042bc-64f5-4a38-9263-fbf74b624a2f",
+ "name": "python-dev-practices",
+ "namespace": "@majiayu000/claude-skill-registry/python-dev-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/python-dev-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/python-dev-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f7fa2bc5-124c-4d28-b2d5-389156e357f0",
+ "name": "ux-feedback-patterns",
+ "namespace": "@matthewharwood/fantasy-phonics/ux-feedback-patterns",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/ux-feedback-patterns",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/ux-feedback-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

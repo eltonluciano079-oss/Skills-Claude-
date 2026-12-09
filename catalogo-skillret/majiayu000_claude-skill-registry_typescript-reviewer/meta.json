@@ -1,0 +1,15 @@
+{
+ "id": "04bb7f14-22fb-40f0-85e0-3ee6cd9c2328",
+ "name": "typescript-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/typescript-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/typescript-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/typescript-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

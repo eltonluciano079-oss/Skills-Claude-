@@ -1,0 +1,15 @@
+{
+ "id": "f58c21ff-d5fe-4802-8adf-e9afb68367b0",
+ "name": "using-orbty-eazy",
+ "namespace": "@orbtyapp/orbty-eazy/using-orbty-eazy",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/using-orbty-eazy",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/using-orbty-eazy/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e82ced63-316a-4251-afe9-90aa0d88e959",
+ "name": "server-skills",
+ "namespace": "@llama-farm/llamafarm/server-skills",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/server-skills",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/server-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

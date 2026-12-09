@@ -1,0 +1,15 @@
+{
+ "id": "d572bcc3-5551-4bb4-9416-8add2a8978e9",
+ "name": "design-philosophy",
+ "namespace": "@towns-protocol/towns/design-philosophy",
+ "author": "towns-protocol",
+ "license": "mit",
+ "repo": "towns-protocol/towns",
+ "source_url": "https://github.com/towns-protocol/towns/tree/main/packages/contracts/.cursor/skills/design-philosophy",
+ "raw_url": "https://raw.githubusercontent.com/towns-protocol/towns/main/packages/contracts/.cursor/skills/design-philosophy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

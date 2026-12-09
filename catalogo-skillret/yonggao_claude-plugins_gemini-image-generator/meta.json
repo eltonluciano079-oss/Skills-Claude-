@@ -1,0 +1,15 @@
+{
+ "id": "bfb58735-03d2-401a-ab0a-5946a0b58de4",
+ "name": "gemini-image-generator",
+ "namespace": "@yonggao/claude-plugins/gemini-image-generator",
+ "author": "yonggao",
+ "license": "mit",
+ "repo": "yonggao/claude-plugins",
+ "source_url": "https://github.com/yonggao/claude-plugins/tree/main/skills/gemini-image-generator",
+ "raw_url": "https://raw.githubusercontent.com/yonggao/claude-plugins/main/skills/gemini-image-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

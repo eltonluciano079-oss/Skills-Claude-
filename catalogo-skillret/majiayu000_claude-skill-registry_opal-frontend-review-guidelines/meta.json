@@ -1,0 +1,15 @@
+{
+ "id": "517ee39b-7dae-4068-9970-ddf4c6471cd9",
+ "name": "opal-frontend-review-guidelines",
+ "namespace": "@majiayu000/claude-skill-registry/opal-frontend-review-guidelines",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/opal-frontend-review-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/opal-frontend-review-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

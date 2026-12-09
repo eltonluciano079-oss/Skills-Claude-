@@ -1,0 +1,15 @@
+{
+ "id": "ebf80756-a94f-43df-bd43-fcaf01edbff3",
+ "name": "task-distributor",
+ "namespace": "@zenobi-us/dotfiles/task-distributor",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/meta-orchestration/task-distributor",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/meta-orchestration/task-distributor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

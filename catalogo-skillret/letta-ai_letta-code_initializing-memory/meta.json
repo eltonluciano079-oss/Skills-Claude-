@@ -1,0 +1,15 @@
+{
+ "id": "30a4bb49-4d8e-4003-9a51-e39551f0db2a",
+ "name": "initializing-memory",
+ "namespace": "@letta-ai/letta-code/initializing-memory",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta-code",
+ "source_url": "https://github.com/letta-ai/letta-code/tree/main/src/skills/builtin/initializing-memory",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta-code/main/src/skills/builtin/initializing-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

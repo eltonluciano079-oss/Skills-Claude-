@@ -1,0 +1,15 @@
+{
+ "id": "6488a5ef-5909-4b33-a514-4918cb6c55dd",
+ "name": "changelog-generator",
+ "namespace": "@CuriousLearner/devkit/changelog-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/changelog-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/changelog-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0b98415c-6f27-4e35-af2b-58ddfa0cd909",
+ "name": "bond-spreads",
+ "namespace": "@sujitn/convex/bond-spreads",
+ "author": "sujitn",
+ "license": "mit",
+ "repo": "sujitn/convex",
+ "source_url": "https://github.com/sujitn/convex/tree/main/.claude/skills/bond-spreads",
+ "raw_url": "https://raw.githubusercontent.com/sujitn/convex/main/.claude/skills/bond-spreads/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

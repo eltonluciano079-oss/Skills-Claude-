@@ -1,0 +1,15 @@
+{
+ "id": "da67ed4a-51ee-4ab1-9497-456354b03608",
+ "name": "prefab-dev",
+ "namespace": "@dpup/prefab/prefab-dev",
+ "author": "dpup",
+ "license": "mit",
+ "repo": "dpup/prefab",
+ "source_url": "https://github.com/dpup/prefab/tree/main/.claude-plugin/skills/prefab-dev",
+ "raw_url": "https://raw.githubusercontent.com/dpup/prefab/main/.claude-plugin/skills/prefab-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

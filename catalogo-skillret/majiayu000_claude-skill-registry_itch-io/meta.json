@@ -1,0 +1,15 @@
+{
+ "id": "d1d3a3b4-1e4a-48a7-926e-dffda3bfa90c",
+ "name": "itch-io",
+ "namespace": "@majiayu000/claude-skill-registry/itch-io",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/itch-io",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/itch-io/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

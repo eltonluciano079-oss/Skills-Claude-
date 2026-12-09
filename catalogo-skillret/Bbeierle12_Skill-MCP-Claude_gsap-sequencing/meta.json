@@ -1,0 +1,15 @@
+{
+ "id": "c0f605fd-cb82-4a04-b348-2fd97d5c9108",
+ "name": "gsap-sequencing",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/gsap-sequencing",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/gsap-sequencing",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/gsap-sequencing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

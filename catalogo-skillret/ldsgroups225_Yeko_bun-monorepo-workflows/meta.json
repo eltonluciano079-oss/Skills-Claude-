@@ -1,0 +1,15 @@
+{
+ "id": "a26e6325-0d2d-46c1-81fb-0fae236a407d",
+ "name": "bun-monorepo-workflows",
+ "namespace": "@ldsgroups225/Yeko/bun-monorepo-workflows",
+ "author": "ldsgroups225",
+ "license": "mit",
+ "repo": "ldsgroups225/Yeko",
+ "source_url": "https://github.com/ldsgroups225/Yeko/tree/master/.github/skills/bun-monorepo-workflows",
+ "raw_url": "https://raw.githubusercontent.com/ldsgroups225/Yeko/master/.github/skills/bun-monorepo-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

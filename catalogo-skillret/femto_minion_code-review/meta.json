@@ -1,0 +1,15 @@
+{
+ "id": "c8654de6-c7d0-45e3-9fb2-3c678b8bdd42",
+ "name": "code-review",
+ "namespace": "@femto/minion/code-review",
+ "author": "femto",
+ "license": "mit",
+ "repo": "femto/minion",
+ "source_url": "https://github.com/femto/minion/tree/main/examples/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/femto/minion/main/examples/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

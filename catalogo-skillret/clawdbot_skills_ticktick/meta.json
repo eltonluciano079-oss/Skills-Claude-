@@ -1,0 +1,15 @@
+{
+ "id": "8962c63d-6b39-420f-af7f-6348da4e39b3",
+ "name": "ticktick",
+ "namespace": "@clawdbot/skills/ticktick",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/manuelhettich/ticktick",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/manuelhettich/ticktick/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

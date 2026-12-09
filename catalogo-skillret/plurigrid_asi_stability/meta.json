@@ -1,0 +1,15 @@
+{
+ "id": "9b846337-e1b8-4b54-a6d6-f8e24d5b268b",
+ "name": "stability",
+ "namespace": "@plurigrid/asi/stability",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/stability",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/stability/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

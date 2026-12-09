@@ -1,0 +1,15 @@
+{
+ "id": "e1b3e271-e223-4314-8121-76caadb3ad19",
+ "name": "understanding-db-schema",
+ "namespace": "@C0ntr0lledCha0s/claude-code-plugin-automations/understanding-db-schema",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/claude-code-plugin-automations",
+ "source_url": "https://github.com/C0ntr0lledCha0s/claude-code-plugin-automations/tree/main/logseq-expert/skills/understanding-db-schema",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/claude-code-plugin-automations/main/logseq-expert/skills/understanding-db-schema/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

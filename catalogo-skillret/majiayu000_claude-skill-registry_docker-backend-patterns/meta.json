@@ -1,0 +1,15 @@
+{
+ "id": "41c1797b-0fc2-42d5-b660-257ddead634d",
+ "name": "docker-backend-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/docker-backend-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/docker-backend-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/docker-backend-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

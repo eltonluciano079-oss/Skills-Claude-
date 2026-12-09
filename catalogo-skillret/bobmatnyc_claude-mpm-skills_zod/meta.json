@@ -1,0 +1,15 @@
+{
+ "id": "5fd17a10-2c60-46b6-b592-1445fc1e8f40",
+ "name": "zod",
+ "namespace": "@bobmatnyc/claude-mpm-skills/zod",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/typescript/validation/zod",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/typescript/validation/zod/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

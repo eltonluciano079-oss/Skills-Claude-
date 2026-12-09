@@ -1,0 +1,15 @@
+{
+ "id": "cc2d2feb-94a3-4045-892d-e07a8eb8e49b",
+ "name": "github-stars-analyzer",
+ "namespace": "@chaorenex1/coding-workflow/github-stars-analyzer",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-workflow/tree/main/skills/github-stars-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-workflow/main/skills/github-stars-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e301bc25-2557-480d-b712-46ac3f03129f",
+ "name": "git-storytelling-branch-strategy",
+ "namespace": "@majiayu000/claude-skill-registry/git-branch-strategy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/git-branch-strategy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/git-branch-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

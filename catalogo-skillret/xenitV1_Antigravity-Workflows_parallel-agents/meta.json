@@ -1,0 +1,15 @@
+{
+ "id": "c91529a4-48f1-4a93-88ef-e700fea8e282",
+ "name": "parallel-agents",
+ "namespace": "@xenitV1/Antigravity-Workflows/parallel-agents",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/parallel-agents",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/parallel-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

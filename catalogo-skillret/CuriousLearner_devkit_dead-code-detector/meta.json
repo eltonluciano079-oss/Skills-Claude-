@@ -1,0 +1,15 @@
+{
+ "id": "44d3e9e8-26ab-4017-983b-36345b51ae6f",
+ "name": "dead-code-detector",
+ "namespace": "@CuriousLearner/devkit/dead-code-detector",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/dead-code-detector",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/dead-code-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8c5522a0-3076-4aa6-a91a-dda537bb1908",
+ "name": "Python Code Review with Modern Typing",
+ "namespace": "@jack-michaud/faire/python-code-review-types",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/jack-software/skills/code-review/python-code-review-types",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/jack-software/skills/code-review/python-code-review-types/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

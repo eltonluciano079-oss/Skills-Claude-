@@ -1,0 +1,15 @@
+{
+ "id": "97019447-8536-41cd-afba-cf64b15bfe6b",
+ "name": "migration-database",
+ "namespace": "@majiayu000/claude-skill-registry/migration-database",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/migration-database",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/migration-database/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

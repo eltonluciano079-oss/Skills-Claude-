@@ -1,0 +1,15 @@
+{
+ "id": "9e1ccecf-9b88-4124-90e6-0202cb4a2b01",
+ "name": "shodan-threat-intel",
+ "namespace": "@GangGreenTemperTatum/shodan-mcp-server/shodan-threat-intel",
+ "author": "GangGreenTemperTatum",
+ "license": "apache-2.0",
+ "repo": "GangGreenTemperTatum/shodan-mcp-server",
+ "source_url": "https://github.com/GangGreenTemperTatum/shodan-mcp-server/tree/main/skills/shodan-threat-intel",
+ "raw_url": "https://raw.githubusercontent.com/GangGreenTemperTatum/shodan-mcp-server/main/skills/shodan-threat-intel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "search",
+ "primary_object": "security",
+ "domain": "security"
+}

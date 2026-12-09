@@ -1,0 +1,15 @@
+{
+ "id": "3f94824d-70b4-4e71-83ec-f59585d20aca",
+ "name": "archiver",
+ "namespace": "@TerminalSkills/skills/archiver",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/archiver",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/archiver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

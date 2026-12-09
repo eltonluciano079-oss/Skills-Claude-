@@ -1,0 +1,15 @@
+{
+ "id": "00455e3a-aeeb-48d6-9b25-7128274c2c4b",
+ "name": "event-sourcing",
+ "namespace": "@khjohns/unified-timeline/event-sourcing",
+ "author": "khjohns",
+ "license": "mit",
+ "repo": "khjohns/unified-timeline",
+ "source_url": "https://github.com/khjohns/unified-timeline/tree/main/.claude/skills/event-sourcing",
+ "raw_url": "https://raw.githubusercontent.com/khjohns/unified-timeline/main/.claude/skills/event-sourcing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

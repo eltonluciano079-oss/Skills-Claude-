@@ -1,0 +1,15 @@
+{
+ "id": "517e2427-989e-479b-9340-8beebe3f64d6",
+ "name": "slim-continuous-testing",
+ "namespace": "@NASA-AMMOS/slim/slim-continuous-testing",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-continuous-testing",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-continuous-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

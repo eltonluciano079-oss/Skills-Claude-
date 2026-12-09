@@ -1,0 +1,15 @@
+{
+ "id": "37b2bfb9-2c99-400a-8746-ac0c6a4041e3",
+ "name": "bio-igv",
+ "namespace": "@majiayu000/claude-skill-registry/bio-igv",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/bio-igv",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/bio-igv/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

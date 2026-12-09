@@ -1,0 +1,15 @@
+{
+ "id": "695e002e-da86-4168-8c05-d19289681021",
+ "name": "github-user",
+ "namespace": "@graphlessdb/graphlessdb/github-user",
+ "author": "graphlessdb",
+ "license": "mit",
+ "repo": "graphlessdb/graphlessdb",
+ "source_url": "https://github.com/graphlessdb/graphlessdb/tree/main/.claude/skills/github-user",
+ "raw_url": "https://raw.githubusercontent.com/graphlessdb/graphlessdb/main/.claude/skills/github-user/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

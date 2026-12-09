@@ -1,0 +1,15 @@
+{
+ "id": "d583fac2-ef80-4e7a-9989-8bd2775eed87",
+ "name": "image-gen",
+ "namespace": "@PederHP/image-gen-cli/image-gen",
+ "author": "PederHP",
+ "license": "mit",
+ "repo": "PederHP/image-gen-cli",
+ "source_url": "https://github.com/PederHP/image-gen-cli/tree/main/image-gen",
+ "raw_url": "https://raw.githubusercontent.com/PederHP/image-gen-cli/main/image-gen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

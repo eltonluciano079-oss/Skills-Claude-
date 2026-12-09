@@ -1,0 +1,15 @@
+{
+ "id": "6a5e1cd0-ee75-4483-baac-31e5b13ed8d8",
+ "name": "ln-772-error-handler-setup",
+ "namespace": "@majiayu000/claude-skill-registry/ln-772-error-handler-setup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-772-error-handler-setup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-772-error-handler-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "44585b92-18c8-4bf6-bd97-12df8bb720f0",
+ "name": "Creating Ephemeral Kubernetes Exec Pods",
+ "namespace": "@johnnymo87/dotfiles/creating-ephemeral-k8s-exec-pods",
+ "author": "johnnymo87",
+ "license": "mit",
+ "repo": "johnnymo87/dotfiles",
+ "source_url": "https://github.com/johnnymo87/dotfiles/tree/main/.claude/skills/creating-ephemeral-k8s-exec-pods",
+ "raw_url": "https://raw.githubusercontent.com/johnnymo87/dotfiles/main/.claude/skills/creating-ephemeral-k8s-exec-pods/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

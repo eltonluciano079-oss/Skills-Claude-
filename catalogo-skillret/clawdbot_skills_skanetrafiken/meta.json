@@ -1,0 +1,15 @@
+{
+ "id": "cdf91264-b09e-4517-9ca5-111ab18e4372",
+ "name": "skanetrafiken",
+ "namespace": "@clawdbot/skills/skanetrafiken",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/rezkam/skanetrafiken",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/rezkam/skanetrafiken/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

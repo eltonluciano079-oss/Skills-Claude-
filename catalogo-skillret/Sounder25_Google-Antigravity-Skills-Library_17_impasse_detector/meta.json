@@ -1,0 +1,15 @@
+{
+ "id": "59396b8d-e51e-49f7-b83a-ca7418bcb381",
+ "name": "Impasse Detector",
+ "namespace": "@Sounder25/Google-Antigravity-Skills-Library/17_impasse_detector",
+ "author": "Sounder25",
+ "license": "apache-2.0",
+ "repo": "Sounder25/Google-Antigravity-Skills-Library",
+ "source_url": "https://github.com/Sounder25/Google-Antigravity-Skills-Library/tree/main/17_impasse_detector",
+ "raw_url": "https://raw.githubusercontent.com/Sounder25/Google-Antigravity-Skills-Library/main/17_impasse_detector/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bea1a6fa-a6f5-4544-a21e-3570688a7636",
+ "name": "summon-daem0n",
+ "namespace": "@DasBluEyedDevil/Daem0n-MCP/summon_daem0n",
+ "author": "DasBluEyedDevil",
+ "license": "mit",
+ "repo": "DasBluEyedDevil/Daem0n-MCP",
+ "source_url": "https://github.com/DasBluEyedDevil/Daem0n-MCP/tree/main/.claude/skills/summon_daem0n",
+ "raw_url": "https://raw.githubusercontent.com/DasBluEyedDevil/Daem0n-MCP/main/.claude/skills/summon_daem0n/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

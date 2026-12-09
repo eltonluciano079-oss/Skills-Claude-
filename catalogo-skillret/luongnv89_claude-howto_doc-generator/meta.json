@@ -1,0 +1,15 @@
+{
+ "id": "d4f0a8c4-3b92-44bd-9863-ebb7207bea24",
+ "name": "api-documentation-generator",
+ "namespace": "@luongnv89/claude-howto/doc-generator",
+ "author": "luongnv89",
+ "license": "mit",
+ "repo": "luongnv89/claude-howto",
+ "source_url": "https://github.com/luongnv89/claude-howto/tree/main/03-skills/doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/luongnv89/claude-howto/main/03-skills/doc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

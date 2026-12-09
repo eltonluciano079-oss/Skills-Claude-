@@ -1,0 +1,15 @@
+{
+ "id": "e35c00ed-b676-47f3-8ddb-cba79a519700",
+ "name": "grey-haven-api-design",
+ "namespace": "@greyhaven-ai/claude-code-config/api-design-standards",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/developer-experience/skills/api-design-standards",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/developer-experience/skills/api-design-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fcb803d6-bdc9-4b17-959b-69298e5c1e81",
+ "name": "decision-graph-analyzer",
+ "namespace": "@blueman82/ai-counsel/decision-graph-analyzer",
+ "author": "blueman82",
+ "license": "mit",
+ "repo": "blueman82/ai-counsel",
+ "source_url": "https://github.com/blueman82/ai-counsel/tree/main/.claude/skills/decision-graph-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/blueman82/ai-counsel/main/.claude/skills/decision-graph-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

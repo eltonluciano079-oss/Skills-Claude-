@@ -1,0 +1,15 @@
+{
+ "id": "40e1165a-ab65-466b-a87d-7184d5d0647c",
+ "name": "prd-v03-feature-value-planning",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v03-features-value-planning",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v03-features-value-planning",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v03-features-value-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d0a3f004-8920-4dbf-b756-37685f37bf0d",
+ "name": "math",
+ "namespace": "@parcadei/Continuous-Claude-v3/math-unified",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math-unified",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math-unified/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6e96792f-a4af-4e25-9811-318b2e4efcbb",
+ "name": "using-cloud-cli",
+ "namespace": "@julianobarbosa/claude-code-skills/using-cloud-cli-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/using-cloud-cli-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/using-cloud-cli-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

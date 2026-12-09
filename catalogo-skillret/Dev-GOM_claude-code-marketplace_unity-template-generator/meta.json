@@ -1,0 +1,15 @@
+{
+ "id": "92d9e2c6-169d-4e02-a108-663aea79e190",
+ "name": "Unity Template Generator",
+ "namespace": "@Dev-GOM/claude-code-marketplace/unity-template-generator",
+ "author": "Dev-GOM",
+ "license": "apache-2.0",
+ "repo": "Dev-GOM/claude-code-marketplace",
+ "source_url": "https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/unity-dev-toolkit/skills/unity-template-generator",
+ "raw_url": "https://raw.githubusercontent.com/Dev-GOM/claude-code-marketplace/main/plugins/unity-dev-toolkit/skills/unity-template-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1374d860-36f2-4cee-a46e-72b2136dd73f",
+ "name": "reviewer",
+ "namespace": "@keboola/ai-kit/review-component",
+ "author": "keboola",
+ "license": "mit",
+ "repo": "keboola/ai-kit",
+ "source_url": "https://github.com/keboola/ai-kit/tree/main/plugins/component-developer/skills/review-component",
+ "raw_url": "https://raw.githubusercontent.com/keboola/ai-kit/main/plugins/component-developer/skills/review-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d2b70a83-88ee-48cf-a7b8-f59fe13d78ab",
+ "name": "web-navigation-strategies",
+ "namespace": "@majiayu000/claude-skill-registry/web-navigation-strategies",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/web-navigation-strategies",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/web-navigation-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

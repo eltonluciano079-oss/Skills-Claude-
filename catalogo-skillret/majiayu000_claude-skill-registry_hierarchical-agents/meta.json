@@ -1,0 +1,15 @@
+{
+ "id": "71478b8e-63ff-41a9-8f0d-5f92506d941c",
+ "name": "hierarchical-agents",
+ "namespace": "@majiayu000/claude-skill-registry/hierarchical-agents",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/hierarchical-agents",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/hierarchical-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

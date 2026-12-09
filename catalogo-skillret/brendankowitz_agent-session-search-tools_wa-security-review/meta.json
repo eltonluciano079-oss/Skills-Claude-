@@ -1,0 +1,15 @@
+{
+ "id": "fd6f3349-dc63-49eb-8230-485da4548572",
+ "name": "wa-security-review",
+ "namespace": "@brendankowitz/agent-session-search-tools/wa-security-review",
+ "author": "brendankowitz",
+ "license": "mit",
+ "repo": "brendankowitz/agent-session-search-tools",
+ "source_url": "https://github.com/brendankowitz/agent-session-search-tools/tree/main/.github/skills/wa-security-review",
+ "raw_url": "https://raw.githubusercontent.com/brendankowitz/agent-session-search-tools/main/.github/skills/wa-security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0d7261ba-32f8-45d3-8b27-488836474d0a",
+ "name": "video-prompting",
+ "namespace": "@Square-Zero-Labs/video-prompting-skill/video-prompting",
+ "author": "Square-Zero-Labs",
+ "license": "apache-2.0",
+ "repo": "Square-Zero-Labs/video-prompting-skill",
+ "source_url": "https://github.com/Square-Zero-Labs/video-prompting-skill/tree/main/video-prompting",
+ "raw_url": "https://raw.githubusercontent.com/Square-Zero-Labs/video-prompting-skill/main/video-prompting/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

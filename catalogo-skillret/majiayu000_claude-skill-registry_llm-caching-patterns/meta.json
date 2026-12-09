@@ -1,0 +1,15 @@
+{
+ "id": "002c6c84-ec21-4fc2-bfb9-644ceccd6ba2",
+ "name": "llm-caching-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/llm-caching-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/llm-caching-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/llm-caching-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

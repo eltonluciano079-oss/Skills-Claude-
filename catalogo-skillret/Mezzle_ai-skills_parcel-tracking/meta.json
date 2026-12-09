@@ -1,0 +1,15 @@
+{
+ "id": "73ea0686-7bf7-4822-b4a5-851bbcc3050b",
+ "name": "parcel-tracking",
+ "namespace": "@Mezzle/ai-skills/parcel-tracking",
+ "author": "Mezzle",
+ "license": "mit",
+ "repo": "Mezzle/ai-skills",
+ "source_url": "https://github.com/Mezzle/ai-skills/tree/main/parcel-tracking",
+ "raw_url": "https://raw.githubusercontent.com/Mezzle/ai-skills/main/parcel-tracking/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

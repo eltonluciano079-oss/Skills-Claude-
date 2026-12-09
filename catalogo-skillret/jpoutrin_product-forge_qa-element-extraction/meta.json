@@ -1,0 +1,15 @@
+{
+ "id": "314d39ee-6191-4e5c-892b-c55200fb2370",
+ "name": "qa-element-extraction",
+ "namespace": "@jpoutrin/product-forge/qa-element-extraction",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/qa-element-extraction",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/qa-element-extraction/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

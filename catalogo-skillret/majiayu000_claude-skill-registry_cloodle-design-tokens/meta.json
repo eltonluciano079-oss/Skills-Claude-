@@ -1,0 +1,15 @@
+{
+ "id": "e1c31a64-694b-4a98-b3fb-5728ca4bbccd",
+ "name": "cloodle-design-tokens",
+ "namespace": "@majiayu000/claude-skill-registry/cloodle-design-tokens",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/cloodle-design-tokens",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/cloodle-design-tokens/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

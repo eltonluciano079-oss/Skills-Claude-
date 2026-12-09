@@ -1,0 +1,15 @@
+{
+ "id": "c35da5b3-a5db-4468-8386-296e55045299",
+ "name": "rfc-specification",
+ "namespace": "@jpoutrin/product-forge/rfc-specification",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/devops-data/skills/rfc-specification",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/devops-data/skills/rfc-specification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

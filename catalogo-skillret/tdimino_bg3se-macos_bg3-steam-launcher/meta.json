@@ -1,0 +1,15 @@
+{
+ "id": "2e937415-a666-4abb-9177-cb2c99244a18",
+ "name": "bg3-steam-launcher",
+ "namespace": "@tdimino/bg3se-macos/bg3-steam-launcher",
+ "author": "tdimino",
+ "license": "mit",
+ "repo": "tdimino/bg3se-macos",
+ "source_url": "https://github.com/tdimino/bg3se-macos/tree/main/tools/automation/skills/bg3-steam-launcher",
+ "raw_url": "https://raw.githubusercontent.com/tdimino/bg3se-macos/main/tools/automation/skills/bg3-steam-launcher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "55c2a39d-23f5-45fd-baea-421c0e94e513",
+ "name": "superbpe",
+ "namespace": "@ScientiaCapital/unsloth-mcp-server/superbpe",
+ "author": "ScientiaCapital",
+ "license": "apache-2.0",
+ "repo": "ScientiaCapital/unsloth-mcp-server",
+ "source_url": "https://github.com/ScientiaCapital/unsloth-mcp-server/tree/main/.claude/skills/superbpe",
+ "raw_url": "https://raw.githubusercontent.com/ScientiaCapital/unsloth-mcp-server/main/.claude/skills/superbpe/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

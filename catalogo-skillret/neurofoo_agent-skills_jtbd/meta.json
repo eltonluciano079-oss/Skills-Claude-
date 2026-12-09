@@ -1,0 +1,15 @@
+{
+ "id": "f3401de5-f297-4a54-85f2-e7b07e57ddb9",
+ "name": "jtbd",
+ "namespace": "@neurofoo/agent-skills/jtbd",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/jtbd",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/jtbd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4372b059-3685-434d-ab6f-9637efaeea91",
+ "name": "write",
+ "namespace": "@waynesutton/waynesutton-ai/write",
+ "author": "waynesutton",
+ "license": "mit",
+ "repo": "waynesutton/waynesutton-ai",
+ "source_url": "https://github.com/waynesutton/waynesutton-ai/tree/main/.claude/skills/write",
+ "raw_url": "https://raw.githubusercontent.com/waynesutton/waynesutton-ai/main/.claude/skills/write/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

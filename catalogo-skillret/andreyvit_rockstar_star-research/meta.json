@@ -1,0 +1,15 @@
+{
+ "id": "7ded2fad-f266-488a-b770-09c65d1d7157",
+ "name": "star-research",
+ "namespace": "@andreyvit/rockstar/star-research",
+ "author": "andreyvit",
+ "license": "mit",
+ "repo": "andreyvit/rockstar",
+ "source_url": "https://github.com/andreyvit/rockstar/tree/main/skills/star-research",
+ "raw_url": "https://raw.githubusercontent.com/andreyvit/rockstar/main/skills/star-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

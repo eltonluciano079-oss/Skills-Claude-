@@ -1,0 +1,15 @@
+{
+ "id": "9536a779-fd6a-4914-9d62-4deed60acfd1",
+ "name": "codex",
+ "namespace": "@skills-directory/skill-codex/codex",
+ "author": "skills-directory",
+ "license": "mit",
+ "repo": "skills-directory/skill-codex",
+ "source_url": "https://github.com/skills-directory/skill-codex/tree/main/plugins/skill-codex/skills/codex",
+ "raw_url": "https://raw.githubusercontent.com/skills-directory/skill-codex/main/plugins/skill-codex/skills/codex/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

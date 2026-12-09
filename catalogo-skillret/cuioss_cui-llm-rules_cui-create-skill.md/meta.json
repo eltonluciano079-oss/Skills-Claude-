@@ -1,0 +1,15 @@
+{
+ "id": "f2813cb6-af94-44f4-85b2-54ceaf01175e",
+ "name": "cui-create-skill",
+ "namespace": "@cuioss/cui-llm-rules/cui-create-skill.md",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-plugin-development-tools/commands/cui-create-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-plugin-development-tools/commands/cui-create-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

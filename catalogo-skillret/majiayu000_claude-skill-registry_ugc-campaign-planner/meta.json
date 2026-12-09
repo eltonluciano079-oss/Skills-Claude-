@@ -1,0 +1,15 @@
+{
+ "id": "0e3395a4-58db-40c7-a4e2-1d872201a9b7",
+ "name": "UGC Campaign Planner",
+ "namespace": "@majiayu000/claude-skill-registry/ugc-campaign-planner",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ugc-campaign-planner",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ugc-campaign-planner/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "564a9d52-dbc0-4523-979e-99a11923521f",
+ "name": "graph-query",
+ "namespace": "@davila7/claude-code-templates/graph-query",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-maestro/graph-query",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-maestro/graph-query/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "database",
+ "domain": "developer_tools"
+}

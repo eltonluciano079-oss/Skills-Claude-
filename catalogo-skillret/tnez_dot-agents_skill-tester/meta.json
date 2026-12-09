@@ -1,0 +1,15 @@
+{
+ "id": "2a7e99b2-cdc3-4c2a-9284-1d2145e53127",
+ "name": "skill-tester",
+ "namespace": "@tnez/dot-agents/skill-tester",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/dot-agents",
+ "source_url": "https://github.com/tnez/dot-agents/tree/main/skills/meta/skill-tester",
+ "raw_url": "https://raw.githubusercontent.com/tnez/dot-agents/main/skills/meta/skill-tester/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

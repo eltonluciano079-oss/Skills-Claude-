@@ -1,0 +1,15 @@
+{
+ "id": "535318a1-9552-4b5f-9910-b50e8744186d",
+ "name": "design-concepts",
+ "namespace": "@majiayu000/claude-skill-registry/design-concepts",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/design-concepts",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/design-concepts/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

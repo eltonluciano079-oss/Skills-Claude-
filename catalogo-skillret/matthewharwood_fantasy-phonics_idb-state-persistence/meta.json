@@ -1,0 +1,15 @@
+{
+ "id": "aa58ff3c-3e79-472c-8165-798ebc197883",
+ "name": "idb-state-persistence",
+ "namespace": "@matthewharwood/fantasy-phonics/idb-state-persistence",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/idb-state-persistence",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/idb-state-persistence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

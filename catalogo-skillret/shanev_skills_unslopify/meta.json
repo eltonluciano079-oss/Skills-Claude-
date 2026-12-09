@@ -1,0 +1,15 @@
+{
+ "id": "8e0cf157-bf7d-46f4-ad9c-eeced5e53ce7",
+ "name": "unslopify",
+ "namespace": "@shanev/skills/unslopify",
+ "author": "shanev",
+ "license": "mit",
+ "repo": "shanev/skills",
+ "source_url": "https://github.com/shanev/skills/tree/main/unslopify",
+ "raw_url": "https://raw.githubusercontent.com/shanev/skills/main/unslopify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

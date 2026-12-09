@@ -1,0 +1,15 @@
+{
+ "id": "9052915d-9c6f-4295-8fc5-c689087ff2b7",
+ "name": "typed-holes-refactor",
+ "namespace": "@rand/cc-polymath/typed-holes-refactor",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/typed-holes-refactor",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/typed-holes-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

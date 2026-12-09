@@ -1,0 +1,15 @@
+{
+ "id": "b6b51e61-3946-404d-9225-3a8745b9bb6a",
+ "name": "database-cloud-optimization-cost-optimize",
+ "namespace": "@rmyndharis/antigravity-skills/database-cloud-optimization-cost-optimize",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/database-cloud-optimization-cost-optimize",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/database-cloud-optimization-cost-optimize/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

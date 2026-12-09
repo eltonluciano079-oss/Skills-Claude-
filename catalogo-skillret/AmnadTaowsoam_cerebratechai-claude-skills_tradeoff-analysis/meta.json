@@ -1,0 +1,15 @@
+{
+ "id": "415811d1-9401-464f-94ed-d7872e729a93",
+ "name": "Trade-off Analysis",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/tradeoff-analysis",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/59-architecture-decision/tradeoff-analysis",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/59-architecture-decision/tradeoff-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3a55c3a5-2554-4289-9d44-dc7513b52fa8",
+ "name": "1k-i18n",
+ "namespace": "@majiayu000/claude-skill-registry/1k-i18n",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/1k-i18n",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/1k-i18n/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

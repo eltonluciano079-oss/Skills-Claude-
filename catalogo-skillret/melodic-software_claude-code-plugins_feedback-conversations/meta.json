@@ -1,0 +1,15 @@
+{
+ "id": "49339cfd-8388-4d4b-a80a-52534757b060",
+ "name": "feedback-conversations",
+ "namespace": "@melodic-software/claude-code-plugins/feedback-conversations",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/feedback-conversations",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/feedback-conversations/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

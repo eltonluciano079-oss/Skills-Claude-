@@ -1,0 +1,15 @@
+{
+ "id": "e35b91c6-e7b7-457f-949c-3ae4fb9e8400",
+ "name": "histolab",
+ "namespace": "@lifangda/claude-plugins/histolab",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/other-packages/histolab",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/other-packages/histolab/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "66c14f47-abd6-493e-ac7a-ce19a7de3d65",
+ "name": "templ-foundation",
+ "namespace": "@homveloper/doodle/templ-foundation",
+ "author": "homveloper",
+ "license": "mit",
+ "repo": "homveloper/doodle",
+ "source_url": "https://github.com/homveloper/doodle/tree/main/.claude/skills/templ-skills/templ-foundation",
+ "raw_url": "https://raw.githubusercontent.com/homveloper/doodle/main/.claude/skills/templ-skills/templ-foundation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

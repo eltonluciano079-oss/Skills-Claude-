@@ -1,0 +1,15 @@
+{
+ "id": "9139b2a5-e393-4859-a907-5b15a8af179b",
+ "name": "bdi-mental-states",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/bdi-mental-states",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/bdi-mental-states",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/bdi-mental-states/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

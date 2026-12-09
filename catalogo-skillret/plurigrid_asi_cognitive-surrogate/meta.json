@@ -1,0 +1,15 @@
+{
+ "id": "8a9f83de-8e0b-4a71-9e38-01cb775b45ce",
+ "name": "cognitive-surrogate",
+ "namespace": "@plurigrid/asi/cognitive-surrogate",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.agents/skills/cognitive-surrogate",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.agents/skills/cognitive-surrogate/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3df5fcfe-3f3d-4bfb-8603-07cc78ca27c7",
+ "name": "Dead Code Eliminator",
+ "namespace": "@majiayu000/claude-skill-registry/dead-code-eliminator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dead-code-eliminator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dead-code-eliminator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

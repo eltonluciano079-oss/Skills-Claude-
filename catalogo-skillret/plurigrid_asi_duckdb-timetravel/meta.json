@@ -1,0 +1,15 @@
+{
+ "id": "438bc570-310f-4369-b995-5399c03ce06b",
+ "name": "duckdb-timetravel",
+ "namespace": "@plurigrid/asi/duckdb-timetravel",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/duckdb-timetravel",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/duckdb-timetravel/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

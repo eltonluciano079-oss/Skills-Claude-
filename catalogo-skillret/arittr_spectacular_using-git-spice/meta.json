@@ -1,0 +1,15 @@
+{
+ "id": "638ca6ea-10c9-48f9-8dd4-a57d1732ef51",
+ "name": "using-git-spice",
+ "namespace": "@arittr/spectacular/using-git-spice",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/using-git-spice",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/using-git-spice/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

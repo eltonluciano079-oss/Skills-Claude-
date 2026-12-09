@@ -1,0 +1,15 @@
+{
+ "id": "55221102-04d0-40c9-958e-bcb8ee676d61",
+ "name": "repomix-explorer",
+ "namespace": "@yamadashy/repomix/repomix-explorer",
+ "author": "yamadashy",
+ "license": "mit",
+ "repo": "yamadashy/repomix",
+ "source_url": "https://github.com/yamadashy/repomix/tree/main/.claude/skills/repomix-explorer",
+ "raw_url": "https://raw.githubusercontent.com/yamadashy/repomix/main/.claude/skills/repomix-explorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

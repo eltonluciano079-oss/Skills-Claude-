@@ -1,0 +1,15 @@
+{
+ "id": "24e67824-002b-498d-a55e-c76aa14a7ddb",
+ "name": "Knip Dead Code Detection",
+ "namespace": "@laurigates/claude-plugins/knip-dead-code",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/typescript-plugin/skills/knip-dead-code",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/typescript-plugin/skills/knip-dead-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

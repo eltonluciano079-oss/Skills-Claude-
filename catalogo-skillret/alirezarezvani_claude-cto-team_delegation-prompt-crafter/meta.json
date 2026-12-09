@@ -1,0 +1,15 @@
+{
+ "id": "e8aac9ba-c04c-4b97-9f66-09770f8c7b1a",
+ "name": "delegation-prompt-crafter",
+ "namespace": "@alirezarezvani/claude-cto-team/delegation-prompt-crafter",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/delegation-prompt-crafter",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/delegation-prompt-crafter/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

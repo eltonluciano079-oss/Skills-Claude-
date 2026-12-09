@@ -1,0 +1,15 @@
+{
+ "id": "fb80878c-f9c2-4f85-b828-8e237b9d1a87",
+ "name": "ruler-maximal",
+ "namespace": "@plurigrid/asi/ruler-maximal",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ruler-maximal",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ruler-maximal/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

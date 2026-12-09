@@ -1,0 +1,15 @@
+{
+ "id": "5c323f16-17da-47c2-b7a4-cbe352162127",
+ "name": "react-typescript",
+ "namespace": "@MadAppGang/claude-code/react-typescript",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/dev/skills/frontend/react-typescript",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/dev/skills/frontend/react-typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

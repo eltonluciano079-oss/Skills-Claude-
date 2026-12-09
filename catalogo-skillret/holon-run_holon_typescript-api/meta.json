@@ -1,0 +1,15 @@
+{
+ "id": "a98fb501-442f-43f9-b915-ac2e1bcaaade",
+ "name": "typescript-api",
+ "namespace": "@holon-run/holon/typescript-api",
+ "author": "holon-run",
+ "license": "apache-2.0",
+ "repo": "holon-run/holon",
+ "source_url": "https://github.com/holon-run/holon/tree/main/examples/skills/typescript-api",
+ "raw_url": "https://raw.githubusercontent.com/holon-run/holon/main/examples/skills/typescript-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

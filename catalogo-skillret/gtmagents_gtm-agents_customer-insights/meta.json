@@ -1,0 +1,15 @@
+{
+ "id": "38e38f97-3b9e-4107-9b79-e8bff0cc0876",
+ "name": "customer-insights",
+ "namespace": "@gtmagents/gtm-agents/customer-insights",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-marketing/skills/customer-insights",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-marketing/skills/customer-insights/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

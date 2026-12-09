@@ -1,0 +1,15 @@
+{
+ "id": "c15aba50-7226-44ee-89c7-b923efc89ed0",
+ "name": "implement",
+ "namespace": "@ArvorCo/Relentless/implement",
+ "author": "ArvorCo",
+ "license": "mit",
+ "repo": "ArvorCo/Relentless",
+ "source_url": "https://github.com/ArvorCo/Relentless/tree/main/.claude/skills/implement",
+ "raw_url": "https://raw.githubusercontent.com/ArvorCo/Relentless/main/.claude/skills/implement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

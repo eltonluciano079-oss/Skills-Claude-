@@ -1,0 +1,15 @@
+{
+ "id": "4a0f4b45-2fd9-42f7-8056-16e03a9b1652",
+ "name": "tautulli-analytics",
+ "namespace": "@trentferguson/homescreen-hero/tautulli-analytics",
+ "author": "trentferguson",
+ "license": "mit",
+ "repo": "trentferguson/homescreen-hero",
+ "source_url": "https://github.com/trentferguson/homescreen-hero/tree/develop/.claude/skills/tautulli-analytics",
+ "raw_url": "https://raw.githubusercontent.com/trentferguson/homescreen-hero/develop/.claude/skills/tautulli-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

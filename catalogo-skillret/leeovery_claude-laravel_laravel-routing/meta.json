@@ -1,0 +1,15 @@
+{
+ "id": "d662f8d8-07c1-4a46-9291-3961ed5f6ad7",
+ "name": "laravel-routing",
+ "namespace": "@leeovery/claude-laravel/laravel-routing",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-routing",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-routing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

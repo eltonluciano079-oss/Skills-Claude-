@@ -1,0 +1,15 @@
+{
+ "id": "5f9baaf6-150b-4a75-a0b9-116a2dd4570f",
+ "name": "proposal-formatter",
+ "namespace": "@jkoelker/zephyr/proposal-formatter",
+ "author": "jkoelker",
+ "license": "mit",
+ "repo": "jkoelker/zephyr",
+ "source_url": "https://github.com/jkoelker/zephyr/tree/main/skills/proposal-formatter",
+ "raw_url": "https://raw.githubusercontent.com/jkoelker/zephyr/main/skills/proposal-formatter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

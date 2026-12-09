@@ -1,0 +1,15 @@
+{
+ "id": "51a6decd-5a8e-43d5-b9d9-c74607614625",
+ "name": "interview-skills",
+ "namespace": "@melodic-software/claude-code-plugins/interview-skills",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/interview-skills",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/interview-skills/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "79e62d47-158a-49d3-a51e-836a35d7cfbd",
+ "name": "translate_to_language",
+ "namespace": "@ericfitz/tmi-ux/translate_to_language",
+ "author": "ericfitz",
+ "license": "apache-2.0",
+ "repo": "ericfitz/tmi-ux",
+ "source_url": "https://github.com/ericfitz/tmi-ux/tree/main/.claude/skills/translate_to_language",
+ "raw_url": "https://raw.githubusercontent.com/ericfitz/tmi-ux/main/.claude/skills/translate_to_language/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

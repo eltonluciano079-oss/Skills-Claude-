@@ -1,0 +1,15 @@
+{
+ "id": "a4c9c884-fc34-4512-b1e5-22fe4c32965d",
+ "name": "ai-anti-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/ai-anti-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/ai-anti-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/ai-anti-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

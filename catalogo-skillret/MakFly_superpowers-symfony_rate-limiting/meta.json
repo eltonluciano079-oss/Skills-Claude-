@@ -1,0 +1,15 @@
+{
+ "id": "af18d8eb-4e9d-4fd9-a054-072ffa874166",
+ "name": "symfony:rate-limiting",
+ "namespace": "@MakFly/superpowers-symfony/rate-limiting",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/rate-limiting",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/rate-limiting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

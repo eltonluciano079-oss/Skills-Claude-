@@ -1,0 +1,15 @@
+{
+ "id": "9fcd7fd9-0413-48d0-b774-78ce487c2ee7",
+ "name": "codereview-roasted",
+ "namespace": "@OpenHands/skills/codereview-roasted",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/codereview-roasted",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/codereview-roasted/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

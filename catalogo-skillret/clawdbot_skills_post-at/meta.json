@@ -1,0 +1,15 @@
+{
+ "id": "5caea038-8d07-4732-9770-6d3232264ce4",
+ "name": "post-at",
+ "namespace": "@clawdbot/skills/post-at",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/krausefx/post-at",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/krausefx/post-at/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

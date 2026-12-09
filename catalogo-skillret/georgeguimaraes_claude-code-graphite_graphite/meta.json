@@ -1,0 +1,15 @@
+{
+ "id": "53928882-c3c4-4f16-8d6c-684ab5d84e15",
+ "name": "graphite",
+ "namespace": "@georgeguimaraes/claude-code-graphite/graphite",
+ "author": "georgeguimaraes",
+ "license": "apache-2.0",
+ "repo": "georgeguimaraes/claude-code-graphite",
+ "source_url": "https://github.com/georgeguimaraes/claude-code-graphite/tree/main/plugins/graphite/skills/graphite",
+ "raw_url": "https://raw.githubusercontent.com/georgeguimaraes/claude-code-graphite/main/plugins/graphite/skills/graphite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

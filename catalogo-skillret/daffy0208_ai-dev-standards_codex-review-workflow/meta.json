@@ -1,0 +1,15 @@
+{
+ "id": "847c6bd5-80f9-4ec4-9374-972886c8970a",
+ "name": "codex-review-workflow",
+ "namespace": "@daffy0208/ai-dev-standards/codex-review-workflow",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/codex-review-workflow",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/codex-review-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

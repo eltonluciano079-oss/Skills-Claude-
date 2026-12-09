@@ -1,0 +1,15 @@
+{
+ "id": "9d2a39ba-7dd5-44c5-904e-331cf9bbcd99",
+ "name": "docker-optimization",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/docker-optimization",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/skills/general-dev/docker-optimization",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/skills/general-dev/docker-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

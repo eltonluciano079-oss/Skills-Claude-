@@ -1,0 +1,15 @@
+{
+ "id": "7e9db4b6-853a-4697-a0da-2e1e8d98457a",
+ "name": "apache-arrow",
+ "namespace": "@TerminalSkills/skills/apache-arrow",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/apache-arrow",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/apache-arrow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

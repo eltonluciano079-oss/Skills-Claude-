@@ -1,0 +1,15 @@
+{
+ "id": "fc4bd4fe-876a-45c7-9c49-e3aafbce6772",
+ "name": "code-explore",
+ "namespace": "@majiayu000/claude-skill-registry/code-explore",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/code-explore",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/code-explore/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

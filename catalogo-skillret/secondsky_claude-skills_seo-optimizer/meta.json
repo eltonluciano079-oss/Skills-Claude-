@@ -1,0 +1,15 @@
+{
+ "id": "c62a4e96-0aef-491e-b0f6-5f72ce18d1ed",
+ "name": "seo-optimizer",
+ "namespace": "@secondsky/claude-skills/seo-optimizer",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/seo-optimizer/skills/seo-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/seo-optimizer/skills/seo-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

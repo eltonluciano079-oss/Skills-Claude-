@@ -1,0 +1,15 @@
+{
+ "id": "32d1b387-c7a1-4502-90ea-d10bbeb35d37",
+ "name": "sf-data",
+ "namespace": "@majiayu000/claude-skill-registry/sf-data",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/sf-data",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/sf-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f77d21b9-887f-403f-aa9b-eac4aca69e38",
+ "name": "github-commit-recovery",
+ "namespace": "@gadievron/raptor/github-commit-recovery",
+ "author": "gadievron",
+ "license": "mit",
+ "repo": "gadievron/raptor",
+ "source_url": "https://github.com/gadievron/raptor/tree/main/.claude/skills/oss-forensics/github-commit-recovery",
+ "raw_url": "https://raw.githubusercontent.com/gadievron/raptor/main/.claude/skills/oss-forensics/github-commit-recovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

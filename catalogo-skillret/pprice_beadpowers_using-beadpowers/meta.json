@@ -1,0 +1,15 @@
+{
+ "id": "3c98cb2f-57d9-4db6-81c8-ea423383c318",
+ "name": "using-beadpowers",
+ "namespace": "@pprice/beadpowers/using-beadpowers",
+ "author": "pprice",
+ "license": "mit",
+ "repo": "pprice/beadpowers",
+ "source_url": "https://github.com/pprice/beadpowers/tree/main/skills/using-beadpowers",
+ "raw_url": "https://raw.githubusercontent.com/pprice/beadpowers/main/skills/using-beadpowers/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

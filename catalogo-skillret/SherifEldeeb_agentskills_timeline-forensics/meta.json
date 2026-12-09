@@ -1,0 +1,15 @@
+{
+ "id": "537d2def-ed37-4761-8fb8-8c1c0925722e",
+ "name": "timeline-forensics",
+ "namespace": "@SherifEldeeb/agentskills/timeline-forensics",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/forensics/timeline-forensics",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/forensics/timeline-forensics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6ba7a54c-7abd-40c0-b462-c6829360102b",
+ "name": "react-development",
+ "namespace": "@jagreehal/jagreehal-claude-skills/react-development",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/react-development",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/react-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

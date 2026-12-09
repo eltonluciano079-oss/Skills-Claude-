@@ -1,0 +1,15 @@
+{
+ "id": "ad61f2d5-2be5-4fbc-8c64-48d3ae52d2f0",
+ "name": "supporting-custom-elements",
+ "namespace": "@djankies/claude-configs/supporting-custom-elements",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/supporting-custom-elements",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/supporting-custom-elements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

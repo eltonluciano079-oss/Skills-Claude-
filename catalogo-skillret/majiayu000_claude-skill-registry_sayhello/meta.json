@@ -1,0 +1,15 @@
+{
+ "id": "91ed6009-9ae5-474f-9745-0a455f04247f",
+ "name": "sayhello",
+ "namespace": "@majiayu000/claude-skill-registry/sayhello",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sayhello",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sayhello/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a486ffb4-0af6-4334-9a2a-edb4395e42cb",
+ "name": "codex-delegator-skill",
+ "namespace": "@Tiberriver256/codex-delegator-skill/SKILL.md",
+ "author": "Tiberriver256",
+ "license": "mit",
+ "repo": "Tiberriver256/codex-delegator-skill",
+ "source_url": "https://github.com/Tiberriver256/codex-delegator-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Tiberriver256/codex-delegator-skill/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

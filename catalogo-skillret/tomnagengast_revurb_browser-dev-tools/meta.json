@@ -1,0 +1,15 @@
+{
+ "id": "fc98fae6-09f7-4479-8ff2-d809dc2b05df",
+ "name": "browser-dev-tools",
+ "namespace": "@tomnagengast/revurb/browser-dev-tools",
+ "author": "tomnagengast",
+ "license": "mit",
+ "repo": "tomnagengast/revurb",
+ "source_url": "https://github.com/tomnagengast/revurb/tree/main/.claude/skills/browser-dev-tools",
+ "raw_url": "https://raw.githubusercontent.com/tomnagengast/revurb/main/.claude/skills/browser-dev-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

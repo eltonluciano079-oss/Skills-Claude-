@@ -1,0 +1,15 @@
+{
+ "id": "92486864-7600-4644-b503-cff0794b0737",
+ "name": "browser-testing-with-screenshots",
+ "namespace": "@AgentWorkforce/relay/browser-testing-with-screenshots",
+ "author": "AgentWorkforce",
+ "license": "apache-2.0",
+ "repo": "AgentWorkforce/relay",
+ "source_url": "https://github.com/AgentWorkforce/relay/tree/main/.claude/skills/browser-testing-with-screenshots",
+ "raw_url": "https://raw.githubusercontent.com/AgentWorkforce/relay/main/.claude/skills/browser-testing-with-screenshots/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

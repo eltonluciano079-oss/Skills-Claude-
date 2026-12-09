@@ -1,0 +1,15 @@
+{
+ "id": "138130de-c77e-4442-a960-1f9e385d4e03",
+ "name": "pdf-extractor",
+ "namespace": "@alibaba/spring-ai-alibaba/pdf-extractor",
+ "author": "alibaba",
+ "license": "apache-2.0",
+ "repo": "alibaba/spring-ai-alibaba",
+ "source_url": "https://github.com/alibaba/spring-ai-alibaba/tree/main/spring-ai-alibaba-agent-framework/src/test/resources/skills/pdf-extractor",
+ "raw_url": "https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/main/spring-ai-alibaba-agent-framework/src/test/resources/skills/pdf-extractor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

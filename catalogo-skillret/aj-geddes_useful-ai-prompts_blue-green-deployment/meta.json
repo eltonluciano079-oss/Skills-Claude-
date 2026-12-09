@@ -1,0 +1,15 @@
+{
+ "id": "a6a4fe3d-93f9-4ead-aabc-2394dc5ae66f",
+ "name": "blue-green-deployment",
+ "namespace": "@aj-geddes/useful-ai-prompts/blue-green-deployment",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/blue-green-deployment",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/blue-green-deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

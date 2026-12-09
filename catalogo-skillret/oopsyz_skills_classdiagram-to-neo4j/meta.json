@@ -1,0 +1,15 @@
+{
+ "id": "74c8e188-d33b-4753-a703-52c03aec8a9c",
+ "name": "classdiagram-to-neo4j",
+ "namespace": "@oopsyz/skills/classdiagram-to-neo4j",
+ "author": "oopsyz",
+ "license": "apache-2.0",
+ "repo": "oopsyz/skills",
+ "source_url": "https://github.com/oopsyz/skills/tree/main/classdiagram-to-neo4j",
+ "raw_url": "https://raw.githubusercontent.com/oopsyz/skills/main/classdiagram-to-neo4j/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

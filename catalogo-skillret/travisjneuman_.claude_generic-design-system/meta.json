@@ -1,0 +1,15 @@
+{
+ "id": "6bf5f5d1-b47f-49ec-9628-6e2ceac1ccb5",
+ "name": "generic-design-system",
+ "namespace": "@travisjneuman/.claude/generic-design-system",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-design-system",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

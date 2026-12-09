@@ -1,0 +1,15 @@
+{
+ "id": "794438c8-1324-461f-9a5a-0b384102dbde",
+ "name": "review",
+ "namespace": "@ghiret/claudio/review",
+ "author": "ghiret",
+ "license": "mit",
+ "repo": "ghiret/claudio",
+ "source_url": "https://github.com/ghiret/claudio/tree/main/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/ghiret/claudio/main/skills/review/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

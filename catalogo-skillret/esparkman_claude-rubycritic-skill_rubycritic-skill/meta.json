@@ -1,0 +1,15 @@
+{
+ "id": "6f098019-c475-4ddd-a855-d5b92b9036a0",
+ "name": "RubyCritic Code Quality Analysis",
+ "namespace": "@esparkman/claude-rubycritic-skill/rubycritic-skill",
+ "author": "esparkman",
+ "license": "mit",
+ "repo": "esparkman/claude-rubycritic-skill",
+ "source_url": "https://github.com/esparkman/claude-rubycritic-skill/tree/main/skills/rubycritic-skill",
+ "raw_url": "https://raw.githubusercontent.com/esparkman/claude-rubycritic-skill/main/skills/rubycritic-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

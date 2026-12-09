@@ -1,0 +1,15 @@
+{
+ "id": "5b4c2229-73dc-4054-9cde-e533e89067c6",
+ "name": "event-driven",
+ "namespace": "@majiayu000/claude-skill-registry/event-driven",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/event-driven",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/event-driven/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

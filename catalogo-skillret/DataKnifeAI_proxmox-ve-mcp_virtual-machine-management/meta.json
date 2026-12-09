@@ -1,0 +1,15 @@
+{
+ "id": "25e70e4b-2fe4-4ba0-b208-7eee8d283897",
+ "name": "virtual-machine-management",
+ "namespace": "@DataKnifeAI/proxmox-ve-mcp/virtual-machine-management",
+ "author": "DataKnifeAI",
+ "license": "mit",
+ "repo": "DataKnifeAI/proxmox-ve-mcp",
+ "source_url": "https://github.com/DataKnifeAI/proxmox-ve-mcp/tree/main/.github/skills/virtual-machine-management",
+ "raw_url": "https://raw.githubusercontent.com/DataKnifeAI/proxmox-ve-mcp/main/.github/skills/virtual-machine-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

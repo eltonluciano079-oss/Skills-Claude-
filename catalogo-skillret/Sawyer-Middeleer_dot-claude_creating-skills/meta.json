@@ -1,0 +1,15 @@
+{
+ "id": "447e9841-5212-40fa-9df2-704ef0ddadc0",
+ "name": "creating-skills",
+ "namespace": "@Sawyer-Middeleer/dot-claude/creating-skills",
+ "author": "Sawyer-Middeleer",
+ "license": "mit",
+ "repo": "Sawyer-Middeleer/dot-claude",
+ "source_url": "https://github.com/Sawyer-Middeleer/dot-claude/tree/main/plugins/dot-claude/skills/creating-skills",
+ "raw_url": "https://raw.githubusercontent.com/Sawyer-Middeleer/dot-claude/main/plugins/dot-claude/skills/creating-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

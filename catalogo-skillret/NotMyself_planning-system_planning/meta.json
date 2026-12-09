@@ -1,0 +1,15 @@
+{
+ "id": "d0edef35-9de9-4002-86ad-326055f96c66",
+ "name": "planning",
+ "namespace": "@NotMyself/planning-system/planning",
+ "author": "NotMyself",
+ "license": "mit",
+ "repo": "NotMyself/planning-system",
+ "source_url": "https://github.com/NotMyself/planning-system/tree/main/skills/planning",
+ "raw_url": "https://raw.githubusercontent.com/NotMyself/planning-system/main/skills/planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

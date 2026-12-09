@@ -1,0 +1,15 @@
+{
+ "id": "bf5feb34-0b3f-40ba-8698-d1bcc303b894",
+ "name": "nginx-configuration",
+ "namespace": "@aj-geddes/useful-ai-prompts/nginx-configuration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/nginx-configuration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/nginx-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

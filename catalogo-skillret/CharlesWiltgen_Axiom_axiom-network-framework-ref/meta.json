@@ -1,0 +1,15 @@
+{
+ "id": "b309bea0-5955-4177-b923-5ae340858602",
+ "name": "axiom-network-framework-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-network-framework-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-network-framework-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-network-framework-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

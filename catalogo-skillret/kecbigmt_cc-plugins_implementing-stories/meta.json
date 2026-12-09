@@ -1,0 +1,15 @@
+{
+ "id": "f09dff0e-1836-4d9e-ad04-1ab0eb22cc44",
+ "name": "implementing-stories",
+ "namespace": "@kecbigmt/cc-plugins/implementing-stories",
+ "author": "kecbigmt",
+ "license": "mit",
+ "repo": "kecbigmt/cc-plugins",
+ "source_url": "https://github.com/kecbigmt/cc-plugins/tree/main/plugins/story-driven/skills/implementing-stories",
+ "raw_url": "https://raw.githubusercontent.com/kecbigmt/cc-plugins/main/plugins/story-driven/skills/implementing-stories/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

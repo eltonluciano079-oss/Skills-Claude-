@@ -1,0 +1,15 @@
+{
+ "id": "2b122ec9-0cfd-43bb-bd10-37e12d261fce",
+ "name": "anti-ai-slop",
+ "namespace": "@DeevsDeevs/agent-system/anti-ai-slop",
+ "author": "DeevsDeevs",
+ "license": "apache-2.0",
+ "repo": "DeevsDeevs/agent-system",
+ "source_url": "https://github.com/DeevsDeevs/agent-system/tree/main/anti-ai-slop",
+ "raw_url": "https://raw.githubusercontent.com/DeevsDeevs/agent-system/main/anti-ai-slop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d980b61f-c0da-49c5-bab8-cec215d4a9e8",
+ "name": "general-frontend-security",
+ "namespace": "@lenneTech/claude-code/general-frontend-security",
+ "author": "lenneTech",
+ "license": "mit",
+ "repo": "lenneTech/claude-code",
+ "source_url": "https://github.com/lenneTech/claude-code/tree/main/plugins/lt-dev/skills/general-frontend-security",
+ "raw_url": "https://raw.githubusercontent.com/lenneTech/claude-code/main/plugins/lt-dev/skills/general-frontend-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

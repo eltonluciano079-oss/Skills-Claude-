@@ -1,0 +1,15 @@
+{
+ "id": "d4eb8c28-b3a4-4d7f-a22d-9d080ca74e32",
+ "name": "modern-automation-patterns",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/modern-automation-patterns",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/bash-master/skills/modern-automation-patterns",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/bash-master/skills/modern-automation-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

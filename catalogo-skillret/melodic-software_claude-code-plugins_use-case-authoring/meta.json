@@ -1,0 +1,15 @@
+{
+ "id": "2e79dd51-4cdb-409a-829d-38a0ba8de6cc",
+ "name": "use-case-authoring",
+ "namespace": "@melodic-software/claude-code-plugins/use-case-authoring",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/formal-specification/skills/use-case-authoring",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/formal-specification/skills/use-case-authoring/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

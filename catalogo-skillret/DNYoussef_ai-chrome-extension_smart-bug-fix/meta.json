@@ -1,0 +1,15 @@
+{
+ "id": "93c17d9d-2c01-474c-85d0-833827b71165",
+ "name": "smart-bug-fix",
+ "namespace": "@DNYoussef/ai-chrome-extension/smart-bug-fix",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/smart-bug-fix",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/smart-bug-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

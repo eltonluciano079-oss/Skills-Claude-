@@ -1,0 +1,15 @@
+{
+ "id": "6c89131f-9401-42f5-8fc3-08d0b14b73ca",
+ "name": "MCP Server Generator",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/mcp-server-generator",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/.claude-custom/skills/mcp-server-generator",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/.claude-custom/skills/mcp-server-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

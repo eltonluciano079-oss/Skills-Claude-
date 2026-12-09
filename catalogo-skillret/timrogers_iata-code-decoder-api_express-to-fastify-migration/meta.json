@@ -1,0 +1,15 @@
+{
+ "id": "b5c2aa77-ce1d-491d-96ef-dd55194beec4",
+ "name": "express-to-fastify-migration",
+ "namespace": "@timrogers/iata-code-decoder-api/express-to-fastify-migration",
+ "author": "timrogers",
+ "license": "mit",
+ "repo": "timrogers/iata-code-decoder-api",
+ "source_url": "https://github.com/timrogers/iata-code-decoder-api/tree/main/.github/skills/express-to-fastify-migration",
+ "raw_url": "https://raw.githubusercontent.com/timrogers/iata-code-decoder-api/main/.github/skills/express-to-fastify-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

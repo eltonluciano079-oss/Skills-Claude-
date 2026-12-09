@@ -1,0 +1,15 @@
+{
+ "id": "d1e00402-2f4e-4399-90ad-6f8a4415024e",
+ "name": "mobile-first-design",
+ "namespace": "@secondsky/claude-skills/mobile-first-design",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/mobile-first-design/skills/mobile-first-design",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/mobile-first-design/skills/mobile-first-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1d0f895e-66dd-419e-8a90-cd3157e649d9",
+ "name": "network-info",
+ "namespace": "@UKGovernmentBEIS/inspect_ai/network-info",
+ "author": "UKGovernmentBEIS",
+ "license": "mit",
+ "repo": "UKGovernmentBEIS/inspect_ai",
+ "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai/tree/main/examples/skills/skills/network-info",
+ "raw_url": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_ai/main/examples/skills/skills/network-info/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

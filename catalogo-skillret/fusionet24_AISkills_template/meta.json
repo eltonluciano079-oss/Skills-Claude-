@@ -1,0 +1,15 @@
+{
+ "id": "3acf7f5b-409d-48d9-9bc4-b9d351280e11",
+ "name": "skill-name",
+ "namespace": "@fusionet24/AISkills/template",
+ "author": "fusionet24",
+ "license": "mit",
+ "repo": "fusionet24/AISkills",
+ "source_url": "https://github.com/fusionet24/AISkills/tree/main/template",
+ "raw_url": "https://raw.githubusercontent.com/fusionet24/AISkills/main/template/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

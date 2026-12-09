@@ -1,0 +1,15 @@
+{
+ "id": "ca8c7f1c-4192-4bb0-bb72-397528d8a163",
+ "name": "Git Commit Format",
+ "namespace": "@openshift/hypershift/git-commit-format",
+ "author": "openshift",
+ "license": "apache-2.0",
+ "repo": "openshift/hypershift",
+ "source_url": "https://github.com/openshift/hypershift/tree/main/.claude/skills/git-commit-format",
+ "raw_url": "https://raw.githubusercontent.com/openshift/hypershift/main/.claude/skills/git-commit-format/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

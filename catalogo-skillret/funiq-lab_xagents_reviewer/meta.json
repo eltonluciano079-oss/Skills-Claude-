@@ -1,0 +1,15 @@
+{
+ "id": "33f99877-4947-4226-8e15-fd186eab112b",
+ "name": "code-reviewer",
+ "namespace": "@funiq-lab/xagents/reviewer",
+ "author": "funiq-lab",
+ "license": "mit",
+ "repo": "funiq-lab/xagents",
+ "source_url": "https://github.com/funiq-lab/xagents/tree/main/.claude/skills/reviewer",
+ "raw_url": "https://raw.githubusercontent.com/funiq-lab/xagents/main/.claude/skills/reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

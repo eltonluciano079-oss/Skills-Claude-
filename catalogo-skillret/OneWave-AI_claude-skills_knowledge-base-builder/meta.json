@@ -1,0 +1,15 @@
+{
+ "id": "121346b0-0fdc-490f-a17f-ca1f5572eea4",
+ "name": "knowledge-base-builder",
+ "namespace": "@OneWave-AI/claude-skills/knowledge-base-builder",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/knowledge-base-builder",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/knowledge-base-builder/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

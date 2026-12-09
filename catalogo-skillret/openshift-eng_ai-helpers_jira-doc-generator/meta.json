@@ -1,0 +1,15 @@
+{
+ "id": "3dff8bb1-b4ac-4f48-a940-bf21ed224eac",
+ "name": "Jira Feature Documentation Generator",
+ "namespace": "@openshift-eng/ai-helpers/jira-doc-generator",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/jira-doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/jira-doc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

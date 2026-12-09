@@ -1,0 +1,15 @@
+{
+ "id": "d51aa115-4997-4f57-95b1-fdca29c2e819",
+ "name": "postgres-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/postgres-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/postgres-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/postgres-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

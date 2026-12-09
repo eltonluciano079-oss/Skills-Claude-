@@ -1,0 +1,15 @@
+{
+ "id": "7158c1d2-6d0e-4e2a-ae1c-35ead13f7077",
+ "name": "linear-ticket",
+ "namespace": "@useautumn/autumn/linear-ticket",
+ "author": "useautumn",
+ "license": "apache-2.0",
+ "repo": "useautumn/autumn",
+ "source_url": "https://github.com/useautumn/autumn/tree/dev/.claude/skills/linear-ticket",
+ "raw_url": "https://raw.githubusercontent.com/useautumn/autumn/dev/.claude/skills/linear-ticket/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

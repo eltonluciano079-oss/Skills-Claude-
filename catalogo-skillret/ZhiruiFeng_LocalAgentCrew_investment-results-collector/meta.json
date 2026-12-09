@@ -1,0 +1,15 @@
+{
+ "id": "163400c2-5e72-4bca-9c56-d33eb6519a51",
+ "name": "investment-results-collector",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/investment-results-collector",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/investment-results-collector",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/investment-results-collector/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

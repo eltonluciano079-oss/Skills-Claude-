@@ -1,0 +1,15 @@
+{
+ "id": "1804ce29-66f6-4636-981d-26344defa9c6",
+ "name": "lean-proof-walk",
+ "namespace": "@plurigrid/asi/lean-proof-walk",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/lean-proof-walk",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/lean-proof-walk/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

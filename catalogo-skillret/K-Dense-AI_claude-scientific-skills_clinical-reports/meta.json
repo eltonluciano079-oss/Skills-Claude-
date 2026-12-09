@@ -1,0 +1,15 @@
+{
+ "id": "abd4f58c-5dba-4957-9891-ba075db6686e",
+ "name": "clinical-reports",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/clinical-reports",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/clinical-reports",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/clinical-reports/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

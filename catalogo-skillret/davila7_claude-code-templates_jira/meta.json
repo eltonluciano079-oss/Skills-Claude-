@@ -1,0 +1,15 @@
+{
+ "id": "44ed4470-8691-4f89-801b-5fbfc536a4a8",
+ "name": "jira",
+ "namespace": "@davila7/claude-code-templates/jira",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/jira",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/jira/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

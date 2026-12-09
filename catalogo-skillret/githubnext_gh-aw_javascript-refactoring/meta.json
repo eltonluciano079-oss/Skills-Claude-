@@ -1,0 +1,15 @@
+{
+ "id": "204ed049-b0ab-4678-af4e-9db411721a8f",
+ "name": "javascript-refactoring",
+ "namespace": "@githubnext/gh-aw/javascript-refactoring",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/javascript-refactoring",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/javascript-refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

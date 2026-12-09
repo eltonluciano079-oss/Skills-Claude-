@@ -1,0 +1,15 @@
+{
+ "id": "cf5b8dfe-7e11-4b66-bc86-ef22055bc05e",
+ "name": "cui-diagnose-single-skill",
+ "namespace": "@cuioss/cui-llm-rules/cui-diagnose-single-skill.md",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-plugin-development-tools/agents/cui-diagnose-single-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-plugin-development-tools/agents/cui-diagnose-single-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

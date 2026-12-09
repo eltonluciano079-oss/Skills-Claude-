@@ -1,0 +1,15 @@
+{
+ "id": "218faacf-4304-418d-a371-d7c883ce3129",
+ "name": "agents-md",
+ "namespace": "@getsentry/skills/agents-md",
+ "author": "getsentry",
+ "license": "apache-2.0",
+ "repo": "getsentry/skills",
+ "source_url": "https://github.com/getsentry/skills/tree/main/plugins/sentry-skills/skills/agents-md",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/skills/main/plugins/sentry-skills/skills/agents-md/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

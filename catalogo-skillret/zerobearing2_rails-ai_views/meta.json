@@ -1,0 +1,15 @@
+{
+ "id": "7385737f-fa55-48da-8e31-c77e38377f19",
+ "name": "rails-ai:views",
+ "namespace": "@zerobearing2/rails-ai/views",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/views",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/views/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

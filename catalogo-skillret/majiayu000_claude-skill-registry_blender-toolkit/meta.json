@@ -1,0 +1,15 @@
+{
+ "id": "dfcda55b-7520-42f1-b11b-deae8418e83d",
+ "name": "blender-toolkit",
+ "namespace": "@majiayu000/claude-skill-registry/blender-toolkit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/blender-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/blender-toolkit/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

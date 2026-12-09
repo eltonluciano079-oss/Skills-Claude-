@@ -1,0 +1,15 @@
+{
+ "id": "7a8bd8ee-67ad-46be-b011-b71d42ce6219",
+ "name": "coach",
+ "namespace": "@felixrieseberg/claude-coach/skill",
+ "author": "felixrieseberg",
+ "license": "mit",
+ "repo": "felixrieseberg/claude-coach",
+ "source_url": "https://github.com/felixrieseberg/claude-coach/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/felixrieseberg/claude-coach/main/skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

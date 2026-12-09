@@ -1,0 +1,15 @@
+{
+ "id": "5c630c1a-a044-42da-b622-7f224f1004a8",
+ "name": "argo-events-setup-guide",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/argo-events-setup-guide",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/argo-events-setup-guide",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/argo-events-setup-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

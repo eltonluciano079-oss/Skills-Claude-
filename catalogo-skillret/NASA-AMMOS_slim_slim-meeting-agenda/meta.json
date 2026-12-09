@@ -1,0 +1,15 @@
+{
+ "id": "ad85135a-5c02-4d75-9db7-fe69feaec953",
+ "name": "slim-meeting-agenda",
+ "namespace": "@NASA-AMMOS/slim/slim-meeting-agenda",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-meeting-agenda",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-meeting-agenda/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

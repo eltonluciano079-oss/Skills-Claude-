@@ -1,0 +1,15 @@
+{
+ "id": "7c69f963-e142-4e82-9588-0f8c37da119d",
+ "name": "semantic-search:reindex",
+ "namespace": "@adam-hanna/semantic-search-mcp/semantic-search:reindex",
+ "author": "adam-hanna",
+ "license": "mit",
+ "repo": "adam-hanna/semantic-search-mcp",
+ "source_url": "https://github.com/adam-hanna/semantic-search-mcp/tree/develop/src/semantic_search_mcp/skills/semantic-search:reindex",
+ "raw_url": "https://raw.githubusercontent.com/adam-hanna/semantic-search-mcp/develop/src/semantic_search_mcp/skills/semantic-search:reindex/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

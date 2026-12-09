@@ -1,0 +1,15 @@
+{
+ "id": "375ce227-42d3-4def-bcae-52d6c489ad63",
+ "name": "code-quality-standards",
+ "namespace": "@ms2sato/agent-console/code-quality-standards",
+ "author": "ms2sato",
+ "license": "mit",
+ "repo": "ms2sato/agent-console",
+ "source_url": "https://github.com/ms2sato/agent-console/tree/main/.claude/skills/code-quality-standards",
+ "raw_url": "https://raw.githubusercontent.com/ms2sato/agent-console/main/.claude/skills/code-quality-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

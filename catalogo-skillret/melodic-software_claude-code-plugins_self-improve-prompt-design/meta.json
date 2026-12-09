@@ -1,0 +1,15 @@
+{
+ "id": "b3d6ec1b-957a-4070-a559-f782f8937eb3",
+ "name": "self-improve-prompt-design",
+ "namespace": "@melodic-software/claude-code-plugins/self-improve-prompt-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/self-improve-prompt-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/self-improve-prompt-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

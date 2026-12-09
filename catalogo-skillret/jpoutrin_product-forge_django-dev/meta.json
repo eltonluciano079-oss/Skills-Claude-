@@ -1,0 +1,15 @@
+{
+ "id": "55ae57cd-c5dc-4eb5-83ac-f4517c0023c1",
+ "name": "django",
+ "namespace": "@jpoutrin/product-forge/django-dev",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/python-experts/skills/django-dev",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/python-experts/skills/django-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

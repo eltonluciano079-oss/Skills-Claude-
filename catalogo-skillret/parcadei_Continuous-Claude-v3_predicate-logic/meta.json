@@ -1,0 +1,15 @@
+{
+ "id": "772cdc35-06b4-4a69-9788-bb60a1d47a6c",
+ "name": "predicate-logic",
+ "namespace": "@parcadei/Continuous-Claude-v3/predicate-logic",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/mathematical-logic/predicate-logic",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/mathematical-logic/predicate-logic/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

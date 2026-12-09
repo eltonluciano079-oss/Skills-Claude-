@@ -1,0 +1,15 @@
+{
+ "id": "3c3ab673-2b32-4644-bc5b-1e28fbfee97b",
+ "name": "bundle-barrel-imports",
+ "namespace": "@TheOrcDev/8bitcn-ui/bundle-barrel-imports",
+ "author": "TheOrcDev",
+ "license": "mit",
+ "repo": "TheOrcDev/8bitcn-ui",
+ "source_url": "https://github.com/TheOrcDev/8bitcn-ui/tree/main/.claude/skills/bundle-barrel-imports",
+ "raw_url": "https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/.claude/skills/bundle-barrel-imports/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "13ddfcde-ab75-4062-b348-6ac4409023ff",
+ "name": "Summarization Rules (Evidence First)",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/summarization-rules-evidence-first",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/65-context-token-optimization/summarization-rules-evidence-first",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/65-context-token-optimization/summarization-rules-evidence-first/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

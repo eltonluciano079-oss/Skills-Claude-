@@ -1,0 +1,15 @@
+{
+ "id": "c0cac8c7-ac7f-41a7-946d-238ff792eb62",
+ "name": "migration-planning",
+ "namespace": "@Michael0520/milo-claudekit/migration-planning",
+ "author": "Michael0520",
+ "license": "mit",
+ "repo": "Michael0520/milo-claudekit",
+ "source_url": "https://github.com/Michael0520/milo-claudekit/tree/main/plugins/one-ui-migration/skills/migration-planning",
+ "raw_url": "https://raw.githubusercontent.com/Michael0520/milo-claudekit/main/plugins/one-ui-migration/skills/migration-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

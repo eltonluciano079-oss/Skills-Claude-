@@ -1,0 +1,15 @@
+{
+ "id": "d5df0cfb-8ba6-40ca-83be-ab2e729dc923",
+ "name": "Subtask Generation",
+ "namespace": "@majiayu000/claude-skill-registry/subtask-generation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/subtask-generation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/subtask-generation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

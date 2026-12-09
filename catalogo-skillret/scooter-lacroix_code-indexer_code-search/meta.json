@@ -1,0 +1,15 @@
+{
+ "id": "62f6b300-d5c6-43ca-87e7-ccac5c7f01b6",
+ "name": "code-search",
+ "namespace": "@scooter-lacroix/code-indexer/code-search",
+ "author": "scooter-lacroix",
+ "license": "mit",
+ "repo": "scooter-lacroix/code-indexer",
+ "source_url": "https://github.com/scooter-lacroix/code-indexer/tree/feature/db-migration-pg-es-only/plugins/code_indexer/skills/code-search",
+ "raw_url": "https://raw.githubusercontent.com/scooter-lacroix/code-indexer/feature/db-migration-pg-es-only/plugins/code_indexer/skills/code-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

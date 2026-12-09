@@ -1,0 +1,15 @@
+{
+ "id": "0a7e0772-60b4-4043-ba5a-3653d242c396",
+ "name": "ralph-tasks",
+ "namespace": "@wiggumdev/ralph/ralph-tasks",
+ "author": "wiggumdev",
+ "license": "apache-2.0",
+ "repo": "wiggumdev/ralph",
+ "source_url": "https://github.com/wiggumdev/ralph/tree/main/packages/claude/skills/ralph-tasks",
+ "raw_url": "https://raw.githubusercontent.com/wiggumdev/ralph/main/packages/claude/skills/ralph-tasks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

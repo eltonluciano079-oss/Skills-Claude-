@@ -1,0 +1,15 @@
+{
+ "id": "b89edd9c-7b43-483a-a54e-d8f5d6762044",
+ "name": "github-formatter",
+ "namespace": "@SquizAI/AI_bootcamp/github-formatter",
+ "author": "SquizAI",
+ "license": "mit",
+ "repo": "SquizAI/AI_bootcamp",
+ "source_url": "https://github.com/SquizAI/AI_bootcamp/tree/main/.claude/skills/github-formatter",
+ "raw_url": "https://raw.githubusercontent.com/SquizAI/AI_bootcamp/main/.claude/skills/github-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

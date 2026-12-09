@@ -1,0 +1,15 @@
+{
+ "id": "73b19c5b-947d-4c2c-abd0-c1c1788a6a5f",
+ "name": "dotnet-feature",
+ "namespace": "@cwoodruff/morespeakers-com/dotnet-feature",
+ "author": "cwoodruff",
+ "license": "mit",
+ "repo": "cwoodruff/morespeakers-com",
+ "source_url": "https://github.com/cwoodruff/morespeakers-com/tree/main/.claude/skills/dotnet-feature",
+ "raw_url": "https://raw.githubusercontent.com/cwoodruff/morespeakers-com/main/.claude/skills/dotnet-feature/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

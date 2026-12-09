@@ -1,0 +1,15 @@
+{
+ "id": "e68a5607-b084-41a2-88d6-e8410d14329c",
+ "name": "debug-helper",
+ "namespace": "@athola/skrills/debug-helper",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/skrills",
+ "source_url": "https://github.com/athola/skrills/tree/master/assets/demo-skills/debug-helper",
+ "raw_url": "https://raw.githubusercontent.com/athola/skrills/master/assets/demo-skills/debug-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

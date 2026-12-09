@@ -1,0 +1,15 @@
+{
+ "id": "4c0d2a43-b677-41d3-b96c-ada30584ff57",
+ "name": "prd-v04-screen-flow-definition",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v04-screen-flow-definition",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v04-screen-flow-definition",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v04-screen-flow-definition/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

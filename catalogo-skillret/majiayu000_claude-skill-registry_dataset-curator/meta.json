@@ -1,0 +1,15 @@
+{
+ "id": "8c48ad43-19e7-4e0c-a2e8-bf85b9b25f13",
+ "name": "Dataset Curator",
+ "namespace": "@majiayu000/claude-skill-registry/dataset-curator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dataset-curator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dataset-curator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

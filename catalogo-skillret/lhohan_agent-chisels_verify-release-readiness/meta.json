@@ -1,0 +1,15 @@
+{
+ "id": "9e6cf22c-b53a-478d-8546-2840ce7b6430",
+ "name": "verify-release-readiness",
+ "namespace": "@lhohan/agent-chisels/verify-release-readiness",
+ "author": "lhohan",
+ "license": "mit",
+ "repo": "lhohan/agent-chisels",
+ "source_url": "https://github.com/lhohan/agent-chisels/tree/main/.claude/skills/verify-release-readiness",
+ "raw_url": "https://raw.githubusercontent.com/lhohan/agent-chisels/main/.claude/skills/verify-release-readiness/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

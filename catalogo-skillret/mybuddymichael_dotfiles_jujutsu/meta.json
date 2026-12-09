@@ -1,0 +1,15 @@
+{
+ "id": "fff933cd-83a8-419b-9a30-5d5308d2e88b",
+ "name": "jujutsu",
+ "namespace": "@mybuddymichael/dotfiles/jujutsu",
+ "author": "mybuddymichael",
+ "license": "mit",
+ "repo": "mybuddymichael/dotfiles",
+ "source_url": "https://github.com/mybuddymichael/dotfiles/tree/master/.claude/skills/jujutsu",
+ "raw_url": "https://raw.githubusercontent.com/mybuddymichael/dotfiles/master/.claude/skills/jujutsu/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "690fa408-b1c8-458b-b37c-2ce69ff2ab6a",
+ "name": "daily-briefing",
+ "namespace": "@ronnycoding/my-personal-assistant/daily-briefing",
+ "author": "ronnycoding",
+ "license": "mit",
+ "repo": "ronnycoding/my-personal-assistant",
+ "source_url": "https://github.com/ronnycoding/my-personal-assistant/tree/main/.claude/skills/daily-briefing",
+ "raw_url": "https://raw.githubusercontent.com/ronnycoding/my-personal-assistant/main/.claude/skills/daily-briefing/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

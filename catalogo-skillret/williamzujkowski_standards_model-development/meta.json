@@ -1,0 +1,15 @@
+{
+ "id": "11c8840e-e1b3-487e-89b2-a54cc392cc3f",
+ "name": "model-development",
+ "namespace": "@williamzujkowski/standards/model-development",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/ml-ai/model-development",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/ml-ai/model-development/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

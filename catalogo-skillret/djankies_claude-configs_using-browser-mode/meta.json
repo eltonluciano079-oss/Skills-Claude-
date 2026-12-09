@@ -1,0 +1,15 @@
+{
+ "id": "269a483f-7ba2-4799-945a-fbf39d7ec358",
+ "name": "using-browser-mode",
+ "namespace": "@djankies/claude-configs/using-browser-mode",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/vitest-4/skills/using-browser-mode",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/vitest-4/skills/using-browser-mode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0c320c7d-2485-495f-a34b-9e657a5e513d",
+ "name": "performance",
+ "namespace": "@Piebald-AI/splitrail/performance",
+ "author": "Piebald-AI",
+ "license": "mit",
+ "repo": "Piebald-AI/splitrail",
+ "source_url": "https://github.com/Piebald-AI/splitrail/tree/main/.claude/skills/performance",
+ "raw_url": "https://raw.githubusercontent.com/Piebald-AI/splitrail/main/.claude/skills/performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

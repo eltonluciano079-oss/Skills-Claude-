@@ -1,0 +1,15 @@
+{
+ "id": "f8723c7b-90cc-457d-b156-296c7aea1127",
+ "name": "Getting Feedback",
+ "namespace": "@houfu/blog-alt-counsel/getting-feedback",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/blog-alt-counsel",
+ "source_url": "https://github.com/houfu/blog-alt-counsel/tree/main/.claude/skills/getting-feedback",
+ "raw_url": "https://raw.githubusercontent.com/houfu/blog-alt-counsel/main/.claude/skills/getting-feedback/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

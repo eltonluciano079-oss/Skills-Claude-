@@ -1,0 +1,15 @@
+{
+ "id": "0c712ab8-8a40-4c9e-be01-479baef5ce53",
+ "name": "Nim Memory Management",
+ "namespace": "@majiayu000/claude-skill-registry/nim-memory-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/nim-memory-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/nim-memory-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

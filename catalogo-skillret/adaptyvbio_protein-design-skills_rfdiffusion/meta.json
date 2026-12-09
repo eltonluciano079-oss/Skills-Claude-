@@ -1,0 +1,15 @@
+{
+ "id": "17f11e54-9ff0-47d9-af42-1a4caea1a625",
+ "name": "rfdiffusion",
+ "namespace": "@adaptyvbio/protein-design-skills/rfdiffusion",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/rfdiffusion",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/rfdiffusion/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

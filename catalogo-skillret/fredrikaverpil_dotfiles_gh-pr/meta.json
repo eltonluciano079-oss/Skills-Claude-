@@ -1,0 +1,15 @@
+{
+ "id": "fb60e4cc-94d9-4413-9d4a-d49dcd79d0d1",
+ "name": "gh-pr",
+ "namespace": "@fredrikaverpil/dotfiles/gh-pr",
+ "author": "fredrikaverpil",
+ "license": "mit",
+ "repo": "fredrikaverpil/dotfiles",
+ "source_url": "https://github.com/fredrikaverpil/dotfiles/tree/main/stow/shared/.claude/skills/gh-pr",
+ "raw_url": "https://raw.githubusercontent.com/fredrikaverpil/dotfiles/main/stow/shared/.claude/skills/gh-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5b9ad2d1-34ea-494d-acce-f13054ab756c",
+ "name": "math-model-selector",
+ "namespace": "@parcadei/Continuous-Claude-v3/math-model-selector",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/math-model-selector",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/math-model-selector/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

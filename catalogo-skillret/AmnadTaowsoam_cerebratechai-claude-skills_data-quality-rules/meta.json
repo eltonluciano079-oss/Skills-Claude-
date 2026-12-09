@@ -1,0 +1,15 @@
+{
+ "id": "161a8581-3ead-476a-acb9-fb865cfc8524",
+ "name": "Data Quality Rules",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/data-quality-rules",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/43-data-reliability/data-quality-rules",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/43-data-reliability/data-quality-rules/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

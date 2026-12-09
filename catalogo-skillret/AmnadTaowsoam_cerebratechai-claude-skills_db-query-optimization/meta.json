@@ -1,0 +1,15 @@
+{
+ "id": "513d18b9-fdfc-4126-8628-7b557d7c2dc2",
+ "name": "Database Query Optimization",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/db-query-optimization",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/47-performance-engineering/db-query-optimization",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/47-performance-engineering/db-query-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

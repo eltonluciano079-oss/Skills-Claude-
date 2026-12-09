@@ -1,0 +1,15 @@
+{
+ "id": "d5a04fbb-7f97-4d4c-857c-093ca7f799b0",
+ "name": "axiom-haptics",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-haptics",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-haptics",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-haptics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

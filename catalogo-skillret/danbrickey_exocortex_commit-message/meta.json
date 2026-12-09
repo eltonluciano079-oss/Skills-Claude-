@@ -1,0 +1,15 @@
+{
+ "id": "90f796aa-ce52-4d65-a7f6-3e0d44294791",
+ "name": "commit-message",
+ "namespace": "@danbrickey/exocortex/commit-message",
+ "author": "danbrickey",
+ "license": "mit",
+ "repo": "danbrickey/exocortex",
+ "source_url": "https://github.com/danbrickey/exocortex/tree/main/shared/ai-resources/skills/commit-message",
+ "raw_url": "https://raw.githubusercontent.com/danbrickey/exocortex/main/shared/ai-resources/skills/commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

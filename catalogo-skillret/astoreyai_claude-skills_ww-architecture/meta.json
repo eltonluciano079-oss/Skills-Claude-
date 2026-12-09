@@ -1,0 +1,15 @@
+{
+ "id": "d8cffad8-04a6-4c92-ab98-3326f58688dc",
+ "name": "ww-architecture",
+ "namespace": "@astoreyai/claude-skills/ww-architecture",
+ "author": "astoreyai",
+ "license": "mit",
+ "repo": "astoreyai/claude-skills",
+ "source_url": "https://github.com/astoreyai/claude-skills/tree/master/skills/memory/world-weaver/skills/ww-architecture",
+ "raw_url": "https://raw.githubusercontent.com/astoreyai/claude-skills/master/skills/memory/world-weaver/skills/ww-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

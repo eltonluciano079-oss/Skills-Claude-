@@ -1,0 +1,15 @@
+{
+ "id": "0023ec59-b4b3-4b2e-9ca4-3f603d10d46f",
+ "name": "00-mofa-studio-getting-started",
+ "namespace": "@mofa-org/mofa-studio/00-mofa-studio-getting-started",
+ "author": "mofa-org",
+ "license": "apache-2.0",
+ "repo": "mofa-org/mofa-studio",
+ "source_url": "https://github.com/mofa-org/mofa-studio/tree/main/skills/00-mofa-studio-getting-started",
+ "raw_url": "https://raw.githubusercontent.com/mofa-org/mofa-studio/main/skills/00-mofa-studio-getting-started/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

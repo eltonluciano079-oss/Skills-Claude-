@@ -1,0 +1,15 @@
+{
+ "id": "5ccb5cc4-3a73-4dd6-bc05-29e30a8d114e",
+ "name": "debate-workflow",
+ "namespace": "@rysweet/AzureHayMaker/debate-workflow",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/debate-workflow",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/debate-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

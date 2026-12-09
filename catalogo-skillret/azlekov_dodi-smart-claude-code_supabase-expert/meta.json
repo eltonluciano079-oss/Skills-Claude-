@@ -1,0 +1,15 @@
+{
+ "id": "5134d8f8-5a2a-47bd-baef-e1fd23b3a16f",
+ "name": "supabase-expert",
+ "namespace": "@azlekov/dodi-smart-claude-code/supabase-expert",
+ "author": "azlekov",
+ "license": "mit",
+ "repo": "azlekov/dodi-smart-claude-code",
+ "source_url": "https://github.com/azlekov/dodi-smart-claude-code/tree/main/skills/supabase-expert",
+ "raw_url": "https://raw.githubusercontent.com/azlekov/dodi-smart-claude-code/main/skills/supabase-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

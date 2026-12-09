@@ -1,0 +1,15 @@
+{
+ "id": "ecb91585-d238-4cf3-bcde-b0d4e3aa6e19",
+ "name": "Reviewing and Shipping",
+ "namespace": "@jeanluciano/quaestor/reviewing-and-shipping",
+ "author": "jeanluciano",
+ "license": "mit",
+ "repo": "jeanluciano/quaestor",
+ "source_url": "https://github.com/jeanluciano/quaestor/tree/main/src/quaestor/skills/reviewing-and-shipping",
+ "raw_url": "https://raw.githubusercontent.com/jeanluciano/quaestor/main/src/quaestor/skills/reviewing-and-shipping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

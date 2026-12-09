@@ -1,0 +1,15 @@
+{
+ "id": "4b1dcdca-bb45-4f8d-b9a3-3b3a02fa6b47",
+ "name": "simplifying-ruby-code",
+ "namespace": "@majiayu000/claude-skill-registry/simplifying-ruby-code",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/simplifying-ruby-code",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/simplifying-ruby-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

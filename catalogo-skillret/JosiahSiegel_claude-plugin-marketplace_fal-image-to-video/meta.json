@@ -1,0 +1,15 @@
+{
+ "id": "eb06b3d1-dfc1-4bc4-9fb3-31e62c468338",
+ "name": "fal-image-to-video",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/fal-image-to-video",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/fal-ai-master/skills/fal-image-to-video",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/fal-ai-master/skills/fal-image-to-video/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

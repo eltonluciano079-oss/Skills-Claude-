@@ -1,0 +1,15 @@
+{
+ "id": "e79c0900-a243-4b09-91a3-71850ea11205",
+ "name": "dhh-philosophy",
+ "namespace": "@majiayu000/claude-skill-registry/dhh-philosophy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/dhh-philosophy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/dhh-philosophy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

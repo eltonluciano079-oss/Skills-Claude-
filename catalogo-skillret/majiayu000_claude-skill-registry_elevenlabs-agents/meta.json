@@ -1,0 +1,15 @@
+{
+ "id": "3b79f351-e9f8-4b10-b222-77ce8309586c",
+ "name": "elevenlabs-agents",
+ "namespace": "@majiayu000/claude-skill-registry/elevenlabs-agents",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/elevenlabs-agents",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/elevenlabs-agents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

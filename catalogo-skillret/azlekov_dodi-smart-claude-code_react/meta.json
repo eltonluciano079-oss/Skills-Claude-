@@ -1,0 +1,15 @@
+{
+ "id": "49fe53d8-5ab8-48d0-b4fc-66389bd02d61",
+ "name": "react",
+ "namespace": "@azlekov/dodi-smart-claude-code/react",
+ "author": "azlekov",
+ "license": "mit",
+ "repo": "azlekov/dodi-smart-claude-code",
+ "source_url": "https://github.com/azlekov/dodi-smart-claude-code/tree/main/skills/react",
+ "raw_url": "https://raw.githubusercontent.com/azlekov/dodi-smart-claude-code/main/skills/react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

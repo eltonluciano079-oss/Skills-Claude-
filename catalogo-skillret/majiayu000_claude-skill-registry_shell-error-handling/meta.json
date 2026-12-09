@@ -1,0 +1,15 @@
+{
+ "id": "597be93e-9a30-478d-8763-d1132e45788a",
+ "name": "shell-error-handling",
+ "namespace": "@majiayu000/claude-skill-registry/shell-error-handling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/shell-error-handling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/shell-error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "55c5b438-a12e-4df5-b75c-e501de01d790",
+ "name": "CloudKit Sync Expert",
+ "namespace": "@majiayu000/claude-skill-registry/cloudkit-sync-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cloudkit-sync-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cloudkit-sync-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "mobile"
+}

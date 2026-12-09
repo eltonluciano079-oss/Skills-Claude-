@@ -1,0 +1,15 @@
+{
+ "id": "6411a062-deee-410b-ad57-d3bd69b84ac8",
+ "name": "aind-infrastructure",
+ "namespace": "@AllenNeuralDynamics/aind-analysis-framework-viz/aind-infrastructure",
+ "author": "AllenNeuralDynamics",
+ "license": "mit",
+ "repo": "AllenNeuralDynamics/aind-analysis-framework-viz",
+ "source_url": "https://github.com/AllenNeuralDynamics/aind-analysis-framework-viz/tree/main/.claude/skills/aind-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/AllenNeuralDynamics/aind-analysis-framework-viz/main/.claude/skills/aind-infrastructure/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

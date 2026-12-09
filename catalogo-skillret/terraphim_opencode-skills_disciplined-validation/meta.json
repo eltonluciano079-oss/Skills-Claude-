@@ -1,0 +1,15 @@
+{
+ "id": "1a0378a6-863b-47b5-a30b-6d627758aa6c",
+ "name": "disciplined-validation",
+ "namespace": "@terraphim/opencode-skills/disciplined-validation",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/disciplined-validation",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/disciplined-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

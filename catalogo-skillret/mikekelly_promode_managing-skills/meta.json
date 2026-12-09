@@ -1,0 +1,15 @@
+{
+ "id": "f1bbd739-95f9-44fd-bf1c-51f0bca51490",
+ "name": "managing-skills",
+ "namespace": "@mikekelly/promode/managing-skills",
+ "author": "mikekelly",
+ "license": "mit",
+ "repo": "mikekelly/promode",
+ "source_url": "https://github.com/mikekelly/promode/tree/main/plugins/promode/skills/managing-skills",
+ "raw_url": "https://raw.githubusercontent.com/mikekelly/promode/main/plugins/promode/skills/managing-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

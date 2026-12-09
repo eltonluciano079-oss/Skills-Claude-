@@ -1,0 +1,15 @@
+{
+ "id": "8ec55628-c750-4436-ad7e-01a472295d63",
+ "name": "security",
+ "namespace": "@tomas-u/claude-skills/security",
+ "author": "tomas-u",
+ "license": "mit",
+ "repo": "tomas-u/claude-skills",
+ "source_url": "https://github.com/tomas-u/claude-skills/tree/main/security",
+ "raw_url": "https://raw.githubusercontent.com/tomas-u/claude-skills/main/security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

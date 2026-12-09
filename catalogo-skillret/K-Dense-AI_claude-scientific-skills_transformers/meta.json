@@ -1,0 +1,15 @@
+{
+ "id": "1f12aa14-4650-45da-8ef6-115752a026ec",
+ "name": "transformers",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/transformers",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/transformers",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/transformers/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

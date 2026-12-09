@@ -1,0 +1,15 @@
+{
+ "id": "46e82f56-1fed-4782-8230-972c674abbee",
+ "name": "prd-drafter",
+ "namespace": "@galz10/pickle-rick-extension/prd-drafter",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/prd-drafter",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/prd-drafter/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

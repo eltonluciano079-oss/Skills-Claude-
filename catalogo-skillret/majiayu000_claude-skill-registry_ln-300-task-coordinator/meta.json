@@ -1,0 +1,15 @@
+{
+ "id": "15c6910d-2e88-4cd7-a8f7-df40a473a898",
+ "name": "ln-300-task-coordinator",
+ "namespace": "@majiayu000/claude-skill-registry/ln-300-task-coordinator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/ln-300-task-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/ln-300-task-coordinator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

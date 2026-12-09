@@ -1,0 +1,15 @@
+{
+ "id": "e91eac6b-bb89-4e65-96c5-207c87c4964f",
+ "name": "module",
+ "namespace": "@Logonz/vscode-toys/module",
+ "author": "Logonz",
+ "license": "mit",
+ "repo": "Logonz/vscode-toys",
+ "source_url": "https://github.com/Logonz/vscode-toys/tree/master/.claude/skills/module",
+ "raw_url": "https://raw.githubusercontent.com/Logonz/vscode-toys/master/.claude/skills/module/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

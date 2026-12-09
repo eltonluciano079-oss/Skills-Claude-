@@ -1,0 +1,15 @@
+{
+ "id": "3ac86c20-c9c5-4232-ab1b-545886c94d34",
+ "name": "Logging Redaction",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/logging-redaction",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/46-data-classification/logging-redaction",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/46-data-classification/logging-redaction/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

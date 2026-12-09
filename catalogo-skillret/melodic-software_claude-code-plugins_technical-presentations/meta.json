@@ -1,0 +1,15 @@
+{
+ "id": "8f3ffd9f-e523-4d38-827f-6e1398b2db5c",
+ "name": "technical-presentations",
+ "namespace": "@melodic-software/claude-code-plugins/technical-presentations",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/technical-presentations",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/technical-presentations/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

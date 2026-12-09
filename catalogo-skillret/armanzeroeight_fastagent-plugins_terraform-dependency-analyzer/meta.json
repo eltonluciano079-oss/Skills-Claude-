@@ -1,0 +1,15 @@
+{
+ "id": "070f5c50-d1ac-45ff-854c-ada79afedf1d",
+ "name": "terraform-dependency-analyzer",
+ "namespace": "@armanzeroeight/fastagent-plugins/terraform-dependency-analyzer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/terraform-toolkit/skills/terraform-dependency-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/terraform-toolkit/skills/terraform-dependency-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

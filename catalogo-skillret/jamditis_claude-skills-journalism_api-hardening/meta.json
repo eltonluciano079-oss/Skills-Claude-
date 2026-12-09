@@ -1,0 +1,15 @@
+{
+ "id": "81067b20-0152-41c0-bbd7-a72ec1b4df9a",
+ "name": "api-hardening",
+ "namespace": "@jamditis/claude-skills-journalism/api-hardening",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/api-hardening",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/api-hardening/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "security"
+}

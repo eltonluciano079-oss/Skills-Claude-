@@ -1,0 +1,15 @@
+{
+ "id": "06497797-5c19-4af8-9d18-679a5af2e0f0",
+ "name": "diagnosing-type-errors",
+ "namespace": "@djankies/claude-configs/diagnosing-type-errors",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/diagnosing-type-errors",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/diagnosing-type-errors/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f5ce9c91-e733-402f-84de-89d273ed8f85",
+ "name": "improving-prompts",
+ "namespace": "@majiayu000/claude-skill-registry/improving-prompts",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/improving-prompts",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/improving-prompts/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

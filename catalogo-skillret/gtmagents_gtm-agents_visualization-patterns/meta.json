@@ -1,0 +1,15 @@
+{
+ "id": "2edc2259-cf60-4b1f-8ae4-9cfa43b6c69e",
+ "name": "visualization-patterns",
+ "namespace": "@gtmagents/gtm-agents/visualization-patterns",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/analytics-pipeline-orchestration/skills/visualization-patterns",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/analytics-pipeline-orchestration/skills/visualization-patterns/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

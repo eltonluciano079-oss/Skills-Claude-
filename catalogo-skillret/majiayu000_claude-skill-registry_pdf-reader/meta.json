@@ -1,0 +1,15 @@
+{
+ "id": "d7a751a6-481f-4b7e-962f-1c57b6e8e109",
+ "name": "pdf-reader",
+ "namespace": "@majiayu000/claude-skill-registry/pdf-reader",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/pdf-reader",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/pdf-reader/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

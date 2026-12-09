@@ -1,0 +1,15 @@
+{
+ "id": "552f1c17-307c-49e8-932d-caee417f582f",
+ "name": "typescript-strict-config",
+ "namespace": "@majiayu000/claude-skill-registry/typescript-strict-config",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/typescript-strict-config",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/typescript-strict-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

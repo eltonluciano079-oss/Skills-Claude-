@@ -1,0 +1,15 @@
+{
+ "id": "1190d4e3-2fdc-4d62-848f-50058c420970",
+ "name": "readme-writer",
+ "namespace": "@majiayu000/claude-skill-registry/readme-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/readme-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/readme-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

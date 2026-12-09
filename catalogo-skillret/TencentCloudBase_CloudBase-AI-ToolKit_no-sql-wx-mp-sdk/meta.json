@@ -1,0 +1,15 @@
+{
+ "id": "ee066da4-fe75-471a-ad40-75f554bd8c55",
+ "name": "cloudbase-document-database-in-wechat-miniprogram",
+ "namespace": "@TencentCloudBase/CloudBase-AI-ToolKit/no-sql-wx-mp-sdk",
+ "author": "TencentCloudBase",
+ "license": "mit",
+ "repo": "TencentCloudBase/CloudBase-AI-ToolKit",
+ "source_url": "https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/tree/main/config/.claude/skills/no-sql-wx-mp-sdk",
+ "raw_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-AI-ToolKit/main/config/.claude/skills/no-sql-wx-mp-sdk/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

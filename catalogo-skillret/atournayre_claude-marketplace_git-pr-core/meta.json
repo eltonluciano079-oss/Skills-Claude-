@@ -1,0 +1,15 @@
+{
+ "id": "4607732c-8377-4000-8158-2cfd67be6743",
+ "name": "git-pr-core",
+ "namespace": "@atournayre/claude-marketplace/git-pr-core",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/git/skills/git-pr-core",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/git/skills/git-pr-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

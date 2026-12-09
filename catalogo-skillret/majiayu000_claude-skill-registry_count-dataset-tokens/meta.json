@@ -1,0 +1,15 @@
+{
+ "id": "3ba01cda-8b72-49a8-9913-226ae4e3102e",
+ "name": "count-dataset-tokens",
+ "namespace": "@majiayu000/claude-skill-registry/count-dataset-tokens",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/count-dataset-tokens",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/count-dataset-tokens/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

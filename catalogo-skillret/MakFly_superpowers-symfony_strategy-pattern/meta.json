@@ -1,0 +1,15 @@
+{
+ "id": "7575bffe-b10d-4e7c-81f8-37f4743af5e8",
+ "name": "symfony:strategy-pattern",
+ "namespace": "@MakFly/superpowers-symfony/strategy-pattern",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/strategy-pattern",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/strategy-pattern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

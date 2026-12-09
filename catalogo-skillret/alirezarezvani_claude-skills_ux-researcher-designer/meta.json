@@ -1,0 +1,15 @@
+{
+ "id": "8f73b007-efe2-42b3-89f2-d84949d1a292",
+ "name": "ux-researcher-designer",
+ "namespace": "@alirezarezvani/claude-skills/ux-researcher-designer",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/ux-researcher-designer",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/product-team/ux-researcher-designer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

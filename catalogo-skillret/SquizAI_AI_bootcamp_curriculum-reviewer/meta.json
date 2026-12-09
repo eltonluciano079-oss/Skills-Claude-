@@ -1,0 +1,15 @@
+{
+ "id": "4417365e-6162-49fe-9d31-d83836391125",
+ "name": "curriculum-reviewer",
+ "namespace": "@SquizAI/AI_bootcamp/curriculum-reviewer",
+ "author": "SquizAI",
+ "license": "mit",
+ "repo": "SquizAI/AI_bootcamp",
+ "source_url": "https://github.com/SquizAI/AI_bootcamp/tree/main/.claude/skills/curriculum-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/SquizAI/AI_bootcamp/main/.claude/skills/curriculum-reviewer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

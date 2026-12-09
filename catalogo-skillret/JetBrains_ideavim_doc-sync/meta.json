@@ -1,0 +1,15 @@
+{
+ "id": "a5ffff5d-5fe9-4985-bca9-1fafeacaf6cc",
+ "name": "doc-sync",
+ "namespace": "@JetBrains/ideavim/doc-sync",
+ "author": "JetBrains",
+ "license": "mit",
+ "repo": "JetBrains/ideavim",
+ "source_url": "https://github.com/JetBrains/ideavim/tree/master/.claude/skills/doc-sync",
+ "raw_url": "https://raw.githubusercontent.com/JetBrains/ideavim/master/.claude/skills/doc-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

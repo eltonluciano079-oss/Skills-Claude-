@@ -1,0 +1,15 @@
+{
+ "id": "9a55d169-3b4c-4cee-b921-4818317a64e0",
+ "name": "load-data",
+ "namespace": "@uberdeveloper/fastbt/load-data",
+ "author": "uberdeveloper",
+ "license": "mit",
+ "repo": "uberdeveloper/fastbt",
+ "source_url": "https://github.com/uberdeveloper/fastbt/tree/master/src/skills/load-data",
+ "raw_url": "https://raw.githubusercontent.com/uberdeveloper/fastbt/master/src/skills/load-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

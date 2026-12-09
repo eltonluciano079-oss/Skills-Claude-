@@ -1,0 +1,15 @@
+{
+ "id": "3e13986d-32c6-4ae8-81a1-9d4cd3e80974",
+ "name": "document-to-markdown",
+ "namespace": "@majiayu000/claude-skill-registry/document-to-markdown",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/document-to-markdown",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/document-to-markdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

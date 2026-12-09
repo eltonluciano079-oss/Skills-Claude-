@@ -1,0 +1,15 @@
+{
+ "id": "5ab2582a-0359-414e-9fe9-6b456bec5050",
+ "name": "security-patterns",
+ "namespace": "@thapaliyabikendra/ai-artifacts/security-patterns",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/security-patterns",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/security-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

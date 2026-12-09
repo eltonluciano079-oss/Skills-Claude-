@@ -1,0 +1,15 @@
+{
+ "id": "3c7e4eae-e300-460a-8e46-ad6b3c74ec7e",
+ "name": "control-mapping",
+ "namespace": "@ethanolivertroy/fedramp-docs-mcp/control-mapping",
+ "author": "ethanolivertroy",
+ "license": "mit",
+ "repo": "ethanolivertroy/fedramp-docs-mcp",
+ "source_url": "https://github.com/ethanolivertroy/fedramp-docs-mcp/tree/main/plugin/skills/control-mapping",
+ "raw_url": "https://raw.githubusercontent.com/ethanolivertroy/fedramp-docs-mcp/main/plugin/skills/control-mapping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

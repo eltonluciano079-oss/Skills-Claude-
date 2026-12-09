@@ -1,0 +1,15 @@
+{
+ "id": "553dc6a0-d10b-44ea-aed2-3414aea43c8d",
+ "name": "boltzgen",
+ "namespace": "@adaptyvbio/protein-design-skills/boltzgen",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/boltzgen",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/boltzgen/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

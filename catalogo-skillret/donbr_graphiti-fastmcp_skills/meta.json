@@ -1,0 +1,15 @@
+{
+ "id": "015e6c6d-52ef-4f08-b7fc-bb4d6d849e94",
+ "name": "neo4j-graphiti-migration",
+ "namespace": "@donbr/graphiti-fastmcp/skills",
+ "author": "donbr",
+ "license": "apache-2.0",
+ "repo": "donbr/graphiti-fastmcp",
+ "source_url": "https://github.com/donbr/graphiti-fastmcp/tree/main/migration/skills",
+ "raw_url": "https://raw.githubusercontent.com/donbr/graphiti-fastmcp/main/migration/skills/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

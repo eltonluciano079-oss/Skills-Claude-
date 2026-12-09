@@ -1,0 +1,15 @@
+{
+ "id": "6dbcb9ae-3708-4d3d-a27f-ff9303faad8c",
+ "name": "desmos-graphing",
+ "namespace": "@BitYoungjae/marketplace/desmos-graphing",
+ "author": "BitYoungjae",
+ "license": "mit",
+ "repo": "BitYoungjae/marketplace",
+ "source_url": "https://github.com/BitYoungjae/marketplace/tree/main/plugins/obsidian-blocks/skills/desmos-graphing",
+ "raw_url": "https://raw.githubusercontent.com/BitYoungjae/marketplace/main/plugins/obsidian-blocks/skills/desmos-graphing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "51d2ec24-bdbe-405e-8922-a60a5b51d67c",
+ "name": "typescript-library",
+ "namespace": "@mcclowes/vague/typescript-library",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/typescript-library",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/typescript-library/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

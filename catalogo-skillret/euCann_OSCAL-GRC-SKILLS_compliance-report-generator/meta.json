@@ -1,0 +1,15 @@
+{
+ "id": "d449635c-0285-48eb-927e-289982202fb3",
+ "name": "compliance-report-generator",
+ "namespace": "@euCann/OSCAL-GRC-SKILLS/compliance-report-generator",
+ "author": "euCann",
+ "license": "mit",
+ "repo": "euCann/OSCAL-GRC-SKILLS",
+ "source_url": "https://github.com/euCann/OSCAL-GRC-SKILLS/tree/main/skills/compliance-report-generator",
+ "raw_url": "https://raw.githubusercontent.com/euCann/OSCAL-GRC-SKILLS/main/skills/compliance-report-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "security"
+}

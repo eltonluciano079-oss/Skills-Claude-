@@ -1,0 +1,15 @@
+{
+ "id": "656ce2ee-ea55-4c72-89e1-6ac80e581ef2",
+ "name": "spec-creation",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/spec-creation",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/spec-creation",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/spec-creation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

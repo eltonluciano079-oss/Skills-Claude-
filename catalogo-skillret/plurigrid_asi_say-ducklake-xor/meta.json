@@ -1,0 +1,15 @@
+{
+ "id": "f63b4e3d-308d-4a38-8231-06d5e8924a43",
+ "name": "say-ducklake-xor",
+ "namespace": "@plurigrid/asi/say-ducklake-xor",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/say-ducklake-xor",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/say-ducklake-xor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

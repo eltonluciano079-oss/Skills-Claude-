@@ -1,0 +1,15 @@
+{
+ "id": "125905de-f392-4366-b79e-be172c214e74",
+ "name": "prompt-architect",
+ "namespace": "@ckelsoe/claude-skill-prompt-architect/prompt-architect",
+ "author": "ckelsoe",
+ "license": "mit",
+ "repo": "ckelsoe/claude-skill-prompt-architect",
+ "source_url": "https://github.com/ckelsoe/claude-skill-prompt-architect/tree/main/prompt-architect",
+ "raw_url": "https://raw.githubusercontent.com/ckelsoe/claude-skill-prompt-architect/main/prompt-architect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

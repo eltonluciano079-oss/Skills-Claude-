@@ -1,0 +1,15 @@
+{
+ "id": "9fd4e3f7-3b50-42a8-9167-a8dcad186065",
+ "name": "hopf",
+ "namespace": "@plurigrid/asi/hopf",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/hopf",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/hopf/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

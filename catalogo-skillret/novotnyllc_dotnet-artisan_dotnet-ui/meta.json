@@ -1,0 +1,15 @@
+{
+ "id": "9c815888-bfcd-4693-9277-1d7687aa3079",
+ "name": "dotnet-ui",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-ui",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/skills/dotnet-ui",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/skills/dotnet-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

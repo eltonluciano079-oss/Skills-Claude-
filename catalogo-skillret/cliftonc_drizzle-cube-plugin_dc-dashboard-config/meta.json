@@ -1,0 +1,15 @@
+{
+ "id": "7e274ed5-0b2e-4abc-a720-2800004945b9",
+ "name": "dc-dashboard-config",
+ "namespace": "@cliftonc/drizzle-cube-plugin/dc-dashboard-config",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/drizzle-cube-plugin",
+ "source_url": "https://github.com/cliftonc/drizzle-cube-plugin/tree/main/skills/dc-dashboard-config",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/drizzle-cube-plugin/main/skills/dc-dashboard-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

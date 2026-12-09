@@ -1,0 +1,15 @@
+{
+ "id": "defab4e9-9890-469d-8002-96eb82acdef4",
+ "name": "git-workflow-management",
+ "namespace": "@findinfinitelabs/chuuk/git-workflow-management",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/git-workflow-management",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/git-workflow-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

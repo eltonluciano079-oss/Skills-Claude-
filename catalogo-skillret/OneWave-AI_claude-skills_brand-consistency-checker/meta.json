@@ -1,0 +1,15 @@
+{
+ "id": "f9a90854-0c0d-40de-850a-9072d22fc116",
+ "name": "brand-consistency-checker",
+ "namespace": "@OneWave-AI/claude-skills/brand-consistency-checker",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/brand-consistency-checker",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/brand-consistency-checker/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "product_design"
+}

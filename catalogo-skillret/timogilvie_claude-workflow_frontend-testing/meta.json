@@ -1,0 +1,15 @@
+{
+ "id": "0977deff-4a39-4a9e-b776-d5a6033ddf4a",
+ "name": "frontend-testing",
+ "namespace": "@timogilvie/claude-workflow/frontend-testing",
+ "author": "timogilvie",
+ "license": "mit",
+ "repo": "timogilvie/claude-workflow",
+ "source_url": "https://github.com/timogilvie/claude-workflow/tree/main/skills/frontend-testing",
+ "raw_url": "https://raw.githubusercontent.com/timogilvie/claude-workflow/main/skills/frontend-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

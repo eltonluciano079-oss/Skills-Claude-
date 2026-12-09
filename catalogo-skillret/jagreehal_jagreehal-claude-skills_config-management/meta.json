@@ -1,0 +1,15 @@
+{
+ "id": "ecad8821-ce84-429d-b027-cc71e63039da",
+ "name": "config-management",
+ "namespace": "@jagreehal/jagreehal-claude-skills/config-management",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/config-management",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/config-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

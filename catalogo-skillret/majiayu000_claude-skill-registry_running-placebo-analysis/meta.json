@@ -1,0 +1,15 @@
+{
+ "id": "b5d74f8f-5d31-4461-b914-9cef4610932f",
+ "name": "running-placebo-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/running-placebo-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/running-placebo-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/running-placebo-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

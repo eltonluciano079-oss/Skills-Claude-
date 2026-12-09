@@ -1,0 +1,15 @@
+{
+ "id": "35189218-bb29-444a-8fd3-8cb353150f35",
+ "name": "negotiation-expert",
+ "namespace": "@reggiechan74/vp-real-estate/negotiation-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/negotiation-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/negotiation-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "30953fe1-c5bb-4594-8e97-8b13b72aeed9",
+ "name": "commit",
+ "namespace": "@isymchych/accel-os/commit-message",
+ "author": "isymchych",
+ "license": "mit",
+ "repo": "isymchych/accel-os",
+ "source_url": "https://github.com/isymchych/accel-os/tree/main/ai/codex/skills/commit-message",
+ "raw_url": "https://raw.githubusercontent.com/isymchych/accel-os/main/ai/codex/skills/commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

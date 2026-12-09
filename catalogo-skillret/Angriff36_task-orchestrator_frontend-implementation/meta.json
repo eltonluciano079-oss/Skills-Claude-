@@ -1,0 +1,15 @@
+{
+ "id": "7f6e6fa9-f8dc-4cb0-803e-a2144379cd8a",
+ "name": "Frontend Implementation",
+ "namespace": "@Angriff36/task-orchestrator/frontend-implementation",
+ "author": "Angriff36",
+ "license": "mit",
+ "repo": "Angriff36/task-orchestrator",
+ "source_url": "https://github.com/Angriff36/task-orchestrator/tree/main/claude-plugins/task-orchestrator/skills/frontend-implementation",
+ "raw_url": "https://raw.githubusercontent.com/Angriff36/task-orchestrator/main/claude-plugins/task-orchestrator/skills/frontend-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

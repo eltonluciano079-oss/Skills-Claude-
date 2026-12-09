@@ -1,0 +1,15 @@
+{
+ "id": "3970df16-3030-412e-979c-c89766b8eb89",
+ "name": "react-setup",
+ "namespace": "@otoshek/Claude-Code-Toolkit/react-setup",
+ "author": "otoshek",
+ "license": "apache-2.0",
+ "repo": "otoshek/Claude-Code-Toolkit",
+ "source_url": "https://github.com/otoshek/Claude-Code-Toolkit/tree/main/skills/react-setup",
+ "raw_url": "https://raw.githubusercontent.com/otoshek/Claude-Code-Toolkit/main/skills/react-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

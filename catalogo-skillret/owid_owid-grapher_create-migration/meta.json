@@ -1,0 +1,15 @@
+{
+ "id": "4c11df6a-6b29-40a6-a27b-be73ed17637b",
+ "name": "create-migration",
+ "namespace": "@owid/owid-grapher/create-migration",
+ "author": "owid",
+ "license": "mit",
+ "repo": "owid/owid-grapher",
+ "source_url": "https://github.com/owid/owid-grapher/tree/master/.claude/skills/create-migration",
+ "raw_url": "https://raw.githubusercontent.com/owid/owid-grapher/master/.claude/skills/create-migration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

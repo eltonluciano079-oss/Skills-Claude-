@@ -1,0 +1,15 @@
+{
+ "id": "c6b403d2-e98f-41fd-adbc-acc041d45c0f",
+ "name": "mdx-sanitizer",
+ "namespace": "@erichowens/some_claude_skills/mdx-sanitizer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/mdx-sanitizer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/mdx-sanitizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b7a6d272-86f2-4ead-b2ab-d705fe0cbee9",
+ "name": "abductive-repl",
+ "namespace": "@plurigrid/asi/abductive-repl",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/abductive-repl",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/abductive-repl/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c1a6dfbf-3355-4419-9e7c-68a29b0c6699",
+ "name": "pwa-expert",
+ "namespace": "@erichowens/some_claude_skills/pwa-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/pwa-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/pwa-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

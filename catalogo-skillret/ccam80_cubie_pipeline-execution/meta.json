@@ -1,0 +1,15 @@
+{
+ "id": "43e5fddb-cfcf-4051-a6b8-a699bbc0697f",
+ "name": "pipeline-execution",
+ "namespace": "@ccam80/cubie/pipeline-execution",
+ "author": "ccam80",
+ "license": "mit",
+ "repo": "ccam80/cubie",
+ "source_url": "https://github.com/ccam80/cubie/tree/main/.github/skills/pipeline-execution",
+ "raw_url": "https://raw.githubusercontent.com/ccam80/cubie/main/.github/skills/pipeline-execution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

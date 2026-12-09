@@ -1,0 +1,15 @@
+{
+ "id": "8220a85b-736f-4733-bd58-cf28080b9d2e",
+ "name": "role-builder",
+ "namespace": "@armanzeroeight/fastagent-plugins/role-builder",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/ansible-toolkit/skills/role-builder",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/ansible-toolkit/skills/role-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

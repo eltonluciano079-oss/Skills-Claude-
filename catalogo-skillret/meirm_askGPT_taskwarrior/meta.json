@@ -1,0 +1,15 @@
+{
+ "id": "a0d23455-7d0e-4dbe-bdf0-fbef6ac3d32f",
+ "name": "taskwarrior",
+ "namespace": "@meirm/askGPT/taskwarrior",
+ "author": "meirm",
+ "license": "mit",
+ "repo": "meirm/askGPT",
+ "source_url": "https://github.com/meirm/askGPT/tree/main/examples/skills/taskwarrior",
+ "raw_url": "https://raw.githubusercontent.com/meirm/askGPT/main/examples/skills/taskwarrior/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

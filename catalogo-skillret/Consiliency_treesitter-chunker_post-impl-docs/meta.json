@@ -1,0 +1,15 @@
+{
+ "id": "741ffe58-6b03-4253-8690-27b80b1716fa",
+ "name": "post-impl-docs",
+ "namespace": "@Consiliency/treesitter-chunker/post-impl-docs",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/post-impl-docs",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/post-impl-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

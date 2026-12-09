@@ -1,0 +1,15 @@
+{
+ "id": "9b4dbf9e-9440-4520-9405-3445ea680153",
+ "name": "seo-analytics-auditor",
+ "namespace": "@travisjneuman/.claude/seo-analytics-auditor",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/seo-analytics-auditor",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/seo-analytics-auditor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

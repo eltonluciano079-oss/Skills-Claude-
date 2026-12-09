@@ -1,0 +1,15 @@
+{
+ "id": "6f3de4a8-69fd-4202-a9d6-a6ebc35fc59e",
+ "name": "commit-convention",
+ "namespace": "@ccamel/bobinerie/commit-convention",
+ "author": "ccamel",
+ "license": "mit",
+ "repo": "ccamel/bobinerie",
+ "source_url": "https://github.com/ccamel/bobinerie/tree/main/.github/skills/commit-convention",
+ "raw_url": "https://raw.githubusercontent.com/ccamel/bobinerie/main/.github/skills/commit-convention/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

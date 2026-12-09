@@ -1,0 +1,15 @@
+{
+ "id": "d1492703-a6dc-4488-94ff-be56a13e7d9f",
+ "name": "mmd-writing",
+ "namespace": "@cjgdev/midi-markdown/mmd-writing",
+ "author": "cjgdev",
+ "license": "mit",
+ "repo": "cjgdev/midi-markdown",
+ "source_url": "https://github.com/cjgdev/midi-markdown/tree/main/.claude/skills/mmd-writing",
+ "raw_url": "https://raw.githubusercontent.com/cjgdev/midi-markdown/main/.claude/skills/mmd-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

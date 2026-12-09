@@ -1,0 +1,15 @@
+{
+ "id": "9c6aefef-fe4a-407c-b222-399aa8973fd1",
+ "name": "journal",
+ "namespace": "@maragudk/skills/journal",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/journal",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/journal/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

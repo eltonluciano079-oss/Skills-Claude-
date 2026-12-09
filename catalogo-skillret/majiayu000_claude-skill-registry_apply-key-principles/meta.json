@@ -1,0 +1,15 @@
+{
+ "id": "11b1042e-0839-4453-9ff3-e94094430a7e",
+ "name": "apply-key-principles",
+ "namespace": "@majiayu000/claude-skill-registry/apply-key-principles",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/apply-key-principles",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/apply-key-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a38994e6-c233-4ca3-a89e-ff7ea4057172",
+ "name": "markdown-writer",
+ "namespace": "@TerminalSkills/skills/markdown-writer",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/markdown-writer",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/markdown-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

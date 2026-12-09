@@ -1,0 +1,15 @@
+{
+ "id": "ea07abae-7fe4-49cf-8daf-879bc77d8dfb",
+ "name": "tech-news-curator",
+ "namespace": "@ronnycoding/my-personal-assistant/tech-news-curator",
+ "author": "ronnycoding",
+ "license": "mit",
+ "repo": "ronnycoding/my-personal-assistant",
+ "source_url": "https://github.com/ronnycoding/my-personal-assistant/tree/main/.claude/skills/tech-news-curator",
+ "raw_url": "https://raw.githubusercontent.com/ronnycoding/my-personal-assistant/main/.claude/skills/tech-news-curator/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "data_ml"
+}

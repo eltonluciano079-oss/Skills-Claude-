@@ -1,0 +1,15 @@
+{
+ "id": "cd3ee8e6-b8e7-4ad7-ac74-1f80956aabd3",
+ "name": "probitas-run",
+ "namespace": "@jsr-probitas/claude-plugins/probitas-run",
+ "author": "jsr-probitas",
+ "license": "mit",
+ "repo": "jsr-probitas/claude-plugins",
+ "source_url": "https://github.com/jsr-probitas/claude-plugins/tree/main/plugins/probitas/skills/probitas-run",
+ "raw_url": "https://raw.githubusercontent.com/jsr-probitas/claude-plugins/main/plugins/probitas/skills/probitas-run/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

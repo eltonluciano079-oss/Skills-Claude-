@@ -1,0 +1,15 @@
+{
+ "id": "88a79b57-50d7-4616-8d13-4edebe7d9298",
+ "name": "security-auditor",
+ "namespace": "@always-further/claude-extensions/security-auditor",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/security-auditor",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/security-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

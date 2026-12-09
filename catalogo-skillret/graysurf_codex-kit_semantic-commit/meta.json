@@ -1,0 +1,15 @@
+{
+ "id": "3ebe2f12-8420-4eac-895a-acff6192adb7",
+ "name": "semantic-commit",
+ "namespace": "@graysurf/codex-kit/semantic-commit",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/tools/devex/semantic-commit",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/tools/devex/semantic-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

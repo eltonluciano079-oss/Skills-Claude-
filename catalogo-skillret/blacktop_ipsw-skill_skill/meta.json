@@ -1,0 +1,15 @@
+{
+ "id": "46230ad0-ec79-48bb-95a6-897e07b9561f",
+ "name": "ipsw",
+ "namespace": "@blacktop/ipsw-skill/skill",
+ "author": "blacktop",
+ "license": "mit",
+ "repo": "blacktop/ipsw-skill",
+ "source_url": "https://github.com/blacktop/ipsw-skill/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/blacktop/ipsw-skill/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

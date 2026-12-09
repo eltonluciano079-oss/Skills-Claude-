@@ -1,0 +1,15 @@
+{
+ "id": "01614803-85e0-43e5-89a7-5638189b7f8b",
+ "name": "list-messages",
+ "namespace": "@majiayu000/claude-skill-registry/list-messages",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/list-messages",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/list-messages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

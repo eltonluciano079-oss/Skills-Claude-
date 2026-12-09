@@ -1,0 +1,15 @@
+{
+ "id": "1e3687d9-c880-4a58-90c1-9e0b03835e18",
+ "name": "td-kmeans",
+ "namespace": "@teradata-labs/claude-cookbooks/td-kmeans",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-kmeans",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-kmeans/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

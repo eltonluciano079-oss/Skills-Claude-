@@ -1,0 +1,15 @@
+{
+ "id": "eea46b38-efd9-4252-9887-59b1e8b07c8e",
+ "name": "rust-testing",
+ "namespace": "@attunehq/hurry/rust-testing",
+ "author": "attunehq",
+ "license": "apache-2.0",
+ "repo": "attunehq/hurry",
+ "source_url": "https://github.com/attunehq/hurry/tree/main/.claude/skills/rust-testing",
+ "raw_url": "https://raw.githubusercontent.com/attunehq/hurry/main/.claude/skills/rust-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

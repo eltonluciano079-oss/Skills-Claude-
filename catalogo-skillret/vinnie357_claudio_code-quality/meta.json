@@ -1,0 +1,15 @@
+{
+ "id": "53a44bcc-f759-4924-bfb0-c5821043045b",
+ "name": "code-quality-assessment",
+ "namespace": "@vinnie357/claudio/code-quality",
+ "author": "vinnie357",
+ "license": "mit",
+ "repo": "vinnie357/claudio",
+ "source_url": "https://github.com/vinnie357/claudio/tree/main/skills/code-quality",
+ "raw_url": "https://raw.githubusercontent.com/vinnie357/claudio/main/skills/code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

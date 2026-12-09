@@ -1,0 +1,15 @@
+{
+ "id": "8dfac6ec-4dcb-46c1-9d3f-75cead403c86",
+ "name": "run-tests",
+ "namespace": "@andres-ortizl/dotfiles/anyformat",
+ "author": "andres-ortizl",
+ "license": "mit",
+ "repo": "andres-ortizl/dotfiles",
+ "source_url": "https://github.com/andres-ortizl/dotfiles/tree/master/config/factory/skills/anyformat",
+ "raw_url": "https://raw.githubusercontent.com/andres-ortizl/dotfiles/master/config/factory/skills/anyformat/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "devops_infra"
+}

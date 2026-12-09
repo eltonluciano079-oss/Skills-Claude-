@@ -1,0 +1,15 @@
+{
+ "id": "707b536c-cb43-436d-9ef8-b300dde3f0c3",
+ "name": "GDScript Validate",
+ "namespace": "@minami110/godot-signal-extensions/gdscript-validate-skill",
+ "author": "minami110",
+ "license": "mit",
+ "repo": "minami110/godot-signal-extensions",
+ "source_url": "https://github.com/minami110/godot-signal-extensions/tree/main/.claude/skills/gdscript-validate-skill",
+ "raw_url": "https://raw.githubusercontent.com/minami110/godot-signal-extensions/main/.claude/skills/gdscript-validate-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

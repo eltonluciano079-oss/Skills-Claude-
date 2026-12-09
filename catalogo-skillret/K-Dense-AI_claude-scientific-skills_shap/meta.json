@@ -1,0 +1,15 @@
+{
+ "id": "20104758-5dfc-4b03-8c24-865a06515527",
+ "name": "shap",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/shap",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/shap",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/shap/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

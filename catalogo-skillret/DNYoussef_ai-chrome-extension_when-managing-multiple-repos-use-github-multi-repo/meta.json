@@ -1,0 +1,15 @@
+{
+ "id": "4c6a4c3d-81a6-4ac1-9a9b-51de4ab4e154",
+ "name": "when-managing-multiple-repos-use-github-multi-repo",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-managing-multiple-repos-use-github-multi-repo",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/github-integration/when-managing-multiple-repos-use-github-multi-repo",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/github-integration/when-managing-multiple-repos-use-github-multi-repo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

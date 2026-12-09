@@ -1,0 +1,15 @@
+{
+ "id": "93e983e0-2c98-47e7-94f8-ed492d97a80e",
+ "name": "roadrunner",
+ "namespace": "@clawdbot/skills/roadrunner",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/johntheyoung/roadrunner",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/johntheyoung/roadrunner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

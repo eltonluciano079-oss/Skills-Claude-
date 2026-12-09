@@ -1,0 +1,15 @@
+{
+ "id": "92999ebb-2e86-4cf7-91d0-5de50a1d7ab4",
+ "name": "cui-javascript-linting",
+ "namespace": "@cuioss/cui-llm-rules/cui-javascript-linting",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-frontend-expert/skills/cui-javascript-linting",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-frontend-expert/skills/cui-javascript-linting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

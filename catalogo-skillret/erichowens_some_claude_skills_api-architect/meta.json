@@ -1,0 +1,15 @@
+{
+ "id": "1a1d54ec-3702-4a29-975d-e334129d7acc",
+ "name": "api-architect",
+ "namespace": "@erichowens/some_claude_skills/api-architect",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/api-architect",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/api-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

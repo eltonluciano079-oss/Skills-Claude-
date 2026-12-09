@@ -1,0 +1,15 @@
+{
+ "id": "6fc60b2c-e35f-41d3-a6a8-e34ef4aed947",
+ "name": "obsidian-vault-manager",
+ "namespace": "@sjungling/claude-plugins/obsidian-vault-manager",
+ "author": "sjungling",
+ "license": "mit",
+ "repo": "sjungling/claude-plugins",
+ "source_url": "https://github.com/sjungling/claude-plugins/tree/main/plugins/technical-writer/skills/obsidian-vault-manager",
+ "raw_url": "https://raw.githubusercontent.com/sjungling/claude-plugins/main/plugins/technical-writer/skills/obsidian-vault-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

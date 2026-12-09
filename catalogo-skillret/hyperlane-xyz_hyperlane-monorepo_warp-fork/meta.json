@@ -1,0 +1,15 @@
+{
+ "id": "10d51a68-6ffb-45ce-9bf3-dd8a1b724c68",
+ "name": "warp-fork",
+ "namespace": "@hyperlane-xyz/hyperlane-monorepo/warp-fork",
+ "author": "hyperlane-xyz",
+ "license": "apache-2.0",
+ "repo": "hyperlane-xyz/hyperlane-monorepo",
+ "source_url": "https://github.com/hyperlane-xyz/hyperlane-monorepo/tree/main/.claude/skills/warp-fork",
+ "raw_url": "https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-monorepo/main/.claude/skills/warp-fork/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

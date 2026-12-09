@@ -1,0 +1,15 @@
+{
+ "id": "a864b8e7-9f75-433d-b613-5e5eacabff21",
+ "name": "documentation",
+ "namespace": "@miles990/claude-software-skills/documentation",
+ "author": "miles990",
+ "license": "mit",
+ "repo": "miles990/claude-software-skills",
+ "source_url": "https://github.com/miles990/claude-software-skills/tree/main/software-engineering/documentation",
+ "raw_url": "https://raw.githubusercontent.com/miles990/claude-software-skills/main/software-engineering/documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

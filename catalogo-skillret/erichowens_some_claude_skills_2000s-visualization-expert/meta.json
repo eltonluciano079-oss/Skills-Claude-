@@ -1,0 +1,15 @@
+{
+ "id": "5e783346-f9cb-424d-9a8b-dec697e486fc",
+ "name": "2000s-visualization-expert",
+ "namespace": "@erichowens/some_claude_skills/2000s-visualization-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/2000s-visualization-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/2000s-visualization-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

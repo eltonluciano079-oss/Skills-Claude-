@@ -1,0 +1,15 @@
+{
+ "id": "2eb2226c-d897-4d59-8380-db687567a5d4",
+ "name": "architecture-analysis",
+ "namespace": "@hubvue/fe-analysis-skills/architecture-analysis",
+ "author": "hubvue",
+ "license": "mit",
+ "repo": "hubvue/fe-analysis-skills",
+ "source_url": "https://github.com/hubvue/fe-analysis-skills/tree/main/skills/architecture-analysis",
+ "raw_url": "https://raw.githubusercontent.com/hubvue/fe-analysis-skills/main/skills/architecture-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

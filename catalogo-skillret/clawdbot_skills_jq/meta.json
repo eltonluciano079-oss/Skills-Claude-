@@ -1,0 +1,15 @@
+{
+ "id": "b4457f46-cfc8-4439-844c-0a2f85b8b781",
+ "name": "jq",
+ "namespace": "@clawdbot/skills/jq",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/gumadeiras/jq",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/gumadeiras/jq/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

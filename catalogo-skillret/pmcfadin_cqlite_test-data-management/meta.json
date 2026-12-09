@@ -1,0 +1,15 @@
+{
+ "id": "12e6241d-6678-4133-9b92-066c125df181",
+ "name": "Test Data Generation & Validation",
+ "namespace": "@pmcfadin/cqlite/test-data-management",
+ "author": "pmcfadin",
+ "license": "apache-2.0",
+ "repo": "pmcfadin/cqlite",
+ "source_url": "https://github.com/pmcfadin/cqlite/tree/main/.claude/skills/test-data-management",
+ "raw_url": "https://raw.githubusercontent.com/pmcfadin/cqlite/main/.claude/skills/test-data-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "data",
+ "domain": "database"
+}

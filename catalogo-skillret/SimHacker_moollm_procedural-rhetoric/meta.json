@@ -1,0 +1,15 @@
+{
+ "id": "e34a5d8e-406d-4019-a8e0-94e8873f0a5f",
+ "name": "procedural-rhetoric",
+ "namespace": "@SimHacker/moollm/procedural-rhetoric",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/procedural-rhetoric",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/procedural-rhetoric/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

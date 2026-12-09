@@ -1,0 +1,15 @@
+{
+ "id": "ffadef24-e8b6-4da5-aba5-aa92d1773040",
+ "name": "distributed-systems",
+ "namespace": "@FlexNetOS/ripple-env/distributed-systems",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/distributed-systems",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/distributed-systems/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

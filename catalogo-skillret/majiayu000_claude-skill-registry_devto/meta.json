@@ -1,0 +1,15 @@
+{
+ "id": "b7f3f679-b629-4415-95c3-549240e126d4",
+ "name": "dev.to",
+ "namespace": "@majiayu000/claude-skill-registry/devto",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/devto",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/devto/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

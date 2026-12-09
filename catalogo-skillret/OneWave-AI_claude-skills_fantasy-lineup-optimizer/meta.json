@@ -1,0 +1,15 @@
+{
+ "id": "2a0ac138-2176-4b65-9bb7-a95c698ed741",
+ "name": "fantasy-lineup-optimizer",
+ "namespace": "@OneWave-AI/claude-skills/fantasy-lineup-optimizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/fantasy-lineup-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/fantasy-lineup-optimizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

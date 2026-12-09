@@ -1,0 +1,15 @@
+{
+ "id": "62f6030b-0158-497d-a06f-524fd96ff057",
+ "name": "refactor",
+ "namespace": "@thoreinstein/opencode-config/refactor",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/refactor",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

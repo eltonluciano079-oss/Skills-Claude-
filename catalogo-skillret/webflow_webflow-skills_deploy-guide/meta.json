@@ -1,0 +1,15 @@
+{
+ "id": "796ecd3c-6297-40c4-9ba0-9c27313f7c61",
+ "name": "webflow-code-component:deploy-guide",
+ "namespace": "@webflow/webflow-skills/deploy-guide",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-code-component-skills/skills/deploy-guide",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-code-component-skills/skills/deploy-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

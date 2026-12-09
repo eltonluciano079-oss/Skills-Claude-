@@ -1,0 +1,15 @@
+{
+ "id": "06cd599d-dca9-4915-9413-ed37b4ee56ea",
+ "name": "c4-documentation",
+ "namespace": "@melodic-software/claude-code-plugins/c4-documentation",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/documentation-standards/skills/c4-documentation",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/documentation-standards/skills/c4-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

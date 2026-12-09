@@ -1,0 +1,15 @@
+{
+ "id": "b397e6cc-9951-4cd5-80a3-305f3cf8d022",
+ "name": "verify-governance",
+ "namespace": "@majiayu000/claude-skill-registry/verify-governance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/verify-governance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/verify-governance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

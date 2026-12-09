@@ -1,0 +1,15 @@
+{
+ "id": "0ea5cc02-7c9b-4bda-9756-9c7c5e4fe834",
+ "name": "calendar",
+ "namespace": "@stbenjam/claude-nine/calendar",
+ "author": "stbenjam",
+ "license": "mit",
+ "repo": "stbenjam/claude-nine",
+ "source_url": "https://github.com/stbenjam/claude-nine/tree/main/plugins/calendar/skills/calendar",
+ "raw_url": "https://raw.githubusercontent.com/stbenjam/claude-nine/main/plugins/calendar/skills/calendar/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

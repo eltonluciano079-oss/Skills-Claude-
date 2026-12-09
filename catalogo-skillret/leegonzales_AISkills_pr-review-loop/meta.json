@@ -1,0 +1,15 @@
+{
+ "id": "10a2fa4b-7b01-4859-a8f4-6b22c09c0b82",
+ "name": "pr-review-loop",
+ "namespace": "@leegonzales/AISkills/pr-review-loop",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/PRReviewLoop/pr-review-loop",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/PRReviewLoop/pr-review-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

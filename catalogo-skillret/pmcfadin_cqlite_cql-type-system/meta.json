@@ -1,0 +1,15 @@
+{
+ "id": "e9629f42-db21-4e40-9cd7-8fda0c996723",
+ "name": "CQL Type System & Schema Handling",
+ "namespace": "@pmcfadin/cqlite/cql-type-system",
+ "author": "pmcfadin",
+ "license": "apache-2.0",
+ "repo": "pmcfadin/cqlite",
+ "source_url": "https://github.com/pmcfadin/cqlite/tree/main/.claude/skills/cql-type-system",
+ "raw_url": "https://raw.githubusercontent.com/pmcfadin/cqlite/main/.claude/skills/cql-type-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

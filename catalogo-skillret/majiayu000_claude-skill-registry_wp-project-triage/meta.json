@@ -1,0 +1,15 @@
+{
+ "id": "fefea453-8783-44a3-948e-427c66ae4f5d",
+ "name": "wp-project-triage",
+ "namespace": "@majiayu000/claude-skill-registry/wp-project-triage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/wp-project-triage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/wp-project-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

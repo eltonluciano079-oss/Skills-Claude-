@@ -1,0 +1,15 @@
+{
+ "id": "52f8e92b-492d-4038-9073-4a3f8dca96ce",
+ "name": "julien-ref-doc-review",
+ "namespace": "@majiayu000/claude-skill-registry/julien-ref-doc-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/julien-ref-doc-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/julien-ref-doc-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

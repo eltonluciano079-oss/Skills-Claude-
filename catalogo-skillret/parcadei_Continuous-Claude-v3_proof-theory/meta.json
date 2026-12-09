@@ -1,0 +1,15 @@
+{
+ "id": "5b003313-10f8-49d6-aba9-de1972db618f",
+ "name": "proof-theory",
+ "namespace": "@parcadei/Continuous-Claude-v3/proof-theory",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/mathematical-logic/proof-theory",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/mathematical-logic/proof-theory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

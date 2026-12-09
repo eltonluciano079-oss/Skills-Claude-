@@ -1,0 +1,15 @@
+{
+ "id": "791c33d2-9c1b-40b6-8dc3-43a51d4cc991",
+ "name": "threat-model-lite",
+ "namespace": "@Robotti-io/copilot-security-instructions/threat-model-lite",
+ "author": "Robotti-io",
+ "license": "apache-2.0",
+ "repo": "Robotti-io/copilot-security-instructions",
+ "source_url": "https://github.com/Robotti-io/copilot-security-instructions/tree/main/skills/threat-model-lite",
+ "raw_url": "https://raw.githubusercontent.com/Robotti-io/copilot-security-instructions/main/skills/threat-model-lite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

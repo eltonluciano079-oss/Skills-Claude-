@@ -1,0 +1,15 @@
+{
+ "id": "88f0ace4-af6d-4ec0-8ef1-3b62a100436a",
+ "name": "configuring-python-stack",
+ "namespace": "@bryonjacob/aug/configuring-python-stack",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-dev/skills/configuring-python-stack",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-dev/skills/configuring-python-stack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

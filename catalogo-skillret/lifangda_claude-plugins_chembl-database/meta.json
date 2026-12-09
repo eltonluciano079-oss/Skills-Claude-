@@ -1,0 +1,15 @@
+{
+ "id": "dd06c489-cce7-465a-9f24-c3d89897f87a",
+ "name": "chembl-database",
+ "namespace": "@lifangda/claude-plugins/chembl-database",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-databases/chembl-database",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-databases/chembl-database/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

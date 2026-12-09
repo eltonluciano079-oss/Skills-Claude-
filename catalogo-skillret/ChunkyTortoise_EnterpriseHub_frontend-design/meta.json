@@ -1,0 +1,15 @@
+{
+ "id": "9121913d-2a9b-4e10-9ae0-397ba6bd6f96",
+ "name": "Frontend Design",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/frontend-design",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/design/frontend-design",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/design/frontend-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

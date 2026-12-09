@@ -1,0 +1,15 @@
+{
+ "id": "b65739ed-1fb8-4f64-bffe-b10fb8dc8d7d",
+ "name": "cold-call-scripts",
+ "namespace": "@Salesably/salesably-marketplace/cold-call-scripts",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/sales-skills/skills/cold-call-scripts",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/sales-skills/skills/cold-call-scripts/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

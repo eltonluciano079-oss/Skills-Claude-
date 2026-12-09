@@ -1,0 +1,15 @@
+{
+ "id": "4a347fd0-219a-429a-b8b1-dfdcf11a2a33",
+ "name": "kustomize",
+ "namespace": "@majiayu000/claude-skill-registry/kustomize",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/kustomize",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/kustomize/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

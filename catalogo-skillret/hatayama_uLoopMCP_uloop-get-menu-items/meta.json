@@ -1,0 +1,15 @@
+{
+ "id": "d54ba9c6-4721-4885-a4b7-547f0fc174dd",
+ "name": "uloop-get-menu-items",
+ "namespace": "@hatayama/uLoopMCP/uloop-get-menu-items",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-get-menu-items",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-get-menu-items/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

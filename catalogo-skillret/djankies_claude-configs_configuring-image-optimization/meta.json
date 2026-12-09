@@ -1,0 +1,15 @@
+{
+ "id": "65eb7f2f-52ef-4574-919a-7b85ac5d881b",
+ "name": "configuring-image-optimization",
+ "namespace": "@djankies/claude-configs/configuring-image-optimization",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/nextjs-16/skills/configuring-image-optimization",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/nextjs-16/skills/configuring-image-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

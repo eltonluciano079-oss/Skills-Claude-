@@ -1,0 +1,15 @@
+{
+ "id": "84f8896b-ee2a-4e4b-b6b6-a85c589bca94",
+ "name": "ms-teams-apps",
+ "namespace": "@alinaqi/claude-bootstrap/ms-teams-apps",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/ms-teams-apps",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/ms-teams-apps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

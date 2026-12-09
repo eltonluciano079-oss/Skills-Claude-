@@ -1,0 +1,15 @@
+{
+ "id": "b017615a-310e-4339-a16f-ffe86a152b70",
+ "name": "laravel-packages",
+ "namespace": "@leeovery/claude-laravel/laravel-packages",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-packages",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-packages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

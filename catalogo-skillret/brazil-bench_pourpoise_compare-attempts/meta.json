@@ -1,0 +1,15 @@
+{
+ "id": "21d22e91-4742-461f-be1d-f858e7ccb0b8",
+ "name": "compare-attempts",
+ "namespace": "@brazil-bench/pourpoise/compare-attempts",
+ "author": "brazil-bench",
+ "license": "apache-2.0",
+ "repo": "brazil-bench/pourpoise",
+ "source_url": "https://github.com/brazil-bench/pourpoise/tree/main/skills/compare-attempts",
+ "raw_url": "https://raw.githubusercontent.com/brazil-bench/pourpoise/main/skills/compare-attempts/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

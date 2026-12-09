@@ -1,0 +1,15 @@
+{
+ "id": "ab9b4c34-ba87-486a-a57d-19304eb4b677",
+ "name": "auth-patterns",
+ "namespace": "@davepoon/buildwithclaude/auth-patterns",
+ "author": "davepoon",
+ "license": "mit",
+ "repo": "davepoon/buildwithclaude",
+ "source_url": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/nextjs-expert/skills/auth-patterns",
+ "raw_url": "https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/nextjs-expert/skills/auth-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

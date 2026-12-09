@@ -1,0 +1,15 @@
+{
+ "id": "da7af3e1-4a54-4732-8892-3246dc930950",
+ "name": "tailwind-conventions",
+ "namespace": "@benshapyro/cadre-devkit-claude/tailwind-conventions",
+ "author": "benshapyro",
+ "license": "mit",
+ "repo": "benshapyro/cadre-devkit-claude",
+ "source_url": "https://github.com/benshapyro/cadre-devkit-claude/tree/main/skills/tailwind-conventions",
+ "raw_url": "https://raw.githubusercontent.com/benshapyro/cadre-devkit-claude/main/skills/tailwind-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f33a4976-34b0-4dc5-9293-5f1e24026c77",
+ "name": "git-branch-cleanup",
+ "namespace": "@gotalab/skillport/git-branch-cleanup",
+ "author": "gotalab",
+ "license": "mit",
+ "repo": "gotalab/skillport",
+ "source_url": "https://github.com/gotalab/skillport/tree/main/.skills/experimental/git-branch-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/gotalab/skillport/main/.skills/experimental/git-branch-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

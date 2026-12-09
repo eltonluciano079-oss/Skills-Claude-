@@ -1,0 +1,15 @@
+{
+ "id": "83a62f28-2fa2-4eea-b2e0-44ccccdd706b",
+ "name": "hook-creator",
+ "namespace": "@jbabin91/super-claude/hook-creator",
+ "author": "jbabin91",
+ "license": "mit",
+ "repo": "jbabin91/super-claude",
+ "source_url": "https://github.com/jbabin91/super-claude/tree/main/plugins/meta/skills/hook-creator",
+ "raw_url": "https://raw.githubusercontent.com/jbabin91/super-claude/main/plugins/meta/skills/hook-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

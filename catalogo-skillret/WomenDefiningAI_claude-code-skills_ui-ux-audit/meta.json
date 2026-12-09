@@ -1,0 +1,15 @@
+{
+ "id": "a25e019f-e3e8-4752-af6a-b2e82aa0a738",
+ "name": "ui-ux-audit",
+ "namespace": "@WomenDefiningAI/claude-code-skills/ui-ux-audit",
+ "author": "WomenDefiningAI",
+ "license": "mit",
+ "repo": "WomenDefiningAI/claude-code-skills",
+ "source_url": "https://github.com/WomenDefiningAI/claude-code-skills/tree/main/skills/ui-ux-audit",
+ "raw_url": "https://raw.githubusercontent.com/WomenDefiningAI/claude-code-skills/main/skills/ui-ux-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

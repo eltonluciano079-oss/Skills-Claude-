@@ -1,0 +1,15 @@
+{
+ "id": "ee7eb3c3-8f13-421d-b17c-4a2c4a6dc5d5",
+ "name": "yb-translator",
+ "namespace": "@plurigrid/asi/yb-translator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/yb-translator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/yb-translator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c37d70c6-1d5e-4761-a665-8ac83bef42a2",
+ "name": "workers-runtime-validator",
+ "namespace": "@hirefrank/hirefrank-marketplace/workers-runtime-validator",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/workers-runtime-validator",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/workers-runtime-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

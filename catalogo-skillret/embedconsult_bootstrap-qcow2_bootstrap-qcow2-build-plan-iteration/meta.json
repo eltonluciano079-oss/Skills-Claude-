@@ -1,0 +1,15 @@
+{
+ "id": "fa032dbb-8214-4b7a-977d-e14191670b2f",
+ "name": "bootstrap-qcow2-build-plan-iteration",
+ "namespace": "@embedconsult/bootstrap-qcow2/bootstrap-qcow2-build-plan-iteration",
+ "author": "embedconsult",
+ "license": "mit",
+ "repo": "embedconsult/bootstrap-qcow2",
+ "source_url": "https://github.com/embedconsult/bootstrap-qcow2/tree/master/codex/skills/bootstrap-qcow2-build-plan-iteration",
+ "raw_url": "https://raw.githubusercontent.com/embedconsult/bootstrap-qcow2/master/codex/skills/bootstrap-qcow2-build-plan-iteration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

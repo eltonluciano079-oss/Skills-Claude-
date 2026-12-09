@@ -1,0 +1,15 @@
+{
+ "id": "611842d6-07be-4c13-b003-80fb67512473",
+ "name": "cognitive-superposition",
+ "namespace": "@plurigrid/asi/cognitive-superposition",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/cognitive-superposition",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/cognitive-superposition/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

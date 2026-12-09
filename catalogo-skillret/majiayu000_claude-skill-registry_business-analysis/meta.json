@@ -1,0 +1,15 @@
+{
+ "id": "85f9646c-5cf2-477b-aed1-8dcb8eb11af5",
+ "name": "business-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/business-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/business-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/business-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

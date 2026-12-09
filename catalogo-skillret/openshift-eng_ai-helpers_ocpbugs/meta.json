@@ -1,0 +1,15 @@
+{
+ "id": "2c3bf724-514a-439e-9a5f-712f88684281",
+ "name": "OCPBUGS Jira Conventions",
+ "namespace": "@openshift-eng/ai-helpers/ocpbugs",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/ocpbugs",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/ocpbugs/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

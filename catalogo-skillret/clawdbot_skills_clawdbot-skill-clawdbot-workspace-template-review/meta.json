@@ -1,0 +1,15 @@
+{
+ "id": "a5d840d1-2c97-4e73-ad7c-b9941e5be8c0",
+ "name": "clawdbot-workspace-template-review",
+ "namespace": "@clawdbot/skills/clawdbot-skill-clawdbot-workspace-template-review",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/xadenryan/clawdbot-skill-clawdbot-workspace-template-review",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/xadenryan/clawdbot-skill-clawdbot-workspace-template-review/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

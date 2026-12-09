@@ -1,0 +1,15 @@
+{
+ "id": "254f5c31-96d0-4d13-8852-336821eff6e1",
+ "name": "hunt-analytics-generation",
+ "namespace": "@OTRF/ThreatHunter-Playbook/hunt-analytics-generation",
+ "author": "OTRF",
+ "license": "mit",
+ "repo": "OTRF/ThreatHunter-Playbook",
+ "source_url": "https://github.com/OTRF/ThreatHunter-Playbook/tree/main/.github/skills/hunt-analytics-generation",
+ "raw_url": "https://raw.githubusercontent.com/OTRF/ThreatHunter-Playbook/main/.github/skills/hunt-analytics-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "95fe8af3-6878-4a1d-bf3b-dd57741a17da",
+ "name": "effect-size",
+ "namespace": "@majiayu000/claude-skill-registry/effect-size",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/effect-size",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/effect-size/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

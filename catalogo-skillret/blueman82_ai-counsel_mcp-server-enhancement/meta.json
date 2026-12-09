@@ -1,0 +1,15 @@
+{
+ "id": "4cf0afa1-f017-4fe4-bd63-834d1d13562d",
+ "name": "mcp-server-enhancement",
+ "namespace": "@blueman82/ai-counsel/mcp-server-enhancement",
+ "author": "blueman82",
+ "license": "mit",
+ "repo": "blueman82/ai-counsel",
+ "source_url": "https://github.com/blueman82/ai-counsel/tree/main/.claude/skills/mcp-server-enhancement",
+ "raw_url": "https://raw.githubusercontent.com/blueman82/ai-counsel/main/.claude/skills/mcp-server-enhancement/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

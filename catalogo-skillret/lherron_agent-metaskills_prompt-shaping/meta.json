@@ -1,0 +1,15 @@
+{
+ "id": "6c96ff80-b343-463b-8890-d6ab82792748",
+ "name": "prompt-shaping",
+ "namespace": "@lherron/agent-metaskills/prompt-shaping",
+ "author": "lherron",
+ "license": "mit",
+ "repo": "lherron/agent-metaskills",
+ "source_url": "https://github.com/lherron/agent-metaskills/tree/main/skills/prompt-shaping",
+ "raw_url": "https://raw.githubusercontent.com/lherron/agent-metaskills/main/skills/prompt-shaping/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

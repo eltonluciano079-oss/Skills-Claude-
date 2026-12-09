@@ -1,0 +1,15 @@
+{
+ "id": "eca72b8a-0526-48dd-b76c-0cc24e4c3da4",
+ "name": "code-review",
+ "namespace": "@All-The-Vibes/skills-catalog/code-review",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/core/code-review",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/core/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

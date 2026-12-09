@@ -1,0 +1,15 @@
+{
+ "id": "cf27636b-932d-4728-b0d4-188aeed3d7e3",
+ "name": "Review PR feedback",
+ "namespace": "@davidkelley/searchlite/review-feedback",
+ "author": "davidkelley",
+ "license": "mit",
+ "repo": "davidkelley/searchlite",
+ "source_url": "https://github.com/davidkelley/searchlite/tree/main/.codex/skills/review-feedback",
+ "raw_url": "https://raw.githubusercontent.com/davidkelley/searchlite/main/.codex/skills/review-feedback/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

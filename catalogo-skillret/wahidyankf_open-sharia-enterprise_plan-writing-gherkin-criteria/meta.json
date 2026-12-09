@@ -1,0 +1,15 @@
+{
+ "id": "ae7cafcd-80a6-43fb-85f6-48d6b76b41fc",
+ "name": "plan-writing-gherkin-criteria",
+ "namespace": "@wahidyankf/open-sharia-enterprise/plan-writing-gherkin-criteria",
+ "author": "wahidyankf",
+ "license": "mit",
+ "repo": "wahidyankf/open-sharia-enterprise",
+ "source_url": "https://github.com/wahidyankf/open-sharia-enterprise/tree/main/.claude/skills/plan-writing-gherkin-criteria",
+ "raw_url": "https://raw.githubusercontent.com/wahidyankf/open-sharia-enterprise/main/.claude/skills/plan-writing-gherkin-criteria/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

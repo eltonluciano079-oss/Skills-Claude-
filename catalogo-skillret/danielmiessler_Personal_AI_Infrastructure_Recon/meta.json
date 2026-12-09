@@ -1,0 +1,15 @@
+{
+ "id": "a68938f4-9d49-420f-9de6-11349d43dde4",
+ "name": "Recon",
+ "namespace": "@danielmiessler/Personal_AI_Infrastructure/Recon",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/Personal_AI_Infrastructure",
+ "source_url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/tree/main/Releases/v2.3/.claude/skills/Recon",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/Personal_AI_Infrastructure/main/Releases/v2.3/.claude/skills/Recon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

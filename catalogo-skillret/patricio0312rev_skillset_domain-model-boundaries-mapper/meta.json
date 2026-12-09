@@ -1,0 +1,15 @@
+{
+ "id": "54902429-4a81-4e2a-887e-a3adb2f3b946",
+ "name": "domain-model-boundaries-mapper",
+ "namespace": "@patricio0312rev/skillset/domain-model-boundaries-mapper",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/architecture/domain-model-boundaries-mapper",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/architecture/domain-model-boundaries-mapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

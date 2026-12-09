@@ -1,0 +1,15 @@
+{
+ "id": "376b86d8-ec42-4d72-8ea7-614867eafcb5",
+ "name": "extract-hyperparameters",
+ "namespace": "@majiayu000/claude-skill-registry/extract-hyperparameters",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/extract-hyperparameters",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/extract-hyperparameters/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

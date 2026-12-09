@@ -1,0 +1,15 @@
+{
+ "id": "1f6ac903-d347-4976-8e05-570350c1bad2",
+ "name": "profiling-optimization",
+ "namespace": "@aj-geddes/useful-ai-prompts/profiling-optimization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/profiling-optimization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/profiling-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

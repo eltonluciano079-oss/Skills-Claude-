@@ -1,0 +1,15 @@
+{
+ "id": "0970f804-3a38-497e-82bd-ea5fa0b1471e",
+ "name": "sharepoint-audit",
+ "namespace": "@Aqualia/Skills-Library/claude-skill",
+ "author": "Aqualia",
+ "license": "mit",
+ "repo": "Aqualia/Skills-Library",
+ "source_url": "https://github.com/Aqualia/Skills-Library/tree/main/sharepoint-audit-agent/wrappers/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/Aqualia/Skills-Library/main/sharepoint-audit-agent/wrappers/claude-skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

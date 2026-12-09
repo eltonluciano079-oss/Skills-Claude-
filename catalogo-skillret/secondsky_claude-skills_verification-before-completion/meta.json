@@ -1,0 +1,15 @@
+{
+ "id": "856ad870-01a3-47df-b540-27cc7157d340",
+ "name": "verification-before-completion",
+ "namespace": "@secondsky/claude-skills/verification-before-completion",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/verification-before-completion/skills/verification-before-completion",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/verification-before-completion/skills/verification-before-completion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

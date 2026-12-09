@@ -1,0 +1,15 @@
+{
+ "id": "3b05fb04-b0f1-4d59-85b3-4dd999032716",
+ "name": "jit-overview",
+ "namespace": "@facet-rs/facet/jit-overview",
+ "author": "facet-rs",
+ "license": "apache-2.0",
+ "repo": "facet-rs/facet",
+ "source_url": "https://github.com/facet-rs/facet/tree/main/.claude/skills/jit-overview",
+ "raw_url": "https://raw.githubusercontent.com/facet-rs/facet/main/.claude/skills/jit-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c5bffe93-b522-476d-87bd-9cecb9d441ce",
+ "name": "SEO Optimization",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/seo-optimization-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/seo-optimization-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/seo-optimization-skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

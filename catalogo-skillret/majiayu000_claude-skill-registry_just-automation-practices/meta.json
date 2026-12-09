@@ -1,0 +1,15 @@
+{
+ "id": "b688c9bc-6533-4d20-8aa6-a7b7f5ed06f3",
+ "name": "just-automation-practices",
+ "namespace": "@majiayu000/claude-skill-registry/just-automation-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/just-automation-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/just-automation-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

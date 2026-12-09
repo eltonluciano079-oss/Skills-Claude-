@@ -1,0 +1,15 @@
+{
+ "id": "4360822d-5393-4c03-9f00-d98ce3cace04",
+ "name": "designing-architecture",
+ "namespace": "@CloudAI-X/claude-workflow-v2/designing-architecture",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/designing-architecture",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/designing-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

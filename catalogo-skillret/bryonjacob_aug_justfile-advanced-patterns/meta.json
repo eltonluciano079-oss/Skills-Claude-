@@ -1,0 +1,15 @@
+{
+ "id": "bbc53ba5-aac0-4792-8a73-77c64781cbd5",
+ "name": "justfile-advanced-patterns",
+ "namespace": "@bryonjacob/aug/justfile-advanced-patterns",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-just/skills/justfile-advanced-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-just/skills/justfile-advanced-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

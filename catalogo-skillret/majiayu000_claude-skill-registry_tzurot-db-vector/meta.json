@@ -1,0 +1,15 @@
+{
+ "id": "42bac4ea-cc32-4658-9c59-f0da5e77bfff",
+ "name": "tzurot-db-vector",
+ "namespace": "@majiayu000/claude-skill-registry/tzurot-db-vector",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tzurot-db-vector",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tzurot-db-vector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

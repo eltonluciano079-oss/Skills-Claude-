@@ -1,0 +1,15 @@
+{
+ "id": "23492041-d89f-446f-8d67-e2bfe057d1bf",
+ "name": "documentation",
+ "namespace": "@varubogu/gbf_discord_bot_rs/documentation",
+ "author": "varubogu",
+ "license": "mit",
+ "repo": "varubogu/gbf_discord_bot_rs",
+ "source_url": "https://github.com/varubogu/gbf_discord_bot_rs/tree/main/.claude/skills/documentation",
+ "raw_url": "https://raw.githubusercontent.com/varubogu/gbf_discord_bot_rs/main/.claude/skills/documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

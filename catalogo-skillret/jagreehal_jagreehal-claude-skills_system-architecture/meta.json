@@ -1,0 +1,15 @@
+{
+ "id": "044527ba-55cc-48b9-81e1-022062696907",
+ "name": "system-architecture",
+ "namespace": "@jagreehal/jagreehal-claude-skills/system-architecture",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/system-architecture",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/system-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

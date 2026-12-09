@@ -1,0 +1,15 @@
+{
+ "id": "b5e24809-b618-4b69-9b72-f8a86e7ec98f",
+ "name": "brand-yml",
+ "namespace": "@posit-dev/skills/brand-yml",
+ "author": "posit-dev",
+ "license": "mit",
+ "repo": "posit-dev/skills",
+ "source_url": "https://github.com/posit-dev/skills/tree/main/brand-yml",
+ "raw_url": "https://raw.githubusercontent.com/posit-dev/skills/main/brand-yml/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

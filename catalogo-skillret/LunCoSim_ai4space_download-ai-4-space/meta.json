@@ -1,0 +1,15 @@
+{
+ "id": "f49e4f9c-9f0f-404e-b4c7-8892b3af93cb",
+ "name": "download-ai4space",
+ "namespace": "@LunCoSim/ai4space/download-ai-4-space",
+ "author": "LunCoSim",
+ "license": "mit",
+ "repo": "LunCoSim/ai4space",
+ "source_url": "https://github.com/LunCoSim/ai4space/tree/main/skills/download-ai-4-space",
+ "raw_url": "https://raw.githubusercontent.com/LunCoSim/ai4space/main/skills/download-ai-4-space/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

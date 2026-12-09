@@ -1,0 +1,15 @@
+{
+ "id": "474d64b2-7a84-4c69-803a-7e048d4aa04e",
+ "name": "content-optimization",
+ "namespace": "@majiayu000/claude-skill-registry/content-optimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/content-optimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/content-optimization/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

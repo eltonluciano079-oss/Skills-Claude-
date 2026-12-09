@@ -1,0 +1,15 @@
+{
+ "id": "be9fe386-8883-4c51-8271-f76ad5212929",
+ "name": "inmemoria",
+ "namespace": "@majiayu000/claude-skill-registry/inmemoria",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/inmemoria",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/inmemoria/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

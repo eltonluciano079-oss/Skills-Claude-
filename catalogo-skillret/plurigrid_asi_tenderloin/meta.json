@@ -1,0 +1,15 @@
+{
+ "id": "18d5acf5-892a-48b9-80c4-60a9c1e4bf37",
+ "name": "tenderloin",
+ "namespace": "@plurigrid/asi/tenderloin",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/tenderloin",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/tenderloin/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

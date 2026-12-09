@@ -1,0 +1,15 @@
+{
+ "id": "e7f1aeb8-4c1e-4748-87ab-23a0dcd180c7",
+ "name": "identify-page-structure",
+ "namespace": "@adobe/helix-website/identify-page-structure",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/identify-page-structure",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/identify-page-structure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

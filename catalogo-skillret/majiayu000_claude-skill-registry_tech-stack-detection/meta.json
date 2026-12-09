@@ -1,0 +1,15 @@
+{
+ "id": "6cb3b860-5575-4807-a3e4-ca7943c80335",
+ "name": "tech-stack-detection",
+ "namespace": "@majiayu000/claude-skill-registry/tech-stack-detection",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/tech-stack-detection",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/tech-stack-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

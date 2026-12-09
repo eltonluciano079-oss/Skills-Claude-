@@ -1,0 +1,15 @@
+{
+ "id": "0e1b2bb1-b59d-4c31-92c3-605b179ae67a",
+ "name": "spring-boot-4x-api-documenter",
+ "namespace": "@majiayu000/claude-skill-registry/spring-boot-4x-api-documenter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/spring-boot-4x-api-documenter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/spring-boot-4x-api-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

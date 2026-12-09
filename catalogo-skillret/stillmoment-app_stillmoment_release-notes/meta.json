@@ -1,0 +1,15 @@
+{
+ "id": "4a885ad9-6577-4ae4-a845-3cf06e11dc96",
+ "name": "release-notes",
+ "namespace": "@stillmoment-app/stillmoment/release-notes",
+ "author": "stillmoment-app",
+ "license": "apache-2.0",
+ "repo": "stillmoment-app/stillmoment",
+ "source_url": "https://github.com/stillmoment-app/stillmoment/tree/main/.claude/skills/release-notes",
+ "raw_url": "https://raw.githubusercontent.com/stillmoment-app/stillmoment/main/.claude/skills/release-notes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b0333317-c90f-40f6-8d9f-39a698b6f5b9",
+ "name": "active-directory",
+ "namespace": "@djcyphers/network-copilot-cli/active-directory",
+ "author": "djcyphers",
+ "license": "mit",
+ "repo": "djcyphers/network-copilot-cli",
+ "source_url": "https://github.com/djcyphers/network-copilot-cli/tree/main/skills/active-directory",
+ "raw_url": "https://raw.githubusercontent.com/djcyphers/network-copilot-cli/main/skills/active-directory/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

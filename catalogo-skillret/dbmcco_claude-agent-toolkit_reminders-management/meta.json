@@ -1,0 +1,15 @@
+{
+ "id": "384c3847-d0c9-4236-a64c-8df7842023f8",
+ "name": "reminders-management",
+ "namespace": "@dbmcco/claude-agent-toolkit/reminders-management",
+ "author": "dbmcco",
+ "license": "mit",
+ "repo": "dbmcco/claude-agent-toolkit",
+ "source_url": "https://github.com/dbmcco/claude-agent-toolkit/tree/main/skills/reminders-management",
+ "raw_url": "https://raw.githubusercontent.com/dbmcco/claude-agent-toolkit/main/skills/reminders-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

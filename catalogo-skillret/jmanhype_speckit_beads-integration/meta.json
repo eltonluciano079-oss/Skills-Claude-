@@ -1,0 +1,15 @@
+{
+ "id": "60f2ec77-d166-492e-a435-aa02185ecb52",
+ "name": "beads-integration",
+ "namespace": "@jmanhype/speckit/beads-integration",
+ "author": "jmanhype",
+ "license": "mit",
+ "repo": "jmanhype/speckit",
+ "source_url": "https://github.com/jmanhype/speckit/tree/main/.claude/skills/beads-integration",
+ "raw_url": "https://raw.githubusercontent.com/jmanhype/speckit/main/.claude/skills/beads-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

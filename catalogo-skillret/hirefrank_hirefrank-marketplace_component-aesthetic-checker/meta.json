@@ -1,0 +1,15 @@
+{
+ "id": "dac16e98-ed39-4ac6-8ac5-42e604a5460e",
+ "name": "component-aesthetic-checker",
+ "namespace": "@hirefrank/hirefrank-marketplace/component-aesthetic-checker",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/component-aesthetic-checker",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/component-aesthetic-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "af9e1c66-c729-4426-8974-081734feb445",
+ "name": "gemini-image-generator",
+ "namespace": "@ckorhonen/claude-skills/gemini-image-generator",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/gemini-image-generator",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/gemini-image-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

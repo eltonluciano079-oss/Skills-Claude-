@@ -1,0 +1,15 @@
+{
+ "id": "4a3ee3ae-ca3e-4ffd-9f5b-8e503aa28805",
+ "name": "golang-expert",
+ "namespace": "@fjacquet/camt-csv/golang-expert",
+ "author": "fjacquet",
+ "license": "mit",
+ "repo": "fjacquet/camt-csv",
+ "source_url": "https://github.com/fjacquet/camt-csv/tree/main/.claude/skills/golang-expert",
+ "raw_url": "https://raw.githubusercontent.com/fjacquet/camt-csv/main/.claude/skills/golang-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

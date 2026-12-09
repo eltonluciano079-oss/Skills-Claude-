@@ -1,0 +1,15 @@
+{
+ "id": "bea2ebde-ce08-49d3-8ddf-e6aea5efef26",
+ "name": "Performance Optimization",
+ "namespace": "@ArieGoldkin/ai-agent-hub/performance-optimization",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

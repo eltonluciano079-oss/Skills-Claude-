@@ -1,0 +1,15 @@
+{
+ "id": "2be964c9-e2c1-4314-96f3-1531b19a8c25",
+ "name": "lcp-go-lcpd",
+ "namespace": "@YusukeShimizu/lightning-compute-protocol/lcp-go-lcpd",
+ "author": "YusukeShimizu",
+ "license": "mit",
+ "repo": "YusukeShimizu/lightning-compute-protocol",
+ "source_url": "https://github.com/YusukeShimizu/lightning-compute-protocol/tree/main/.codex/skills/lcp-go-lcpd",
+ "raw_url": "https://raw.githubusercontent.com/YusukeShimizu/lightning-compute-protocol/main/.codex/skills/lcp-go-lcpd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

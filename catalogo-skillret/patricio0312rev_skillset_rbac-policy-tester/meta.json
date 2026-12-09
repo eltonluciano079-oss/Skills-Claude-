@@ -1,0 +1,15 @@
+{
+ "id": "c72ae156-0775-48f6-b476-8db446707f99",
+ "name": "rbac-policy-tester",
+ "namespace": "@patricio0312rev/skillset/rbac-policy-tester",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/security/rbac-policy-tester",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/security/rbac-policy-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "security"
+}

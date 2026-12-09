@@ -1,0 +1,15 @@
+{
+ "id": "b880bf51-62b7-45cd-9748-714db0c97eb2",
+ "name": "FP Review",
+ "namespace": "@fiberplane/claude-code-plugins/fp-review",
+ "author": "fiberplane",
+ "license": "mit",
+ "repo": "fiberplane/claude-code-plugins",
+ "source_url": "https://github.com/fiberplane/claude-code-plugins/tree/main/fp/skills/fp-review",
+ "raw_url": "https://raw.githubusercontent.com/fiberplane/claude-code-plugins/main/fp/skills/fp-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3bea10bf-9221-4732-b45d-e139bc001b45",
+ "name": "markdown-quality",
+ "namespace": "@majiayu000/claude-skill-registry/markdown-quality",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/markdown-quality",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/markdown-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

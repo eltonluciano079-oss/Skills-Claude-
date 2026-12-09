@@ -1,0 +1,15 @@
+{
+ "id": "2f737304-c1df-4d0c-b7dc-8ccd5970e98d",
+ "name": "nanogpt-training",
+ "namespace": "@benchflow-ai/skillsbench/nanogpt-training",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/mhc-layer-impl/environment/skills/nanogpt-training",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/mhc-layer-impl/environment/skills/nanogpt-training/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

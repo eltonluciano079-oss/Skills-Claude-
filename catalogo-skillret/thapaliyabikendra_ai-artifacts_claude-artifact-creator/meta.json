@@ -1,0 +1,15 @@
+{
+ "id": "634636cd-4504-42cb-9e0d-3cb4bcc7ad82",
+ "name": "claude-artifact-creator",
+ "namespace": "@thapaliyabikendra/ai-artifacts/claude-artifact-creator",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/claude-artifact-creator",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/claude-artifact-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

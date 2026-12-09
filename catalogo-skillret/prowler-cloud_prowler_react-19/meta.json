@@ -1,0 +1,15 @@
+{
+ "id": "ec922d27-fd03-4dfb-9b68-f98610a3e7f1",
+ "name": "react-19",
+ "namespace": "@prowler-cloud/prowler/react-19",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/react-19",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/react-19/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

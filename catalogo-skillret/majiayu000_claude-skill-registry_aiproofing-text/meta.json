@@ -1,0 +1,15 @@
+{
+ "id": "5a4aec0a-9536-40c0-a0d0-f0f239969e05",
+ "name": "aiproofing-text",
+ "namespace": "@majiayu000/claude-skill-registry/aiproofing-text",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/aiproofing-text",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/aiproofing-text/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

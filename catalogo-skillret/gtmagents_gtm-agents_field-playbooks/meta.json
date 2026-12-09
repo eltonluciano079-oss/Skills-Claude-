@@ -1,0 +1,15 @@
+{
+ "id": "6fd7d951-d2a8-4f0f-b8f0-dce8ea29e0e1",
+ "name": "field-playbooks",
+ "namespace": "@gtmagents/gtm-agents/field-playbooks",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/event-marketing/skills/field-playbooks",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/event-marketing/skills/field-playbooks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

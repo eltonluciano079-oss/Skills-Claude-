@@ -1,0 +1,15 @@
+{
+ "id": "6ce4ddf2-3152-40f9-befd-53d4eb1ba568",
+ "name": "api-endpoint",
+ "namespace": "@dsayling/opengov-sdk/api-endpoint",
+ "author": "dsayling",
+ "license": "mit",
+ "repo": "dsayling/opengov-sdk",
+ "source_url": "https://github.com/dsayling/opengov-sdk/tree/main/.claude/skills/api-endpoint",
+ "raw_url": "https://raw.githubusercontent.com/dsayling/opengov-sdk/main/.claude/skills/api-endpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2d5278db-fa34-4435-984d-94e953d838bb",
+ "name": "frontend-qc",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-qc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/frontend-qc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/frontend-qc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2bd1aa35-ef7d-4ab4-888c-23de50b913fc",
+ "name": "eve-esi-api",
+ "namespace": "@ocn/zk-activity/eve-esi-api",
+ "author": "ocn",
+ "license": "mit",
+ "repo": "ocn/zk-activity",
+ "source_url": "https://github.com/ocn/zk-activity/tree/main/.claude/skills/eve-esi-api",
+ "raw_url": "https://raw.githubusercontent.com/ocn/zk-activity/main/.claude/skills/eve-esi-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

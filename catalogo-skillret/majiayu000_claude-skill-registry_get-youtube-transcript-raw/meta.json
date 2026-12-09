@@ -1,0 +1,15 @@
+{
+ "id": "dd373097-c17a-4802-83e1-807ababc1b35",
+ "name": "get-youtube-transcript-raw",
+ "namespace": "@majiayu000/claude-skill-registry/get-youtube-transcript-raw",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/get-youtube-transcript-raw",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/get-youtube-transcript-raw/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

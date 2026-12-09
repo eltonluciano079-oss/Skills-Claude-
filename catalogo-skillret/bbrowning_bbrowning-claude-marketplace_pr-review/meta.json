@@ -1,0 +1,15 @@
+{
+ "id": "52a9e56f-4be4-4808-8f4b-6d0eb795da6a",
+ "name": "Reviewing Pull Requests",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/pr-review",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/pr-review",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a1299c1e-12ab-44af-a931-d7fa0254de10",
+ "name": "brainstorming",
+ "namespace": "@obra/superpowers/brainstorming",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers",
+ "source_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

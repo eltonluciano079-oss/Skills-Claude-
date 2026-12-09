@@ -1,0 +1,15 @@
+{
+ "id": "05456135-c32a-4219-83ba-da1d3d7d79ef",
+ "name": "betterstack",
+ "namespace": "@TerminalSkills/skills/betterstack",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/betterstack",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/betterstack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

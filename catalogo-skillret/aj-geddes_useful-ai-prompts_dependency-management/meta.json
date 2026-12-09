@@ -1,0 +1,15 @@
+{
+ "id": "71dc3841-77d6-4591-8d05-7313484d30a3",
+ "name": "dependency-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/dependency-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/dependency-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/dependency-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

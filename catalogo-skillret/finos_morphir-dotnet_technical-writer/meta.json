@@ -1,0 +1,15 @@
+{
+ "id": "2066698a-3569-4509-aed6-817bc25eacee",
+ "name": "technical-writer",
+ "namespace": "@finos/morphir-dotnet/technical-writer",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir-dotnet",
+ "source_url": "https://github.com/finos/morphir-dotnet/tree/main/.claude/skills/technical-writer",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir-dotnet/main/.claude/skills/technical-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

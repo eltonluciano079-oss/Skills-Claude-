@@ -1,0 +1,15 @@
+{
+ "id": "2943d368-7649-456f-81fa-2084d18a9eb6",
+ "name": "bluesky",
+ "namespace": "@maragudk/skills/bluesky",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/bluesky",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/bluesky/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fb816144-51ea-4ee4-85b7-0feeb233479c",
+ "name": "discover-tui",
+ "namespace": "@majiayu000/claude-skill-registry/discover-tui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/discover-tui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/discover-tui/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

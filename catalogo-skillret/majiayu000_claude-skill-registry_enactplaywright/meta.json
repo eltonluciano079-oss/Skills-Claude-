@@ -1,0 +1,15 @@
+{
+ "id": "91710bca-2cfb-4371-8923-493e5d035e8d",
+ "name": "enact/playwright",
+ "namespace": "@majiayu000/claude-skill-registry/enactplaywright",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/enactplaywright",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/enactplaywright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

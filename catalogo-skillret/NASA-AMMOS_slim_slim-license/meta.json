@@ -1,0 +1,15 @@
+{
+ "id": "24ccb776-00c7-43eb-a8cb-ae6333a8f11f",
+ "name": "slim-license",
+ "namespace": "@NASA-AMMOS/slim/slim-license",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-license",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-license/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

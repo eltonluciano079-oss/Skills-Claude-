@@ -1,0 +1,15 @@
+{
+ "id": "3a464f4b-8f9d-456a-bfd4-769d510333c8",
+ "name": "managing-server-vs-client-boundaries",
+ "namespace": "@djankies/claude-configs/managing-server-vs-client-boundaries",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/managing-server-vs-client-boundaries",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/managing-server-vs-client-boundaries/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

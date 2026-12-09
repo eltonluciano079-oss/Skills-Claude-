@@ -1,0 +1,15 @@
+{
+ "id": "b2161437-8245-4384-a5ad-43c38338297c",
+ "name": "milestone-manager",
+ "namespace": "@majiayu000/claude-skill-registry/milestone-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/milestone-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/milestone-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

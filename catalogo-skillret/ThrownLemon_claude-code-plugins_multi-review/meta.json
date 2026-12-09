@@ -1,0 +1,15 @@
+{
+ "id": "3a3e86b1-c703-4f88-991e-462adae3253e",
+ "name": "multi-review",
+ "namespace": "@ThrownLemon/claude-code-plugins/multi-review",
+ "author": "ThrownLemon",
+ "license": "mit",
+ "repo": "ThrownLemon/claude-code-plugins",
+ "source_url": "https://github.com/ThrownLemon/claude-code-plugins/tree/main/plugins/multi-ai-review/skills/multi-review",
+ "raw_url": "https://raw.githubusercontent.com/ThrownLemon/claude-code-plugins/main/plugins/multi-ai-review/skills/multi-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

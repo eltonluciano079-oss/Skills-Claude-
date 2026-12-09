@@ -1,0 +1,15 @@
+{
+ "id": "2be31ca8-d2a4-435e-81e5-0353791b3ddc",
+ "name": "code-researcher",
+ "namespace": "@galz10/pickle-rick-extension/code-researcher",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/code-researcher",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/code-researcher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

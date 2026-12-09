@@ -1,0 +1,15 @@
+{
+ "id": "55cbb051-20c8-49f8-b713-4fb12e9dbf69",
+ "name": "a11y",
+ "namespace": "@Higashi-Kota/drawing-explorer/a11y",
+ "author": "Higashi-Kota",
+ "license": "mit",
+ "repo": "Higashi-Kota/drawing-explorer",
+ "source_url": "https://github.com/Higashi-Kota/drawing-explorer/tree/main/.claude/skills/a11y",
+ "raw_url": "https://raw.githubusercontent.com/Higashi-Kota/drawing-explorer/main/.claude/skills/a11y/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

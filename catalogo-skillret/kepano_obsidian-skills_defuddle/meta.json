@@ -1,0 +1,15 @@
+{
+ "id": "c3643d2f-8ed4-4761-a6c5-f3c069debc5d",
+ "name": "defuddle",
+ "namespace": "@kepano/obsidian-skills/defuddle",
+ "author": "kepano",
+ "license": "mit",
+ "repo": "kepano/obsidian-skills",
+ "source_url": "https://github.com/kepano/obsidian-skills/tree/main/skills/defuddle",
+ "raw_url": "https://raw.githubusercontent.com/kepano/obsidian-skills/main/skills/defuddle/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

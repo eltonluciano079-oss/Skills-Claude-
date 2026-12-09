@@ -1,0 +1,15 @@
+{
+ "id": "99a22602-db50-48ad-991d-fb16540580b5",
+ "name": "Ark Install",
+ "namespace": "@majiayu000/claude-skill-registry/ark-install",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ark-install",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ark-install/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

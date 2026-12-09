@@ -1,0 +1,15 @@
+{
+ "id": "1ff27b2a-5a91-495e-826d-aeec47b68e7c",
+ "name": "ralph-loop-setup",
+ "namespace": "@MarioGiancini/ralph-loop-setup/ralph-loop-setup",
+ "author": "MarioGiancini",
+ "license": "mit",
+ "repo": "MarioGiancini/ralph-loop-setup",
+ "source_url": "https://github.com/MarioGiancini/ralph-loop-setup/tree/main/skills/ralph-loop-setup",
+ "raw_url": "https://raw.githubusercontent.com/MarioGiancini/ralph-loop-setup/main/skills/ralph-loop-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

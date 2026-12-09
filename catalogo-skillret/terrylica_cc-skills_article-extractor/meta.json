@@ -1,0 +1,15 @@
+{
+ "id": "608f6b43-7d9a-403d-82a7-5ddb0c58462f",
+ "name": "article-extractor",
+ "namespace": "@terrylica/cc-skills/article-extractor",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/mql5/skills/article-extractor",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/mql5/skills/article-extractor/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

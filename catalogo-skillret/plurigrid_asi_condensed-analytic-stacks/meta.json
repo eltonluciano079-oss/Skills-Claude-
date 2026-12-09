@@ -1,0 +1,15 @@
+{
+ "id": "c2241a26-a579-43d7-a87a-db5ce02f8e5d",
+ "name": "condensed-analytic-stacks",
+ "namespace": "@plurigrid/asi/condensed-analytic-stacks",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/condensed-analytic-stacks",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/condensed-analytic-stacks/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "86546cba-407e-4faf-b5b1-78d1740164f1",
+ "name": "distribution-checklist",
+ "namespace": "@gtmagents/gtm-agents/distribution-checklist",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/content-pipeline-orchestration/skills/distribution-checklist",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/content-pipeline-orchestration/skills/distribution-checklist/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6bac4a06-f5a1-46d0-90f2-5e41d8695264",
+ "name": "mcp-chaining",
+ "namespace": "@parcadei/Continuous-Claude-v3/mcp-chaining",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/mcp-chaining",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/mcp-chaining/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6dfb1c6b-224e-4884-ac52-8b9b63fa98b1",
+ "name": "teacher",
+ "namespace": "@majiayu000/claude-skill-registry/teacher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/teacher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/teacher/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5afd9cc8-27aa-438f-95f8-74182a5cc0b2",
+ "name": "omg",
+ "namespace": "@mcclowes/omg/omg",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/omg",
+ "source_url": "https://github.com/mcclowes/omg/tree/main/.claude/skills/omg",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/omg/main/.claude/skills/omg/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

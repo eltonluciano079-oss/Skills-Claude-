@@ -1,0 +1,15 @@
+{
+ "id": "05a3799b-99bf-478b-a8f7-a83fed313f0f",
+ "name": "refactor-legacy-code",
+ "namespace": "@aj-geddes/useful-ai-prompts/refactor-legacy-code",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/refactor-legacy-code",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/refactor-legacy-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

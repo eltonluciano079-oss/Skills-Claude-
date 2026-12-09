@@ -1,0 +1,15 @@
+{
+ "id": "5062bb5d-ccd1-48d2-a6d8-e9e360baf6a9",
+ "name": "chess-commentator",
+ "namespace": "@pilipolio/chess-sandbox/chess-commentator",
+ "author": "pilipolio",
+ "license": "mit",
+ "repo": "pilipolio/chess-sandbox",
+ "source_url": "https://github.com/pilipolio/chess-sandbox/tree/main/.claude/skills/chess-commentator",
+ "raw_url": "https://raw.githubusercontent.com/pilipolio/chess-sandbox/main/.claude/skills/chess-commentator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6b7c7bf2-e5c7-4131-93ff-9d12b79c6fb1",
+ "name": "ctx:worktree",
+ "namespace": "@Shakes-tzd/contextune/git-worktree-master",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/skills/git-worktree-master",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/skills/git-worktree-master/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

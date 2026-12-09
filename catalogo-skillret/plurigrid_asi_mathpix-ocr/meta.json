@@ -1,0 +1,15 @@
+{
+ "id": "48390ae6-7e3e-4bd4-8109-ade67d8fa965",
+ "name": "mathpix-ocr",
+ "namespace": "@plurigrid/asi/mathpix-ocr",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/mathpix-ocr",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/mathpix-ocr/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bc8d35ab-8e0c-4b7e-93ac-9bdf049bd91a",
+ "name": "managing-subagents",
+ "namespace": "@thoeltig/claude-code-toolkit/managing-subagents",
+ "author": "thoeltig",
+ "license": "mit",
+ "repo": "thoeltig/claude-code-toolkit",
+ "source_url": "https://github.com/thoeltig/claude-code-toolkit/tree/develop/plugins/claude-code-capabilities/skills/managing-subagents",
+ "raw_url": "https://raw.githubusercontent.com/thoeltig/claude-code-toolkit/develop/plugins/claude-code-capabilities/skills/managing-subagents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

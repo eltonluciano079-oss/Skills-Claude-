@@ -1,0 +1,15 @@
+{
+ "id": "8feba87d-e41f-4c7c-9eee-79d5a4750789",
+ "name": "deep-researcher",
+ "namespace": "@Karanjot786/agent-skills-cli/deep-researcher",
+ "author": "Karanjot786",
+ "license": "mit",
+ "repo": "Karanjot786/agent-skills-cli",
+ "source_url": "https://github.com/Karanjot786/agent-skills-cli/tree/main/skills/deep-researcher",
+ "raw_url": "https://raw.githubusercontent.com/Karanjot786/agent-skills-cli/main/skills/deep-researcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

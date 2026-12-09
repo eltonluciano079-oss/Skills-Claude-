@@ -1,0 +1,15 @@
+{
+ "id": "a7185f44-418e-4ea6-8814-1f4795927b69",
+ "name": "rails-conventions",
+ "namespace": "@bastos/ruby-plugin-marketplace/rails-conventions",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/ruby-plugin-marketplace",
+ "source_url": "https://github.com/bastos/ruby-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/rails-conventions",
+ "raw_url": "https://raw.githubusercontent.com/bastos/ruby-plugin-marketplace/main/plugins/ruby-on-rails/skills/rails-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a2982238-3ced-4128-82fc-f01eed7b13d2",
+ "name": "composewebview-documentation",
+ "namespace": "@majiayu000/claude-skill-registry/composewebview-documentation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/composewebview-documentation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/composewebview-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

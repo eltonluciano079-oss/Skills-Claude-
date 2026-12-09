@@ -1,0 +1,15 @@
+{
+ "id": "91f2e3f6-a1d6-4652-8944-67fdd28854fa",
+ "name": "Using Git Worktrees",
+ "namespace": "@obra/superpowers-skills/using-git-worktrees",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers-skills",
+ "source_url": "https://github.com/obra/superpowers-skills/tree/main/skills/collaboration/using-git-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers-skills/main/skills/collaboration/using-git-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

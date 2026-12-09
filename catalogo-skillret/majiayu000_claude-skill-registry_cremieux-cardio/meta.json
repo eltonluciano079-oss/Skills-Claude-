@@ -1,0 +1,15 @@
+{
+ "id": "41803039-e6d5-48b1-9264-fa0490e27872",
+ "name": "cremieux-cardio",
+ "namespace": "@majiayu000/claude-skill-registry/cremieux-cardio",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cremieux-cardio",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cremieux-cardio/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

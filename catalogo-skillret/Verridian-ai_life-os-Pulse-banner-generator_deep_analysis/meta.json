@@ -1,0 +1,15 @@
+{
+ "id": "b4fb6855-d665-4ffb-b7d0-91476e0656ac",
+ "name": "Deep Analysis",
+ "namespace": "@Verridian-ai/life-os-Pulse-banner-generator/deep_analysis",
+ "author": "Verridian-ai",
+ "license": "apache-2.0",
+ "repo": "Verridian-ai/life-os-Pulse-banner-generator",
+ "source_url": "https://github.com/Verridian-ai/life-os-Pulse-banner-generator/tree/main/.claude/skills/deep_analysis",
+ "raw_url": "https://raw.githubusercontent.com/Verridian-ai/life-os-Pulse-banner-generator/main/.claude/skills/deep_analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

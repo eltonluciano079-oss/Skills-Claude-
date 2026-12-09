@@ -1,0 +1,15 @@
+{
+ "id": "c2aa5f38-5e4f-498a-b1c5-c5b15e29924a",
+ "name": "unity-editor-imgui-design",
+ "namespace": "@akiojin/unity-mcp-server/unity-editor-imgui-design",
+ "author": "akiojin",
+ "license": "mit",
+ "repo": "akiojin/unity-mcp-server",
+ "source_url": "https://github.com/akiojin/unity-mcp-server/tree/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-editor-imgui-design",
+ "raw_url": "https://raw.githubusercontent.com/akiojin/unity-mcp-server/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-editor-imgui-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

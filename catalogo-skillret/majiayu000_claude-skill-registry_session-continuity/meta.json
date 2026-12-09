@@ -1,0 +1,15 @@
+{
+ "id": "3151f066-3343-4f7e-854d-102326ca8490",
+ "name": "session-continuity",
+ "namespace": "@majiayu000/claude-skill-registry/session-continuity",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/session-continuity",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/session-continuity/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

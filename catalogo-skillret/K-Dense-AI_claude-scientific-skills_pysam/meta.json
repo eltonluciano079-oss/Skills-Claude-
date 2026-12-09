@@ -1,0 +1,15 @@
+{
+ "id": "226a4585-4faa-4306-9474-ebba69e0dce0",
+ "name": "pysam",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/pysam",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pysam",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/pysam/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

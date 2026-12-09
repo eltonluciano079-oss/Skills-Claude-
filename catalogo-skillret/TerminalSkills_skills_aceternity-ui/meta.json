@@ -1,0 +1,15 @@
+{
+ "id": "5e58670f-deb3-46d4-b352-7d5a3ef1ecf6",
+ "name": "aceternity-ui",
+ "namespace": "@TerminalSkills/skills/aceternity-ui",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/aceternity-ui",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/aceternity-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

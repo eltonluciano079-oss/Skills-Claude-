@@ -1,0 +1,15 @@
+{
+ "id": "9aafec8f-89dd-4324-b274-b88764161039",
+ "name": "figma-screenshot-extractor",
+ "namespace": "@majiayu000/claude-skill-registry/figma-screenshot-extractor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/figma-screenshot-extractor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/figma-screenshot-extractor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

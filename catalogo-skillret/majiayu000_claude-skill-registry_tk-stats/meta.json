@@ -1,0 +1,15 @@
+{
+ "id": "05e91f62-740e-45f2-b421-efe8386b805d",
+ "name": "tk-stats",
+ "namespace": "@majiayu000/claude-skill-registry/tk-stats",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/tk-stats",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/tk-stats/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

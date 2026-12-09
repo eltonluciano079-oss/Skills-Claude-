@@ -1,0 +1,15 @@
+{
+ "id": "3b0b181a-f379-45fb-90df-ecb0b41e04c9",
+ "name": "development-workflow-standards",
+ "namespace": "@ms2sato/agent-console/development-workflow-standards",
+ "author": "ms2sato",
+ "license": "mit",
+ "repo": "ms2sato/agent-console",
+ "source_url": "https://github.com/ms2sato/agent-console/tree/main/.claude/skills/development-workflow-standards",
+ "raw_url": "https://raw.githubusercontent.com/ms2sato/agent-console/main/.claude/skills/development-workflow-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

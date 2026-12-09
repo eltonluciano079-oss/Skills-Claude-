@@ -1,0 +1,15 @@
+{
+ "id": "e80d5b9f-c48c-4624-be4c-e3cbba2ead15",
+ "name": "interior-design-expert",
+ "namespace": "@erichowens/some_claude_skills/interior-design-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/interior-design-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/interior-design-expert/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "product_design"
+}

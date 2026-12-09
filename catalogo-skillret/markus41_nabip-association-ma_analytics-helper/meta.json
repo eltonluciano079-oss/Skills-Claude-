@@ -1,0 +1,15 @@
+{
+ "id": "88765916-72a5-4f04-af56-5eb8a1a7aa83",
+ "name": "analytics-helper",
+ "namespace": "@markus41/nabip-association-ma/analytics-helper",
+ "author": "markus41",
+ "license": "mit",
+ "repo": "markus41/nabip-association-ma",
+ "source_url": "https://github.com/markus41/nabip-association-ma/tree/main/.claude/skills/analytics-helper",
+ "raw_url": "https://raw.githubusercontent.com/markus41/nabip-association-ma/main/.claude/skills/analytics-helper/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

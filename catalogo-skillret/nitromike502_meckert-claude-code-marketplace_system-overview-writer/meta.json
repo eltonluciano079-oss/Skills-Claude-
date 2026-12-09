@@ -1,0 +1,15 @@
+{
+ "id": "ce152c96-46b7-43b6-8465-323b179bf092",
+ "name": "system-overview-writer",
+ "namespace": "@nitromike502/meckert-claude-code-marketplace/system-overview-writer",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/meckert-claude-code-marketplace",
+ "source_url": "https://github.com/nitromike502/meckert-claude-code-marketplace/tree/main/plugins/docs-management/skills/system-overview-writer",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/meckert-claude-code-marketplace/main/plugins/docs-management/skills/system-overview-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "52993666-5f64-413a-8b1a-8dd995c9bc07",
+ "name": "human-voice",
+ "namespace": "@zircote/human-voice/human-voice",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/human-voice",
+ "source_url": "https://github.com/zircote/human-voice/tree/main/skills/human-voice",
+ "raw_url": "https://raw.githubusercontent.com/zircote/human-voice/main/skills/human-voice/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

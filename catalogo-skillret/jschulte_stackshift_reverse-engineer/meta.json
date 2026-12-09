@@ -1,0 +1,15 @@
+{
+ "id": "22a3c23e-b8a9-4066-b7b8-a14c66830f39",
+ "name": "reverse-engineer",
+ "namespace": "@jschulte/stackshift/reverse-engineer",
+ "author": "jschulte",
+ "license": "mit",
+ "repo": "jschulte/stackshift",
+ "source_url": "https://github.com/jschulte/stackshift/tree/main/skills/reverse-engineer",
+ "raw_url": "https://raw.githubusercontent.com/jschulte/stackshift/main/skills/reverse-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

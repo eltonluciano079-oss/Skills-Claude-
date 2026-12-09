@@ -1,0 +1,15 @@
+{
+ "id": "f1571011-8d8d-4bcc-ae49-5038d1f5471c",
+ "name": "raise-negotiation-prep",
+ "namespace": "@OneWave-AI/claude-skills/raise-negotiation-prep",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/raise-negotiation-prep",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/raise-negotiation-prep/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

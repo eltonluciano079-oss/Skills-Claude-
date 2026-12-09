@@ -1,0 +1,15 @@
+{
+ "id": "790b0880-828d-412c-b0a8-99a81e337116",
+ "name": "mvp-case-builder",
+ "namespace": "@OneWave-AI/claude-skills/mvp-case-builder",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/mvp-case-builder",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/mvp-case-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

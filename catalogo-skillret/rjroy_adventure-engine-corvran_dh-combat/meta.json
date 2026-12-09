@@ -1,0 +1,15 @@
+{
+ "id": "4ced62a1-e6f1-478d-a087-6845ea4ac45f",
+ "name": "dh-combat",
+ "namespace": "@rjroy/adventure-engine-corvran/dh-combat",
+ "author": "rjroy",
+ "license": "mit",
+ "repo": "rjroy/adventure-engine-corvran",
+ "source_url": "https://github.com/rjroy/adventure-engine-corvran/tree/master/daggerheart-system/skills/dh-combat",
+ "raw_url": "https://raw.githubusercontent.com/rjroy/adventure-engine-corvran/master/daggerheart-system/skills/dh-combat/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

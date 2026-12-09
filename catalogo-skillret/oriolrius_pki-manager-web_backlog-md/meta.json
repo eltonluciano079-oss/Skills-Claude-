@@ -1,0 +1,15 @@
+{
+ "id": "2d77f27d-8775-4b79-9fb2-b5327ded89fe",
+ "name": "Backlog.md",
+ "namespace": "@oriolrius/pki-manager-web/backlog-md",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/backlog-md",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/backlog-md/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

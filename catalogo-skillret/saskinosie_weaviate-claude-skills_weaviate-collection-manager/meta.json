@@ -1,0 +1,15 @@
+{
+ "id": "4efa82d2-cd20-44b8-89cf-9d9a430991c1",
+ "name": "weaviate-collection-manager",
+ "namespace": "@saskinosie/weaviate-claude-skills/weaviate-collection-manager",
+ "author": "saskinosie",
+ "license": "mit",
+ "repo": "saskinosie/weaviate-claude-skills",
+ "source_url": "https://github.com/saskinosie/weaviate-claude-skills/tree/main/weaviate-collection-manager",
+ "raw_url": "https://raw.githubusercontent.com/saskinosie/weaviate-claude-skills/main/weaviate-collection-manager/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

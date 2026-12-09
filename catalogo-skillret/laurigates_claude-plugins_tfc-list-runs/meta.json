@@ -1,0 +1,15 @@
+{
+ "id": "edfa2b47-f7ea-4b92-bc9f-2dca58f3a616",
+ "name": "tfc-list-runs",
+ "namespace": "@laurigates/claude-plugins/tfc-list-runs",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/terraform-plugin/skills/tfc-list-runs",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/terraform-plugin/skills/tfc-list-runs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

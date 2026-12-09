@@ -1,0 +1,15 @@
+{
+ "id": "52d1fe39-e172-4670-8ab0-e957dffb8cfc",
+ "name": "transferring-files",
+ "namespace": "@trilwu/secskills/file-transfer-techniques",
+ "author": "trilwu",
+ "license": "mit",
+ "repo": "trilwu/secskills",
+ "source_url": "https://github.com/trilwu/secskills/tree/main/secskills/skills/file-transfer-techniques",
+ "raw_url": "https://raw.githubusercontent.com/trilwu/secskills/main/secskills/skills/file-transfer-techniques/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "security"
+}

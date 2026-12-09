@@ -1,0 +1,15 @@
+{
+ "id": "050db6c3-8586-474d-ba90-e28d82a3dfe3",
+ "name": "refactor",
+ "namespace": "@solatis/claude-config/refactor",
+ "author": "solatis",
+ "license": "mit",
+ "repo": "solatis/claude-config",
+ "source_url": "https://github.com/solatis/claude-config/tree/main/skills/refactor",
+ "raw_url": "https://raw.githubusercontent.com/solatis/claude-config/main/skills/refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

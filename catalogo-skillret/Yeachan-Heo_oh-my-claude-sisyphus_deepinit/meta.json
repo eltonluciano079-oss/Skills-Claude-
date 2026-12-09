@@ -1,0 +1,15 @@
+{
+ "id": "6397466c-da74-4d4f-a587-f5df05ed5d1b",
+ "name": "deepinit",
+ "namespace": "@Yeachan-Heo/oh-my-claude-sisyphus/deepinit",
+ "author": "Yeachan-Heo",
+ "license": "mit",
+ "repo": "Yeachan-Heo/oh-my-claude-sisyphus",
+ "source_url": "https://github.com/Yeachan-Heo/oh-my-claude-sisyphus/tree/main/skills/deepinit",
+ "raw_url": "https://raw.githubusercontent.com/Yeachan-Heo/oh-my-claude-sisyphus/main/skills/deepinit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

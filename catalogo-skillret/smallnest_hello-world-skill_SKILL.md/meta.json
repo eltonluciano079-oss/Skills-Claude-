@@ -1,0 +1,15 @@
+{
+ "id": "857aee01-ab46-4c82-9711-b51b07afd6c9",
+ "name": "hello-world",
+ "namespace": "@smallnest/hello-world-skill/SKILL.md",
+ "author": "smallnest",
+ "license": "mit",
+ "repo": "smallnest/hello-world-skill",
+ "source_url": "https://github.com/smallnest/hello-world-skill/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/smallnest/hello-world-skill/master/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

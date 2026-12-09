@@ -1,0 +1,15 @@
+{
+ "id": "026a3c9b-325f-44cb-8b68-820a2923e8df",
+ "name": "project-planner",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/project-planner",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/project-planner",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/project-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

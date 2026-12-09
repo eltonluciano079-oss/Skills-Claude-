@@ -1,0 +1,15 @@
+{
+ "id": "0b67431a-f64a-42ee-bd1e-0ae34a54515f",
+ "name": "i18n-automation",
+ "namespace": "@DNYoussef/ai-chrome-extension/i18n-automation",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/i18n-automation",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/i18n-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "web_frontend"
+}

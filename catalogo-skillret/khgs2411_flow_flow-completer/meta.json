@@ -1,0 +1,15 @@
+{
+ "id": "536cd7e4-a94d-468f-aab9-a80c23a309d6",
+ "name": "flow-completer",
+ "namespace": "@khgs2411/flow/flow-completer",
+ "author": "khgs2411",
+ "license": "mit",
+ "repo": "khgs2411/flow",
+ "source_url": "https://github.com/khgs2411/flow/tree/master/framework/skills/flow-completer",
+ "raw_url": "https://raw.githubusercontent.com/khgs2411/flow/master/framework/skills/flow-completer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

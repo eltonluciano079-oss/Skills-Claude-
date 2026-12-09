@@ -1,0 +1,15 @@
+{
+ "id": "23b75a68-8345-442b-9ddd-34ef3ef00c31",
+ "name": "youtube-rl-tracker",
+ "namespace": "@different-ai/agent-bank/youtube-rl-tracker",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/youtube-rl-tracker",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/youtube-rl-tracker/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

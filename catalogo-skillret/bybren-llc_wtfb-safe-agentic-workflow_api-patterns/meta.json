@@ -1,0 +1,15 @@
+{
+ "id": "e434213c-fcfa-4979-afbf-64031593c078",
+ "name": "api-patterns",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/api-patterns",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/api-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/api-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2103e71e-a8c5-4b8e-baa6-4a5aea484331",
+ "name": "e2e-testing",
+ "namespace": "@codename-co/devs/e2e-testing",
+ "author": "codename-co",
+ "license": "mit",
+ "repo": "codename-co/devs",
+ "source_url": "https://github.com/codename-co/devs/tree/main/.github/skills/e2e-testing",
+ "raw_url": "https://raw.githubusercontent.com/codename-co/devs/main/.github/skills/e2e-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

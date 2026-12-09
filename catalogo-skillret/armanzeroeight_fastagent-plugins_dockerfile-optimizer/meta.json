@@ -1,0 +1,15 @@
+{
+ "id": "f01868bc-b30f-4e10-8aaf-e88024a975f9",
+ "name": "dockerfile-optimizer",
+ "namespace": "@armanzeroeight/fastagent-plugins/dockerfile-optimizer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/docker-toolkit/skills/dockerfile-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/docker-toolkit/skills/dockerfile-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "refactor",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "83017a2d-7021-40a4-9262-7cd4d58ac39e",
+ "name": "gemini-blog",
+ "namespace": "@sgcarstrends/sgcarstrends/gemini-blog",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/gemini-blog",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/gemini-blog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

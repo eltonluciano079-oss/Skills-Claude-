@@ -1,0 +1,15 @@
+{
+ "id": "c00e21ef-1452-455e-b33b-c2b6ab794eed",
+ "name": "dev-orchestration",
+ "namespace": "@topstolenname/agisa_sac/dev-orchestration",
+ "author": "topstolenname",
+ "license": "mit",
+ "repo": "topstolenname/agisa_sac",
+ "source_url": "https://github.com/topstolenname/agisa_sac/tree/main/.claude/Skills/dev-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/topstolenname/agisa_sac/main/.claude/Skills/dev-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

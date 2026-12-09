@@ -1,0 +1,15 @@
+{
+ "id": "99802f67-2111-417b-9455-ffb3b6a9a9f1",
+ "name": "hera",
+ "namespace": "@XiaoMi/mone/hera",
+ "author": "XiaoMi",
+ "license": "apache-2.0",
+ "repo": "XiaoMi/mone",
+ "source_url": "https://github.com/XiaoMi/mone/tree/master/jcommon/mcp/mcp-hera-analysis/.claude/skills/hera",
+ "raw_url": "https://raw.githubusercontent.com/XiaoMi/mone/master/jcommon/mcp/mcp-hera-analysis/.claude/skills/hera/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

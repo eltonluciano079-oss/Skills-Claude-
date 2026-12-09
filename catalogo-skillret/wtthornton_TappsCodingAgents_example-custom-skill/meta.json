@@ -1,0 +1,15 @@
+{
+ "id": "9954675c-0d98-4ac1-b0c3-b9782ec68851",
+ "name": "example-custom-skill",
+ "namespace": "@wtthornton/TappsCodingAgents/example-custom-skill",
+ "author": "wtthornton",
+ "license": "mit",
+ "repo": "wtthornton/TappsCodingAgents",
+ "source_url": "https://github.com/wtthornton/TappsCodingAgents/tree/main/.claude/skills/example-custom-skill",
+ "raw_url": "https://raw.githubusercontent.com/wtthornton/TappsCodingAgents/main/.claude/skills/example-custom-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2c7e8463-35fe-43ec-b408-39e6d2e57b9a",
+ "name": "nextjs-developer",
+ "namespace": "@Jeffallan/claude-skills/nextjs-developer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/nextjs-developer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/nextjs-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

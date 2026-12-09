@@ -1,0 +1,15 @@
+{
+ "id": "e1f760fa-abc3-4bf2-99bf-4a3cd490b640",
+ "name": "resume-session",
+ "namespace": "@Smith-Happens/xlightsfpptester/resume-session.SKILL.md",
+ "author": "Smith-Happens",
+ "license": "mit",
+ "repo": "Smith-Happens/xlightsfpptester",
+ "source_url": "https://github.com/Smith-Happens/xlightsfpptester/tree/claude/create-new-codebase-cIo6g/skills/resume-session.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Smith-Happens/xlightsfpptester/claude/create-new-codebase-cIo6g/skills/resume-session.SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

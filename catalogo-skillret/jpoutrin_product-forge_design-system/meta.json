@@ -1,0 +1,15 @@
+{
+ "id": "0f0ecdd2-454e-4d41-b3a8-c4f5d6632f9c",
+ "name": "design-system",
+ "namespace": "@jpoutrin/product-forge/design-system",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/design-system",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8cbff3ee-1dcf-4232-9374-6f0ba86cf513",
+ "name": "debugging-websocket-issues",
+ "namespace": "@AgentWorkforce/relay/debugging-websocket-issues",
+ "author": "AgentWorkforce",
+ "license": "apache-2.0",
+ "repo": "AgentWorkforce/relay",
+ "source_url": "https://github.com/AgentWorkforce/relay/tree/main/.claude/skills/debugging-websocket-issues",
+ "raw_url": "https://raw.githubusercontent.com/AgentWorkforce/relay/main/.claude/skills/debugging-websocket-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

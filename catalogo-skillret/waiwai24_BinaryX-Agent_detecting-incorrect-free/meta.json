@@ -1,0 +1,15 @@
+{
+ "id": "0e8dc3b9-e9bb-48a6-9c89-2d51045e6fd9",
+ "name": "detecting-incorrect-free",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-incorrect-free",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-incorrect-free",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-incorrect-free/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

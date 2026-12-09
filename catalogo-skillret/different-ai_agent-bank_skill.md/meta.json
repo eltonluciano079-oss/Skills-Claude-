@@ -1,0 +1,15 @@
+{
+ "id": "9ce9b1ec-66d6-4d56-be5b-f12d0a90654d",
+ "name": "ai-sdk",
+ "namespace": "@different-ai/agent-bank/skill.md",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/ai-sdk/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/ai-sdk/skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

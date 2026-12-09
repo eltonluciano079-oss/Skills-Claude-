@@ -1,0 +1,15 @@
+{
+ "id": "389b3790-66d3-414b-9e1f-3d800e7679d6",
+ "name": "deckrd",
+ "namespace": "@aglabo/deckrd/deckrd",
+ "author": "aglabo",
+ "license": "mit",
+ "repo": "aglabo/deckrd",
+ "source_url": "https://github.com/aglabo/deckrd/tree/main/plugins/deckrd/skills/deckrd",
+ "raw_url": "https://raw.githubusercontent.com/aglabo/deckrd/main/plugins/deckrd/skills/deckrd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

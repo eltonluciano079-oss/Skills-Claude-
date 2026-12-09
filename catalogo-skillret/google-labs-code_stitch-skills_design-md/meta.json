@@ -1,0 +1,15 @@
+{
+ "id": "cacf5570-4297-44cb-a10f-ad6fc5a4868f",
+ "name": "design-md",
+ "namespace": "@google-labs-code/stitch-skills/design-md",
+ "author": "google-labs-code",
+ "license": "apache-2.0",
+ "repo": "google-labs-code/stitch-skills",
+ "source_url": "https://github.com/google-labs-code/stitch-skills/tree/main/skills/design-md",
+ "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/skills/design-md/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

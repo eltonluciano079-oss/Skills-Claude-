@@ -1,0 +1,15 @@
+{
+ "id": "3dc6bb42-c1db-488b-bda0-fbb9bec35102",
+ "name": "api-contract-validator",
+ "namespace": "@j0KZ/mcp-agents/api-contract-validator",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/api-contract-validator",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/api-contract-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

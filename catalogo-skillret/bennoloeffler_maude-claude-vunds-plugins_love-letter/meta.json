@@ -1,0 +1,15 @@
+{
+ "id": "13be2827-8fcb-4971-95b8-61d15d0818d0",
+ "name": "love-letter",
+ "namespace": "@bennoloeffler/maude-claude-vunds-plugins/love-letter",
+ "author": "bennoloeffler",
+ "license": "mit",
+ "repo": "bennoloeffler/maude-claude-vunds-plugins",
+ "source_url": "https://github.com/bennoloeffler/maude-claude-vunds-plugins/tree/main/plugins/love-letter/skills/love-letter",
+ "raw_url": "https://raw.githubusercontent.com/bennoloeffler/maude-claude-vunds-plugins/main/plugins/love-letter/skills/love-letter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

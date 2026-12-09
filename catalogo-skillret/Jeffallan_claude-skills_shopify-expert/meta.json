@@ -1,0 +1,15 @@
+{
+ "id": "707e546e-fae3-4824-8f23-192b4fe9eb62",
+ "name": "shopify-expert",
+ "namespace": "@Jeffallan/claude-skills/shopify-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/shopify-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/shopify-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d36d8681-1d2d-4a98-b332-c0559861cd0b",
+ "name": "Semantic Version Advisor",
+ "namespace": "@alienfast/claude/semver-advisor",
+ "author": "alienfast",
+ "license": "mit",
+ "repo": "alienfast/claude",
+ "source_url": "https://github.com/alienfast/claude/tree/main/skills/semver-advisor",
+ "raw_url": "https://raw.githubusercontent.com/alienfast/claude/main/skills/semver-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

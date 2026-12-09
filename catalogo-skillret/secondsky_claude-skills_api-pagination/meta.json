@@ -1,0 +1,15 @@
+{
+ "id": "a57da8c0-aad6-43c6-83e8-53c8cdb193a7",
+ "name": "api-pagination",
+ "namespace": "@secondsky/claude-skills/api-pagination",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-pagination/skills/api-pagination",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-pagination/skills/api-pagination/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

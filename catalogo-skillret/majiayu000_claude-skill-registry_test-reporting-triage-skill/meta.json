@@ -1,0 +1,15 @@
+{
+ "id": "468e3f46-47ad-46eb-a440-a07da21f7f8a",
+ "name": "test-reporting-triage-skill",
+ "namespace": "@majiayu000/claude-skill-registry/test-reporting-triage-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/test-reporting-triage-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/test-reporting-triage-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "daf6c856-4e26-4d0e-9145-9e0f58107260",
+ "name": "Go Error Patterns",
+ "namespace": "@majiayu000/claude-skill-registry/go-error-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/go-error-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/go-error-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

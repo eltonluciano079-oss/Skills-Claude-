@@ -1,0 +1,15 @@
+{
+ "id": "edbda97f-2c35-4c0e-99f9-f023e08d3d51",
+ "name": "debugging-process",
+ "namespace": "@majiayu000/claude-skill-registry/debugging-process",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/debugging-process",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/debugging-process/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

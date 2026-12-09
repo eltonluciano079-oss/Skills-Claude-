@@ -1,0 +1,15 @@
+{
+ "id": "d272552c-4c59-4a73-ae0d-2862bc4d5652",
+ "name": "keyword-research",
+ "namespace": "@gtmagents/gtm-agents/keyword-research",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/seo/skills/keyword-research",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/seo/skills/keyword-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

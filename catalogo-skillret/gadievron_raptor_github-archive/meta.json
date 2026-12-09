@@ -1,0 +1,15 @@
+{
+ "id": "918ed407-87c9-4c7d-86e3-93acb95c6f81",
+ "name": "github-archive",
+ "namespace": "@gadievron/raptor/github-archive",
+ "author": "gadievron",
+ "license": "mit",
+ "repo": "gadievron/raptor",
+ "source_url": "https://github.com/gadievron/raptor/tree/main/.claude/skills/oss-forensics/github-archive",
+ "raw_url": "https://raw.githubusercontent.com/gadievron/raptor/main/.claude/skills/oss-forensics/github-archive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

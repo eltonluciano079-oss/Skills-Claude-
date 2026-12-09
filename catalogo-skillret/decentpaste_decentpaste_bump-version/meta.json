@@ -1,0 +1,15 @@
+{
+ "id": "79e42473-e7cc-4372-bc59-c26c2e3803c0",
+ "name": "bump-version",
+ "namespace": "@decentpaste/decentpaste/bump-version",
+ "author": "decentpaste",
+ "license": "apache-2.0",
+ "repo": "decentpaste/decentpaste",
+ "source_url": "https://github.com/decentpaste/decentpaste/tree/dev/.claude/skills/bump-version",
+ "raw_url": "https://raw.githubusercontent.com/decentpaste/decentpaste/dev/.claude/skills/bump-version/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

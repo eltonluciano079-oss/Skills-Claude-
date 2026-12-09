@@ -1,0 +1,15 @@
+{
+ "id": "3eff862e-b356-4944-b2a2-0ed903d61ed7",
+ "name": "laravel-queues",
+ "namespace": "@fusengine/agents/laravel-queues",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/laravel-expert/skills/laravel-queues",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/laravel-expert/skills/laravel-queues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

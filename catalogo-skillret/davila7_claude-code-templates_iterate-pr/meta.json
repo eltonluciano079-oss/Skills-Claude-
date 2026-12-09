@@ -1,0 +1,15 @@
+{
+ "id": "63fbd018-8cce-4c9d-a8ab-348737ea0713",
+ "name": "iterate-pr",
+ "namespace": "@davila7/claude-code-templates/iterate-pr",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/sentry/iterate-pr",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/sentry/iterate-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

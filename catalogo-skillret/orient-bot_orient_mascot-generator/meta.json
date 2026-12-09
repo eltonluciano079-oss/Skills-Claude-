@@ -1,0 +1,15 @@
+{
+ "id": "5d0bb99f-3b62-4a63-bb96-4371d5e5ed24",
+ "name": "mascot-generator",
+ "namespace": "@orient-bot/orient/mascot-generator",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/mascot-generator",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/mascot-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

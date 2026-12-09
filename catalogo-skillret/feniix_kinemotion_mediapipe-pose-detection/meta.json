@@ -1,0 +1,15 @@
+{
+ "id": "48dc00dd-42a5-4c13-9bbd-e144e48c7067",
+ "name": "mediapipe-pose-detection",
+ "namespace": "@feniix/kinemotion/mediapipe-pose-detection",
+ "author": "feniix",
+ "license": "mit",
+ "repo": "feniix/kinemotion",
+ "source_url": "https://github.com/feniix/kinemotion/tree/main/.claude/skills/mediapipe-pose-detection",
+ "raw_url": "https://raw.githubusercontent.com/feniix/kinemotion/main/.claude/skills/mediapipe-pose-detection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

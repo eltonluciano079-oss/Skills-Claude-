@@ -1,0 +1,15 @@
+{
+ "id": "7c25451d-3556-45bf-b4f8-d607f594c23c",
+ "name": "web-design-guidelines",
+ "namespace": "@vudovn/antigravity-kit/web-design-guidelines",
+ "author": "vudovn",
+ "license": "mit",
+ "repo": "vudovn/antigravity-kit",
+ "source_url": "https://github.com/vudovn/antigravity-kit/tree/main/.agent/skills/web-design-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/vudovn/antigravity-kit/main/.agent/skills/web-design-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

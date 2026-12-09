@@ -1,0 +1,15 @@
+{
+ "id": "6d802058-ebc6-48c5-acf3-17e19f55a5dd",
+ "name": "vanilla-extract",
+ "namespace": "@majiayu000/claude-skill-registry/vanilla-extract",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/vanilla-extract",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/vanilla-extract/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

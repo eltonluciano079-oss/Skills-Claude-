@@ -1,0 +1,15 @@
+{
+ "id": "5f1772e2-b037-44fe-b028-4e0ee889f195",
+ "name": "Workspace Forensics Audit",
+ "namespace": "@Sounder25/Google-Antigravity-Skills-Library/skill.md",
+ "author": "Sounder25",
+ "license": "apache-2.0",
+ "repo": "Sounder25/Google-Antigravity-Skills-Library",
+ "source_url": "https://github.com/Sounder25/Google-Antigravity-Skills-Library/tree/main/00_workspace_forensics/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/Sounder25/Google-Antigravity-Skills-Library/main/00_workspace_forensics/skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

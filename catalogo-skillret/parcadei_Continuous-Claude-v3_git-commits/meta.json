@@ -1,0 +1,15 @@
+{
+ "id": "062f8ae3-ac80-48bd-8222-898779efe63d",
+ "name": "git-commits",
+ "namespace": "@parcadei/Continuous-Claude-v3/git-commits",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/git-commits",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/git-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

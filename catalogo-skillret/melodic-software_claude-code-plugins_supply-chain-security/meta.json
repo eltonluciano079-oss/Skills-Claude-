@@ -1,0 +1,15 @@
+{
+ "id": "30b5ba4c-b32d-4285-b5b5-59b429075519",
+ "name": "supply-chain-security",
+ "namespace": "@melodic-software/claude-code-plugins/supply-chain-security",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/supply-chain-security",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/supply-chain-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

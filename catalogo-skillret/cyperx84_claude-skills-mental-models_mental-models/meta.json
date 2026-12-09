@@ -1,0 +1,15 @@
+{
+ "id": "e3c325fd-3afa-4c14-9493-21a248817d1e",
+ "name": "mental-models",
+ "namespace": "@cyperx84/claude-skills-mental-models/mental-models",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-skills-mental-models",
+ "source_url": "https://github.com/cyperx84/claude-skills-mental-models/tree/main/.claude/skills/mental-models",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-skills-mental-models/main/.claude/skills/mental-models/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

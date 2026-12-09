@@ -1,0 +1,15 @@
+{
+ "id": "6989610a-347e-42f1-aaa1-663504a6dcfa",
+ "name": "readme-generator",
+ "namespace": "@wedsamuel1230/arduino-skills/readme-generator",
+ "author": "wedsamuel1230",
+ "license": "mit",
+ "repo": "wedsamuel1230/arduino-skills",
+ "source_url": "https://github.com/wedsamuel1230/arduino-skills/tree/main/skills/readme-generator",
+ "raw_url": "https://raw.githubusercontent.com/wedsamuel1230/arduino-skills/main/skills/readme-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

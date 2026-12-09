@@ -1,0 +1,15 @@
+{
+ "id": "ec0155e9-050c-47cc-a2b7-72ad15c76c07",
+ "name": "email-management-expert",
+ "namespace": "@patrickfreyer/apple-mail-mcp/skill-email-management",
+ "author": "patrickfreyer",
+ "license": "mit",
+ "repo": "patrickfreyer/apple-mail-mcp",
+ "source_url": "https://github.com/patrickfreyer/apple-mail-mcp/tree/main/skill-email-management",
+ "raw_url": "https://raw.githubusercontent.com/patrickfreyer/apple-mail-mcp/main/skill-email-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

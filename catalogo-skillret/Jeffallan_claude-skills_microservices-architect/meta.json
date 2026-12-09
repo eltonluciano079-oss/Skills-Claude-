@@ -1,0 +1,15 @@
+{
+ "id": "4f25d84f-da47-468d-b229-869a93e240bc",
+ "name": "microservices-architect",
+ "namespace": "@Jeffallan/claude-skills/microservices-architect",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/microservices-architect",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/microservices-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

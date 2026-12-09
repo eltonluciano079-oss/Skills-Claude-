@@ -1,0 +1,15 @@
+{
+ "id": "6f66b621-b875-4c1b-9ddc-452aa75f9ff9",
+ "name": "prioritizing-improvements",
+ "namespace": "@tachyon-beep/hamlet/prioritizing-improvements",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-architect/skills/prioritizing-improvements",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-architect/skills/prioritizing-improvements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

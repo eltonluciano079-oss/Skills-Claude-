@@ -1,0 +1,15 @@
+{
+ "id": "8e3fdc40-5630-40e7-ba46-e027030ccaac",
+ "name": "sequence-best-practices",
+ "namespace": "@MadAppGang/claude-code/sequence-best-practices",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/instantly/skills/sequence-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/instantly/skills/sequence-best-practices/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

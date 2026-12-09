@@ -1,0 +1,15 @@
+{
+ "id": "1290c6ad-c136-4788-88a8-e8dcc3b662f6",
+ "name": "symfony:twig-components",
+ "namespace": "@MakFly/superpowers-symfony/twig-components",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/twig-components",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/twig-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

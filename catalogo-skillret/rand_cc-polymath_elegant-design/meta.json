@@ -1,0 +1,15 @@
+{
+ "id": "d63cb71d-d13d-49a3-87db-96c76e94063a",
+ "name": "elegant-design",
+ "namespace": "@rand/cc-polymath/elegant-design",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/elegant-design",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/elegant-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

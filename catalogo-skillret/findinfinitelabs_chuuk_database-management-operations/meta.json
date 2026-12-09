@@ -1,0 +1,15 @@
+{
+ "id": "21462c5d-be05-4013-a558-7275bc75f7cb",
+ "name": "database-management-operations",
+ "namespace": "@findinfinitelabs/chuuk/database-management-operations",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/database-management-operations",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/database-management-operations/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

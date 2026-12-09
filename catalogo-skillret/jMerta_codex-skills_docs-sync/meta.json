@@ -1,0 +1,15 @@
+{
+ "id": "49a712c0-94c1-4de9-88a5-b94c00557ae5",
+ "name": "docs-sync",
+ "namespace": "@jMerta/codex-skills/docs-sync",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/docs-sync",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/docs-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

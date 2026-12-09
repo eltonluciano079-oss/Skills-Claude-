@@ -1,0 +1,15 @@
+{
+ "id": "71f957f3-158a-4099-8d0f-3128c0619b5e",
+ "name": "foss-license-advisor",
+ "namespace": "@s-celles/ai-config/foss-license-advisor",
+ "author": "s-celles",
+ "license": "mit",
+ "repo": "s-celles/ai-config",
+ "source_url": "https://github.com/s-celles/ai-config/tree/main/ai/skills/foss-license-advisor",
+ "raw_url": "https://raw.githubusercontent.com/s-celles/ai-config/main/ai/skills/foss-license-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d8dfeab2-b8a6-4c14-bbed-1eed6c922826",
+ "name": "version-checker",
+ "namespace": "@matteocervelli/llms/version-checker",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/version-checker",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/version-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

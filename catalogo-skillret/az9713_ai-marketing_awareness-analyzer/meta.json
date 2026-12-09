@@ -1,0 +1,15 @@
+{
+ "id": "6ee1c949-2f96-4102-b593-aaa3bd7c8ce4",
+ "name": "awareness-analyzer",
+ "namespace": "@az9713/ai-marketing/awareness-analyzer",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/ai-marketing",
+ "source_url": "https://github.com/az9713/ai-marketing/tree/main/.claude/plugins/ai-marketer/skills/awareness-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/az9713/ai-marketing/main/.claude/plugins/ai-marketer/skills/awareness-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

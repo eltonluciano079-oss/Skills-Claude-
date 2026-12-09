@@ -1,0 +1,15 @@
+{
+ "id": "9150e7f0-d733-4f6b-8467-9b34d1de3d54",
+ "name": "pm2-test-services",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/pm2-test-services",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/playwright/skills/pm2-test-services",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/playwright/skills/pm2-test-services/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

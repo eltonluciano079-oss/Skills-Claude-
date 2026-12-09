@@ -1,0 +1,15 @@
+{
+ "id": "21fde29a-1f5a-4bb5-815f-fdaef7358073",
+ "name": "hero-story",
+ "namespace": "@SimHacker/moollm/hero-story",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/hero-story",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/hero-story/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

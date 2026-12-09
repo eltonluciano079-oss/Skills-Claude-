@@ -1,0 +1,15 @@
+{
+ "id": "805e7a83-a60c-45d1-8b9a-463bdad1ac94",
+ "name": "typefully",
+ "namespace": "@clawdbot/skills/typefully",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/thesethrose/typefully",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/thesethrose/typefully/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

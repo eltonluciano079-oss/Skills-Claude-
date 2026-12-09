@@ -1,0 +1,15 @@
+{
+ "id": "79084ae8-6122-4fee-8584-0c91fd9d63ba",
+ "name": "make",
+ "namespace": "@mauromedda/agent-toolkit/make",
+ "author": "mauromedda",
+ "license": "mit",
+ "repo": "mauromedda/agent-toolkit",
+ "source_url": "https://github.com/mauromedda/agent-toolkit/tree/main/skills/make",
+ "raw_url": "https://raw.githubusercontent.com/mauromedda/agent-toolkit/main/skills/make/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cdf3b296-1dfb-4cfd-9bdb-7bfac11f7635",
+ "name": "carbon.data.qa",
+ "namespace": "@chrislyons/carbon-acx/carbon-data-qa",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/project/carbon-data-qa",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/project/carbon-data-qa/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

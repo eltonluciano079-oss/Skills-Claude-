@@ -1,0 +1,15 @@
+{
+ "id": "ec32195c-9a5d-478d-9849-af5061e18ad1",
+ "name": "generic-ux-designer",
+ "namespace": "@travisjneuman/.claude/generic-ux-designer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-ux-designer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-ux-designer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

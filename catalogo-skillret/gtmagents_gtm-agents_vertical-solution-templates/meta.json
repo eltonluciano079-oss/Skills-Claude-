@@ -1,0 +1,15 @@
+{
+ "id": "4caf5e33-0ebe-4495-88d8-7298e353f80a",
+ "name": "vertical-solution-templates",
+ "namespace": "@gtmagents/gtm-agents/vertical-solution-templates",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/b2b-saas/skills/vertical-solution-templates",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/b2b-saas/skills/vertical-solution-templates/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

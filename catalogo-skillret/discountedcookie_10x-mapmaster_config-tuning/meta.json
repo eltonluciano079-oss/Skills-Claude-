@@ -1,0 +1,15 @@
+{
+ "id": "c2ad6fa5-e460-4506-a941-4df369e1782e",
+ "name": "config-tuning",
+ "namespace": "@discountedcookie/10x-mapmaster/config-tuning",
+ "author": "discountedcookie",
+ "license": "mit",
+ "repo": "discountedcookie/10x-mapmaster",
+ "source_url": "https://github.com/discountedcookie/10x-mapmaster/tree/main/.opencode/skills/config-tuning",
+ "raw_url": "https://raw.githubusercontent.com/discountedcookie/10x-mapmaster/main/.opencode/skills/config-tuning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

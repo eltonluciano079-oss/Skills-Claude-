@@ -1,0 +1,15 @@
+{
+ "id": "793a05e6-6434-4de6-894a-db1bebbb4f50",
+ "name": "security-rbac-auth",
+ "namespace": "@raphaelmansuy/k8s-agent-stack/security-rbac-auth",
+ "author": "raphaelmansuy",
+ "license": "apache-2.0",
+ "repo": "raphaelmansuy/k8s-agent-stack",
+ "source_url": "https://github.com/raphaelmansuy/k8s-agent-stack/tree/main/archive/skills/security-rbac-auth",
+ "raw_url": "https://raw.githubusercontent.com/raphaelmansuy/k8s-agent-stack/main/archive/skills/security-rbac-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

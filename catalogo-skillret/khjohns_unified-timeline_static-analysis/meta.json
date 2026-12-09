@@ -1,0 +1,15 @@
+{
+ "id": "fa4ea839-cebc-4ad8-92de-1358f879555e",
+ "name": "static-analysis",
+ "namespace": "@khjohns/unified-timeline/static-analysis",
+ "author": "khjohns",
+ "license": "mit",
+ "repo": "khjohns/unified-timeline",
+ "source_url": "https://github.com/khjohns/unified-timeline/tree/main/.claude/skills/static-analysis",
+ "raw_url": "https://raw.githubusercontent.com/khjohns/unified-timeline/main/.claude/skills/static-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

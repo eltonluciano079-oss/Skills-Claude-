@@ -1,0 +1,15 @@
+{
+ "id": "70f46562-9367-481a-9881-c64cf9a04231",
+ "name": "grey-haven-linear-workflow",
+ "namespace": "@majiayu000/claude-skill-registry/grey-haven-linear-workflow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/grey-haven-linear-workflow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/grey-haven-linear-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

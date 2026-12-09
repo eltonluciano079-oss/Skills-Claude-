@@ -1,0 +1,15 @@
+{
+ "id": "f760472c-3333-4537-ad1e-89a3c76231f8",
+ "name": "uv-package-manager",
+ "namespace": "@wshobson/agents/uv-package-manager",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/python-development/skills/uv-package-manager",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/python-development/skills/uv-package-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

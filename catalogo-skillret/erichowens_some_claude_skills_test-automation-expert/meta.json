@@ -1,0 +1,15 @@
+{
+ "id": "632d70eb-8758-4895-8596-1284c796f513",
+ "name": "test-automation-expert",
+ "namespace": "@erichowens/some_claude_skills/test-automation-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/test-automation-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/test-automation-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

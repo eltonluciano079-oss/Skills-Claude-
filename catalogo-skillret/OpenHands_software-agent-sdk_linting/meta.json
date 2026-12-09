@@ -1,0 +1,15 @@
+{
+ "id": "0fda77cb-08aa-496e-887a-56909e2b93c0",
+ "name": "python-linting",
+ "namespace": "@OpenHands/software-agent-sdk/linting",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/software-agent-sdk",
+ "source_url": "https://github.com/OpenHands/software-agent-sdk/tree/main/examples/05_skills_and_plugins/02_loading_plugins/example_plugins/code-quality/skills/linting",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/software-agent-sdk/main/examples/05_skills_and_plugins/02_loading_plugins/example_plugins/code-quality/skills/linting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

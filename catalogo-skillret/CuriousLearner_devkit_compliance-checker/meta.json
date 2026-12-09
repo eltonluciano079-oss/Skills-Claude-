@@ -1,0 +1,15 @@
+{
+ "id": "7f0366d9-55bd-4620-a09b-0a352261c6a6",
+ "name": "compliance-checker",
+ "namespace": "@CuriousLearner/devkit/compliance-checker",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/compliance-checker",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/compliance-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3012e2f6-fb76-4a6f-a90a-216d82104542",
+ "name": "tui-cli",
+ "namespace": "@MateusTorquato/mcp-server-manager/tui-cli",
+ "author": "MateusTorquato",
+ "license": "mit",
+ "repo": "MateusTorquato/mcp-server-manager",
+ "source_url": "https://github.com/MateusTorquato/mcp-server-manager/tree/main/.claude/skills/tui-cli",
+ "raw_url": "https://raw.githubusercontent.com/MateusTorquato/mcp-server-manager/main/.claude/skills/tui-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

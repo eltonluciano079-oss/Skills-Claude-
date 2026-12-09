@@ -1,0 +1,15 @@
+{
+ "id": "76bf5d83-fffc-4fe3-b96f-5b58a41e893f",
+ "name": "medusa",
+ "namespace": "@alinaqi/claude-bootstrap/medusa",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/medusa",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/medusa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

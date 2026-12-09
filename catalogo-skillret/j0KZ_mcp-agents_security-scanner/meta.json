@@ -1,0 +1,15 @@
+{
+ "id": "000be5b1-840c-48d6-9b6c-d6f4e795704c",
+ "name": "security-scanner",
+ "namespace": "@j0KZ/mcp-agents/security-scanner",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/security-scanner",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/security-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

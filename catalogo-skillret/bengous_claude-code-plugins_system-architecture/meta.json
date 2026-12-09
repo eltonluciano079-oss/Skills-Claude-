@@ -1,0 +1,15 @@
+{
+ "id": "4cd4cbb1-ba2c-4427-9765-2f555e1b7a4c",
+ "name": "system-architecture",
+ "namespace": "@bengous/claude-code-plugins/system-architecture",
+ "author": "bengous",
+ "license": "mit",
+ "repo": "bengous/claude-code-plugins",
+ "source_url": "https://github.com/bengous/claude-code-plugins/tree/main/software-craft/skills/system-architecture",
+ "raw_url": "https://raw.githubusercontent.com/bengous/claude-code-plugins/main/software-craft/skills/system-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff9ffb99-0f49-40a3-be31-f9bcdf5cbd10",
+ "name": "aws-agentic-ai",
+ "namespace": "@CommandCodeAI/agent-skills/aws-agentic-ai",
+ "author": "CommandCodeAI",
+ "license": "mit",
+ "repo": "CommandCodeAI/agent-skills",
+ "source_url": "https://github.com/CommandCodeAI/agent-skills/tree/main/skills/aws-agentic-ai",
+ "raw_url": "https://raw.githubusercontent.com/CommandCodeAI/agent-skills/main/skills/aws-agentic-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

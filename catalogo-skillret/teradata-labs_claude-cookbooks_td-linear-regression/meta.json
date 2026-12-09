@@ -1,0 +1,15 @@
+{
+ "id": "ec1d5b3f-28b6-4ab8-ac05-16ab424cb1a3",
+ "name": "td-linear-regression",
+ "namespace": "@teradata-labs/claude-cookbooks/td-linear-regression",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-linear-regression",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-linear-regression/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

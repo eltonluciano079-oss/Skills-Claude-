@@ -1,0 +1,15 @@
+{
+ "id": "1e29220f-881f-4cbb-ab65-341adca0b64c",
+ "name": "data-engineering",
+ "namespace": "@mazelb/dev-environment-template/data-engineering",
+ "author": "mazelb",
+ "license": "mit",
+ "repo": "mazelb/dev-environment-template",
+ "source_url": "https://github.com/mazelb/dev-environment-template/tree/main/.claude/skills/data-engineering",
+ "raw_url": "https://raw.githubusercontent.com/mazelb/dev-environment-template/main/.claude/skills/data-engineering/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "review",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

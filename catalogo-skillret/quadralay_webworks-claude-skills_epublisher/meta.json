@@ -1,0 +1,15 @@
+{
+ "id": "fab22a07-e614-4ad6-8323-b56b6dfd6137",
+ "name": "epublisher",
+ "namespace": "@quadralay/webworks-claude-skills/epublisher",
+ "author": "quadralay",
+ "license": "mit",
+ "repo": "quadralay/webworks-claude-skills",
+ "source_url": "https://github.com/quadralay/webworks-claude-skills/tree/main/plugins/webworks-claude-skills/skills/epublisher",
+ "raw_url": "https://raw.githubusercontent.com/quadralay/webworks-claude-skills/main/plugins/webworks-claude-skills/skills/epublisher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

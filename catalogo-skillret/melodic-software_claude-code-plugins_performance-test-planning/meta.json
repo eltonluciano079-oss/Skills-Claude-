@@ -1,0 +1,15 @@
+{
+ "id": "4da095ad-b20d-4719-a40b-d8dd4413e9e1",
+ "name": "performance-test-planning",
+ "namespace": "@melodic-software/claude-code-plugins/performance-test-planning",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/test-strategy/skills/performance-test-planning",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/test-strategy/skills/performance-test-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

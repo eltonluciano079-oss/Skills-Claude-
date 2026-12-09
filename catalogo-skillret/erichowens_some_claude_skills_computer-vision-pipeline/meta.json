@@ -1,0 +1,15 @@
+{
+ "id": "24254326-4653-41c3-96be-ff47ed7cfb49",
+ "name": "computer-vision-pipeline",
+ "namespace": "@erichowens/some_claude_skills/computer-vision-pipeline",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/computer-vision-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/computer-vision-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

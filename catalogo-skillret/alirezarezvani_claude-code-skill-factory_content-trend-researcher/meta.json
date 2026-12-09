@@ -1,0 +1,15 @@
+{
+ "id": "ae337a14-d0e0-41d1-8a29-67b0c3006833",
+ "name": "content-trend-researcher",
+ "namespace": "@alirezarezvani/claude-code-skill-factory/content-trend-researcher",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-skill-factory",
+ "source_url": "https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills/content-trend-researcher",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-skill-factory/dev/generated-skills/content-trend-researcher/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fd447c67-1692-47a0-a8ff-f5384321909c",
+ "name": "issue-searcher",
+ "namespace": "@majiayu000/claude-skill-registry/issue-searcher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/issue-searcher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/issue-searcher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

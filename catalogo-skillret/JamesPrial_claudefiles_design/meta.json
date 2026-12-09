@@ -1,0 +1,15 @@
+{
+ "id": "bd26e9c5-1c96-45aa-9765-ab649916875d",
+ "name": "accept-interfaces-return-structs",
+ "namespace": "@JamesPrial/claudefiles/design",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/interfaces/design",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/interfaces/design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

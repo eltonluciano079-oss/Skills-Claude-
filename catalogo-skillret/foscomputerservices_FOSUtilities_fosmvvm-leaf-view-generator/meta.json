@@ -1,0 +1,15 @@
+{
+ "id": "aa82a213-8f63-46f9-877c-488de3ac3692",
+ "name": "fosmvvm-leaf-view-generator",
+ "namespace": "@foscomputerservices/FOSUtilities/fosmvvm-leaf-view-generator",
+ "author": "foscomputerservices",
+ "license": "apache-2.0",
+ "repo": "foscomputerservices/FOSUtilities",
+ "source_url": "https://github.com/foscomputerservices/FOSUtilities/tree/main/.claude/skills/fosmvvm-leaf-view-generator",
+ "raw_url": "https://raw.githubusercontent.com/foscomputerservices/FOSUtilities/main/.claude/skills/fosmvvm-leaf-view-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

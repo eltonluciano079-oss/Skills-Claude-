@@ -1,0 +1,15 @@
+{
+ "id": "03f6e63f-302e-487e-96b0-c1d685e07da2",
+ "name": "migrate",
+ "namespace": "@tnez/docent/migrate",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/docent",
+ "source_url": "https://github.com/tnez/docent/tree/main/skills/docent/migrate",
+ "raw_url": "https://raw.githubusercontent.com/tnez/docent/main/skills/docent/migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "refactor",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

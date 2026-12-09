@@ -1,0 +1,15 @@
+{
+ "id": "54dc5823-290a-4fb0-a65f-8ee9f3287ce4",
+ "name": "git-town",
+ "namespace": "@FortiumPartners/ensemble/git-town",
+ "author": "FortiumPartners",
+ "license": "mit",
+ "repo": "FortiumPartners/ensemble",
+ "source_url": "https://github.com/FortiumPartners/ensemble/tree/main/packages/git/skills/git-town",
+ "raw_url": "https://raw.githubusercontent.com/FortiumPartners/ensemble/main/packages/git/skills/git-town/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

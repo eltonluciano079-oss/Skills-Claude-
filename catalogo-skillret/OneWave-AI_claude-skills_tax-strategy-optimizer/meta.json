@@ -1,0 +1,15 @@
+{
+ "id": "0be5ca27-f877-4c67-bb91-09fa1b879b1a",
+ "name": "tax-strategy-optimizer",
+ "namespace": "@OneWave-AI/claude-skills/tax-strategy-optimizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/tax-strategy-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/tax-strategy-optimizer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

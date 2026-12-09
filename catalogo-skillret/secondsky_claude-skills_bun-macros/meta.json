@@ -1,0 +1,15 @@
+{
+ "id": "5dd41ca8-a963-47c3-b71e-e42f098d447d",
+ "name": "Bun Macros",
+ "namespace": "@secondsky/claude-skills/bun-macros",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-macros",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-macros/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "40223ba8-91e1-4def-a50e-43b3e76afbdf",
+ "name": "schema-e2e-validation",
+ "namespace": "@terrylica/cc-skills/schema-e2e-validation",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/quality-tools/skills/schema-e2e-validation",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/quality-tools/skills/schema-e2e-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

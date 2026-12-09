@@ -1,0 +1,15 @@
+{
+ "id": "cebf90a5-ebd6-4ff6-8a12-30b0153a8f22",
+ "name": "commit-helper",
+ "namespace": "@nodnarbnitram/claude-code-extensions/commit-helper",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

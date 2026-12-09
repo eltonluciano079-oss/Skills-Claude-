@@ -1,0 +1,15 @@
+{
+ "id": "6763a512-79a6-4a34-ba28-1690472c0c26",
+ "name": "elixir-no-shortcuts",
+ "namespace": "@mkreyman/bmad-elixir/elixir-no-shortcuts",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/elixir-no-shortcuts",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/elixir-no-shortcuts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cac5c8a6-bc26-4b8b-a9ce-1090d1a38fb1",
+ "name": "event-system",
+ "namespace": "@pixu1980/karaoke-tracker/event-system",
+ "author": "pixu1980",
+ "license": "mit",
+ "repo": "pixu1980/karaoke-tracker",
+ "source_url": "https://github.com/pixu1980/karaoke-tracker/tree/master/.ai/skills/event-system",
+ "raw_url": "https://raw.githubusercontent.com/pixu1980/karaoke-tracker/master/.ai/skills/event-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

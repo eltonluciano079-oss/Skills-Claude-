@@ -1,0 +1,15 @@
+{
+ "id": "e306ec43-843c-469b-bbe8-45288381ca9c",
+ "name": "dojo-react",
+ "namespace": "@dojoengine/dojo.js/dojo-react",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/dojo.js",
+ "source_url": "https://github.com/dojoengine/dojo.js/tree/main/.claude/skills/dojo-react",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/dojo.js/main/.claude/skills/dojo-react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

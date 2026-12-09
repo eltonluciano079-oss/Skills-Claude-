@@ -1,0 +1,15 @@
+{
+ "id": "1e283605-9202-4a8e-95a1-0516f9eb892e",
+ "name": "fd File Finding",
+ "namespace": "@laurigates/claude-plugins/fd-file-finding",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/tools-plugin/skills/fd-file-finding",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/tools-plugin/skills/fd-file-finding/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

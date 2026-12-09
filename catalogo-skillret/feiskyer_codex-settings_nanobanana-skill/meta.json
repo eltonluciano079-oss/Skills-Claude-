@@ -1,0 +1,15 @@
+{
+ "id": "ec1c4e8f-0f4b-4a34-b599-20208a2d7ead",
+ "name": "nanobanana-skill",
+ "namespace": "@feiskyer/codex-settings/nanobanana-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/codex-settings",
+ "source_url": "https://github.com/feiskyer/codex-settings/tree/main/skills/nanobanana-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/codex-settings/main/skills/nanobanana-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

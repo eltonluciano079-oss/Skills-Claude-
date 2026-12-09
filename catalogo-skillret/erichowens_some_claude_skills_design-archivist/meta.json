@@ -1,0 +1,15 @@
+{
+ "id": "5a830e03-aa47-4504-9e1f-4cffb183bf32",
+ "name": "design-archivist",
+ "namespace": "@erichowens/some_claude_skills/design-archivist",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/design-archivist",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/design-archivist/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "product_design"
+}

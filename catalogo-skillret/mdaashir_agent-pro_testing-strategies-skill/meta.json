@@ -1,0 +1,15 @@
+{
+ "id": "128f331f-80c7-49ff-8202-42a9c66b8702",
+ "name": "testing-strategies",
+ "namespace": "@mdaashir/agent-pro/testing-strategies-skill",
+ "author": "mdaashir",
+ "license": "mit",
+ "repo": "mdaashir/agent-pro",
+ "source_url": "https://github.com/mdaashir/agent-pro/tree/main/resources/skills-collection/testing-strategies-skill",
+ "raw_url": "https://raw.githubusercontent.com/mdaashir/agent-pro/main/resources/skills-collection/testing-strategies-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

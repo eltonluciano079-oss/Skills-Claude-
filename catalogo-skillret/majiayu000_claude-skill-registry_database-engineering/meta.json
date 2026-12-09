@@ -1,0 +1,15 @@
+{
+ "id": "4c6aa4e9-28ba-4e6c-a924-0eddae518535",
+ "name": "database-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/database-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/database-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/database-engineering/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

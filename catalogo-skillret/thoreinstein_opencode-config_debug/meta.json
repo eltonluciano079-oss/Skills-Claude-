@@ -1,0 +1,15 @@
+{
+ "id": "111858a9-133f-40fd-b8fa-6166efaf2d1b",
+ "name": "debug",
+ "namespace": "@thoreinstein/opencode-config/debug",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/debug",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

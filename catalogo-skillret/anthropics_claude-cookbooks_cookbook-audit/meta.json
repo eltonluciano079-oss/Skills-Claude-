@@ -1,0 +1,15 @@
+{
+ "id": "a53024e8-e941-4df2-adce-c67ed8a22e65",
+ "name": "cookbook-audit",
+ "namespace": "@anthropics/claude-cookbooks/cookbook-audit",
+ "author": "anthropics",
+ "license": "mit",
+ "repo": "anthropics/claude-cookbooks",
+ "source_url": "https://github.com/anthropics/claude-cookbooks/tree/main/.claude/skills/cookbook-audit",
+ "raw_url": "https://raw.githubusercontent.com/anthropics/claude-cookbooks/main/.claude/skills/cookbook-audit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

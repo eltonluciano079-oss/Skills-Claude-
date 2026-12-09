@@ -1,0 +1,15 @@
+{
+ "id": "a0f078eb-bc21-4954-b4fc-ffb460c13949",
+ "name": "Prow Job Analyze Metal Install Failure",
+ "namespace": "@majiayu000/claude-skill-registry/prow-job-analyze-metal-install-failure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/prow-job-analyze-metal-install-failure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/prow-job-analyze-metal-install-failure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

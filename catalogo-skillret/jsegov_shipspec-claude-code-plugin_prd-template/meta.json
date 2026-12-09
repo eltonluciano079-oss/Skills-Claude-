@@ -1,0 +1,15 @@
+{
+ "id": "f368e6dc-e2b5-4355-b28d-803e547cf623",
+ "name": "prd-template",
+ "namespace": "@jsegov/shipspec-claude-code-plugin/prd-template",
+ "author": "jsegov",
+ "license": "mit",
+ "repo": "jsegov/shipspec-claude-code-plugin",
+ "source_url": "https://github.com/jsegov/shipspec-claude-code-plugin/tree/main/skills/prd-template",
+ "raw_url": "https://raw.githubusercontent.com/jsegov/shipspec-claude-code-plugin/main/skills/prd-template/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a3e096d2-33aa-45b3-819a-7a7235cee640",
+ "name": "nextjs-configuration",
+ "namespace": "@majiayu000/claude-skill-registry/nextjs-configuration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/nextjs-configuration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/nextjs-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

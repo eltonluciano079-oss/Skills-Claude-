@@ -1,0 +1,15 @@
+{
+ "id": "fd185348-49e2-4825-8794-de69373bf17f",
+ "name": "when-profiling-performance-use-performance-profiler",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-profiling-performance-use-performance-profiler",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/performance/when-profiling-performance-use-performance-profiler",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/performance/when-profiling-performance-use-performance-profiler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "721384c2-ef1c-421e-b2b6-fb49f7d54e6f",
+ "name": "github-url-intercept",
+ "namespace": "@rjmurillo/ai-agents/github-url-intercept",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/github-url-intercept",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/github-url-intercept/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

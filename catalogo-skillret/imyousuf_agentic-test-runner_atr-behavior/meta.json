@@ -1,0 +1,15 @@
+{
+ "id": "c2d14cd2-3a16-470e-bf8d-6605c5397450",
+ "name": "atr-behavior",
+ "namespace": "@imyousuf/agentic-test-runner/atr-behavior",
+ "author": "imyousuf",
+ "license": "apache-2.0",
+ "repo": "imyousuf/agentic-test-runner",
+ "source_url": "https://github.com/imyousuf/agentic-test-runner/tree/main/skills/atr-behavior",
+ "raw_url": "https://raw.githubusercontent.com/imyousuf/agentic-test-runner/main/skills/atr-behavior/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

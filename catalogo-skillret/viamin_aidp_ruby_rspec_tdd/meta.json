@@ -1,0 +1,15 @@
+{
+ "id": "1314946f-2866-450c-b735-add86907844d",
+ "name": "Ruby RSpec TDD Implementer",
+ "namespace": "@viamin/aidp/ruby_rspec_tdd",
+ "author": "viamin",
+ "license": "mit",
+ "repo": "viamin/aidp",
+ "source_url": "https://github.com/viamin/aidp/tree/main/templates/skills/ruby_rspec_tdd",
+ "raw_url": "https://raw.githubusercontent.com/viamin/aidp/main/templates/skills/ruby_rspec_tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

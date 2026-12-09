@@ -1,0 +1,15 @@
+{
+ "id": "312b7a0b-5f2c-4d23-9648-d0323f5ae6a7",
+ "name": "seo",
+ "namespace": "@SylphxAI/flow/seo",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/seo",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/seo/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

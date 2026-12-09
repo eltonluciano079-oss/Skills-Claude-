@@ -1,0 +1,15 @@
+{
+ "id": "5df3b8de-b9a2-40f4-98d8-2c75e2572c26",
+ "name": "dpd",
+ "namespace": "@yui-synth-lab/aenea-project/dpd",
+ "author": "yui-synth-lab",
+ "license": "mit",
+ "repo": "yui-synth-lab/aenea-project",
+ "source_url": "https://github.com/yui-synth-lab/aenea-project/tree/main/.claude/skills/dpd",
+ "raw_url": "https://raw.githubusercontent.com/yui-synth-lab/aenea-project/main/.claude/skills/dpd/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "39f073e9-0026-4d00-a8b6-94db8851bc60",
+ "name": "content-atomizer",
+ "namespace": "@Salesably/salesably-marketplace/content-atomizer",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/marketing-skills/skills/content-atomizer",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/marketing-skills/skills/content-atomizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

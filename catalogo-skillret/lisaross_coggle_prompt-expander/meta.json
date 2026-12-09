@@ -1,0 +1,15 @@
+{
+ "id": "15cbd542-b3d1-45cf-b95b-12ab9e2964f6",
+ "name": "prompt-expander",
+ "namespace": "@lisaross/coggle/prompt-expander",
+ "author": "lisaross",
+ "license": "mit",
+ "repo": "lisaross/coggle",
+ "source_url": "https://github.com/lisaross/coggle/tree/main/skills/prompt-expander",
+ "raw_url": "https://raw.githubusercontent.com/lisaross/coggle/main/skills/prompt-expander/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

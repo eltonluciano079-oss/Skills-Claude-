@@ -1,0 +1,15 @@
+{
+ "id": "b7ef6561-f995-44d3-8ee6-d6dfe7d69477",
+ "name": "managing-docs",
+ "namespace": "@C0ntr0lledCha0s/claude-code-plugin-automations/managing-docs",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/claude-code-plugin-automations",
+ "source_url": "https://github.com/C0ntr0lledCha0s/claude-code-plugin-automations/tree/main/documents-manager/skills/managing-docs",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/claude-code-plugin-automations/main/documents-manager/skills/managing-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

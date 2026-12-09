@@ -1,0 +1,15 @@
+{
+ "id": "0511e144-3fc6-4f77-a511-693f2e1177db",
+ "name": "impl-standards",
+ "namespace": "@terrylica/cc-skills/impl-standards",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/itp/skills/impl-standards",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/itp/skills/impl-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8826a03e-1bc7-4967-92e8-818a1098dd5f",
+ "name": "prd-authoring",
+ "namespace": "@bodangren/git-workflow/prd-authoring",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/.claude/skills/prd-authoring",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/.claude/skills/prd-authoring/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

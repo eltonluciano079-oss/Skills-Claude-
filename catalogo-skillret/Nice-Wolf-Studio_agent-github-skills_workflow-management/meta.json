@@ -1,0 +1,15 @@
+{
+ "id": "68fd1834-9b88-45b7-8f14-b5827691382f",
+ "name": "workflow-management",
+ "namespace": "@Nice-Wolf-Studio/agent-github-skills/workflow-management",
+ "author": "Nice-Wolf-Studio",
+ "license": "mit",
+ "repo": "Nice-Wolf-Studio/agent-github-skills",
+ "source_url": "https://github.com/Nice-Wolf-Studio/agent-github-skills/tree/main/skills/workflow-management",
+ "raw_url": "https://raw.githubusercontent.com/Nice-Wolf-Studio/agent-github-skills/main/skills/workflow-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

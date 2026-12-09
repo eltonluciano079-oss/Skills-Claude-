@@ -1,0 +1,15 @@
+{
+ "id": "07280de9-1bd4-47bb-9edc-fb27373300e6",
+ "name": "fix-bug",
+ "namespace": "@Milky2018/wasmoon/fix-bug",
+ "author": "Milky2018",
+ "license": "apache-2.0",
+ "repo": "Milky2018/wasmoon",
+ "source_url": "https://github.com/Milky2018/wasmoon/tree/main/.claude/skills/fix-bug",
+ "raw_url": "https://raw.githubusercontent.com/Milky2018/wasmoon/main/.claude/skills/fix-bug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

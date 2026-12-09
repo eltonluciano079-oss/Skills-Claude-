@@ -1,0 +1,15 @@
+{
+ "id": "116f3b0f-b3ae-4953-bb72-1c9690f50b7b",
+ "name": "m4b-audiobook-builder",
+ "namespace": "@nsadovskiy/agent-skills/m4b-audiobook-builder",
+ "author": "nsadovskiy",
+ "license": "mit",
+ "repo": "nsadovskiy/agent-skills",
+ "source_url": "https://github.com/nsadovskiy/agent-skills/tree/master/m4b-audiobook-builder",
+ "raw_url": "https://raw.githubusercontent.com/nsadovskiy/agent-skills/master/m4b-audiobook-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "systems"
+}

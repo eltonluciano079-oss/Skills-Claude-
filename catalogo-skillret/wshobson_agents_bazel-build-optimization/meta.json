@@ -1,0 +1,15 @@
+{
+ "id": "3d1e5efb-4200-409b-9b4d-c693d10cacda",
+ "name": "bazel-build-optimization",
+ "namespace": "@wshobson/agents/bazel-build-optimization",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/developer-essentials/skills/bazel-build-optimization",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

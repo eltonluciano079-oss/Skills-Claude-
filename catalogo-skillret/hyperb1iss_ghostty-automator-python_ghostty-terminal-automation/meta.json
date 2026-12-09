@@ -1,0 +1,15 @@
+{
+ "id": "8dc18f79-2683-47ea-ad02-387918ae7aa5",
+ "name": "ghostty-terminal-automation",
+ "namespace": "@hyperb1iss/ghostty-automator-python/ghostty-terminal-automation",
+ "author": "hyperb1iss",
+ "license": "mit",
+ "repo": "hyperb1iss/ghostty-automator-python",
+ "source_url": "https://github.com/hyperb1iss/ghostty-automator-python/tree/main/skills/ghostty-terminal-automation",
+ "raw_url": "https://raw.githubusercontent.com/hyperb1iss/ghostty-automator-python/main/skills/ghostty-terminal-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

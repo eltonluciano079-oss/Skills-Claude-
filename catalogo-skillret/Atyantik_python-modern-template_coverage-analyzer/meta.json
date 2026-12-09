@@ -1,0 +1,15 @@
+{
+ "id": "13b1a3c2-d0fb-431e-a7d5-1b2f89fd9904",
+ "name": "coverage-analyzer",
+ "namespace": "@Atyantik/python-modern-template/coverage-analyzer",
+ "author": "Atyantik",
+ "license": "mit",
+ "repo": "Atyantik/python-modern-template",
+ "source_url": "https://github.com/Atyantik/python-modern-template/tree/main/.claude/skills/coverage-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/Atyantik/python-modern-template/main/.claude/skills/coverage-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

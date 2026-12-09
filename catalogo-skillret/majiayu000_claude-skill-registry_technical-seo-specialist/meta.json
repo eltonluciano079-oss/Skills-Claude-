@@ -1,0 +1,15 @@
+{
+ "id": "d682eac3-fc61-4b50-97c0-e8c26b61d1f3",
+ "name": "technical-seo-specialist",
+ "namespace": "@majiayu000/claude-skill-registry/technical-seo-specialist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/technical-seo-specialist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/technical-seo-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "web_frontend"
+}

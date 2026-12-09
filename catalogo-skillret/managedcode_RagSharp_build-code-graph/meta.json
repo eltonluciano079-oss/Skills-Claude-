@@ -1,0 +1,15 @@
+{
+ "id": "0bc0ebb3-c9d3-43c2-9640-8301a4a64669",
+ "name": "ragsharp-build-code-graph",
+ "namespace": "@managedcode/RagSharp/build-code-graph",
+ "author": "managedcode",
+ "license": "mit",
+ "repo": "managedcode/RagSharp",
+ "source_url": "https://github.com/managedcode/RagSharp/tree/main/assets/skill-templates/build-code-graph",
+ "raw_url": "https://raw.githubusercontent.com/managedcode/RagSharp/main/assets/skill-templates/build-code-graph/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

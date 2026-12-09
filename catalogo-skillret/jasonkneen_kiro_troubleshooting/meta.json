@@ -1,0 +1,15 @@
+{
+ "id": "5c29ce9c-f359-4a60-85d0-9fb5844a0f06",
+ "name": "troubleshooting",
+ "namespace": "@jasonkneen/kiro/troubleshooting",
+ "author": "jasonkneen",
+ "license": "mit",
+ "repo": "jasonkneen/kiro",
+ "source_url": "https://github.com/jasonkneen/kiro/tree/main/skills/troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/jasonkneen/kiro/main/skills/troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0906bc09-a3ee-44e7-95ff-7e44863a10f8",
+ "name": "evals-context",
+ "namespace": "@RooCodeInc/Roo-Code/evals-context",
+ "author": "RooCodeInc",
+ "license": "apache-2.0",
+ "repo": "RooCodeInc/Roo-Code",
+ "source_url": "https://github.com/RooCodeInc/Roo-Code/tree/main/.roo/skills/evals-context",
+ "raw_url": "https://raw.githubusercontent.com/RooCodeInc/Roo-Code/main/.roo/skills/evals-context/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

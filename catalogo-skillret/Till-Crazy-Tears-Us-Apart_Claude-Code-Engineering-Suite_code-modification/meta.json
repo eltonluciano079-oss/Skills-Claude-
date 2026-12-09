@@ -1,0 +1,15 @@
+{
+ "id": "6aef079b-4b06-4950-913b-5a161a91bcbf",
+ "name": "code-modification",
+ "namespace": "@Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite/code-modification",
+ "author": "Till-Crazy-Tears-Us-Apart",
+ "license": "mit",
+ "repo": "Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite",
+ "source_url": "https://github.com/Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite/tree/main/skills/code-modification",
+ "raw_url": "https://raw.githubusercontent.com/Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite/main/skills/code-modification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

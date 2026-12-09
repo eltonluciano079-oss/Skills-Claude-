@@ -1,0 +1,15 @@
+{
+ "id": "a3d9ea77-e919-4d28-bffb-96a8a2b0e589",
+ "name": "discover-security",
+ "namespace": "@rand/cc-polymath/discover-security",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-security",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

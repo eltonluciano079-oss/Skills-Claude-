@@ -1,0 +1,15 @@
+{
+ "id": "06a57b43-c6fc-425e-b01f-d14d89e56eec",
+ "name": "pytest-coder",
+ "namespace": "@majiayu000/claude-skill-registry/pytest-coder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/pytest-coder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/pytest-coder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

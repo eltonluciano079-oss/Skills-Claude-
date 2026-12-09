@@ -1,0 +1,15 @@
+{
+ "id": "74fbabf4-187f-4e09-b296-de084edc1a31",
+ "name": "commit-helper",
+ "namespace": "@DCRepairCenter/Rainze/commit-helper",
+ "author": "DCRepairCenter",
+ "license": "mit",
+ "repo": "DCRepairCenter/Rainze",
+ "source_url": "https://github.com/DCRepairCenter/Rainze/tree/main/.claude/skills/commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/DCRepairCenter/Rainze/main/.claude/skills/commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

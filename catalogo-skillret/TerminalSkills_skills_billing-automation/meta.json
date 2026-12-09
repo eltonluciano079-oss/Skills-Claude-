@@ -1,0 +1,15 @@
+{
+ "id": "1f74fe3e-8b64-4d51-8ac5-227f0d8579f7",
+ "name": "billing-automation",
+ "namespace": "@TerminalSkills/skills/billing-automation",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/billing-automation",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/billing-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c6346705-acb7-4a5f-9b98-6c81043894c2",
+ "name": "create-pr",
+ "namespace": "@Cloud-Officer/claude-code-plugin-dev/create-pr",
+ "author": "Cloud-Officer",
+ "license": "mit",
+ "repo": "Cloud-Officer/claude-code-plugin-dev",
+ "source_url": "https://github.com/Cloud-Officer/claude-code-plugin-dev/tree/master/skills/create-pr",
+ "raw_url": "https://raw.githubusercontent.com/Cloud-Officer/claude-code-plugin-dev/master/skills/create-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

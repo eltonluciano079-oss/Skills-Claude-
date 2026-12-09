@@ -1,0 +1,15 @@
+{
+ "id": "cde106fc-c6e9-44e6-88bc-648c8c19a131",
+ "name": "nextjs-i18n",
+ "namespace": "@fusengine/agents/nextjs-i18n",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/nextjs-expert/skills/nextjs-i18n",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/nextjs-expert/skills/nextjs-i18n/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

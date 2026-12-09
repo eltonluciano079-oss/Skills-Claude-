@@ -1,0 +1,15 @@
+{
+ "id": "32cba679-50dc-4dae-abb8-d384e6623408",
+ "name": "software-architecture",
+ "namespace": "@thangchung/agent-engineering-experiment/software-architecture",
+ "author": "thangchung",
+ "license": "mit",
+ "repo": "thangchung/agent-engineering-experiment",
+ "source_url": "https://github.com/thangchung/agent-engineering-experiment/tree/main/foundry-local-agent-fx/.github/skills/software-architecture",
+ "raw_url": "https://raw.githubusercontent.com/thangchung/agent-engineering-experiment/main/foundry-local-agent-fx/.github/skills/software-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

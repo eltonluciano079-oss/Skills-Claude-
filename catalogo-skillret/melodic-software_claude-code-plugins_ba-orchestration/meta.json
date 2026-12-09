@@ -1,0 +1,15 @@
+{
+ "id": "1c31cb3c-4448-43f1-8efb-73711cab4553",
+ "name": "ba-orchestration",
+ "namespace": "@melodic-software/claude-code-plugins/ba-orchestration",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/ba-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/ba-orchestration/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

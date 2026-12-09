@@ -1,0 +1,15 @@
+{
+ "id": "43f3f7cb-4a7f-433d-9a6d-c86602479c7f",
+ "name": "arch-describe",
+ "namespace": "@dddpaul/claude-skills/arch-describe",
+ "author": "dddpaul",
+ "license": "apache-2.0",
+ "repo": "dddpaul/claude-skills",
+ "source_url": "https://github.com/dddpaul/claude-skills/tree/master/arch-describe",
+ "raw_url": "https://raw.githubusercontent.com/dddpaul/claude-skills/master/arch-describe/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

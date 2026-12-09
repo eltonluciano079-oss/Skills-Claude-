@@ -1,0 +1,15 @@
+{
+ "id": "f75dcfcd-352b-4867-ba19-2aaf7d5a582f",
+ "name": "scanning-git-for-tils",
+ "namespace": "@majiayu000/claude-skill-registry/scanning-git-for-tils",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/scanning-git-for-tils",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/scanning-git-for-tils/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

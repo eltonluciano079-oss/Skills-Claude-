@@ -1,0 +1,15 @@
+{
+ "id": "794ca161-e497-4154-bfec-db698aef4396",
+ "name": "reviewing-progress",
+ "namespace": "@tilmon-engineering/claude-skills/reviewing-progress",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/reviewing-progress",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/reviewing-progress/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

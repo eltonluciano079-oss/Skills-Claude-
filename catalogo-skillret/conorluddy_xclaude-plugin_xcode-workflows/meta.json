@@ -1,0 +1,15 @@
+{
+ "id": "a0562d80-76f9-4aa5-ae95-fab19d04c5cb",
+ "name": "xcode-workflows",
+ "namespace": "@conorluddy/xclaude-plugin/xcode-workflows",
+ "author": "conorluddy",
+ "license": "mit",
+ "repo": "conorluddy/xclaude-plugin",
+ "source_url": "https://github.com/conorluddy/xclaude-plugin/tree/main/skills/xcode-workflows",
+ "raw_url": "https://raw.githubusercontent.com/conorluddy/xclaude-plugin/main/skills/xcode-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

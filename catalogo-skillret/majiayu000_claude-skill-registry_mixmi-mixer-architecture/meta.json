@@ -1,0 +1,15 @@
+{
+ "id": "151555d0-3fc3-456e-8158-81d6d1b24bf4",
+ "name": "mixmi-mixer-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/mixmi-mixer-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/mixmi-mixer-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/mixmi-mixer-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

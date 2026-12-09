@@ -1,0 +1,15 @@
+{
+ "id": "52810761-3335-4940-b754-59f4e40c83bf",
+ "name": "user-investigation",
+ "namespace": "@SCStelz/security-investigator/user-investigation",
+ "author": "SCStelz",
+ "license": "mit",
+ "repo": "SCStelz/security-investigator",
+ "source_url": "https://github.com/SCStelz/security-investigator/tree/main/.github/skills/user-investigation",
+ "raw_url": "https://raw.githubusercontent.com/SCStelz/security-investigator/main/.github/skills/user-investigation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

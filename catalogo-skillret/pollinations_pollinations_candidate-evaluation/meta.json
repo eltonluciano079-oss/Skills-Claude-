@@ -1,0 +1,15 @@
+{
+ "id": "dd566f70-824e-49f1-a928-1cd4ccc874ec",
+ "name": "candidate-evaluation",
+ "namespace": "@pollinations/pollinations/candidate-evaluation",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/candidate-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/candidate-evaluation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

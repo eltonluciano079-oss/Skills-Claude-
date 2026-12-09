@@ -1,0 +1,15 @@
+{
+ "id": "b5007895-dc25-4485-9571-52be6b9bf561",
+ "name": "setup-oadp-aws",
+ "namespace": "@mpryc/ai-agents-and-skills/setup-oadp-aws",
+ "author": "mpryc",
+ "license": "mit",
+ "repo": "mpryc/ai-agents-and-skills",
+ "source_url": "https://github.com/mpryc/ai-agents-and-skills/tree/master/claude/oadp-operator/skills/operations/setup-oadp-aws",
+ "raw_url": "https://raw.githubusercontent.com/mpryc/ai-agents-and-skills/master/claude/oadp-operator/skills/operations/setup-oadp-aws/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ae703094-00fd-4e14-88d5-39e1f33665e0",
+ "name": "startup-metrics-framework",
+ "namespace": "@wshobson/agents/startup-metrics-framework",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/startup-business-analyst/skills/startup-metrics-framework",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

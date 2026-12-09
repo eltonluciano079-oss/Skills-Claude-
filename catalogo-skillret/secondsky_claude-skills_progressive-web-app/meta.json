@@ -1,0 +1,15 @@
+{
+ "id": "dedb279c-32f3-41d2-af9c-780c5a41df7c",
+ "name": "progressive-web-app",
+ "namespace": "@secondsky/claude-skills/progressive-web-app",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/progressive-web-app/skills/progressive-web-app",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/progressive-web-app/skills/progressive-web-app/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

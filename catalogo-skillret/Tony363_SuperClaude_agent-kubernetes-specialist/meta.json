@@ -1,0 +1,15 @@
+{
+ "id": "034ac02d-499f-4ed5-b994-19066d7dc4e4",
+ "name": "agent-kubernetes-specialist",
+ "namespace": "@Tony363/SuperClaude/agent-kubernetes-specialist",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/agent-kubernetes-specialist",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/agent-kubernetes-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

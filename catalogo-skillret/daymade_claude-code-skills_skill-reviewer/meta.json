@@ -1,0 +1,15 @@
+{
+ "id": "0ec2707a-fc2d-40cd-b79a-43322cf9b786",
+ "name": "skill-reviewer",
+ "namespace": "@daymade/claude-code-skills/skill-reviewer",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/skill-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/skill-reviewer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

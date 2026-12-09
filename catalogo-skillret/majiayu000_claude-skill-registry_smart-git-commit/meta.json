@@ -1,0 +1,15 @@
+{
+ "id": "c83f1936-8408-4a36-a1fd-ae6f562cab36",
+ "name": "smart-git-commit",
+ "namespace": "@majiayu000/claude-skill-registry/smart-git-commit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/smart-git-commit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/smart-git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

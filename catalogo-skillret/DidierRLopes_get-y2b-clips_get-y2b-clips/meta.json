@@ -1,0 +1,15 @@
+{
+ "id": "62cf4fff-4f58-4255-a4ff-e4257a141a76",
+ "name": "get-y2b-clips",
+ "namespace": "@DidierRLopes/get-y2b-clips/get-y2b-clips",
+ "author": "DidierRLopes",
+ "license": "mit",
+ "repo": "DidierRLopes/get-y2b-clips",
+ "source_url": "https://github.com/DidierRLopes/get-y2b-clips/tree/main/.claude/skills/get-y2b-clips",
+ "raw_url": "https://raw.githubusercontent.com/DidierRLopes/get-y2b-clips/main/.claude/skills/get-y2b-clips/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "81f080da-7fd0-4444-953f-69f1eb8f65b9",
+ "name": "session-launcher",
+ "namespace": "@Toowiredd/claude-skills-automation/session-launcher",
+ "author": "Toowiredd",
+ "license": "mit",
+ "repo": "Toowiredd/claude-skills-automation",
+ "source_url": "https://github.com/Toowiredd/claude-skills-automation/tree/master/skills/session-launcher",
+ "raw_url": "https://raw.githubusercontent.com/Toowiredd/claude-skills-automation/master/skills/session-launcher/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

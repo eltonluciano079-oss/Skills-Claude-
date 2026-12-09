@@ -1,0 +1,15 @@
+{
+ "id": "bd113b3f-387f-4850-b623-01c61732ca2a",
+ "name": "subagent-workflow",
+ "namespace": "@discountedcookie/10x-mapmaster/subagent-workflow",
+ "author": "discountedcookie",
+ "license": "mit",
+ "repo": "discountedcookie/10x-mapmaster",
+ "source_url": "https://github.com/discountedcookie/10x-mapmaster/tree/main/.opencode/skills/subagent-workflow",
+ "raw_url": "https://raw.githubusercontent.com/discountedcookie/10x-mapmaster/main/.opencode/skills/subagent-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

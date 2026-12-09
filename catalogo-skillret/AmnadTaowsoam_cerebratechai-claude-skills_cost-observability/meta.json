@@ -1,0 +1,15 @@
+{
+ "id": "333878f3-dfe9-40de-b58e-8f5e9e11038b",
+ "name": "Cost Observability and Monitoring",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/cost-observability",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/42-cost-engineering/cost-observability",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/42-cost-engineering/cost-observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

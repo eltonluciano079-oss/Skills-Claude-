@@ -1,0 +1,15 @@
+{
+ "id": "1db495d4-81d1-466b-91fe-95b4b8ee615a",
+ "name": "df:insights",
+ "namespace": "@lttr/claude-marketplace/insights",
+ "author": "lttr",
+ "license": "mit",
+ "repo": "lttr/claude-marketplace",
+ "source_url": "https://github.com/lttr/claude-marketplace/tree/master/plugins/dev-flow/skills/insights",
+ "raw_url": "https://raw.githubusercontent.com/lttr/claude-marketplace/master/plugins/dev-flow/skills/insights/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

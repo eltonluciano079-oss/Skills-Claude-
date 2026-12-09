@@ -1,0 +1,15 @@
+{
+ "id": "c9851308-4657-40e3-b07f-db368f81c6b6",
+ "name": "claude-hooks-developer",
+ "namespace": "@paunchygent/skriptoteket/hooks",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/hooks",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

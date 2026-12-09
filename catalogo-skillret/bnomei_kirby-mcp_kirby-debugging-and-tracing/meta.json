@@ -1,0 +1,15 @@
+{
+ "id": "46f70d85-f258-44ca-b2bf-71f047e636e8",
+ "name": "kirby-debugging-and-tracing",
+ "namespace": "@bnomei/kirby-mcp/kirby-debugging-and-tracing",
+ "author": "bnomei",
+ "license": "mit",
+ "repo": "bnomei/kirby-mcp",
+ "source_url": "https://github.com/bnomei/kirby-mcp/tree/main/skills/kirby-debugging-and-tracing",
+ "raw_url": "https://raw.githubusercontent.com/bnomei/kirby-mcp/main/skills/kirby-debugging-and-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

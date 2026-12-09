@@ -1,0 +1,15 @@
+{
+ "id": "a8e786b2-861f-49c9-8cae-613b81c22ccf",
+ "name": "investigating-git-repo",
+ "namespace": "@yeyuan98/claude-code-skills-dev/investigating-git-repo",
+ "author": "yeyuan98",
+ "license": "mit",
+ "repo": "yeyuan98/claude-code-skills-dev",
+ "source_url": "https://github.com/yeyuan98/claude-code-skills-dev/tree/main/plugins/github-automation-tools/skills/investigating-git-repo",
+ "raw_url": "https://raw.githubusercontent.com/yeyuan98/claude-code-skills-dev/main/plugins/github-automation-tools/skills/investigating-git-repo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

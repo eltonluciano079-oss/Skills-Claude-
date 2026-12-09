@@ -1,0 +1,15 @@
+{
+ "id": "9633f37e-83ca-4386-a8fe-aaa6e2066907",
+ "name": "drift-check",
+ "namespace": "@majiayu000/claude-skill-registry/drift-check",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/drift-check",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/drift-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

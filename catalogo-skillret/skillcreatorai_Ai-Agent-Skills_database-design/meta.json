@@ -1,0 +1,15 @@
+{
+ "id": "c5a21d5f-301e-43df-aece-968d6d3b99e2",
+ "name": "database-design",
+ "namespace": "@skillcreatorai/Ai-Agent-Skills/database-design",
+ "author": "skillcreatorai",
+ "license": "mit",
+ "repo": "skillcreatorai/Ai-Agent-Skills",
+ "source_url": "https://github.com/skillcreatorai/Ai-Agent-Skills/tree/main/skills/database-design",
+ "raw_url": "https://raw.githubusercontent.com/skillcreatorai/Ai-Agent-Skills/main/skills/database-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

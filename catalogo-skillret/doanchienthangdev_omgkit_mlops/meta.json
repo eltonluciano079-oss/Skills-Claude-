@@ -1,0 +1,15 @@
+{
+ "id": "94e4c5cf-6cfc-489f-bdcd-8065909eeb81",
+ "name": "mlops",
+ "namespace": "@doanchienthangdev/omgkit/mlops",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/mlops",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/mlops/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

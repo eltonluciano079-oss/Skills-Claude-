@@ -1,0 +1,15 @@
+{
+ "id": "0c3a490e-9a33-422c-83ba-46c040e7e0a5",
+ "name": "GitHub Pull Requests",
+ "namespace": "@majiayu000/claude-skill-registry/gh-pull-requests",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/gh-pull-requests",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/gh-pull-requests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

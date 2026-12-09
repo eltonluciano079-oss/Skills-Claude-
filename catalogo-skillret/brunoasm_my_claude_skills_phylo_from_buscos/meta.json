@@ -1,0 +1,15 @@
+{
+ "id": "afc4de5b-b19d-447b-af66-6f1bd8fcdff3",
+ "name": "busco-phylogeny",
+ "namespace": "@brunoasm/my_claude_skills/phylo_from_buscos",
+ "author": "brunoasm",
+ "license": "apache-2.0",
+ "repo": "brunoasm/my_claude_skills",
+ "source_url": "https://github.com/brunoasm/my_claude_skills/tree/main/phylo_from_buscos",
+ "raw_url": "https://raw.githubusercontent.com/brunoasm/my_claude_skills/main/phylo_from_buscos/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

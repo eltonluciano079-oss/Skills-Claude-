@@ -1,0 +1,15 @@
+{
+ "id": "4f91c28d-fb8a-4387-8095-da89ca8b89f8",
+ "name": "ai-assisted-operations",
+ "namespace": "@terrylica/claude-code-skills-github-issues/ai-assisted-operations",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/claude-code-skills-github-issues",
+ "source_url": "https://github.com/terrylica/claude-code-skills-github-issues/tree/main/skills/github-issues/ai-assisted-operations",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/claude-code-skills-github-issues/main/skills/github-issues/ai-assisted-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

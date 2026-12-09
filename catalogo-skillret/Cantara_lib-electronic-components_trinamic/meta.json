@@ -1,0 +1,15 @@
+{
+ "id": "902d90ca-f8b7-4d12-aeac-5a81861c30e0",
+ "name": "trinamic",
+ "namespace": "@Cantara/lib-electronic-components/trinamic",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/trinamic",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/trinamic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

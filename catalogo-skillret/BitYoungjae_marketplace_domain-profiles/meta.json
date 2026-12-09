@@ -1,0 +1,15 @@
+{
+ "id": "d6460e31-8985-4705-869d-90c6b856766b",
+ "name": "domain-profiles",
+ "namespace": "@BitYoungjae/marketplace/domain-profiles",
+ "author": "BitYoungjae",
+ "license": "mit",
+ "repo": "BitYoungjae/marketplace",
+ "source_url": "https://github.com/BitYoungjae/marketplace/tree/main/plugins/dokhak/skills/domain-profiles",
+ "raw_url": "https://raw.githubusercontent.com/BitYoungjae/marketplace/main/plugins/dokhak/skills/domain-profiles/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

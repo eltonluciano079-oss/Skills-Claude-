@@ -1,0 +1,15 @@
+{
+ "id": "1d6d5029-58fd-4230-9f27-37c3684b9da6",
+ "name": "compose-expert",
+ "namespace": "@vitorpamplona/amethyst/compose-expert",
+ "author": "vitorpamplona",
+ "license": "mit",
+ "repo": "vitorpamplona/amethyst",
+ "source_url": "https://github.com/vitorpamplona/amethyst/tree/main/.claude/skills/compose-expert",
+ "raw_url": "https://raw.githubusercontent.com/vitorpamplona/amethyst/main/.claude/skills/compose-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

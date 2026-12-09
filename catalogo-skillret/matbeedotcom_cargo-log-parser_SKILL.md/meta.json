@@ -1,0 +1,15 @@
+{
+ "id": "5a4fe683-c555-4df6-b514-88b7915bb6ec",
+ "name": "cargo-log-parser",
+ "namespace": "@matbeedotcom/cargo-log-parser/SKILL.md",
+ "author": "matbeedotcom",
+ "license": "mit",
+ "repo": "matbeedotcom/cargo-log-parser",
+ "source_url": "https://github.com/matbeedotcom/cargo-log-parser/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/matbeedotcom/cargo-log-parser/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

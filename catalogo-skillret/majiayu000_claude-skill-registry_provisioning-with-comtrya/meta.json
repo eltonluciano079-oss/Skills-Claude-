@@ -1,0 +1,15 @@
+{
+ "id": "597fda3d-aa21-4000-b5cd-b66fa4840a55",
+ "name": "provisioning-with-comtrya",
+ "namespace": "@majiayu000/claude-skill-registry/provisioning-with-comtrya",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/provisioning-with-comtrya",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/provisioning-with-comtrya/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

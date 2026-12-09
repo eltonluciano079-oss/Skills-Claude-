@@ -1,0 +1,15 @@
+{
+ "id": "2ef00489-062b-404a-95ed-8e2254165c72",
+ "name": "streaming-output-mcp",
+ "namespace": "@ddunnock/claude-plugins/streaming-output-mcp",
+ "author": "ddunnock",
+ "license": "mit",
+ "repo": "ddunnock/claude-plugins",
+ "source_url": "https://github.com/ddunnock/claude-plugins/tree/main/skills/streaming-output-mcp",
+ "raw_url": "https://raw.githubusercontent.com/ddunnock/claude-plugins/main/skills/streaming-output-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

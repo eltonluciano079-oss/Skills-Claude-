@@ -1,0 +1,15 @@
+{
+ "id": "8168f986-8425-40f5-9b05-8423fae2635a",
+ "name": "tech-specs-writer",
+ "namespace": "@nitromike502/meckert-claude-code-marketplace/tech-specs-writer",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/meckert-claude-code-marketplace",
+ "source_url": "https://github.com/nitromike502/meckert-claude-code-marketplace/tree/main/plugins/docs-management/skills/tech-specs-writer",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/meckert-claude-code-marketplace/main/plugins/docs-management/skills/tech-specs-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

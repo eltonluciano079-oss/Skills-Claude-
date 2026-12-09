@@ -1,0 +1,15 @@
+{
+ "id": "fec87a7e-f734-409e-885d-7663dacddc25",
+ "name": "ci-and-releases",
+ "namespace": "@Arthur742Ramos/ComputationalPathsLean/ci-and-releases",
+ "author": "Arthur742Ramos",
+ "license": "mit",
+ "repo": "Arthur742Ramos/ComputationalPathsLean",
+ "source_url": "https://github.com/Arthur742Ramos/ComputationalPathsLean/tree/main/.github/skills/ci-and-releases",
+ "raw_url": "https://raw.githubusercontent.com/Arthur742Ramos/ComputationalPathsLean/main/.github/skills/ci-and-releases/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

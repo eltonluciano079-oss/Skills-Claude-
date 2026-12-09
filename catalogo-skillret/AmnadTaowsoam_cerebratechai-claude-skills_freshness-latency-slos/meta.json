@@ -1,0 +1,15 @@
+{
+ "id": "fd6b14b6-fcaa-40f2-b2c8-6d822c24340a",
+ "name": "Freshness Latency SLOs",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/freshness-latency-slos",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/43-data-reliability/freshness-latency-slos",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/43-data-reliability/freshness-latency-slos/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

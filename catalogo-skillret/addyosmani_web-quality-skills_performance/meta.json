@@ -1,0 +1,15 @@
+{
+ "id": "2aa00f1e-9cf5-46fe-926d-792b46de82c2",
+ "name": "performance",
+ "namespace": "@addyosmani/web-quality-skills/performance",
+ "author": "addyosmani",
+ "license": "mit",
+ "repo": "addyosmani/web-quality-skills",
+ "source_url": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/performance",
+ "raw_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/main/skills/performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

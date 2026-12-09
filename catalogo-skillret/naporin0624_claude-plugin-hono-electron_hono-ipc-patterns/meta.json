@@ -1,0 +1,15 @@
+{
+ "id": "053026ad-e5e1-4496-88fc-e83d8b42298d",
+ "name": "hono-ipc-patterns",
+ "namespace": "@naporin0624/claude-plugin-hono-electron/hono-ipc-patterns",
+ "author": "naporin0624",
+ "license": "mit",
+ "repo": "naporin0624/claude-plugin-hono-electron",
+ "source_url": "https://github.com/naporin0624/claude-plugin-hono-electron/tree/main/skills/hono-ipc-patterns",
+ "raw_url": "https://raw.githubusercontent.com/naporin0624/claude-plugin-hono-electron/main/skills/hono-ipc-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

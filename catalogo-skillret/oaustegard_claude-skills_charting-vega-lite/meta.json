@@ -1,0 +1,15 @@
+{
+ "id": "ea587746-5519-44ab-9e74-1f47b85aabf0",
+ "name": "charting-vega-lite",
+ "namespace": "@oaustegard/claude-skills/charting-vega-lite",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/charting-vega-lite",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/charting-vega-lite/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

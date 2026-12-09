@@ -1,0 +1,15 @@
+{
+ "id": "0e2d5697-5786-4226-9633-a0453ffcfb30",
+ "name": "repo-consistency",
+ "namespace": "@sgbett/dotfiles-claude/repo-consistency",
+ "author": "sgbett",
+ "license": "mit",
+ "repo": "sgbett/dotfiles-claude",
+ "source_url": "https://github.com/sgbett/dotfiles-claude/tree/master/skills/repo-consistency",
+ "raw_url": "https://raw.githubusercontent.com/sgbett/dotfiles-claude/master/skills/repo-consistency/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

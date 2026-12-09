@@ -1,0 +1,15 @@
+{
+ "id": "d7523a55-c167-44e5-91f6-43dbf16e1523",
+ "name": "project-discovery",
+ "namespace": "@laurigates/claude-plugins/project-discovery",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/project-plugin/skills/project-discovery",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/project-plugin/skills/project-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

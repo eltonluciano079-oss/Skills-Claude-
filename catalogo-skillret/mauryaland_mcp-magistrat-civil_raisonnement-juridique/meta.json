@@ -1,0 +1,15 @@
+{
+ "id": "4fa2cd83-7cf3-4c0d-b6e5-55f88d101257",
+ "name": "raisonnement-juridique",
+ "namespace": "@mauryaland/mcp-magistrat-civil/raisonnement-juridique",
+ "author": "mauryaland",
+ "license": "mit",
+ "repo": "mauryaland/mcp-magistrat-civil",
+ "source_url": "https://github.com/mauryaland/mcp-magistrat-civil/tree/main/skills/raisonnement-juridique",
+ "raw_url": "https://raw.githubusercontent.com/mauryaland/mcp-magistrat-civil/main/skills/raisonnement-juridique/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

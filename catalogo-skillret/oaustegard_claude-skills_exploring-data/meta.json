@@ -1,0 +1,15 @@
+{
+ "id": "7bf18e86-808b-4ef3-9dc3-3be6f1e9c35d",
+ "name": "exploring-data",
+ "namespace": "@oaustegard/claude-skills/exploring-data",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/exploring-data",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/exploring-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

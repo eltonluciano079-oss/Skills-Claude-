@@ -1,0 +1,15 @@
+{
+ "id": "b4783823-d66a-4447-8a80-3ebc884e0187",
+ "name": "api-security",
+ "namespace": "@jefflester/claude-skills-supercharged/api-security",
+ "author": "jefflester",
+ "license": "mit",
+ "repo": "jefflester/claude-skills-supercharged",
+ "source_url": "https://github.com/jefflester/claude-skills-supercharged/tree/main/.claude/skills/api-security",
+ "raw_url": "https://raw.githubusercontent.com/jefflester/claude-skills-supercharged/main/.claude/skills/api-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "security"
+}

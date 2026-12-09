@@ -1,0 +1,15 @@
+{
+ "id": "00e268b4-ebc7-4cc2-837d-b2d3090843fe",
+ "name": "security-management",
+ "namespace": "@DataKnifeAI/unifi-protect-mcp/security-management",
+ "author": "DataKnifeAI",
+ "license": "mit",
+ "repo": "DataKnifeAI/unifi-protect-mcp",
+ "source_url": "https://github.com/DataKnifeAI/unifi-protect-mcp/tree/main/.github/skills/security-management",
+ "raw_url": "https://raw.githubusercontent.com/DataKnifeAI/unifi-protect-mcp/main/.github/skills/security-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

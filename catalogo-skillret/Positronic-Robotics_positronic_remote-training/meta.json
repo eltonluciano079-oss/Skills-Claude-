@@ -1,0 +1,15 @@
+{
+ "id": "53ea3716-d5d5-4ed4-bcd3-b88feef8c33c",
+ "name": "remote-training",
+ "namespace": "@Positronic-Robotics/positronic/remote-training",
+ "author": "Positronic-Robotics",
+ "license": "apache-2.0",
+ "repo": "Positronic-Robotics/positronic",
+ "source_url": "https://github.com/Positronic-Robotics/positronic/tree/main/.claude/skills/remote-training",
+ "raw_url": "https://raw.githubusercontent.com/Positronic-Robotics/positronic/main/.claude/skills/remote-training/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

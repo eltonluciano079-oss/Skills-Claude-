@@ -1,0 +1,15 @@
+{
+ "id": "d9b16d0d-c48f-4bbf-97a9-1b8df859c24c",
+ "name": "coding-style",
+ "namespace": "@adamjosefus/fx-fetch/coding-style",
+ "author": "adamjosefus",
+ "license": "mit",
+ "repo": "adamjosefus/fx-fetch",
+ "source_url": "https://github.com/adamjosefus/fx-fetch/tree/main/.claude/skills/coding-style",
+ "raw_url": "https://raw.githubusercontent.com/adamjosefus/fx-fetch/main/.claude/skills/coding-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

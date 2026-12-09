@@ -1,0 +1,15 @@
+{
+ "id": "f5cbf805-ee52-4b04-a766-aa1070bfd6ae",
+ "name": "web-search-api",
+ "namespace": "@majiayu000/claude-skill-registry/web-search-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/web-search-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/web-search-api/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

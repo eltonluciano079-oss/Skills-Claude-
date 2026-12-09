@@ -1,0 +1,15 @@
+{
+ "id": "fc8195f4-bde1-4fb7-a313-317a6ed3ff08",
+ "name": "mypy",
+ "namespace": "@bobmatnyc/claude-mpm-skills/mypy",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/python/tooling/mypy",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/python/tooling/mypy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

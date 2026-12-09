@@ -1,0 +1,15 @@
+{
+ "id": "80132707-255e-48f3-8eab-8eb671cd5433",
+ "name": "tavily-tools",
+ "namespace": "@bsamiee/Parametric_Portal/tavily-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/tavily-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/tavily-tools/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

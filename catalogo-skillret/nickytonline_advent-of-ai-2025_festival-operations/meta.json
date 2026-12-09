@@ -1,0 +1,15 @@
+{
+ "id": "8f295d80-ff1e-44da-b088-368094bd8868",
+ "name": "festival-operations",
+ "namespace": "@nickytonline/advent-of-ai-2025/festival-operations",
+ "author": "nickytonline",
+ "license": "mit",
+ "repo": "nickytonline/advent-of-ai-2025",
+ "source_url": "https://github.com/nickytonline/advent-of-ai-2025/tree/main/day-14/festival-operations",
+ "raw_url": "https://raw.githubusercontent.com/nickytonline/advent-of-ai-2025/main/day-14/festival-operations/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

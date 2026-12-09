@@ -1,0 +1,15 @@
+{
+ "id": "b2cca02f-0b1d-4c05-9c08-08d5b3de0834",
+ "name": "agent-swarm-orchestration",
+ "namespace": "@TerminalSkills/skills/agent-swarm-orchestration",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/agent-swarm-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/agent-swarm-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

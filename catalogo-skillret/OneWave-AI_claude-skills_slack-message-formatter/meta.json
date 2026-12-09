@@ -1,0 +1,15 @@
+{
+ "id": "90d2dd3d-5915-4d27-a1dd-d526ef38312d",
+ "name": "slack-message-formatter",
+ "namespace": "@OneWave-AI/claude-skills/slack-message-formatter",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/slack-message-formatter",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/slack-message-formatter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "579cc471-0322-492a-b570-a26105ab0862",
+ "name": "generate-migration",
+ "namespace": "@majiayu000/claude-skill-registry/generate-migration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/generate-migration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/generate-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "database"
+}

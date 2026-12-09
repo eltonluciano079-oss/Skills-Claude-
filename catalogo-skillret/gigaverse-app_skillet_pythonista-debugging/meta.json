@@ -1,0 +1,15 @@
+{
+ "id": "87dbbcab-f34d-4bd9-a5e5-fb29b9061489",
+ "name": "pythonista-debugging",
+ "namespace": "@gigaverse-app/skillet/pythonista-debugging",
+ "author": "gigaverse-app",
+ "license": "mit",
+ "repo": "gigaverse-app/skillet",
+ "source_url": "https://github.com/gigaverse-app/skillet/tree/main/pythonista-base/skills/pythonista-debugging",
+ "raw_url": "https://raw.githubusercontent.com/gigaverse-app/skillet/main/pythonista-base/skills/pythonista-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1177cc8a-60c4-4628-bb7e-2610b8615b32",
+ "name": "coderabbit",
+ "namespace": "@indrasvat/claude-code-skills/coderabbit",
+ "author": "indrasvat",
+ "license": "mit",
+ "repo": "indrasvat/claude-code-skills",
+ "source_url": "https://github.com/indrasvat/claude-code-skills/tree/main/skills/coderabbit",
+ "raw_url": "https://raw.githubusercontent.com/indrasvat/claude-code-skills/main/skills/coderabbit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

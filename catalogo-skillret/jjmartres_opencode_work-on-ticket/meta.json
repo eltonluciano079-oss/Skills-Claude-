@@ -1,0 +1,15 @@
+{
+ "id": "9f8804ca-f3f5-4b12-987a-18a23fd833c3",
+ "name": "Work on Ticket",
+ "namespace": "@jjmartres/opencode/work-on-ticket",
+ "author": "jjmartres",
+ "license": "mit",
+ "repo": "jjmartres/opencode",
+ "source_url": "https://github.com/jjmartres/opencode/tree/main/opencode/skill/work-on-ticket",
+ "raw_url": "https://raw.githubusercontent.com/jjmartres/opencode/main/opencode/skill/work-on-ticket/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

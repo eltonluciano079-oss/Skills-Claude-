@@ -1,0 +1,15 @@
+{
+ "id": "1b3c6e52-6b1f-4909-975d-0b686be99538",
+ "name": "file-reference-skill",
+ "namespace": "@maxvaega/skillkit/file-reference-skill",
+ "author": "maxvaega",
+ "license": "mit",
+ "repo": "maxvaega/skillkit",
+ "source_url": "https://github.com/maxvaega/skillkit/tree/main/examples/skills/file-reference-skill",
+ "raw_url": "https://raw.githubusercontent.com/maxvaega/skillkit/main/examples/skills/file-reference-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

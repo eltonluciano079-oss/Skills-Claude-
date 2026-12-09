@@ -1,0 +1,15 @@
+{
+ "id": "296d98c9-687e-4cbc-bf08-aca46fe7e088",
+ "name": "research",
+ "namespace": "@fusengine/agents/research",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/ai-pilot/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/ai-pilot/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

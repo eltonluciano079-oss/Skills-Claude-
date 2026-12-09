@@ -1,0 +1,15 @@
+{
+ "id": "9ca213e8-abc5-4750-abc8-5f32450588fb",
+ "name": "eser-rules-manager",
+ "namespace": "@eser/aya.is/eser-rules-manager",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/aya.is",
+ "source_url": "https://github.com/eser/aya.is/tree/main/.claude/skills/eser-rules-manager",
+ "raw_url": "https://raw.githubusercontent.com/eser/aya.is/main/.claude/skills/eser-rules-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

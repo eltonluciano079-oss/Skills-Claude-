@@ -1,0 +1,15 @@
+{
+ "id": "4234eab4-a645-465f-a615-23deb19d9b01",
+ "name": "sdd-steering-custom",
+ "namespace": "@yi-john-huang/sdd-mcp/sdd-steering-custom",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/sdd-steering-custom",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/sdd-steering-custom/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

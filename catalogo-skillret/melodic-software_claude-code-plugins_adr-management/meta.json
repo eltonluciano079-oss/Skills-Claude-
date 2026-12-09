@@ -1,0 +1,15 @@
+{
+ "id": "3dc34a93-af18-4ab4-ac7e-b3e0ee7a5e1f",
+ "name": "adr-management",
+ "namespace": "@melodic-software/claude-code-plugins/adr-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/enterprise-architecture/skills/adr-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/enterprise-architecture/skills/adr-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

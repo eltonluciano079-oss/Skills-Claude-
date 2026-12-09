@@ -1,0 +1,15 @@
+{
+ "id": "fd87145d-6631-414c-9112-542a1904cabd",
+ "name": "coding-standard-cpp",
+ "namespace": "@jdubray/puffin/coding-standard-cpp",
+ "author": "jdubray",
+ "license": "mit",
+ "repo": "jdubray/puffin",
+ "source_url": "https://github.com/jdubray/puffin/tree/main/.claude/skills/coding-standard-cpp",
+ "raw_url": "https://raw.githubusercontent.com/jdubray/puffin/main/.claude/skills/coding-standard-cpp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

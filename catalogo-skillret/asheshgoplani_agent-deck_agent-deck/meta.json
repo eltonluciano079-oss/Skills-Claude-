@@ -1,0 +1,15 @@
+{
+ "id": "428b7bfd-3a94-4c4a-986e-5016b153f61d",
+ "name": "agent-deck",
+ "namespace": "@asheshgoplani/agent-deck/agent-deck",
+ "author": "asheshgoplani",
+ "license": "mit",
+ "repo": "asheshgoplani/agent-deck",
+ "source_url": "https://github.com/asheshgoplani/agent-deck/tree/main/skills/agent-deck",
+ "raw_url": "https://raw.githubusercontent.com/asheshgoplani/agent-deck/main/skills/agent-deck/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

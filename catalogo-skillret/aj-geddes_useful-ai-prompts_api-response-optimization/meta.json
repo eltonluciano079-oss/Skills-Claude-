@@ -1,0 +1,15 @@
+{
+ "id": "003c4233-6996-402a-b59d-c9fc1a2a3292",
+ "name": "api-response-optimization",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-response-optimization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-response-optimization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-response-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

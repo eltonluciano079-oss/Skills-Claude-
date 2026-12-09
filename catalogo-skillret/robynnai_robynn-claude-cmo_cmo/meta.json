@@ -1,0 +1,15 @@
+{
+ "id": "5a121c53-68ea-475a-98c8-88925b0d9837",
+ "name": "rory",
+ "namespace": "@robynnai/robynn-claude-cmo/cmo",
+ "author": "robynnai",
+ "license": "mit",
+ "repo": "robynnai/robynn-claude-cmo",
+ "source_url": "https://github.com/robynnai/robynn-claude-cmo/tree/main/skills/cmo",
+ "raw_url": "https://raw.githubusercontent.com/robynnai/robynn-claude-cmo/main/skills/cmo/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fa6f3a26-e4a9-4107-b1c8-fc1937e1c822",
+ "name": "writing-for-llms",
+ "namespace": "@TechNickAI/ai-coding-config/writing-for-llms",
+ "author": "TechNickAI",
+ "license": "mit",
+ "repo": "TechNickAI/ai-coding-config",
+ "source_url": "https://github.com/TechNickAI/ai-coding-config/tree/main/plugins/core/skills/writing-for-llms",
+ "raw_url": "https://raw.githubusercontent.com/TechNickAI/ai-coding-config/main/plugins/core/skills/writing-for-llms/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

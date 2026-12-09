@@ -1,0 +1,15 @@
+{
+ "id": "00f22409-d00f-4dfc-9b2d-1f98ebc22bf3",
+ "name": "l-space",
+ "namespace": "@plurigrid/asi/l-space",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/l-space",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/l-space/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "08b6d1fb-4252-4736-86ea-32d6f47b797b",
+ "name": "strict-typescript",
+ "namespace": "@jagreehal/jagreehal-claude-skills/strict-typescript",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/strict-typescript",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/strict-typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

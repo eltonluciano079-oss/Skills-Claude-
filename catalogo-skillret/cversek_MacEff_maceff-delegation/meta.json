@@ -1,0 +1,15 @@
+{
+ "id": "f6a0d441-822e-46d1-8b08-70929092f19b",
+ "name": "maceff-delegation",
+ "namespace": "@cversek/MacEff/maceff-delegation",
+ "author": "cversek",
+ "license": "mit",
+ "repo": "cversek/MacEff",
+ "source_url": "https://github.com/cversek/MacEff/tree/main/framework/skills/maceff-delegation",
+ "raw_url": "https://raw.githubusercontent.com/cversek/MacEff/main/framework/skills/maceff-delegation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bec2a853-8c73-44ab-a933-2b1037ea3a4d",
+ "name": "internal-developer-platform",
+ "namespace": "@melodic-software/claude-code-plugins/internal-developer-platform",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/internal-developer-platform",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/internal-developer-platform/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

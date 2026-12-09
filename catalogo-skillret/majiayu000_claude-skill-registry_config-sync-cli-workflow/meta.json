@@ -1,0 +1,15 @@
+{
+ "id": "0e951ecf-e0fa-42f7-8d11-1a2888878ffb",
+ "name": "config-sync-cli-workflow",
+ "namespace": "@majiayu000/claude-skill-registry/config-sync-cli-workflow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/config-sync-cli-workflow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/config-sync-cli-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

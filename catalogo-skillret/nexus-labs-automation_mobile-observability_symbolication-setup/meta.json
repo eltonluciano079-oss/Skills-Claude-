@@ -1,0 +1,15 @@
+{
+ "id": "491ac650-2981-4a92-9a1b-3164b8a9cac1",
+ "name": "symbolication-setup",
+ "namespace": "@nexus-labs-automation/mobile-observability/symbolication-setup",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/mobile-observability",
+ "source_url": "https://github.com/nexus-labs-automation/mobile-observability/tree/main/skills/symbolication-setup",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/mobile-observability/main/skills/symbolication-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

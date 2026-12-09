@@ -1,0 +1,15 @@
+{
+ "id": "47c7a38b-8c8f-4413-9de3-a3ee14751582",
+ "name": "scalability-advisor",
+ "namespace": "@alirezarezvani/claude-cto-team/scalability-advisor",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/scalability-advisor",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/scalability-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

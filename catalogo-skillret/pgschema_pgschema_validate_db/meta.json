@@ -1,0 +1,15 @@
+{
+ "id": "4a594f8d-5538-4b17-8f4b-ec226f087397",
+ "name": "Validate with Database",
+ "namespace": "@pgschema/pgschema/validate_db",
+ "author": "pgschema",
+ "license": "apache-2.0",
+ "repo": "pgschema/pgschema",
+ "source_url": "https://github.com/pgschema/pgschema/tree/main/.claude/skills/validate_db",
+ "raw_url": "https://raw.githubusercontent.com/pgschema/pgschema/main/.claude/skills/validate_db/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

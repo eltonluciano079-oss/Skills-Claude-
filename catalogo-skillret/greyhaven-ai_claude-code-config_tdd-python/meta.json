@@ -1,0 +1,15 @@
+{
+ "id": "de844e61-db3b-4456-8127-eff0dc102bf8",
+ "name": "grey-haven-tdd-python",
+ "namespace": "@greyhaven-ai/claude-code-config/tdd-python",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/core/skills/tdd-python",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/core/skills/tdd-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

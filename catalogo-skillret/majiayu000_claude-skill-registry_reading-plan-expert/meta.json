@@ -1,0 +1,15 @@
+{
+ "id": "6178cdc1-bff9-466f-b2d1-55c8e40815ed",
+ "name": "Reading Plan Expert",
+ "namespace": "@majiayu000/claude-skill-registry/reading-plan-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/reading-plan-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/reading-plan-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "84cbe50d-161a-41bc-81e0-d4e379a9c9af",
+ "name": "event-management",
+ "namespace": "@markus41/nabip-association-ma/event-management",
+ "author": "markus41",
+ "license": "mit",
+ "repo": "markus41/nabip-association-ma",
+ "source_url": "https://github.com/markus41/nabip-association-ma/tree/main/.claude/skills/event-management",
+ "raw_url": "https://raw.githubusercontent.com/markus41/nabip-association-ma/main/.claude/skills/event-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

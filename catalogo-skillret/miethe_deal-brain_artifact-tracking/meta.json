@@ -1,0 +1,15 @@
+{
+ "id": "a60b7993-228e-453a-a233-7877e109b46c",
+ "name": "artifact-tracking",
+ "namespace": "@miethe/deal-brain/artifact-tracking",
+ "author": "miethe",
+ "license": "mit",
+ "repo": "miethe/deal-brain",
+ "source_url": "https://github.com/miethe/deal-brain/tree/main/.claude/skills/artifact-tracking",
+ "raw_url": "https://raw.githubusercontent.com/miethe/deal-brain/main/.claude/skills/artifact-tracking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

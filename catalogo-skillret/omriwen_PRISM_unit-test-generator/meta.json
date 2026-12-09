@@ -1,0 +1,15 @@
+{
+ "id": "537d7c38-4315-4a34-a5fd-b0fddcbf5191",
+ "name": "unit-test-generator",
+ "namespace": "@omriwen/PRISM/unit-test-generator",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/unit-test-generator",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/unit-test-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

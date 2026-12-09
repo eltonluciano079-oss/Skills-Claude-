@@ -1,0 +1,15 @@
+{
+ "id": "96c75d50-e27c-47ef-a74a-d0cfff8e64c9",
+ "name": "plan-directory",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/plan-directory",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/plan-directory/skills/plan-directory",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/plan-directory/skills/plan-directory/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

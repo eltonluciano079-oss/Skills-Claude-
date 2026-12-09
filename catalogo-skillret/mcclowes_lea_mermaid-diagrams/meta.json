@@ -1,0 +1,15 @@
+{
+ "id": "9277b66c-aaa9-4377-973e-37151e955220",
+ "name": "mermaid-diagrams",
+ "namespace": "@mcclowes/lea/mermaid-diagrams",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/lea",
+ "source_url": "https://github.com/mcclowes/lea/tree/main/.claude/skills/mermaid-diagrams",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/lea/main/.claude/skills/mermaid-diagrams/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

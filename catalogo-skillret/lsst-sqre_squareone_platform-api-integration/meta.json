@@ -1,0 +1,15 @@
+{
+ "id": "aa2f3d8a-946a-452f-a51b-fb90d5057c2b",
+ "name": "platform-api-integration",
+ "namespace": "@lsst-sqre/squareone/platform-api-integration",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/platform-api-integration",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/platform-api-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "399326d5-c7b2-4b75-b2e5-e34d0718d0fc",
+ "name": "gapless-crypto-clickhouse-onboarding",
+ "namespace": "@terrylica/gapless-crypto-clickhouse/gapless-crypto-clickhouse-onboarding",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/gapless-crypto-clickhouse",
+ "source_url": "https://github.com/terrylica/gapless-crypto-clickhouse/tree/main/skills/gapless-crypto-clickhouse-onboarding",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/gapless-crypto-clickhouse/main/skills/gapless-crypto-clickhouse-onboarding/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3fe9952d-7af5-44a1-b00a-11c5942a020a",
+ "name": "skills-discovery",
+ "namespace": "@tarangchokshi/claude-plugins/skills-discovery",
+ "author": "tarangchokshi",
+ "license": "mit",
+ "repo": "tarangchokshi/claude-plugins",
+ "source_url": "https://github.com/tarangchokshi/claude-plugins/tree/main/skills-discovery",
+ "raw_url": "https://raw.githubusercontent.com/tarangchokshi/claude-plugins/main/skills-discovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

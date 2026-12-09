@@ -1,0 +1,15 @@
+{
+ "id": "fc1793e3-db85-477a-8104-2f1a461a4f42",
+ "name": "script-writer",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/script-writer",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/script-writer",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/script-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

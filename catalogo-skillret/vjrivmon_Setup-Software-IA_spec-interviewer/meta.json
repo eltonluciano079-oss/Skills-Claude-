@@ -1,0 +1,15 @@
+{
+ "id": "bb56b54c-75be-4192-89c8-1be707266b58",
+ "name": "spec-interviewer",
+ "namespace": "@vjrivmon/Setup-Software-IA/spec-interviewer",
+ "author": "vjrivmon",
+ "license": "mit",
+ "repo": "vjrivmon/Setup-Software-IA",
+ "source_url": "https://github.com/vjrivmon/Setup-Software-IA/tree/main/.claude/skills/spec-interviewer",
+ "raw_url": "https://raw.githubusercontent.com/vjrivmon/Setup-Software-IA/main/.claude/skills/spec-interviewer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

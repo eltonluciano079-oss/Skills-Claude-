@@ -1,0 +1,15 @@
+{
+ "id": "43a5a02d-59f1-401f-883b-81c5508ad96d",
+ "name": "skills",
+ "namespace": "@githubnext/gh-aw/skillz-integration",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/skillz-integration",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/skillz-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8260fa2c-b112-431f-a9f8-10a0683c7418",
+ "name": "sop-code-review",
+ "namespace": "@DNYoussef/ai-chrome-extension/sop-code-review",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/sop-code-review",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/sop-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

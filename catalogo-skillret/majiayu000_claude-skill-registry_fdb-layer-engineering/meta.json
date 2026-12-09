@@ -1,0 +1,15 @@
+{
+ "id": "b32a254b-e645-4e1b-a958-bb0076d115f5",
+ "name": "fdb-layer-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/fdb-layer-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/fdb-layer-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/fdb-layer-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

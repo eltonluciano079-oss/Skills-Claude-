@@ -1,0 +1,15 @@
+{
+ "id": "4a33f29c-7b0d-4c84-9514-8c479e50d19e",
+ "name": "lsp-enable",
+ "namespace": "@majiayu000/claude-skill-registry/lsp-enable",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/lsp-enable",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/lsp-enable/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

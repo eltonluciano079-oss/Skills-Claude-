@@ -1,0 +1,15 @@
+{
+ "id": "bc5c68df-239f-4ad4-a52e-2a2354c69d32",
+ "name": "generating-maid-snapshots",
+ "namespace": "@Graffioh/myagentisdumb/generate-maid-snapshots",
+ "author": "Graffioh",
+ "license": "mit",
+ "repo": "Graffioh/myagentisdumb",
+ "source_url": "https://github.com/Graffioh/myagentisdumb/tree/main/.agents/skills/generate-maid-snapshots",
+ "raw_url": "https://raw.githubusercontent.com/Graffioh/myagentisdumb/main/.agents/skills/generate-maid-snapshots/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

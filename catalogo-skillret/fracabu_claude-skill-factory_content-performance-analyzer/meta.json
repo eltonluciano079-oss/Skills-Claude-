@@ -1,0 +1,15 @@
+{
+ "id": "8e44c586-ce61-4a4c-991f-761d33f45352",
+ "name": "content-performance-analyzer",
+ "namespace": "@fracabu/claude-skill-factory/content-performance-analyzer",
+ "author": "fracabu",
+ "license": "mit",
+ "repo": "fracabu/claude-skill-factory",
+ "source_url": "https://github.com/fracabu/claude-skill-factory/tree/main/generated_skills/content-performance-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/fracabu/claude-skill-factory/main/generated_skills/content-performance-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

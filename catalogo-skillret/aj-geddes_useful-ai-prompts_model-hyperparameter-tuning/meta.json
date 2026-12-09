@@ -1,0 +1,15 @@
+{
+ "id": "eb020e60-810f-49a6-8cbe-6345280c05f1",
+ "name": "Model Hyperparameter Tuning",
+ "namespace": "@aj-geddes/useful-ai-prompts/model-hyperparameter-tuning",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/model-hyperparameter-tuning",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/model-hyperparameter-tuning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

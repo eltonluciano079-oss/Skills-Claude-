@@ -1,0 +1,15 @@
+{
+ "id": "36baf919-eba1-4e73-b153-6ec11f4025dc",
+ "name": "peft-fine-tuning",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/peft",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/03-fine-tuning/peft",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/03-fine-tuning/peft/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

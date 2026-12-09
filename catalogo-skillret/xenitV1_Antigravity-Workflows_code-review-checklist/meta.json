@@ -1,0 +1,15 @@
+{
+ "id": "a0605996-caeb-4131-b642-9553b9e28ea6",
+ "name": "code-review-checklist",
+ "namespace": "@xenitV1/Antigravity-Workflows/code-review-checklist",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/code-review-checklist",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/code-review-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

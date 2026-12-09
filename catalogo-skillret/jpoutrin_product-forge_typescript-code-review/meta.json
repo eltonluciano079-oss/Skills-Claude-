@@ -1,0 +1,15 @@
+{
+ "id": "41c489bb-6300-4cb6-b97d-7b91e45085e7",
+ "name": "typescript-code-review",
+ "namespace": "@jpoutrin/product-forge/typescript-code-review",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/frontend-experts/skills/typescript-code-review",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/frontend-experts/skills/typescript-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

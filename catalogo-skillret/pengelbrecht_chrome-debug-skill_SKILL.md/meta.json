@@ -1,0 +1,15 @@
+{
+ "id": "64c9d706-208a-49f6-8fb2-fdaad10026d2",
+ "name": "chrome-debug",
+ "namespace": "@pengelbrecht/chrome-debug-skill/SKILL.md",
+ "author": "pengelbrecht",
+ "license": "mit",
+ "repo": "pengelbrecht/chrome-debug-skill",
+ "source_url": "https://github.com/pengelbrecht/chrome-debug-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/pengelbrecht/chrome-debug-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

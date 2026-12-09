@@ -1,0 +1,15 @@
+{
+ "id": "ac052ec5-4c46-4d0d-a0f0-9e21073a28ff",
+ "name": "project-onboarding-assistant",
+ "namespace": "@christianearle01/claude-config-template/project-onboarding-assistant",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/project-onboarding-assistant",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/project-onboarding-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

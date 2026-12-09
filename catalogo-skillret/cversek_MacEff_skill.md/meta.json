@@ -1,0 +1,15 @@
+{
+ "id": "e7ae992b-63c4-4103-a753-4e1e2a59ecaf",
+ "name": "maceff-agent-backup",
+ "namespace": "@cversek/MacEff/skill.md",
+ "author": "cversek",
+ "license": "mit",
+ "repo": "cversek/MacEff",
+ "source_url": "https://github.com/cversek/MacEff/tree/main/framework/skills/maceff-agent-backup/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/cversek/MacEff/main/framework/skills/maceff-agent-backup/skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "deploy",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d3f369ae-8ebd-41c2-9a3c-c9b0b2a7ba42",
+ "name": "competitor-analysis",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/competitor-analysis",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/research/competitor-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/research/competitor-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

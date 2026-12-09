@@ -1,0 +1,15 @@
+{
+ "id": "9185eea2-80f1-4c91-afcc-e17aabf2ec47",
+ "name": "architecture",
+ "namespace": "@orbtyapp/orbty-eazy/architecture",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/architecture",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

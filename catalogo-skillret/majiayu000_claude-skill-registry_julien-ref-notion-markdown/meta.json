@@ -1,0 +1,15 @@
+{
+ "id": "49086c0b-084d-498f-80f7-a2d32fb4bdea",
+ "name": "julien-ref-notion-markdown",
+ "namespace": "@majiayu000/claude-skill-registry/julien-ref-notion-markdown",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/julien-ref-notion-markdown",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/julien-ref-notion-markdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

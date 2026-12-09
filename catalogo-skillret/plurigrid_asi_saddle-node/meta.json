@@ -1,0 +1,15 @@
+{
+ "id": "fd13e93f-c712-4af7-8783-7fbb8b9b0fa7",
+ "name": "saddle-node",
+ "namespace": "@plurigrid/asi/saddle-node",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/saddle-node",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/saddle-node/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bae46c46-8bc1-4de2-80a0-e8fb0e33eea6",
+ "name": "code-quality-check",
+ "namespace": "@LEEI1337/phantom-neural-cortex/code-quality-check",
+ "author": "LEEI1337",
+ "license": "mit",
+ "repo": "LEEI1337/phantom-neural-cortex",
+ "source_url": "https://github.com/LEEI1337/phantom-neural-cortex/tree/master/.claude/skills/code-quality-check",
+ "raw_url": "https://raw.githubusercontent.com/LEEI1337/phantom-neural-cortex/master/.claude/skills/code-quality-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

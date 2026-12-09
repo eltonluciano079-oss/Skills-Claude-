@@ -1,0 +1,15 @@
+{
+ "id": "9c335417-d85a-4ed4-ad42-fc3272b4a8bd",
+ "name": "codegen-test",
+ "namespace": "@nihiyama/ffq/codegen-test",
+ "author": "nihiyama",
+ "license": "mit",
+ "repo": "nihiyama/ffq",
+ "source_url": "https://github.com/nihiyama/ffq/tree/main/.codex/skills/codegen-test",
+ "raw_url": "https://raw.githubusercontent.com/nihiyama/ffq/main/.codex/skills/codegen-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

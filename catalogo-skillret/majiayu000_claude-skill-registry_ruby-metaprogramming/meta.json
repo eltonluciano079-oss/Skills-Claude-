@@ -1,0 +1,15 @@
+{
+ "id": "c34107e3-4eed-48cf-87a9-abe343e4c2b2",
+ "name": "ruby-metaprogramming",
+ "namespace": "@majiayu000/claude-skill-registry/ruby-metaprogramming",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ruby-metaprogramming",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ruby-metaprogramming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

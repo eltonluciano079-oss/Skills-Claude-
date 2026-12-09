@@ -1,0 +1,15 @@
+{
+ "id": "9a622c92-5ca4-4b75-9a67-2c5fb8612d61",
+ "name": "auto-plan",
+ "namespace": "@andrey-moor/plan-forge/auto-plan",
+ "author": "andrey-moor",
+ "license": "mit",
+ "repo": "andrey-moor/plan-forge",
+ "source_url": "https://github.com/andrey-moor/plan-forge/tree/main/integrations/claude-code/skills/auto-plan",
+ "raw_url": "https://raw.githubusercontent.com/andrey-moor/plan-forge/main/integrations/claude-code/skills/auto-plan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

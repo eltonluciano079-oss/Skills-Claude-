@@ -1,0 +1,15 @@
+{
+ "id": "3d432fd9-b32d-4515-804f-2038104a9356",
+ "name": "before-file-search",
+ "namespace": "@eveld/claude/before-file-search",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/before-file-search",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/before-file-search/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

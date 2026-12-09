@@ -1,0 +1,15 @@
+{
+ "id": "1b7d3d4f-7fbc-415d-8801-996ac861957b",
+ "name": "assumption-grading",
+ "namespace": "@majiayu000/claude-skill-registry/assumption-grading",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/assumption-grading",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/assumption-grading/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

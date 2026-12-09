@@ -1,0 +1,15 @@
+{
+ "id": "3e8633ad-4318-4212-8b81-0017b7600dd3",
+ "name": "atlas-agent-security",
+ "namespace": "@ajstack22/StackMap/atlas-agent-security",
+ "author": "ajstack22",
+ "license": "mit",
+ "repo": "ajstack22/StackMap",
+ "source_url": "https://github.com/ajstack22/StackMap/tree/main/atlas-skills-generic/atlas-agent-security",
+ "raw_url": "https://raw.githubusercontent.com/ajstack22/StackMap/main/atlas-skills-generic/atlas-agent-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

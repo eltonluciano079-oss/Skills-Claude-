@@ -1,0 +1,15 @@
+{
+ "id": "100e6375-00f0-4e83-a34b-48667a2881b2",
+ "name": "behavioral-modes",
+ "namespace": "@xenitV1/Antigravity-Workflows/behavioral-modes",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/behavioral-modes",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/behavioral-modes/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0c85fc25-4519-4d33-969b-ccfdf5b4e3ff",
+ "name": "improve-skill",
+ "namespace": "@mauromedda/agent-toolkit/improve-skill",
+ "author": "mauromedda",
+ "license": "mit",
+ "repo": "mauromedda/agent-toolkit",
+ "source_url": "https://github.com/mauromedda/agent-toolkit/tree/main/skills/improve-skill",
+ "raw_url": "https://raw.githubusercontent.com/mauromedda/agent-toolkit/main/skills/improve-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

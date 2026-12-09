@@ -1,0 +1,15 @@
+{
+ "id": "2404102a-110e-4ade-a5c4-c7dfbd19acc9",
+ "name": "integrating-stripe-webhooks",
+ "namespace": "@pr-pm/prpm/integrating-stripe-webhooks",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/integrating-stripe-webhooks",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/integrating-stripe-webhooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

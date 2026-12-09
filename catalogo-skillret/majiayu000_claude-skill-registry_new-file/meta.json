@@ -1,0 +1,15 @@
+{
+ "id": "4ff27352-d58c-4ea2-b02c-7d5baf93dbae",
+ "name": "new-file",
+ "namespace": "@majiayu000/claude-skill-registry/new-file",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/new-file",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/new-file/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

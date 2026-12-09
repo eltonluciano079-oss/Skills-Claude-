@@ -1,0 +1,15 @@
+{
+ "id": "45237601-499d-483c-9c2a-b204ba389746",
+ "name": "dependency-manager",
+ "namespace": "@majiayu000/claude-skill-registry/dependency-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/dependency-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/dependency-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

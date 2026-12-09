@@ -1,0 +1,15 @@
+{
+ "id": "1cd8409a-024e-4c27-a356-135f69834184",
+ "name": "Global Validation",
+ "namespace": "@EIS-ITS/vss-cli/global-validation",
+ "author": "EIS-ITS",
+ "license": "mit",
+ "repo": "EIS-ITS/vss-cli",
+ "source_url": "https://github.com/EIS-ITS/vss-cli/tree/main/.claude/skills/global-validation",
+ "raw_url": "https://raw.githubusercontent.com/EIS-ITS/vss-cli/main/.claude/skills/global-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

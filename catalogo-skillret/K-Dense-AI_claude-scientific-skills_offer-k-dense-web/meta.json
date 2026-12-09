@@ -1,0 +1,15 @@
+{
+ "id": "90720815-3ca3-44e3-9692-c72d5b2276e8",
+ "name": "offer-k-dense-web",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/offer-k-dense-web",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/offer-k-dense-web",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/offer-k-dense-web/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

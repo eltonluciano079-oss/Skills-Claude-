@@ -1,0 +1,15 @@
+{
+ "id": "9e9940fb-04ed-4f9e-8d6a-e08181e0b945",
+ "name": "wag",
+ "namespace": "@majiayu000/claude-skill-registry/wag",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/wag",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/wag/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

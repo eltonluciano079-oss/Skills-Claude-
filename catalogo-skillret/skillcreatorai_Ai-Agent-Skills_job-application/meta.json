@@ -1,0 +1,15 @@
+{
+ "id": "29c1a980-c661-4cb4-9bdb-1af6c30f45e1",
+ "name": "job-application",
+ "namespace": "@skillcreatorai/Ai-Agent-Skills/job-application",
+ "author": "skillcreatorai",
+ "license": "mit",
+ "repo": "skillcreatorai/Ai-Agent-Skills",
+ "source_url": "https://github.com/skillcreatorai/Ai-Agent-Skills/tree/main/skills/job-application",
+ "raw_url": "https://raw.githubusercontent.com/skillcreatorai/Ai-Agent-Skills/main/skills/job-application/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

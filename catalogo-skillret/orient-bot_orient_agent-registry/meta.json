@@ -1,0 +1,15 @@
+{
+ "id": "1de4943f-5625-49a7-b7fd-6e536c34cf4c",
+ "name": "agent-registry",
+ "namespace": "@orient-bot/orient/agent-registry",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/agent-registry",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/agent-registry/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

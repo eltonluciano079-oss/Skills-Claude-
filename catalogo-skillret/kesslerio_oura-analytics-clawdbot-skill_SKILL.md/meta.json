@@ -1,0 +1,15 @@
+{
+ "id": "8ebb94f4-2312-464b-a301-65bb1314b216",
+ "name": "oura-analytics",
+ "namespace": "@kesslerio/oura-analytics-clawdbot-skill/SKILL.md",
+ "author": "kesslerio",
+ "license": "apache-2.0",
+ "repo": "kesslerio/oura-analytics-clawdbot-skill",
+ "source_url": "https://github.com/kesslerio/oura-analytics-clawdbot-skill/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/kesslerio/oura-analytics-clawdbot-skill/master/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

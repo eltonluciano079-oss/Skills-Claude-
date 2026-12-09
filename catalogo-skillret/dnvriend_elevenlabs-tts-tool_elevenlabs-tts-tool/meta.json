@@ -1,0 +1,15 @@
+{
+ "id": "d4a754b8-5ff9-4653-989b-5fd52bc07d3d",
+ "name": "skill-elevenlabs-tts-tool",
+ "namespace": "@dnvriend/elevenlabs-tts-tool/elevenlabs-tts-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/elevenlabs-tts-tool",
+ "source_url": "https://github.com/dnvriend/elevenlabs-tts-tool/tree/main/plugins/elevenlabs-tts-tool/skills/elevenlabs-tts-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/elevenlabs-tts-tool/main/plugins/elevenlabs-tts-tool/skills/elevenlabs-tts-tool/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

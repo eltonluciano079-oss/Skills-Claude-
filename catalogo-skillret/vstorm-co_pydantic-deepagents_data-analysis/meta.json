@@ -1,0 +1,15 @@
+{
+ "id": "7c7c4125-f2a7-459a-9c8a-0c9e7bef764f",
+ "name": "data-analysis",
+ "namespace": "@vstorm-co/pydantic-deepagents/data-analysis",
+ "author": "vstorm-co",
+ "license": "mit",
+ "repo": "vstorm-co/pydantic-deepagents",
+ "source_url": "https://github.com/vstorm-co/pydantic-deepagents/tree/main/examples/full_app/skills/data-analysis",
+ "raw_url": "https://raw.githubusercontent.com/vstorm-co/pydantic-deepagents/main/examples/full_app/skills/data-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

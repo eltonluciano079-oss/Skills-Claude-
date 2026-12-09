@@ -1,0 +1,15 @@
+{
+ "id": "b3e0d704-b535-41cc-a775-8739e7beb82b",
+ "name": "express-production",
+ "namespace": "@bobmatnyc/claude-mpm-skills/express-local-dev",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/express-local-dev",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/express-local-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

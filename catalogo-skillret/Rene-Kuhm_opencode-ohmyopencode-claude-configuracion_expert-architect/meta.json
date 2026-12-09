@@ -1,0 +1,15 @@
+{
+ "id": "80e3f724-f079-4ed7-abe6-1a6e02bf9a0b",
+ "name": "expert-architect",
+ "namespace": "@Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/expert-architect",
+ "author": "Rene-Kuhm",
+ "license": "mit",
+ "repo": "Rene-Kuhm/opencode-ohmyopencode-claude-configuracion",
+ "source_url": "https://github.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/tree/main/skills/expert-architect",
+ "raw_url": "https://raw.githubusercontent.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/main/skills/expert-architect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

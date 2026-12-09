@@ -1,0 +1,15 @@
+{
+ "id": "78dfc642-058a-4913-8e79-ee5d6d865161",
+ "name": "parallel-agents",
+ "namespace": "@jpoutrin/product-forge/parallel-agents",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/parallel-agents",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/parallel-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

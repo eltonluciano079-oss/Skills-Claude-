@@ -1,0 +1,15 @@
+{
+ "id": "4a2a19e4-457e-46db-9141-34144c0f7df7",
+ "name": "documentation",
+ "namespace": "@AdemKao/ai-cowork/documentation",
+ "author": "AdemKao",
+ "license": "mit",
+ "repo": "AdemKao/ai-cowork",
+ "source_url": "https://github.com/AdemKao/ai-cowork/tree/main/.ai/skills/documentation",
+ "raw_url": "https://raw.githubusercontent.com/AdemKao/ai-cowork/main/.ai/skills/documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

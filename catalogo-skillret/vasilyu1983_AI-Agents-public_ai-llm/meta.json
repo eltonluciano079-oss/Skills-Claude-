@@ -1,0 +1,15 @@
+{
+ "id": "356855e2-e460-45cb-8e9a-74e4d7c995a3",
+ "name": "ai-llm",
+ "namespace": "@vasilyu1983/AI-Agents-public/ai-llm",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/ai-llm",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/ai-llm/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

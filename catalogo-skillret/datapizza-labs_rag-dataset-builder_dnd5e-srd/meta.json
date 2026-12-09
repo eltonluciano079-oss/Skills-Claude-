@@ -1,0 +1,15 @@
+{
+ "id": "07ffeb5c-fed8-46b3-b13b-d7e49a852b80",
+ "name": "dnd5e-srd",
+ "namespace": "@datapizza-labs/rag-dataset-builder/dnd5e-srd",
+ "author": "datapizza-labs",
+ "license": "mit",
+ "repo": "datapizza-labs/rag-dataset-builder",
+ "source_url": "https://github.com/datapizza-labs/rag-dataset-builder/tree/main/src/dataset_builder/medium_answers_claude_skill/dnd5e-srd",
+ "raw_url": "https://raw.githubusercontent.com/datapizza-labs/rag-dataset-builder/main/src/dataset_builder/medium_answers_claude_skill/dnd5e-srd/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

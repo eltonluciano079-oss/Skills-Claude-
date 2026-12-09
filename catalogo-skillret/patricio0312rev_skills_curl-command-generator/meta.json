@@ -1,0 +1,15 @@
+{
+ "id": "be10b453-aa76-4db6-a958-f275c2633357",
+ "name": "curl-command-generator",
+ "namespace": "@patricio0312rev/skills/curl-command-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/testing/curl-command-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/testing/curl-command-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

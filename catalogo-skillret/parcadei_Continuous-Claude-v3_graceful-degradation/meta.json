@@ -1,0 +1,15 @@
+{
+ "id": "3893ae60-4f36-4cfc-ad8f-49bce8aa24db",
+ "name": "graceful-degradation",
+ "namespace": "@parcadei/Continuous-Claude-v3/graceful-degradation",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/graceful-degradation",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/graceful-degradation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

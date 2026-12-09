@@ -1,0 +1,15 @@
+{
+ "id": "e5fbb575-75bd-4255-b50c-85b426db2c24",
+ "name": "deep-analysis",
+ "namespace": "@cyberkaida/reverse-engineering-assistant/deep-analysis",
+ "author": "cyberkaida",
+ "license": "apache-2.0",
+ "repo": "cyberkaida/reverse-engineering-assistant",
+ "source_url": "https://github.com/cyberkaida/reverse-engineering-assistant/tree/main/ReVa/skills/deep-analysis",
+ "raw_url": "https://raw.githubusercontent.com/cyberkaida/reverse-engineering-assistant/main/ReVa/skills/deep-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0d040dfa-0180-4887-b436-270932c17e7d",
+ "name": "laravel-architecture",
+ "namespace": "@leeovery/claude-laravel/laravel-architecture",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-architecture",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

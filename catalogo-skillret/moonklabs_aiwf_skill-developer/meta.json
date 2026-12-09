@@ -1,0 +1,15 @@
+{
+ "id": "d9bcac10-3844-4fa3-a6a5-26844d884318",
+ "name": "aiwf:skill-developer",
+ "namespace": "@moonklabs/aiwf/skill-developer",
+ "author": "moonklabs",
+ "license": "mit",
+ "repo": "moonklabs/aiwf",
+ "source_url": "https://github.com/moonklabs/aiwf/tree/main/skills/skill-developer",
+ "raw_url": "https://raw.githubusercontent.com/moonklabs/aiwf/main/skills/skill-developer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "643aa0f4-0f73-4cf4-b889-29d5cb784c57",
+ "name": "ai-assistants",
+ "namespace": "@FlexNetOS/ripple-env/ai-assistants",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/ai-assistants",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/ai-assistants/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

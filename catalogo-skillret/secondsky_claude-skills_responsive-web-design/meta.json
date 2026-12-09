@@ -1,0 +1,15 @@
+{
+ "id": "b9da60ad-2e5d-4924-bbee-85a642fe7ed2",
+ "name": "responsive-web-design",
+ "namespace": "@secondsky/claude-skills/responsive-web-design",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/responsive-web-design/skills/responsive-web-design",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/responsive-web-design/skills/responsive-web-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

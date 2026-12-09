@@ -1,0 +1,15 @@
+{
+ "id": "409d604f-3f0e-4646-9958-22d9079112a8",
+ "name": "interviewer",
+ "namespace": "@codyrobertson/sedona-ui/interviewer",
+ "author": "codyrobertson",
+ "license": "mit",
+ "repo": "codyrobertson/sedona-ui",
+ "source_url": "https://github.com/codyrobertson/sedona-ui/tree/main/.claude-plugin/skills/interviewer",
+ "raw_url": "https://raw.githubusercontent.com/codyrobertson/sedona-ui/main/.claude-plugin/skills/interviewer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

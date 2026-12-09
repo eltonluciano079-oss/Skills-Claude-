@@ -1,0 +1,15 @@
+{
+ "id": "9acd58f1-4b73-4e1b-aa73-8a2c117f09d6",
+ "name": "incident-pcn-evidence-appeal-corrective-actions-uk",
+ "namespace": "@clawdbot/skills/incident-pcn-evidence-appeal-corrective-actions-uk",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/kowl64/incident-pcn-evidence-appeal-corrective-actions-uk",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/kowl64/incident-pcn-evidence-appeal-corrective-actions-uk/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

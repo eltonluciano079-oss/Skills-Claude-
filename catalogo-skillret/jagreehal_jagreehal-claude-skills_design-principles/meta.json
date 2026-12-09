@@ -1,0 +1,15 @@
+{
+ "id": "1a8baf1b-c779-40b0-9131-2c9bb8abfe4f",
+ "name": "design-principles",
+ "namespace": "@jagreehal/jagreehal-claude-skills/design-principles",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/design-principles",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/design-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

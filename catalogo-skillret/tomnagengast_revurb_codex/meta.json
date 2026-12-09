@@ -1,0 +1,15 @@
+{
+ "id": "68017570-9fa9-470f-a917-2cfbe203e48c",
+ "name": "codex",
+ "namespace": "@tomnagengast/revurb/codex",
+ "author": "tomnagengast",
+ "license": "mit",
+ "repo": "tomnagengast/revurb",
+ "source_url": "https://github.com/tomnagengast/revurb/tree/main/.claude/skills/codex",
+ "raw_url": "https://raw.githubusercontent.com/tomnagengast/revurb/main/.claude/skills/codex/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

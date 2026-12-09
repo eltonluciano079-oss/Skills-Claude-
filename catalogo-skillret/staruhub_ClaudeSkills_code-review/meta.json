@@ -1,0 +1,15 @@
+{
+ "id": "4bc7da85-f5af-477f-84a2-66547eea86a2",
+ "name": "code-review",
+ "namespace": "@staruhub/ClaudeSkills/code-review",
+ "author": "staruhub",
+ "license": "mit",
+ "repo": "staruhub/ClaudeSkills",
+ "source_url": "https://github.com/staruhub/ClaudeSkills/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/staruhub/ClaudeSkills/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

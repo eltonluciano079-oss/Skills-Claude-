@@ -1,0 +1,15 @@
+{
+ "id": "9a7b465f-b8d0-494b-9d22-c0ec27c9f2ea",
+ "name": "obsidian-yaml-frontmatter",
+ "namespace": "@jykim/claude-obsidian-skills/obsidian-yaml-frontmatter",
+ "author": "jykim",
+ "license": "mit",
+ "repo": "jykim/claude-obsidian-skills",
+ "source_url": "https://github.com/jykim/claude-obsidian-skills/tree/main/obsidian-yaml-frontmatter",
+ "raw_url": "https://raw.githubusercontent.com/jykim/claude-obsidian-skills/main/obsidian-yaml-frontmatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

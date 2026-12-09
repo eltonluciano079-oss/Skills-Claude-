@@ -1,0 +1,15 @@
+{
+ "id": "f7037d6a-7540-4856-8754-e14b937ad54b",
+ "name": "github-issue-search",
+ "namespace": "@laurigates/claude-plugins/skill.md",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/github-actions-plugin/skills/github-issue-search/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/github-actions-plugin/skills/github-issue-search/skill.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

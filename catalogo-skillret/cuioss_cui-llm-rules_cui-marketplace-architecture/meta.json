@@ -1,0 +1,15 @@
+{
+ "id": "f507d3bf-7c2e-45f9-aeaf-29a932c139de",
+ "name": "cui-marketplace-architecture",
+ "namespace": "@cuioss/cui-llm-rules/cui-marketplace-architecture",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-plugin-development-tools/skills/cui-marketplace-architecture",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-plugin-development-tools/skills/cui-marketplace-architecture/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

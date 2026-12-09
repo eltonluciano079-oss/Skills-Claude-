@@ -1,0 +1,15 @@
+{
+ "id": "dd3ca914-e4f1-43ec-90d2-9f24b84d8d1e",
+ "name": "dipeo-codegen-pipeline",
+ "namespace": "@sorryhyun/DiPeO/dipeo-codegen-pipeline",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/dipeo-codegen-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/dipeo-codegen-pipeline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

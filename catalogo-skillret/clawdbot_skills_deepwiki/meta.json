@@ -1,0 +1,15 @@
+{
+ "id": "16a167f5-817d-4212-8550-631855dbf1b9",
+ "name": "deepwiki",
+ "namespace": "@clawdbot/skills/deepwiki",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/arun-8687/deepwiki",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/arun-8687/deepwiki/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

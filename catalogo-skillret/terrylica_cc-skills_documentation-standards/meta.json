@@ -1,0 +1,15 @@
+{
+ "id": "26dc08dd-5ef2-430e-bd34-4f0711133bbe",
+ "name": "documentation-standards",
+ "namespace": "@terrylica/cc-skills/documentation-standards",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/doc-tools/skills/documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/doc-tools/skills/documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

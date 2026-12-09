@@ -1,0 +1,15 @@
+{
+ "id": "8e2f0c2d-8beb-45df-b532-debdff28f2c8",
+ "name": "backlog.md",
+ "namespace": "@majiayu000/claude-skill-registry/backlogmd",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/backlogmd",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/backlogmd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

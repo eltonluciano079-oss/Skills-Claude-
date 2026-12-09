@@ -1,0 +1,15 @@
+{
+ "id": "3cd83eaf-179e-4f79-a756-8f99920e6d8b",
+ "name": "qa",
+ "namespace": "@LongTermSupport/php-qa-ci/qa",
+ "author": "LongTermSupport",
+ "license": "mit",
+ "repo": "LongTermSupport/php-qa-ci",
+ "source_url": "https://github.com/LongTermSupport/php-qa-ci/tree/php8.4/.claude/skills/qa",
+ "raw_url": "https://raw.githubusercontent.com/LongTermSupport/php-qa-ci/php8.4/.claude/skills/qa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

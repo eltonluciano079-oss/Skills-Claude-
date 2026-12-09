@@ -1,0 +1,15 @@
+{
+ "id": "73d4e96e-412d-4a8f-8d3d-98e4eb8a9ea8",
+ "name": "padz-display-identifiers",
+ "namespace": "@arthur-debert/padz/padz-display-identifiers",
+ "author": "arthur-debert",
+ "license": "mit",
+ "repo": "arthur-debert/padz",
+ "source_url": "https://github.com/arthur-debert/padz/tree/main/.claude/skills/padz-display-identifiers",
+ "raw_url": "https://raw.githubusercontent.com/arthur-debert/padz/main/.claude/skills/padz-display-identifiers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

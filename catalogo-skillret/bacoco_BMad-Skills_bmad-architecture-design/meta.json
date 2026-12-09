@@ -1,0 +1,15 @@
+{
+ "id": "1237a4eb-b195-458d-bf37-be3fb140a1dd",
+ "name": "bmad-architecture-design",
+ "namespace": "@bacoco/BMad-Skills/bmad-architecture-design",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-architecture-design",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-architecture-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

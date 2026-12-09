@@ -1,0 +1,15 @@
+{
+ "id": "db0031d4-d2e3-49cf-9d70-b0da71229507",
+ "name": "medallion-architecture",
+ "namespace": "@vivekgana/databricks-platform-marketplace/medallion-architecture",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-engineering/skills/medallion-architecture",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-engineering/skills/medallion-architecture/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

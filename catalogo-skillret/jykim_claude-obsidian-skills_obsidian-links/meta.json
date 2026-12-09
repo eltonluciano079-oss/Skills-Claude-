@@ -1,0 +1,15 @@
+{
+ "id": "81431202-c7bf-43e0-a940-2353880978b6",
+ "name": "obsidian-links",
+ "namespace": "@jykim/claude-obsidian-skills/obsidian-links",
+ "author": "jykim",
+ "license": "mit",
+ "repo": "jykim/claude-obsidian-skills",
+ "source_url": "https://github.com/jykim/claude-obsidian-skills/tree/main/obsidian-links",
+ "raw_url": "https://raw.githubusercontent.com/jykim/claude-obsidian-skills/main/obsidian-links/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

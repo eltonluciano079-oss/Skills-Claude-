@@ -1,0 +1,15 @@
+{
+ "id": "80e636e5-59ee-4d3e-a6cb-b38564486ef4",
+ "name": "world-extractable-value",
+ "namespace": "@plurigrid/asi/world-extractable-value",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/world-extractable-value",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/world-extractable-value/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

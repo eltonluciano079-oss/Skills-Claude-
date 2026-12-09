@@ -1,0 +1,15 @@
+{
+ "id": "e7e0a1d0-22ed-4c34-a2b1-586f79a31992",
+ "name": "architecture-reviewer",
+ "namespace": "@omriwen/PRISM/architecture-reviewer",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/architecture-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/architecture-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

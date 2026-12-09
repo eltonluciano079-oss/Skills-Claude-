@@ -1,0 +1,15 @@
+{
+ "id": "ae82b041-04f0-4d06-9486-42a5a048f46b",
+ "name": "curriculum-develop-content",
+ "namespace": "@majiayu000/claude-skill-registry/curriculum-develop-content",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/curriculum-develop-content",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/curriculum-develop-content/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

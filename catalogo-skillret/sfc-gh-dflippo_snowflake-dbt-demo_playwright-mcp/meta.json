@@ -1,0 +1,15 @@
+{
+ "id": "8bdac165-ea66-4db5-899a-0c76653beb94",
+ "name": "playwright-mcp",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/playwright-mcp",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/playwright-mcp",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/playwright-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

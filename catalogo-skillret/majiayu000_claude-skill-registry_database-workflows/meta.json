@@ -1,0 +1,15 @@
+{
+ "id": "d99bb8bd-b5ba-4f81-bb12-ec2531211c24",
+ "name": "database-workflows",
+ "namespace": "@majiayu000/claude-skill-registry/database-workflows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/database-workflows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/database-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

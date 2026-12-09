@@ -1,0 +1,15 @@
+{
+ "id": "baf41f04-2ca5-435c-b92d-b93b5c28feed",
+ "name": "crash-instrumentation",
+ "namespace": "@nexus-labs-automation/mobile-observability/crash-instrumentation",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/mobile-observability",
+ "source_url": "https://github.com/nexus-labs-automation/mobile-observability/tree/main/skills/crash-instrumentation",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/mobile-observability/main/skills/crash-instrumentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

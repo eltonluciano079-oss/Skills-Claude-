@@ -1,0 +1,15 @@
+{
+ "id": "941ca212-9283-4944-9a22-2a98314b1d9a",
+ "name": "markov-game-acset",
+ "namespace": "@plurigrid/asi/markov-game-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/markov-game-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/markov-game-acset/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

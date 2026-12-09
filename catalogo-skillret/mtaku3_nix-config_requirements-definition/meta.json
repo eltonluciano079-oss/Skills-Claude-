@@ -1,0 +1,15 @@
+{
+ "id": "29e88b2a-5a41-43b5-a825-c813ca4ec29e",
+ "name": "Requirements Definition",
+ "namespace": "@mtaku3/nix-config/requirements-definition",
+ "author": "mtaku3",
+ "license": "mit",
+ "repo": "mtaku3/nix-config",
+ "source_url": "https://github.com/mtaku3/nix-config/tree/main/modules/home/app/dev/claude-code/skills/requirements-definition",
+ "raw_url": "https://raw.githubusercontent.com/mtaku3/nix-config/main/modules/home/app/dev/claude-code/skills/requirements-definition/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c32489d1-5ea0-469a-8aa0-7f0644857ccc",
+ "name": "tdd-workflow",
+ "namespace": "@mkaczkowski/ai-command-library/tdd-workflow",
+ "author": "mkaczkowski",
+ "license": "mit",
+ "repo": "mkaczkowski/ai-command-library",
+ "source_url": "https://github.com/mkaczkowski/ai-command-library/tree/main/plugins/coding/commands/pro-workflow/skills/tdd-workflow",
+ "raw_url": "https://raw.githubusercontent.com/mkaczkowski/ai-command-library/main/plugins/coding/commands/pro-workflow/skills/tdd-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

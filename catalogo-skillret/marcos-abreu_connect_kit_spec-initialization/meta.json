@@ -1,0 +1,15 @@
+{
+ "id": "7e8965d9-bbb8-4706-b746-8e4af2f906fe",
+ "name": "spec-initialization",
+ "namespace": "@marcos-abreu/connect_kit/spec-initialization",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/spec-initialization",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/spec-initialization/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

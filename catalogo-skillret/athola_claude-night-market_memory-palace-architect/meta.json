@@ -1,0 +1,15 @@
+{
+ "id": "39df242d-6583-4766-9b8c-6add77ddfcb4",
+ "name": "memory-palace-architect",
+ "namespace": "@athola/claude-night-market/memory-palace-architect",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/memory-palace/skills/memory-palace-architect",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/memory-palace/skills/memory-palace-architect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

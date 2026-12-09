@@ -1,0 +1,15 @@
+{
+ "id": "2c4f9015-b62b-4e1f-b218-42c39648bb81",
+ "name": "perplexity-research",
+ "namespace": "@dbmcco/claude-agent-toolkit/perplexity-research",
+ "author": "dbmcco",
+ "license": "mit",
+ "repo": "dbmcco/claude-agent-toolkit",
+ "source_url": "https://github.com/dbmcco/claude-agent-toolkit/tree/main/skills/perplexity-research",
+ "raw_url": "https://raw.githubusercontent.com/dbmcco/claude-agent-toolkit/main/skills/perplexity-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

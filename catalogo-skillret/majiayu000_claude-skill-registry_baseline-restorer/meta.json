@@ -1,0 +1,15 @@
+{
+ "id": "da7e5e07-eb9c-4b9b-9df0-da7c5eef3c9b",
+ "name": "baseline-restorer",
+ "namespace": "@majiayu000/claude-skill-registry/baseline-restorer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/baseline-restorer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/baseline-restorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

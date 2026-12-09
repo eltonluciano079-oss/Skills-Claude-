@@ -1,0 +1,15 @@
+{
+ "id": "b7c44f94-bd4c-44cc-be7f-938f73cf4b37",
+ "name": "project-moc-generator",
+ "namespace": "@mpazaryna/rss-agent/project-moc-generator",
+ "author": "mpazaryna",
+ "license": "mit",
+ "repo": "mpazaryna/rss-agent",
+ "source_url": "https://github.com/mpazaryna/rss-agent/tree/main/.claude/skills/project-moc-generator",
+ "raw_url": "https://raw.githubusercontent.com/mpazaryna/rss-agent/main/.claude/skills/project-moc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7603a08b-38ec-4712-828f-a1e28bc89f42",
+ "name": "maintain-docs",
+ "namespace": "@sorryhyun/DiPeO/maintain-docs",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/maintain-docs",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/maintain-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

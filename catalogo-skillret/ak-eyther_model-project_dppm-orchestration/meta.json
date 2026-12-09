@@ -1,0 +1,15 @@
+{
+ "id": "a8b60aeb-731d-4193-82dc-60dfab7a92ad",
+ "name": "dppm-orchestration",
+ "namespace": "@ak-eyther/model-project/dppm-orchestration",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/plugins/atharva-superpowers/skills/dppm-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/plugins/atharva-superpowers/skills/dppm-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

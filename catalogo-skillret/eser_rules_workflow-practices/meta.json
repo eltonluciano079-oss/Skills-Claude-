@@ -1,0 +1,15 @@
+{
+ "id": "1133bd85-ead6-4cf2-b079-24f0385e0c8b",
+ "name": "workflow-practices",
+ "namespace": "@eser/rules/workflow-practices",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/rules",
+ "source_url": "https://github.com/eser/rules/tree/main/.claude/skills/workflow-practices",
+ "raw_url": "https://raw.githubusercontent.com/eser/rules/main/.claude/skills/workflow-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

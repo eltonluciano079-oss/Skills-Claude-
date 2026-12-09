@@ -1,0 +1,15 @@
+{
+ "id": "e6c13cb3-9db4-4826-b157-924fc3fabb9e",
+ "name": "orchestration",
+ "namespace": "@numman-ali/n-skills/orchestration",
+ "author": "numman-ali",
+ "license": "apache-2.0",
+ "repo": "numman-ali/n-skills",
+ "source_url": "https://github.com/numman-ali/n-skills/tree/main/skills/workflow/orchestration/skills/orchestration",
+ "raw_url": "https://raw.githubusercontent.com/numman-ali/n-skills/main/skills/workflow/orchestration/skills/orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

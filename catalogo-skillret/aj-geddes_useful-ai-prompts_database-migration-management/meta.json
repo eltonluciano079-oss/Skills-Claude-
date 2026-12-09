@@ -1,0 +1,15 @@
+{
+ "id": "b9406a5c-a908-4751-b0e2-89010c0b1649",
+ "name": "database-migration-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/database-migration-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/database-migration-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/database-migration-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

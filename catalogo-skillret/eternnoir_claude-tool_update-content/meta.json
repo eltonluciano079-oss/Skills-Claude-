@@ -1,0 +1,15 @@
+{
+ "id": "c30eb6d2-cbaa-42b9-81a8-b5f945884427",
+ "name": "update-content",
+ "namespace": "@eternnoir/claude-tool/update-content",
+ "author": "eternnoir",
+ "license": "mit",
+ "repo": "eternnoir/claude-tool",
+ "source_url": "https://github.com/eternnoir/claude-tool/tree/main/akashicrecords/skills/update-content",
+ "raw_url": "https://raw.githubusercontent.com/eternnoir/claude-tool/main/akashicrecords/skills/update-content/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

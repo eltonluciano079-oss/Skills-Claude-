@@ -1,0 +1,15 @@
+{
+ "id": "ac082cc9-068c-45f4-85a4-ae5c980df1d0",
+ "name": "code-documentation-code-explain",
+ "namespace": "@rmyndharis/antigravity-skills/code-documentation-code-explain",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/code-documentation-code-explain",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/code-documentation-code-explain/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

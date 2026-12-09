@@ -1,0 +1,15 @@
+{
+ "id": "8275de5d-2138-45dc-bb6f-6b40bb8a3ab8",
+ "name": "lookalike-customer-finder",
+ "namespace": "@OneWave-AI/claude-skills/lookalike-customer-finder",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/lookalike-customer-finder",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/lookalike-customer-finder/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3858141e-4518-4d41-963a-3871fd5c436e",
+ "name": "testing-patterns",
+ "namespace": "@vivekgana/databricks-platform-marketplace/testing-patterns",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-engineering/skills/testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-engineering/skills/testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "data_ml"
+}

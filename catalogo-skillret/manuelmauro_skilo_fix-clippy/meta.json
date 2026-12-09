@@ -1,0 +1,15 @@
+{
+ "id": "c6eb45bd-eda6-4d43-803d-2d4034ffe360",
+ "name": "fix-clippy",
+ "namespace": "@manuelmauro/skilo/fix-clippy",
+ "author": "manuelmauro",
+ "license": "apache-2.0",
+ "repo": "manuelmauro/skilo",
+ "source_url": "https://github.com/manuelmauro/skilo/tree/main/.claude/skills/fix-clippy",
+ "raw_url": "https://raw.githubusercontent.com/manuelmauro/skilo/main/.claude/skills/fix-clippy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

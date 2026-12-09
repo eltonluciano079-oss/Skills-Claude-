@@ -1,0 +1,15 @@
+{
+ "id": "5f95e14b-1f42-417c-94ba-91c1fa5ca0e9",
+ "name": "orcawave-aqwa-benchmark",
+ "namespace": "@majiayu000/claude-skill-registry/orcawave-aqwa-benchmark",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/orcawave-aqwa-benchmark",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/orcawave-aqwa-benchmark/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

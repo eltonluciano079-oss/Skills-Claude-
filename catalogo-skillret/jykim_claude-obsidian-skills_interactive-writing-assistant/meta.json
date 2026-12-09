@@ -1,0 +1,15 @@
+{
+ "id": "a9dad8b8-95b7-4940-9cae-6067ab944e79",
+ "name": "interactive-writing-assistant",
+ "namespace": "@jykim/claude-obsidian-skills/interactive-writing-assistant",
+ "author": "jykim",
+ "license": "mit",
+ "repo": "jykim/claude-obsidian-skills",
+ "source_url": "https://github.com/jykim/claude-obsidian-skills/tree/main/interactive-writing-assistant",
+ "raw_url": "https://raw.githubusercontent.com/jykim/claude-obsidian-skills/main/interactive-writing-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

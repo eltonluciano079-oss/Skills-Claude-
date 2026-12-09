@@ -1,0 +1,15 @@
+{
+ "id": "10668445-6a3e-44ee-83d2-94a8258eabe2",
+ "name": "svelte-migrate",
+ "namespace": "@temporalio/ui/svelte-migrate",
+ "author": "temporalio",
+ "license": "mit",
+ "repo": "temporalio/ui",
+ "source_url": "https://github.com/temporalio/ui/tree/main/.claude/skills/svelte-migrate",
+ "raw_url": "https://raw.githubusercontent.com/temporalio/ui/main/.claude/skills/svelte-migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

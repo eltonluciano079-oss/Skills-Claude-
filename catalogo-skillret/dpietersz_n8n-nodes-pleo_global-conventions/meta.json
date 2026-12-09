@@ -1,0 +1,15 @@
+{
+ "id": "99647b36-2025-46ee-bd49-62a47af37cf6",
+ "name": "Global Conventions",
+ "namespace": "@dpietersz/n8n-nodes-pleo/global-conventions",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/global-conventions",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/global-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "05891f8c-f75a-4ae5-9c8d-e1958db65736",
+ "name": "framework:make:all",
+ "namespace": "@atournayre/claude-marketplace/make-all",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/framework/skills/make-all",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/framework/skills/make-all/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

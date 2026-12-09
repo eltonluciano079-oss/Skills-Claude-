@@ -1,0 +1,15 @@
+{
+ "id": "3094d6bd-e919-4133-a4a3-0427f8dab086",
+ "name": "deckrd-coder",
+ "namespace": "@aglabo/deckrd/deckrd-coder",
+ "author": "aglabo",
+ "license": "mit",
+ "repo": "aglabo/deckrd",
+ "source_url": "https://github.com/aglabo/deckrd/tree/main/plugins/deckrd-coder/skills/deckrd-coder",
+ "raw_url": "https://raw.githubusercontent.com/aglabo/deckrd/main/plugins/deckrd-coder/skills/deckrd-coder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

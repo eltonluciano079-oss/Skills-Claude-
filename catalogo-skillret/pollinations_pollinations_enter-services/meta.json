@@ -1,0 +1,15 @@
+{
+ "id": "37e7bd61-a963-42fe-aee8-8f892f13b12b",
+ "name": "enter-services",
+ "namespace": "@pollinations/pollinations/enter-services",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/enter-services",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/enter-services/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7dd78517-fedd-44fd-b979-11a03f9ce4c1",
+ "name": "Seongjin_Book-Prep",
+ "namespace": "@majiayu000/claude-skill-registry/seongjin-book-prep",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/seongjin-book-prep",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/seongjin-book-prep/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e3e582d4-f19c-44d5-97e5-67edbd8c136b",
+ "name": "Root Cause Analysis Methodology",
+ "namespace": "@evangelosmeklis/thufir/root-cause-analysis",
+ "author": "evangelosmeklis",
+ "license": "mit",
+ "repo": "evangelosmeklis/thufir",
+ "source_url": "https://github.com/evangelosmeklis/thufir/tree/main/skills/root-cause-analysis",
+ "raw_url": "https://raw.githubusercontent.com/evangelosmeklis/thufir/main/skills/root-cause-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

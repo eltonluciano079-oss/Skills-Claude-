@@ -1,0 +1,15 @@
+{
+ "id": "f42b5d53-063a-4453-ba7f-6b72500db251",
+ "name": "browser",
+ "namespace": "@factory-ben/droid-browse/SKILL.md",
+ "author": "factory-ben",
+ "license": "mit",
+ "repo": "factory-ben/droid-browse",
+ "source_url": "https://github.com/factory-ben/droid-browse/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/factory-ben/droid-browse/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

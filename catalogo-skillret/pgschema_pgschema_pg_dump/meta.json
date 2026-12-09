@@ -1,0 +1,15 @@
+{
+ "id": "6d1a7950-34fa-4d63-a897-af76c12315c0",
+ "name": "pg_dump Reference",
+ "namespace": "@pgschema/pgschema/pg_dump",
+ "author": "pgschema",
+ "license": "apache-2.0",
+ "repo": "pgschema/pgschema",
+ "source_url": "https://github.com/pgschema/pgschema/tree/main/.claude/skills/pg_dump",
+ "raw_url": "https://raw.githubusercontent.com/pgschema/pgschema/main/.claude/skills/pg_dump/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

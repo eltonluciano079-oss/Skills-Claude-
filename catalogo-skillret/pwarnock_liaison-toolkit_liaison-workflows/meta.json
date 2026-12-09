@@ -1,0 +1,15 @@
+{
+ "id": "233cdcef-ebfb-4eb2-82e9-30d8b9ba0a84",
+ "name": "liaison-workflows",
+ "namespace": "@pwarnock/liaison-toolkit/liaison-workflows",
+ "author": "pwarnock",
+ "license": "mit",
+ "repo": "pwarnock/liaison-toolkit",
+ "source_url": "https://github.com/pwarnock/liaison-toolkit/tree/main/.skills/liaison-workflows",
+ "raw_url": "https://raw.githubusercontent.com/pwarnock/liaison-toolkit/main/.skills/liaison-workflows/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

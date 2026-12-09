@@ -1,0 +1,15 @@
+{
+ "id": "6240e1e1-8a7d-43ad-94aa-61c84154c1ca",
+ "name": "release-reports",
+ "namespace": "@kwiggen/claude-code-plugin/release-reports",
+ "author": "kwiggen",
+ "license": "mit",
+ "repo": "kwiggen/claude-code-plugin",
+ "source_url": "https://github.com/kwiggen/claude-code-plugin/tree/main/skills/release-reports",
+ "raw_url": "https://raw.githubusercontent.com/kwiggen/claude-code-plugin/main/skills/release-reports/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

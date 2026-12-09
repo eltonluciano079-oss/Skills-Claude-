@@ -1,0 +1,15 @@
+{
+ "id": "17d16ec9-28e1-4d6e-9b87-55d1906b02e1",
+ "name": "implementing-query-pagination",
+ "namespace": "@djankies/claude-configs/implementing-query-pagination",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/implementing-query-pagination",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/implementing-query-pagination/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b6d76f69-f0c6-407e-9fb2-4bf1e2ae0786",
+ "name": "lyapunov-function",
+ "namespace": "@plurigrid/asi/lyapunov-function",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/lyapunov-function",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/lyapunov-function/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

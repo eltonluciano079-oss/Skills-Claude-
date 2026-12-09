@@ -1,0 +1,15 @@
+{
+ "id": "3e8a7cf8-bd92-4a99-9df2-993faf1d4785",
+ "name": "org-babel-execution",
+ "namespace": "@plurigrid/asi/org-babel-execution",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/org-babel-execution",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/org-babel-execution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

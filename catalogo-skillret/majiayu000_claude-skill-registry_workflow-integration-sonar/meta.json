@@ -1,0 +1,15 @@
+{
+ "id": "c0966661-3824-44df-bf22-4a692bc174e8",
+ "name": "workflow-integration-sonar",
+ "namespace": "@majiayu000/claude-skill-registry/workflow-integration-sonar",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/workflow-integration-sonar",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/workflow-integration-sonar/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

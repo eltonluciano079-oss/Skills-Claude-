@@ -1,0 +1,15 @@
+{
+ "id": "d8f61008-819f-45f4-bdea-16b80e7bffef",
+ "name": "stream-processing",
+ "namespace": "@melodic-software/claude-code-plugins/stream-processing",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/stream-processing",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/stream-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

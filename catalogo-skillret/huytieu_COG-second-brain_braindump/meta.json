@@ -1,0 +1,15 @@
+{
+ "id": "8ec7738a-9b65-459b-a83a-aca0bc15f2eb",
+ "name": "braindump",
+ "namespace": "@huytieu/COG-second-brain/braindump",
+ "author": "huytieu",
+ "license": "mit",
+ "repo": "huytieu/COG-second-brain",
+ "source_url": "https://github.com/huytieu/COG-second-brain/tree/main/.claude/skills/braindump",
+ "raw_url": "https://raw.githubusercontent.com/huytieu/COG-second-brain/main/.claude/skills/braindump/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "34f38aca-3723-4921-83f2-4dc5870aed7d",
+ "name": "opengraph-images",
+ "namespace": "@sgcarstrends/sgcarstrends/skill.md",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/opengraph-images/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/opengraph-images/skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

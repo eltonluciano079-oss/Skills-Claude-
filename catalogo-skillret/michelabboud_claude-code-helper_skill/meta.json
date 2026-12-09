@@ -1,0 +1,15 @@
+{
+ "id": "c0495309-2b16-4478-8c1f-8bb289bd7524",
+ "name": "your-skill-name",
+ "namespace": "@michelabboud/claude-code-helper/skill",
+ "author": "michelabboud",
+ "license": "apache-2.0",
+ "repo": "michelabboud/claude-code-helper",
+ "source_url": "https://github.com/michelabboud/claude-code-helper/tree/main/templates/skill",
+ "raw_url": "https://raw.githubusercontent.com/michelabboud/claude-code-helper/main/templates/skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

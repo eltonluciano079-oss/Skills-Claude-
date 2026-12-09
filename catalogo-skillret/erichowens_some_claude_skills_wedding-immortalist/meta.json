@@ -1,0 +1,15 @@
+{
+ "id": "1bfd077c-444b-418b-940d-52c63658e473",
+ "name": "wedding-immortalist",
+ "namespace": "@erichowens/some_claude_skills/wedding-immortalist",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/wedding-immortalist",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/wedding-immortalist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

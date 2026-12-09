@@ -1,0 +1,15 @@
+{
+ "id": "e171c166-30fa-4b6f-8f08-f1ade1a4d9f2",
+ "name": "github-pr-review",
+ "namespace": "@fvadicamo/dev-agent-skills/github-pr-review",
+ "author": "fvadicamo",
+ "license": "mit",
+ "repo": "fvadicamo/dev-agent-skills",
+ "source_url": "https://github.com/fvadicamo/dev-agent-skills/tree/main/skills/github-pr-review",
+ "raw_url": "https://raw.githubusercontent.com/fvadicamo/dev-agent-skills/main/skills/github-pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

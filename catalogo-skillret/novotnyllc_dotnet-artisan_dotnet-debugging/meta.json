@@ -1,0 +1,15 @@
+{
+ "id": "7def0a6c-cdc5-4c4e-ac10-900efec66f06",
+ "name": "dotnet-debugging",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-debugging",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/skills/dotnet-debugging",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/skills/dotnet-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "91a95fec-f148-44d6-99dd-22f3a19ed697",
+ "name": "conductor-context",
+ "namespace": "@lackeyjb/claude-conductor/context-awareness",
+ "author": "lackeyjb",
+ "license": "apache-2.0",
+ "repo": "lackeyjb/claude-conductor",
+ "source_url": "https://github.com/lackeyjb/claude-conductor/tree/main/reference/examples/skills/context-awareness",
+ "raw_url": "https://raw.githubusercontent.com/lackeyjb/claude-conductor/main/reference/examples/skills/context-awareness/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

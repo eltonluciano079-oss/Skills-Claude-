@@ -1,0 +1,15 @@
+{
+ "id": "30d01f95-ed81-4d1a-b2ca-ab4aa4186776",
+ "name": "sc-brainstorm",
+ "namespace": "@Tony363/SuperClaude/sc-brainstorm",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/sc-brainstorm",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/sc-brainstorm/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

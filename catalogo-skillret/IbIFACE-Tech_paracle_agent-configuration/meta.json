@@ -1,0 +1,15 @@
+{
+ "id": "712f4f18-601d-4911-be46-54861044731f",
+ "name": "agent-configuration",
+ "namespace": "@IbIFACE-Tech/paracle/agent-configuration",
+ "author": "IbIFACE-Tech",
+ "license": "apache-2.0",
+ "repo": "IbIFACE-Tech/paracle",
+ "source_url": "https://github.com/IbIFACE-Tech/paracle/tree/main/.parac/agents/skills/agent-configuration",
+ "raw_url": "https://raw.githubusercontent.com/IbIFACE-Tech/paracle/main/.parac/agents/skills/agent-configuration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

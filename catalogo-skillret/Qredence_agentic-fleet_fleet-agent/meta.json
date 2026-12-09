@@ -1,0 +1,15 @@
+{
+ "id": "8d045d6f-bb3b-4483-9b6d-707782e98da0",
+ "name": "fleet-agent",
+ "namespace": "@Qredence/agentic-fleet/fleet-agent",
+ "author": "Qredence",
+ "license": "mit",
+ "repo": "Qredence/agentic-fleet",
+ "source_url": "https://github.com/Qredence/agentic-fleet/tree/main/.fleet/context/system/fleet-agent",
+ "raw_url": "https://raw.githubusercontent.com/Qredence/agentic-fleet/main/.fleet/context/system/fleet-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

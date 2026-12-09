@@ -1,0 +1,15 @@
+{
+ "id": "62e1f40e-5be9-4f0b-8223-31086e0d7c96",
+ "name": "usage-rules",
+ "namespace": "@bradleygolden/claude-marketplace-elixir/usage-rules",
+ "author": "bradleygolden",
+ "license": "mit",
+ "repo": "bradleygolden/claude-marketplace-elixir",
+ "source_url": "https://github.com/bradleygolden/claude-marketplace-elixir/tree/main/plugins/core/skills/usage-rules",
+ "raw_url": "https://raw.githubusercontent.com/bradleygolden/claude-marketplace-elixir/main/plugins/core/skills/usage-rules/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

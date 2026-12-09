@@ -1,0 +1,15 @@
+{
+ "id": "eb5893cc-0687-413e-a6af-ecab6517e6d2",
+ "name": "FastAPI Kubernetes Deployment",
+ "namespace": "@Lobbi-Docs/claude/fastapi-k8s",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/fastapi-backend/skills/fastapi-k8s",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/fastapi-backend/skills/fastapi-k8s/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

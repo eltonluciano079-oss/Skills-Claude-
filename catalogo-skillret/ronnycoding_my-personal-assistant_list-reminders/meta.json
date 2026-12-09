@@ -1,0 +1,15 @@
+{
+ "id": "94be10a4-e2ed-42fd-b7b4-f1a6a30f7b7a",
+ "name": "list-reminders",
+ "namespace": "@ronnycoding/my-personal-assistant/list-reminders",
+ "author": "ronnycoding",
+ "license": "mit",
+ "repo": "ronnycoding/my-personal-assistant",
+ "source_url": "https://github.com/ronnycoding/my-personal-assistant/tree/main/.claude/skills/list-reminders",
+ "raw_url": "https://raw.githubusercontent.com/ronnycoding/my-personal-assistant/main/.claude/skills/list-reminders/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

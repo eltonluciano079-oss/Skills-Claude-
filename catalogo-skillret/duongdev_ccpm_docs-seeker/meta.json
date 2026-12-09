@@ -1,0 +1,15 @@
+{
+ "id": "235357fe-5f5c-43e1-970f-bc2acc8902f0",
+ "name": "docs-seeker",
+ "namespace": "@duongdev/ccpm/docs-seeker",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/docs-seeker",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/docs-seeker/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

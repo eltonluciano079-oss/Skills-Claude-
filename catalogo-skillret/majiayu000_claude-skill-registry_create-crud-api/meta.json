@@ -1,0 +1,15 @@
+{
+ "id": "4bd12e5b-54dd-40fc-8035-73dbc76b4160",
+ "name": "create-crud-api",
+ "namespace": "@majiayu000/claude-skill-registry/create-crud-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/create-crud-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/create-crud-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

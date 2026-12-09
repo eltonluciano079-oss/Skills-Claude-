@@ -1,0 +1,15 @@
+{
+ "id": "5dd18ccc-06b6-466a-81de-cd7a0e43c52d",
+ "name": "event-storming",
+ "namespace": "@melodic-software/claude-code-plugins/event-storming",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/enterprise-architecture/skills/event-storming",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/enterprise-architecture/skills/event-storming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

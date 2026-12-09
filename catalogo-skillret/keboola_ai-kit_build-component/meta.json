@@ -1,0 +1,15 @@
+{
+ "id": "27e89fb3-9813-4de6-a4d1-4e17715d75b4",
+ "name": "component-builder",
+ "namespace": "@keboola/ai-kit/build-component",
+ "author": "keboola",
+ "license": "mit",
+ "repo": "keboola/ai-kit",
+ "source_url": "https://github.com/keboola/ai-kit/tree/main/plugins/component-developer/skills/build-component",
+ "raw_url": "https://raw.githubusercontent.com/keboola/ai-kit/main/plugins/component-developer/skills/build-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

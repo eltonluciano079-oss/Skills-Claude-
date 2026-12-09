@@ -1,0 +1,15 @@
+{
+ "id": "8e350932-0d80-4d01-9b96-6ac9796c21e9",
+ "name": "openrouter-trending-models",
+ "namespace": "@MadAppGang/claude-code/openrouter-trending-models",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/skills/openrouter-trending-models",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/skills/openrouter-trending-models/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

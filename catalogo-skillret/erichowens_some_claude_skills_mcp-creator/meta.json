@@ -1,0 +1,15 @@
+{
+ "id": "05da7518-f92f-4c41-8c37-7406b24b39c1",
+ "name": "mcp-creator",
+ "namespace": "@erichowens/some_claude_skills/mcp-creator",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/mcp-creator",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/mcp-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

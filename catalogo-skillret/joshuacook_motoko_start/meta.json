@@ -1,0 +1,15 @@
+{
+ "id": "4518dac9-b3f9-4db7-ae72-60471489c508",
+ "name": "start",
+ "namespace": "@joshuacook/motoko/start",
+ "author": "joshuacook",
+ "license": "mit",
+ "repo": "joshuacook/motoko",
+ "source_url": "https://github.com/joshuacook/motoko/tree/main/.claude/skills/start",
+ "raw_url": "https://raw.githubusercontent.com/joshuacook/motoko/main/.claude/skills/start/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

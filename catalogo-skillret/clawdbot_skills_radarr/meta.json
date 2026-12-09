@@ -1,0 +1,15 @@
+{
+ "id": "3ca60427-b439-4651-8d0a-750bebb0dbda",
+ "name": "radarr",
+ "namespace": "@clawdbot/skills/radarr",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jordyvandomselaar/radarr",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jordyvandomselaar/radarr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

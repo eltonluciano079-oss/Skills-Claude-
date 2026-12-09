@@ -1,0 +1,15 @@
+{
+ "id": "d98c294f-3182-4290-b977-020bf4aa3c53",
+ "name": "linear-logic",
+ "namespace": "@plurigrid/asi/linear-logic",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/linear-logic",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/linear-logic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

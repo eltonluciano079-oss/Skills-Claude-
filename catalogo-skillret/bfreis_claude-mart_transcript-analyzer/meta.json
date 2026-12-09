@@ -1,0 +1,15 @@
+{
+ "id": "649fa692-ac4d-4d5f-945d-962ec50de0da",
+ "name": "transcript-analyzer",
+ "namespace": "@bfreis/claude-mart/transcript-analyzer",
+ "author": "bfreis",
+ "license": "mit",
+ "repo": "bfreis/claude-mart",
+ "source_url": "https://github.com/bfreis/claude-mart/tree/master/plugins/transcript-analyzer/skills/transcript-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/bfreis/claude-mart/master/plugins/transcript-analyzer/skills/transcript-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

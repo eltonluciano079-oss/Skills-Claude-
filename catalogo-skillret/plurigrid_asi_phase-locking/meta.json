@@ -1,0 +1,15 @@
+{
+ "id": "3d3ad448-849d-4eb2-943e-109e811a282b",
+ "name": "phase-locking",
+ "namespace": "@plurigrid/asi/phase-locking",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/phase-locking",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/phase-locking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "systems"
+}

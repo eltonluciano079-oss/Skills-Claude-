@@ -1,0 +1,15 @@
+{
+ "id": "673aef86-e519-4312-8135-f2252e9f9637",
+ "name": "methods-paper-writer",
+ "namespace": "@Data-Wise/claude-plugins/methods-paper-writer",
+ "author": "Data-Wise",
+ "license": "mit",
+ "repo": "Data-Wise/claude-plugins",
+ "source_url": "https://github.com/Data-Wise/claude-plugins/tree/main/statistical-research/skills/writing/methods-paper-writer",
+ "raw_url": "https://raw.githubusercontent.com/Data-Wise/claude-plugins/main/statistical-research/skills/writing/methods-paper-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

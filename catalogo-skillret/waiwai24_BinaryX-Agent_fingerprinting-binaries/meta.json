@@ -1,0 +1,15 @@
+{
+ "id": "d3745e80-00f1-41da-b6c6-078a2a254d64",
+ "name": "fingerprinting-binaries",
+ "namespace": "@waiwai24/BinaryX-Agent/fingerprinting-binaries",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/fingerprinting-binaries",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/fingerprinting-binaries/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

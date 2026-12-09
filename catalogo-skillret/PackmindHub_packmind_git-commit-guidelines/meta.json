@@ -1,0 +1,15 @@
+{
+ "id": "72e6b7b5-ec1a-444a-a486-47954aa0a8f0",
+ "name": "git-commit-guidelines",
+ "namespace": "@PackmindHub/packmind/git-commit-guidelines",
+ "author": "PackmindHub",
+ "license": "apache-2.0",
+ "repo": "PackmindHub/packmind",
+ "source_url": "https://github.com/PackmindHub/packmind/tree/main/.claude/skills/git-commit-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/PackmindHub/packmind/main/.claude/skills/git-commit-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

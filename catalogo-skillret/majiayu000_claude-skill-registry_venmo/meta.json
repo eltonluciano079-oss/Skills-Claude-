@@ -1,0 +1,15 @@
+{
+ "id": "7a1cce9a-6cc5-4458-8364-92f7f535eb3a",
+ "name": "venmo",
+ "namespace": "@majiayu000/claude-skill-registry/venmo",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/venmo",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/venmo/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

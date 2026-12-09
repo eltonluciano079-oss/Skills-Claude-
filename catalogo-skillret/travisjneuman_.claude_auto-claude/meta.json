@@ -1,0 +1,15 @@
+{
+ "id": "20077619-d29f-4c70-8878-94ef28bb46a9",
+ "name": "auto-claude",
+ "namespace": "@travisjneuman/.claude/auto-claude",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/auto-claude",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/auto-claude/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

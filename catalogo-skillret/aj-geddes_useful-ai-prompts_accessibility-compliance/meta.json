@@ -1,0 +1,15 @@
+{
+ "id": "298a01e3-d8bf-4338-834a-1c080b6caffb",
+ "name": "accessibility-compliance",
+ "namespace": "@aj-geddes/useful-ai-prompts/accessibility-compliance",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/accessibility-compliance",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/accessibility-compliance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

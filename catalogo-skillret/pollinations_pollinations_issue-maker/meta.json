@@ -1,0 +1,15 @@
+{
+ "id": "6e88a4ae-e558-4649-be2f-3a02fe6c1fe8",
+ "name": "issue-maker",
+ "namespace": "@pollinations/pollinations/issue-maker",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/issue-maker",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/issue-maker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

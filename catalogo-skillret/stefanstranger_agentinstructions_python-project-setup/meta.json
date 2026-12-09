@@ -1,0 +1,15 @@
+{
+ "id": "4c6fe471-1248-42e7-8a74-fd7f63c446db",
+ "name": "python-project-setup",
+ "namespace": "@stefanstranger/agentinstructions/python-project-setup",
+ "author": "stefanstranger",
+ "license": "apache-2.0",
+ "repo": "stefanstranger/agentinstructions",
+ "source_url": "https://github.com/stefanstranger/agentinstructions/tree/main/skills/python-project-setup",
+ "raw_url": "https://raw.githubusercontent.com/stefanstranger/agentinstructions/main/skills/python-project-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

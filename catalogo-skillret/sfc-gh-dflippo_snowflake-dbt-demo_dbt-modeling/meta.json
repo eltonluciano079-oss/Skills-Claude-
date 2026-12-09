@@ -1,0 +1,15 @@
+{
+ "id": "6cfd8d7a-c91a-4f56-b9b1-d53b9da1ce68",
+ "name": "dbt-modeling",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/dbt-modeling",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/dbt-modeling",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/dbt-modeling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

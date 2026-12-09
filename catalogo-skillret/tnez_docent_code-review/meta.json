@@ -1,0 +1,15 @@
+{
+ "id": "df494e38-e4c7-4e28-931b-dd83c54c367e",
+ "name": "code-review",
+ "namespace": "@tnez/docent/code-review",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/docent",
+ "source_url": "https://github.com/tnez/docent/tree/main/skills/development/code-review",
+ "raw_url": "https://raw.githubusercontent.com/tnez/docent/main/skills/development/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0763e4cd-2e5e-447d-af49-dd3e9bf333a2",
+ "name": "git-commit",
+ "namespace": "@melodic-software/claude-code-plugins/git-commit",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/melodic-software/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/melodic-software/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

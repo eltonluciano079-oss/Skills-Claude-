@@ -1,0 +1,15 @@
+{
+ "id": "b4cdfe96-819a-4a54-b735-9f160ffbc0f3",
+ "name": "documentation-templates",
+ "namespace": "@benshapyro/cadre-devkit-claude/documentation-templates",
+ "author": "benshapyro",
+ "license": "mit",
+ "repo": "benshapyro/cadre-devkit-claude",
+ "source_url": "https://github.com/benshapyro/cadre-devkit-claude/tree/main/skills/documentation-templates",
+ "raw_url": "https://raw.githubusercontent.com/benshapyro/cadre-devkit-claude/main/skills/documentation-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3f8feabe-94e8-4395-bcb6-559f516e0449",
+ "name": "product-market-fit",
+ "namespace": "@majiayu000/claude-skill-registry/product-market-fit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/product-market-fit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/product-market-fit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "da6a2063-ce4e-45e3-9b37-1a2bb58a3b23",
+ "name": "quality-checks",
+ "namespace": "@proompteng/lab/quality-checks",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/quality-checks",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/quality-checks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

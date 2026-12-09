@@ -1,0 +1,15 @@
+{
+ "id": "d476bd47-deb8-438b-b77c-fb1d1cd2b0c5",
+ "name": "identity-resolution",
+ "namespace": "@gtmagents/gtm-agents/identity-resolution",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/data-signal-enrichment/skills/identity-resolution",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/data-signal-enrichment/skills/identity-resolution/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

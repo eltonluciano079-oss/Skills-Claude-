@@ -1,0 +1,15 @@
+{
+ "id": "2e01bc9e-3427-4a90-ae2d-8ef781f616ea",
+ "name": "clean-gone-branches",
+ "namespace": "@mixomat/claude-plugins/clean-gone-branches",
+ "author": "mixomat",
+ "license": "mit",
+ "repo": "mixomat/claude-plugins",
+ "source_url": "https://github.com/mixomat/claude-plugins/tree/main/plugins/git-workflow/skills/clean-gone-branches",
+ "raw_url": "https://raw.githubusercontent.com/mixomat/claude-plugins/main/plugins/git-workflow/skills/clean-gone-branches/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

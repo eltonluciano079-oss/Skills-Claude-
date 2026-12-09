@@ -1,0 +1,15 @@
+{
+ "id": "77e9142e-c581-4bff-997f-3424ac618c6d",
+ "name": "git-conventional-commits",
+ "namespace": "@Naw3/skillsrepo/git-conventional-commits",
+ "author": "Naw3",
+ "license": "mit",
+ "repo": "Naw3/skillsrepo",
+ "source_url": "https://github.com/Naw3/skillsrepo/tree/master/git-conventional-commits",
+ "raw_url": "https://raw.githubusercontent.com/Naw3/skillsrepo/master/git-conventional-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

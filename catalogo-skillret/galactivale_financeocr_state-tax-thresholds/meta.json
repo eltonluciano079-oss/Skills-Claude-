@@ -1,0 +1,15 @@
+{
+ "id": "ea5e6ade-1730-4107-8e35-95b5c8d05778",
+ "name": "state-tax-thresholds",
+ "namespace": "@galactivale/financeocr/state-tax-thresholds",
+ "author": "galactivale",
+ "license": "mit",
+ "repo": "galactivale/financeocr",
+ "source_url": "https://github.com/galactivale/financeocr/tree/main/.claude/skills/state-tax-thresholds",
+ "raw_url": "https://raw.githubusercontent.com/galactivale/financeocr/main/.claude/skills/state-tax-thresholds/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "business_ops"
+}

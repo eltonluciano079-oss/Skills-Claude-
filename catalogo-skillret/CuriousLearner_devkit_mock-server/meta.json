@@ -1,0 +1,15 @@
+{
+ "id": "22d04f73-792e-4807-8e3d-34e2183176fa",
+ "name": "mock-server",
+ "namespace": "@CuriousLearner/devkit/mock-server",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/mock-server",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/mock-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

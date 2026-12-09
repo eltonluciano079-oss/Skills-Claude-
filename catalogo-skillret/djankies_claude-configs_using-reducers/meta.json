@@ -1,0 +1,15 @@
+{
+ "id": "e34143bc-cefd-4c6f-a051-180025e56e1e",
+ "name": "using-reducers",
+ "namespace": "@djankies/claude-configs/using-reducers",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/using-reducers",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/using-reducers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

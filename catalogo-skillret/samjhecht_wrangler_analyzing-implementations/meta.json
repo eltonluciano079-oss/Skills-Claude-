@@ -1,0 +1,15 @@
+{
+ "id": "c07ff814-9b4f-4fb1-93c4-acff1af81395",
+ "name": "analyzing-implementations",
+ "namespace": "@samjhecht/wrangler/analyzing-implementations",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/analyzing-implementations",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/analyzing-implementations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

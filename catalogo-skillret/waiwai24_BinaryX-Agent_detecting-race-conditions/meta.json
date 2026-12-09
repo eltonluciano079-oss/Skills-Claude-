@@ -1,0 +1,15 @@
+{
+ "id": "43028ba0-27a6-4d46-8e09-bea774626c65",
+ "name": "detecting-race-conditions",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-race-conditions",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-race-conditions",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-race-conditions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a713760c-dec8-45c0-8ac8-d703b748680b",
+ "name": "plan-reviewer",
+ "namespace": "@mcart13/skills/plan-reviewer",
+ "author": "mcart13",
+ "license": "mit",
+ "repo": "mcart13/skills",
+ "source_url": "https://github.com/mcart13/skills/tree/main/project-templates/codex-skills/plan-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/mcart13/skills/main/project-templates/codex-skills/plan-reviewer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

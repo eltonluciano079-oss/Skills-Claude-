@@ -1,0 +1,15 @@
+{
+ "id": "c03335b0-822b-4bd5-8a60-527693022e5e",
+ "name": "stash-pad",
+ "namespace": "@majiayu000/claude-skill-registry/stash-pad",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/stash-pad",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/stash-pad/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

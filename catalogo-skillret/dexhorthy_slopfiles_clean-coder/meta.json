@@ -1,0 +1,15 @@
+{
+ "id": "8d816514-2557-4699-a183-e4218897fc68",
+ "name": "clean-coder",
+ "namespace": "@dexhorthy/slopfiles/clean-coder",
+ "author": "dexhorthy",
+ "license": "mit",
+ "repo": "dexhorthy/slopfiles",
+ "source_url": "https://github.com/dexhorthy/slopfiles/tree/main/plugins/clean-coder/skills/clean-coder",
+ "raw_url": "https://raw.githubusercontent.com/dexhorthy/slopfiles/main/plugins/clean-coder/skills/clean-coder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0d35ae18-45e9-4efd-987a-5367344fa6d0",
+ "name": "create-specs",
+ "namespace": "@jschulte/stackshift/create-specs",
+ "author": "jschulte",
+ "license": "mit",
+ "repo": "jschulte/stackshift",
+ "source_url": "https://github.com/jschulte/stackshift/tree/main/skills/create-specs",
+ "raw_url": "https://raw.githubusercontent.com/jschulte/stackshift/main/skills/create-specs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

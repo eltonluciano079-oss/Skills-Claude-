@@ -1,0 +1,15 @@
+{
+ "id": "7c6acb84-bbbe-405e-b6ef-a1322a4180c1",
+ "name": "yaml-master",
+ "namespace": "@vasic-digital/SuperAgent/yaml-master",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/productivity/002-jeremy-yaml-master-agent/yaml-master",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/productivity/002-jeremy-yaml-master-agent/yaml-master/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

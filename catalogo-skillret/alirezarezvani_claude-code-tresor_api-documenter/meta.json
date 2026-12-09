@@ -1,0 +1,15 @@
+{
+ "id": "3f910646-8eaf-409f-8750-a7b4d4868cb5",
+ "name": "api-documenter",
+ "namespace": "@alirezarezvani/claude-code-tresor/api-documenter",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-tresor",
+ "source_url": "https://github.com/alirezarezvani/claude-code-tresor/tree/main/skills/documentation/api-documenter",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-tresor/main/skills/documentation/api-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

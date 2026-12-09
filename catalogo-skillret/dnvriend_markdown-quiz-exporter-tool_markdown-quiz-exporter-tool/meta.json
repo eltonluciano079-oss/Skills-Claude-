@@ -1,0 +1,15 @@
+{
+ "id": "0ba1d18a-ef7f-4fde-a68e-db83fad631bd",
+ "name": "skill-markdown-quiz-exporter-tool",
+ "namespace": "@dnvriend/markdown-quiz-exporter-tool/markdown-quiz-exporter-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/markdown-quiz-exporter-tool",
+ "source_url": "https://github.com/dnvriend/markdown-quiz-exporter-tool/tree/main/plugins/markdown-quiz-exporter-tool/skills/markdown-quiz-exporter-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/markdown-quiz-exporter-tool/main/plugins/markdown-quiz-exporter-tool/skills/markdown-quiz-exporter-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

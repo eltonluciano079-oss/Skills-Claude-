@@ -1,0 +1,15 @@
+{
+ "id": "08b68657-2804-4f39-bf56-78b55fe618fc",
+ "name": "visualizer",
+ "namespace": "@SimHacker/moollm/visualizer",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/visualizer",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/visualizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

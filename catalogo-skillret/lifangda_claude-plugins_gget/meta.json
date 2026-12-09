@@ -1,0 +1,15 @@
+{
+ "id": "fb7ebd31-1a45-4b61-828c-f65e92e2fe3a",
+ "name": "gget",
+ "namespace": "@lifangda/claude-plugins/gget",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/bioinformatics/gget",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/bioinformatics/gget/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

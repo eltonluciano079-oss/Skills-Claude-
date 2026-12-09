@@ -1,0 +1,15 @@
+{
+ "id": "9fca30c8-d625-4650-9437-a4b4470fef88",
+ "name": "grpc-integration-patterns",
+ "namespace": "@thapaliyabikendra/ai-artifacts/grpc-integration-patterns",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/grpc-integration-patterns",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/grpc-integration-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

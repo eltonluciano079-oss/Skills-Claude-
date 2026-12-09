@@ -1,0 +1,15 @@
+{
+ "id": "604b39f6-43fd-4ea3-950a-32fa79e3fc98",
+ "name": "python-inline-scripts",
+ "namespace": "@jahands/prompts/python-inline-scripts",
+ "author": "jahands",
+ "license": "mit",
+ "repo": "jahands/prompts",
+ "source_url": "https://github.com/jahands/prompts/tree/main/skills/python-inline-scripts",
+ "raw_url": "https://raw.githubusercontent.com/jahands/prompts/main/skills/python-inline-scripts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

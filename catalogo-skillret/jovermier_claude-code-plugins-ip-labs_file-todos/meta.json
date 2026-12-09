@@ -1,0 +1,15 @@
+{
+ "id": "e43bb4a5-c960-4260-be6f-d42dc3f13de3",
+ "name": "file-todos",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/file-todos",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/skills/file-todos",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/skills/file-todos/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

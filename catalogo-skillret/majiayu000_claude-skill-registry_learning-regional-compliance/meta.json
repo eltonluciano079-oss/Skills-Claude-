@@ -1,0 +1,15 @@
+{
+ "id": "cde66036-362e-4735-9e06-dc6a7b6ec3f2",
+ "name": "learning-regional-compliance",
+ "namespace": "@majiayu000/claude-skill-registry/learning-regional-compliance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/learning-regional-compliance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/learning-regional-compliance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

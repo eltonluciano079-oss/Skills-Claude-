@@ -1,0 +1,15 @@
+{
+ "id": "8e18952d-e59e-40e8-adb2-4f9aa5348d65",
+ "name": "base-ui-react",
+ "namespace": "@jackspace/ClaudeSkillz/base-ui-react",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/base-ui-react",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/base-ui-react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

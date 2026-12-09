@@ -1,0 +1,15 @@
+{
+ "id": "a1659c30-90b5-411e-98d5-80d2b4e5e9ee",
+ "name": "phase-6-ui-integration",
+ "namespace": "@popup-studio-ai/bkit-claude-code/phase-6-ui-integration",
+ "author": "popup-studio-ai",
+ "license": "apache-2.0",
+ "repo": "popup-studio-ai/bkit-claude-code",
+ "source_url": "https://github.com/popup-studio-ai/bkit-claude-code/tree/main/skills/phase-6-ui-integration",
+ "raw_url": "https://raw.githubusercontent.com/popup-studio-ai/bkit-claude-code/main/skills/phase-6-ui-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

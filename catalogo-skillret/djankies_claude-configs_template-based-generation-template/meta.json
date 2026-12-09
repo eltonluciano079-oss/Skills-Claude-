@@ -1,0 +1,15 @@
+{
+ "id": "7c39c460-98d0-4f02-b7bc-79dd0001d20f",
+ "name": "template-based-generation-template",
+ "namespace": "@djankies/claude-configs/template-based-generation-template",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/plugin-template/skills/template-based-generation-template",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/plugin-template/skills/template-based-generation-template/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

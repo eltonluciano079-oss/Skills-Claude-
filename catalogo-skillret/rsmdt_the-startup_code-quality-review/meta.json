@@ -1,0 +1,15 @@
+{
+ "id": "2f1b54c0-2ba3-4e7e-8507-5cdf240d76fc",
+ "name": "code-quality-review",
+ "namespace": "@rsmdt/the-startup/code-quality-review",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/quality/code-quality-review",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/quality/code-quality-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

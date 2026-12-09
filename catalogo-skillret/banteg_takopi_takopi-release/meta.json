@@ -1,0 +1,15 @@
+{
+ "id": "154958f1-f3bc-441c-b518-59216559b8f3",
+ "name": "takopi-release",
+ "namespace": "@banteg/takopi/takopi-release",
+ "author": "banteg",
+ "license": "mit",
+ "repo": "banteg/takopi",
+ "source_url": "https://github.com/banteg/takopi/tree/master/.codex/skills/takopi-release",
+ "raw_url": "https://raw.githubusercontent.com/banteg/takopi/master/.codex/skills/takopi-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

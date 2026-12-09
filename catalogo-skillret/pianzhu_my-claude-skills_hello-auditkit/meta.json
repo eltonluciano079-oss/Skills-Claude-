@@ -1,0 +1,15 @@
+{
+ "id": "971b863d-6a6a-49c4-9560-4f89c86fff37",
+ "name": "hello-auditkit",
+ "namespace": "@pianzhu/my-claude-skills/hello-auditkit",
+ "author": "pianzhu",
+ "license": "apache-2.0",
+ "repo": "pianzhu/my-claude-skills",
+ "source_url": "https://github.com/pianzhu/my-claude-skills/tree/main/skills/hello-auditkit",
+ "raw_url": "https://raw.githubusercontent.com/pianzhu/my-claude-skills/main/skills/hello-auditkit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

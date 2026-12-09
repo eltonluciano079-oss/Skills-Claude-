@@ -1,0 +1,15 @@
+{
+ "id": "aa96b152-aded-4842-928b-bce627610a2c",
+ "name": "layer-learning",
+ "namespace": "@az9713/pacer-learning-system/layer-learning",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/pacer-learning-system",
+ "source_url": "https://github.com/az9713/pacer-learning-system/tree/main/.claude/skills/layer-learning",
+ "raw_url": "https://raw.githubusercontent.com/az9713/pacer-learning-system/main/.claude/skills/layer-learning/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

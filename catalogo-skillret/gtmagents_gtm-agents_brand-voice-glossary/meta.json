@@ -1,0 +1,15 @@
+{
+ "id": "bea77d4e-b259-42bf-b306-eb796187d027",
+ "name": "brand-voice-glossary",
+ "namespace": "@gtmagents/gtm-agents/brand-voice-glossary",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/brand-strategy/skills/brand-voice-glossary",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/brand-strategy/skills/brand-voice-glossary/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

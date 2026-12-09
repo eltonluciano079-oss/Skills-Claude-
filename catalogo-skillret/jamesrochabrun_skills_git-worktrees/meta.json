@@ -1,0 +1,15 @@
+{
+ "id": "502ac489-1c5d-48f0-a369-cfa184913b9d",
+ "name": "git-worktrees",
+ "namespace": "@jamesrochabrun/skills/git-worktrees",
+ "author": "jamesrochabrun",
+ "license": "mit",
+ "repo": "jamesrochabrun/skills",
+ "source_url": "https://github.com/jamesrochabrun/skills/tree/main/skills/git-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/jamesrochabrun/skills/main/skills/git-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

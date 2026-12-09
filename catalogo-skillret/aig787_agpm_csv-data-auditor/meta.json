@@ -1,0 +1,15 @@
+{
+ "id": "19a5d769-57ea-41b4-9425-f0d18b5e62bc",
+ "name": "csv-data-auditor",
+ "namespace": "@aig787/agpm/csv-data-auditor",
+ "author": "aig787",
+ "license": "mit",
+ "repo": "aig787/agpm",
+ "source_url": "https://github.com/aig787/agpm/tree/main/examples/deps/skills/csv-data-auditor",
+ "raw_url": "https://raw.githubusercontent.com/aig787/agpm/main/examples/deps/skills/csv-data-auditor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

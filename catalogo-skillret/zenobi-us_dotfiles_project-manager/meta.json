@@ -1,0 +1,15 @@
+{
+ "id": "47513a56-7c0a-47b6-bf55-bf38f13a8515",
+ "name": "project-manager",
+ "namespace": "@zenobi-us/dotfiles/project-manager",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/business-product/project-manager",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/business-product/project-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

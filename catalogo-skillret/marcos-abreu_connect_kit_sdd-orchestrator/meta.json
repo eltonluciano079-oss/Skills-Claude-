@@ -1,0 +1,15 @@
+{
+ "id": "0be39857-1c9a-4471-a1dc-f6db694850f4",
+ "name": "sdd-orchestrator",
+ "namespace": "@marcos-abreu/connect_kit/sdd-orchestrator",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/sdd-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/sdd-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

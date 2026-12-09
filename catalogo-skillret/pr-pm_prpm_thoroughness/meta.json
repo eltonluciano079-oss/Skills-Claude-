@@ -1,0 +1,15 @@
+{
+ "id": "48dccc1b-8063-41aa-b886-b1a4ab5e9fa2",
+ "name": "thoroughness",
+ "namespace": "@pr-pm/prpm/thoroughness",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/thoroughness",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/thoroughness/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

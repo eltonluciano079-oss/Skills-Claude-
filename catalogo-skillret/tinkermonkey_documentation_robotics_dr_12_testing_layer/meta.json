@@ -1,0 +1,15 @@
+{
+ "id": "0a4aab83-d02a-4573-a8f9-dee144a9c032",
+ "name": "LAYER_12_TESTING",
+ "namespace": "@tinkermonkey/documentation_robotics/dr_12_testing_layer",
+ "author": "tinkermonkey",
+ "license": "mit",
+ "repo": "tinkermonkey/documentation_robotics",
+ "source_url": "https://github.com/tinkermonkey/documentation_robotics/tree/main/.github/skills/dr_12_testing_layer",
+ "raw_url": "https://raw.githubusercontent.com/tinkermonkey/documentation_robotics/main/.github/skills/dr_12_testing_layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "201167bf-b434-4e94-ae38-770fbb994151",
+ "name": "squared-package",
+ "namespace": "@lsst-sqre/squareone/squared-package",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/squared-package",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/squared-package/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

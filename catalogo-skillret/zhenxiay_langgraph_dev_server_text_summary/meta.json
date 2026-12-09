@@ -1,0 +1,15 @@
+{
+ "id": "97e8acb9-09ba-4ec2-95e1-bd48d7633ec2",
+ "name": "text-summary-guide",
+ "namespace": "@zhenxiay/langgraph_dev_server/text_summary",
+ "author": "zhenxiay",
+ "license": "mit",
+ "repo": "zhenxiay/langgraph_dev_server",
+ "source_url": "https://github.com/zhenxiay/langgraph_dev_server/tree/main/.claude/skills/text_summary",
+ "raw_url": "https://raw.githubusercontent.com/zhenxiay/langgraph_dev_server/main/.claude/skills/text_summary/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

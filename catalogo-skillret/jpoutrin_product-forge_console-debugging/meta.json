@@ -1,0 +1,15 @@
+{
+ "id": "493c87cf-ad36-49bb-bc3b-4bfe45b8976c",
+ "name": "console-debugging",
+ "namespace": "@jpoutrin/product-forge/console-debugging",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/console-debugging",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/console-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

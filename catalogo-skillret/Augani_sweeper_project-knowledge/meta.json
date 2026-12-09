@@ -1,0 +1,15 @@
+{
+ "id": "a8ac7c6d-f615-4734-a53e-cbad4ffaca45",
+ "name": "project-knowledge",
+ "namespace": "@Augani/sweeper/project-knowledge",
+ "author": "Augani",
+ "license": "mit",
+ "repo": "Augani/sweeper",
+ "source_url": "https://github.com/Augani/sweeper/tree/harp/session-20260104-134624/.claude/skills/project-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/Augani/sweeper/harp/session-20260104-134624/.claude/skills/project-knowledge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

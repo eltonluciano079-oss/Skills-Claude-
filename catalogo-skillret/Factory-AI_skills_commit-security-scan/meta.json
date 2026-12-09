@@ -1,0 +1,15 @@
+{
+ "id": "c90d252f-a343-4719-9ba0-f5ccbfd7d709",
+ "name": "commit-security-scan",
+ "namespace": "@Factory-AI/skills/commit-security-scan",
+ "author": "Factory-AI",
+ "license": "mit",
+ "repo": "Factory-AI/skills",
+ "source_url": "https://github.com/Factory-AI/skills/tree/main/skills/commit-security-scan",
+ "raw_url": "https://raw.githubusercontent.com/Factory-AI/skills/main/skills/commit-security-scan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

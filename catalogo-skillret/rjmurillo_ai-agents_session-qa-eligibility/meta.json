@@ -1,0 +1,15 @@
+{
+ "id": "ab2c67e3-c643-49f4-b728-9bb2611ff2d2",
+ "name": "session-qa-eligibility",
+ "namespace": "@rjmurillo/ai-agents/session-qa-eligibility",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/session-qa-eligibility",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/session-qa-eligibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

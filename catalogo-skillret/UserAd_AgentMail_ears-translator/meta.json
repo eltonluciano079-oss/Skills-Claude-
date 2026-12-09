@@ -1,0 +1,15 @@
+{
+ "id": "33c5297d-9c25-41f9-9bb9-c754a93b100a",
+ "name": "ears-translator",
+ "namespace": "@UserAd/AgentMail/ears-translator",
+ "author": "UserAd",
+ "license": "mit",
+ "repo": "UserAd/AgentMail",
+ "source_url": "https://github.com/UserAd/AgentMail/tree/main/.claude/skills/ears-translator",
+ "raw_url": "https://raw.githubusercontent.com/UserAd/AgentMail/main/.claude/skills/ears-translator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

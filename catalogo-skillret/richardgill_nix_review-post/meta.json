@@ -1,0 +1,15 @@
+{
+ "id": "510ad7b2-74cc-45f0-a721-7b94ecb37253",
+ "name": "review-post",
+ "namespace": "@richardgill/nix/review-post",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/nix",
+ "source_url": "https://github.com/richardgill/nix/tree/main/built/ai-agents/pi/skills/review-post",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/nix/main/built/ai-agents/pi/skills/review-post/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

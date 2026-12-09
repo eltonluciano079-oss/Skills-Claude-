@@ -1,0 +1,15 @@
+{
+ "id": "90fce10d-b6d7-41ad-a33d-41414498008f",
+ "name": "learning-pathway-designer",
+ "namespace": "@majiayu000/claude-skill-registry/learning-pathway-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/learning-pathway-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/learning-pathway-designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7f6ae144-d8fd-4c43-87cf-9334fd6782de",
+ "name": "functionality-audit",
+ "namespace": "@DNYoussef/ai-chrome-extension/functionality-audit",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/functionality-audit",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/functionality-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

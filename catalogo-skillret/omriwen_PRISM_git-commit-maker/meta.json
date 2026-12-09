@@ -1,0 +1,15 @@
+{
+ "id": "fd666ab8-6c79-46fc-98d1-4d4b49a14c04",
+ "name": "git-commit-maker",
+ "namespace": "@omriwen/PRISM/git-commit-maker",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/git-commit-maker",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/git-commit-maker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

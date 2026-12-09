@@ -1,0 +1,15 @@
+{
+ "id": "5326892e-1fab-4695-81a7-8560ba6c4c08",
+ "name": "designing-tests",
+ "namespace": "@CloudAI-X/claude-workflow-v2/designing-tests",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/designing-tests",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/designing-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

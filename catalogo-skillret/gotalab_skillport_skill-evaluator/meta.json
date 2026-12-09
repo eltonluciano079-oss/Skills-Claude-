@@ -1,0 +1,15 @@
+{
+ "id": "b79402cc-02d5-41ed-b24f-d30c58c6eccf",
+ "name": "skill-evaluator",
+ "namespace": "@gotalab/skillport/skill-evaluator",
+ "author": "gotalab",
+ "license": "mit",
+ "repo": "gotalab/skillport",
+ "source_url": "https://github.com/gotalab/skillport/tree/main/.skills/experimental/skill-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/gotalab/skillport/main/.skills/experimental/skill-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

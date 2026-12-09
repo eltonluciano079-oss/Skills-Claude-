@@ -1,0 +1,15 @@
+{
+ "id": "7188c895-7e8d-44f5-912d-fdf53b1d7bc6",
+ "name": "git-cd-pr",
+ "namespace": "@atournayre/claude-marketplace/git-cd-pr",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/git/skills/git-cd-pr",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/git/skills/git-cd-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

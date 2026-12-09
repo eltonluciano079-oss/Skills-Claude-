@@ -1,0 +1,15 @@
+{
+ "id": "a3232206-5202-4b1b-bce3-5f457f0d60b0",
+ "name": "project-management-guru-adhd",
+ "namespace": "@erichowens/some_claude_skills/project-management-guru-adhd",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/project-management-guru-adhd",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/project-management-guru-adhd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "30e54103-0248-42da-8a01-538fc5435e13",
+ "name": "oss-release-checklist",
+ "namespace": "@ebiyy/traylingo/oss-release-checklist",
+ "author": "ebiyy",
+ "license": "mit",
+ "repo": "ebiyy/traylingo",
+ "source_url": "https://github.com/ebiyy/traylingo/tree/develop/.claude/skills/oss-release-checklist",
+ "raw_url": "https://raw.githubusercontent.com/ebiyy/traylingo/develop/.claude/skills/oss-release-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

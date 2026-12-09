@@ -1,0 +1,15 @@
+{
+ "id": "9f1fd5a1-b6f3-4d67-bd4c-ac83df74ba08",
+ "name": "jira-time-tracking",
+ "namespace": "@grandcamel/JIRA-Assistant-Skills/jira-time",
+ "author": "grandcamel",
+ "license": "mit",
+ "repo": "grandcamel/JIRA-Assistant-Skills",
+ "source_url": "https://github.com/grandcamel/JIRA-Assistant-Skills/tree/main/skills/jira-time",
+ "raw_url": "https://raw.githubusercontent.com/grandcamel/JIRA-Assistant-Skills/main/skills/jira-time/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "be82d523-4ac3-4935-8c7e-db75f55ad8a6",
+ "name": "tutorial-writing",
+ "namespace": "@majiayu000/claude-skill-registry/tutorial-writing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/tutorial-writing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/tutorial-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

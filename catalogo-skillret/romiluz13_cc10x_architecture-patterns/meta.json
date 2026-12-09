@@ -1,0 +1,15 @@
+{
+ "id": "1c734c56-701d-4624-966a-09ebee66d3ec",
+ "name": "architecture-patterns",
+ "namespace": "@romiluz13/cc10x/architecture-patterns",
+ "author": "romiluz13",
+ "license": "mit",
+ "repo": "romiluz13/cc10x",
+ "source_url": "https://github.com/romiluz13/cc10x/tree/main/plugins/cc10x/skills/architecture-patterns",
+ "raw_url": "https://raw.githubusercontent.com/romiluz13/cc10x/main/plugins/cc10x/skills/architecture-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d20ff8ed-826c-4c5c-b739-b72b987bf556",
+ "name": "File Path Traversal Testing",
+ "namespace": "@zebbern/claude-code-guide/file-path-traversal",
+ "author": "zebbern",
+ "license": "mit",
+ "repo": "zebbern/claude-code-guide",
+ "source_url": "https://github.com/zebbern/claude-code-guide/tree/main/skills/file-path-traversal",
+ "raw_url": "https://raw.githubusercontent.com/zebbern/claude-code-guide/main/skills/file-path-traversal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

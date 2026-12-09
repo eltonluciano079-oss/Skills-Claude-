@@ -1,0 +1,15 @@
+{
+ "id": "2ba93186-d6f8-41ef-a8e1-049084a5770f",
+ "name": "dry-refactor",
+ "namespace": "@blueraai/bluera-base/dry-refactor",
+ "author": "blueraai",
+ "license": "mit",
+ "repo": "blueraai/bluera-base",
+ "source_url": "https://github.com/blueraai/bluera-base/tree/main/skills/dry-refactor",
+ "raw_url": "https://raw.githubusercontent.com/blueraai/bluera-base/main/skills/dry-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

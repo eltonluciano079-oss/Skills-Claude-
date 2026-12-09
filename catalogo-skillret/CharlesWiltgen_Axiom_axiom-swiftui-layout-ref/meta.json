@@ -1,0 +1,15 @@
+{
+ "id": "860de85c-b833-414e-bc22-951fe01e72cf",
+ "name": "axiom-swiftui-layout-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swiftui-layout-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-layout-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-layout-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

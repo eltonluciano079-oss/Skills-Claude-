@@ -1,0 +1,15 @@
+{
+ "id": "5509531e-903c-44df-8247-749f86a787fe",
+ "name": "workspace-health-check-skill",
+ "namespace": "@majiayu000/claude-skill-registry/workspace-health",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/workspace-health",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/workspace-health/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "65244b70-5f07-462d-9a2a-80bd333736b5",
+ "name": "esphome-config-helper",
+ "namespace": "@nodnarbnitram/claude-code-extensions/esphome-config-helper",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/esphome-config-helper",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/esphome-config-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

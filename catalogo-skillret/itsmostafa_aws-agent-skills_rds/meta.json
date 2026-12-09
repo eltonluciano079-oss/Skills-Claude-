@@ -1,0 +1,15 @@
+{
+ "id": "bd9ef916-f9b7-4e77-8bad-1e038a46ad31",
+ "name": "rds",
+ "namespace": "@itsmostafa/aws-agent-skills/rds",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/rds",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/rds/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f28aea2d-e0fe-446b-a0c0-5dd4ebe86a78",
+ "name": "debugger-agent",
+ "namespace": "@patrickserrano/skills/ios-debugger-agent",
+ "author": "patrickserrano",
+ "license": "mit",
+ "repo": "patrickserrano/skills",
+ "source_url": "https://github.com/patrickserrano/skills/tree/main/skills/ios-debugger-agent",
+ "raw_url": "https://raw.githubusercontent.com/patrickserrano/skills/main/skills/ios-debugger-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

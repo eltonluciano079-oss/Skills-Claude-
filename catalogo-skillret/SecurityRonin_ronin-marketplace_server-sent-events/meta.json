@@ -1,0 +1,15 @@
+{
+ "id": "7be30bf4-8b52-4429-9867-f27e77d292ca",
+ "name": "server-sent-events",
+ "namespace": "@SecurityRonin/ronin-marketplace/server-sent-events",
+ "author": "SecurityRonin",
+ "license": "mit",
+ "repo": "SecurityRonin/ronin-marketplace",
+ "source_url": "https://github.com/SecurityRonin/ronin-marketplace/tree/main/plugins/ui-skills/skills/server-sent-events",
+ "raw_url": "https://raw.githubusercontent.com/SecurityRonin/ronin-marketplace/main/plugins/ui-skills/skills/server-sent-events/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4e617ec5-a286-4ff5-8a83-22c9ab6fff69",
+ "name": "bash-script-helper",
+ "namespace": "@jackspace/ClaudeSkillz/bash-script-helper",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/bash-script-helper",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/bash-script-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

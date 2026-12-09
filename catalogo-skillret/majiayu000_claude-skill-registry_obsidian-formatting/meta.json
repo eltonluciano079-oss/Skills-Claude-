@@ -1,0 +1,15 @@
+{
+ "id": "79918900-977c-47ff-9aa8-71f489aa7a3b",
+ "name": "Obsidian Formatting",
+ "namespace": "@majiayu000/claude-skill-registry/obsidian-formatting",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/obsidian-formatting",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/obsidian-formatting/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

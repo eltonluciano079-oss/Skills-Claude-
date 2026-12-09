@@ -1,0 +1,15 @@
+{
+ "id": "14a9c57c-df58-4f77-9da3-3af83df33d66",
+ "name": "epic-initializer",
+ "namespace": "@majiayu000/claude-skill-registry/epic-initializer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/epic-initializer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/epic-initializer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

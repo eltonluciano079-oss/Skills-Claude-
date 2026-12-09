@@ -1,0 +1,15 @@
+{
+ "id": "e036c233-9e20-41e6-a134-64c45ea393d3",
+ "name": "caching-strategy-optimizer",
+ "namespace": "@patricio0312rev/skillset/caching-strategy-optimizer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/ci-cd/caching-strategy-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/ci-cd/caching-strategy-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

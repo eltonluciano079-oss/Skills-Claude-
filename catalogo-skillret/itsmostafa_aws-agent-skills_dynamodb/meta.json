@@ -1,0 +1,15 @@
+{
+ "id": "666cd36c-7d6e-4f2f-8e62-c9940819b575",
+ "name": "dynamodb",
+ "namespace": "@itsmostafa/aws-agent-skills/dynamodb",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/dynamodb",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/dynamodb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

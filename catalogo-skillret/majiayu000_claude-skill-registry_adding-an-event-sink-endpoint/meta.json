@@ -1,0 +1,15 @@
+{
+ "id": "2e3632e1-72b7-4bd2-b6b6-cbca80ab6d89",
+ "name": "Adding an Event Sink Endpoint",
+ "namespace": "@majiayu000/claude-skill-registry/adding-an-event-sink-endpoint",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/adding-an-event-sink-endpoint",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/adding-an-event-sink-endpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

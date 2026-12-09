@@ -1,0 +1,15 @@
+{
+ "id": "e2f14fb7-5f7f-4d0e-a8bc-b43f9370f315",
+ "name": "artillery",
+ "namespace": "@TerminalSkills/skills/artillery",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/artillery",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/artillery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d8825803-b619-4bf7-b054-7e31198ba207",
+ "name": "patch-design",
+ "namespace": "@melodic-software/claude-code-plugins/patch-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/patch-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/patch-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

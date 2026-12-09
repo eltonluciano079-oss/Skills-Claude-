@@ -1,0 +1,15 @@
+{
+ "id": "aa2fa729-3985-4ab3-9963-d2d77c00a706",
+ "name": "unsloth",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/unsloth",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/03-fine-tuning/unsloth",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/03-fine-tuning/unsloth/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

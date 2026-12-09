@@ -1,0 +1,15 @@
+{
+ "id": "c282f132-de5d-4c53-a16d-7a39bde861a8",
+ "name": "symfony:using-symfony-superpowers",
+ "namespace": "@MakFly/superpowers-symfony/using-symfony-superpowers",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/using-symfony-superpowers",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/using-symfony-superpowers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

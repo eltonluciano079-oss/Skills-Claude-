@@ -1,0 +1,15 @@
+{
+ "id": "474c0df5-bb38-4ebe-aa14-fcebe77dfa37",
+ "name": "deployment-checker",
+ "namespace": "@CuriousLearner/devkit/deployment-checker",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/deployment-checker",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/deployment-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

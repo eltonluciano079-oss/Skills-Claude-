@@ -1,0 +1,15 @@
+{
+ "id": "6ddbc9ad-493f-4d34-a8ea-8f1c92fe2bf2",
+ "name": "cloud-security-configuration",
+ "namespace": "@aj-geddes/useful-ai-prompts/cloud-security-configuration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/cloud-security-configuration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/cloud-security-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

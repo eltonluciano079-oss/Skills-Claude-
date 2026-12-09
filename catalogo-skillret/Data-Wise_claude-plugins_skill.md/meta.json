@@ -1,0 +1,15 @@
+{
+ "id": "6bfeb3d1-0cca-46db-a489-3f3cb3295572",
+ "name": "statistical-software-qa",
+ "namespace": "@Data-Wise/claude-plugins/skill.md",
+ "author": "Data-Wise",
+ "license": "mit",
+ "repo": "Data-Wise/claude-plugins",
+ "source_url": "https://github.com/Data-Wise/claude-plugins/tree/main/statistical-research/skills/implementation/statistical-software-qa/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/Data-Wise/claude-plugins/main/statistical-research/skills/implementation/statistical-software-qa/skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

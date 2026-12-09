@@ -1,0 +1,15 @@
+{
+ "id": "11bc602f-7474-4cb3-88d8-3a21f25751f7",
+ "name": "docs-review",
+ "namespace": "@kvnxiao/.dotfiles/docs-review",
+ "author": "kvnxiao",
+ "license": "mit",
+ "repo": "kvnxiao/.dotfiles",
+ "source_url": "https://github.com/kvnxiao/.dotfiles/tree/main/claude/skills/docs-review",
+ "raw_url": "https://raw.githubusercontent.com/kvnxiao/.dotfiles/main/claude/skills/docs-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

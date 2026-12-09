@@ -1,0 +1,15 @@
+{
+ "id": "e9943ae2-5c19-4546-ab84-99e1174e6ff5",
+ "name": "terraform-registry-inspector",
+ "namespace": "@robinmordasiewicz/terraform-provider-f5xc/terraform-registry-inspector",
+ "author": "robinmordasiewicz",
+ "license": "mit",
+ "repo": "robinmordasiewicz/terraform-provider-f5xc",
+ "source_url": "https://github.com/robinmordasiewicz/terraform-provider-f5xc/tree/main/.claude/skills/terraform-registry-inspector",
+ "raw_url": "https://raw.githubusercontent.com/robinmordasiewicz/terraform-provider-f5xc/main/.claude/skills/terraform-registry-inspector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b3b62a72-45a8-4315-80a2-2c3aa0695885",
+ "name": "plan-generator",
+ "namespace": "@JuniYadi/claude-code/plan-generator",
+ "author": "JuniYadi",
+ "license": "mit",
+ "repo": "JuniYadi/claude-code",
+ "source_url": "https://github.com/JuniYadi/claude-code/tree/main/issue-reviews/skills/plan-generator",
+ "raw_url": "https://raw.githubusercontent.com/JuniYadi/claude-code/main/issue-reviews/skills/plan-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "62d35536-7ea2-4f7c-98ed-62dd8ab69f02",
+ "name": "frontend-patterns",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/frontend-patterns",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/frontend-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/frontend-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

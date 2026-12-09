@@ -1,0 +1,15 @@
+{
+ "id": "e7f637d1-3905-4ee4-88b8-1eac07a2f80e",
+ "name": "hubspot-crm",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/hubspot-crm",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/hubspot-crm",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/hubspot-crm/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

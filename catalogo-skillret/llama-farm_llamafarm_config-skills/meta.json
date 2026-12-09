@@ -1,0 +1,15 @@
+{
+ "id": "2befa58f-6fdd-469a-ad93-0f01f69c33fa",
+ "name": "config-skills",
+ "namespace": "@llama-farm/llamafarm/config-skills",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/config-skills",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/config-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

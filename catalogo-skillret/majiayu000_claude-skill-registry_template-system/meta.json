@@ -1,0 +1,15 @@
+{
+ "id": "64b1f4bd-a2e3-4445-a287-898a016b4404",
+ "name": "template-system",
+ "namespace": "@majiayu000/claude-skill-registry/template-system",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/template-system",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/template-system/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

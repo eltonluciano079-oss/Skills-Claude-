@@ -1,0 +1,15 @@
+{
+ "id": "7b3b7214-12be-452e-bfe1-23cc2a00e841",
+ "name": "editorial-ops",
+ "namespace": "@gtmagents/gtm-agents/editorial-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/content-marketing/skills/editorial-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/content-marketing/skills/editorial-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

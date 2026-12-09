@@ -1,0 +1,15 @@
+{
+ "id": "8ebb7399-85c8-4376-ab8e-0f7d2e1d1206",
+ "name": "codebase-navigator",
+ "namespace": "@leegonzales/AISkills/codebase-navigator",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/CodebaseNavigator/codebase-navigator",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/CodebaseNavigator/codebase-navigator/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

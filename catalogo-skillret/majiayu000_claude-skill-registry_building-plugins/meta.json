@@ -1,0 +1,15 @@
+{
+ "id": "68cccf15-9d4b-464f-bea7-36594868d9d5",
+ "name": "building-plugins",
+ "namespace": "@majiayu000/claude-skill-registry/building-plugins",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/building-plugins",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/building-plugins/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

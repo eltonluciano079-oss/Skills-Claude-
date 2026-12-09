@@ -1,0 +1,15 @@
+{
+ "id": "1ede816d-fbf7-42b9-93be-e97e6317cd8c",
+ "name": "git-commit-assistant",
+ "namespace": "@dmitriiweb/extract-emails/git-commit-assistant",
+ "author": "dmitriiweb",
+ "license": "mit",
+ "repo": "dmitriiweb/extract-emails",
+ "source_url": "https://github.com/dmitriiweb/extract-emails/tree/main/.codex/skills/git-commit-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dmitriiweb/extract-emails/main/.codex/skills/git-commit-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "df9231b7-0ad8-4fb7-8236-f2ec9ed98b76",
+ "name": "review-localization",
+ "namespace": "@stillmoment-app/stillmoment/review-localization",
+ "author": "stillmoment-app",
+ "license": "apache-2.0",
+ "repo": "stillmoment-app/stillmoment",
+ "source_url": "https://github.com/stillmoment-app/stillmoment/tree/main/.claude/skills/review-localization",
+ "raw_url": "https://raw.githubusercontent.com/stillmoment-app/stillmoment/main/.claude/skills/review-localization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b5eec399-196f-4249-94c5-91faceec9116",
+ "name": "Contract Testing",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/contract-testing",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/51-contracts-governance/contract-testing",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/51-contracts-governance/contract-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "197798ff-c85d-4d40-b84c-fb407b03c56b",
+ "name": "map-workflows-guide",
+ "namespace": "@majiayu000/claude-skill-registry/map-workflows-guide",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/map-workflows-guide",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/map-workflows-guide/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

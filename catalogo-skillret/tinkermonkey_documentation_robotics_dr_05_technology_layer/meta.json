@@ -1,0 +1,15 @@
+{
+ "id": "cffb9947-ae7e-4353-9529-6a822dffc413",
+ "name": "LAYER_05_TECH",
+ "namespace": "@tinkermonkey/documentation_robotics/dr_05_technology_layer",
+ "author": "tinkermonkey",
+ "license": "mit",
+ "repo": "tinkermonkey/documentation_robotics",
+ "source_url": "https://github.com/tinkermonkey/documentation_robotics/tree/main/cli-validation/test-project/baseline/.claude/skills/dr_05_technology_layer",
+ "raw_url": "https://raw.githubusercontent.com/tinkermonkey/documentation_robotics/main/cli-validation/test-project/baseline/.claude/skills/dr_05_technology_layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

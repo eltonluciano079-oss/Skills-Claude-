@@ -1,0 +1,15 @@
+{
+ "id": "b9347628-694d-4d55-8a3b-3e4f621128cf",
+ "name": "nia-docs",
+ "namespace": "@parcadei/Continuous-Claude-v3/nia-docs",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/nia-docs",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/nia-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f86d7893-d2fd-445b-a79a-f7026e85e31f",
+ "name": "Analyzing AgentScope Library",
+ "namespace": "@agentscope-ai/agentscope/analyzing-agentscope-library",
+ "author": "agentscope-ai",
+ "license": "apache-2.0",
+ "repo": "agentscope-ai/agentscope",
+ "source_url": "https://github.com/agentscope-ai/agentscope/tree/main/examples/functionality/agent_skill/skill/analyzing-agentscope-library",
+ "raw_url": "https://raw.githubusercontent.com/agentscope-ai/agentscope/main/examples/functionality/agent_skill/skill/analyzing-agentscope-library/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bb888e38-df6f-4616-a931-5a40e7fbf94d",
+ "name": "tenant-credit-analyst",
+ "namespace": "@reggiechan74/vp-real-estate/tenant-credit-analyst",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/tenant-credit-analyst",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/tenant-credit-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

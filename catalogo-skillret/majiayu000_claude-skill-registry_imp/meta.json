@@ -1,0 +1,15 @@
+{
+ "id": "2934e4bb-7fe2-4fcf-bbf8-61a4301df4a7",
+ "name": "imp",
+ "namespace": "@majiayu000/claude-skill-registry/imp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/imp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/imp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

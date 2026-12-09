@@ -1,0 +1,15 @@
+{
+ "id": "35fb0d74-7a9d-4f8c-8fbb-0b4e151bb594",
+ "name": "adr-writer",
+ "namespace": "@nitromike502/meckert-claude-code-marketplace/adr-writer",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/meckert-claude-code-marketplace",
+ "source_url": "https://github.com/nitromike502/meckert-claude-code-marketplace/tree/main/plugins/docs-management/skills/adr-writer",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/meckert-claude-code-marketplace/main/plugins/docs-management/skills/adr-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "30ddea20-32b3-4a2c-b35f-0b5a22ad9b80",
+ "name": "code-review",
+ "namespace": "@MetaMask/ocap-kernel/code-review",
+ "author": "MetaMask",
+ "license": "apache-2.0",
+ "repo": "MetaMask/ocap-kernel",
+ "source_url": "https://github.com/MetaMask/ocap-kernel/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/MetaMask/ocap-kernel/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

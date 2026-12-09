@@ -1,0 +1,15 @@
+{
+ "id": "1c2dab83-ebf4-4f8a-91a5-235a844ac6bf",
+ "name": "story-explanation",
+ "namespace": "@jeffh/claude-plugins/story-explanation",
+ "author": "jeffh",
+ "license": "apache-2.0",
+ "repo": "jeffh/claude-plugins",
+ "source_url": "https://github.com/jeffh/claude-plugins/tree/main/pai/skills/story-explanation",
+ "raw_url": "https://raw.githubusercontent.com/jeffh/claude-plugins/main/pai/skills/story-explanation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

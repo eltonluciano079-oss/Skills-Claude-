@@ -1,0 +1,15 @@
+{
+ "id": "7c540559-1c91-4a1f-ba2d-b3cb7d4c06e6",
+ "name": "journey-mapping",
+ "namespace": "@gtmagents/gtm-agents/journey-mapping",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-journey-orchestration/skills/journey-mapping",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-journey-orchestration/skills/journey-mapping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "product_design"
+}

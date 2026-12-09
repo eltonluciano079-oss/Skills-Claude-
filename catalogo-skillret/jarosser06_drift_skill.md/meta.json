@@ -1,0 +1,15 @@
+{
+ "id": "28a4eb13-5be2-477d-9b83-1b79341ad222",
+ "name": "release",
+ "namespace": "@jarosser06/drift/skill.md",
+ "author": "jarosser06",
+ "license": "mit",
+ "repo": "jarosser06/drift",
+ "source_url": "https://github.com/jarosser06/drift/tree/main/.claude/skills/release/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/jarosser06/drift/main/.claude/skills/release/skill.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

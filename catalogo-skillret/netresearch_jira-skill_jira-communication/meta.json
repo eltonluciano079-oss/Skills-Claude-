@@ -1,0 +1,15 @@
+{
+ "id": "af2aafbc-5f41-45db-a4a1-2ea062ccd1e4",
+ "name": "jira-communication",
+ "namespace": "@netresearch/jira-skill/jira-communication",
+ "author": "netresearch",
+ "license": "mit",
+ "repo": "netresearch/jira-skill",
+ "source_url": "https://github.com/netresearch/jira-skill/tree/main/skills/jira-communication",
+ "raw_url": "https://raw.githubusercontent.com/netresearch/jira-skill/main/skills/jira-communication/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

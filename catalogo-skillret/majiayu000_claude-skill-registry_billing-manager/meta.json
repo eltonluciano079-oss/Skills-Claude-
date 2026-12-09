@@ -1,0 +1,15 @@
+{
+ "id": "533df4a0-a88f-406e-8f65-87aba0202409",
+ "name": "Billing Manager",
+ "namespace": "@majiayu000/claude-skill-registry/billing-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/billing-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/billing-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7ea6f6d6-4204-4b85-a468-e0ef2cc50c09",
+ "name": "well-production-dashboard",
+ "namespace": "@vamseeachanta/worldenergydata/well-production-dashboard",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/well-production-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/well-production-dashboard/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

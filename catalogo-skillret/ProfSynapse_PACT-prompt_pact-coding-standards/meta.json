@@ -1,0 +1,15 @@
+{
+ "id": "a138199e-cdf0-439d-90f3-9d7196be4ab1",
+ "name": "pact-coding-standards",
+ "namespace": "@ProfSynapse/PACT-prompt/pact-coding-standards",
+ "author": "ProfSynapse",
+ "license": "mit",
+ "repo": "ProfSynapse/PACT-prompt",
+ "source_url": "https://github.com/ProfSynapse/PACT-prompt/tree/main/pact-plugin/skills/pact-coding-standards",
+ "raw_url": "https://raw.githubusercontent.com/ProfSynapse/PACT-prompt/main/pact-plugin/skills/pact-coding-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

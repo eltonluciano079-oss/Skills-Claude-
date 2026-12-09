@@ -1,0 +1,15 @@
+{
+ "id": "4622a475-2edc-4b52-abe4-04a55dff95d0",
+ "name": "fastmcp",
+ "namespace": "@secondsky/claude-skills/fastmcp",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/fastmcp/skills/fastmcp",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/fastmcp/skills/fastmcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

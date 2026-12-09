@@ -1,0 +1,15 @@
+{
+ "id": "e2f15442-866f-43f9-a566-c44991eddd96",
+ "name": "Blog Commenter",
+ "namespace": "@hekmon8/mybacklinks-tools/blog-commenter-skill",
+ "author": "hekmon8",
+ "license": "mit",
+ "repo": "hekmon8/mybacklinks-tools",
+ "source_url": "https://github.com/hekmon8/mybacklinks-tools/tree/main/skills/blog-commenter-skill",
+ "raw_url": "https://raw.githubusercontent.com/hekmon8/mybacklinks-tools/main/skills/blog-commenter-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

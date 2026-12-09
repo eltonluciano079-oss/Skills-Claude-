@@ -1,0 +1,15 @@
+{
+ "id": "0ae4e58d-e10b-433d-bf84-923d7509e48e",
+ "name": "Influencer Finder",
+ "namespace": "@majiayu000/claude-skill-registry/influencer-finder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/influencer-finder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/influencer-finder/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

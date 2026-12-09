@@ -1,0 +1,15 @@
+{
+ "id": "8cf44655-99aa-4111-827e-b44bc24cfdb8",
+ "name": "kimi-cli-help",
+ "namespace": "@MoonshotAI/kimi-cli/kimi-cli-help",
+ "author": "MoonshotAI",
+ "license": "apache-2.0",
+ "repo": "MoonshotAI/kimi-cli",
+ "source_url": "https://github.com/MoonshotAI/kimi-cli/tree/main/src/kimi_cli/skills/kimi-cli-help",
+ "raw_url": "https://raw.githubusercontent.com/MoonshotAI/kimi-cli/main/src/kimi_cli/skills/kimi-cli-help/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

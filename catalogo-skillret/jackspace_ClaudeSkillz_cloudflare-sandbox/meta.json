@@ -1,0 +1,15 @@
+{
+ "id": "a9596d9c-2dd1-40b8-91bf-5ff3cb4116d9",
+ "name": "cloudflare-sandbox",
+ "namespace": "@jackspace/ClaudeSkillz/cloudflare-sandbox",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/cloudflare-sandbox",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/cloudflare-sandbox/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "308566b6-3f34-4fae-bd33-bc6ff73a2524",
+ "name": "research-brief-blueprint",
+ "namespace": "@gtmagents/gtm-agents/research-brief-blueprint",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/market-research/skills/research-brief-blueprint",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/market-research/skills/research-brief-blueprint/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

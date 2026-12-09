@@ -1,0 +1,15 @@
+{
+ "id": "92678a90-d01d-4a54-88ef-8fe2065c925c",
+ "name": "midjourney-prompting",
+ "namespace": "@mike-coulbourn/claude-vibes/midjourney-prompting",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/midjourney-prompting",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/midjourney-prompting/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

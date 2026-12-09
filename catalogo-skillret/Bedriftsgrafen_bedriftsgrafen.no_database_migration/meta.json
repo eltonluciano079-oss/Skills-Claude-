@@ -1,0 +1,15 @@
+{
+ "id": "a55c2023-a18f-4a82-ab5d-a8f457a15c48",
+ "name": "Database Migration",
+ "namespace": "@Bedriftsgrafen/bedriftsgrafen.no/database_migration",
+ "author": "Bedriftsgrafen",
+ "license": "mit",
+ "repo": "Bedriftsgrafen/bedriftsgrafen.no",
+ "source_url": "https://github.com/Bedriftsgrafen/bedriftsgrafen.no/tree/main/.agent/skills/database_migration",
+ "raw_url": "https://raw.githubusercontent.com/Bedriftsgrafen/bedriftsgrafen.no/main/.agent/skills/database_migration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

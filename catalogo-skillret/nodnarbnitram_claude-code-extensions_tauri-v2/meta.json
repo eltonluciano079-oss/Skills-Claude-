@@ -1,0 +1,15 @@
+{
+ "id": "d867d2f8-37f0-4be2-a748-b1ee0d3c0411",
+ "name": "tauri-v2",
+ "namespace": "@nodnarbnitram/claude-code-extensions/tauri-v2",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/tauri-v2",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/tauri-v2/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

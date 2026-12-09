@@ -1,0 +1,15 @@
+{
+ "id": "7bbe833b-816c-49c1-b752-15e61bfa0d2c",
+ "name": "beads",
+ "namespace": "@NguyenSiTrung/Conductor-Beads/beads",
+ "author": "NguyenSiTrung",
+ "license": "apache-2.0",
+ "repo": "NguyenSiTrung/Conductor-Beads",
+ "source_url": "https://github.com/NguyenSiTrung/Conductor-Beads/tree/main/.claude/skills/beads",
+ "raw_url": "https://raw.githubusercontent.com/NguyenSiTrung/Conductor-Beads/main/.claude/skills/beads/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

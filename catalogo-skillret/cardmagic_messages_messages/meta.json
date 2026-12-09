@@ -1,0 +1,15 @@
+{
+ "id": "28dfdaa5-beed-4380-a14a-c9a1c424cf7c",
+ "name": "messages",
+ "namespace": "@cardmagic/messages/messages",
+ "author": "cardmagic",
+ "license": "mit",
+ "repo": "cardmagic/messages",
+ "source_url": "https://github.com/cardmagic/messages/tree/main/skills/messages",
+ "raw_url": "https://raw.githubusercontent.com/cardmagic/messages/main/skills/messages/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

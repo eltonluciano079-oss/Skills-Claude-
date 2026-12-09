@@ -1,0 +1,15 @@
+{
+ "id": "9f92b637-97f7-430e-ad85-7650103f1fb0",
+ "name": "vite",
+ "namespace": "@antfu/skills/vite",
+ "author": "antfu",
+ "license": "mit",
+ "repo": "antfu/skills",
+ "source_url": "https://github.com/antfu/skills/tree/main/skills/vite",
+ "raw_url": "https://raw.githubusercontent.com/antfu/skills/main/skills/vite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

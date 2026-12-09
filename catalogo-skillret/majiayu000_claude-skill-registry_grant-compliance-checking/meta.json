@@ -1,0 +1,15 @@
+{
+ "id": "7762b680-0640-4272-a84a-52f51a5b46b4",
+ "name": "grant-compliance-checking",
+ "namespace": "@majiayu000/claude-skill-registry/grant-compliance-checking",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/grant-compliance-checking",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/grant-compliance-checking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

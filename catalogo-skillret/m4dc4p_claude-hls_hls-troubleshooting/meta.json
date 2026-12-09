@@ -1,0 +1,15 @@
+{
+ "id": "14e64550-2926-44d3-918f-9870520dbf2f",
+ "name": "HLS Troubleshooting",
+ "namespace": "@m4dc4p/claude-hls/hls-troubleshooting",
+ "author": "m4dc4p",
+ "license": "mit",
+ "repo": "m4dc4p/claude-hls",
+ "source_url": "https://github.com/m4dc4p/claude-hls/tree/main/skills/hls-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/m4dc4p/claude-hls/main/skills/hls-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

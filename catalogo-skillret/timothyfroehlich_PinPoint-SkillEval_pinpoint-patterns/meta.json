@@ -1,0 +1,15 @@
+{
+ "id": "f8461849-54ff-46a2-9b1d-41ef4237f45a",
+ "name": "pinpoint-patterns",
+ "namespace": "@timothyfroehlich/PinPoint-SkillEval/pinpoint-patterns",
+ "author": "timothyfroehlich",
+ "license": "apache-2.0",
+ "repo": "timothyfroehlich/PinPoint-SkillEval",
+ "source_url": "https://github.com/timothyfroehlich/PinPoint-SkillEval/tree/main/.claude/skills/pinpoint-patterns",
+ "raw_url": "https://raw.githubusercontent.com/timothyfroehlich/PinPoint-SkillEval/main/.claude/skills/pinpoint-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

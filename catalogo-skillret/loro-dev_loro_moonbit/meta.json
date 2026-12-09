@@ -1,0 +1,15 @@
+{
+ "id": "4ada4f40-5c1e-4591-9002-b9d2b464a30f",
+ "name": "moonbit-agent-guide",
+ "namespace": "@loro-dev/loro/moonbit",
+ "author": "loro-dev",
+ "license": "mit",
+ "repo": "loro-dev/loro",
+ "source_url": "https://github.com/loro-dev/loro/tree/main/skills/moonbit",
+ "raw_url": "https://raw.githubusercontent.com/loro-dev/loro/main/skills/moonbit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

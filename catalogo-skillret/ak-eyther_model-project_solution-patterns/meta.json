@@ -1,0 +1,15 @@
+{
+ "id": "456cf532-bb4c-431c-9050-2262e057902b",
+ "name": "solution-patterns",
+ "namespace": "@ak-eyther/model-project/solution-patterns",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/codex/skills/solution-patterns",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/codex/skills/solution-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

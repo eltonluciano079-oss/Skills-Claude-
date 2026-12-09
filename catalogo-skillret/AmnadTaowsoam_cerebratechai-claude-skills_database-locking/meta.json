@@ -1,0 +1,15 @@
+{
+ "id": "51895b24-ea4d-4185-b75c-4113d5a668b5",
+ "name": "Database Locking Strategies",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/database-locking",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/04-database/database-locking",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/04-database/database-locking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

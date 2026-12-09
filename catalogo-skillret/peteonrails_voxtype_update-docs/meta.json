@@ -1,0 +1,15 @@
+{
+ "id": "324f49c9-9c7f-4cfa-a132-4a900d4b81d0",
+ "name": "update-docs",
+ "namespace": "@peteonrails/voxtype/update-docs",
+ "author": "peteonrails",
+ "license": "mit",
+ "repo": "peteonrails/voxtype",
+ "source_url": "https://github.com/peteonrails/voxtype/tree/main/.claude/skills/update-docs",
+ "raw_url": "https://raw.githubusercontent.com/peteonrails/voxtype/main/.claude/skills/update-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

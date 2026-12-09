@@ -1,0 +1,15 @@
+{
+ "id": "99e9681f-f7cd-4584-b71b-78bb3f1ddb36",
+ "name": "aws-skill",
+ "namespace": "@kubiyabot/skill/aws-skill",
+ "author": "kubiyabot",
+ "license": "apache-2.0",
+ "repo": "kubiyabot/skill",
+ "source_url": "https://github.com/kubiyabot/skill/tree/main/examples/wasm-skills/aws-skill",
+ "raw_url": "https://raw.githubusercontent.com/kubiyabot/skill/main/examples/wasm-skills/aws-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

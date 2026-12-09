@@ -1,0 +1,15 @@
+{
+ "id": "af035e2a-b2a8-4283-9469-b0e7eddd0914",
+ "name": "makefile",
+ "namespace": "@thrawn01/claude-dotfiles/makefile",
+ "author": "thrawn01",
+ "license": "mit",
+ "repo": "thrawn01/claude-dotfiles",
+ "source_url": "https://github.com/thrawn01/claude-dotfiles/tree/main/skills/makefile",
+ "raw_url": "https://raw.githubusercontent.com/thrawn01/claude-dotfiles/main/skills/makefile/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

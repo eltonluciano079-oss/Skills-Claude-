@@ -1,0 +1,15 @@
+{
+ "id": "781b8cf8-025f-452b-aba5-9b0f48db7584",
+ "name": "api-rate-limiting",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-rate-limiting",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-rate-limiting",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-rate-limiting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

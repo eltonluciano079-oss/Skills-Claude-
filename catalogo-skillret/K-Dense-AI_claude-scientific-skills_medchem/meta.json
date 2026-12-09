@@ -1,0 +1,15 @@
+{
+ "id": "a44bde3e-0447-4dda-be2c-2d2917bba808",
+ "name": "medchem",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/medchem",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/medchem",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/medchem/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

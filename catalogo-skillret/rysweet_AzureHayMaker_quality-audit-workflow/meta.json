@@ -1,0 +1,15 @@
+{
+ "id": "9a73cb90-a268-4295-b765-67de8b441b65",
+ "name": "quality-audit-workflow",
+ "namespace": "@rysweet/AzureHayMaker/quality-audit-workflow",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/quality-audit-workflow",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/quality-audit-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

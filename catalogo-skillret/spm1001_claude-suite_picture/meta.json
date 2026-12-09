@@ -1,0 +1,15 @@
+{
+ "id": "2a6037d7-2d9f-44df-8aa7-372e2aec5107",
+ "name": "picture",
+ "namespace": "@spm1001/claude-suite/picture",
+ "author": "spm1001",
+ "license": "mit",
+ "repo": "spm1001/claude-suite",
+ "source_url": "https://github.com/spm1001/claude-suite/tree/main/skills/picture",
+ "raw_url": "https://raw.githubusercontent.com/spm1001/claude-suite/main/skills/picture/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff3b358f-d5ba-4f1f-8533-996a5757e973",
+ "name": "retrospective-alice-personal",
+ "namespace": "@ZachBeta/claude-as-coach/retrospective-alice-personal",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/examples/alice-the-athlete/skills/retrospective-alice-personal",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/examples/alice-the-athlete/skills/retrospective-alice-personal/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b9d1b39b-fd13-4314-9930-284b098e4fd7",
+ "name": "research-grants",
+ "namespace": "@K-Dense-AI/claude-scientific-writer/research-grants",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-writer",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-writer/tree/main/scientific_writer/.claude/skills/research-grants",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-writer/main/scientific_writer/.claude/skills/research-grants/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a3ffa1e2-ab24-409a-9531-271e79b331ef",
+ "name": "PDF Manipulation",
+ "namespace": "@bowbozaa/create-skills/pdf-skill",
+ "author": "bowbozaa",
+ "license": "mit",
+ "repo": "bowbozaa/create-skills",
+ "source_url": "https://github.com/bowbozaa/create-skills/tree/main/examples/pdf-skill",
+ "raw_url": "https://raw.githubusercontent.com/bowbozaa/create-skills/main/examples/pdf-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

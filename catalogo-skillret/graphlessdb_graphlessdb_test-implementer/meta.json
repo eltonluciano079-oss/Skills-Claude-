@@ -1,0 +1,15 @@
+{
+ "id": "ca889f75-ba44-4954-8315-b575e0919b13",
+ "name": "test-implementer",
+ "namespace": "@graphlessdb/graphlessdb/test-implementer",
+ "author": "graphlessdb",
+ "license": "mit",
+ "repo": "graphlessdb/graphlessdb",
+ "source_url": "https://github.com/graphlessdb/graphlessdb/tree/main/.claude/skills/test-implementer",
+ "raw_url": "https://raw.githubusercontent.com/graphlessdb/graphlessdb/main/.claude/skills/test-implementer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

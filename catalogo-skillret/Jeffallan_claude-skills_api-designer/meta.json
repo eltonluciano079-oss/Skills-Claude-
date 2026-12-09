@@ -1,0 +1,15 @@
+{
+ "id": "faefe5ba-bd2e-4722-90ad-72728478b4c0",
+ "name": "api-designer",
+ "namespace": "@Jeffallan/claude-skills/api-designer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/api-designer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/api-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

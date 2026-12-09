@@ -1,0 +1,15 @@
+{
+ "id": "e127af82-b970-42d3-8b34-66127dc44a08",
+ "name": "find-code-tasks",
+ "namespace": "@mikeyobrien/ralph-orchestrator/find-code-tasks",
+ "author": "mikeyobrien",
+ "license": "mit",
+ "repo": "mikeyobrien/ralph-orchestrator",
+ "source_url": "https://github.com/mikeyobrien/ralph-orchestrator/tree/main/.claude/skills/find-code-tasks",
+ "raw_url": "https://raw.githubusercontent.com/mikeyobrien/ralph-orchestrator/main/.claude/skills/find-code-tasks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bdd5ddc4-bd77-4e79-8d60-9b695acee32c",
+ "name": "epub-creator",
+ "namespace": "@bluewaves-creations/bluewaves-skills/epub-creator",
+ "author": "bluewaves-creations",
+ "license": "mit",
+ "repo": "bluewaves-creations/bluewaves-skills",
+ "source_url": "https://github.com/bluewaves-creations/bluewaves-skills/tree/main/plugins/epub-generator/skills/epub-creator",
+ "raw_url": "https://raw.githubusercontent.com/bluewaves-creations/bluewaves-skills/main/plugins/epub-generator/skills/epub-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

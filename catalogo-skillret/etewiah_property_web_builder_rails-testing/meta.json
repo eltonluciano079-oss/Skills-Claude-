@@ -1,0 +1,15 @@
+{
+ "id": "dbbed8bb-cb3c-4a92-b7c7-84e4890819ed",
+ "name": "rails-testing",
+ "namespace": "@etewiah/property_web_builder/rails-testing",
+ "author": "etewiah",
+ "license": "mit",
+ "repo": "etewiah/property_web_builder",
+ "source_url": "https://github.com/etewiah/property_web_builder/tree/master/.claude/skills/rails-testing",
+ "raw_url": "https://raw.githubusercontent.com/etewiah/property_web_builder/master/.claude/skills/rails-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

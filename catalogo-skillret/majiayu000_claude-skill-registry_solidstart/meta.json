@@ -1,0 +1,15 @@
+{
+ "id": "b250da32-7341-47bb-9a4c-8ed66dccf248",
+ "name": "solidstart",
+ "namespace": "@majiayu000/claude-skill-registry/solidstart",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/solidstart",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/solidstart/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

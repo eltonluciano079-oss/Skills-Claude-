@@ -1,0 +1,15 @@
+{
+ "id": "a4efc949-8fb0-44e4-9924-1e9567fccd04",
+ "name": "structured-decomp",
+ "namespace": "@plurigrid/asi/structured-decomp",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/structured-decomp",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/structured-decomp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

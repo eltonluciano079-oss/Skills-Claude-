@@ -1,0 +1,15 @@
+{
+ "id": "7b8a7cb4-8a7c-4830-93cb-8082ec169957",
+ "name": "uloop-clear-console",
+ "namespace": "@hatayama/uLoopMCP/uloop-clear-console",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-clear-console",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-clear-console/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

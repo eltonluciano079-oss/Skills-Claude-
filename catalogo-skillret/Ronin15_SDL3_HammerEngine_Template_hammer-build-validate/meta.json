@@ -1,0 +1,15 @@
+{
+ "id": "45692ef7-0c4d-4bf2-abc5-d457197bd9dd",
+ "name": "hammer-build-validate",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-build-validate",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-build-validate",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-build-validate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5bc10878-b587-4c00-ba50-cfb866384524",
+ "name": "write-scenario",
+ "namespace": "@majiayu000/claude-skill-registry/write-scenario",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/write-scenario",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/write-scenario/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

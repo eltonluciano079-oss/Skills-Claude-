@@ -1,0 +1,15 @@
+{
+ "id": "0e88b69c-90eb-40f5-84e6-e6886793a3de",
+ "name": "project-brainstorming",
+ "namespace": "@athola/claude-night-market/project-brainstorming",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/attune/skills/project-brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/attune/skills/project-brainstorming/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "144e50a5-fb5e-49f8-9617-f1dc581859c2",
+ "name": "vue-options-api-best-practices",
+ "namespace": "@vuejs-ai/skills/vue-options-api-best-practices",
+ "author": "vuejs-ai",
+ "license": "mit",
+ "repo": "vuejs-ai/skills",
+ "source_url": "https://github.com/vuejs-ai/skills/tree/main/skills/vue-options-api-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/vuejs-ai/skills/main/skills/vue-options-api-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

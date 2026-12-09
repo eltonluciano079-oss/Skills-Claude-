@@ -1,0 +1,15 @@
+{
+ "id": "e9214239-af98-4ca5-9681-63e0667205cd",
+ "name": "Knack Dashboard AI",
+ "namespace": "@majiayu000/claude-skill-registry/knack-dashboard-ai",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/knack-dashboard-ai",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/knack-dashboard-ai/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

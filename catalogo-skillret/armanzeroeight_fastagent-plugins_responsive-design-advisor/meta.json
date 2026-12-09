@@ -1,0 +1,15 @@
+{
+ "id": "7d3293cd-2694-4f0d-abce-6cf0137d43db",
+ "name": "responsive-design-advisor",
+ "namespace": "@armanzeroeight/fastagent-plugins/responsive-design-advisor",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/frontend-developer/skills/responsive-design-advisor",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/frontend-developer/skills/responsive-design-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

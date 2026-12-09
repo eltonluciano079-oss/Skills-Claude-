@@ -1,0 +1,15 @@
+{
+ "id": "caa58bb2-f541-4bc5-bd91-51f631ad6566",
+ "name": "llm-docs-optimizer",
+ "namespace": "@alonw0/llm-docs-optimizer/llm-docs-optimizer",
+ "author": "alonw0",
+ "license": "mit",
+ "repo": "alonw0/llm-docs-optimizer",
+ "source_url": "https://github.com/alonw0/llm-docs-optimizer/tree/main/skills/llm-docs-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/alonw0/llm-docs-optimizer/main/skills/llm-docs-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

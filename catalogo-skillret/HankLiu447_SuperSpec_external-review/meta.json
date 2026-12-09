@@ -1,0 +1,15 @@
+{
+ "id": "2b4eea1a-291a-4ae6-9199-32ad3fe85dfd",
+ "name": "external-review",
+ "namespace": "@HankLiu447/SuperSpec/external-review",
+ "author": "HankLiu447",
+ "license": "mit",
+ "repo": "HankLiu447/SuperSpec",
+ "source_url": "https://github.com/HankLiu447/SuperSpec/tree/main/skills/external-review",
+ "raw_url": "https://raw.githubusercontent.com/HankLiu447/SuperSpec/main/skills/external-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

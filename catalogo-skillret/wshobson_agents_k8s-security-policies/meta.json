@@ -1,0 +1,15 @@
+{
+ "id": "18eccfcd-7a1d-40ab-84f1-bb95c07115ba",
+ "name": "k8s-security-policies",
+ "namespace": "@wshobson/agents/k8s-security-policies",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/kubernetes-operations/skills/k8s-security-policies",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

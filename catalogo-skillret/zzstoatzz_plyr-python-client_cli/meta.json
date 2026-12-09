@@ -1,0 +1,15 @@
+{
+ "id": "3836d01c-f531-45e0-9c90-9c2eb5892a81",
+ "name": "cli",
+ "namespace": "@zzstoatzz/plyr-python-client/cli",
+ "author": "zzstoatzz",
+ "license": "mit",
+ "repo": "zzstoatzz/plyr-python-client",
+ "source_url": "https://github.com/zzstoatzz/plyr-python-client/tree/main/packages/plyrfm-mcp/skills/cli",
+ "raw_url": "https://raw.githubusercontent.com/zzstoatzz/plyr-python-client/main/packages/plyrfm-mcp/skills/cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

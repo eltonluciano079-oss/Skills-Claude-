@@ -1,0 +1,15 @@
+{
+ "id": "d7ca3ccf-bf7c-45d0-87ef-569dfb1007e8",
+ "name": "output-style-authoring",
+ "namespace": "@majiayu000/claude-skill-registry/output-style-authoring",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/output-style-authoring",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/output-style-authoring/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

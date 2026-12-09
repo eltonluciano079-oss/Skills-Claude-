@@ -1,0 +1,15 @@
+{
+ "id": "099ac221-a607-414c-8da7-d1fe10867b3c",
+ "name": "bmad-integration",
+ "namespace": "@arbgjr/sdlc_agentico/bmad-integration",
+ "author": "arbgjr",
+ "license": "mit",
+ "repo": "arbgjr/sdlc_agentico",
+ "source_url": "https://github.com/arbgjr/sdlc_agentico/tree/main/.claude/skills/bmad-integration",
+ "raw_url": "https://raw.githubusercontent.com/arbgjr/sdlc_agentico/main/.claude/skills/bmad-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

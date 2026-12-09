@@ -1,0 +1,15 @@
+{
+ "id": "e083a540-9412-4ec4-9c36-093567b09da8",
+ "name": "fleet-payload-tasking",
+ "namespace": "@refractionPOINT/lc-ai/fleet-payload-tasking",
+ "author": "refractionPOINT",
+ "license": "apache-2.0",
+ "repo": "refractionPOINT/lc-ai",
+ "source_url": "https://github.com/refractionPOINT/lc-ai/tree/master/marketplace/plugins/lc-essentials/skills/fleet-payload-tasking",
+ "raw_url": "https://raw.githubusercontent.com/refractionPOINT/lc-ai/master/marketplace/plugins/lc-essentials/skills/fleet-payload-tasking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "security"
+}

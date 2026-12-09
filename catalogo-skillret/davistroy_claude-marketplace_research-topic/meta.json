@@ -1,0 +1,15 @@
+{
+ "id": "7b74a30c-8654-4515-a0b1-a43854c953ac",
+ "name": "research-topic",
+ "namespace": "@davistroy/claude-marketplace/research-topic",
+ "author": "davistroy",
+ "license": "mit",
+ "repo": "davistroy/claude-marketplace",
+ "source_url": "https://github.com/davistroy/claude-marketplace/tree/main/plugins/personal-plugin/skills/research-topic",
+ "raw_url": "https://raw.githubusercontent.com/davistroy/claude-marketplace/main/plugins/personal-plugin/skills/research-topic/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

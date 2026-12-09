@@ -1,0 +1,15 @@
+{
+ "id": "a6bcc029-2296-43a6-94e7-cb2a3e021778",
+ "name": "api-documenter",
+ "namespace": "@rmyndharis/antigravity-skills/api-documenter",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/api-documenter",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/api-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

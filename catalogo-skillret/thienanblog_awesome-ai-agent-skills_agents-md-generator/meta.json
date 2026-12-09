@@ -1,0 +1,15 @@
+{
+ "id": "b8a9b0dd-193d-4601-bbd7-0d5136d298ed",
+ "name": "agents-md-generator",
+ "namespace": "@thienanblog/awesome-ai-agent-skills/agents-md-generator",
+ "author": "thienanblog",
+ "license": "apache-2.0",
+ "repo": "thienanblog/awesome-ai-agent-skills",
+ "source_url": "https://github.com/thienanblog/awesome-ai-agent-skills/tree/main/skills/agents-md-generator",
+ "raw_url": "https://raw.githubusercontent.com/thienanblog/awesome-ai-agent-skills/main/skills/agents-md-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

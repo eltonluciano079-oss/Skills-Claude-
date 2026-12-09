@@ -1,0 +1,15 @@
+{
+ "id": "2cb06450-e8f8-4586-a8a9-3472b36d1153",
+ "name": "faf-validate",
+ "namespace": "@Wolfe-Jam/faf-skills/faf-validate",
+ "author": "Wolfe-Jam",
+ "license": "mit",
+ "repo": "Wolfe-Jam/faf-skills",
+ "source_url": "https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/faf-validate",
+ "raw_url": "https://raw.githubusercontent.com/Wolfe-Jam/faf-skills/main/skills/faf-validate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

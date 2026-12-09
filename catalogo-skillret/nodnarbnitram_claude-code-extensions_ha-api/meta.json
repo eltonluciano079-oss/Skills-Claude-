@@ -1,0 +1,15 @@
+{
+ "id": "e2ae7a6c-5f7e-4549-8a4d-080aa76e00e0",
+ "name": "ha-api",
+ "namespace": "@nodnarbnitram/claude-code-extensions/ha-api",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/ha-api",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/ha-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

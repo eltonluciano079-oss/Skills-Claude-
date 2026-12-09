@@ -1,0 +1,15 @@
+{
+ "id": "b2b0bae5-c8d6-4915-97b8-3884bfefc715",
+ "name": "analyzing-branches",
+ "namespace": "@tilmon-engineering/claude-skills/analyzing-branches",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/analyzing-branches",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/analyzing-branches/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

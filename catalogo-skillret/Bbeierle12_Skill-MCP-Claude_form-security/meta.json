@@ -1,0 +1,15 @@
+{
+ "id": "28e422f4-f466-4df0-8eec-e2d77d20c64d",
+ "name": "form-security",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/form-security",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/form-security",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/form-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

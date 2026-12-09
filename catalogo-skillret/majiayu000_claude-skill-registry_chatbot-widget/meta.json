@@ -1,0 +1,15 @@
+{
+ "id": "6bc3d42c-b793-4285-87c9-a7387a9f2ec3",
+ "name": "chatbot-widget",
+ "namespace": "@majiayu000/claude-skill-registry/chatbot-widget",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/chatbot-widget",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/chatbot-widget/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

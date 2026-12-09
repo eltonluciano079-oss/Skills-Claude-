@@ -1,0 +1,15 @@
+{
+ "id": "27de24b0-799c-47a2-b05d-04e41cb29043",
+ "name": "repren",
+ "namespace": "@jlevy/repren/skills",
+ "author": "jlevy",
+ "license": "mit",
+ "repo": "jlevy/repren",
+ "source_url": "https://github.com/jlevy/repren/tree/master/repren/skills",
+ "raw_url": "https://raw.githubusercontent.com/jlevy/repren/master/repren/skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

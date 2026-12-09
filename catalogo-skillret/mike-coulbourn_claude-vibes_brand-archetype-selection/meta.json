@@ -1,0 +1,15 @@
+{
+ "id": "b6fc7f4f-20ed-4c43-86bf-5b48aac7db7b",
+ "name": "brand-archetype-selection",
+ "namespace": "@mike-coulbourn/claude-vibes/brand-archetype-selection",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/brand-archetype-selection",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/brand-archetype-selection/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

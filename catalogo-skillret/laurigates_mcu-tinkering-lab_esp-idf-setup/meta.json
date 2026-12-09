@@ -1,0 +1,15 @@
+{
+ "id": "c288b539-c567-44f4-b321-b6086e2f19b3",
+ "name": "esp-idf-setup",
+ "namespace": "@laurigates/mcu-tinkering-lab/esp-idf-setup",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/mcu-tinkering-lab",
+ "source_url": "https://github.com/laurigates/mcu-tinkering-lab/tree/main/.claude/skills/esp-idf-setup",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/mcu-tinkering-lab/main/.claude/skills/esp-idf-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "systems"
+}

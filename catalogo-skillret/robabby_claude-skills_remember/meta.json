@@ -1,0 +1,15 @@
+{
+ "id": "55f7da21-09db-4557-929c-d5574ba5af81",
+ "name": "remember",
+ "namespace": "@robabby/claude-skills/remember",
+ "author": "robabby",
+ "license": "mit",
+ "repo": "robabby/claude-skills",
+ "source_url": "https://github.com/robabby/claude-skills/tree/main/skills/remember",
+ "raw_url": "https://raw.githubusercontent.com/robabby/claude-skills/main/skills/remember/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

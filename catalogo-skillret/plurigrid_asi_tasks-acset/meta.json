@@ -1,0 +1,15 @@
+{
+ "id": "ad7416bc-5b7e-41d6-b5f4-702bed535d8e",
+ "name": "tasks-acset",
+ "namespace": "@plurigrid/asi/tasks-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/tasks-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/tasks-acset/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

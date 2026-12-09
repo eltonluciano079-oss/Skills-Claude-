@@ -1,0 +1,15 @@
+{
+ "id": "451f1a78-469d-454e-996d-25d107a1d892",
+ "name": "Drizzle ORM",
+ "namespace": "@colinmollenhour/dotfiles/drizzle-orm",
+ "author": "colinmollenhour",
+ "license": "apache-2.0",
+ "repo": "colinmollenhour/dotfiles",
+ "source_url": "https://github.com/colinmollenhour/dotfiles/tree/main/.claude/skills/drizzle-orm",
+ "raw_url": "https://raw.githubusercontent.com/colinmollenhour/dotfiles/main/.claude/skills/drizzle-orm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

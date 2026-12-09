@@ -1,0 +1,15 @@
+{
+ "id": "a5992b34-552a-4e4f-9dcf-8f056aaae9f8",
+ "name": "sc-startup",
+ "namespace": "@randlee/synaptic-canvas/sc-startup",
+ "author": "randlee",
+ "license": "mit",
+ "repo": "randlee/synaptic-canvas",
+ "source_url": "https://github.com/randlee/synaptic-canvas/tree/main/packages/sc-startup/skills/sc-startup",
+ "raw_url": "https://raw.githubusercontent.com/randlee/synaptic-canvas/main/packages/sc-startup/skills/sc-startup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

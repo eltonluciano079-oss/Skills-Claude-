@@ -1,0 +1,15 @@
+{
+ "id": "697d1d0d-2999-4ccb-af88-c93b2884b2e2",
+ "name": "binary-analysis",
+ "namespace": "@DeepBitsTechnology/claude-plugins/binary-analysis",
+ "author": "DeepBitsTechnology",
+ "license": "apache-2.0",
+ "repo": "DeepBitsTechnology/claude-plugins",
+ "source_url": "https://github.com/DeepBitsTechnology/claude-plugins/tree/main/drbinary-chat-plugin/skills/binary-analysis",
+ "raw_url": "https://raw.githubusercontent.com/DeepBitsTechnology/claude-plugins/main/drbinary-chat-plugin/skills/binary-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

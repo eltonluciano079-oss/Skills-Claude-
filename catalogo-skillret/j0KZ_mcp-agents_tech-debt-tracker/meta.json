@@ -1,0 +1,15 @@
+{
+ "id": "526167ca-26fd-48e0-b435-36414458bc87",
+ "name": "tech-debt-tracker",
+ "namespace": "@j0KZ/mcp-agents/tech-debt-tracker",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/tech-debt-tracker",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/tech-debt-tracker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

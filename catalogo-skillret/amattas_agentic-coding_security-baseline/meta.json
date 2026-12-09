@@ -1,0 +1,15 @@
+{
+ "id": "0173c748-9ec1-42b7-a988-9a11dfa1d147",
+ "name": "security-baseline",
+ "namespace": "@amattas/agentic-coding/security-baseline",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/security-baseline",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/security-baseline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "document",
+ "primary_object": "security",
+ "domain": "security"
+}

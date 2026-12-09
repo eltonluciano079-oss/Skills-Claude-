@@ -1,0 +1,15 @@
+{
+ "id": "5045c440-625f-4168-adfb-fa6751e5cbc3",
+ "name": "hierarchical-models",
+ "namespace": "@choxos/BayesianAgent/hierarchical-models",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/BayesianAgent",
+ "source_url": "https://github.com/choxos/BayesianAgent/tree/main/plugins/bayesian-modeling/skills/hierarchical-models",
+ "raw_url": "https://raw.githubusercontent.com/choxos/BayesianAgent/main/plugins/bayesian-modeling/skills/hierarchical-models/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

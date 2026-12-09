@@ -1,0 +1,15 @@
+{
+ "id": "457c7df7-c009-4fd8-bea2-0f1ea893dffd",
+ "name": "ln-730-devops-setup",
+ "namespace": "@majiayu000/claude-skill-registry/ln-730-devops-setup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-730-devops-setup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-730-devops-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ded2e133-9334-4170-986d-e2fd44505a03",
+ "name": "managing-feature-plans",
+ "namespace": "@austinjan/aaagent-rs/managing-feature-plans",
+ "author": "austinjan",
+ "license": "mit",
+ "repo": "austinjan/aaagent-rs",
+ "source_url": "https://github.com/austinjan/aaagent-rs/tree/master/.claude/skills/managing-feature-plans",
+ "raw_url": "https://raw.githubusercontent.com/austinjan/aaagent-rs/master/.claude/skills/managing-feature-plans/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

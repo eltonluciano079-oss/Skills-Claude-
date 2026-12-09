@@ -1,0 +1,15 @@
+{
+ "id": "d900ddc9-8ea9-4ee1-9386-0cd5a42cbb7b",
+ "name": "create-release-checklist",
+ "namespace": "@posit-dev/skills/create-release-checklist",
+ "author": "posit-dev",
+ "license": "mit",
+ "repo": "posit-dev/skills",
+ "source_url": "https://github.com/posit-dev/skills/tree/main/open-source/create-release-checklist",
+ "raw_url": "https://raw.githubusercontent.com/posit-dev/skills/main/open-source/create-release-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

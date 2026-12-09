@@ -1,0 +1,15 @@
+{
+ "id": "dcc3c3d5-089c-47de-9ce3-92a3eb91ac76",
+ "name": "commit-creator",
+ "namespace": "@majiayu000/claude-skill-registry/commit-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/commit-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/commit-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

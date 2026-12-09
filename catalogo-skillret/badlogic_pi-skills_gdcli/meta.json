@@ -1,0 +1,15 @@
+{
+ "id": "6d086a4d-f0cb-488a-9ae8-e2baf8743d6a",
+ "name": "gdcli",
+ "namespace": "@badlogic/pi-skills/gdcli",
+ "author": "badlogic",
+ "license": "mit",
+ "repo": "badlogic/pi-skills",
+ "source_url": "https://github.com/badlogic/pi-skills/tree/main/gdcli",
+ "raw_url": "https://raw.githubusercontent.com/badlogic/pi-skills/main/gdcli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

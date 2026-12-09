@@ -1,0 +1,15 @@
+{
+ "id": "eea1aae5-746c-4ded-837e-385d862ea8ed",
+ "name": "utm-parameter-generator",
+ "namespace": "@OneWave-AI/claude-skills/utm-parameter-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/utm-parameter-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/utm-parameter-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

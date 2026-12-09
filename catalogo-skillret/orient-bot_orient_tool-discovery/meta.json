@@ -1,0 +1,15 @@
+{
+ "id": "6f5ce86d-5df5-4bab-9a1a-77e703f572ca",
+ "name": "tool-discovery",
+ "namespace": "@orient-bot/orient/tool-discovery",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/tool-discovery",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/tool-discovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

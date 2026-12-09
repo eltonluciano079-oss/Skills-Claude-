@@ -1,0 +1,15 @@
+{
+ "id": "14a20032-d02b-4a38-93c2-b92426c0b1cd",
+ "name": "testing-fundamentals",
+ "namespace": "@Primadetaautomation/primadata-marketplace/testing-fundamentals",
+ "author": "Primadetaautomation",
+ "license": "mit",
+ "repo": "Primadetaautomation/primadata-marketplace",
+ "source_url": "https://github.com/Primadetaautomation/primadata-marketplace/tree/main/.claude/skills/testing-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/Primadetaautomation/primadata-marketplace/main/.claude/skills/testing-fundamentals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

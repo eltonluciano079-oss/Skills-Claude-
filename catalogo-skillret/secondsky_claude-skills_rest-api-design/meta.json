@@ -1,0 +1,15 @@
+{
+ "id": "0461872f-cbde-42dc-a1f2-066622ba36bf",
+ "name": "rest-api-design",
+ "namespace": "@secondsky/claude-skills/rest-api-design",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/rest-api-design/skills/rest-api-design",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/rest-api-design/skills/rest-api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

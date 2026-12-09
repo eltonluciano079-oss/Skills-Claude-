@@ -1,0 +1,15 @@
+{
+ "id": "ba4acfc5-bc68-4e43-99de-05b46a4c95c1",
+ "name": "mixpanel-data",
+ "namespace": "@jaredmcfarland/mixpanel_data/mixpanel-data",
+ "author": "jaredmcfarland",
+ "license": "mit",
+ "repo": "jaredmcfarland/mixpanel_data",
+ "source_url": "https://github.com/jaredmcfarland/mixpanel_data/tree/main/mixpanel-plugin/skills/mixpanel-data",
+ "raw_url": "https://raw.githubusercontent.com/jaredmcfarland/mixpanel_data/main/mixpanel-plugin/skills/mixpanel-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

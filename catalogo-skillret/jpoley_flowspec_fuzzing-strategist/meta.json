@@ -1,0 +1,15 @@
+{
+ "id": "29f0d1b7-81ee-4326-a64d-a72740ae21a9",
+ "name": "fuzzing-strategist",
+ "namespace": "@jpoley/flowspec/fuzzing-strategist",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/.claude/skills/fuzzing-strategist",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/.claude/skills/fuzzing-strategist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "security"
+}

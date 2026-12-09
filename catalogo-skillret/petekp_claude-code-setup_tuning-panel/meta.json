@@ -1,0 +1,15 @@
+{
+ "id": "a14346f3-cdac-46e7-b3f2-4855533a33b8",
+ "name": "Tuning Panel",
+ "namespace": "@petekp/claude-code-setup/tuning-panel",
+ "author": "petekp",
+ "license": "mit",
+ "repo": "petekp/claude-code-setup",
+ "source_url": "https://github.com/petekp/claude-code-setup/tree/main/skills/tuning-panel",
+ "raw_url": "https://raw.githubusercontent.com/petekp/claude-code-setup/main/skills/tuning-panel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

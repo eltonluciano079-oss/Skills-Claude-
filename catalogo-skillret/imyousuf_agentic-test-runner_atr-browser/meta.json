@@ -1,0 +1,15 @@
+{
+ "id": "ac086b47-b3c5-44e6-9eac-394c82552285",
+ "name": "atr-browser",
+ "namespace": "@imyousuf/agentic-test-runner/atr-browser",
+ "author": "imyousuf",
+ "license": "apache-2.0",
+ "repo": "imyousuf/agentic-test-runner",
+ "source_url": "https://github.com/imyousuf/agentic-test-runner/tree/main/skills/atr-browser",
+ "raw_url": "https://raw.githubusercontent.com/imyousuf/agentic-test-runner/main/skills/atr-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

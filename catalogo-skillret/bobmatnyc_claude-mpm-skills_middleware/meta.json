@@ -1,0 +1,15 @@
+{
+ "id": "2a68a2c8-9297-409a-907f-5e20aed9592c",
+ "name": "hono-middleware",
+ "namespace": "@bobmatnyc/claude-mpm-skills/middleware",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/hono/middleware",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/hono/middleware/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

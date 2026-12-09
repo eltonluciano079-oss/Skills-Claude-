@@ -1,0 +1,15 @@
+{
+ "id": "c6907701-76fa-43e0-a216-f3cc599afadf",
+ "name": "gmail-intelligence",
+ "namespace": "@ashleytower/claude-skills-collection/gmail-intelligence",
+ "author": "ashleytower",
+ "license": "mit",
+ "repo": "ashleytower/claude-skills-collection",
+ "source_url": "https://github.com/ashleytower/claude-skills-collection/tree/main/skills/gmail-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/ashleytower/claude-skills-collection/main/skills/gmail-intelligence/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

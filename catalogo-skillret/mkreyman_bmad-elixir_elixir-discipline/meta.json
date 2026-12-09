@@ -1,0 +1,15 @@
+{
+ "id": "0b244127-4932-4ee6-82fd-554a920ad688",
+ "name": "elixir-discipline",
+ "namespace": "@mkreyman/bmad-elixir/elixir-discipline",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/elixir-discipline",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/elixir-discipline/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

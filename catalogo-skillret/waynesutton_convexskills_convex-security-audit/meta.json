@@ -1,0 +1,15 @@
+{
+ "id": "00ce3cd3-e287-4c10-a2d1-695874628bec",
+ "name": "Convex Security Audit",
+ "namespace": "@waynesutton/convexskills/convex-security-audit",
+ "author": "waynesutton",
+ "license": "apache-2.0",
+ "repo": "waynesutton/convexskills",
+ "source_url": "https://github.com/waynesutton/convexskills/tree/main/skills/convex-security-audit",
+ "raw_url": "https://raw.githubusercontent.com/waynesutton/convexskills/main/skills/convex-security-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

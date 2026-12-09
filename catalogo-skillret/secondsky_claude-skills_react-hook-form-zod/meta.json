@@ -1,0 +1,15 @@
+{
+ "id": "41827b88-24f9-4e2f-8823-6b7296bd9009",
+ "name": "react-hook-form-zod",
+ "namespace": "@secondsky/claude-skills/react-hook-form-zod",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/react-hook-form-zod/skills/react-hook-form-zod",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/react-hook-form-zod/skills/react-hook-form-zod/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

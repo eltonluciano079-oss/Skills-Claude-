@@ -1,0 +1,15 @@
+{
+ "id": "221a3562-fa97-453f-acf5-8c9536d6d1cf",
+ "name": "axiom-now-playing",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-now-playing",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-now-playing",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-now-playing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

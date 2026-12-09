@@ -1,0 +1,15 @@
+{
+ "id": "69e1b9b8-4e7a-4230-8176-129c7d175030",
+ "name": "go-testing-helpers",
+ "namespace": "@JamesPrial/claudefiles/helpers",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/testing/helpers",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/testing/helpers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "545e1c99-e6b3-4fdf-96a9-5d9c22f9f1c8",
+ "name": "langchain-js",
+ "namespace": "@majiayu000/claude-skill-registry/langchain-js",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/langchain-js",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/langchain-js/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

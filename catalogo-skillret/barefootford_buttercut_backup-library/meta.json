@@ -1,0 +1,15 @@
+{
+ "id": "2244d6ca-e56b-4767-8955-6bf215b1ab7b",
+ "name": "backup-library",
+ "namespace": "@barefootford/buttercut/backup-library",
+ "author": "barefootford",
+ "license": "mit",
+ "repo": "barefootford/buttercut",
+ "source_url": "https://github.com/barefootford/buttercut/tree/main/.claude/skills/backup-library",
+ "raw_url": "https://raw.githubusercontent.com/barefootford/buttercut/main/.claude/skills/backup-library/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "990a132f-5427-41f7-9bcf-92eb7b924eb6",
+ "name": "regulatory-affairs-head",
+ "namespace": "@alirezarezvani/claude-skills/regulatory-affairs-head",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/regulatory-affairs-head",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/regulatory-affairs-head/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

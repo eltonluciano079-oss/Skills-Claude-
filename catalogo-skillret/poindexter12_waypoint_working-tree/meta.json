@@ -1,0 +1,15 @@
+{
+ "id": "9e6b0515-eea6-4d2f-aed1-9739e9d8b783",
+ "name": "worktree-guide",
+ "namespace": "@poindexter12/waypoint/working-tree",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/waypoint",
+ "source_url": "https://github.com/poindexter12/waypoint/tree/main/workflows/skills/working-tree",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/waypoint/main/workflows/skills/working-tree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6e17b7f0-e77b-4b31-b44a-b5a3465fd74b",
+ "name": "gh-issue",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/gh-issue",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/gh-issue/skills/gh-issue",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/gh-issue/skills/gh-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

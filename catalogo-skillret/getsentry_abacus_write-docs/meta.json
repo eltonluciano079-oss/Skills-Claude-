@@ -1,0 +1,15 @@
+{
+ "id": "e652b2a0-7959-4db0-a206-2a19feca475c",
+ "name": "write-docs",
+ "namespace": "@getsentry/abacus/write-docs",
+ "author": "getsentry",
+ "license": "apache-2.0",
+ "repo": "getsentry/abacus",
+ "source_url": "https://github.com/getsentry/abacus/tree/main/.claude/skills/write-docs",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/abacus/main/.claude/skills/write-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

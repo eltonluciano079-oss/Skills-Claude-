@@ -1,0 +1,15 @@
+{
+ "id": "0c80b9fc-9fb6-4f97-98c6-41db38f5afb3",
+ "name": "campaign-metrics",
+ "namespace": "@MadAppGang/claude-code/campaign-metrics",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/instantly/skills/campaign-metrics",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/instantly/skills/campaign-metrics/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

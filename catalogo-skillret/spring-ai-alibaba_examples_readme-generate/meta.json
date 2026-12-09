@@ -1,0 +1,15 @@
+{
+ "id": "fc312020-557f-42ab-9dd4-0c0a40651fea",
+ "name": "readme-generate",
+ "namespace": "@spring-ai-alibaba/examples/readme-generate",
+ "author": "spring-ai-alibaba",
+ "license": "apache-2.0",
+ "repo": "spring-ai-alibaba/examples",
+ "source_url": "https://github.com/spring-ai-alibaba/examples/tree/main/.claude/skills/readme-generate",
+ "raw_url": "https://raw.githubusercontent.com/spring-ai-alibaba/examples/main/.claude/skills/readme-generate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "741f52d4-52ce-42cf-819b-05b64fb87b8f",
+ "name": "hydration-performance",
+ "namespace": "@nexus-labs-automation/web-observability/hydration-performance",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/hydration-performance",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/hydration-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

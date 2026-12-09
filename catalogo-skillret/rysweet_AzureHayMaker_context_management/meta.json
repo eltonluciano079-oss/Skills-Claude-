@@ -1,0 +1,15 @@
+{
+ "id": "83a5fae0-5152-4351-b54b-1c38b0270353",
+ "name": "context-management",
+ "namespace": "@rysweet/AzureHayMaker/context_management",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/context_management",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/context_management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a23b384b-b5c2-439a-aaed-c85a0ec6a25d",
+ "name": "git-commit-creator",
+ "namespace": "@alex-ilgayev/MCPSpy/git-commit-creator",
+ "author": "alex-ilgayev",
+ "license": "apache-2.0",
+ "repo": "alex-ilgayev/MCPSpy",
+ "source_url": "https://github.com/alex-ilgayev/MCPSpy/tree/main/.claude/skills/git-commit-creator",
+ "raw_url": "https://raw.githubusercontent.com/alex-ilgayev/MCPSpy/main/.claude/skills/git-commit-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

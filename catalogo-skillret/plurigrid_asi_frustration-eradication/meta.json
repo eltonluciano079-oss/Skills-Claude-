@@ -1,0 +1,15 @@
+{
+ "id": "18c1a65d-b139-496e-afa7-19a1c1022b38",
+ "name": "frustration-eradication",
+ "namespace": "@plurigrid/asi/frustration-eradication",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/frustration-eradication",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/frustration-eradication/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

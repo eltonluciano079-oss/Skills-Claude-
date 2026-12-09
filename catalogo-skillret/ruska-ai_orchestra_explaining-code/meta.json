@@ -1,0 +1,15 @@
+{
+ "id": "9601e930-2537-47ad-804b-b3a395283812",
+ "name": "explaining-code",
+ "namespace": "@ruska-ai/orchestra/explaining-code",
+ "author": "ruska-ai",
+ "license": "apache-2.0",
+ "repo": "ruska-ai/orchestra",
+ "source_url": "https://github.com/ruska-ai/orchestra/tree/development/.claude/skills/explaining-code",
+ "raw_url": "https://raw.githubusercontent.com/ruska-ai/orchestra/development/.claude/skills/explaining-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

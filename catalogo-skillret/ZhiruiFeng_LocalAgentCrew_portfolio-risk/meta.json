@@ -1,0 +1,15 @@
+{
+ "id": "27d5221a-8a48-4a99-a639-32dcbd9222f3",
+ "name": "portfolio-risk",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/portfolio-risk",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/portfolio-risk",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/portfolio-risk/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2b4631bb-ea54-4e66-906b-d74a7e8e20d2",
+ "name": "qa-tester",
+ "namespace": "@finos/morphir-dotnet/qa-tester",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir-dotnet",
+ "source_url": "https://github.com/finos/morphir-dotnet/tree/main/.claude/skills/qa-tester",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir-dotnet/main/.claude/skills/qa-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

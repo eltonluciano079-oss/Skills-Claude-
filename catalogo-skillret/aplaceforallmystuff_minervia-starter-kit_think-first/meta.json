@@ -1,0 +1,15 @@
+{
+ "id": "fe90c48d-671b-4c9c-94f2-dd76c1613be3",
+ "name": "think-first",
+ "namespace": "@aplaceforallmystuff/minervia-starter-kit/think-first",
+ "author": "aplaceforallmystuff",
+ "license": "mit",
+ "repo": "aplaceforallmystuff/minervia-starter-kit",
+ "source_url": "https://github.com/aplaceforallmystuff/minervia-starter-kit/tree/main/skills/think-first",
+ "raw_url": "https://raw.githubusercontent.com/aplaceforallmystuff/minervia-starter-kit/main/skills/think-first/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

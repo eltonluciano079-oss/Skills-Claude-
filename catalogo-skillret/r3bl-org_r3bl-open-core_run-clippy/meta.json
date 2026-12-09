@@ -1,0 +1,15 @@
+{
+ "id": "c88b928d-10bc-4b48-8d50-7b532c8e5c4e",
+ "name": "run-clippy",
+ "namespace": "@r3bl-org/r3bl-open-core/run-clippy",
+ "author": "r3bl-org",
+ "license": "apache-2.0",
+ "repo": "r3bl-org/r3bl-open-core",
+ "source_url": "https://github.com/r3bl-org/r3bl-open-core/tree/main/.claude/skills/run-clippy",
+ "raw_url": "https://raw.githubusercontent.com/r3bl-org/r3bl-open-core/main/.claude/skills/run-clippy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

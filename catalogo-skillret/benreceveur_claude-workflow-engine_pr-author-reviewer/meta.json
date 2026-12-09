@@ -1,0 +1,15 @@
+{
+ "id": "ef8d97fc-61cd-450c-b91f-76743471b884",
+ "name": "pr-author-reviewer",
+ "namespace": "@benreceveur/claude-workflow-engine/pr-author-reviewer",
+ "author": "benreceveur",
+ "license": "mit",
+ "repo": "benreceveur/claude-workflow-engine",
+ "source_url": "https://github.com/benreceveur/claude-workflow-engine/tree/master/skills/pr-author-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/benreceveur/claude-workflow-engine/master/skills/pr-author-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

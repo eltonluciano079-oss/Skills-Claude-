@@ -1,0 +1,15 @@
+{
+ "id": "403d3b69-6c57-4046-a6b4-7dfa0b8360a2",
+ "name": "pr-review",
+ "namespace": "@synthetic-lab/octofriend/pr-review",
+ "author": "synthetic-lab",
+ "license": "mit",
+ "repo": "synthetic-lab/octofriend",
+ "source_url": "https://github.com/synthetic-lab/octofriend/tree/main/.agents/skills/pr-review",
+ "raw_url": "https://raw.githubusercontent.com/synthetic-lab/octofriend/main/.agents/skills/pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

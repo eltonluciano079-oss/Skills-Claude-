@@ -1,0 +1,15 @@
+{
+ "id": "8e4a66d8-a5da-4171-93a7-431a603c7983",
+ "name": "versioning-skills",
+ "namespace": "@oaustegard/claude-skills/versioning-skills",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/versioning-skills",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/versioning-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

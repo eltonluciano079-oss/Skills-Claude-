@@ -1,0 +1,15 @@
+{
+ "id": "b9f8f121-a4ab-4e63-9bb1-fd95ad426b65",
+ "name": "reproducibility-audit",
+ "namespace": "@majiayu000/claude-skill-registry/reproducibility-audit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/reproducibility-audit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/reproducibility-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

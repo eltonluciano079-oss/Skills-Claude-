@@ -1,0 +1,15 @@
+{
+ "id": "4e8c04e3-fc5d-417d-be09-0f460b8ac26f",
+ "name": "product-strategy",
+ "namespace": "@jpoutrin/product-forge/product-strategy",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/product-strategy",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/product-strategy/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

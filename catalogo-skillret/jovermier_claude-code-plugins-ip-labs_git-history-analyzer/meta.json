@@ -1,0 +1,15 @@
+{
+ "id": "e7214a6d-a036-4a50-9446-fba553f8fe3a",
+ "name": "git-history-analyzer",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/git-history-analyzer",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/agents/research/git-history-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/agents/research/git-history-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "84eec845-9d88-4a58-ab86-8b97f3f2c954",
+ "name": "vibe-workflow",
+ "namespace": "@KhazP/vibe-coding-prompt-template/vibe-workflow",
+ "author": "KhazP",
+ "license": "mit",
+ "repo": "KhazP/vibe-coding-prompt-template",
+ "source_url": "https://github.com/KhazP/vibe-coding-prompt-template/tree/main/.claude/skills/vibe-workflow",
+ "raw_url": "https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/.claude/skills/vibe-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "06949065-6524-424f-9ada-08bfb110cd5b",
+ "name": "n-version-workflow",
+ "namespace": "@rysweet/AzureHayMaker/n-version-workflow",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/n-version-workflow",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/n-version-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

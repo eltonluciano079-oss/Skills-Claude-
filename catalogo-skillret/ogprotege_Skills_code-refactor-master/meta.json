@@ -1,0 +1,15 @@
+{
+ "id": "180909c6-cfb4-41de-89a9-6801a9638a99",
+ "name": "code-refactor-master",
+ "namespace": "@ogprotege/Skills/code-refactor-master",
+ "author": "ogprotege",
+ "license": "mit",
+ "repo": "ogprotege/Skills",
+ "source_url": "https://github.com/ogprotege/Skills/tree/main/Categories/Code/code-refactor-master",
+ "raw_url": "https://raw.githubusercontent.com/ogprotege/Skills/main/Categories/Code/code-refactor-master/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8c234899-8d9e-492f-b9dd-d6a17aaff9eb",
+ "name": "special-chars-skill",
+ "namespace": "@maxvaega/skillkit/edge-special-chars",
+ "author": "maxvaega",
+ "license": "mit",
+ "repo": "maxvaega/skillkit",
+ "source_url": "https://github.com/maxvaega/skillkit/tree/main/tests/fixtures/skills/edge-special-chars",
+ "raw_url": "https://raw.githubusercontent.com/maxvaega/skillkit/main/tests/fixtures/skills/edge-special-chars/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

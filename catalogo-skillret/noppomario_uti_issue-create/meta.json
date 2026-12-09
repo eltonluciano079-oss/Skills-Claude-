@@ -1,0 +1,15 @@
+{
+ "id": "730c78dc-0e16-4b7c-938c-5b5aa9809448",
+ "name": "issue-create",
+ "namespace": "@noppomario/uti/issue-create",
+ "author": "noppomario",
+ "license": "mit",
+ "repo": "noppomario/uti",
+ "source_url": "https://github.com/noppomario/uti/tree/main/.claude/skills/issue-create",
+ "raw_url": "https://raw.githubusercontent.com/noppomario/uti/main/.claude/skills/issue-create/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

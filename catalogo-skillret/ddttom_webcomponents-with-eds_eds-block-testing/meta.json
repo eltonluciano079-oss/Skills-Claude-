@@ -1,0 +1,15 @@
+{
+ "id": "9fe8b655-11c0-489f-aea8-e829a96efafe",
+ "name": "eds-block-testing",
+ "namespace": "@ddttom/webcomponents-with-eds/eds-block-testing",
+ "author": "ddttom",
+ "license": "mit",
+ "repo": "ddttom/webcomponents-with-eds",
+ "source_url": "https://github.com/ddttom/webcomponents-with-eds/tree/main/.claude/skills/eds-block-testing",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/webcomponents-with-eds/main/.claude/skills/eds-block-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

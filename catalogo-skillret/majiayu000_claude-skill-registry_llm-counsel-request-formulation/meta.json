@@ -1,0 +1,15 @@
+{
+ "id": "246ab3e0-4f5f-43f2-8f3a-6e33406e7edc",
+ "name": "LLM Counsel Request Formulation",
+ "namespace": "@majiayu000/claude-skill-registry/llm-counsel-request-formulation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/llm-counsel-request-formulation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/llm-counsel-request-formulation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

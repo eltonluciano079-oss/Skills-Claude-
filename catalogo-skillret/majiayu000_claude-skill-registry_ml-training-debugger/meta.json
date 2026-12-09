@@ -1,0 +1,15 @@
+{
+ "id": "65d259a6-4f9d-476b-8cd6-fb147ed74527",
+ "name": "ml-training-debugger",
+ "namespace": "@majiayu000/claude-skill-registry/ml-training-debugger",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ml-training-debugger",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ml-training-debugger/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

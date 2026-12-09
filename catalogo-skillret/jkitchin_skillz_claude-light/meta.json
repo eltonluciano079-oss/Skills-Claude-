@@ -1,0 +1,15 @@
+{
+ "id": "3e4e46f3-006b-4b06-9953-579247a58b2d",
+ "name": "claude-light",
+ "namespace": "@jkitchin/skillz/claude-light",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/programming/claude-light",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/programming/claude-light/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

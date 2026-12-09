@@ -1,0 +1,15 @@
+{
+ "id": "6f739d75-4173-4fce-8438-6c1a3739234e",
+ "name": "local-llm-ops",
+ "namespace": "@bobmatnyc/claude-mpm-skills/local-llm-ops",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/ai/ops/local-llm-ops",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/ai/ops/local-llm-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

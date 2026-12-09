@@ -1,0 +1,15 @@
+{
+ "id": "3831e427-f492-4d7e-85c0-1999838aa0c2",
+ "name": "noir-sync-update",
+ "namespace": "@AztecProtocol/aztec-packages/noir-sync-update",
+ "author": "AztecProtocol",
+ "license": "apache-2.0",
+ "repo": "AztecProtocol/aztec-packages",
+ "source_url": "https://github.com/AztecProtocol/aztec-packages/tree/next/.claude/skills/noir-sync-update",
+ "raw_url": "https://raw.githubusercontent.com/AztecProtocol/aztec-packages/next/.claude/skills/noir-sync-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

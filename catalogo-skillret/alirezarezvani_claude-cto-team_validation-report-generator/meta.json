@@ -1,0 +1,15 @@
+{
+ "id": "c431a02d-6e22-4531-8260-c3b148a04b32",
+ "name": "validation-report-generator",
+ "namespace": "@alirezarezvani/claude-cto-team/validation-report-generator",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/validation-report-generator",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/validation-report-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "922dc163-4ca8-4b67-9687-9a3379d6dfe0",
+ "name": "flow-impl-review",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-impl-review",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/flow-impl-review",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/flow-impl-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7adffb8b-d084-4ede-8943-5b466a6c60b9",
+ "name": "cloud-alignment",
+ "namespace": "@melodic-software/claude-code-plugins/cloud-alignment",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/enterprise-architecture/skills/cloud-alignment",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/enterprise-architecture/skills/cloud-alignment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

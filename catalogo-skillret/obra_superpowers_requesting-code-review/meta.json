@@ -1,0 +1,15 @@
+{
+ "id": "d31b678d-7db6-444c-a385-0b8641e27ddf",
+ "name": "requesting-code-review",
+ "namespace": "@obra/superpowers/requesting-code-review",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers",
+ "source_url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/requesting-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "92803543-76fb-4db4-aaf6-b51350152ff9",
+ "name": "bt-action-discovery",
+ "namespace": "@majiayu000/claude-skill-registry/bt-action-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/bt-action-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/bt-action-discovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

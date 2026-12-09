@@ -1,0 +1,15 @@
+{
+ "id": "3c530ddc-58c0-49cb-91d5-4aa074b29bd9",
+ "name": "ascii-art-beautifier",
+ "namespace": "@miolamio/agent-skills/ascii-art-beautifier",
+ "author": "miolamio",
+ "license": "mit",
+ "repo": "miolamio/agent-skills",
+ "source_url": "https://github.com/miolamio/agent-skills/tree/main/skills/ascii-art-beautifier",
+ "raw_url": "https://raw.githubusercontent.com/miolamio/agent-skills/main/skills/ascii-art-beautifier/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

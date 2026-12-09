@@ -1,0 +1,15 @@
+{
+ "id": "6dff61be-d3b1-4bdb-b5b3-b124c22535f5",
+ "name": "morph-apply",
+ "namespace": "@parcadei/Continuous-Claude-v3/morph-apply",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/morph-apply",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/morph-apply/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

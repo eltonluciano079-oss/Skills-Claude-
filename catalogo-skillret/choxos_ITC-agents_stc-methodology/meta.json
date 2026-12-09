@@ -1,0 +1,15 @@
+{
+ "id": "962980f0-6032-4a3a-a43b-ed5ae7c793d6",
+ "name": "stc-methodology",
+ "namespace": "@choxos/ITC-agents/stc-methodology",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ITC-agents",
+ "source_url": "https://github.com/choxos/ITC-agents/tree/main/plugins/itc-modelling/skills/stc-methodology",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ITC-agents/main/plugins/itc-modelling/skills/stc-methodology/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

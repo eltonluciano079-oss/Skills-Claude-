@@ -1,0 +1,15 @@
+{
+ "id": "e5530c1c-d730-4b43-80ba-8cf26af53789",
+ "name": "cider-embedding",
+ "namespace": "@plurigrid/asi/cider-embedding",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/cider-embedding",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/cider-embedding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

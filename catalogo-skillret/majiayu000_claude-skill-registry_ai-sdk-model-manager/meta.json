@@ -1,0 +1,15 @@
+{
+ "id": "ee0d35f8-47d2-4ef2-9ee6-1ad98f3ea3c2",
+ "name": "ai-sdk-model-manager",
+ "namespace": "@majiayu000/claude-skill-registry/ai-sdk-model-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/ai-sdk-model-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/ai-sdk-model-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

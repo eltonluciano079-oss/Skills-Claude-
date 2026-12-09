@@ -1,0 +1,15 @@
+{
+ "id": "8b5b0dd1-119b-43dd-bebf-f90082d77068",
+ "name": "Schema Architect",
+ "namespace": "@majiayu000/claude-skill-registry/schema-architect",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/schema-architect",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/schema-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

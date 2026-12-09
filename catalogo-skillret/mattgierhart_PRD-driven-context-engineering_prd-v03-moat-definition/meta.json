@@ -1,0 +1,15 @@
+{
+ "id": "264f3674-7fde-4033-9fe8-4e1c100a1694",
+ "name": "prd-v03-moat-definition",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v03-moat-definition",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v03-moat-definition",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v03-moat-definition/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

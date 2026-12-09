@@ -1,0 +1,15 @@
+{
+ "id": "81ca0891-e4cb-42f5-9fa5-0530f29822eb",
+ "name": "build-and-deploy",
+ "namespace": "@Eng0AI/langchain-retrieval-agent/build-and-deploy",
+ "author": "Eng0AI",
+ "license": "mit",
+ "repo": "Eng0AI/langchain-retrieval-agent",
+ "source_url": "https://github.com/Eng0AI/langchain-retrieval-agent/tree/main/.claude/skills/build-and-deploy",
+ "raw_url": "https://raw.githubusercontent.com/Eng0AI/langchain-retrieval-agent/main/.claude/skills/build-and-deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

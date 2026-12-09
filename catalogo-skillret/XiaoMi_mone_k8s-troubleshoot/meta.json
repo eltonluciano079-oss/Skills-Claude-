@@ -1,0 +1,15 @@
+{
+ "id": "25c2f046-bbf9-43be-9230-67c74c02c533",
+ "name": "k8s-troubleshoot",
+ "namespace": "@XiaoMi/mone/k8s-troubleshoot",
+ "author": "XiaoMi",
+ "license": "apache-2.0",
+ "repo": "XiaoMi/mone",
+ "source_url": "https://github.com/XiaoMi/mone/tree/master/jcommon/mcp/mcp-smartsre/.claude/skills/k8s-troubleshoot",
+ "raw_url": "https://raw.githubusercontent.com/XiaoMi/mone/master/jcommon/mcp/mcp-smartsre/.claude/skills/k8s-troubleshoot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

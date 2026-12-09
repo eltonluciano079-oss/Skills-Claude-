@@ -1,0 +1,15 @@
+{
+ "id": "7837bf3a-da0d-4ef3-8c02-1b06bcf43840",
+ "name": "md2wechat",
+ "namespace": "@majiayu000/claude-skill-registry/md2wechat",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/md2wechat",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/md2wechat/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

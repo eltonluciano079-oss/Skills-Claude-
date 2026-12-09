@@ -1,0 +1,15 @@
+{
+ "id": "fa214710-473c-44e0-801c-025109f55bbf",
+ "name": "numerical-integration",
+ "namespace": "@parcadei/Continuous-Claude-v3/numerical-integration",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/numerical-methods/numerical-integration",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/numerical-methods/numerical-integration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

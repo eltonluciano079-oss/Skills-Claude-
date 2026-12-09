@@ -1,0 +1,15 @@
+{
+ "id": "e0fb18cc-404d-4037-bf8d-59dc28ffdb1c",
+ "name": "clawddocs",
+ "namespace": "@clawdbot/skills/clawddocs",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/nicholasspisak/clawddocs",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/nicholasspisak/clawddocs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

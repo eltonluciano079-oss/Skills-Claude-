@@ -1,0 +1,15 @@
+{
+ "id": "e8932d2a-5452-4cc0-8680-dc73c1f6106a",
+ "name": "cross-conversation-project-manager",
+ "namespace": "@OneWave-AI/claude-skills/cross-conversation-project-manager",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/cross-conversation-project-manager",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cross-conversation-project-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

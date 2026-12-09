@@ -1,0 +1,15 @@
+{
+ "id": "2bdc2fbb-437c-4269-9392-6470abf8a34a",
+ "name": "optimizing-performance",
+ "namespace": "@djankies/claude-configs/optimizing-performance",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/zod-4/skills/optimizing-performance",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/zod-4/skills/optimizing-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

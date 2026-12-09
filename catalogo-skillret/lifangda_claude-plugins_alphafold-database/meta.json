@@ -1,0 +1,15 @@
+{
+ "id": "7a3755c9-fb54-43a7-a270-4e1d089bf283",
+ "name": "alphafold-database",
+ "namespace": "@lifangda/claude-plugins/alphafold-database",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-databases/alphafold-database",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-databases/alphafold-database/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

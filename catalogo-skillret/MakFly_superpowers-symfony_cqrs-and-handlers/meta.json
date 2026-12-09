@@ -1,0 +1,15 @@
+{
+ "id": "605acb62-a519-4c4b-897a-5c3405abe342",
+ "name": "symfony:cqrs-and-handlers",
+ "namespace": "@MakFly/superpowers-symfony/cqrs-and-handlers",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/cqrs-and-handlers",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/cqrs-and-handlers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

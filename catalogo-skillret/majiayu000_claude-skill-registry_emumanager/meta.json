@@ -1,0 +1,15 @@
+{
+ "id": "bcbbc352-6011-4d1c-92b5-e679b6c8ffce",
+ "name": "emumanager",
+ "namespace": "@majiayu000/claude-skill-registry/emumanager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/emumanager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/emumanager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "mobile"
+}

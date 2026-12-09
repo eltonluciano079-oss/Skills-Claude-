@@ -1,0 +1,15 @@
+{
+ "id": "10bbe46b-b622-47ff-ac68-2bee30fd4de9",
+ "name": "Vercel Deploy",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/vercel-deploy",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/deployment/vercel-deploy",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/deployment/vercel-deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

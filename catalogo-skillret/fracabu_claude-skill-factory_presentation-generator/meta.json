@@ -1,0 +1,15 @@
+{
+ "id": "f60d50a4-5720-4766-81e7-d7a041f7692e",
+ "name": "presentation-generator",
+ "namespace": "@fracabu/claude-skill-factory/presentation-generator",
+ "author": "fracabu",
+ "license": "mit",
+ "repo": "fracabu/claude-skill-factory",
+ "source_url": "https://github.com/fracabu/claude-skill-factory/tree/main/generated_skills/presentation-generator",
+ "raw_url": "https://raw.githubusercontent.com/fracabu/claude-skill-factory/main/generated_skills/presentation-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

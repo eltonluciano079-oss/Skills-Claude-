@@ -1,0 +1,15 @@
+{
+ "id": "1e7b1c18-2462-4c04-a230-296f418bf321",
+ "name": "string-manipulation-mastery",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/string-manipulation-mastery",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/bash-master/skills/string-manipulation-mastery",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/bash-master/skills/string-manipulation-mastery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

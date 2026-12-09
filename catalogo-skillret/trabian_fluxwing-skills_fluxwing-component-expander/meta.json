@@ -1,0 +1,15 @@
+{
+ "id": "00d73122-3eff-479f-af18-aeb07f07120d",
+ "name": "Fluxwing Component Expander",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-component-expander",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-component-expander",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-component-expander/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

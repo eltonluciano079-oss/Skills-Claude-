@@ -1,0 +1,15 @@
+{
+ "id": "904b70b5-2b8c-4996-9f39-ad0cae17f3ac",
+ "name": "refund-order",
+ "namespace": "@adrianwedd/lemonsqueezy-claude-skills/skill.md",
+ "author": "adrianwedd",
+ "license": "mit",
+ "repo": "adrianwedd/lemonsqueezy-claude-skills",
+ "source_url": "https://github.com/adrianwedd/lemonsqueezy-claude-skills/tree/main/skills/refund-order/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/adrianwedd/lemonsqueezy-claude-skills/main/skills/refund-order/skill.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

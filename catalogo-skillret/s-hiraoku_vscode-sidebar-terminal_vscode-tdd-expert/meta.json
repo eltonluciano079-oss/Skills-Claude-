@@ -1,0 +1,15 @@
+{
+ "id": "c9bccfb1-3436-44b1-8365-a20130ef3785",
+ "name": "vscode-tdd-expert",
+ "namespace": "@s-hiraoku/vscode-sidebar-terminal/vscode-tdd-expert",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/vscode-sidebar-terminal",
+ "source_url": "https://github.com/s-hiraoku/vscode-sidebar-terminal/tree/main/.claude/skills/vscode-tdd-expert",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/vscode-sidebar-terminal/main/.claude/skills/vscode-tdd-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "developer_tools"
+}

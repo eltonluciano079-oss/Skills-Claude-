@@ -1,0 +1,15 @@
+{
+ "id": "02d452b2-aac8-46af-af97-dfb1d0f06da9",
+ "name": "python-modal",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/python-modal",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/python-master/skills/python-modal",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/python-master/skills/python-modal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

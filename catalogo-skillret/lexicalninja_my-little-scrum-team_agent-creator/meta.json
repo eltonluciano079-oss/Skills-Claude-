@@ -1,0 +1,15 @@
+{
+ "id": "d401dc6d-b3f1-4c85-88b6-7147ea37b27c",
+ "name": "agent-creator",
+ "namespace": "@lexicalninja/my-little-scrum-team/agent-creator",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/agent-creator",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/agent-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b4f68bb9-5424-4353-879b-56ae9e303bb4",
+ "name": "error-tracking",
+ "namespace": "@nexus-labs-automation/web-observability/error-tracking",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/error-tracking",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/error-tracking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

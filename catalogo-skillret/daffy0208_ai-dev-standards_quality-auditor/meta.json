@@ -1,0 +1,15 @@
+{
+ "id": "1e13667c-52d3-4c7e-8889-220b4a8d8e0a",
+ "name": "quality-auditor",
+ "namespace": "@daffy0208/ai-dev-standards/quality-auditor",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/quality-auditor",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/quality-auditor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

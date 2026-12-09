@@ -1,0 +1,15 @@
+{
+ "id": "cb837834-3db2-4087-bb4f-8ab8e2786d78",
+ "name": "postman",
+ "namespace": "@SterlingChin/postman-claude-skill/SKILL.md",
+ "author": "SterlingChin",
+ "license": "mit",
+ "repo": "SterlingChin/postman-claude-skill",
+ "source_url": "https://github.com/SterlingChin/postman-claude-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/SterlingChin/postman-claude-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

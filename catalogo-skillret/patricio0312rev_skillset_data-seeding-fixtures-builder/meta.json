@@ -1,0 +1,15 @@
+{
+ "id": "7bf7a5eb-cf47-49b1-b649-baa1e4614de6",
+ "name": "data-seeding-fixtures-builder",
+ "namespace": "@patricio0312rev/skillset/data-seeding-fixtures-builder",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/db-management/data-seeding-fixtures-builder",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/db-management/data-seeding-fixtures-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "testing_qa"
+}

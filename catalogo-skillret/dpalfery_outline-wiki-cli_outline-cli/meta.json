@@ -1,0 +1,15 @@
+{
+ "id": "b6ee425f-b088-4cb8-8c1f-8cc4ba871fce",
+ "name": "outline-cli",
+ "namespace": "@dpalfery/outline-wiki-cli/outline-cli",
+ "author": "dpalfery",
+ "license": "mit",
+ "repo": "dpalfery/outline-wiki-cli",
+ "source_url": "https://github.com/dpalfery/outline-wiki-cli/tree/main/.factory/skills/outline-cli",
+ "raw_url": "https://raw.githubusercontent.com/dpalfery/outline-wiki-cli/main/.factory/skills/outline-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

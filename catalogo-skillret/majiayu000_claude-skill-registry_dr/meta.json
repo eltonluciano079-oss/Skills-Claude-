@@ -1,0 +1,15 @@
+{
+ "id": "b818a8b0-fcd2-46d1-b800-d5b7b57bb108",
+ "name": "dr",
+ "namespace": "@majiayu000/claude-skill-registry/dr",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/dr",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/dr/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

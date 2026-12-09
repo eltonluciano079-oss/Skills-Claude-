@@ -1,0 +1,15 @@
+{
+ "id": "ef604f9b-be8d-46c3-a504-bf8bd82dff28",
+ "name": "arxiv-search",
+ "namespace": "@langchain-ai/deepagentsjs/arxiv-search",
+ "author": "langchain-ai",
+ "license": "mit",
+ "repo": "langchain-ai/deepagentsjs",
+ "source_url": "https://github.com/langchain-ai/deepagentsjs/tree/main/examples/skills/arxiv-search",
+ "raw_url": "https://raw.githubusercontent.com/langchain-ai/deepagentsjs/main/examples/skills/arxiv-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

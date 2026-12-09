@@ -1,0 +1,15 @@
+{
+ "id": "a71f9bc9-df5d-4d4a-81d1-b14734de0b3f",
+ "name": "react-specialist",
+ "namespace": "@majiayu000/claude-skill-registry/react-specialist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/react-specialist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/react-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

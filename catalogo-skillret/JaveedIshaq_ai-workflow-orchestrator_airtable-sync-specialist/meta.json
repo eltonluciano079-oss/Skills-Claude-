@@ -1,0 +1,15 @@
+{
+ "id": "a052590c-dfbf-4e8f-8c1d-f7825343fa34",
+ "name": "airtable-sync-specialist",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/airtable-sync-specialist",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/ballee/airtable-sync-specialist",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/ballee/airtable-sync-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "946b9af6-3fa1-417d-a172-46a858525ad8",
+ "name": "flask-smorest-api",
+ "namespace": "@jmazzahacks/byteforge-claude-skills/flask-smorest-api",
+ "author": "jmazzahacks",
+ "license": "mit",
+ "repo": "jmazzahacks/byteforge-claude-skills",
+ "source_url": "https://github.com/jmazzahacks/byteforge-claude-skills/tree/main/skills/flask-smorest-api",
+ "raw_url": "https://raw.githubusercontent.com/jmazzahacks/byteforge-claude-skills/main/skills/flask-smorest-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

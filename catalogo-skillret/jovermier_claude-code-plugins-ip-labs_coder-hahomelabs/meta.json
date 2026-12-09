@@ -1,0 +1,15 @@
+{
+ "id": "75d577df-c97e-471c-ac15-2884aa8c4210",
+ "name": "coder-hahomelabs",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/coder-hahomelabs",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/coder/skills/coder-hahomelabs",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/coder/skills/coder-hahomelabs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

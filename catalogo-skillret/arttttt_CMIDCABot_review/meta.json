@@ -1,0 +1,15 @@
+{
+ "id": "3bda5707-96c9-476d-a43d-71201b5a74ca",
+ "name": "review",
+ "namespace": "@arttttt/CMIDCABot/review",
+ "author": "arttttt",
+ "license": "apache-2.0",
+ "repo": "arttttt/CMIDCABot",
+ "source_url": "https://github.com/arttttt/CMIDCABot/tree/main/.codex/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/arttttt/CMIDCABot/main/.codex/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

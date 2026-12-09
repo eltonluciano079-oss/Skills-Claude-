@@ -1,0 +1,15 @@
+{
+ "id": "8620402e-7fbc-4922-8a3e-04eb532668a9",
+ "name": "Global Code Organization",
+ "namespace": "@jaypaulb/CanvusAPI-LLMDemo/global-code-organization",
+ "author": "jaypaulb",
+ "license": "mit",
+ "repo": "jaypaulb/CanvusAPI-LLMDemo",
+ "source_url": "https://github.com/jaypaulb/CanvusAPI-LLMDemo/tree/main/.claude/skills/global-code-organization",
+ "raw_url": "https://raw.githubusercontent.com/jaypaulb/CanvusAPI-LLMDemo/main/.claude/skills/global-code-organization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

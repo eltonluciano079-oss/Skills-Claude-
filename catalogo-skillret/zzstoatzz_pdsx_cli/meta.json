@@ -1,0 +1,15 @@
+{
+ "id": "712c1800-731c-4f5d-b315-f365e091a52c",
+ "name": "cli",
+ "namespace": "@zzstoatzz/pdsx/cli",
+ "author": "zzstoatzz",
+ "license": "mit",
+ "repo": "zzstoatzz/pdsx",
+ "source_url": "https://github.com/zzstoatzz/pdsx/tree/main/skills/cli",
+ "raw_url": "https://raw.githubusercontent.com/zzstoatzz/pdsx/main/skills/cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

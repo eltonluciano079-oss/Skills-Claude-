@@ -1,0 +1,15 @@
+{
+ "id": "3b454b69-c14f-485f-8653-bbe33dc9fa40",
+ "name": "examples-auto-run",
+ "namespace": "@zaziedlm/openai-agents-python/examples-auto-run",
+ "author": "zaziedlm",
+ "license": "mit",
+ "repo": "zaziedlm/openai-agents-python",
+ "source_url": "https://github.com/zaziedlm/openai-agents-python/tree/main/.codex/skills/examples-auto-run",
+ "raw_url": "https://raw.githubusercontent.com/zaziedlm/openai-agents-python/main/.codex/skills/examples-auto-run/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

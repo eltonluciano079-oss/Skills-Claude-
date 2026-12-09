@@ -1,0 +1,15 @@
+{
+ "id": "0cd21357-83a4-44b4-94fa-c370030ae144",
+ "name": "ai-guardrails",
+ "namespace": "@TerminalSkills/skills/ai-guardrails",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ai-guardrails",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ai-guardrails/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

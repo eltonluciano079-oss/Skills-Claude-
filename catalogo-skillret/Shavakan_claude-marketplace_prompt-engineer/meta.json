@@ -1,0 +1,15 @@
+{
+ "id": "1abb96e7-40a0-4ca1-8096-0343acd5b502",
+ "name": "prompt-engineer",
+ "namespace": "@Shavakan/claude-marketplace/prompt-engineer",
+ "author": "Shavakan",
+ "license": "mit",
+ "repo": "Shavakan/claude-marketplace",
+ "source_url": "https://github.com/Shavakan/claude-marketplace/tree/main/skills/prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Shavakan/claude-marketplace/main/skills/prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

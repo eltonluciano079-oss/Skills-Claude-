@@ -1,0 +1,15 @@
+{
+ "id": "209eea0b-82dc-4cfe-bf1f-cc5561e2f28a",
+ "name": "screenshot-to-code",
+ "namespace": "@OneWave-AI/claude-skills/screenshot-to-code",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/screenshot-to-code",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/screenshot-to-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

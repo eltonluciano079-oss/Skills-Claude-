@@ -1,0 +1,15 @@
+{
+ "id": "81a10453-2760-4b95-8d77-75d6da07543e",
+ "name": "Analyze BigQuery Usage",
+ "namespace": "@openshift-eng/ai-helpers/analyze-usage",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/bigquery/skills/analyze-usage",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/bigquery/skills/analyze-usage/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

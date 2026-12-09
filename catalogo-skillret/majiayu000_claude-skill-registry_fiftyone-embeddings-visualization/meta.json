@@ -1,0 +1,15 @@
+{
+ "id": "17988ecb-58c5-441b-ba39-3d975d4ceefb",
+ "name": "fiftyone-embeddings-visualization",
+ "namespace": "@majiayu000/claude-skill-registry/fiftyone-embeddings-visualization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/fiftyone-embeddings-visualization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/fiftyone-embeddings-visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

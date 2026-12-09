@@ -1,0 +1,15 @@
+{
+ "id": "606fec73-0a44-4db7-9da6-5652b1a13f09",
+ "name": "detecting-double-free",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-double-free",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-double-free",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-double-free/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "30bd1930-c19d-47ac-b83f-40bf5df78379",
+ "name": "technical-launch-planner",
+ "namespace": "@jamesrochabrun/skills/technical-launch-planner",
+ "author": "jamesrochabrun",
+ "license": "mit",
+ "repo": "jamesrochabrun/skills",
+ "source_url": "https://github.com/jamesrochabrun/skills/tree/main/skills/technical-launch-planner",
+ "raw_url": "https://raw.githubusercontent.com/jamesrochabrun/skills/main/skills/technical-launch-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

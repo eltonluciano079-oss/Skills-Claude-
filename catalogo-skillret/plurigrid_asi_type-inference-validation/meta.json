@@ -1,0 +1,15 @@
+{
+ "id": "c7cc801d-cb4a-4780-bd16-621c646a822d",
+ "name": "type-inference-validation",
+ "namespace": "@plurigrid/asi/type-inference-validation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/type-inference-validation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/type-inference-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

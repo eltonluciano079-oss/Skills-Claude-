@@ -1,0 +1,15 @@
+{
+ "id": "9d62c3e0-434e-4967-a19f-978e838d9f3a",
+ "name": "user-config-management",
+ "namespace": "@melodic-software/claude-code-plugins/user-config-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/claude-ecosystem/skills/user-config-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/claude-ecosystem/skills/user-config-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

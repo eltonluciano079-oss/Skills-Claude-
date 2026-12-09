@@ -1,0 +1,15 @@
+{
+ "id": "61399b59-73a5-435d-ad67-28a31dc05191",
+ "name": "system-hardening-toolkit",
+ "namespace": "@majiayu000/claude-skill-registry/system-hardening-toolkit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/system-hardening-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/system-hardening-toolkit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

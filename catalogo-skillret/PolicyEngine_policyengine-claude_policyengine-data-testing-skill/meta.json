@@ -1,0 +1,15 @@
+{
+ "id": "d9ac7352-be52-4ecb-b1b8-c03eaa2677e9",
+ "name": "policyengine-data-testing",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-data-testing-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/technical-patterns/policyengine-data-testing-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/technical-patterns/policyengine-data-testing-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

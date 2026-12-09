@@ -1,0 +1,15 @@
+{
+ "id": "2134c91c-4692-4f97-bdc8-5bdd0d2c3e95",
+ "name": "consult_kotlin",
+ "namespace": "@zodimo/go-compose/consult_kotlin",
+ "author": "zodimo",
+ "license": "mit",
+ "repo": "zodimo/go-compose",
+ "source_url": "https://github.com/zodimo/go-compose/tree/main/.agent/skills/consult_kotlin",
+ "raw_url": "https://raw.githubusercontent.com/zodimo/go-compose/main/.agent/skills/consult_kotlin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "73788ed2-4ddc-4208-9ce1-ab719a2f26d6",
+ "name": "staticcheck",
+ "namespace": "@JamesPrial/claudefiles/staticcheck",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/linting/staticcheck",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/linting/staticcheck/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

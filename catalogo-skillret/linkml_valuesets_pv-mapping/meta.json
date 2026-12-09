@@ -1,0 +1,15 @@
+{
+ "id": "39aca23b-5c8d-4a5a-ab4d-e5911e58bb4b",
+ "name": "pv-mapping",
+ "namespace": "@linkml/valuesets/pv-mapping",
+ "author": "linkml",
+ "license": "apache-2.0",
+ "repo": "linkml/valuesets",
+ "source_url": "https://github.com/linkml/valuesets/tree/main/.claude/skills/pv-mapping",
+ "raw_url": "https://raw.githubusercontent.com/linkml/valuesets/main/.claude/skills/pv-mapping/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

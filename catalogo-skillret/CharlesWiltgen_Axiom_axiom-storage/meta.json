@@ -1,0 +1,15 @@
+{
+ "id": "7e6664a8-512f-49af-8453-f9c1b3ed358f",
+ "name": "axiom-storage",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-storage",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-storage",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-storage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "mobile"
+}

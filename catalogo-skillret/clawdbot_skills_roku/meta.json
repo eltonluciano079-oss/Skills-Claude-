@@ -1,0 +1,15 @@
+{
+ "id": "c359bdd5-5d22-4913-b949-d9831d237272",
+ "name": "roku",
+ "namespace": "@clawdbot/skills/roku",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/gumadeiras/roku",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/gumadeiras/roku/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

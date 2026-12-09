@@ -1,0 +1,15 @@
+{
+ "id": "15c10368-95a0-43b1-83d8-a60b6ab9e171",
+ "name": "deploy",
+ "namespace": "@GitHamza0206/simba/skill.md",
+ "author": "GitHamza0206",
+ "license": "apache-2.0",
+ "repo": "GitHamza0206/simba",
+ "source_url": "https://github.com/GitHamza0206/simba/tree/main/.claude/skills/simba/deploy/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/GitHamza0206/simba/main/.claude/skills/simba/deploy/skill.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

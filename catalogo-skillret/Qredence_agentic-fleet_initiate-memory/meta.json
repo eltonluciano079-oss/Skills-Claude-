@@ -1,0 +1,15 @@
+{
+ "id": "baa45837-932a-439b-98d1-272d7264eaa4",
+ "name": "initiate-memory",
+ "namespace": "@Qredence/agentic-fleet/initiate-memory",
+ "author": "Qredence",
+ "license": "mit",
+ "repo": "Qredence/agentic-fleet",
+ "source_url": "https://github.com/Qredence/agentic-fleet/tree/main/.claude/skills/initiate-memory",
+ "raw_url": "https://raw.githubusercontent.com/Qredence/agentic-fleet/main/.claude/skills/initiate-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "517d2b69-2145-4bf4-8d1c-ec0dac77bcd7",
+ "name": "frontend-color-system",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-color-system",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/frontend-color-system",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/frontend-color-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

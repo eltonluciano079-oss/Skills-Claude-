@@ -1,0 +1,15 @@
+{
+ "id": "b2d4bdfc-acb8-4479-89eb-2e3a732b1481",
+ "name": "macos-cleaner",
+ "namespace": "@daymade/claude-code-skills/macos-cleaner",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/macos-cleaner",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/macos-cleaner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

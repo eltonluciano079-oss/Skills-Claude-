@@ -1,0 +1,15 @@
+{
+ "id": "d04bdc4b-e6da-4280-b508-83b90750866e",
+ "name": "creating-skill",
+ "namespace": "@oaustegard/claude-skills/creating-skill",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/creating-skill",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/creating-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

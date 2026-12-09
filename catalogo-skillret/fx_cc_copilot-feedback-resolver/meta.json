@@ -1,0 +1,15 @@
+{
+ "id": "f6ae560e-a9f2-4488-8680-4f3f5b9aaba3",
+ "name": "copilot-feedback-resolver",
+ "namespace": "@fx/cc/copilot-feedback-resolver",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/copilot-feedback-resolver",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/copilot-feedback-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

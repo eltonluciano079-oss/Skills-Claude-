@@ -1,0 +1,15 @@
+{
+ "id": "c63d6cca-637b-4486-8b78-f69e27ed3568",
+ "name": "justfile-security-patterns",
+ "namespace": "@bryonjacob/aug/justfile-security-patterns",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-just/skills/justfile-security-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-just/skills/justfile-security-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

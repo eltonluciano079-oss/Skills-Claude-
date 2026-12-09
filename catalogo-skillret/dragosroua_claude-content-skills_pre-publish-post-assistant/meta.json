@@ -1,0 +1,15 @@
+{
+ "id": "72275d5e-771c-432c-9fd9-3087175b4f84",
+ "name": "pre-publish-post-assistant",
+ "namespace": "@dragosroua/claude-content-skills/pre-publish-post-assistant",
+ "author": "dragosroua",
+ "license": "mit",
+ "repo": "dragosroua/claude-content-skills",
+ "source_url": "https://github.com/dragosroua/claude-content-skills/tree/main/skills/pre-publish-post-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dragosroua/claude-content-skills/main/skills/pre-publish-post-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

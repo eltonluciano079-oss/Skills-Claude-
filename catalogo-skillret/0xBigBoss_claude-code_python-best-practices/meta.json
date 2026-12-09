@@ -1,0 +1,15 @@
+{
+ "id": "1d1956ff-f88f-4eaa-b780-0e05a0033d67",
+ "name": "python-best-practices",
+ "namespace": "@0xBigBoss/claude-code/python-best-practices",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/python-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/python-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

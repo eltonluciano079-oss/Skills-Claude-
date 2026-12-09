@@ -1,0 +1,15 @@
+{
+ "id": "ca6f791e-b09d-4564-86a3-1cd484f0ba64",
+ "name": "slide-builder",
+ "namespace": "@SquizAI/AI_bootcamp/slide-builder",
+ "author": "SquizAI",
+ "license": "mit",
+ "repo": "SquizAI/AI_bootcamp",
+ "source_url": "https://github.com/SquizAI/AI_bootcamp/tree/main/.claude/skills/slide-builder",
+ "raw_url": "https://raw.githubusercontent.com/SquizAI/AI_bootcamp/main/.claude/skills/slide-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e3a17b3c-cbb1-4c9d-a86d-834407c58ed1",
+ "name": "cloud-common",
+ "namespace": "@majiayu000/claude-skill-registry/cloud-common",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/cloud-common",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/cloud-common/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

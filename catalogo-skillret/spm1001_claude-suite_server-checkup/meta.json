@@ -1,0 +1,15 @@
+{
+ "id": "cc7bf4c8-a620-4f00-934e-dea31cf63045",
+ "name": "server-checkup",
+ "namespace": "@spm1001/claude-suite/server-checkup",
+ "author": "spm1001",
+ "license": "mit",
+ "repo": "spm1001/claude-suite",
+ "source_url": "https://github.com/spm1001/claude-suite/tree/main/skills/server-checkup",
+ "raw_url": "https://raw.githubusercontent.com/spm1001/claude-suite/main/skills/server-checkup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

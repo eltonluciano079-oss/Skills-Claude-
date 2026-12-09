@@ -1,0 +1,15 @@
+{
+ "id": "0d21284f-eb13-4b66-ab3e-ab09e6e2f6d0",
+ "name": "writing-style",
+ "namespace": "@different-ai/agent-bank/writing-style",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/writing-style",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/writing-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

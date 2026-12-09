@@ -1,0 +1,15 @@
+{
+ "id": "aad9b0e6-657e-4594-85c4-ae34a95080bf",
+ "name": "tailscale-localsend",
+ "namespace": "@plurigrid/asi/tailscale-localsend",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/tailscale-localsend",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/tailscale-localsend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2e09f97f-ec15-40fb-8166-aa60b99bef7b",
+ "name": "microcalibrate",
+ "namespace": "@PolicyEngine/policyengine-claude/microcalibrate-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/data-science/microcalibrate-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/data-science/microcalibrate-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b6bb8065-b0d2-4614-b2b7-851f4899769b",
+ "name": "diagram",
+ "namespace": "@flight505/nano-banana/diagram",
+ "author": "flight505",
+ "license": "mit",
+ "repo": "flight505/nano-banana",
+ "source_url": "https://github.com/flight505/nano-banana/tree/main/skills/diagram",
+ "raw_url": "https://raw.githubusercontent.com/flight505/nano-banana/main/skills/diagram/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

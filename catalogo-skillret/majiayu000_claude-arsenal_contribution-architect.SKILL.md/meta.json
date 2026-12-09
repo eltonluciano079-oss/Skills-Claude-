@@ -1,0 +1,15 @@
+{
+ "id": "0ab91721-5959-45f3-91de-b7e81970dc7b",
+ "name": "contribution-architect",
+ "namespace": "@majiayu000/claude-arsenal/contribution-architect.SKILL.md",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/contribution-architect.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/contribution-architect.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

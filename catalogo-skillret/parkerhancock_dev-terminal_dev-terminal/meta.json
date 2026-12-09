@@ -1,0 +1,15 @@
+{
+ "id": "356126a3-f1e8-46b7-9477-f20015fb080c",
+ "name": "dev-terminal",
+ "namespace": "@parkerhancock/dev-terminal/dev-terminal",
+ "author": "parkerhancock",
+ "license": "mit",
+ "repo": "parkerhancock/dev-terminal",
+ "source_url": "https://github.com/parkerhancock/dev-terminal/tree/main/skills/dev-terminal",
+ "raw_url": "https://raw.githubusercontent.com/parkerhancock/dev-terminal/main/skills/dev-terminal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

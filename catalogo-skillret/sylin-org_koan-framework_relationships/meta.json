@@ -1,0 +1,15 @@
+{
+ "id": "5454e5c6-5f2b-49d7-b657-02b703d30b40",
+ "name": "koan-relationships",
+ "namespace": "@sylin-org/koan-framework/relationships",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/relationships",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/relationships/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

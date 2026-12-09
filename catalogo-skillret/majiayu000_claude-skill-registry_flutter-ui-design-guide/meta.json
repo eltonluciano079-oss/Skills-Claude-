@@ -1,0 +1,15 @@
+{
+ "id": "a09d2bc6-34e5-49e3-8f94-40363d90fc4d",
+ "name": "flutter-ui-design-guide",
+ "namespace": "@majiayu000/claude-skill-registry/flutter-ui-design-guide",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/flutter-ui-design-guide",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/flutter-ui-design-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

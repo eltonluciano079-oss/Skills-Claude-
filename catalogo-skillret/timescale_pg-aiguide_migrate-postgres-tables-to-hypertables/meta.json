@@ -1,0 +1,15 @@
+{
+ "id": "00c9d775-97bd-4b13-a0fe-ee3b71263c8c",
+ "name": "migrate-postgres-tables-to-hypertables",
+ "namespace": "@timescale/pg-aiguide/migrate-postgres-tables-to-hypertables",
+ "author": "timescale",
+ "license": "apache-2.0",
+ "repo": "timescale/pg-aiguide",
+ "source_url": "https://github.com/timescale/pg-aiguide/tree/main/skills/migrate-postgres-tables-to-hypertables",
+ "raw_url": "https://raw.githubusercontent.com/timescale/pg-aiguide/main/skills/migrate-postgres-tables-to-hypertables/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

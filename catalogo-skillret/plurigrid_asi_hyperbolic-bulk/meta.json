@@ -1,0 +1,15 @@
+{
+ "id": "b2fc7497-b6b0-4ed6-9cef-5bcd3bb825b3",
+ "name": "hyperbolic-bulk",
+ "namespace": "@plurigrid/asi/hyperbolic-bulk",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/hyperbolic-bulk",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/hyperbolic-bulk/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

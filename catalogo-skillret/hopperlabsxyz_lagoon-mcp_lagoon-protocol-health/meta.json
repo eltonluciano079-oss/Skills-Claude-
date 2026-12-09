@@ -1,0 +1,15 @@
+{
+ "id": "5871c2cd-0650-4694-8999-cb414913e72d",
+ "name": "lagoon-protocol-health",
+ "namespace": "@hopperlabsxyz/lagoon-mcp/lagoon-protocol-health",
+ "author": "hopperlabsxyz",
+ "license": "apache-2.0",
+ "repo": "hopperlabsxyz/lagoon-mcp",
+ "source_url": "https://github.com/hopperlabsxyz/lagoon-mcp/tree/main/skills/lagoon-protocol-health",
+ "raw_url": "https://raw.githubusercontent.com/hopperlabsxyz/lagoon-mcp/main/skills/lagoon-protocol-health/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

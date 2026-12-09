@@ -1,0 +1,15 @@
+{
+ "id": "32ea0119-dfa4-4089-8942-a1d4211690a8",
+ "name": "github-projects",
+ "namespace": "@riddler/braintrust/github-projects",
+ "author": "riddler",
+ "license": "mit",
+ "repo": "riddler/braintrust",
+ "source_url": "https://github.com/riddler/braintrust/tree/main/.claude/skills/github-projects",
+ "raw_url": "https://raw.githubusercontent.com/riddler/braintrust/main/.claude/skills/github-projects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

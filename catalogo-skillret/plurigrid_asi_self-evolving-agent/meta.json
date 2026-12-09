@@ -1,0 +1,15 @@
+{
+ "id": "ec1a167f-e12e-4ab5-9762-7d78e9d1b821",
+ "name": "self-evolving-agent",
+ "namespace": "@plurigrid/asi/self-evolving-agent",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/self-evolving-agent",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/self-evolving-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

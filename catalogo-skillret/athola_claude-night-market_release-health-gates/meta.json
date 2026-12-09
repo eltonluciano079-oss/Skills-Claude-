@@ -1,0 +1,15 @@
+{
+ "id": "7a0342ae-0135-4645-b55b-3c9eb96428fb",
+ "name": "release-health-gates",
+ "namespace": "@athola/claude-night-market/release-health-gates",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/minister/skills/release-health-gates",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/minister/skills/release-health-gates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

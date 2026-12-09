@@ -1,0 +1,15 @@
+{
+ "id": "5fcd9abf-892c-4ae3-a37c-e842a6b021ce",
+ "name": "issue-writing",
+ "namespace": "@jarosser06/drift/issue-writing",
+ "author": "jarosser06",
+ "license": "mit",
+ "repo": "jarosser06/drift",
+ "source_url": "https://github.com/jarosser06/drift/tree/main/.claude/skills/issue-writing",
+ "raw_url": "https://raw.githubusercontent.com/jarosser06/drift/main/.claude/skills/issue-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

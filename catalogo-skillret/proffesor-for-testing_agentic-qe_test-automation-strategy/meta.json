@@ -1,0 +1,15 @@
+{
+ "id": "135b7f3c-961e-4775-8afb-d29e15c6374b",
+ "name": "test-automation-strategy",
+ "namespace": "@proffesor-for-testing/agentic-qe/test-automation-strategy",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/test-automation-strategy",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/test-automation-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

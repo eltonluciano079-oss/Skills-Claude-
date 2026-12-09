@@ -1,0 +1,15 @@
+{
+ "id": "558b0a4d-ea35-446d-ba51-424206183367",
+ "name": "umbraco-modern-guide",
+ "namespace": "@twofoldtech-dakota/claude-marketplace/umbraco-modern-guide",
+ "author": "twofoldtech-dakota",
+ "license": "mit",
+ "repo": "twofoldtech-dakota/claude-marketplace",
+ "source_url": "https://github.com/twofoldtech-dakota/claude-marketplace/tree/main/plugins/umbraco-analyzer/skills/umbraco-modern-guide",
+ "raw_url": "https://raw.githubusercontent.com/twofoldtech-dakota/claude-marketplace/main/plugins/umbraco-analyzer/skills/umbraco-modern-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

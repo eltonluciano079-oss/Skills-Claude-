@@ -1,0 +1,15 @@
+{
+ "id": "cda833aa-7874-4a3a-8664-9808c0664451",
+ "name": "Matrix Warnings",
+ "namespace": "@ojowwalker77/Claude-Matrix/warn",
+ "author": "ojowwalker77",
+ "license": "mit",
+ "repo": "ojowwalker77/Claude-Matrix",
+ "source_url": "https://github.com/ojowwalker77/Claude-Matrix/tree/main/skills/warn",
+ "raw_url": "https://raw.githubusercontent.com/ojowwalker77/Claude-Matrix/main/skills/warn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

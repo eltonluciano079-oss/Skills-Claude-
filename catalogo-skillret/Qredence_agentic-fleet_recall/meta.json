@@ -1,0 +1,15 @@
+{
+ "id": "437675bd-daf3-46a7-a6af-8b8a41e0a334",
+ "name": "recall",
+ "namespace": "@Qredence/agentic-fleet/recall",
+ "author": "Qredence",
+ "license": "mit",
+ "repo": "Qredence/agentic-fleet",
+ "source_url": "https://github.com/Qredence/agentic-fleet/tree/main/.fleet/context/system/recall",
+ "raw_url": "https://raw.githubusercontent.com/Qredence/agentic-fleet/main/.fleet/context/system/recall/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

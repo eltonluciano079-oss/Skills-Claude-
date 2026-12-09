@@ -1,0 +1,15 @@
+{
+ "id": "4bf87af1-8ff7-45b0-8839-ed5755274e02",
+ "name": "business-logic-flaws-ai-generated-code",
+ "namespace": "@harperaa/secure-claude-skills/business-logic-flaws",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-awareness/business-logic-flaws",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-awareness/business-logic-flaws/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

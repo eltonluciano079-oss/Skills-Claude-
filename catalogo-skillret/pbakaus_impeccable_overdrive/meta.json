@@ -1,0 +1,15 @@
+{
+ "id": "ae09ec14-176b-4204-a7fc-a6c0196d6c41",
+ "name": "overdrive",
+ "namespace": "@pbakaus/impeccable/overdrive",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.agents/skills/overdrive",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/overdrive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

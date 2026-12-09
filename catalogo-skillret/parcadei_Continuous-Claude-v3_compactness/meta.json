@@ -1,0 +1,15 @@
+{
+ "id": "27236b6a-d134-4dcc-80fd-565be534753c",
+ "name": "compactness",
+ "namespace": "@parcadei/Continuous-Claude-v3/compactness",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/topology/compactness",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/topology/compactness/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

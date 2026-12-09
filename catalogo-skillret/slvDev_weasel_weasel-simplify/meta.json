@@ -1,0 +1,15 @@
+{
+ "id": "de213590-9dda-4084-b016-47f44fa89993",
+ "name": "weasel-simplify",
+ "namespace": "@slvDev/weasel/weasel-simplify",
+ "author": "slvDev",
+ "license": "mit",
+ "repo": "slvDev/weasel",
+ "source_url": "https://github.com/slvDev/weasel/tree/main/weasel/skills/weasel-simplify",
+ "raw_url": "https://raw.githubusercontent.com/slvDev/weasel/main/weasel/skills/weasel-simplify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

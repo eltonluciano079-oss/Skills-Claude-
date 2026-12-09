@@ -1,0 +1,15 @@
+{
+ "id": "8787b57f-a2f0-4da3-8a86-fba8e48f1709",
+ "name": "opensrc",
+ "namespace": "@andreasasprou/agent-skills/opensrc",
+ "author": "andreasasprou",
+ "license": "mit",
+ "repo": "andreasasprou/agent-skills",
+ "source_url": "https://github.com/andreasasprou/agent-skills/tree/main/plugins/opensrc/skills/opensrc",
+ "raw_url": "https://raw.githubusercontent.com/andreasasprou/agent-skills/main/plugins/opensrc/skills/opensrc/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

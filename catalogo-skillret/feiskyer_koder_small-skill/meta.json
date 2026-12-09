@@ -1,0 +1,15 @@
+{
+ "id": "7c6a6e78-539b-4ddc-96aa-6f49d2066330",
+ "name": "small-skill",
+ "namespace": "@feiskyer/koder/small-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/koder",
+ "source_url": "https://github.com/feiskyer/koder/tree/main/tests/fixtures/skills/small-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/koder/main/tests/fixtures/skills/small-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

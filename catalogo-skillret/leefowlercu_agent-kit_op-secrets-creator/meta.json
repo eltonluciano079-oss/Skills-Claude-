@@ -1,0 +1,15 @@
+{
+ "id": "64f8ef8d-318e-4f2a-8c26-d84aa20485af",
+ "name": "creating-op-secrets",
+ "namespace": "@leefowlercu/agent-kit/op-secrets-creator",
+ "author": "leefowlercu",
+ "license": "mit",
+ "repo": "leefowlercu/agent-kit",
+ "source_url": "https://github.com/leefowlercu/agent-kit/tree/master/plugins/op-secrets-manager/skills/op-secrets-creator",
+ "raw_url": "https://raw.githubusercontent.com/leefowlercu/agent-kit/master/plugins/op-secrets-manager/skills/op-secrets-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

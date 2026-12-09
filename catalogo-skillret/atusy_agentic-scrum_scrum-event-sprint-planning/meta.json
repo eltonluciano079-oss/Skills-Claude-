@@ -1,0 +1,15 @@
+{
+ "id": "147e455b-9cdd-4300-b4a3-15eac2944482",
+ "name": "scrum-event-sprint-planning",
+ "namespace": "@atusy/agentic-scrum/scrum-event-sprint-planning",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/agentic-scrum",
+ "source_url": "https://github.com/atusy/agentic-scrum/tree/main/claude-plugins/agentic-scrum/skills/scrum-event-sprint-planning",
+ "raw_url": "https://raw.githubusercontent.com/atusy/agentic-scrum/main/claude-plugins/agentic-scrum/skills/scrum-event-sprint-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

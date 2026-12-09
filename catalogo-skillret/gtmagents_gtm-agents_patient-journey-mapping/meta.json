@@ -1,0 +1,15 @@
+{
+ "id": "a2c24039-9cb0-4c0f-9936-2fc9e4546e2b",
+ "name": "patient-journey-mapping",
+ "namespace": "@gtmagents/gtm-agents/patient-journey-mapping",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/healthcare-marketing/skills/patient-journey-mapping",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/healthcare-marketing/skills/patient-journey-mapping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

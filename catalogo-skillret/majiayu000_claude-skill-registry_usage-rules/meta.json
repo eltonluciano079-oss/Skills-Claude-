@@ -1,0 +1,15 @@
+{
+ "id": "f312fa0c-0ca0-4a21-b624-977013d3b61f",
+ "name": "usage-rules",
+ "namespace": "@majiayu000/claude-skill-registry/usage-rules",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/usage-rules",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/usage-rules/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

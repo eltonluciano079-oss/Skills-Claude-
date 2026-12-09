@@ -1,0 +1,15 @@
+{
+ "id": "0304331d-aafa-4970-85cd-26bb1ad7f315",
+ "name": "database-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/database-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/database-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/database-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "database",
+ "domain": "database"
+}

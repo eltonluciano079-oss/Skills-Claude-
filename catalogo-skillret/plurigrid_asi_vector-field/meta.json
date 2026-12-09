@@ -1,0 +1,15 @@
+{
+ "id": "b6a20d07-8d13-4eeb-8e29-d2332a9fb1d3",
+ "name": "vector-field",
+ "namespace": "@plurigrid/asi/vector-field",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/vector-field",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/vector-field/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

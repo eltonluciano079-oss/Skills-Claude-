@@ -1,0 +1,15 @@
+{
+ "id": "a7cfe1f7-83c3-4bbf-b629-7114c480cb09",
+ "name": "schema-research",
+ "namespace": "@C0ntr0lledCha0s/logseq-template-graph/schema-research",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/logseq-template-graph",
+ "source_url": "https://github.com/C0ntr0lledCha0s/logseq-template-graph/tree/main/.claude/skills/schema-research",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/logseq-template-graph/main/.claude/skills/schema-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

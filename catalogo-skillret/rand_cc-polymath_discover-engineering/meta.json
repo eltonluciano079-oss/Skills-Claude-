@@ -1,0 +1,15 @@
+{
+ "id": "653d57ec-7690-4e5b-bce4-6974b51614a1",
+ "name": "discover-engineering",
+ "namespace": "@rand/cc-polymath/discover-engineering",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-engineering",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-engineering/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

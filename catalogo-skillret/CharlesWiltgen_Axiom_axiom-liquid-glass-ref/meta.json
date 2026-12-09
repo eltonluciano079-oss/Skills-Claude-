@@ -1,0 +1,15 @@
+{
+ "id": "a644b26e-a6df-40db-9fc6-7c2867749904",
+ "name": "axiom-liquid-glass-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-liquid-glass-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-liquid-glass-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-liquid-glass-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

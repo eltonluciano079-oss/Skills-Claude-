@@ -1,0 +1,15 @@
+{
+ "id": "189c3926-5226-4dd4-bda1-47abd2b3e711",
+ "name": "blog-post-outline-generator",
+ "namespace": "@fracabu/claude-skill-factory/blog-post-outline-generator",
+ "author": "fracabu",
+ "license": "mit",
+ "repo": "fracabu/claude-skill-factory",
+ "source_url": "https://github.com/fracabu/claude-skill-factory/tree/main/generated_skills/blog-post-outline-generator",
+ "raw_url": "https://raw.githubusercontent.com/fracabu/claude-skill-factory/main/generated_skills/blog-post-outline-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

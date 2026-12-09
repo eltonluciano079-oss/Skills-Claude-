@@ -1,0 +1,15 @@
+{
+ "id": "1be78bd5-bfaf-43e8-bf54-1d5cc96a9ef8",
+ "name": "database-use",
+ "namespace": "@majiayu000/claude-skill-registry/database-use",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/database-use",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/database-use/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

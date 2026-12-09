@@ -1,0 +1,15 @@
+{
+ "id": "c14e2002-427f-46f9-b287-379230d2f11f",
+ "name": "monorepo-package-workflow",
+ "namespace": "@j0KZ/mcp-agents/monorepo-package-workflow",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/monorepo-package-workflow",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/monorepo-package-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

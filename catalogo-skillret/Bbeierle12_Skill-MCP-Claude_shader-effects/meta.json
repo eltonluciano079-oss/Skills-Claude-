@@ -1,0 +1,15 @@
+{
+ "id": "eb005451-392d-4033-a812-4ab9c9c40422",
+ "name": "shader-effects",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/shader-effects",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/shader-effects",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/shader-effects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

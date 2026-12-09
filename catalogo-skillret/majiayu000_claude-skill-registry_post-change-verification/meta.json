@@ -1,0 +1,15 @@
+{
+ "id": "bc1464fa-db59-4710-a9cc-6a47f85e9455",
+ "name": "post-change-verification",
+ "namespace": "@majiayu000/claude-skill-registry/post-change-verification",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/post-change-verification",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/post-change-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

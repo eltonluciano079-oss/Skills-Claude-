@@ -1,0 +1,15 @@
+{
+ "id": "0488201d-97d9-4122-b748-a3fc8404fc72",
+ "name": "Ground Truth Management",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/ground-truth-management",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/52-ai-evaluation/ground-truth-management",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/52-ai-evaluation/ground-truth-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "document",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

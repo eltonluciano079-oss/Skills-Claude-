@@ -1,0 +1,15 @@
+{
+ "id": "8041a0bb-1863-42cf-92dc-94b49de80fa9",
+ "name": "flow-next-impl-review",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-impl-review",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-impl-review",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-impl-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

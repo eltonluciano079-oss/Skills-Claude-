@@ -1,0 +1,15 @@
+{
+ "id": "dcecaa69-d145-4b7b-b108-83b2b4abf11b",
+ "name": "validate-cave",
+ "namespace": "@majiayu000/claude-skill-registry/validate-cave",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/validate-cave",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/validate-cave/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

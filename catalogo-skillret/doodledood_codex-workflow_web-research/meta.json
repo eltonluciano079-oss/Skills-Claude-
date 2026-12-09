@@ -1,0 +1,15 @@
+{
+ "id": "ee1fc8f1-15a1-4894-8737-c8e2c8167075",
+ "name": "web-research",
+ "namespace": "@doodledood/codex-workflow/web-research",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/skills/web-research",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/skills/web-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4a775bfe-5ac7-493d-b16a-88d95e71d7de",
+ "name": "faiss",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/faiss",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/15-rag/faiss",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/15-rag/faiss/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

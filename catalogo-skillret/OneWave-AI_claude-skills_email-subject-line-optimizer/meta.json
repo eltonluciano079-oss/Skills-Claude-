@@ -1,0 +1,15 @@
+{
+ "id": "e83d7ab7-7553-4c2a-adc8-5a8db9bde5b5",
+ "name": "email-subject-line-optimizer",
+ "namespace": "@OneWave-AI/claude-skills/email-subject-line-optimizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/email-subject-line-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/email-subject-line-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

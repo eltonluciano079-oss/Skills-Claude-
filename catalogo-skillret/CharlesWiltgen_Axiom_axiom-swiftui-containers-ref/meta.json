@@ -1,0 +1,15 @@
+{
+ "id": "692cdaf4-858c-414e-a51d-007b0c4abf0b",
+ "name": "axiom-swiftui-containers-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swiftui-containers-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-containers-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-containers-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

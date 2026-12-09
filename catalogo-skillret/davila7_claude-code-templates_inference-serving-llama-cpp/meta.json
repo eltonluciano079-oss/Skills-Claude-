@@ -1,0 +1,15 @@
+{
+ "id": "f86856d2-3270-434a-80ee-52ac99bda627",
+ "name": "llama-cpp",
+ "namespace": "@davila7/claude-code-templates/inference-serving-llama-cpp",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/inference-serving-llama-cpp",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

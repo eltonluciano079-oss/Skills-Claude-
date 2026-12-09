@@ -1,0 +1,15 @@
+{
+ "id": "fea1500c-cb0b-4d81-8f8d-0727d44cccde",
+ "name": "tooling-standards",
+ "namespace": "@eser/rules/tooling-standards",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/rules",
+ "source_url": "https://github.com/eser/rules/tree/main/.claude/skills/tooling-standards",
+ "raw_url": "https://raw.githubusercontent.com/eser/rules/main/.claude/skills/tooling-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "da0447d4-c7d1-4c7c-b476-888727079014",
+ "name": "data-replication-setup",
+ "namespace": "@aj-geddes/useful-ai-prompts/data-replication-setup",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/data-replication-setup",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/data-replication-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

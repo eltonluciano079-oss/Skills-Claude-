@@ -1,0 +1,15 @@
+{
+ "id": "2a8239c0-b490-4013-ba7f-fb3f1e967fba",
+ "name": "mermaid-diagramming",
+ "namespace": "@bsamiee/Parametric_Portal/mermaid-diagramming",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/mermaid-diagramming",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/mermaid-diagramming/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

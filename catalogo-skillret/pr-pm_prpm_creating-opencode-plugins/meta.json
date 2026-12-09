@@ -1,0 +1,15 @@
+{
+ "id": "a19bfc3e-55aa-4689-802e-167bfedcaebc",
+ "name": "creating-opencode-plugins",
+ "namespace": "@pr-pm/prpm/creating-opencode-plugins",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/creating-opencode-plugins",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/creating-opencode-plugins/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

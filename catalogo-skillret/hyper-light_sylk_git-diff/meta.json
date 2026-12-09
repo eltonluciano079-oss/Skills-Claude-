@@ -1,0 +1,15 @@
+{
+ "id": "5fb58f12-2a94-4483-8581-a785d0d0538a",
+ "name": "git-diff",
+ "namespace": "@hyper-light/sylk/git-diff",
+ "author": "hyper-light",
+ "license": "mit",
+ "repo": "hyper-light/sylk",
+ "source_url": "https://github.com/hyper-light/sylk/tree/main/skills/git-diff",
+ "raw_url": "https://raw.githubusercontent.com/hyper-light/sylk/main/skills/git-diff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

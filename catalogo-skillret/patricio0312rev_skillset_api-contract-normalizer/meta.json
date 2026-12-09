@@ -1,0 +1,15 @@
+{
+ "id": "fc7c5e01-7c0a-47f7-8300-be2528395cd3",
+ "name": "api-endpoint-generator",
+ "namespace": "@patricio0312rev/skillset/api-contract-normalizer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/backend/api-contract-normalizer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/backend/api-contract-normalizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

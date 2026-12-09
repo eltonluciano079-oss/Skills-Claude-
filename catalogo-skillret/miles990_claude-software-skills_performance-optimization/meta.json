@@ -1,0 +1,15 @@
+{
+ "id": "d98e32be-8bc2-4413-9005-36f2224e66b6",
+ "name": "performance-optimization",
+ "namespace": "@miles990/claude-software-skills/performance-optimization",
+ "author": "miles990",
+ "license": "mit",
+ "repo": "miles990/claude-software-skills",
+ "source_url": "https://github.com/miles990/claude-software-skills/tree/main/software-engineering/performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/miles990/claude-software-skills/main/software-engineering/performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

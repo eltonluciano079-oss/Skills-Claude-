@@ -1,0 +1,15 @@
+{
+ "id": "9af86c0d-ea4d-4404-a917-59bcba8c8e0c",
+ "name": "git-worktree-create",
+ "namespace": "@alex-popov-tech/.dotfiles/git-worktree-create",
+ "author": "alex-popov-tech",
+ "license": "mit",
+ "repo": "alex-popov-tech/.dotfiles",
+ "source_url": "https://github.com/alex-popov-tech/.dotfiles/tree/master/claude/.claude/skills/git-worktree-create",
+ "raw_url": "https://raw.githubusercontent.com/alex-popov-tech/.dotfiles/master/claude/.claude/skills/git-worktree-create/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

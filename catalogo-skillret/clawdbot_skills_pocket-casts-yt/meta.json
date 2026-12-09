@@ -1,0 +1,15 @@
+{
+ "id": "1fb7cfa3-dbb0-4c55-8cda-72e313ae5e93",
+ "name": "pocket-casts",
+ "namespace": "@clawdbot/skills/pocket-casts-yt",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/manuelhettich/pocket-casts-yt",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/manuelhettich/pocket-casts-yt/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

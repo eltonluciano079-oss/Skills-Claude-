@@ -1,0 +1,15 @@
+{
+ "id": "cb920342-2b95-4a9a-b1c3-39a59f9a3c37",
+ "name": "nostr-tools",
+ "namespace": "@purrgrammer/grimoire/nostr-tools",
+ "author": "purrgrammer",
+ "license": "mit",
+ "repo": "purrgrammer/grimoire",
+ "source_url": "https://github.com/purrgrammer/grimoire/tree/main/.claude/skills/nostr-tools",
+ "raw_url": "https://raw.githubusercontent.com/purrgrammer/grimoire/main/.claude/skills/nostr-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

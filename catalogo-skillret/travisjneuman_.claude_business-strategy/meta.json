@@ -1,0 +1,15 @@
+{
+ "id": "0541f06d-cae3-4bae-ab96-d72820c13160",
+ "name": "business-strategy",
+ "namespace": "@travisjneuman/.claude/business-strategy",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/business-strategy",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/business-strategy/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

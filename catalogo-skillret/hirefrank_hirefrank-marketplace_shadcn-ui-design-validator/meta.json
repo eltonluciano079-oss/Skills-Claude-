@@ -1,0 +1,15 @@
+{
+ "id": "9efe956f-4112-42e1-a01c-d783684aa1f0",
+ "name": "shadcn-ui-design-validator",
+ "namespace": "@hirefrank/hirefrank-marketplace/shadcn-ui-design-validator",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/shadcn-ui-design-validator",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/shadcn-ui-design-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

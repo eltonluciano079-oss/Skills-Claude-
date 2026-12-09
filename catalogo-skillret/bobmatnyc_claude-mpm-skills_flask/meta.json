@@ -1,0 +1,15 @@
+{
+ "id": "141de99f-39dd-43bb-ada5-e07a5ccb6089",
+ "name": "flask",
+ "namespace": "@bobmatnyc/claude-mpm-skills/flask",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/python/frameworks/flask",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/python/frameworks/flask/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

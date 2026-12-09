@@ -1,0 +1,15 @@
+{
+ "id": "5056a3c8-a25f-4e58-b921-a7214069fb7c",
+ "name": "startup",
+ "namespace": "@majiayu000/claude-skill-registry/startup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/startup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/startup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

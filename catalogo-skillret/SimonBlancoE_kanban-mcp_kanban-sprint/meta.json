@@ -1,0 +1,15 @@
+{
+ "id": "00324d15-f82a-40f4-a069-a24de0722633",
+ "name": "kanban-sprint",
+ "namespace": "@SimonBlancoE/kanban-mcp/kanban-sprint",
+ "author": "SimonBlancoE",
+ "license": "mit",
+ "repo": "SimonBlancoE/kanban-mcp",
+ "source_url": "https://github.com/SimonBlancoE/kanban-mcp/tree/main/.claude/skills/kanban-sprint",
+ "raw_url": "https://raw.githubusercontent.com/SimonBlancoE/kanban-mcp/main/.claude/skills/kanban-sprint/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "64ad2a23-3a8c-4286-b3c7-6258020723b8",
+ "name": "research-lookup",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/research-lookup",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/research-lookup",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/research-lookup/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2d5dddbc-2376-42f0-9403-36d07a9495c5",
+ "name": "rts-fix-suggester",
+ "namespace": "@majiayu000/claude-skill-registry/rts-fix-suggester",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rts-fix-suggester",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rts-fix-suggester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

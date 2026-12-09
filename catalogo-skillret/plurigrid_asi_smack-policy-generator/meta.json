@@ -1,0 +1,15 @@
+{
+ "id": "bf313bac-c137-4c8c-9ba5-926e9b62ff6b",
+ "name": "smack-policy-generator",
+ "namespace": "@plurigrid/asi/smack-policy-generator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/smack-policy-generator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/smack-policy-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "generate",
+ "primary_object": "security",
+ "domain": "security"
+}

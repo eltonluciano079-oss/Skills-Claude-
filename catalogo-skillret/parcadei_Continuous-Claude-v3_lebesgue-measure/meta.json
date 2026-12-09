@@ -1,0 +1,15 @@
+{
+ "id": "4749a40a-0666-41fd-ab53-a8b5cf38af55",
+ "name": "lebesgue-measure",
+ "namespace": "@parcadei/Continuous-Claude-v3/lebesgue-measure",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/measure-theory/lebesgue-measure",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/measure-theory/lebesgue-measure/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

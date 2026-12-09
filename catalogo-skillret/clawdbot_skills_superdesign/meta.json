@@ -1,0 +1,15 @@
+{
+ "id": "dfae2d82-aaa2-4bb3-ad73-a721ad41180c",
+ "name": "frontend-design",
+ "namespace": "@clawdbot/skills/superdesign",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mpociot/superdesign",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mpociot/superdesign/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

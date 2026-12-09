@@ -1,0 +1,15 @@
+{
+ "id": "596c68ac-4975-443d-97de-7dfae42a568e",
+ "name": "weaviate-connection",
+ "namespace": "@saskinosie/weaviate-claude-skills/weaviate-connection",
+ "author": "saskinosie",
+ "license": "mit",
+ "repo": "saskinosie/weaviate-claude-skills",
+ "source_url": "https://github.com/saskinosie/weaviate-claude-skills/tree/main/weaviate-connection",
+ "raw_url": "https://raw.githubusercontent.com/saskinosie/weaviate-claude-skills/main/weaviate-connection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

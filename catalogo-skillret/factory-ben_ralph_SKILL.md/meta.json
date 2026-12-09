@@ -1,0 +1,15 @@
+{
+ "id": "4cba8817-5b47-4f70-bb22-00db49f3a4b1",
+ "name": "ralph",
+ "namespace": "@factory-ben/ralph/SKILL.md",
+ "author": "factory-ben",
+ "license": "mit",
+ "repo": "factory-ben/ralph",
+ "source_url": "https://github.com/factory-ben/ralph/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/factory-ben/ralph/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

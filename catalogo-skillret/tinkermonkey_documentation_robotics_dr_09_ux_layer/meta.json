@@ -1,0 +1,15 @@
+{
+ "id": "bccd685c-e2f2-4f3d-963b-3a2cb4b118aa",
+ "name": "LAYER_09_UX",
+ "namespace": "@tinkermonkey/documentation_robotics/dr_09_ux_layer",
+ "author": "tinkermonkey",
+ "license": "mit",
+ "repo": "tinkermonkey/documentation_robotics",
+ "source_url": "https://github.com/tinkermonkey/documentation_robotics/tree/main/.github/skills/dr_09_ux_layer",
+ "raw_url": "https://raw.githubusercontent.com/tinkermonkey/documentation_robotics/main/.github/skills/dr_09_ux_layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

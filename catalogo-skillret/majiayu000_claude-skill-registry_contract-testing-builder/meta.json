@@ -1,0 +1,15 @@
+{
+ "id": "ac60f2c4-61ec-41ee-bf78-fa8fea4e1dc1",
+ "name": "contract-testing-builder",
+ "namespace": "@majiayu000/claude-skill-registry/contract-testing-builder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/contract-testing-builder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/contract-testing-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

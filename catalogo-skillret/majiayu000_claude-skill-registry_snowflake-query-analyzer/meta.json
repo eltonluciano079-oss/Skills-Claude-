@@ -1,0 +1,15 @@
+{
+ "id": "d3859d3d-2e7b-4dc2-86d8-454a67bfba62",
+ "name": "snowflake-query-analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/snowflake-query-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/snowflake-query-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/snowflake-query-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

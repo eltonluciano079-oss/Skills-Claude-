@@ -1,0 +1,15 @@
+{
+ "id": "10cac8eb-9a20-4788-afe3-b5bdd7c6c645",
+ "name": "work-item-fields",
+ "namespace": "@JoshuaRamirez/ms-ado-az-claude-code-plugin/work-item-fields",
+ "author": "JoshuaRamirez",
+ "license": "mit",
+ "repo": "JoshuaRamirez/ms-ado-az-claude-code-plugin",
+ "source_url": "https://github.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/tree/master/skills/work-item-fields",
+ "raw_url": "https://raw.githubusercontent.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/master/skills/work-item-fields/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b7a3c12f-191c-4608-b10e-c9f8c666a104",
+ "name": "ast-grep-find",
+ "namespace": "@parcadei/Continuous-Claude-v2/ast-grep-find",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v2",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v2/tree/main/.claude/skills/ast-grep-find",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v2/main/.claude/skills/ast-grep-find/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

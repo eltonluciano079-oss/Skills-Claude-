@@ -1,0 +1,15 @@
+{
+ "id": "19e2723a-3d3f-46a4-ad34-a28ec46e7b89",
+ "name": "code-simplifier",
+ "namespace": "@caarlos0/dotfiles/code-simplifier",
+ "author": "caarlos0",
+ "license": "mit",
+ "repo": "caarlos0/dotfiles",
+ "source_url": "https://github.com/caarlos0/dotfiles/tree/main/crush/skills/code-simplifier",
+ "raw_url": "https://raw.githubusercontent.com/caarlos0/dotfiles/main/crush/skills/code-simplifier/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

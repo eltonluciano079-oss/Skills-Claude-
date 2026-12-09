@@ -1,0 +1,15 @@
+{
+ "id": "a6a1c4ec-663e-4ca7-8f2c-eadfe0c38d1b",
+ "name": "faf-expert",
+ "namespace": "@Wolfe-Jam/grok-faf-mcp/skill",
+ "author": "Wolfe-Jam",
+ "license": "mit",
+ "repo": "Wolfe-Jam/grok-faf-mcp",
+ "source_url": "https://github.com/Wolfe-Jam/grok-faf-mcp/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/Wolfe-Jam/grok-faf-mcp/main/skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

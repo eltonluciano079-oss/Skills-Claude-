@@ -1,0 +1,15 @@
+{
+ "id": "4d9098b3-2a8a-4e69-9666-11b15023365a",
+ "name": "hook-generator",
+ "namespace": "@squirrelsoft-dev/claude-builder/hook-generator",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/skills/hook-generator",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/skills/hook-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

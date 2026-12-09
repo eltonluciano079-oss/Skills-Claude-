@@ -1,0 +1,15 @@
+{
+ "id": "f8ee18e1-0ed2-4dfc-8cb9-caa90cf724e7",
+ "name": "networked-system",
+ "namespace": "@plurigrid/asi/networked-system",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/networked-system",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/networked-system/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

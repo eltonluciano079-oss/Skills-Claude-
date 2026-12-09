@@ -1,0 +1,15 @@
+{
+ "id": "2a7fb89b-6801-4d1f-a80a-a40261810f72",
+ "name": "api-contract-validation",
+ "namespace": "@mehdic/bazinga/api-contract-validation",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/api-contract-validation",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/api-contract-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

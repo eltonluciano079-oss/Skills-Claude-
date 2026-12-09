@@ -1,0 +1,15 @@
+{
+ "id": "62e92594-51da-42ec-90b7-eae1246d88b2",
+ "name": "eisenhower",
+ "namespace": "@neurofoo/agent-skills/eisenhower",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/eisenhower",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/eisenhower/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cda9e54e-5a81-4562-9000-b594da847fed",
+ "name": "dexcom",
+ "namespace": "@clawdbot/skills/dexcom",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/chris-clem/dexcom",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/chris-clem/dexcom/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

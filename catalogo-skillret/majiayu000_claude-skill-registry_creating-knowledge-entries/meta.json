@@ -1,0 +1,15 @@
+{
+ "id": "fbc05722-667a-4bc7-9fd1-05336158c6b3",
+ "name": "creating-knowledge-entries",
+ "namespace": "@majiayu000/claude-skill-registry/creating-knowledge-entries",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/creating-knowledge-entries",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/creating-knowledge-entries/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

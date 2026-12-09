@@ -1,0 +1,15 @@
+{
+ "id": "05d92adc-396d-4c4f-bf29-225c2b0f2eba",
+ "name": "gameday-planning",
+ "namespace": "@melodic-software/claude-code-plugins/gameday-planning",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/gameday-planning",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/gameday-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "74294537-af95-412b-bfe9-b93242baf646",
+ "name": "shark-task-management",
+ "namespace": "@majiayu000/claude-skill-registry/shark-task-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/shark-task-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/shark-task-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

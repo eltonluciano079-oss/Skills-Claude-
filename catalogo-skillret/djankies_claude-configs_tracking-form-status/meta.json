@@ -1,0 +1,15 @@
+{
+ "id": "159675e6-425a-43f6-b722-ef9b43eb6012",
+ "name": "tracking-form-status",
+ "namespace": "@djankies/claude-configs/tracking-form-status",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/tracking-form-status",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/tracking-form-status/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7c8673ad-d309-4eec-a393-eda279355176",
+ "name": "frappe-web-form-builder",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-web-form-builder",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-web-form-builder",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-web-form-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

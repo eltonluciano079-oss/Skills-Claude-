@@ -1,0 +1,15 @@
+{
+ "id": "7ae5ce2a-2050-4700-9efd-4d7c8979a6e9",
+ "name": "youtube-to-markdown",
+ "namespace": "@vre/flow-state/youtube-to-markdown",
+ "author": "vre",
+ "license": "mit",
+ "repo": "vre/flow-state",
+ "source_url": "https://github.com/vre/flow-state/tree/main/youtube-to-markdown",
+ "raw_url": "https://raw.githubusercontent.com/vre/flow-state/main/youtube-to-markdown/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "79f331f6-74aa-4c53-a71d-979f72337308",
+ "name": "api-design",
+ "namespace": "@kprsnt2/MyLocalCLI/api-design",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/api-design",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

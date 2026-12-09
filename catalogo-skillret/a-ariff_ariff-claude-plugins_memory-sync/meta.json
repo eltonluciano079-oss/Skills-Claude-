@@ -1,0 +1,15 @@
+{
+ "id": "b018a3a6-d4f6-48e2-b32f-eb9bd12844ac",
+ "name": "memory-sync",
+ "namespace": "@a-ariff/ariff-claude-plugins/memory-sync",
+ "author": "a-ariff",
+ "license": "mit",
+ "repo": "a-ariff/ariff-claude-plugins",
+ "source_url": "https://github.com/a-ariff/ariff-claude-plugins/tree/main/plugins/memory-sync/skills/memory-sync",
+ "raw_url": "https://raw.githubusercontent.com/a-ariff/ariff-claude-plugins/main/plugins/memory-sync/skills/memory-sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1e9c4c29-8dc6-42d4-8bd2-4d0674a90003",
+ "name": "bird-fast",
+ "namespace": "@ckorhonen/claude-skills/bird-fast",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/bird-fast",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/bird-fast/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

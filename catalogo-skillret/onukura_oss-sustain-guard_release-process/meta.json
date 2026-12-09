@@ -1,0 +1,15 @@
+{
+ "id": "4102a879-d6b3-47e7-996a-5e5aa916d031",
+ "name": "releasing-versions",
+ "namespace": "@onukura/oss-sustain-guard/release-process",
+ "author": "onukura",
+ "license": "mit",
+ "repo": "onukura/oss-sustain-guard",
+ "source_url": "https://github.com/onukura/oss-sustain-guard/tree/main/.claude/skills/release-process",
+ "raw_url": "https://raw.githubusercontent.com/onukura/oss-sustain-guard/main/.claude/skills/release-process/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

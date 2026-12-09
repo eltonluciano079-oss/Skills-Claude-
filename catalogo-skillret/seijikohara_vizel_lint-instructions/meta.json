@@ -1,0 +1,15 @@
+{
+ "id": "0c9495af-f32d-4659-9394-dbd1c001ee23",
+ "name": "lint-instructions",
+ "namespace": "@seijikohara/vizel/lint-instructions",
+ "author": "seijikohara",
+ "license": "mit",
+ "repo": "seijikohara/vizel",
+ "source_url": "https://github.com/seijikohara/vizel/tree/main/.claude/skills/lint-instructions",
+ "raw_url": "https://raw.githubusercontent.com/seijikohara/vizel/main/.claude/skills/lint-instructions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

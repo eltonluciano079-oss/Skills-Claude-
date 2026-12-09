@@ -1,0 +1,15 @@
+{
+ "id": "3b048714-285e-4c41-b37c-6632d4c8b993",
+ "name": "output-style-builder",
+ "namespace": "@bsamiee/Parametric_Portal/output-style-builder",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/output-style-builder",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/output-style-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

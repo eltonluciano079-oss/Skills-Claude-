@@ -1,0 +1,15 @@
+{
+ "id": "18834adf-0314-460e-ab29-5dca0db20099",
+ "name": "catz-challenge-evaluator",
+ "namespace": "@majiayu000/claude-skill-registry/catz-challenge-evaluator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/catz-challenge-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/catz-challenge-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d72f48f3-6ac0-4c70-912e-c2a33c796391",
+ "name": "testing",
+ "namespace": "@wham/github-brain/testing",
+ "author": "wham",
+ "license": "mit",
+ "repo": "wham/github-brain",
+ "source_url": "https://github.com/wham/github-brain/tree/main/.github/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/wham/github-brain/main/.github/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

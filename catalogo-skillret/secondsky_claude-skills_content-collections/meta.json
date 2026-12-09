@@ -1,0 +1,15 @@
+{
+ "id": "fc28dc6d-823f-45c9-bede-2eb67f0c6305",
+ "name": "content-collections",
+ "namespace": "@secondsky/claude-skills/content-collections",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/content-collections/skills/content-collections",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/content-collections/skills/content-collections/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

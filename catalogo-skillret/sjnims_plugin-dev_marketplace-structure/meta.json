@@ -1,0 +1,15 @@
+{
+ "id": "bf8b0810-6d00-4d92-b192-f961142ea69a",
+ "name": "marketplace-structure",
+ "namespace": "@sjnims/plugin-dev/marketplace-structure",
+ "author": "sjnims",
+ "license": "mit",
+ "repo": "sjnims/plugin-dev",
+ "source_url": "https://github.com/sjnims/plugin-dev/tree/main/plugins/plugin-dev/skills/marketplace-structure",
+ "raw_url": "https://raw.githubusercontent.com/sjnims/plugin-dev/main/plugins/plugin-dev/skills/marketplace-structure/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

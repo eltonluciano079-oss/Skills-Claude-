@@ -1,0 +1,15 @@
+{
+ "id": "96964937-8227-4cbe-92ce-1aa4eefe8f16",
+ "name": "code-priority",
+ "namespace": "@atusy/dotfiles/code-priority",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/dotfiles",
+ "source_url": "https://github.com/atusy/dotfiles/tree/main/dot_claude/skills/code-priority",
+ "raw_url": "https://raw.githubusercontent.com/atusy/dotfiles/main/dot_claude/skills/code-priority/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

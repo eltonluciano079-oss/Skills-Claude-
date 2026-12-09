@@ -1,0 +1,15 @@
+{
+ "id": "6c085f23-2608-4bcd-b0a3-120c80d11cbe",
+ "name": "buck2-new-project",
+ "namespace": "@thoughtpolice/a/buck2-new-project",
+ "author": "thoughtpolice",
+ "license": "apache-2.0",
+ "repo": "thoughtpolice/a",
+ "source_url": "https://github.com/thoughtpolice/a/tree/canon/.claude/skills/buck2-new-project",
+ "raw_url": "https://raw.githubusercontent.com/thoughtpolice/a/canon/.claude/skills/buck2-new-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

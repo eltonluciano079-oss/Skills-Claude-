@@ -1,0 +1,15 @@
+{
+ "id": "8162e81e-572f-4729-baf2-5dc8c67bdd24",
+ "name": "database-schema",
+ "namespace": "@runxgalee/fullstack-dev/database-schema",
+ "author": "runxgalee",
+ "license": "mit",
+ "repo": "runxgalee/fullstack-dev",
+ "source_url": "https://github.com/runxgalee/fullstack-dev/tree/main/plugins/onboarding/skills/database-schema",
+ "raw_url": "https://raw.githubusercontent.com/runxgalee/fullstack-dev/main/plugins/onboarding/skills/database-schema/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

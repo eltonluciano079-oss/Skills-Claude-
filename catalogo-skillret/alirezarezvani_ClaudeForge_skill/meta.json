@@ -1,0 +1,15 @@
+{
+ "id": "0c71930f-a8df-48ea-aa1e-bba7f5d0bd76",
+ "name": "claude-md-enhancer",
+ "namespace": "@alirezarezvani/ClaudeForge/skill",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/ClaudeForge",
+ "source_url": "https://github.com/alirezarezvani/ClaudeForge/tree/dev/skill",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/ClaudeForge/dev/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

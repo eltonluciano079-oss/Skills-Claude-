@@ -1,0 +1,15 @@
+{
+ "id": "2ce742a0-5796-471a-a59f-53f232838756",
+ "name": "drug-safety-analyst",
+ "namespace": "@sine-ai/drug-safety-mcp/drug-safety-analyst",
+ "author": "sine-ai",
+ "license": "mit",
+ "repo": "sine-ai/drug-safety-mcp",
+ "source_url": "https://github.com/sine-ai/drug-safety-mcp/tree/main/.claude/skills/drug-safety-analyst",
+ "raw_url": "https://raw.githubusercontent.com/sine-ai/drug-safety-mcp/main/.claude/skills/drug-safety-analyst/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

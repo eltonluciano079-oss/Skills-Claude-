@@ -1,0 +1,15 @@
+{
+ "id": "9f4c0b1c-dc26-442b-8c13-47d10f007c4c",
+ "name": "changelog-generator",
+ "namespace": "@j0KZ/mcp-agents/changelog-generator",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/docs/universal-skills/changelog-generator",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/docs/universal-skills/changelog-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

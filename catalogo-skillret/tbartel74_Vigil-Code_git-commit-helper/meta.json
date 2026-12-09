@@ -1,0 +1,15 @@
+{
+ "id": "b8ff2564-fceb-4a0f-91af-7bc13876fa59",
+ "name": "git-commit-helper",
+ "namespace": "@tbartel74/Vigil-Code/git-commit-helper",
+ "author": "tbartel74",
+ "license": "mit",
+ "repo": "tbartel74/Vigil-Code",
+ "source_url": "https://github.com/tbartel74/Vigil-Code/tree/main/.claude/skills/git-commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/tbartel74/Vigil-Code/main/.claude/skills/git-commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

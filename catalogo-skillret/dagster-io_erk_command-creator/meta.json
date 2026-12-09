@@ -1,0 +1,15 @@
+{
+ "id": "a50590b7-88e2-4e65-b5d5-812104e95f27",
+ "name": "command-creator",
+ "namespace": "@dagster-io/erk/command-creator",
+ "author": "dagster-io",
+ "license": "mit",
+ "repo": "dagster-io/erk",
+ "source_url": "https://github.com/dagster-io/erk/tree/master/.claude/skills/command-creator",
+ "raw_url": "https://raw.githubusercontent.com/dagster-io/erk/master/.claude/skills/command-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ecef32ee-1277-48a4-9d6b-f0d068fb5d10",
+ "name": "Searching Scientific Literature",
+ "namespace": "@majiayu000/claude-skill-registry/searching-scientific-literature",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/searching-scientific-literature",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/searching-scientific-literature/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

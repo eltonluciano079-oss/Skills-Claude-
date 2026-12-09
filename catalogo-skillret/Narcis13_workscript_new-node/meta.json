@@ -1,0 +1,15 @@
+{
+ "id": "0ad30606-eece-4c78-a347-922f6ef2da31",
+ "name": "new-node",
+ "namespace": "@Narcis13/workscript/new-node",
+ "author": "Narcis13",
+ "license": "mit",
+ "repo": "Narcis13/workscript",
+ "source_url": "https://github.com/Narcis13/workscript/tree/main/.claude/skills/new-node",
+ "raw_url": "https://raw.githubusercontent.com/Narcis13/workscript/main/.claude/skills/new-node/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "817de121-2e75-4a67-b436-9bd442e730a4",
+ "name": "perplexity-tools",
+ "namespace": "@bsamiee/Parametric_Portal/perplexity-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/perplexity-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/perplexity-tools/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

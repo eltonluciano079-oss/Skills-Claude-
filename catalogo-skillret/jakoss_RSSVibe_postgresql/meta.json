@@ -1,0 +1,15 @@
+{
+ "id": "c2763615-1d69-4848-85b4-ce7d2db33ee8",
+ "name": "postgresql",
+ "namespace": "@jakoss/RSSVibe/postgresql",
+ "author": "jakoss",
+ "license": "mit",
+ "repo": "jakoss/RSSVibe",
+ "source_url": "https://github.com/jakoss/RSSVibe/tree/main/.claude/skills/postgresql",
+ "raw_url": "https://raw.githubusercontent.com/jakoss/RSSVibe/main/.claude/skills/postgresql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

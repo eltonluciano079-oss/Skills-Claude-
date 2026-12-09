@@ -1,0 +1,15 @@
+{
+ "id": "93fa2090-0853-4410-b0f8-f0b49e248e0c",
+ "name": "chronicle-context-retriever",
+ "namespace": "@ChandlerHardy/chronicle/chronicle-context-retriever",
+ "author": "ChandlerHardy",
+ "license": "mit",
+ "repo": "ChandlerHardy/chronicle",
+ "source_url": "https://github.com/ChandlerHardy/chronicle/tree/main/chronicle-skills/chronicle-context-retriever",
+ "raw_url": "https://raw.githubusercontent.com/ChandlerHardy/chronicle/main/chronicle-skills/chronicle-context-retriever/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

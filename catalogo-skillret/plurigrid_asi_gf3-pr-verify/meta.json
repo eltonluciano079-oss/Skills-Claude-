@@ -1,0 +1,15 @@
+{
+ "id": "879697ac-603c-4b7d-9080-67de8431eb60",
+ "name": "gf3-pr-verify",
+ "namespace": "@plurigrid/asi/gf3-pr-verify",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/gf3-pr-verify",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/gf3-pr-verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

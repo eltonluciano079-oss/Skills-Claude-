@@ -1,0 +1,15 @@
+{
+ "id": "c74e5215-6de6-46d1-8fb0-0d17de5a80ee",
+ "name": "prove-it",
+ "namespace": "@tkersey/dotfiles/prove-it",
+ "author": "tkersey",
+ "license": "mit",
+ "repo": "tkersey/dotfiles",
+ "source_url": "https://github.com/tkersey/dotfiles/tree/main/codex/skills/prove-it",
+ "raw_url": "https://raw.githubusercontent.com/tkersey/dotfiles/main/codex/skills/prove-it/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

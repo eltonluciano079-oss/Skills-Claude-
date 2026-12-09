@@ -1,0 +1,15 @@
+{
+ "id": "bf2436a8-18cf-4c9f-b9d0-24de0a308ef2",
+ "name": "b2c-slas",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-slas",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-slas",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-slas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

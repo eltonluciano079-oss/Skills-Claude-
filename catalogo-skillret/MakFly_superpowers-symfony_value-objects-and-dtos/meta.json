@@ -1,0 +1,15 @@
+{
+ "id": "75620634-bd03-420b-aa83-3a2812e50af7",
+ "name": "symfony:value-objects-and-dtos",
+ "namespace": "@MakFly/superpowers-symfony/value-objects-and-dtos",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/value-objects-and-dtos",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/value-objects-and-dtos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "78b50238-bd9c-495c-9b85-fe8ee839c4ca",
+ "name": "sap-odata-explorer",
+ "namespace": "@one-kash/sap-odata-explorer/SKILL.md",
+ "author": "one-kash",
+ "license": "mit",
+ "repo": "one-kash/sap-odata-explorer",
+ "source_url": "https://github.com/one-kash/sap-odata-explorer/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/one-kash/sap-odata-explorer/main/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

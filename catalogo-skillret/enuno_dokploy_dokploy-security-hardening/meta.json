@@ -1,0 +1,15 @@
+{
+ "id": "3d777332-fddc-44df-b7e3-8ce4567dc84b",
+ "name": "dokploy-security-hardening",
+ "namespace": "@enuno/dokploy/dokploy-security-hardening",
+ "author": "enuno",
+ "license": "apache-2.0",
+ "repo": "enuno/dokploy",
+ "source_url": "https://github.com/enuno/dokploy/tree/main/.claude/skills/dokploy-security-hardening",
+ "raw_url": "https://raw.githubusercontent.com/enuno/dokploy/main/.claude/skills/dokploy-security-hardening/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

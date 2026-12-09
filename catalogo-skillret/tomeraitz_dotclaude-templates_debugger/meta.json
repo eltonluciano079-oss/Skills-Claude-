@@ -1,0 +1,15 @@
+{
+ "id": "a1608477-2e5f-412e-8841-aa73e24e4f7d",
+ "name": "debugger",
+ "namespace": "@tomeraitz/dotclaude-templates/debugger",
+ "author": "tomeraitz",
+ "license": "mit",
+ "repo": "tomeraitz/dotclaude-templates",
+ "source_url": "https://github.com/tomeraitz/dotclaude-templates/tree/main/.claude/skills/debugger",
+ "raw_url": "https://raw.githubusercontent.com/tomeraitz/dotclaude-templates/main/.claude/skills/debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

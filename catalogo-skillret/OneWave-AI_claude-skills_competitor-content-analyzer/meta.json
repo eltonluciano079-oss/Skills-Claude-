@@ -1,0 +1,15 @@
+{
+ "id": "cb0894e2-07db-4876-ab1b-95351611d240",
+ "name": "competitor-content-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/competitor-content-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/competitor-content-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/competitor-content-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

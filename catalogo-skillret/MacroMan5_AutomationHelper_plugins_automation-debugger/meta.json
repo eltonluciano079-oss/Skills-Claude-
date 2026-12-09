@@ -1,0 +1,15 @@
+{
+ "id": "c027b801-bb33-49bc-a117-1bc964b47a07",
+ "name": "automation-debugger",
+ "namespace": "@MacroMan5/AutomationHelper_plugins/automation-debugger",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/AutomationHelper_plugins",
+ "source_url": "https://github.com/MacroMan5/AutomationHelper_plugins/tree/main/.claude/skills/automation-debugger",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/AutomationHelper_plugins/main/.claude/skills/automation-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

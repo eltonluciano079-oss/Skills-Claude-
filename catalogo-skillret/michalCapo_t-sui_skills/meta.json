@@ -1,0 +1,15 @@
+{
+ "id": "5325e442-2643-4f55-916d-88d51fa8d2f3",
+ "name": "t-sui",
+ "namespace": "@michalCapo/t-sui/skills",
+ "author": "michalCapo",
+ "license": "mit",
+ "repo": "michalCapo/t-sui",
+ "source_url": "https://github.com/michalCapo/t-sui/tree/master/docs/skills",
+ "raw_url": "https://raw.githubusercontent.com/michalCapo/t-sui/master/docs/skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

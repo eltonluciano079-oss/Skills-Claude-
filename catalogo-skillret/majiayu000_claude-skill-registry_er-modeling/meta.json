@@ -1,0 +1,15 @@
+{
+ "id": "0081466c-5cd2-478c-b144-1e2e8ff1853c",
+ "name": "er-modeling",
+ "namespace": "@majiayu000/claude-skill-registry/er-modeling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/er-modeling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/er-modeling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

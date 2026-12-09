@@ -1,0 +1,15 @@
+{
+ "id": "a571dc39-3269-4e70-b07c-aabdc576e1a1",
+ "name": "Communication Templates",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/communication-templates",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/41-incident-management/communication-templates",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/41-incident-management/communication-templates/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

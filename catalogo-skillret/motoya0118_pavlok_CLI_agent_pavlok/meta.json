@@ -1,0 +1,15 @@
+{
+ "id": "a49153d8-fd02-426f-967e-24e3f49e0b8a",
+ "name": "pavlok",
+ "namespace": "@motoya0118/pavlok_CLI_agent/pavlok",
+ "author": "motoya0118",
+ "license": "apache-2.0",
+ "repo": "motoya0118/pavlok_CLI_agent",
+ "source_url": "https://github.com/motoya0118/pavlok_CLI_agent/tree/main/.codex/skills/pavlok",
+ "raw_url": "https://raw.githubusercontent.com/motoya0118/pavlok_CLI_agent/main/.codex/skills/pavlok/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

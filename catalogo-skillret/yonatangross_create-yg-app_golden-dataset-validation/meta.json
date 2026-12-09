@@ -1,0 +1,15 @@
+{
+ "id": "6ef9a0b7-2667-469e-9b38-8319aeab4134",
+ "name": "golden-dataset-validation",
+ "namespace": "@yonatangross/create-yg-app/golden-dataset-validation",
+ "author": "yonatangross",
+ "license": "mit",
+ "repo": "yonatangross/create-yg-app",
+ "source_url": "https://github.com/yonatangross/create-yg-app/tree/main/.claude/skills/golden-dataset-validation",
+ "raw_url": "https://raw.githubusercontent.com/yonatangross/create-yg-app/main/.claude/skills/golden-dataset-validation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "review",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

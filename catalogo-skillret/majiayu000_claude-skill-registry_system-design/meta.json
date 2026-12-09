@@ -1,0 +1,15 @@
+{
+ "id": "d208115c-446f-4ded-a5d6-6b70831d93ee",
+ "name": "system-design",
+ "namespace": "@majiayu000/claude-skill-registry/system-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/system-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/system-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

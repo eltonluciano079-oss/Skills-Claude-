@@ -1,0 +1,15 @@
+{
+ "id": "eaae15c6-4dd4-4dc7-9eb7-b92f923eae8e",
+ "name": "assisting-reverse-engineering",
+ "namespace": "@waiwai24/BinaryX-Agent/assisting-reverse-engineering",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/assisting-reverse-engineering",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/assisting-reverse-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

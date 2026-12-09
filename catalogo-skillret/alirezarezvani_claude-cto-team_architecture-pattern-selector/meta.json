@@ -1,0 +1,15 @@
+{
+ "id": "b5886e71-85e2-4dbf-85e1-a1dcccb64c19",
+ "name": "architecture-pattern-selector",
+ "namespace": "@alirezarezvani/claude-cto-team/architecture-pattern-selector",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/architecture-pattern-selector",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/architecture-pattern-selector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "aacf8c1b-2bd9-4b26-8f40-a03d38e202aa",
+ "name": "gpui-styling",
+ "namespace": "@geoffjay/claude-plugins/gpui-styling",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/rust-gpui-developer/skills/gpui-styling",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/rust-gpui-developer/skills/gpui-styling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

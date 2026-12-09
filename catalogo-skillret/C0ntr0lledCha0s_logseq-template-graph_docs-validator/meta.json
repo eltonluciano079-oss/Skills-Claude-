@@ -1,0 +1,15 @@
+{
+ "id": "a8c0c3ef-a8af-42b8-b0c8-4656ca789a62",
+ "name": "docs-validator",
+ "namespace": "@C0ntr0lledCha0s/logseq-template-graph/docs-validator",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/logseq-template-graph",
+ "source_url": "https://github.com/C0ntr0lledCha0s/logseq-template-graph/tree/main/.claude/skills/docs-validator",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/logseq-template-graph/main/.claude/skills/docs-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

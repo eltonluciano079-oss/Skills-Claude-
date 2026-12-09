@@ -1,0 +1,15 @@
+{
+ "id": "27911968-ea62-4a32-9158-073bfbb93719",
+ "name": "debug",
+ "namespace": "@sbusso/claude-system/debug",
+ "author": "sbusso",
+ "license": "mit",
+ "repo": "sbusso/claude-system",
+ "source_url": "https://github.com/sbusso/claude-system/tree/main/skills/debug",
+ "raw_url": "https://raw.githubusercontent.com/sbusso/claude-system/main/skills/debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

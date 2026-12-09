@@ -1,0 +1,15 @@
+{
+ "id": "6c57a86c-5e69-40d9-8e39-2dd6752e0667",
+ "name": "pulumi-go",
+ "namespace": "@dirien/claude-skills/pulumi-go",
+ "author": "dirien",
+ "license": "mit",
+ "repo": "dirien/claude-skills",
+ "source_url": "https://github.com/dirien/claude-skills/tree/main/pulumi-go",
+ "raw_url": "https://raw.githubusercontent.com/dirien/claude-skills/main/pulumi-go/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

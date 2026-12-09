@@ -1,0 +1,15 @@
+{
+ "id": "cbb38865-a2eb-4c79-95d4-9d73fefd89e0",
+ "name": "openscad",
+ "namespace": "@mitsuhiko/agent-stuff/openscad",
+ "author": "mitsuhiko",
+ "license": "apache-2.0",
+ "repo": "mitsuhiko/agent-stuff",
+ "source_url": "https://github.com/mitsuhiko/agent-stuff/tree/main/skills/openscad",
+ "raw_url": "https://raw.githubusercontent.com/mitsuhiko/agent-stuff/main/skills/openscad/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15bae328-bb42-4609-916b-c8b57ba2b081",
+ "name": "blog-to-linkedin",
+ "namespace": "@majiayu000/claude-skill-registry/blog-to-linkedin",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/blog-to-linkedin",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/blog-to-linkedin/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

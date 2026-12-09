@@ -1,0 +1,15 @@
+{
+ "id": "97930a95-8222-471f-a4dd-47f636793557",
+ "name": "eval-recipes-runner",
+ "namespace": "@rysweet/AzureHayMaker/eval-recipes-runner",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/eval-recipes-runner",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/eval-recipes-runner/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

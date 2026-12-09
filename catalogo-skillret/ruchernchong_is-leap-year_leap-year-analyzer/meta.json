@@ -1,0 +1,15 @@
+{
+ "id": "be82eaf8-3884-4d4f-a14a-b1acb4e47eda",
+ "name": "leap-year-analyzer",
+ "namespace": "@ruchernchong/is-leap-year/leap-year-analyzer",
+ "author": "ruchernchong",
+ "license": "mit",
+ "repo": "ruchernchong/is-leap-year",
+ "source_url": "https://github.com/ruchernchong/is-leap-year/tree/main/.claude/skills/leap-year-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/ruchernchong/is-leap-year/main/.claude/skills/leap-year-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

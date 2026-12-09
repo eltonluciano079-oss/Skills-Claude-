@@ -1,0 +1,15 @@
+{
+ "id": "dafc486e-3764-42be-a6d3-6ad1d68d8df2",
+ "name": "sop-product-launch",
+ "namespace": "@DNYoussef/ai-chrome-extension/sop-product-launch",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/sop-product-launch",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/sop-product-launch/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

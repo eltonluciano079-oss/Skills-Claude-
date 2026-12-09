@@ -1,0 +1,15 @@
+{
+ "id": "af9b50ee-d4d1-474f-b9c7-771f8377e4cd",
+ "name": "uimatch-compare",
+ "namespace": "@kosaki08/uimatch/uimatch-compare",
+ "author": "kosaki08",
+ "license": "mit",
+ "repo": "kosaki08/uimatch",
+ "source_url": "https://github.com/kosaki08/uimatch/tree/main/experiments/skills/uimatch-compare",
+ "raw_url": "https://raw.githubusercontent.com/kosaki08/uimatch/main/experiments/skills/uimatch-compare/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

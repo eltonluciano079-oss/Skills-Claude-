@@ -1,0 +1,15 @@
+{
+ "id": "65909576-a505-4a35-9d12-204ef5a50b38",
+ "name": "initial-value-problem",
+ "namespace": "@plurigrid/asi/initial-value-problem",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/initial-value-problem",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/initial-value-problem/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

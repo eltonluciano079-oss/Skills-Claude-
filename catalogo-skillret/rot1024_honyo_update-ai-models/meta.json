@@ -1,0 +1,15 @@
+{
+ "id": "d3e3ced8-23a5-49af-be03-2745b114f90d",
+ "name": "update-ai-models",
+ "namespace": "@rot1024/honyo/update-ai-models",
+ "author": "rot1024",
+ "license": "mit",
+ "repo": "rot1024/honyo",
+ "source_url": "https://github.com/rot1024/honyo/tree/main/.claude/skills/update-ai-models",
+ "raw_url": "https://raw.githubusercontent.com/rot1024/honyo/main/.claude/skills/update-ai-models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

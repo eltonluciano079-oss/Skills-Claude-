@@ -1,0 +1,15 @@
+{
+ "id": "f0b90a98-d617-4969-8450-5c42ab0e0aac",
+ "name": "ascii-design-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/ascii-design-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/ascii-design-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/ascii-design-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

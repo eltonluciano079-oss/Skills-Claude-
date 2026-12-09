@@ -1,0 +1,15 @@
+{
+ "id": "2848a4ac-b3f1-423c-90c9-b0ad3664a195",
+ "name": "transformers-convert",
+ "namespace": "@shunk031/dotfiles/convert-to-transformers",
+ "author": "shunk031",
+ "license": "mit",
+ "repo": "shunk031/dotfiles",
+ "source_url": "https://github.com/shunk031/dotfiles/tree/master/home/dot_config/claude/skills/convert-to-transformers",
+ "raw_url": "https://raw.githubusercontent.com/shunk031/dotfiles/master/home/dot_config/claude/skills/convert-to-transformers/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

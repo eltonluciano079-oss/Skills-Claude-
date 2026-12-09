@@ -1,0 +1,15 @@
+{
+ "id": "5d8f3481-da0e-4d4e-87cb-0baafcc2b1ba",
+ "name": "benno-style",
+ "namespace": "@bennoloeffler/maude-claude-vunds-plugins/benno-style",
+ "author": "bennoloeffler",
+ "license": "mit",
+ "repo": "bennoloeffler/maude-claude-vunds-plugins",
+ "source_url": "https://github.com/bennoloeffler/maude-claude-vunds-plugins/tree/main/plugins/linkedin-assistant/skills/benno-style",
+ "raw_url": "https://raw.githubusercontent.com/bennoloeffler/maude-claude-vunds-plugins/main/plugins/linkedin-assistant/skills/benno-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

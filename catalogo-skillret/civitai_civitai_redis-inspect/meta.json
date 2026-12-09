@@ -1,0 +1,15 @@
+{
+ "id": "aaaede50-f5f5-4cb0-89c4-7e0f2dc190cc",
+ "name": "redis-inspect",
+ "namespace": "@civitai/civitai/redis-inspect",
+ "author": "civitai",
+ "license": "apache-2.0",
+ "repo": "civitai/civitai",
+ "source_url": "https://github.com/civitai/civitai/tree/main/.claude/skills/redis-inspect",
+ "raw_url": "https://raw.githubusercontent.com/civitai/civitai/main/.claude/skills/redis-inspect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

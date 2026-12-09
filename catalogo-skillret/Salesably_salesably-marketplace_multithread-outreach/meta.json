@@ -1,0 +1,15 @@
+{
+ "id": "f6485b69-9034-446d-ab70-d48a46f044ab",
+ "name": "multithread-outreach",
+ "namespace": "@Salesably/salesably-marketplace/multithread-outreach",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/sales-skills/skills/multithread-outreach",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/sales-skills/skills/multithread-outreach/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

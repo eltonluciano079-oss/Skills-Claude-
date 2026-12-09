@@ -1,0 +1,15 @@
+{
+ "id": "33b833d7-7214-4271-9cad-1c3aac10cc1a",
+ "name": "architecture-design",
+ "namespace": "@vukhanhtruong/claude-rock/skills",
+ "author": "vukhanhtruong",
+ "license": "mit",
+ "repo": "vukhanhtruong/claude-rock",
+ "source_url": "https://github.com/vukhanhtruong/claude-rock/tree/main/plugins/architecture-design/skills",
+ "raw_url": "https://raw.githubusercontent.com/vukhanhtruong/claude-rock/main/plugins/architecture-design/skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6b576f4b-257e-4862-adee-55d58e956b7b",
+ "name": "cloudflare-zero-trust-access",
+ "namespace": "@secondsky/claude-skills/cloudflare-zero-trust-access",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-zero-trust-access/skills/cloudflare-zero-trust-access",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-zero-trust-access/skills/cloudflare-zero-trust-access/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

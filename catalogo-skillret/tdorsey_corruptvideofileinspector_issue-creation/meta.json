@@ -1,0 +1,15 @@
+{
+ "id": "d9b40c52-c2d4-41ce-a588-d77b35311136",
+ "name": "issue-creation",
+ "namespace": "@tdorsey/corruptvideofileinspector/issue-creation",
+ "author": "tdorsey",
+ "license": "mit",
+ "repo": "tdorsey/corruptvideofileinspector",
+ "source_url": "https://github.com/tdorsey/corruptvideofileinspector/tree/main/.github/skills/issue-creation",
+ "raw_url": "https://raw.githubusercontent.com/tdorsey/corruptvideofileinspector/main/.github/skills/issue-creation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

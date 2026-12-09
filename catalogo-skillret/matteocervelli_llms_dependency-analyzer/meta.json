@@ -1,0 +1,15 @@
+{
+ "id": "9c7ecfd2-e586-445c-bbe3-f5c7464d7258",
+ "name": "dependency-analyzer",
+ "namespace": "@matteocervelli/llms/dependency-analyzer",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/user-story-system/.claude/skills/dependency-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/user-story-system/.claude/skills/dependency-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

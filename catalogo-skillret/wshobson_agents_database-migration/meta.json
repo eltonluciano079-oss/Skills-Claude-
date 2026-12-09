@@ -1,0 +1,15 @@
+{
+ "id": "11e53205-d499-47ff-b1a2-9f7212dd3dbb",
+ "name": "database-migration",
+ "namespace": "@wshobson/agents/database-migration",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/framework-migration/skills/database-migration",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/framework-migration/skills/database-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "65d7cb67-778a-4fa9-851b-d3b903355d2e",
+ "name": "tdd-feature-development",
+ "namespace": "@dhughes/claude-marketplace/tdd-feature-development",
+ "author": "dhughes",
+ "license": "mit",
+ "repo": "dhughes/claude-marketplace",
+ "source_url": "https://github.com/dhughes/claude-marketplace/tree/main/plugins/tdd-feature-dev/skills/tdd-feature-development",
+ "raw_url": "https://raw.githubusercontent.com/dhughes/claude-marketplace/main/plugins/tdd-feature-dev/skills/tdd-feature-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

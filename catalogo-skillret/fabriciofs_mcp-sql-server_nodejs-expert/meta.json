@@ -1,0 +1,15 @@
+{
+ "id": "e9eb5fd9-c666-4c0e-8005-7f639fa85f1d",
+ "name": "nodejs-expert",
+ "namespace": "@fabriciofs/mcp-sql-server/nodejs-expert",
+ "author": "fabriciofs",
+ "license": "mit",
+ "repo": "fabriciofs/mcp-sql-server",
+ "source_url": "https://github.com/fabriciofs/mcp-sql-server/tree/main/.claude/skills/nodejs-expert",
+ "raw_url": "https://raw.githubusercontent.com/fabriciofs/mcp-sql-server/main/.claude/skills/nodejs-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

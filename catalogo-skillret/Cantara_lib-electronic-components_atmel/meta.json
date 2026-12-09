@@ -1,0 +1,15 @@
+{
+ "id": "3d32a9cd-3be7-41c6-9037-c73b0e25cb21",
+ "name": "atmel",
+ "namespace": "@Cantara/lib-electronic-components/atmel",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/atmel",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/atmel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

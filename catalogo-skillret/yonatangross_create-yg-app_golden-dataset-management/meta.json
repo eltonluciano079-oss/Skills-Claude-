@@ -1,0 +1,15 @@
+{
+ "id": "9c926c88-c156-4a81-b645-a058dafa1418",
+ "name": "golden-dataset-management",
+ "namespace": "@yonatangross/create-yg-app/golden-dataset-management",
+ "author": "yonatangross",
+ "license": "mit",
+ "repo": "yonatangross/create-yg-app",
+ "source_url": "https://github.com/yonatangross/create-yg-app/tree/main/.claude/skills/golden-dataset-management",
+ "raw_url": "https://raw.githubusercontent.com/yonatangross/create-yg-app/main/.claude/skills/golden-dataset-management/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

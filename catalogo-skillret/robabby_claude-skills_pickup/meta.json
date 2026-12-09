@@ -1,0 +1,15 @@
+{
+ "id": "05c78679-b55d-495e-b39b-cd93d159437a",
+ "name": "pickup",
+ "namespace": "@robabby/claude-skills/pickup",
+ "author": "robabby",
+ "license": "mit",
+ "repo": "robabby/claude-skills",
+ "source_url": "https://github.com/robabby/claude-skills/tree/main/skills/pickup",
+ "raw_url": "https://raw.githubusercontent.com/robabby/claude-skills/main/skills/pickup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

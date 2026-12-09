@@ -1,0 +1,15 @@
+{
+ "id": "55931d78-dcf2-4878-b0bd-872c835653ae",
+ "name": "tailwindcss-effects",
+ "namespace": "@fusengine/agents/tailwindcss-effects",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-effects",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-effects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

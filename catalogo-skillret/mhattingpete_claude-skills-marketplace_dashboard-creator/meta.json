@@ -1,0 +1,15 @@
+{
+ "id": "99e2c4c3-ff12-4183-8be8-f5280b14fe81",
+ "name": "dashboard-creator",
+ "namespace": "@mhattingpete/claude-skills-marketplace/dashboard-creator",
+ "author": "mhattingpete",
+ "license": "apache-2.0",
+ "repo": "mhattingpete/claude-skills-marketplace",
+ "source_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/visual-documentation-plugin/skills/dashboard-creator",
+ "raw_url": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/visual-documentation-plugin/skills/dashboard-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

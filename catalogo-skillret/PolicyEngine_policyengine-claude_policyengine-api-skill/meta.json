@@ -1,0 +1,15 @@
+{
+ "id": "3352a4d2-a1fa-4a91-bb3b-1876ac772b56",
+ "name": "policyengine-api",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-api-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/tools-and-apis/policyengine-api-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/tools-and-apis/policyengine-api-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

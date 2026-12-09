@@ -1,0 +1,15 @@
+{
+ "id": "8d10a5f3-e0f1-4b55-b485-5a82a780d972",
+ "name": "discover-plt",
+ "namespace": "@majiayu000/claude-skill-registry/discover-plt",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/discover-plt",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/discover-plt/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "64e09d54-a8f9-4f27-92ec-67e48a8e83d5",
+ "name": "CERN Detector UI",
+ "namespace": "@majiayu000/claude-skill-registry/cern-detector-ui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/cern-detector-ui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/cern-detector-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

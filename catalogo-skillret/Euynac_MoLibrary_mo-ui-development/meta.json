@@ -1,0 +1,15 @@
+{
+ "id": "8466b29a-b467-49e5-b620-49edeadd6659",
+ "name": "MoLibrary UI Development",
+ "namespace": "@Euynac/MoLibrary/mo-ui-development",
+ "author": "Euynac",
+ "license": "mit",
+ "repo": "Euynac/MoLibrary",
+ "source_url": "https://github.com/Euynac/MoLibrary/tree/dev/.claude/skills/mo-ui-development",
+ "raw_url": "https://raw.githubusercontent.com/Euynac/MoLibrary/dev/.claude/skills/mo-ui-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

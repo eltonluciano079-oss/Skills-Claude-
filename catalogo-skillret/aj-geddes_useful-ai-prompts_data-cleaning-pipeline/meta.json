@@ -1,0 +1,15 @@
+{
+ "id": "83a88454-e86f-4955-92b4-6a1446da0237",
+ "name": "Data Cleaning Pipeline",
+ "namespace": "@aj-geddes/useful-ai-prompts/data-cleaning-pipeline",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/data-cleaning-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/data-cleaning-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

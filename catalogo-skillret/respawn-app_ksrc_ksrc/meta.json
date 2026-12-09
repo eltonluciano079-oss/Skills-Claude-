@@ -1,0 +1,15 @@
+{
+ "id": "a047574d-6f8a-418e-a5ed-a47f7de66701",
+ "name": "ksrc",
+ "namespace": "@respawn-app/ksrc/ksrc",
+ "author": "respawn-app",
+ "license": "apache-2.0",
+ "repo": "respawn-app/ksrc",
+ "source_url": "https://github.com/respawn-app/ksrc/tree/main/skills/ksrc",
+ "raw_url": "https://raw.githubusercontent.com/respawn-app/ksrc/main/skills/ksrc/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

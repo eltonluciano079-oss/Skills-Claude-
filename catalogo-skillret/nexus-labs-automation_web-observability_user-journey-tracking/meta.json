@@ -1,0 +1,15 @@
+{
+ "id": "f79b8743-5ad6-4fa4-8723-1d81479fce98",
+ "name": "user-journey-tracking",
+ "namespace": "@nexus-labs-automation/web-observability/user-journey-tracking",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/user-journey-tracking",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/user-journey-tracking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

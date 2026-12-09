@@ -1,0 +1,15 @@
+{
+ "id": "7c53cb55-c593-46d8-b740-7795e59aa65c",
+ "name": "changelog",
+ "namespace": "@corv89/shannot/changelog",
+ "author": "corv89",
+ "license": "apache-2.0",
+ "repo": "corv89/shannot",
+ "source_url": "https://github.com/corv89/shannot/tree/main/.claude/skills/changelog",
+ "raw_url": "https://raw.githubusercontent.com/corv89/shannot/main/.claude/skills/changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

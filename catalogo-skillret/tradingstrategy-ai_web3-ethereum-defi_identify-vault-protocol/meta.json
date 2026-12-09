@@ -1,0 +1,15 @@
+{
+ "id": "c713e251-5c9f-411f-ab66-3b740a07bba6",
+ "name": "Identify vault protocol",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/identify-vault-protocol",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/identify-vault-protocol",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/identify-vault-protocol/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fe88928a-868b-493e-a6ce-268999677e84",
+ "name": "lcp-wysiwid-spec",
+ "namespace": "@YusukeShimizu/lightning-compute-protocol/lcp-wysiwid-spec",
+ "author": "YusukeShimizu",
+ "license": "mit",
+ "repo": "YusukeShimizu/lightning-compute-protocol",
+ "source_url": "https://github.com/YusukeShimizu/lightning-compute-protocol/tree/main/.codex/skills/lcp-wysiwid-spec",
+ "raw_url": "https://raw.githubusercontent.com/YusukeShimizu/lightning-compute-protocol/main/.codex/skills/lcp-wysiwid-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

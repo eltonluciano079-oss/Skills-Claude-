@@ -1,0 +1,15 @@
+{
+ "id": "41b07766-6e4d-4f22-9a83-f0b71c829273",
+ "name": "code-reuse-enforcement",
+ "namespace": "@majiayu000/claude-skill-registry/code-reuse-enforcement",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/code-reuse-enforcement",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/code-reuse-enforcement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

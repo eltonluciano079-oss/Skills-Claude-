@@ -1,0 +1,15 @@
+{
+ "id": "1c4488f7-0c59-4ce1-8bb8-8af4732ae74f",
+ "name": "claudish-usage",
+ "namespace": "@MadAppGang/claude-code/claudish-usage",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/frontend/skills/claudish-usage",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/frontend/skills/claudish-usage/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

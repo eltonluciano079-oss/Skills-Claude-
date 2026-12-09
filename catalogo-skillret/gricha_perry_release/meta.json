@@ -1,0 +1,15 @@
+{
+ "id": "52e95872-da5d-4375-aed8-ae393bd5ead2",
+ "name": "release",
+ "namespace": "@gricha/perry/release",
+ "author": "gricha",
+ "license": "mit",
+ "repo": "gricha/perry",
+ "source_url": "https://github.com/gricha/perry/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/gricha/perry/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

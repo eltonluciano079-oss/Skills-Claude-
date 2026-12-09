@@ -1,0 +1,15 @@
+{
+ "id": "4b6aadfa-2dd3-4d85-8a9f-77d8814fe068",
+ "name": "analyze-performance",
+ "namespace": "@teradata-labs/claude-cookbooks/analyze-performance",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/operations/workloadmanagement/optimization/analyze-performance",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/operations/workloadmanagement/optimization/analyze-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

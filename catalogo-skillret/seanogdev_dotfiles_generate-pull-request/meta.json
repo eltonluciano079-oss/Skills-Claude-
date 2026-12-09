@@ -1,0 +1,15 @@
+{
+ "id": "331d4042-bbe3-4e2b-9868-c615954197f2",
+ "name": "generate-pull-request",
+ "namespace": "@seanogdev/dotfiles/generate-pull-request",
+ "author": "seanogdev",
+ "license": "mit",
+ "repo": "seanogdev/dotfiles",
+ "source_url": "https://github.com/seanogdev/dotfiles/tree/main/.claude/skills/generate-pull-request",
+ "raw_url": "https://raw.githubusercontent.com/seanogdev/dotfiles/main/.claude/skills/generate-pull-request/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

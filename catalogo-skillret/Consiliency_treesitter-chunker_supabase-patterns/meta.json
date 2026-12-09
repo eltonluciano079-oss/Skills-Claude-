@@ -1,0 +1,15 @@
+{
+ "id": "d5590889-d441-4fa9-b443-01b411c6c3fc",
+ "name": "supabase-patterns",
+ "namespace": "@Consiliency/treesitter-chunker/supabase-patterns",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/supabase-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/supabase-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

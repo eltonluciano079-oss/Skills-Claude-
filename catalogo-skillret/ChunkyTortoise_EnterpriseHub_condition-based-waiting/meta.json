@@ -1,0 +1,15 @@
+{
+ "id": "bb9d8ee4-9268-425c-b64b-6339073181e2",
+ "name": "Condition-Based Waiting",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/condition-based-waiting",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/testing/condition-based-waiting",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/testing/condition-based-waiting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

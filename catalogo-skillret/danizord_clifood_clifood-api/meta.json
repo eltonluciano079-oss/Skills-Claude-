@@ -1,0 +1,15 @@
+{
+ "id": "871938e5-f9a7-41db-b418-f5c51cbd7841",
+ "name": "clifood-api",
+ "namespace": "@danizord/clifood/clifood-api",
+ "author": "danizord",
+ "license": "mit",
+ "repo": "danizord/clifood",
+ "source_url": "https://github.com/danizord/clifood/tree/main/skills/clifood-api",
+ "raw_url": "https://raw.githubusercontent.com/danizord/clifood/main/skills/clifood-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4edde82c-3c58-41f5-b30c-5b81f5cc28b2",
+ "name": "wp-migrate",
+ "namespace": "@BWBama85/wp-migrate.sh/wp-migrate",
+ "author": "BWBama85",
+ "license": "mit",
+ "repo": "BWBama85/wp-migrate.sh",
+ "source_url": "https://github.com/BWBama85/wp-migrate.sh/tree/main/.claude/skills/wp-migrate",
+ "raw_url": "https://raw.githubusercontent.com/BWBama85/wp-migrate.sh/main/.claude/skills/wp-migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

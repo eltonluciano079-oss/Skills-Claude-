@@ -1,0 +1,15 @@
+{
+ "id": "4f7ed003-2c5e-4d20-ad1e-04054b24cbca",
+ "name": "deciduous",
+ "namespace": "@imrellx/jellybeans-obsidian/deciduous",
+ "author": "imrellx",
+ "license": "mit",
+ "repo": "imrellx/jellybeans-obsidian",
+ "source_url": "https://github.com/imrellx/jellybeans-obsidian/tree/main/.claude/skills/deciduous",
+ "raw_url": "https://raw.githubusercontent.com/imrellx/jellybeans-obsidian/main/.claude/skills/deciduous/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

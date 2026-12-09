@@ -1,0 +1,15 @@
+{
+ "id": "9e061499-81d7-44da-af65-eb6760923248",
+ "name": "python",
+ "namespace": "@kprsnt2/MyLocalCLI/python",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/python",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f6530f5-01bf-4247-b3b2-797cc142cac8",
+ "name": "angular-material",
+ "namespace": "@majiayu000/claude-skill-registry/angular-material",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/angular-material",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/angular-material/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

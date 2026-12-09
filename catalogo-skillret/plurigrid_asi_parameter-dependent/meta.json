@@ -1,0 +1,15 @@
+{
+ "id": "2d214e81-d34a-4cae-8a9c-3a34ab2e0964",
+ "name": "parameter-dependent",
+ "namespace": "@plurigrid/asi/parameter-dependent",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/parameter-dependent",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/parameter-dependent/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

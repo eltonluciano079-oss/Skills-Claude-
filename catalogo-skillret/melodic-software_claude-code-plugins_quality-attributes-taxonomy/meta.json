@@ -1,0 +1,15 @@
+{
+ "id": "948dca78-f6d6-4f87-9357-c4bd105db1c6",
+ "name": "quality-attributes-taxonomy",
+ "namespace": "@melodic-software/claude-code-plugins/quality-attributes-taxonomy",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/quality-attributes-taxonomy",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/quality-attributes-taxonomy/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

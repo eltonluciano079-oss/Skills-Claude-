@@ -1,0 +1,15 @@
+{
+ "id": "a598dcb1-2651-4c00-8c18-bc2ffd0aea84",
+ "name": "document-generation-pdf",
+ "namespace": "@erichowens/some_claude_skills/document-generation-pdf",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/document-generation-pdf",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/document-generation-pdf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

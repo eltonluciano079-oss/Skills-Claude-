@@ -1,0 +1,15 @@
+{
+ "id": "ac03bd5b-b3af-47c6-8d60-8210a40ba165",
+ "name": "technical-design-doc",
+ "namespace": "@majiayu000/claude-skill-registry/technical-design-doc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/technical-design-doc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/technical-design-doc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

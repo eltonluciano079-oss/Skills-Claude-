@@ -1,0 +1,15 @@
+{
+ "id": "e384cee0-9c4e-48be-b9cb-cf3de3c846ed",
+ "name": "plan-generator",
+ "namespace": "@bfreis/claude-mart/plan-generator",
+ "author": "bfreis",
+ "license": "mit",
+ "repo": "bfreis/claude-mart",
+ "source_url": "https://github.com/bfreis/claude-mart/tree/master/plugins/plan-exec/skills/plan-generator",
+ "raw_url": "https://raw.githubusercontent.com/bfreis/claude-mart/master/plugins/plan-exec/skills/plan-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

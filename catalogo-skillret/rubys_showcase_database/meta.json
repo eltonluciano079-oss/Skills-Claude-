@@ -1,0 +1,15 @@
+{
+ "id": "a6827e51-a276-4c56-b536-9abad6bf2bf2",
+ "name": "database",
+ "namespace": "@rubys/showcase/database",
+ "author": "rubys",
+ "license": "mit",
+ "repo": "rubys/showcase",
+ "source_url": "https://github.com/rubys/showcase/tree/main/.claude/skills/database",
+ "raw_url": "https://raw.githubusercontent.com/rubys/showcase/main/.claude/skills/database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "33d38b4a-55a1-43da-950d-7dfbbd983e49",
+ "name": "harness-mcp",
+ "namespace": "@Lobbi-Docs/claude/harness-mcp",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/jira-orchestrator/skills/harness-mcp",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/jira-orchestrator/skills/harness-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

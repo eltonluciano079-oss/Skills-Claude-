@@ -1,0 +1,15 @@
+{
+ "id": "3345b57b-aa43-4528-979b-e5b1695b7e70",
+ "name": "codereview-config",
+ "namespace": "@xinbenlv/codereview-skills/codereview-config",
+ "author": "xinbenlv",
+ "license": "mit",
+ "repo": "xinbenlv/codereview-skills",
+ "source_url": "https://github.com/xinbenlv/codereview-skills/tree/main/skills/codereview-config",
+ "raw_url": "https://raw.githubusercontent.com/xinbenlv/codereview-skills/main/skills/codereview-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

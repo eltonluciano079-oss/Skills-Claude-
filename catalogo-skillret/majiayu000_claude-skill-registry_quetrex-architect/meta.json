@@ -1,0 +1,15 @@
+{
+ "id": "fd7556ae-c023-45f3-9630-cceebfcd29f4",
+ "name": "quetrex-architect",
+ "namespace": "@majiayu000/claude-skill-registry/quetrex-architect",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/quetrex-architect",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/quetrex-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

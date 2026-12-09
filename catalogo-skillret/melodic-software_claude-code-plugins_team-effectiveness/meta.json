@@ -1,0 +1,15 @@
+{
+ "id": "2cb2bde0-621c-4531-997a-91fc96d728c5",
+ "name": "team-effectiveness",
+ "namespace": "@melodic-software/claude-code-plugins/team-effectiveness",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/team-effectiveness",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/team-effectiveness/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

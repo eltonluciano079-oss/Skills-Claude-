@@ -1,0 +1,15 @@
+{
+ "id": "c253652c-b570-476d-ae04-7e618053c844",
+ "name": "team-chemistry-evaluator",
+ "namespace": "@OneWave-AI/claude-skills/team-chemistry-evaluator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/team-chemistry-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/team-chemistry-evaluator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8fb86ced-cb27-4849-890b-bd524d650fad",
+ "name": "dual-channel-watchexec-notifications",
+ "namespace": "@terrylica/cc-skills/dual-channel-watchexec",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/devops-tools/skills/dual-channel-watchexec",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/devops-tools/skills/dual-channel-watchexec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

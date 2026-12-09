@@ -1,0 +1,15 @@
+{
+ "id": "7aa633f5-a3dd-418e-bf5a-6942851fba77",
+ "name": "actix-web",
+ "namespace": "@TerminalSkills/skills/actix-web",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/actix-web",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/actix-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "213a6818-cebc-4ae2-87a9-70987fc9d1f9",
+ "name": "agent-orchestration-improve-agent",
+ "namespace": "@rmyndharis/antigravity-skill-vault/agent-orchestration-improve-agent",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skill-vault",
+ "source_url": "https://github.com/rmyndharis/antigravity-skill-vault/tree/main/skills/agent-orchestration-improve-agent",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skill-vault/main/skills/agent-orchestration-improve-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

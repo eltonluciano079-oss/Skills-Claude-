@@ -1,0 +1,15 @@
+{
+ "id": "94e900d1-3a7c-49da-bb0e-f6b9ebb50023",
+ "name": "parse-bank-statement-pdf",
+ "namespace": "@houfu/lavender-ledger/pdf_parsing",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/lavender-ledger",
+ "source_url": "https://github.com/houfu/lavender-ledger/tree/main/skills/pdf_parsing",
+ "raw_url": "https://raw.githubusercontent.com/houfu/lavender-ledger/main/skills/pdf_parsing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

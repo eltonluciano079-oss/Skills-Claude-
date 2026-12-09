@@ -1,0 +1,15 @@
+{
+ "id": "abe7fa11-79cd-4efb-b893-c7af3b206e50",
+ "name": "airflow",
+ "namespace": "@TerminalSkills/skills/airflow",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/airflow",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/airflow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

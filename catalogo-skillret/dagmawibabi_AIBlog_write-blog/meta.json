@@ -1,0 +1,15 @@
+{
+ "id": "f91f68fc-abc0-4fdc-bb4b-805472f7d886",
+ "name": "write-blog",
+ "namespace": "@dagmawibabi/AIBlog/write-blog",
+ "author": "dagmawibabi",
+ "license": "mit",
+ "repo": "dagmawibabi/AIBlog",
+ "source_url": "https://github.com/dagmawibabi/AIBlog/tree/main/.opencode/skill/write-blog",
+ "raw_url": "https://raw.githubusercontent.com/dagmawibabi/AIBlog/main/.opencode/skill/write-blog/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

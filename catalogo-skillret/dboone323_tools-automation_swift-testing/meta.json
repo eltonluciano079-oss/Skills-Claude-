@@ -1,0 +1,15 @@
+{
+ "id": "0ddc4d6d-699e-49ff-9f37-9da6c42c358d",
+ "name": "swift-testing",
+ "namespace": "@dboone323/tools-automation/swift-testing",
+ "author": "dboone323",
+ "license": "mit",
+ "repo": "dboone323/tools-automation",
+ "source_url": "https://github.com/dboone323/tools-automation/tree/main/.gemini/skills/swift-testing",
+ "raw_url": "https://raw.githubusercontent.com/dboone323/tools-automation/main/.gemini/skills/swift-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "mobile"
+}

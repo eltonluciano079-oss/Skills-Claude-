@@ -1,0 +1,15 @@
+{
+ "id": "8b7ca1fc-8ffa-4c7f-9111-5c04784e7817",
+ "name": "Knack Goal Tracker",
+ "namespace": "@majiayu000/claude-skill-registry/knack-goal-tracker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/knack-goal-tracker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/knack-goal-tracker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

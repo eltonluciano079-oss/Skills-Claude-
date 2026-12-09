@@ -1,0 +1,15 @@
+{
+ "id": "1fa3f28e-152a-4700-927e-e13ae273c0e7",
+ "name": "helm-chart-development",
+ "namespace": "@laurigates/claude-plugins/helm-chart-development",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/kubernetes-plugin/skills/helm-chart-development",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/kubernetes-plugin/skills/helm-chart-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

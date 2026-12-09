@@ -1,0 +1,15 @@
+{
+ "id": "5ce00bed-42b2-4ea0-9369-c09284c74501",
+ "name": "fiftyone-model-evaluation",
+ "namespace": "@voxel51/fiftyone-skills/fiftyone-model-evaluation",
+ "author": "voxel51",
+ "license": "apache-2.0",
+ "repo": "voxel51/fiftyone-skills",
+ "source_url": "https://github.com/voxel51/fiftyone-skills/tree/main/skills/fiftyone-model-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/voxel51/fiftyone-skills/main/skills/fiftyone-model-evaluation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

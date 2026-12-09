@@ -1,0 +1,15 @@
+{
+ "id": "e5ce98c4-f102-4b09-a084-54c4bf36df21",
+ "name": "git-commit-pro",
+ "namespace": "@TerminalSkills/skills/git-commit-pro",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/git-commit-pro",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/git-commit-pro/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

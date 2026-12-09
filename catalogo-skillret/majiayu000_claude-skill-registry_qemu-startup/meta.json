@@ -1,0 +1,15 @@
+{
+ "id": "5d38f4dc-c41c-4204-b130-8d9b37538620",
+ "name": "qemu-startup",
+ "namespace": "@majiayu000/claude-skill-registry/qemu-startup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/qemu-startup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/qemu-startup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

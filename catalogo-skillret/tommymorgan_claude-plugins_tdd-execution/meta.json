@@ -1,0 +1,15 @@
+{
+ "id": "bea0017d-3087-4bff-bc2e-08f5fd0e303f",
+ "name": "tdd-execution",
+ "namespace": "@tommymorgan/claude-plugins/tdd-execution",
+ "author": "tommymorgan",
+ "license": "mit",
+ "repo": "tommymorgan/claude-plugins",
+ "source_url": "https://github.com/tommymorgan/claude-plugins/tree/main/tommymorgan/planning/skills/tdd-execution",
+ "raw_url": "https://raw.githubusercontent.com/tommymorgan/claude-plugins/main/tommymorgan/planning/skills/tdd-execution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

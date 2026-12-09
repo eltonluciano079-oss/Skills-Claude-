@@ -1,0 +1,15 @@
+{
+ "id": "afe11490-f97f-4770-a997-569d3e071325",
+ "name": "fix-bug-pr",
+ "namespace": "@graysurf/codex-kit/fix-bug-pr",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/automation/fix-bug-pr",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/automation/fix-bug-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

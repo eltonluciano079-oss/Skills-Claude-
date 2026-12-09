@@ -1,0 +1,15 @@
+{
+ "id": "7ebd944b-28d2-4b5e-8d81-fa2995ebcf7f",
+ "name": "proof-architect",
+ "namespace": "@Data-Wise/claude-plugins/proof-architect",
+ "author": "Data-Wise",
+ "license": "mit",
+ "repo": "Data-Wise/claude-plugins",
+ "source_url": "https://github.com/Data-Wise/claude-plugins/tree/main/statistical-research/skills/mathematical/proof-architect",
+ "raw_url": "https://raw.githubusercontent.com/Data-Wise/claude-plugins/main/statistical-research/skills/mathematical/proof-architect/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

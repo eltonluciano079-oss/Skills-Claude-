@@ -1,0 +1,15 @@
+{
+ "id": "6803a352-5d47-404e-97a1-41127d373c16",
+ "name": "Create Jira Feature",
+ "namespace": "@openshift-eng/ai-helpers/create-feature",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/create-feature",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/create-feature/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

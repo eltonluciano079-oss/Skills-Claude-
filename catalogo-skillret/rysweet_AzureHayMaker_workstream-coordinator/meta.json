@@ -1,0 +1,15 @@
+{
+ "id": "9af72569-89aa-4822-a75a-18cff54d7f00",
+ "name": "workstream-coordinator",
+ "namespace": "@rysweet/AzureHayMaker/workstream-coordinator",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/workstream-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/workstream-coordinator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

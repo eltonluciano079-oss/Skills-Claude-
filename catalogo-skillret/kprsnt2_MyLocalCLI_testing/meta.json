@@ -1,0 +1,15 @@
+{
+ "id": "b92fcc19-ba82-45fd-b026-58fcd757fd37",
+ "name": "testing",
+ "namespace": "@kprsnt2/MyLocalCLI/testing",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/testing",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

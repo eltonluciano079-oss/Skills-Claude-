@@ -1,0 +1,15 @@
+{
+ "id": "f89eeb3e-791a-44c5-a801-874750897609",
+ "name": "hook-development",
+ "namespace": "@basher83/lunar-claude/hook-development",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/meta/plugin-dev/skills/hook-development",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/meta/plugin-dev/skills/hook-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1901a814-ea26-4684-8e33-c3e0be1bb58d",
+ "name": "smart-commit",
+ "namespace": "@vicc/smart-commit/smart-commit",
+ "author": "vicc",
+ "license": "mit",
+ "repo": "vicc/smart-commit",
+ "source_url": "https://github.com/vicc/smart-commit/tree/main/skills/public/smart-commit",
+ "raw_url": "https://raw.githubusercontent.com/vicc/smart-commit/main/skills/public/smart-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

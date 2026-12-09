@@ -1,0 +1,15 @@
+{
+ "id": "cff474b0-9d0b-415e-90ca-6e07a3532b92",
+ "name": "railway-service",
+ "namespace": "@davila7/claude-code-templates/service",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/railway/service",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/railway/service/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

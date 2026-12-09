@@ -1,0 +1,15 @@
+{
+ "id": "f4160445-1363-49fa-893b-4be519a13d36",
+ "name": "highlight-reel-scripter",
+ "namespace": "@OneWave-AI/claude-skills/highlight-reel-scripter",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/highlight-reel-scripter",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/highlight-reel-scripter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

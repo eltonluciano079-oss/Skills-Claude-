@@ -1,0 +1,15 @@
+{
+ "id": "3c239817-2053-4996-9102-33ffe24e8457",
+ "name": "dynamic-sufficiency",
+ "namespace": "@plurigrid/asi/dynamic-sufficiency",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/dynamic-sufficiency",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/dynamic-sufficiency/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

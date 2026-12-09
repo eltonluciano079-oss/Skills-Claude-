@@ -1,0 +1,15 @@
+{
+ "id": "a57cf316-15e1-4dd7-8340-0b74bce9b5b3",
+ "name": "bg-remover",
+ "namespace": "@yemyat/background-remover-agent-skill/SKILL.md",
+ "author": "yemyat",
+ "license": "mit",
+ "repo": "yemyat/background-remover-agent-skill",
+ "source_url": "https://github.com/yemyat/background-remover-agent-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/yemyat/background-remover-agent-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

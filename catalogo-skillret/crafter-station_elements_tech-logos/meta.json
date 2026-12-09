@@ -1,0 +1,15 @@
+{
+ "id": "9492bb2c-3dbd-44c2-8601-883677910b41",
+ "name": "tech-logos",
+ "namespace": "@crafter-station/elements/tech-logos",
+ "author": "crafter-station",
+ "license": "mit",
+ "repo": "crafter-station/elements",
+ "source_url": "https://github.com/crafter-station/elements/tree/main/.claude/skills/tech-logos",
+ "raw_url": "https://raw.githubusercontent.com/crafter-station/elements/main/.claude/skills/tech-logos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

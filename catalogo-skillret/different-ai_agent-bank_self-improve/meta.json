@@ -1,0 +1,15 @@
+{
+ "id": "709089f7-26ae-4ad9-befa-9be90e996d7a",
+ "name": "self-improve",
+ "namespace": "@different-ai/agent-bank/self-improve",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/self-improve",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/self-improve/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

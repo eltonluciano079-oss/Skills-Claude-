@@ -1,0 +1,15 @@
+{
+ "id": "0344b9f4-de0f-4acf-97ea-32d555beb23b",
+ "name": "editing-assistant",
+ "namespace": "@majiayu000/claude-skill-registry/editing-assistant",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/editing-assistant",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/editing-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

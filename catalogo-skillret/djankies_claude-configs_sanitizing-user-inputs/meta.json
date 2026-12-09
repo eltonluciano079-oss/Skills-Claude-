@@ -1,0 +1,15 @@
+{
+ "id": "a63e00ab-84fe-4075-a9a8-6a458a4b3ecb",
+ "name": "sanitizing-user-inputs",
+ "namespace": "@djankies/claude-configs/sanitizing-user-inputs",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/sanitizing-user-inputs",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/sanitizing-user-inputs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

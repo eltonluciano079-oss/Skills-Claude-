@@ -1,0 +1,15 @@
+{
+ "id": "db7a47cb-e5c9-49ed-987f-a8d1e15ed3ed",
+ "name": "commit-prepare",
+ "namespace": "@ByronWilliamsCPA/template-sample/commit-prepare",
+ "author": "ByronWilliamsCPA",
+ "license": "mit",
+ "repo": "ByronWilliamsCPA/template-sample",
+ "source_url": "https://github.com/ByronWilliamsCPA/template-sample/tree/main/.claude/skills/commit-prepare",
+ "raw_url": "https://raw.githubusercontent.com/ByronWilliamsCPA/template-sample/main/.claude/skills/commit-prepare/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

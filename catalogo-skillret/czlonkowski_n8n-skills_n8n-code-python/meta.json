@@ -1,0 +1,15 @@
+{
+ "id": "c2fa6ca6-2d66-4832-a469-cd4140a7de95",
+ "name": "n8n-code-python",
+ "namespace": "@czlonkowski/n8n-skills/n8n-code-python",
+ "author": "czlonkowski",
+ "license": "mit",
+ "repo": "czlonkowski/n8n-skills",
+ "source_url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-python",
+ "raw_url": "https://raw.githubusercontent.com/czlonkowski/n8n-skills/main/skills/n8n-code-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

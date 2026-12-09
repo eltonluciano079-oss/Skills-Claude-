@@ -1,0 +1,15 @@
+{
+ "id": "24d1130b-fca6-4733-b4c8-96d23552726c",
+ "name": "Library Content Preprocessor",
+ "namespace": "@cmfunderburk/speedreader/library-preprocessor",
+ "author": "cmfunderburk",
+ "license": "apache-2.0",
+ "repo": "cmfunderburk/speedreader",
+ "source_url": "https://github.com/cmfunderburk/speedreader/tree/main/.claude/skills/library-preprocessor",
+ "raw_url": "https://raw.githubusercontent.com/cmfunderburk/speedreader/main/.claude/skills/library-preprocessor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "data_ml"
+}

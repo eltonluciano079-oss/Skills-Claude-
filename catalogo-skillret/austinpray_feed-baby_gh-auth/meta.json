@@ -1,0 +1,15 @@
+{
+ "id": "f4febda3-7b07-4c39-84d9-58e6eb61be1c",
+ "name": "gh-auth",
+ "namespace": "@austinpray/feed-baby/gh-auth",
+ "author": "austinpray",
+ "license": "mit",
+ "repo": "austinpray/feed-baby",
+ "source_url": "https://github.com/austinpray/feed-baby/tree/master/.claude/skills/gh-auth",
+ "raw_url": "https://raw.githubusercontent.com/austinpray/feed-baby/master/.claude/skills/gh-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

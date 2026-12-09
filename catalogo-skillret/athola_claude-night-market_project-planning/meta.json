@@ -1,0 +1,15 @@
+{
+ "id": "87a4215d-7db7-490e-9cd6-5016e44fa124",
+ "name": "project-planning",
+ "namespace": "@athola/claude-night-market/project-planning",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/attune/skills/project-planning",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/attune/skills/project-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

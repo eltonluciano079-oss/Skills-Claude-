@@ -1,0 +1,15 @@
+{
+ "id": "ce175957-c352-453e-ab57-94cdda403fa6",
+ "name": "ha-voice",
+ "namespace": "@nodnarbnitram/claude-code-extensions/ha-voice",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/ha-voice",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/ha-voice/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

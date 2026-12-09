@@ -1,0 +1,15 @@
+{
+ "id": "4af6998a-69fe-4e99-9585-e1e3e1b7a546",
+ "name": "gemini-cli-docs",
+ "namespace": "@melodic-software/claude-code-plugins/gemini-cli-docs",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/gemini-cli-docs",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/gemini-cli-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

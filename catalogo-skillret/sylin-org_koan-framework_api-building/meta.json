@@ -1,0 +1,15 @@
+{
+ "id": "4feb59c8-8d23-4a7a-9842-8bcc83cd8d3c",
+ "name": "koan-api-building",
+ "namespace": "@sylin-org/koan-framework/api-building",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/api-building",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/api-building/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

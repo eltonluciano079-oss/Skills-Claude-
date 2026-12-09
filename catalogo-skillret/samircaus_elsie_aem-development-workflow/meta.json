@@ -1,0 +1,15 @@
+{
+ "id": "21e59cfa-87fe-456f-beb0-2a9abd2f2fc3",
+ "name": "AEM Development Workflow",
+ "namespace": "@samircaus/elsie/aem-development-workflow",
+ "author": "samircaus",
+ "license": "apache-2.0",
+ "repo": "samircaus/elsie",
+ "source_url": "https://github.com/samircaus/elsie/tree/main/.agents/skills/aem-development-workflow",
+ "raw_url": "https://raw.githubusercontent.com/samircaus/elsie/main/.agents/skills/aem-development-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

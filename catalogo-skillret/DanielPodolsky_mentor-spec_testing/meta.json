@@ -1,0 +1,15 @@
+{
+ "id": "1edb644c-f46b-492a-8a5b-ca30d5fa7413",
+ "name": "Testing Fundamentals",
+ "namespace": "@DanielPodolsky/mentor-spec/testing",
+ "author": "DanielPodolsky",
+ "license": "mit",
+ "repo": "DanielPodolsky/mentor-spec",
+ "source_url": "https://github.com/DanielPodolsky/mentor-spec/tree/main/.claude/skills/fundamentals/testing",
+ "raw_url": "https://raw.githubusercontent.com/DanielPodolsky/mentor-spec/main/.claude/skills/fundamentals/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

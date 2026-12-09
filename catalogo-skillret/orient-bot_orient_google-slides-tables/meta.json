@@ -1,0 +1,15 @@
+{
+ "id": "d2a0b394-9dc3-490c-b755-e08938c110a2",
+ "name": "google-slides-tables",
+ "namespace": "@orient-bot/orient/google-slides-tables",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/google-slides-tables",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/google-slides-tables/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

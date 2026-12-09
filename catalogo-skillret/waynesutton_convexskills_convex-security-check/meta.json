@@ -1,0 +1,15 @@
+{
+ "id": "860d311a-4c92-433a-9685-666311d2c3c3",
+ "name": "Convex Security Check",
+ "namespace": "@waynesutton/convexskills/convex-security-check",
+ "author": "waynesutton",
+ "license": "apache-2.0",
+ "repo": "waynesutton/convexskills",
+ "source_url": "https://github.com/waynesutton/convexskills/tree/main/skills/convex-security-check",
+ "raw_url": "https://raw.githubusercontent.com/waynesutton/convexskills/main/skills/convex-security-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fbffa2ed-9ed0-4846-9c03-d825fa791083",
+ "name": "impact",
+ "namespace": "@hereinthehive/gotrino-inclusion/impact",
+ "author": "hereinthehive",
+ "license": "mit",
+ "repo": "hereinthehive/gotrino-inclusion",
+ "source_url": "https://github.com/hereinthehive/gotrino-inclusion/tree/main/skills/impact",
+ "raw_url": "https://raw.githubusercontent.com/hereinthehive/gotrino-inclusion/main/skills/impact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

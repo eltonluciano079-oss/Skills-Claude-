@@ -1,0 +1,15 @@
+{
+ "id": "52b8cc8b-a9b2-4801-9092-dd6b3bd60119",
+ "name": "ensemble-solving",
+ "namespace": "@mhattingpete/claude-skills-marketplace/ensemble-solving",
+ "author": "mhattingpete",
+ "license": "apache-2.0",
+ "repo": "mhattingpete/claude-skills-marketplace",
+ "source_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/ensemble-solving",
+ "raw_url": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/engineering-workflow-plugin/skills/ensemble-solving/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

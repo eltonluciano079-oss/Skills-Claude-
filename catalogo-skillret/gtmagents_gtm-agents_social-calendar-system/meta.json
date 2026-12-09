@@ -1,0 +1,15 @@
+{
+ "id": "a4d587ad-3f5b-49cc-a49d-cdbb18564a23",
+ "name": "social-calendar-system",
+ "namespace": "@gtmagents/gtm-agents/social-calendar-system",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/social-media-marketing/skills/social-calendar-system",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/social-media-marketing/skills/social-calendar-system/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

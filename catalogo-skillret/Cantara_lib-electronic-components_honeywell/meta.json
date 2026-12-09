@@ -1,0 +1,15 @@
+{
+ "id": "eb38d170-395c-4f2a-a56a-594e247557a9",
+ "name": "honeywell",
+ "namespace": "@Cantara/lib-electronic-components/honeywell",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/honeywell",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/honeywell/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

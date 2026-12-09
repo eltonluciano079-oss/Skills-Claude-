@@ -1,0 +1,15 @@
+{
+ "id": "fad2d28c-1e00-4ddf-bda1-4f7bc904d6e5",
+ "name": "solution-architect",
+ "namespace": "@xkayo32/agent-memory-orchestrator/architect",
+ "author": "xkayo32",
+ "license": "mit",
+ "repo": "xkayo32/agent-memory-orchestrator",
+ "source_url": "https://github.com/xkayo32/agent-memory-orchestrator/tree/main/.github/skills/architect",
+ "raw_url": "https://raw.githubusercontent.com/xkayo32/agent-memory-orchestrator/main/.github/skills/architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ab8ea22d-f0c5-4bab-afe2-eaa7f1fa4244",
+ "name": "oe-project-orientation",
+ "namespace": "@majiayu000/claude-skill-registry/oe-project-orientation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/oe-project-orientation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/oe-project-orientation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "48c09362-8cac-4839-8efc-63222a1ba479",
+ "name": "prompt-engineering",
+ "namespace": "@benjaminjackson/ai-engineering-skills/prompt-engineering",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/ai-engineering-skills",
+ "source_url": "https://github.com/benjaminjackson/ai-engineering-skills/tree/main/prompt-engineering",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/ai-engineering-skills/main/prompt-engineering/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

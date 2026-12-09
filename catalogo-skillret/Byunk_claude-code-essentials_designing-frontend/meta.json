@@ -1,0 +1,15 @@
+{
+ "id": "ac89d92d-21c9-479e-8e8f-c43f90e48e7a",
+ "name": "designing-frontend",
+ "namespace": "@Byunk/claude-code-essentials/designing-frontend",
+ "author": "Byunk",
+ "license": "apache-2.0",
+ "repo": "Byunk/claude-code-essentials",
+ "source_url": "https://github.com/Byunk/claude-code-essentials/tree/main/essentials/skills/designing-frontend",
+ "raw_url": "https://raw.githubusercontent.com/Byunk/claude-code-essentials/main/essentials/skills/designing-frontend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

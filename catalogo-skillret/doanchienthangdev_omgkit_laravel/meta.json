@@ -1,0 +1,15 @@
+{
+ "id": "20fe56cf-2d7e-4611-8351-e0a97274e9d0",
+ "name": "building-laravel-apis",
+ "namespace": "@doanchienthangdev/omgkit/laravel",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frameworks/laravel",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frameworks/laravel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

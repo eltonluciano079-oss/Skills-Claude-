@@ -1,0 +1,15 @@
+{
+ "id": "67359b93-ce06-403c-818f-fd5997e3d85e",
+ "name": "project-docs-sync",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/project-docs-sync",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/project-docs-sync",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/project-docs-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

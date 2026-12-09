@@ -1,0 +1,15 @@
+{
+ "id": "6af5f960-ecba-4406-aec4-b5289a182244",
+ "name": "managing-plugins",
+ "namespace": "@thoeltig/claude-code-toolkit/managing-plugins",
+ "author": "thoeltig",
+ "license": "mit",
+ "repo": "thoeltig/claude-code-toolkit",
+ "source_url": "https://github.com/thoeltig/claude-code-toolkit/tree/main/plugins/claude-code-capabilities/skills/managing-plugins",
+ "raw_url": "https://raw.githubusercontent.com/thoeltig/claude-code-toolkit/main/plugins/claude-code-capabilities/skills/managing-plugins/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

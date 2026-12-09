@@ -1,0 +1,15 @@
+{
+ "id": "d1107207-a0ac-49d1-acd8-f42d482e66fd",
+ "name": "removing-worktree",
+ "namespace": "@tilmon-engineering/claude-skills/removing-worktree",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/removing-worktree",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/removing-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

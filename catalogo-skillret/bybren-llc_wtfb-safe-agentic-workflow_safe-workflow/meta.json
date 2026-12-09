@@ -1,0 +1,15 @@
+{
+ "id": "f6dd67b9-cfd6-4795-a1ba-9feac6bcb436",
+ "name": "safe-workflow",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/safe-workflow",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.gemini/skills/safe-workflow",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.gemini/skills/safe-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

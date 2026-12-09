@@ -1,0 +1,15 @@
+{
+ "id": "1dfe7c4c-62ab-44b2-8338-3620cf54dade",
+ "name": "agentuity-cli-cloud-env-delete",
+ "namespace": "@majiayu000/claude-skill-registry/agentuity-cli-cloud-env-delete",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/agentuity-cli-cloud-env-delete",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/agentuity-cli-cloud-env-delete/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

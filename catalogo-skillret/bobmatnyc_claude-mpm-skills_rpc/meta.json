@@ -1,0 +1,15 @@
+{
+ "id": "1347e83c-e1c8-4a11-b90c-70d52119b570",
+ "name": "hono-rpc",
+ "namespace": "@bobmatnyc/claude-mpm-skills/rpc",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/hono/rpc",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/hono/rpc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

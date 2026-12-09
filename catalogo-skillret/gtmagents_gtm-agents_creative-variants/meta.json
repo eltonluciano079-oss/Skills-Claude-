@@ -1,0 +1,15 @@
+{
+ "id": "982bbe87-dda7-44ff-adfb-e4782ba04bb1",
+ "name": "creative-variants",
+ "namespace": "@gtmagents/gtm-agents/creative-variants",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/paid-media/skills/creative-variants",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/paid-media/skills/creative-variants/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

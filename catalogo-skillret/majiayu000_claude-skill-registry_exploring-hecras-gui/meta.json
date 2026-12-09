@@ -1,0 +1,15 @@
+{
+ "id": "1870dc92-4de9-4cd5-b43c-3e3e9f8150ed",
+ "name": "exploring-hecras-gui",
+ "namespace": "@majiayu000/claude-skill-registry/exploring-hecras-gui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/exploring-hecras-gui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/exploring-hecras-gui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

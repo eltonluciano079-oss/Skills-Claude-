@@ -1,0 +1,15 @@
+{
+ "id": "c4e2796b-eff7-4f44-9ab3-60fd0390a65c",
+ "name": "prompt-engineer",
+ "namespace": "@rjmurillo/ai-agents/prompt-engineer",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

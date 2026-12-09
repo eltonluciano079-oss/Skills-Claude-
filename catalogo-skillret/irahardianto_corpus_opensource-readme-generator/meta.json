@@ -1,0 +1,15 @@
+{
+ "id": "7500ea03-97d5-407f-898c-71945abb04b6",
+ "name": "opensource-readme-generator",
+ "namespace": "@irahardianto/corpus/opensource-readme-generator",
+ "author": "irahardianto",
+ "license": "mit",
+ "repo": "irahardianto/corpus",
+ "source_url": "https://github.com/irahardianto/corpus/tree/main/.gemini/skills/opensource-readme-generator",
+ "raw_url": "https://raw.githubusercontent.com/irahardianto/corpus/main/.gemini/skills/opensource-readme-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

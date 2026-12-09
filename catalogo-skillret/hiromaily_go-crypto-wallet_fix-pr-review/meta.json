@@ -1,0 +1,15 @@
+{
+ "id": "6fc7b283-072a-422a-be92-d790a6dd51f2",
+ "name": "fix-pr-review",
+ "namespace": "@hiromaily/go-crypto-wallet/fix-pr-review",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/fix-pr-review",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/fix-pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

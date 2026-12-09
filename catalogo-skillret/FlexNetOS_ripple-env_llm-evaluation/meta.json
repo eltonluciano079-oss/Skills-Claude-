@@ -1,0 +1,15 @@
+{
+ "id": "4a5226f2-b87d-4df9-8895-6bd72da86a7b",
+ "name": "llm-evaluation",
+ "namespace": "@FlexNetOS/ripple-env/llm-evaluation",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/llm-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/llm-evaluation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "286467a6-606d-44ca-862c-a85b69076c80",
+ "name": "ffind",
+ "namespace": "@BrownFineSecurity/iothackbot/ffind",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/ffind",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/ffind/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

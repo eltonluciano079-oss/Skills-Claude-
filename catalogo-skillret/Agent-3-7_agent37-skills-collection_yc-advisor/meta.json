@@ -1,0 +1,15 @@
+{
+ "id": "a314ccce-e76c-4b5d-883f-32bfd79c1a96",
+ "name": "yc-advisor",
+ "namespace": "@Agent-3-7/agent37-skills-collection/yc-advisor",
+ "author": "Agent-3-7",
+ "license": "mit",
+ "repo": "Agent-3-7/agent37-skills-collection",
+ "source_url": "https://github.com/Agent-3-7/agent37-skills-collection/tree/main/plugins/yc-advisor/skills/yc-advisor",
+ "raw_url": "https://raw.githubusercontent.com/Agent-3-7/agent37-skills-collection/main/plugins/yc-advisor/skills/yc-advisor/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

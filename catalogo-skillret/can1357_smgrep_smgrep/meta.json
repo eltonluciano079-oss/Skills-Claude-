@@ -1,0 +1,15 @@
+{
+ "id": "4bd288ce-1b9d-4a1e-8d63-72eb4908c1b5",
+ "name": "smgrep",
+ "namespace": "@can1357/smgrep/smgrep",
+ "author": "can1357",
+ "license": "apache-2.0",
+ "repo": "can1357/smgrep",
+ "source_url": "https://github.com/can1357/smgrep/tree/master/plugins/smgrep/skills/smgrep",
+ "raw_url": "https://raw.githubusercontent.com/can1357/smgrep/master/plugins/smgrep/skills/smgrep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

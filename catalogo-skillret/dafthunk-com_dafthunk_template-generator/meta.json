@@ -1,0 +1,15 @@
+{
+ "id": "836bf5d3-f3a9-49d3-a742-1cabe210e030",
+ "name": "template-generator",
+ "namespace": "@dafthunk-com/dafthunk/template-generator",
+ "author": "dafthunk-com",
+ "license": "mit",
+ "repo": "dafthunk-com/dafthunk",
+ "source_url": "https://github.com/dafthunk-com/dafthunk/tree/main/.claude/skills/template-generator",
+ "raw_url": "https://raw.githubusercontent.com/dafthunk-com/dafthunk/main/.claude/skills/template-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "707eabf3-793a-487d-acae-f9c445c494f3",
+ "name": "data-analyst",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/data-analyst",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/data-analyst",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/data-analyst/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

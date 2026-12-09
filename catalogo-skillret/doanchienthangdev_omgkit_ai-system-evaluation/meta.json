@@ -1,0 +1,15 @@
+{
+ "id": "7d23fbd3-e30a-4261-80f7-a6779895428a",
+ "name": "ai-system-evaluation",
+ "namespace": "@doanchienthangdev/omgkit/ai-system-evaluation",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ai-engineering/ai-system-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ai-engineering/ai-system-evaluation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

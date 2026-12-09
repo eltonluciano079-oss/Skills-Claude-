@@ -1,0 +1,15 @@
+{
+ "id": "573bf05d-fa0f-4031-9f3d-061a35228508",
+ "name": "advanced-evaluation",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/advanced-evaluation",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/advanced-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/advanced-evaluation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

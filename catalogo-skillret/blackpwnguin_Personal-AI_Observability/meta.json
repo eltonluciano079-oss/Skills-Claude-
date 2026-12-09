@@ -1,0 +1,15 @@
+{
+ "id": "0dab3b87-8763-4c83-b76d-75e5f503d5e4",
+ "name": "Observability",
+ "namespace": "@blackpwnguin/Personal-AI/Observability",
+ "author": "blackpwnguin",
+ "license": "mit",
+ "repo": "blackpwnguin/Personal-AI",
+ "source_url": "https://github.com/blackpwnguin/Personal-AI/tree/main/.claude/skills/Observability",
+ "raw_url": "https://raw.githubusercontent.com/blackpwnguin/Personal-AI/main/.claude/skills/Observability/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

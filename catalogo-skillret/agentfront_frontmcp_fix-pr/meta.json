@@ -1,0 +1,15 @@
+{
+ "id": "b55c807e-4f03-4ec7-bcd4-52ee639060a7",
+ "name": "fix-pr",
+ "namespace": "@agentfront/frontmcp/fix-pr",
+ "author": "agentfront",
+ "license": "apache-2.0",
+ "repo": "agentfront/frontmcp",
+ "source_url": "https://github.com/agentfront/frontmcp/tree/main/.claude/skills/fix-pr",
+ "raw_url": "https://raw.githubusercontent.com/agentfront/frontmcp/main/.claude/skills/fix-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

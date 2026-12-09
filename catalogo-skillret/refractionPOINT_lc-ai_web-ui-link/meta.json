@@ -1,0 +1,15 @@
+{
+ "id": "b23fccd7-562b-47dc-bd28-7e9d01d1de54",
+ "name": "web-ui-link",
+ "namespace": "@refractionPOINT/lc-ai/web-ui-link",
+ "author": "refractionPOINT",
+ "license": "apache-2.0",
+ "repo": "refractionPOINT/lc-ai",
+ "source_url": "https://github.com/refractionPOINT/lc-ai/tree/master/marketplace/plugins/lc-essentials/skills/web-ui-link",
+ "raw_url": "https://raw.githubusercontent.com/refractionPOINT/lc-ai/master/marketplace/plugins/lc-essentials/skills/web-ui-link/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

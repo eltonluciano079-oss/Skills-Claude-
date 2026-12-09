@@ -1,0 +1,15 @@
+{
+ "id": "93129bfd-b204-4f0f-aedb-9f5a91631be5",
+ "name": "serena",
+ "namespace": "@sano-suguru/go-event-ticket-reservation/serena",
+ "author": "sano-suguru",
+ "license": "mit",
+ "repo": "sano-suguru/go-event-ticket-reservation",
+ "source_url": "https://github.com/sano-suguru/go-event-ticket-reservation/tree/main/.claude/skills/serena",
+ "raw_url": "https://raw.githubusercontent.com/sano-suguru/go-event-ticket-reservation/main/.claude/skills/serena/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "974d4fad-17cb-409c-a39d-1a3d3c7e8e96",
+ "name": "documenting-system-architecture",
+ "namespace": "@tachyon-beep/hamlet/documenting-system-architecture",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-archaeologist/skills/documenting-system-architecture",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-archaeologist/skills/documenting-system-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

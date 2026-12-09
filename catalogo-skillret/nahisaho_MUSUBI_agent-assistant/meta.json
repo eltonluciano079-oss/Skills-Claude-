@@ -1,0 +1,15 @@
+{
+ "id": "5f5e6c00-9298-4ae0-87a1-6007c58320f7",
+ "name": "agent-assistant",
+ "namespace": "@nahisaho/MUSUBI/agent-assistant",
+ "author": "nahisaho",
+ "license": "mit",
+ "repo": "nahisaho/MUSUBI",
+ "source_url": "https://github.com/nahisaho/MUSUBI/tree/main/src/templates/agents/claude-code/skills/agent-assistant",
+ "raw_url": "https://raw.githubusercontent.com/nahisaho/MUSUBI/main/src/templates/agents/claude-code/skills/agent-assistant/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

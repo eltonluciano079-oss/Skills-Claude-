@@ -1,0 +1,15 @@
+{
+ "id": "32a83dca-0c05-404e-b729-91fd2e68abc3",
+ "name": "git-commit-smart",
+ "namespace": "@majiayu000/claude-arsenal/git-commit-smart.SKILL.md",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/git-commit-smart.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/git-commit-smart.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

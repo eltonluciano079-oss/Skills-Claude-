@@ -1,0 +1,15 @@
+{
+ "id": "aad1916f-3e76-4bc8-bc2f-293a7e14c4ac",
+ "name": "release-spec",
+ "namespace": "@rshankras/claude-code-apple-skills/release-spec",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/product/release-spec",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/product/release-spec/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "872a7dbc-f883-4d34-b57b-5e40e5343899",
+ "name": "analyze-wast",
+ "namespace": "@Milky2018/wasmoon/analyze-wast",
+ "author": "Milky2018",
+ "license": "apache-2.0",
+ "repo": "Milky2018/wasmoon",
+ "source_url": "https://github.com/Milky2018/wasmoon/tree/main/.claude/skills/analyze-wast",
+ "raw_url": "https://raw.githubusercontent.com/Milky2018/wasmoon/main/.claude/skills/analyze-wast/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

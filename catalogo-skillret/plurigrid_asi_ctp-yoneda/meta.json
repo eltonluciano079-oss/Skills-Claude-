@@ -1,0 +1,15 @@
+{
+ "id": "3f588173-dc2e-4025-bd2a-d010b4b912ca",
+ "name": "ctp-yoneda",
+ "namespace": "@plurigrid/asi/ctp-yoneda",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ctp-yoneda",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ctp-yoneda/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

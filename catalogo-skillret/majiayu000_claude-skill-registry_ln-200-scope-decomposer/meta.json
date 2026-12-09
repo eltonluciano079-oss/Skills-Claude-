@@ -1,0 +1,15 @@
+{
+ "id": "a7f1ce89-c05f-43f8-9037-d0c269e63e2f",
+ "name": "ln-200-scope-decomposer",
+ "namespace": "@majiayu000/claude-skill-registry/ln-200-scope-decomposer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-200-scope-decomposer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-200-scope-decomposer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

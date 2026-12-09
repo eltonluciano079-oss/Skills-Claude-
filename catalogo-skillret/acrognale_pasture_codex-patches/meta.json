@@ -1,0 +1,15 @@
+{
+ "id": "4df94cc1-f79c-43ea-8cc7-c06de54d3cd6",
+ "name": "codex-patches",
+ "namespace": "@acrognale/pasture/codex-patches",
+ "author": "acrognale",
+ "license": "apache-2.0",
+ "repo": "acrognale/pasture",
+ "source_url": "https://github.com/acrognale/pasture/tree/main/.codex/skills/codex-patches",
+ "raw_url": "https://raw.githubusercontent.com/acrognale/pasture/main/.codex/skills/codex-patches/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

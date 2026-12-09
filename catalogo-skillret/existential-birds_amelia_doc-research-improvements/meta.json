@@ -1,0 +1,15 @@
+{
+ "id": "20584147-a2d3-4e29-9b60-9e53b00ff34d",
+ "name": "doc-research-improvements",
+ "namespace": "@existential-birds/amelia/doc-research-improvements",
+ "author": "existential-birds",
+ "license": "apache-2.0",
+ "repo": "existential-birds/amelia",
+ "source_url": "https://github.com/existential-birds/amelia/tree/main/.claude/skills/doc-research-improvements",
+ "raw_url": "https://raw.githubusercontent.com/existential-birds/amelia/main/.claude/skills/doc-research-improvements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

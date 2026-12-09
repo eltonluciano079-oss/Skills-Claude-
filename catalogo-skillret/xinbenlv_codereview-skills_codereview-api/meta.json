@@ -1,0 +1,15 @@
+{
+ "id": "3a1d38df-c264-4eb6-b4cd-ad784f13f301",
+ "name": "codereview-api",
+ "namespace": "@xinbenlv/codereview-skills/codereview-api",
+ "author": "xinbenlv",
+ "license": "mit",
+ "repo": "xinbenlv/codereview-skills",
+ "source_url": "https://github.com/xinbenlv/codereview-skills/tree/main/skills/codereview-api",
+ "raw_url": "https://raw.githubusercontent.com/xinbenlv/codereview-skills/main/skills/codereview-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

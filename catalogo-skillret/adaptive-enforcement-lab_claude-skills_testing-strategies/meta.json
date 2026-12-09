@@ -1,0 +1,15 @@
+{
+ "id": "0ce275d4-8d26-4812-9feb-cda28da9c78d",
+ "name": "testing-strategies",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/testing-strategies",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/build/skills/testing-strategies",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/build/skills/testing-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

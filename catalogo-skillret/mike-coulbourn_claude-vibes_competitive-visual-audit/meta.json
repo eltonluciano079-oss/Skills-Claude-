@@ -1,0 +1,15 @@
+{
+ "id": "1c7d785f-406a-4a42-a9be-54b9ddb4475f",
+ "name": "competitive-visual-audit",
+ "namespace": "@mike-coulbourn/claude-vibes/competitive-visual-audit",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/competitive-visual-audit",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/competitive-visual-audit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

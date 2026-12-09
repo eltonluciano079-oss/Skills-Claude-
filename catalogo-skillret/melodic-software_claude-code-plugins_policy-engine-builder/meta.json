@@ -1,0 +1,15 @@
+{
+ "id": "2e64b1de-ea16-4d1b-be13-35c5f913430b",
+ "name": "policy-engine-builder",
+ "namespace": "@melodic-software/claude-code-plugins/policy-engine-builder",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/policy-engine-builder",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/policy-engine-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

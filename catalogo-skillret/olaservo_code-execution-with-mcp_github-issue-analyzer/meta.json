@@ -1,0 +1,15 @@
+{
+ "id": "e253a8fb-c425-46f1-9855-e838a54b1928",
+ "name": "github-issue-analyzer",
+ "namespace": "@olaservo/code-execution-with-mcp/github-issue-analyzer",
+ "author": "olaservo",
+ "license": "mit",
+ "repo": "olaservo/code-execution-with-mcp",
+ "source_url": "https://github.com/olaservo/code-execution-with-mcp/tree/main/.claude/skills/github-issue-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/olaservo/code-execution-with-mcp/main/.claude/skills/github-issue-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

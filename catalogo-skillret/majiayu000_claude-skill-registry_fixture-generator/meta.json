@@ -1,0 +1,15 @@
+{
+ "id": "0a1f88bc-ae75-454b-a1c1-718f0c338bff",
+ "name": "fixture-generator",
+ "namespace": "@majiayu000/claude-skill-registry/fixture-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/fixture-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/fixture-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

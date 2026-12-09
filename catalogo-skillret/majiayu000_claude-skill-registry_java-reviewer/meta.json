@@ -1,0 +1,15 @@
+{
+ "id": "991f42bf-9b8d-41b2-ae9c-6bf24533e0c1",
+ "name": "java-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/java-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/java-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/java-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

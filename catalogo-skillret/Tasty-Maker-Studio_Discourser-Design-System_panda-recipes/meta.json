@@ -1,0 +1,15 @@
+{
+ "id": "1a93ef18-4930-40c4-8718-82b81b794341",
+ "name": "panda-recipes",
+ "namespace": "@Tasty-Maker-Studio/Discourser-Design-System/panda-recipes",
+ "author": "Tasty-Maker-Studio",
+ "license": "mit",
+ "repo": "Tasty-Maker-Studio/Discourser-Design-System",
+ "source_url": "https://github.com/Tasty-Maker-Studio/Discourser-Design-System/tree/main/.claude/skills/panda-recipes",
+ "raw_url": "https://raw.githubusercontent.com/Tasty-Maker-Studio/Discourser-Design-System/main/.claude/skills/panda-recipes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

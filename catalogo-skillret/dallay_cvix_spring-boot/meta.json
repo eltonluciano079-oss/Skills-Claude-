@@ -1,0 +1,15 @@
+{
+ "id": "b8992d91-3b26-432f-a957-ff1617b9c534",
+ "name": "spring-boot",
+ "namespace": "@dallay/cvix/spring-boot",
+ "author": "dallay",
+ "license": "mit",
+ "repo": "dallay/cvix",
+ "source_url": "https://github.com/dallay/cvix/tree/main/.agents/skills/spring-boot",
+ "raw_url": "https://raw.githubusercontent.com/dallay/cvix/main/.agents/skills/spring-boot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

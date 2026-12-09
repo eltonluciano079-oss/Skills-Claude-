@@ -1,0 +1,15 @@
+{
+ "id": "4ccbef28-abb1-444b-bba2-6a009e943cd0",
+ "name": "kano-commit-convention-skill",
+ "namespace": "@dorgonman/kano-agent-backlog-skill-demo/kano-commit-convention-skill",
+ "author": "dorgonman",
+ "license": "mit",
+ "repo": "dorgonman/kano-agent-backlog-skill-demo",
+ "source_url": "https://github.com/dorgonman/kano-agent-backlog-skill-demo/tree/main/.agent/skills/kano-commit-convention-skill",
+ "raw_url": "https://raw.githubusercontent.com/dorgonman/kano-agent-backlog-skill-demo/main/.agent/skills/kano-commit-convention-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

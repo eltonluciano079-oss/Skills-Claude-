@@ -1,0 +1,15 @@
+{
+ "id": "8d8800a6-373c-4265-9079-fb19aed3f452",
+ "name": "gerrit-workflow",
+ "namespace": "@aaronshaf/ger/gerrit-workflow",
+ "author": "aaronshaf",
+ "license": "mit",
+ "repo": "aaronshaf/ger",
+ "source_url": "https://github.com/aaronshaf/ger/tree/main/skills/gerrit-workflow",
+ "raw_url": "https://raw.githubusercontent.com/aaronshaf/ger/main/skills/gerrit-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

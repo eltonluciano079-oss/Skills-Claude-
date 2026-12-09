@@ -1,0 +1,15 @@
+{
+ "id": "cee73748-b359-4689-949c-2618c92a5e20",
+ "name": "td-cross-validation",
+ "namespace": "@teradata-labs/claude-cookbooks/td-cross-validation",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-cross-validation",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-cross-validation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "test",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "29991756-f4b9-44c3-804d-c6d4bbce7bcb",
+ "name": "competitor-scan",
+ "namespace": "@WellApp-ai/Well/competitor-scan",
+ "author": "WellApp-ai",
+ "license": "mit",
+ "repo": "WellApp-ai/Well",
+ "source_url": "https://github.com/WellApp-ai/Well/tree/main/cursor-rules/skills/competitor-scan",
+ "raw_url": "https://raw.githubusercontent.com/WellApp-ai/Well/main/cursor-rules/skills/competitor-scan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

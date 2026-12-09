@@ -1,0 +1,15 @@
+{
+ "id": "e098eff0-badc-4469-b04b-710c619c755e",
+ "name": "smart-screenshot",
+ "namespace": "@astoreyai/claude-skills/smart-screenshot",
+ "author": "astoreyai",
+ "license": "mit",
+ "repo": "astoreyai/claude-skills",
+ "source_url": "https://github.com/astoreyai/claude-skills/tree/master/skills/utility/smart-screenshot",
+ "raw_url": "https://raw.githubusercontent.com/astoreyai/claude-skills/master/skills/utility/smart-screenshot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

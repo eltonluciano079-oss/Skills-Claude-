@@ -1,0 +1,15 @@
+{
+ "id": "aa56112e-a341-4d45-a066-23ef1e725cde",
+ "name": "Wheels Anti-Pattern Detector",
+ "namespace": "@wheels-dev/wheels/wheels-anti-pattern-detector",
+ "author": "wheels-dev",
+ "license": "apache-2.0",
+ "repo": "wheels-dev/wheels",
+ "source_url": "https://github.com/wheels-dev/wheels/tree/develop/examples/tweet/.claude/skills/wheels-anti-pattern-detector",
+ "raw_url": "https://raw.githubusercontent.com/wheels-dev/wheels/develop/examples/tweet/.claude/skills/wheels-anti-pattern-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

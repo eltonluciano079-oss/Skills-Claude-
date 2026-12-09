@@ -1,0 +1,15 @@
+{
+ "id": "18d6a85a-bd5c-449b-96b1-7d47f91a0761",
+ "name": "protocol-reverse-engineering",
+ "namespace": "@wshobson/agents/protocol-reverse-engineering",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/reverse-engineering/skills/protocol-reverse-engineering",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "security"
+}

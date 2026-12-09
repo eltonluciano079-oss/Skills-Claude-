@@ -1,0 +1,15 @@
+{
+ "id": "345c28f5-b62f-44f1-ae35-18f2db119024",
+ "name": "Bun HTTP Server",
+ "namespace": "@secondsky/claude-skills/bun-http-server",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-http-server",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-http-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

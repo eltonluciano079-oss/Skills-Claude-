@@ -1,0 +1,15 @@
+{
+ "id": "9b609d82-a236-4810-82ea-c7967f8aacf4",
+ "name": "rails-8-setup",
+ "namespace": "@davidteren/claude_marketplace/rails-8-setup",
+ "author": "davidteren",
+ "license": "mit",
+ "repo": "davidteren/claude_marketplace",
+ "source_url": "https://github.com/davidteren/claude_marketplace/tree/main/plugins/rails-hotwire-toolkit/skills/rails-8-setup",
+ "raw_url": "https://raw.githubusercontent.com/davidteren/claude_marketplace/main/plugins/rails-hotwire-toolkit/skills/rails-8-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

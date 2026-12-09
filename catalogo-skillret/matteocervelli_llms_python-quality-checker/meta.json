@@ -1,0 +1,15 @@
+{
+ "id": "24fe7379-5763-4eed-ac22-efdddf750381",
+ "name": "python-quality-checker",
+ "namespace": "@matteocervelli/llms/python-quality-checker",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/python-quality-checker",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/python-quality-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

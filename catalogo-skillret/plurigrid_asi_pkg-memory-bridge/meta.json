@@ -1,0 +1,15 @@
+{
+ "id": "ddf70993-0dc7-4914-b137-3995b5a60bc2",
+ "name": "pkg-memory-bridge",
+ "namespace": "@plurigrid/asi/pkg-memory-bridge",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pkg-memory-bridge",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pkg-memory-bridge/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

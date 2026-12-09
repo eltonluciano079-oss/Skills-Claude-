@@ -1,0 +1,15 @@
+{
+ "id": "449299d1-be08-4270-b301-80969488761f",
+ "name": "commit",
+ "namespace": "@pigfoot/claude-code-hubs/commit",
+ "author": "pigfoot",
+ "license": "mit",
+ "repo": "pigfoot/claude-code-hubs",
+ "source_url": "https://github.com/pigfoot/claude-code-hubs/tree/main/plugins/commit/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/pigfoot/claude-code-hubs/main/plugins/commit/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

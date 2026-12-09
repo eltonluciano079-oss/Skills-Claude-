@@ -1,0 +1,15 @@
+{
+ "id": "44c4b6b4-5e56-4e68-bb58-5fa350e981ec",
+ "name": "validation-boundary",
+ "namespace": "@jagreehal/jagreehal-claude-skills/validation-boundary",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/validation-boundary",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/validation-boundary/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

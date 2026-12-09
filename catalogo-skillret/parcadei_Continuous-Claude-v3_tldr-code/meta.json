@@ -1,0 +1,15 @@
+{
+ "id": "8d9e664b-7e2b-48ca-80f4-269ef202a59e",
+ "name": "tldr-code",
+ "namespace": "@parcadei/Continuous-Claude-v3/tldr-code",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tldr-code",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/tldr-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff278354-a45f-473d-8aa6-e0b389a986c2",
+ "name": "symbols",
+ "namespace": "@miethe/deal-brain/symbols",
+ "author": "miethe",
+ "license": "mit",
+ "repo": "miethe/deal-brain",
+ "source_url": "https://github.com/miethe/deal-brain/tree/main/.claude/skills/symbols",
+ "raw_url": "https://raw.githubusercontent.com/miethe/deal-brain/main/.claude/skills/symbols/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

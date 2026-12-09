@@ -1,0 +1,15 @@
+{
+ "id": "32806a5b-cadb-4754-85b5-deb4f85c535f",
+ "name": "git-workflow",
+ "namespace": "@basher83/lunar-claude/git-workflow",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/devops/git-workflow/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/devops/git-workflow/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

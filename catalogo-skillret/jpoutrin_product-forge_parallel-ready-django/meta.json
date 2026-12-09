@@ -1,0 +1,15 @@
+{
+ "id": "0de68810-a067-4fd4-8cf2-097e91ca3181",
+ "name": "parallel-ready-django",
+ "namespace": "@jpoutrin/product-forge/parallel-ready-django",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/python-experts/skills/parallel-ready-django",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/python-experts/skills/parallel-ready-django/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

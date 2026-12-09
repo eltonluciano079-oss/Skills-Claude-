@@ -1,0 +1,15 @@
+{
+ "id": "7b788c9d-69e2-4a7e-a1bb-70f94658ef9d",
+ "name": "smalltalk-implementation-finder",
+ "namespace": "@mumez/smalltalk-dev-plugin/smalltalk-implementation-finder",
+ "author": "mumez",
+ "license": "mit",
+ "repo": "mumez/smalltalk-dev-plugin",
+ "source_url": "https://github.com/mumez/smalltalk-dev-plugin/tree/develop/skills/smalltalk-implementation-finder",
+ "raw_url": "https://raw.githubusercontent.com/mumez/smalltalk-dev-plugin/develop/skills/smalltalk-implementation-finder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8aa3df26-9a98-458f-ba5f-e050cd89514a",
+ "name": "framework:make:contracts",
+ "namespace": "@atournayre/claude-marketplace/make-contracts",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/framework/skills/make-contracts",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/framework/skills/make-contracts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

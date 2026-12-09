@@ -1,0 +1,15 @@
+{
+ "id": "9e76b634-66b0-48b9-8422-199e6dc18171",
+ "name": "ci-fixer",
+ "namespace": "@jamesjlundin/full-stack-web-and-mobile-template/ci-fixer",
+ "author": "jamesjlundin",
+ "license": "mit",
+ "repo": "jamesjlundin/full-stack-web-and-mobile-template",
+ "source_url": "https://github.com/jamesjlundin/full-stack-web-and-mobile-template/tree/main/.claude/skills/ci-fixer",
+ "raw_url": "https://raw.githubusercontent.com/jamesjlundin/full-stack-web-and-mobile-template/main/.claude/skills/ci-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

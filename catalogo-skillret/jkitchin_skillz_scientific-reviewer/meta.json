@@ -1,0 +1,15 @@
+{
+ "id": "3b6d5caa-bfe3-465c-b9ac-f208798d1dde",
+ "name": "scientific-reviewer",
+ "namespace": "@jkitchin/skillz/scientific-reviewer",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/research/scientific-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/research/scientific-reviewer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

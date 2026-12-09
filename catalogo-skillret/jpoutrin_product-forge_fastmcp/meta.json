@@ -1,0 +1,15 @@
+{
+ "id": "45736998-4223-4db8-939c-238564565ae1",
+ "name": "fastmcp",
+ "namespace": "@jpoutrin/product-forge/fastmcp",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/typescript-experts/skills/fastmcp",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/typescript-experts/skills/fastmcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

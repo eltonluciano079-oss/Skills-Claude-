@@ -1,0 +1,15 @@
+{
+ "id": "b4b54a60-b89c-4593-930e-8b24b12a9a30",
+ "name": "typescript-project",
+ "namespace": "@majiayu000/claude-arsenal/typescript-project",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/typescript-project",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/typescript-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

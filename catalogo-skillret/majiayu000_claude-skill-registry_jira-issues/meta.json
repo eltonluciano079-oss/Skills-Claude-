@@ -1,0 +1,15 @@
+{
+ "id": "9824337d-2140-4c54-a5f7-45c459940866",
+ "name": "jira-issues",
+ "namespace": "@majiayu000/claude-skill-registry/jira-issues",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/jira-issues",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/jira-issues/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "13f5ffd5-c2eb-4f9a-9234-5432565203c5",
+ "name": "zod",
+ "namespace": "@secondsky/claude-skills/zod",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/zod/skills/zod",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/zod/skills/zod/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

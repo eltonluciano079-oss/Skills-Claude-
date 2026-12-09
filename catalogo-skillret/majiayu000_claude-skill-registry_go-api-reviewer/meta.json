@@ -1,0 +1,15 @@
+{
+ "id": "7e56119a-287a-475b-afbf-170a1da65195",
+ "name": "go-api-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/go-api-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/go-api-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/go-api-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

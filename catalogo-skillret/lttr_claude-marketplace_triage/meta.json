@@ -1,0 +1,15 @@
+{
+ "id": "54342a09-5596-4004-81ae-98b16d54dfde",
+ "name": "df:triage",
+ "namespace": "@lttr/claude-marketplace/triage",
+ "author": "lttr",
+ "license": "mit",
+ "repo": "lttr/claude-marketplace",
+ "source_url": "https://github.com/lttr/claude-marketplace/tree/master/plugins/dev-flow/skills/triage",
+ "raw_url": "https://raw.githubusercontent.com/lttr/claude-marketplace/master/plugins/dev-flow/skills/triage/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

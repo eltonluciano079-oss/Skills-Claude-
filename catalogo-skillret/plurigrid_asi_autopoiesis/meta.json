@@ -1,0 +1,15 @@
+{
+ "id": "8476b84b-9f97-4b9d-bd9c-41d318ae1f90",
+ "name": "autopoiesis",
+ "namespace": "@plurigrid/asi/autopoiesis",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/autopoiesis",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/autopoiesis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

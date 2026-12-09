@@ -1,0 +1,15 @@
+{
+ "id": "63143c17-973f-48ef-a90e-69cae777367b",
+ "name": "fdas-economics",
+ "namespace": "@vamseeachanta/worldenergydata/fdas-economics",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/fdas-economics",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/fdas-economics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

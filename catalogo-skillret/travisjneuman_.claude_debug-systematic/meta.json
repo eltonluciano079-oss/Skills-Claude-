@@ -1,0 +1,15 @@
+{
+ "id": "3f141e9c-0071-48b4-9173-f77c982db62e",
+ "name": "debug-systematic",
+ "namespace": "@travisjneuman/.claude/debug-systematic",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/debug-systematic",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/debug-systematic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

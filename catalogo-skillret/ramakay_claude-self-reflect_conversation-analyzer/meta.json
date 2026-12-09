@@ -1,0 +1,15 @@
+{
+ "id": "87b25feb-e242-4639-891f-02b1bdd4cb9b",
+ "name": "conversation-analyzer",
+ "namespace": "@ramakay/claude-self-reflect/conversation-analyzer",
+ "author": "ramakay",
+ "license": "mit",
+ "repo": "ramakay/claude-self-reflect",
+ "source_url": "https://github.com/ramakay/claude-self-reflect/tree/main/docs/design/conversation-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/ramakay/claude-self-reflect/main/docs/design/conversation-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

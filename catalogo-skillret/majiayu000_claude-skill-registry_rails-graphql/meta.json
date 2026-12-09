@@ -1,0 +1,15 @@
+{
+ "id": "13c3b82b-ce1c-4b71-b940-82847d0dc0f5",
+ "name": "rails-graphql",
+ "namespace": "@majiayu000/claude-skill-registry/rails-graphql",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/rails-graphql",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/rails-graphql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

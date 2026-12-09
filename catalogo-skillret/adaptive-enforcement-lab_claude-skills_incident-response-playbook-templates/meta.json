@@ -1,0 +1,15 @@
+{
+ "id": "c0e0417d-bab6-43d1-afb6-ffc2e1080ecb",
+ "name": "incident-response-playbook-templates",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/incident-response-playbook-templates",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/incident-response-playbook-templates",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/incident-response-playbook-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

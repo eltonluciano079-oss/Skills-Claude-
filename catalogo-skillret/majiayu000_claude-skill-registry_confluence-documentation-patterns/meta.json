@@ -1,0 +1,15 @@
+{
+ "id": "9e1a81de-d3f5-4208-9ceb-557dc77e7db3",
+ "name": "Confluence Documentation Patterns",
+ "namespace": "@majiayu000/claude-skill-registry/confluence-documentation-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/confluence-documentation-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/confluence-documentation-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "199418ea-97fc-438f-b824-ea9b7c3a8889",
+ "name": "code-quality-pipeline",
+ "namespace": "@j0KZ/mcp-agents/code-quality-pipeline",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/code-quality-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/code-quality-pipeline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

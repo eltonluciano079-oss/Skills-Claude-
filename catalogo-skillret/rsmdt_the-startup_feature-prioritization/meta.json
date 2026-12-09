@@ -1,0 +1,15 @@
+{
+ "id": "4ebf542a-11d0-440e-a79a-63fe4b8bf81d",
+ "name": "feature-prioritization",
+ "namespace": "@rsmdt/the-startup/feature-prioritization",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/cross-cutting/feature-prioritization",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/cross-cutting/feature-prioritization/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "product_design"
+}

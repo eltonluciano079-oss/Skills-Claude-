@@ -1,0 +1,15 @@
+{
+ "id": "6bd65754-87e1-4fa0-8f9b-d9149e163f01",
+ "name": "DB Migration Generator",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/db-migration-generator",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/67-codegen-scaffolding-automation/db-migration-generator",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/67-codegen-scaffolding-automation/db-migration-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

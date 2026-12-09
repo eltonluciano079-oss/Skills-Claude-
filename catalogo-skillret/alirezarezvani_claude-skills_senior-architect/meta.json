@@ -1,0 +1,15 @@
+{
+ "id": "b04ae5e5-f1b6-4288-b4f6-fb0ca4c6ff2f",
+ "name": "senior-architect",
+ "namespace": "@alirezarezvani/claude-skills/senior-architect",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-architect",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering-team/senior-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

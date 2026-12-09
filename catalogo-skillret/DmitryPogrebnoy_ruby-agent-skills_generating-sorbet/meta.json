@@ -1,0 +1,15 @@
+{
+ "id": "a8920616-d559-42c7-9264-fddc94f48824",
+ "name": "generating-sorbet",
+ "namespace": "@DmitryPogrebnoy/ruby-agent-skills/generating-sorbet",
+ "author": "DmitryPogrebnoy",
+ "license": "mit",
+ "repo": "DmitryPogrebnoy/ruby-agent-skills",
+ "source_url": "https://github.com/DmitryPogrebnoy/ruby-agent-skills/tree/main/source/plugins/ruby-type-signature-skills/skills/generating-sorbet",
+ "raw_url": "https://raw.githubusercontent.com/DmitryPogrebnoy/ruby-agent-skills/main/source/plugins/ruby-type-signature-skills/skills/generating-sorbet/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

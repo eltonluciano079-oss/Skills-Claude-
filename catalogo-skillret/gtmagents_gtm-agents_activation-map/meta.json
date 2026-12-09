@@ -1,0 +1,15 @@
+{
+ "id": "758f9e37-f0e0-4076-a98c-25a071c3859c",
+ "name": "activation-map",
+ "namespace": "@gtmagents/gtm-agents/activation-map",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-analytics/skills/activation-map",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-analytics/skills/activation-map/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

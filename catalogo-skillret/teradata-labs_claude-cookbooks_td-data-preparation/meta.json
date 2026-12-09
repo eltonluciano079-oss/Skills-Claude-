@@ -1,0 +1,15 @@
+{
+ "id": "e7857469-cc36-4957-89a6-63dcccff505f",
+ "name": "td-data-preparation",
+ "namespace": "@teradata-labs/claude-cookbooks/td-data-preparation",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-data-preparation",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-data-preparation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

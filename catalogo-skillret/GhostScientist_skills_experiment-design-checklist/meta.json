@@ -1,0 +1,15 @@
+{
+ "id": "5b04693f-05dc-4bf5-808e-b317e67d8910",
+ "name": "experiment-design-checklist",
+ "namespace": "@GhostScientist/skills/experiment-design-checklist",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/skills/experiment-design-checklist",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/skills/experiment-design-checklist/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

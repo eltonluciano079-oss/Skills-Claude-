@@ -1,0 +1,15 @@
+{
+ "id": "adb2448d-9579-4588-9548-1eab72606f6c",
+ "name": "riff",
+ "namespace": "@popmechanic/vibes-cli/riff",
+ "author": "popmechanic",
+ "license": "mit",
+ "repo": "popmechanic/vibes-cli",
+ "source_url": "https://github.com/popmechanic/vibes-cli/tree/main/skills/riff",
+ "raw_url": "https://raw.githubusercontent.com/popmechanic/vibes-cli/main/skills/riff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

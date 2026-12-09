@@ -1,0 +1,15 @@
+{
+ "id": "88445d70-2516-4592-a144-dd2ae5895a38",
+ "name": "openai-knowledge",
+ "namespace": "@zaziedlm/openai-agents-python/openai-knowledge",
+ "author": "zaziedlm",
+ "license": "mit",
+ "repo": "zaziedlm/openai-agents-python",
+ "source_url": "https://github.com/zaziedlm/openai-agents-python/tree/main/.codex/skills/openai-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/zaziedlm/openai-agents-python/main/.codex/skills/openai-knowledge/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

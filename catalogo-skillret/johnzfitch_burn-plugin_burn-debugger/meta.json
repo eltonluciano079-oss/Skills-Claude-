@@ -1,0 +1,15 @@
+{
+ "id": "933ba44a-71a6-4a41-90cc-a0e5720e179e",
+ "name": "burn-debugger",
+ "namespace": "@johnzfitch/burn-plugin/burn-debugger",
+ "author": "johnzfitch",
+ "license": "mit",
+ "repo": "johnzfitch/burn-plugin",
+ "source_url": "https://github.com/johnzfitch/burn-plugin/tree/master/skills/burn-debugger",
+ "raw_url": "https://raw.githubusercontent.com/johnzfitch/burn-plugin/master/skills/burn-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

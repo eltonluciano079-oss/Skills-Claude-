@@ -1,0 +1,15 @@
+{
+ "id": "85b38526-573b-4df2-b9f0-1d41b66e0464",
+ "name": "youtube-research-video-topic",
+ "namespace": "@majiayu000/claude-skill-registry/youtube-research-video-topic",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/youtube-research-video-topic",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/youtube-research-video-topic/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ad4f0f4a-9269-4d5b-a876-1ea96facfef3",
+ "name": "lazyvim",
+ "namespace": "@majiayu000/claude-skill-registry/lazyvim",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/lazyvim",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/lazyvim/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "024d1840-b82a-456a-842e-14b07a3f6a15",
+ "name": "automating-mac-apps",
+ "namespace": "@SpillwaveSolutions/automating-mac-apps-plugin/automating-mac-apps",
+ "author": "SpillwaveSolutions",
+ "license": "mit",
+ "repo": "SpillwaveSolutions/automating-mac-apps-plugin",
+ "source_url": "https://github.com/SpillwaveSolutions/automating-mac-apps-plugin/tree/main/plugins/automating-mac-apps-plugin/skills/automating-mac-apps",
+ "raw_url": "https://raw.githubusercontent.com/SpillwaveSolutions/automating-mac-apps-plugin/main/plugins/automating-mac-apps-plugin/skills/automating-mac-apps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

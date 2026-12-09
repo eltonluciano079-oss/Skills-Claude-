@@ -1,0 +1,15 @@
+{
+ "id": "016d2c94-52f9-492d-b304-8c91ec5af2af",
+ "name": "session-save",
+ "namespace": "@amiable-dev/luminescent-cluster/session-save",
+ "author": "amiable-dev",
+ "license": "apache-2.0",
+ "repo": "amiable-dev/luminescent-cluster",
+ "source_url": "https://github.com/amiable-dev/luminescent-cluster/tree/main/.claude/skills/session-save",
+ "raw_url": "https://raw.githubusercontent.com/amiable-dev/luminescent-cluster/main/.claude/skills/session-save/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

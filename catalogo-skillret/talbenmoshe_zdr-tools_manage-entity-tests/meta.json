@@ -1,0 +1,15 @@
+{
+ "id": "f9f9dc8b-300c-44fc-92b9-975c20a27f32",
+ "name": "manage-entity-tests",
+ "namespace": "@talbenmoshe/zdr-tools/manage-entity-tests",
+ "author": "talbenmoshe",
+ "license": "mit",
+ "repo": "talbenmoshe/zdr-tools",
+ "source_url": "https://github.com/talbenmoshe/zdr-tools/tree/master/.claude/skills/manage-entity-tests",
+ "raw_url": "https://raw.githubusercontent.com/talbenmoshe/zdr-tools/master/.claude/skills/manage-entity-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5aa92287-c669-472c-a0f4-7a899a8e422f",
+ "name": "team-builder",
+ "namespace": "@edwardhallam/claude-skills/latest",
+ "author": "edwardhallam",
+ "license": "mit",
+ "repo": "edwardhallam/claude-skills",
+ "source_url": "https://github.com/edwardhallam/claude-skills/tree/main/skills/team-builder/latest",
+ "raw_url": "https://raw.githubusercontent.com/edwardhallam/claude-skills/main/skills/team-builder/latest/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

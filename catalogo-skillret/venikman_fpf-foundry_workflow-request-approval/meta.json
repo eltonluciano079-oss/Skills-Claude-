@@ -1,0 +1,15 @@
+{
+ "id": "3964c3ab-14d5-45b2-bc73-7c5397927829",
+ "name": "workflow/request-approval",
+ "namespace": "@venikman/fpf-foundry/workflow-request-approval",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/.codex/skills/workflow-request-approval",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/.codex/skills/workflow-request-approval/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

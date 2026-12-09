@@ -1,0 +1,15 @@
+{
+ "id": "c96317fc-7a25-4e7a-ade9-4ea3f8647884",
+ "name": "typescript-advanced-types",
+ "namespace": "@wshobson/agents/typescript-advanced-types",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/javascript-typescript/skills/typescript-advanced-types",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

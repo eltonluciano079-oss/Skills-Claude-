@@ -1,0 +1,15 @@
+{
+ "id": "29a46911-6ab7-4b46-872d-dbe6d6eff70f",
+ "name": "agent-selector",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/agent-selector",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/agent-selector",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/agent-selector/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

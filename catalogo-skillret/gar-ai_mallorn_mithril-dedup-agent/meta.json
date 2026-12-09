@@ -1,0 +1,15 @@
+{
+ "id": "8b77727a-b38b-4179-a515-5f18397f8a6b",
+ "name": "mithril-dedup-agent",
+ "namespace": "@gar-ai/mallorn/mithril-dedup-agent",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/mithril-dedup-agent",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/mithril-dedup-agent/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

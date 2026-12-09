@@ -1,0 +1,15 @@
+{
+ "id": "aa676bb2-24ab-4694-b9f4-72b5dd7c55fd",
+ "name": "git-batch-commit",
+ "namespace": "@chaorenex1/coding-workflow/git-batch-commit",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-workflow/tree/main/skills/git-batch-commit",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-workflow/main/skills/git-batch-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

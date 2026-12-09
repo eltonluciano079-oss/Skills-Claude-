@@ -1,0 +1,15 @@
+{
+ "id": "65ffcc87-8ec6-4c47-b942-ce523e940750",
+ "name": "pr-health-check",
+ "namespace": "@JacobPEvans/ai-assistant-instructions/pr-health-check",
+ "author": "JacobPEvans",
+ "license": "apache-2.0",
+ "repo": "JacobPEvans/ai-assistant-instructions",
+ "source_url": "https://github.com/JacobPEvans/ai-assistant-instructions/tree/main/agentsmd/skills/pr-health-check",
+ "raw_url": "https://raw.githubusercontent.com/JacobPEvans/ai-assistant-instructions/main/agentsmd/skills/pr-health-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

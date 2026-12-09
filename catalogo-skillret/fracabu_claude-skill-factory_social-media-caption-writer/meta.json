@@ -1,0 +1,15 @@
+{
+ "id": "2c85c621-bf8c-4ec1-bf71-5cfe1c85fb48",
+ "name": "social-media-caption-writer",
+ "namespace": "@fracabu/claude-skill-factory/social-media-caption-writer",
+ "author": "fracabu",
+ "license": "mit",
+ "repo": "fracabu/claude-skill-factory",
+ "source_url": "https://github.com/fracabu/claude-skill-factory/tree/main/generated_skills/social-media-caption-writer",
+ "raw_url": "https://raw.githubusercontent.com/fracabu/claude-skill-factory/main/generated_skills/social-media-caption-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "843fd7a0-9af5-484c-ac90-c299fa5b1483",
+ "name": "cloudflare-nextjs",
+ "namespace": "@secondsky/claude-skills/cloudflare-nextjs",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-nextjs/skills/cloudflare-nextjs",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-nextjs/skills/cloudflare-nextjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

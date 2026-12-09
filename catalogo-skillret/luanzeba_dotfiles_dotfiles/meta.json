@@ -1,0 +1,15 @@
+{
+ "id": "6e67d12e-0c8b-4fea-a4bf-e9ebe570d2d1",
+ "name": "dotfiles",
+ "namespace": "@luanzeba/dotfiles/dotfiles",
+ "author": "luanzeba",
+ "license": "mit",
+ "repo": "luanzeba/dotfiles",
+ "source_url": "https://github.com/luanzeba/dotfiles/tree/main/skills/dotfiles",
+ "raw_url": "https://raw.githubusercontent.com/luanzeba/dotfiles/main/skills/dotfiles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

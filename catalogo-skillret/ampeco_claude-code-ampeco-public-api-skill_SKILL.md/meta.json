@@ -1,0 +1,15 @@
+{
+ "id": "04733d49-5651-46d0-9677-880b5b8ea048",
+ "name": "ampeco-public-api",
+ "namespace": "@ampeco/claude-code-ampeco-public-api-skill/SKILL.md",
+ "author": "ampeco",
+ "license": "mit",
+ "repo": "ampeco/claude-code-ampeco-public-api-skill",
+ "source_url": "https://github.com/ampeco/claude-code-ampeco-public-api-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/ampeco/claude-code-ampeco-public-api-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

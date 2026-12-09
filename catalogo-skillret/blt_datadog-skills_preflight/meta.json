@@ -1,0 +1,15 @@
+{
+ "id": "9ebc9fc3-ce39-48cf-99b3-837221a366eb",
+ "name": "preflight",
+ "namespace": "@blt/datadog-skills/preflight",
+ "author": "blt",
+ "license": "mit",
+ "repo": "blt/datadog-skills",
+ "source_url": "https://github.com/blt/datadog-skills/tree/main/skills/preflight",
+ "raw_url": "https://raw.githubusercontent.com/blt/datadog-skills/main/skills/preflight/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

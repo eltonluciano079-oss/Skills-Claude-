@@ -1,0 +1,15 @@
+{
+ "id": "e0847853-6298-4413-b69a-da568275a44f",
+ "name": "forecast-discipline",
+ "namespace": "@gtmagents/gtm-agents/forecast-discipline",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-pipeline/skills/forecast-discipline",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-pipeline/skills/forecast-discipline/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

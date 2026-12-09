@@ -1,0 +1,15 @@
+{
+ "id": "7382bc41-af17-4b3e-839e-51b0d2e47ff2",
+ "name": "vue",
+ "namespace": "@bobmatnyc/claude-mpm-skills/vue",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/vue",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/vue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

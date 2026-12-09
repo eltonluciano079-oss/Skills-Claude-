@@ -1,0 +1,15 @@
+{
+ "id": "5720a038-43b1-4e00-a04f-3efba37c19b8",
+ "name": "design-system-setup",
+ "namespace": "@majiayu000/claude-skill-registry/design-system-setup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/design-system-setup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/design-system-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "product_design"
+}

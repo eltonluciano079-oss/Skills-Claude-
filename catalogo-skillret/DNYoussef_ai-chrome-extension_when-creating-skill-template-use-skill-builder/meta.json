@@ -1,0 +1,15 @@
+{
+ "id": "4c7f7167-b3e4-490b-b3df-65421b5e560e",
+ "name": "when-creating-skill-template-use-skill-builder",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-creating-skill-template-use-skill-builder",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/utilities/when-creating-skill-template-use-skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/utilities/when-creating-skill-template-use-skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

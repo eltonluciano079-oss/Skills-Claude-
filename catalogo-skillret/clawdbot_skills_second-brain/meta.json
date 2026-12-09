@@ -1,0 +1,15 @@
+{
+ "id": "08e7e11a-d200-4be4-8dfa-b2a8c4894139",
+ "name": "second-brain",
+ "namespace": "@clawdbot/skills/second-brain",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/christinetyip/second-brain",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/christinetyip/second-brain/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

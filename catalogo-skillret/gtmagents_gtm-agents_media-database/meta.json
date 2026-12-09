@@ -1,0 +1,15 @@
+{
+ "id": "129823ae-c497-4a3b-b0b9-28de63fbbff5",
+ "name": "media-database",
+ "namespace": "@gtmagents/gtm-agents/media-database",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/pr-communications/skills/media-database",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/pr-communications/skills/media-database/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

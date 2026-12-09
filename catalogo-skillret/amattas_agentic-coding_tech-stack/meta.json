@@ -1,0 +1,15 @@
+{
+ "id": "3bd392f8-5fad-41cc-9e89-849e2dae3ca6",
+ "name": "tech-stack",
+ "namespace": "@amattas/agentic-coding/tech-stack",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/tech-stack",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/tech-stack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

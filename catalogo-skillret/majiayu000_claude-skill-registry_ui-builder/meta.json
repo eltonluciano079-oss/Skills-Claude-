@@ -1,0 +1,15 @@
+{
+ "id": "38942551-4e6f-405b-96d6-57ecda18e3a4",
+ "name": "ui-builder",
+ "namespace": "@majiayu000/claude-skill-registry/ui-builder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/ui-builder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/ui-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

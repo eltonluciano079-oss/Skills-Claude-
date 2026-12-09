@@ -1,0 +1,15 @@
+{
+ "id": "c7d57f52-88fd-42c4-8d20-00f269410fa8",
+ "name": "security-scan",
+ "namespace": "@mehdic/bazinga/security-scan",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/security-scan",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/security-scan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

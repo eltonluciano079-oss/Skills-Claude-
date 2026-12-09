@@ -1,0 +1,15 @@
+{
+ "id": "f4d71d70-02eb-4888-9fd0-b125f258633c",
+ "name": "builder-ux",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/builder-ux",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/builder-ux",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/builder-ux/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

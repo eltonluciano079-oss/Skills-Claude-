@@ -1,0 +1,15 @@
+{
+ "id": "623aac95-af08-4753-84d6-414eb06635ae",
+ "name": "code-review-quality",
+ "namespace": "@proffesor-for-testing/agentic-qe/code-review-quality",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/code-review-quality",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/code-review-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

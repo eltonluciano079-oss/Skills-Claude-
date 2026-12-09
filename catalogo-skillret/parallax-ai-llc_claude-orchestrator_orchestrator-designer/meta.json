@@ -1,0 +1,15 @@
+{
+ "id": "2a148012-8018-4803-a6e2-638e75592dd2",
+ "name": "orchestrator-designer",
+ "namespace": "@parallax-ai-llc/claude-orchestrator/orchestrator-designer",
+ "author": "parallax-ai-llc",
+ "license": "mit",
+ "repo": "parallax-ai-llc/claude-orchestrator",
+ "source_url": "https://github.com/parallax-ai-llc/claude-orchestrator/tree/main/src/skills/orchestrator-designer",
+ "raw_url": "https://raw.githubusercontent.com/parallax-ai-llc/claude-orchestrator/main/src/skills/orchestrator-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

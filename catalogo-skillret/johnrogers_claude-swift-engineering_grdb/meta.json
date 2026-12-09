@@ -1,0 +1,15 @@
+{
+ "id": "be77eef2-8ad0-481d-972f-8125df6f5382",
+ "name": "grdb",
+ "namespace": "@johnrogers/claude-swift-engineering/grdb",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/grdb",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/grdb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

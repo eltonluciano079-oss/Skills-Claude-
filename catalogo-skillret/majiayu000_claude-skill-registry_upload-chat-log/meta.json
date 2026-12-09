@@ -1,0 +1,15 @@
+{
+ "id": "b5f752be-9a24-491e-9bf0-7c3eba3d3f92",
+ "name": "upload-chat-log",
+ "namespace": "@majiayu000/claude-skill-registry/upload-chat-log",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/upload-chat-log",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/upload-chat-log/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

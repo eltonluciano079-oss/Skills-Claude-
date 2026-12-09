@@ -1,0 +1,15 @@
+{
+ "id": "10660ae8-70a8-46e6-ad4a-d5a18ef51aa2",
+ "name": "Spec and Plan Generation",
+ "namespace": "@ShalomObongo/claude-conductor/spec-and-plan-generation",
+ "author": "ShalomObongo",
+ "license": "apache-2.0",
+ "repo": "ShalomObongo/claude-conductor",
+ "source_url": "https://github.com/ShalomObongo/claude-conductor/tree/main/skills/spec-and-plan-generation",
+ "raw_url": "https://raw.githubusercontent.com/ShalomObongo/claude-conductor/main/skills/spec-and-plan-generation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

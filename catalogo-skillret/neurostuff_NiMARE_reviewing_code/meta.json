@@ -1,0 +1,15 @@
+{
+ "id": "35e68ddb-bf61-47b8-b194-b0e44c375052",
+ "name": "reviewing code",
+ "namespace": "@neurostuff/NiMARE/reviewing_code",
+ "author": "neurostuff",
+ "license": "mit",
+ "repo": "neurostuff/NiMARE",
+ "source_url": "https://github.com/neurostuff/NiMARE/tree/main/.skills/reviewing_code",
+ "raw_url": "https://raw.githubusercontent.com/neurostuff/NiMARE/main/.skills/reviewing_code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

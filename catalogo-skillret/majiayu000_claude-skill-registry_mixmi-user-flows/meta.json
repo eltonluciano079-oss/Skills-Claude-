@@ -1,0 +1,15 @@
+{
+ "id": "d24d73b1-180a-4ced-8c67-5fb4f20823f2",
+ "name": "mixmi-user-flows",
+ "namespace": "@majiayu000/claude-skill-registry/mixmi-user-flows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/mixmi-user-flows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/mixmi-user-flows/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

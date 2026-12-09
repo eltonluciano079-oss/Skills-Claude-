@@ -1,0 +1,15 @@
+{
+ "id": "e6c52885-e05b-4ac1-a32d-7cd963377ffa",
+ "name": "automatic1111",
+ "namespace": "@TerminalSkills/skills/automatic1111",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/automatic1111",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/automatic1111/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

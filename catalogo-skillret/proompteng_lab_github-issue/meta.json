@@ -1,0 +1,15 @@
+{
+ "id": "d20d8699-f8a6-4c06-986a-a42f0e9d4ff1",
+ "name": "github-issue",
+ "namespace": "@proompteng/lab/github-issue",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/github-issue",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/github-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

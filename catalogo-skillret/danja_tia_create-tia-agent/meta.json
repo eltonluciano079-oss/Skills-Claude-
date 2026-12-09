@@ -1,0 +1,15 @@
+{
+ "id": "db08c9e1-09de-4533-8915-0634b3a28365",
+ "name": "create-tia-agent",
+ "namespace": "@danja/tia/create-tia-agent",
+ "author": "danja",
+ "license": "mit",
+ "repo": "danja/tia",
+ "source_url": "https://github.com/danja/tia/tree/main/.claude/skills/create-tia-agent",
+ "raw_url": "https://raw.githubusercontent.com/danja/tia/main/.claude/skills/create-tia-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

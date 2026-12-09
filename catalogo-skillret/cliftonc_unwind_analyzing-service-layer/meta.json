@@ -1,0 +1,15 @@
+{
+ "id": "67e221e9-2431-4f48-8639-87046383a24b",
+ "name": "analyzing-service-layer",
+ "namespace": "@cliftonc/unwind/analyzing-service-layer",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/unwind",
+ "source_url": "https://github.com/cliftonc/unwind/tree/main/skills/analyzing-service-layer",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/unwind/main/skills/analyzing-service-layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

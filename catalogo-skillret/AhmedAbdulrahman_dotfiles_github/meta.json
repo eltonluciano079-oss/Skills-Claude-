@@ -1,0 +1,15 @@
+{
+ "id": "fae9e7cc-5657-4c8c-876c-3ffd12c100c4",
+ "name": "github",
+ "namespace": "@AhmedAbdulrahman/dotfiles/github",
+ "author": "AhmedAbdulrahman",
+ "license": "mit",
+ "repo": "AhmedAbdulrahman/dotfiles",
+ "source_url": "https://github.com/AhmedAbdulrahman/dotfiles/tree/master/files/.config/claude/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/AhmedAbdulrahman/dotfiles/master/files/.config/claude/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

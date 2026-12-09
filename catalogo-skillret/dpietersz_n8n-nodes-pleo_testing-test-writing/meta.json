@@ -1,0 +1,15 @@
+{
+ "id": "564cbbda-3cf2-4a34-bf56-09fdfd58566b",
+ "name": "Testing Test Writing",
+ "namespace": "@dpietersz/n8n-nodes-pleo/testing-test-writing",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/testing-test-writing",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/testing-test-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

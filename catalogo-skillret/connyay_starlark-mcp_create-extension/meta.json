@@ -1,0 +1,15 @@
+{
+ "id": "eca7197f-a87c-46f9-a204-0ceae8f86974",
+ "name": "create-extension",
+ "namespace": "@connyay/starlark-mcp/create-extension",
+ "author": "connyay",
+ "license": "mit",
+ "repo": "connyay/starlark-mcp",
+ "source_url": "https://github.com/connyay/starlark-mcp/tree/main/.claude/skills/create-extension",
+ "raw_url": "https://raw.githubusercontent.com/connyay/starlark-mcp/main/.claude/skills/create-extension/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

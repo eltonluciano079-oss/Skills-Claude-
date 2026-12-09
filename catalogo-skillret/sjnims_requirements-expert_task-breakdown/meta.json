@@ -1,0 +1,15 @@
+{
+ "id": "714e8655-38d3-4623-9126-8887bafa81c0",
+ "name": "task-breakdown",
+ "namespace": "@sjnims/requirements-expert/task-breakdown",
+ "author": "sjnims",
+ "license": "mit",
+ "repo": "sjnims/requirements-expert",
+ "source_url": "https://github.com/sjnims/requirements-expert/tree/main/plugins/requirements-expert/skills/task-breakdown",
+ "raw_url": "https://raw.githubusercontent.com/sjnims/requirements-expert/main/plugins/requirements-expert/skills/task-breakdown/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

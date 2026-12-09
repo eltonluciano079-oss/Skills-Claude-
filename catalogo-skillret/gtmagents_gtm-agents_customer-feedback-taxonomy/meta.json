@@ -1,0 +1,15 @@
+{
+ "id": "9ded8ee8-1359-46bd-a028-6b3445a11b17",
+ "name": "customer-feedback-taxonomy",
+ "namespace": "@gtmagents/gtm-agents/customer-feedback-taxonomy",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/voice-of-customer/skills/customer-feedback-taxonomy",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/voice-of-customer/skills/customer-feedback-taxonomy/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

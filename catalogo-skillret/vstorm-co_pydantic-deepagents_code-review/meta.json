@@ -1,0 +1,15 @@
+{
+ "id": "6866a210-b1e4-4a4e-b3c1-4a1dcdd69f6d",
+ "name": "code-review",
+ "namespace": "@vstorm-co/pydantic-deepagents/code-review",
+ "author": "vstorm-co",
+ "license": "mit",
+ "repo": "vstorm-co/pydantic-deepagents",
+ "source_url": "https://github.com/vstorm-co/pydantic-deepagents/tree/main/examples/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/vstorm-co/pydantic-deepagents/main/examples/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

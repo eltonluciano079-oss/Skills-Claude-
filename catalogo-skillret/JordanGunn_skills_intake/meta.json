@@ -1,0 +1,15 @@
+{
+ "id": "6342d0aa-779d-49eb-95da-a3be9e6a21d0",
+ "name": "doctor-intake",
+ "namespace": "@JordanGunn/skills/intake",
+ "author": "JordanGunn",
+ "license": "mit",
+ "repo": "JordanGunn/skills",
+ "source_url": "https://github.com/JordanGunn/skills/tree/master/skills/doctor/intake",
+ "raw_url": "https://raw.githubusercontent.com/JordanGunn/skills/master/skills/doctor/intake/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

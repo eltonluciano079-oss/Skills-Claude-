@@ -1,0 +1,15 @@
+{
+ "id": "548a6907-61f6-45a1-ad2f-a16b6e707cf3",
+ "name": "detecting-accessibility-issues",
+ "namespace": "@microsoft/vscode-documentdb/accessibility-aria-expert",
+ "author": "microsoft",
+ "license": "mit",
+ "repo": "microsoft/vscode-documentdb",
+ "source_url": "https://github.com/microsoft/vscode-documentdb/tree/next/.github/skills/accessibility-aria-expert",
+ "raw_url": "https://raw.githubusercontent.com/microsoft/vscode-documentdb/next/.github/skills/accessibility-aria-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

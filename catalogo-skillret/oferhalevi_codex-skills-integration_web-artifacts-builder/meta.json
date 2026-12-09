@@ -1,0 +1,15 @@
+{
+ "id": "ac5ce729-aea3-46d1-b50e-218e4c5464c4",
+ "name": "web-artifacts-builder",
+ "namespace": "@oferhalevi/codex-skills-integration/web-artifacts-builder",
+ "author": "oferhalevi",
+ "license": "mit",
+ "repo": "oferhalevi/codex-skills-integration",
+ "source_url": "https://github.com/oferhalevi/codex-skills-integration/tree/main/skills/web-artifacts-builder",
+ "raw_url": "https://raw.githubusercontent.com/oferhalevi/codex-skills-integration/main/skills/web-artifacts-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

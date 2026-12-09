@@ -1,0 +1,15 @@
+{
+ "id": "1b50eeca-3aba-45f4-bd62-d03c8819f3ef",
+ "name": "architecture-documenter",
+ "namespace": "@CuriousLearner/devkit/architecture-documenter",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/architecture-documenter",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/architecture-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

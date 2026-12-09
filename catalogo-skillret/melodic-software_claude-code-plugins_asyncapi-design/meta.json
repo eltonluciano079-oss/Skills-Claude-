@@ -1,0 +1,15 @@
+{
+ "id": "a511caeb-212a-41cd-af7a-eddf91d7d7fb",
+ "name": "asyncapi-design",
+ "namespace": "@melodic-software/claude-code-plugins/asyncapi-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/formal-specification/skills/asyncapi-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/formal-specification/skills/asyncapi-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

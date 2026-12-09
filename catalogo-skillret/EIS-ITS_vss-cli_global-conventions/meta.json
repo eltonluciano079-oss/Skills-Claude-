@@ -1,0 +1,15 @@
+{
+ "id": "d2a3512f-bab5-40d5-b38b-eacb1c263fcf",
+ "name": "Global Conventions",
+ "namespace": "@EIS-ITS/vss-cli/global-conventions",
+ "author": "EIS-ITS",
+ "license": "mit",
+ "repo": "EIS-ITS/vss-cli",
+ "source_url": "https://github.com/EIS-ITS/vss-cli/tree/main/.claude/skills/global-conventions",
+ "raw_url": "https://raw.githubusercontent.com/EIS-ITS/vss-cli/main/.claude/skills/global-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

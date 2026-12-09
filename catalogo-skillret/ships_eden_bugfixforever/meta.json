@@ -1,0 +1,15 @@
+{
+ "id": "a898d05b-16b4-48f0-8682-20f948886d78",
+ "name": "bugfixforever",
+ "namespace": "@ships/eden/bugfixforever",
+ "author": "ships",
+ "license": "mit",
+ "repo": "ships/eden",
+ "source_url": "https://github.com/ships/eden/tree/main/assets/claude/skills/bugfixforever",
+ "raw_url": "https://raw.githubusercontent.com/ships/eden/main/assets/claude/skills/bugfixforever/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

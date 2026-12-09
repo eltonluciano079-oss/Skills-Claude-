@@ -1,0 +1,15 @@
+{
+ "id": "47c75e09-6414-4515-8bb1-80cc7fdfceda",
+ "name": "ios-swift-expert",
+ "namespace": "@sjungling/claude-plugins/ios-swift-expert",
+ "author": "sjungling",
+ "license": "mit",
+ "repo": "sjungling/claude-plugins",
+ "source_url": "https://github.com/sjungling/claude-plugins/tree/main/plugins/swift-engineer/skills/ios-swift-expert",
+ "raw_url": "https://raw.githubusercontent.com/sjungling/claude-plugins/main/plugins/swift-engineer/skills/ios-swift-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

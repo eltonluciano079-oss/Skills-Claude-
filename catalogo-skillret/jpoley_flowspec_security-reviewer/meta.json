@@ -1,0 +1,15 @@
+{
+ "id": "99790b7d-4697-4bf3-bbb9-12f83f6a62c0",
+ "name": "security-reviewer",
+ "namespace": "@jpoley/flowspec/security-reviewer",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/.claude/skills/security-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/.claude/skills/security-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

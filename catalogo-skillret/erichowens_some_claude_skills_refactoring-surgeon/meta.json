@@ -1,0 +1,15 @@
+{
+ "id": "e0074243-301b-47d4-af70-1ef45e281ff5",
+ "name": "refactoring-surgeon",
+ "namespace": "@erichowens/some_claude_skills/refactoring-surgeon",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/refactoring-surgeon",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/refactoring-surgeon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

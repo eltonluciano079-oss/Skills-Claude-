@@ -1,0 +1,15 @@
+{
+ "id": "eca72132-f66c-4732-bd9b-07fca594fcc0",
+ "name": "fhir-software",
+ "namespace": "@TopologyHealth/ClaudeFHIRSkill/SKILL.md",
+ "author": "TopologyHealth",
+ "license": "apache-2.0",
+ "repo": "TopologyHealth/ClaudeFHIRSkill",
+ "source_url": "https://github.com/TopologyHealth/ClaudeFHIRSkill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/TopologyHealth/ClaudeFHIRSkill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

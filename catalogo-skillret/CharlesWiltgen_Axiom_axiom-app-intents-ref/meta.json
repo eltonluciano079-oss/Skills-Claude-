@@ -1,0 +1,15 @@
+{
+ "id": "af47f70c-68c5-4874-8f71-7b0294766fbc",
+ "name": "axiom-app-intents-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-app-intents-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-app-intents-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-app-intents-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

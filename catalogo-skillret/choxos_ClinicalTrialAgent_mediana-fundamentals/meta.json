@@ -1,0 +1,15 @@
+{
+ "id": "6953ce5b-cf94-4852-ba31-26120a63e587",
+ "name": "mediana-fundamentals",
+ "namespace": "@choxos/ClinicalTrialAgent/mediana-fundamentals",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ClinicalTrialAgent",
+ "source_url": "https://github.com/choxos/ClinicalTrialAgent/tree/main/plugins/clinical-trial-simulation/skills/mediana-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ClinicalTrialAgent/main/plugins/clinical-trial-simulation/skills/mediana-fundamentals/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

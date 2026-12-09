@@ -1,0 +1,15 @@
+{
+ "id": "18064a3f-24af-457c-adfe-3b98ed1831a2",
+ "name": "modern-ui-designer",
+ "namespace": "@majiayu000/claude-skill-registry/modern-ui-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/modern-ui-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/modern-ui-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

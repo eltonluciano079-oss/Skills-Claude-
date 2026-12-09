@@ -1,0 +1,15 @@
+{
+ "id": "816a6204-a142-4cee-bbb8-b2c32d9e99ed",
+ "name": "keycloak-admin",
+ "namespace": "@majiayu000/claude-skill-registry/keycloak-admin",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/keycloak-admin",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/keycloak-admin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

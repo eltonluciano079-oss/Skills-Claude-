@@ -1,0 +1,15 @@
+{
+ "id": "680b5036-5fdd-4adb-90d5-accc6e8a3157",
+ "name": "vaporwave-glassomorphic-ui-designer",
+ "namespace": "@erichowens/some_claude_skills/vaporwave-glassomorphic-ui-designer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/vaporwave-glassomorphic-ui-designer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/vaporwave-glassomorphic-ui-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

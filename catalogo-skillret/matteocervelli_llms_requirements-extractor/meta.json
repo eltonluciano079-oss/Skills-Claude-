@@ -1,0 +1,15 @@
+{
+ "id": "efd4f020-2587-4efb-ba34-a3e3af71ac34",
+ "name": "requirements-extractor",
+ "namespace": "@matteocervelli/llms/requirements-extractor",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/requirements-extractor",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/requirements-extractor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

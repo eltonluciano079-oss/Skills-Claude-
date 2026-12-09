@@ -1,0 +1,15 @@
+{
+ "id": "3927319d-099f-44ab-8e3e-0b298703f770",
+ "name": "frontend-ui",
+ "namespace": "@WomenDefiningAI/claude-code-skills/frontend-ui",
+ "author": "WomenDefiningAI",
+ "license": "mit",
+ "repo": "WomenDefiningAI/claude-code-skills",
+ "source_url": "https://github.com/WomenDefiningAI/claude-code-skills/tree/main/skills/frontend-ui",
+ "raw_url": "https://raw.githubusercontent.com/WomenDefiningAI/claude-code-skills/main/skills/frontend-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

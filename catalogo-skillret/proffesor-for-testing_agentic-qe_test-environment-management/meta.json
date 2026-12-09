@@ -1,0 +1,15 @@
+{
+ "id": "175fe7d4-e0a3-4273-95c1-2e0ffbb9a5b8",
+ "name": "test-environment-management",
+ "namespace": "@proffesor-for-testing/agentic-qe/test-environment-management",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/test-environment-management",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/test-environment-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

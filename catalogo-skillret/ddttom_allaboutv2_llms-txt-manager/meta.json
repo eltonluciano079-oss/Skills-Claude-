@@ -1,0 +1,15 @@
+{
+ "id": "4840c5a3-b225-4d1e-bdbf-7e14baef6279",
+ "name": "llms-txt-manager",
+ "namespace": "@ddttom/allaboutv2/llms-txt-manager",
+ "author": "ddttom",
+ "license": "apache-2.0",
+ "repo": "ddttom/allaboutv2",
+ "source_url": "https://github.com/ddttom/allaboutv2/tree/main/.claude/skills/llms-txt-manager",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/allaboutv2/main/.claude/skills/llms-txt-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

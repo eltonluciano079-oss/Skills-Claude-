@@ -1,0 +1,15 @@
+{
+ "id": "c3c75422-0811-423c-80b9-bbba1e54c435",
+ "name": "vibe-coding",
+ "namespace": "@jamditis/claude-skills-journalism/vibe-coding",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/vibe-coding",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/vibe-coding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

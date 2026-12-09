@@ -1,0 +1,15 @@
+{
+ "id": "5c9be78a-0e4b-4c32-bb22-47ac66299a76",
+ "name": "dc-chart-config",
+ "namespace": "@cliftonc/drizzle-cube-plugin/dc-chart-config",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/drizzle-cube-plugin",
+ "source_url": "https://github.com/cliftonc/drizzle-cube-plugin/tree/main/skills/dc-chart-config",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/drizzle-cube-plugin/main/skills/dc-chart-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

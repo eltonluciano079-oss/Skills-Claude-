@@ -1,0 +1,15 @@
+{
+ "id": "3d3b6517-9590-44f2-8055-43f8475b0cb2",
+ "name": "b2c-webdav",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-webdav",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-webdav",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-webdav/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b1b641ea-0760-4dd4-88fa-4c1d6232cb0d",
+ "name": "coding-practices",
+ "namespace": "@eser/rules/coding-practices",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/rules",
+ "source_url": "https://github.com/eser/rules/tree/main/.claude/skills/coding-practices",
+ "raw_url": "https://raw.githubusercontent.com/eser/rules/main/.claude/skills/coding-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

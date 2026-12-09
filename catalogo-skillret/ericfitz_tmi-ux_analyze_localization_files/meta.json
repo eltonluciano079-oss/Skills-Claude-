@@ -1,0 +1,15 @@
+{
+ "id": "14c848be-a328-4934-8f10-bc9e68570b3a",
+ "name": "analyze_localization_files",
+ "namespace": "@ericfitz/tmi-ux/analyze_localization_files",
+ "author": "ericfitz",
+ "license": "apache-2.0",
+ "repo": "ericfitz/tmi-ux",
+ "source_url": "https://github.com/ericfitz/tmi-ux/tree/main/.claude/skills/analyze_localization_files",
+ "raw_url": "https://raw.githubusercontent.com/ericfitz/tmi-ux/main/.claude/skills/analyze_localization_files/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

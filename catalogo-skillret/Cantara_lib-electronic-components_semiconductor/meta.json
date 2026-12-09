@@ -1,0 +1,15 @@
+{
+ "id": "96721b45-0bc7-467a-860c-7acba5adeb1d",
+ "name": "semiconductor",
+ "namespace": "@Cantara/lib-electronic-components/semiconductor",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/semiconductor",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/semiconductor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

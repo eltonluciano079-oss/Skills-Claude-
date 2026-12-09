@@ -1,0 +1,15 @@
+{
+ "id": "d979843c-77c4-43a8-81ef-8ccc35fda13a",
+ "name": "evaluation-quality",
+ "namespace": "@nexus-labs-automation/agent-observability/evaluation-quality",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/evaluation-quality",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/evaluation-quality/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

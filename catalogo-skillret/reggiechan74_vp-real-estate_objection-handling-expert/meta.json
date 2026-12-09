@@ -1,0 +1,15 @@
+{
+ "id": "5992cc38-e4dc-4133-8b97-3381fa5628d7",
+ "name": "objection-handling-expert",
+ "namespace": "@reggiechan74/vp-real-estate/objection-handling-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/objection-handling-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/objection-handling-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

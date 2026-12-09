@@ -1,0 +1,15 @@
+{
+ "id": "423c069f-77f3-4754-bb48-1a51a117d2b6",
+ "name": "phenoml-workflow",
+ "namespace": "@PhenoML/phenoml-skills/phenoml-workflow",
+ "author": "PhenoML",
+ "license": "mit",
+ "repo": "PhenoML/phenoml-skills",
+ "source_url": "https://github.com/PhenoML/phenoml-skills/tree/main/skills/phenoml-workflow",
+ "raw_url": "https://raw.githubusercontent.com/PhenoML/phenoml-skills/main/skills/phenoml-workflow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

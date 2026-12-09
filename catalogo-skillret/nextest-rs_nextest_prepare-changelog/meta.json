@@ -1,0 +1,15 @@
+{
+ "id": "f98d164e-db14-45f9-afc7-a5e523bdbc69",
+ "name": "prepare-changelog",
+ "namespace": "@nextest-rs/nextest/prepare-changelog",
+ "author": "nextest-rs",
+ "license": "apache-2.0",
+ "repo": "nextest-rs/nextest",
+ "source_url": "https://github.com/nextest-rs/nextest/tree/main/.claude/skills/prepare-changelog",
+ "raw_url": "https://raw.githubusercontent.com/nextest-rs/nextest/main/.claude/skills/prepare-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

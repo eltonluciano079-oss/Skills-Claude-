@@ -1,0 +1,15 @@
+{
+ "id": "f0007ca7-19ed-4822-b77a-ffe18f39894d",
+ "name": "review",
+ "namespace": "@mjwestcott/dotfiles/review",
+ "author": "mjwestcott",
+ "license": "mit",
+ "repo": "mjwestcott/dotfiles",
+ "source_url": "https://github.com/mjwestcott/dotfiles/tree/master/claude/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/mjwestcott/dotfiles/master/claude/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

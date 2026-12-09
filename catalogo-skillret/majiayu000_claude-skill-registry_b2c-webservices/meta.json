@@ -1,0 +1,15 @@
+{
+ "id": "ca3af140-1ea9-4416-8eaa-82b3567afa25",
+ "name": "b2c-webservices",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-webservices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-webservices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-webservices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

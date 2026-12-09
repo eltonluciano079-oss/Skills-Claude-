@@ -1,0 +1,15 @@
+{
+ "id": "b0557387-4755-40cb-9eef-f0eea01cf93a",
+ "name": "office:onboarding",
+ "namespace": "@harperreed/office-admin-claude/onboarding",
+ "author": "harperreed",
+ "license": "mit",
+ "repo": "harperreed/office-admin-claude",
+ "source_url": "https://github.com/harperreed/office-admin-claude/tree/main/skills/onboarding",
+ "raw_url": "https://raw.githubusercontent.com/harperreed/office-admin-claude/main/skills/onboarding/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5883f8a4-3983-498a-bd3b-3743bf1b5164",
+ "name": "embedded-best-practices",
+ "namespace": "@laurigates/mcu-tinkering-lab/embedded-best-practices",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/mcu-tinkering-lab",
+ "source_url": "https://github.com/laurigates/mcu-tinkering-lab/tree/main/.claude/skills/embedded-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/mcu-tinkering-lab/main/.claude/skills/embedded-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

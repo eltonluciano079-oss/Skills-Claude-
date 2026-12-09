@@ -1,0 +1,15 @@
+{
+ "id": "fcf2769c-af4b-48a0-a98d-7f948b8cb648",
+ "name": "cinder",
+ "namespace": "@majiayu000/claude-skill-registry/cinder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/cinder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/cinder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

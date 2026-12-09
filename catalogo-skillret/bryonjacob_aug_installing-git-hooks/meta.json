@@ -1,0 +1,15 @@
+{
+ "id": "3df1f094-4803-4807-aea9-0368f870e1c8",
+ "name": "installing-git-hooks",
+ "namespace": "@bryonjacob/aug/installing-git-hooks",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-dev/skills/installing-git-hooks",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-dev/skills/installing-git-hooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

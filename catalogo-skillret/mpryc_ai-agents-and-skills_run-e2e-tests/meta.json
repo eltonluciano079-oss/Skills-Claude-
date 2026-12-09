@@ -1,0 +1,15 @@
+{
+ "id": "03549513-ada1-44d8-9392-39ac40c6903f",
+ "name": "run-e2e-tests",
+ "namespace": "@mpryc/ai-agents-and-skills/run-e2e-tests",
+ "author": "mpryc",
+ "license": "mit",
+ "repo": "mpryc/ai-agents-and-skills",
+ "source_url": "https://github.com/mpryc/ai-agents-and-skills/tree/master/claude/oadp-operator/skills/development/run-e2e-tests",
+ "raw_url": "https://raw.githubusercontent.com/mpryc/ai-agents-and-skills/master/claude/oadp-operator/skills/development/run-e2e-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e3eec093-d843-422e-bcb1-f00849fe46e5",
+ "name": "architecture-guidelines",
+ "namespace": "@eser/rules/architecture-guidelines",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/rules",
+ "source_url": "https://github.com/eser/rules/tree/main/.claude/skills/architecture-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/eser/rules/main/.claude/skills/architecture-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "49f56210-0ce5-4801-8ab4-da8c0a55e382",
+ "name": "log-classifier",
+ "namespace": "@majiayu000/claude-skill-registry/log-classifier",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/log-classifier",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/log-classifier/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

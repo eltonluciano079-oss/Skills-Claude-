@@ -1,0 +1,15 @@
+{
+ "id": "fc341079-035b-4c40-9b3b-5606beaa38ee",
+ "name": "patent-claims-analyzer",
+ "namespace": "@RobThePCGuy/Claude-Patent-Creator/patent-claims-analyzer",
+ "author": "RobThePCGuy",
+ "license": "mit",
+ "repo": "RobThePCGuy/Claude-Patent-Creator",
+ "source_url": "https://github.com/RobThePCGuy/Claude-Patent-Creator/tree/main/skills/patent-claims-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/RobThePCGuy/Claude-Patent-Creator/main/skills/patent-claims-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

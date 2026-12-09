@@ -1,0 +1,15 @@
+{
+ "id": "d29278ee-2bd1-406e-8e25-f3f412a731c6",
+ "name": "Feedback Integration",
+ "namespace": "@majiayu000/claude-skill-registry/feedback-integration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/feedback-integration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/feedback-integration/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

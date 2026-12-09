@@ -1,0 +1,15 @@
+{
+ "id": "b79d62da-0ab5-4860-9171-6583b1c6a7c9",
+ "name": "Plugin Guide & Help",
+ "namespace": "@flight505/storybook-assistant/plugin-guide",
+ "author": "flight505",
+ "license": "mit",
+ "repo": "flight505/storybook-assistant",
+ "source_url": "https://github.com/flight505/storybook-assistant/tree/main/skills/plugin-guide",
+ "raw_url": "https://raw.githubusercontent.com/flight505/storybook-assistant/main/skills/plugin-guide/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

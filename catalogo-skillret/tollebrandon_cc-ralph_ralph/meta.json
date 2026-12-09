@@ -1,0 +1,15 @@
+{
+ "id": "102bb4cd-63ef-4146-b34b-6721ba9eab44",
+ "name": "ralph",
+ "namespace": "@tollebrandon/cc-ralph/ralph",
+ "author": "tollebrandon",
+ "license": "mit",
+ "repo": "tollebrandon/cc-ralph",
+ "source_url": "https://github.com/tollebrandon/cc-ralph/tree/main/test-proj/.claude/skills/ralph",
+ "raw_url": "https://raw.githubusercontent.com/tollebrandon/cc-ralph/main/test-proj/.claude/skills/ralph/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

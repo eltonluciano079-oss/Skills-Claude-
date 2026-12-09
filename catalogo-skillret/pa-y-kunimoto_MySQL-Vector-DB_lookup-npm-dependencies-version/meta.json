@@ -1,0 +1,15 @@
+{
+ "id": "6034d902-edc6-4e45-ad9d-a25852fdfb7e",
+ "name": "lookup-npm-dependencies-version",
+ "namespace": "@pa-y-kunimoto/MySQL-Vector-DB/lookup-npm-dependencies-version",
+ "author": "pa-y-kunimoto",
+ "license": "mit",
+ "repo": "pa-y-kunimoto/MySQL-Vector-DB",
+ "source_url": "https://github.com/pa-y-kunimoto/MySQL-Vector-DB/tree/main/.claude/skills/lookup-npm-dependencies-version",
+ "raw_url": "https://raw.githubusercontent.com/pa-y-kunimoto/MySQL-Vector-DB/main/.claude/skills/lookup-npm-dependencies-version/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

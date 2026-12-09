@@ -1,0 +1,15 @@
+{
+ "id": "b2561b1f-c21e-4f23-a57b-4e35f1568ea6",
+ "name": "memory-management-optimization",
+ "namespace": "@majiayu000/claude-skill-registry/memory-management-optimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/memory-management-optimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/memory-management-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

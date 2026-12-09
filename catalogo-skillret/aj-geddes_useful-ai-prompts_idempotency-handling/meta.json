@@ -1,0 +1,15 @@
+{
+ "id": "a340e01e-aaf2-4074-8b68-68eb731904c9",
+ "name": "idempotency-handling",
+ "namespace": "@aj-geddes/useful-ai-prompts/idempotency-handling",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/idempotency-handling",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/idempotency-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

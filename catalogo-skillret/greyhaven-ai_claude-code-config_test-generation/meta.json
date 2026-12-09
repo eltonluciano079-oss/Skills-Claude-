@@ -1,0 +1,15 @@
+{
+ "id": "0b579868-ac2e-407a-ad57-f7e555f409ee",
+ "name": "grey-haven-test-generation",
+ "namespace": "@greyhaven-ai/claude-code-config/test-generation",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/testing/skills/test-generation",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/testing/skills/test-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

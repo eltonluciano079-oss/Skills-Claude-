@@ -1,0 +1,15 @@
+{
+ "id": "495d7a64-3b63-48ab-ab4d-65fc989edcd5",
+ "name": "testing-strategy",
+ "namespace": "@webdevtodayjason/titanium-plugins/testing-strategy",
+ "author": "webdevtodayjason",
+ "license": "mit",
+ "repo": "webdevtodayjason/titanium-plugins",
+ "source_url": "https://github.com/webdevtodayjason/titanium-plugins/tree/main/plugins/titanium-toolkit/skills/testing-strategy",
+ "raw_url": "https://raw.githubusercontent.com/webdevtodayjason/titanium-plugins/main/plugins/titanium-toolkit/skills/testing-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

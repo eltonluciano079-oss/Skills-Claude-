@@ -1,0 +1,15 @@
+{
+ "id": "a805fea2-d28b-4dae-a0e4-537dd1b92f84",
+ "name": "holistic-testing-pact",
+ "namespace": "@proffesor-for-testing/agentic-qe/holistic-testing-pact",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/holistic-testing-pact",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/holistic-testing-pact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

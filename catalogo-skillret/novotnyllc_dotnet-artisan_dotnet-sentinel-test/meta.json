@@ -1,0 +1,15 @@
+{
+ "id": "02af707c-785d-4327-bd55-091b3c701589",
+ "name": "dotnet-sentinel-test",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-sentinel-test",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/tests/copilot-smoke/fixture-plugin/skills/dotnet-sentinel-test",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/tests/copilot-smoke/fixture-plugin/skills/dotnet-sentinel-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "testing_qa"
+}

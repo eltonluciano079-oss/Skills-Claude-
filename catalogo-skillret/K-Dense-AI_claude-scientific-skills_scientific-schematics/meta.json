@@ -1,0 +1,15 @@
+{
+ "id": "a6af8ad7-e59c-4d71-ad0b-17afa5ad65f7",
+ "name": "scientific-schematics",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/scientific-schematics",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scientific-schematics",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/scientific-schematics/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

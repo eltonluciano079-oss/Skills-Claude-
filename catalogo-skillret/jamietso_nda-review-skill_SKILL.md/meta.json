@@ -1,0 +1,15 @@
+{
+ "id": "777eb540-a145-4f9b-908a-7a1de5725d38",
+ "name": "nda-review",
+ "namespace": "@jamietso/nda-review-skill/SKILL.md",
+ "author": "jamietso",
+ "license": "apache-2.0",
+ "repo": "jamietso/nda-review-skill",
+ "source_url": "https://github.com/jamietso/nda-review-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/jamietso/nda-review-skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

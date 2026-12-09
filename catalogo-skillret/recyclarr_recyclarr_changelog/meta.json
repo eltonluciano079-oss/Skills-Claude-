@@ -1,0 +1,15 @@
+{
+ "id": "ae7a9d72-ba9d-46f6-b2c8-62c4f0f2c16f",
+ "name": "changelog",
+ "namespace": "@recyclarr/recyclarr/changelog",
+ "author": "recyclarr",
+ "license": "mit",
+ "repo": "recyclarr/recyclarr",
+ "source_url": "https://github.com/recyclarr/recyclarr/tree/master/.opencode/skills/changelog",
+ "raw_url": "https://raw.githubusercontent.com/recyclarr/recyclarr/master/.opencode/skills/changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

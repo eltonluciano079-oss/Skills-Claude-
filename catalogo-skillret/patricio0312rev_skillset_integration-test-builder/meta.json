@@ -1,0 +1,15 @@
+{
+ "id": "73a23bab-7f6e-4321-af53-fe024c673343",
+ "name": "integration-test-builder",
+ "namespace": "@patricio0312rev/skillset/integration-test-builder",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/testing/integration-test-builder",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/testing/integration-test-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

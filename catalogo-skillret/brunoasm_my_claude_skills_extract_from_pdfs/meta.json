@@ -1,0 +1,15 @@
+{
+ "id": "ba496e46-0635-434e-9320-0c1176a9088b",
+ "name": "extract-from-pdfs",
+ "namespace": "@brunoasm/my_claude_skills/extract_from_pdfs",
+ "author": "brunoasm",
+ "license": "apache-2.0",
+ "repo": "brunoasm/my_claude_skills",
+ "source_url": "https://github.com/brunoasm/my_claude_skills/tree/main/extract_from_pdfs",
+ "raw_url": "https://raw.githubusercontent.com/brunoasm/my_claude_skills/main/extract_from_pdfs/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

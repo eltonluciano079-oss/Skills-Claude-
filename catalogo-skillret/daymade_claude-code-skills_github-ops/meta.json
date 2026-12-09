@@ -1,0 +1,15 @@
+{
+ "id": "da873f9f-e396-407f-9c36-153e1a628767",
+ "name": "github-ops",
+ "namespace": "@daymade/claude-code-skills/github-ops",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/github-ops",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/github-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

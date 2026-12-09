@@ -1,0 +1,15 @@
+{
+ "id": "97c086f9-ba53-4dd3-9924-3bfe37d3908c",
+ "name": "true-alife",
+ "namespace": "@plurigrid/asi/true-alife",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/true-alife",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/true-alife/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

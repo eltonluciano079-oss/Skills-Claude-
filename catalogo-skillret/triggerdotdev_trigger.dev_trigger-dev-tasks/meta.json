@@ -1,0 +1,15 @@
+{
+ "id": "e6bbe533-bf5c-4913-ae9c-7ec271058711",
+ "name": "trigger-dev-tasks",
+ "namespace": "@triggerdotdev/trigger.dev/trigger-dev-tasks",
+ "author": "triggerdotdev",
+ "license": "apache-2.0",
+ "repo": "triggerdotdev/trigger.dev",
+ "source_url": "https://github.com/triggerdotdev/trigger.dev/tree/main/.claude/skills/trigger-dev-tasks",
+ "raw_url": "https://raw.githubusercontent.com/triggerdotdev/trigger.dev/main/.claude/skills/trigger-dev-tasks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

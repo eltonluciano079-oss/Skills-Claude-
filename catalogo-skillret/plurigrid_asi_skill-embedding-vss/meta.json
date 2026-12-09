@@ -1,0 +1,15 @@
+{
+ "id": "173eeeb0-9c1a-4c05-8c4d-2207ca5c0e4e",
+ "name": "skill-embedding-vss",
+ "namespace": "@plurigrid/asi/skill-embedding-vss",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/skill-embedding-vss",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/skill-embedding-vss/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

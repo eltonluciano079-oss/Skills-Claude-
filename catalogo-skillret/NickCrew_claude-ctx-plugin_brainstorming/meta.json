@@ -1,0 +1,15 @@
+{
+ "id": "05659e31-e58f-43f5-a2bc-3afc2739b370",
+ "name": "ctx-brainstorming",
+ "namespace": "@NickCrew/claude-ctx-plugin/brainstorming",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/collaboration/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/collaboration/brainstorming/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

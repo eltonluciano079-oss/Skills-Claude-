@@ -1,0 +1,15 @@
+{
+ "id": "21bf9f7c-8221-41fd-84b6-408b99b469d8",
+ "name": "example-helper",
+ "namespace": "@squirrelsoft-dev/claude-builder/example-helper",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/templates/plugins/full-featured-plugin/skills/example-helper",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/templates/plugins/full-featured-plugin/skills/example-helper/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

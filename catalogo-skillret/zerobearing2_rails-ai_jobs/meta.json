@@ -1,0 +1,15 @@
+{
+ "id": "30339f1d-11b6-4034-881c-bd2d771dc4ea",
+ "name": "rails-ai:jobs",
+ "namespace": "@zerobearing2/rails-ai/jobs",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/jobs",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/jobs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

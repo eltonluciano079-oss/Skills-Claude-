@@ -1,0 +1,15 @@
+{
+ "id": "a582efc0-129a-44d4-8309-49ff6edc766f",
+ "name": "support-client",
+ "namespace": "@truchot/claude-skills-test/support-client",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/skills/support-client",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/skills/support-client/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

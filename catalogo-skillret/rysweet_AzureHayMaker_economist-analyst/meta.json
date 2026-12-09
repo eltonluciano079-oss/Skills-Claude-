@@ -1,0 +1,15 @@
+{
+ "id": "b6ac1cc4-50f9-4bbc-8e36-838b19a46f4b",
+ "name": "economist-analyst",
+ "namespace": "@rysweet/AzureHayMaker/economist-analyst",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/economist-analyst",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/economist-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

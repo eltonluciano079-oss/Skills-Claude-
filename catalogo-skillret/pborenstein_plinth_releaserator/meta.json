@@ -1,0 +1,15 @@
+{
+ "id": "47f608ac-33ab-49fa-8730-49e2659da34c",
+ "name": "releaserator",
+ "namespace": "@pborenstein/plinth/releaserator",
+ "author": "pborenstein",
+ "license": "mit",
+ "repo": "pborenstein/plinth",
+ "source_url": "https://github.com/pborenstein/plinth/tree/main/skills/releaserator",
+ "raw_url": "https://raw.githubusercontent.com/pborenstein/plinth/main/skills/releaserator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

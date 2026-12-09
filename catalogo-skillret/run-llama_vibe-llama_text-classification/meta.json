@@ -1,0 +1,15 @@
+{
+ "id": "45f7fe3d-91ef-4b53-ae90-931a630ddc9c",
+ "name": "Classify files according to specific rules",
+ "namespace": "@run-llama/vibe-llama/text-classification",
+ "author": "run-llama",
+ "license": "mit",
+ "repo": "run-llama/vibe-llama",
+ "source_url": "https://github.com/run-llama/vibe-llama/tree/main/documentation/skills/text-classification",
+ "raw_url": "https://raw.githubusercontent.com/run-llama/vibe-llama/main/documentation/skills/text-classification/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5ea8332e-6f17-4bc4-b461-d6443f9c1be6",
+ "name": "aws-cost-optimizer",
+ "namespace": "@armanzeroeight/fastagent-plugins/aws-cost-optimizer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/aws-toolkit/skills/aws-cost-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/aws-toolkit/skills/aws-cost-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

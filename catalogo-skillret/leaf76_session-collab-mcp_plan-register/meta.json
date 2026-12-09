@@ -1,0 +1,15 @@
+{
+ "id": "949a5c76-7dab-4315-95f7-567e03d4e8cb",
+ "name": "plan-register",
+ "namespace": "@leaf76/session-collab-mcp/plan-register",
+ "author": "leaf76",
+ "license": "mit",
+ "repo": "leaf76/session-collab-mcp",
+ "source_url": "https://github.com/leaf76/session-collab-mcp/tree/master/plugin/skills/plan-register",
+ "raw_url": "https://raw.githubusercontent.com/leaf76/session-collab-mcp/master/plugin/skills/plan-register/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

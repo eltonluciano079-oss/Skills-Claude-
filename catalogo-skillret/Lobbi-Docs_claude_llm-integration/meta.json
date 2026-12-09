@@ -1,0 +1,15 @@
+{
+ "id": "6b85d335-232c-4db0-8995-370d4e23c1f2",
+ "name": "llmintegration",
+ "namespace": "@Lobbi-Docs/claude/llm-integration",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/llm-integration",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/llm-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

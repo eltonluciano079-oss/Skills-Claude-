@@ -1,0 +1,15 @@
+{
+ "id": "c0a051d3-2f21-4f49-a1b5-d98ecb35526c",
+ "name": "authorization-models",
+ "namespace": "@melodic-software/claude-code-plugins/authorization-models",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/authorization-models",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/authorization-models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

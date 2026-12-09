@@ -1,0 +1,15 @@
+{
+ "id": "48a0febb-91c0-40a1-abcc-492734fc81f5",
+ "name": "novel-creator",
+ "namespace": "@mave99a/novel-skill/novel-creator",
+ "author": "mave99a",
+ "license": "mit",
+ "repo": "mave99a/novel-skill",
+ "source_url": "https://github.com/mave99a/novel-skill/tree/main/skills/novel-creator",
+ "raw_url": "https://raw.githubusercontent.com/mave99a/novel-skill/main/skills/novel-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

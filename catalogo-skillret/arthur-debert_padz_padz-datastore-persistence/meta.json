@@ -1,0 +1,15 @@
+{
+ "id": "7306d728-0ba2-4f43-af0d-9a55206c30b9",
+ "name": "padz-datastore-persistence",
+ "namespace": "@arthur-debert/padz/padz-datastore-persistence",
+ "author": "arthur-debert",
+ "license": "mit",
+ "repo": "arthur-debert/padz",
+ "source_url": "https://github.com/arthur-debert/padz/tree/main/.claude/skills/padz-datastore-persistence",
+ "raw_url": "https://raw.githubusercontent.com/arthur-debert/padz/main/.claude/skills/padz-datastore-persistence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

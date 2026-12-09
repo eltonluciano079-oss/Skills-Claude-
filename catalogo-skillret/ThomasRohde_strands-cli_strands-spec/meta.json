@@ -1,0 +1,15 @@
+{
+ "id": "85bd6aa0-e101-431f-8e29-1a14ff0d34ba",
+ "name": "strands-spec",
+ "namespace": "@ThomasRohde/strands-cli/strands-spec",
+ "author": "ThomasRohde",
+ "license": "apache-2.0",
+ "repo": "ThomasRohde/strands-cli",
+ "source_url": "https://github.com/ThomasRohde/strands-cli/tree/master/examples/skills/strands-spec",
+ "raw_url": "https://raw.githubusercontent.com/ThomasRohde/strands-cli/master/examples/skills/strands-spec/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

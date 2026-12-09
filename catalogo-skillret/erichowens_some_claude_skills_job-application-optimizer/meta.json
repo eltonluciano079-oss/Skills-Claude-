@@ -1,0 +1,15 @@
+{
+ "id": "93534ec0-f00a-417c-afd8-b36f872824c6",
+ "name": "job-application-optimizer",
+ "namespace": "@erichowens/some_claude_skills/job-application-optimizer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/job-application-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/job-application-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

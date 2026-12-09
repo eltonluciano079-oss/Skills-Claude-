@@ -1,0 +1,15 @@
+{
+ "id": "a0b41f37-d150-426f-9985-8eacaf922f06",
+ "name": "discover-frontend",
+ "namespace": "@rand/cc-polymath/discover-frontend",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-frontend",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-frontend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "web_frontend"
+}

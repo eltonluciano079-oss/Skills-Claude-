@@ -1,0 +1,15 @@
+{
+ "id": "5db668e6-ef3e-4278-8912-e5a22152e7c3",
+ "name": "Creating Skills",
+ "namespace": "@jack-michaud/faire/writing-skills",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/.claude/skills/meta/writing-skills",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/.claude/skills/meta/writing-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

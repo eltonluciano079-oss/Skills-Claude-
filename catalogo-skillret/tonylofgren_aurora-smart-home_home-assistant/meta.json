@@ -1,0 +1,15 @@
+{
+ "id": "0dbb6b9e-1aed-4fba-a820-d06c39965b46",
+ "name": "home-assistant-automation",
+ "namespace": "@tonylofgren/aurora-smart-home/home-assistant",
+ "author": "tonylofgren",
+ "license": "mit",
+ "repo": "tonylofgren/aurora-smart-home",
+ "source_url": "https://github.com/tonylofgren/aurora-smart-home/tree/main/home-assistant",
+ "raw_url": "https://raw.githubusercontent.com/tonylofgren/aurora-smart-home/main/home-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

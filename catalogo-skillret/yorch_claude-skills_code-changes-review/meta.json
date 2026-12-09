@@ -1,0 +1,15 @@
+{
+ "id": "ef6a515e-0e3f-46e3-be02-d93cc7d2cfb8",
+ "name": "code-changes-review",
+ "namespace": "@yorch/claude-skills/code-changes-review",
+ "author": "yorch",
+ "license": "mit",
+ "repo": "yorch/claude-skills",
+ "source_url": "https://github.com/yorch/claude-skills/tree/main/code-changes-review",
+ "raw_url": "https://raw.githubusercontent.com/yorch/claude-skills/main/code-changes-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

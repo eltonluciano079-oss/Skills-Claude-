@@ -1,0 +1,15 @@
+{
+ "id": "2033b196-a4d2-4b6d-99d1-e19aab174a31",
+ "name": "security-review",
+ "namespace": "@Factory-AI/skills/security-review",
+ "author": "Factory-AI",
+ "license": "mit",
+ "repo": "Factory-AI/skills",
+ "source_url": "https://github.com/Factory-AI/skills/tree/main/skills/security-review",
+ "raw_url": "https://raw.githubusercontent.com/Factory-AI/skills/main/skills/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

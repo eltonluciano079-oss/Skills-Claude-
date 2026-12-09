@@ -1,0 +1,15 @@
+{
+ "id": "1c06b1a5-5c63-43da-9859-3eda00ddb805",
+ "name": "supabase-operations",
+ "namespace": "@majiayu000/claude-skill-registry/supabase-operations",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/supabase-operations",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/supabase-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

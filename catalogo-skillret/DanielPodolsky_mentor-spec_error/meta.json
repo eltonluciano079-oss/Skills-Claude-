@@ -1,0 +1,15 @@
+{
+ "id": "b155f09a-4241-4109-a1c1-2f7e95cfdcb1",
+ "name": "Error Handling Gate",
+ "namespace": "@DanielPodolsky/mentor-spec/error",
+ "author": "DanielPodolsky",
+ "license": "mit",
+ "repo": "DanielPodolsky/mentor-spec",
+ "source_url": "https://github.com/DanielPodolsky/mentor-spec/tree/main/.claude/skills/gates/error",
+ "raw_url": "https://raw.githubusercontent.com/DanielPodolsky/mentor-spec/main/.claude/skills/gates/error/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

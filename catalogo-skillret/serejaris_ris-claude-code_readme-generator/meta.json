@@ -1,0 +1,15 @@
+{
+ "id": "061eb105-9246-4bd9-86ee-ce151cc5d503",
+ "name": "readme-generator",
+ "namespace": "@serejaris/ris-claude-code/readme-generator",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/readme-generator",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/readme-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8e640619-21c7-4c7f-80fa-e5e3267a9707",
+ "name": "aico-backend-task-breakdown",
+ "namespace": "@yellinzero/aico/task-breakdown",
+ "author": "yellinzero",
+ "license": "apache-2.0",
+ "repo": "yellinzero/aico",
+ "source_url": "https://github.com/yellinzero/aico/tree/main/employees/backend/skills/task-breakdown",
+ "raw_url": "https://raw.githubusercontent.com/yellinzero/aico/main/employees/backend/skills/task-breakdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

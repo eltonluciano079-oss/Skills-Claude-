@@ -1,0 +1,15 @@
+{
+ "id": "1244eaa3-e61f-4e95-a231-91d1484e6fdd",
+ "name": "authentication-authorization-clerk",
+ "namespace": "@harperaa/secure-claude-skills/auth-security",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/auth-security",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/auth-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2738573a-72af-49d5-85f4-8652f515e2b5",
+ "name": "slash-command-encoder",
+ "namespace": "@DNYoussef/ai-chrome-extension/slash-command-encoder",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/slash-command-encoder",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/slash-command-encoder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4d3403df-4ea2-42de-b742-8ce3e1e4fa7f",
+ "name": "websearch-deep",
+ "namespace": "@thomasholknielsen/claude-code-config/websearch-deep",
+ "author": "thomasholknielsen",
+ "license": "mit",
+ "repo": "thomasholknielsen/claude-code-config",
+ "source_url": "https://github.com/thomasholknielsen/claude-code-config/tree/master/skills/websearch-deep",
+ "raw_url": "https://raw.githubusercontent.com/thomasholknielsen/claude-code-config/master/skills/websearch-deep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

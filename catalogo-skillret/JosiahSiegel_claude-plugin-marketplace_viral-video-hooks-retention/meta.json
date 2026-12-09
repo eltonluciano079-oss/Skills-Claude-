@@ -1,0 +1,15 @@
+{
+ "id": "6b2e2469-3800-470d-ba51-df3cbd4322f3",
+ "name": "viral-video-hooks-retention",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/viral-video-hooks-retention",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/viral-video-master/skills/viral-video-hooks-retention",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/viral-video-master/skills/viral-video-hooks-retention/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

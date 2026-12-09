@@ -1,0 +1,15 @@
+{
+ "id": "f879b5ed-2fb5-4b59-a1d7-c431a3741180",
+ "name": "learning-glossary-management",
+ "namespace": "@majiayu000/claude-skill-registry/learning-glossary-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/learning-glossary-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/learning-glossary-management/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6539ad89-0147-4b5d-a124-63691a39be8e",
+ "name": "code-review-flow",
+ "namespace": "@oalders/kitchen-sink/code-review-flow",
+ "author": "oalders",
+ "license": "mit",
+ "repo": "oalders/kitchen-sink",
+ "source_url": "https://github.com/oalders/kitchen-sink/tree/main/skills/code-review-flow",
+ "raw_url": "https://raw.githubusercontent.com/oalders/kitchen-sink/main/skills/code-review-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

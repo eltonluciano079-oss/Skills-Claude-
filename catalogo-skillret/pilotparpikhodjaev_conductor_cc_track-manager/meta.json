@@ -1,0 +1,15 @@
+{
+ "id": "0b991883-6c4a-49ee-86d8-c7ddd8d52b8d",
+ "name": "track-manager",
+ "namespace": "@pilotparpikhodjaev/conductor_cc/track-manager",
+ "author": "pilotparpikhodjaev",
+ "license": "mit",
+ "repo": "pilotparpikhodjaev/conductor_cc",
+ "source_url": "https://github.com/pilotparpikhodjaev/conductor_cc/tree/main/skills/track-manager",
+ "raw_url": "https://raw.githubusercontent.com/pilotparpikhodjaev/conductor_cc/main/skills/track-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

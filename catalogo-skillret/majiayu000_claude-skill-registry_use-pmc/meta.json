@@ -1,0 +1,15 @@
+{
+ "id": "297e2157-0093-4d0e-8f5b-ca187b3faa32",
+ "name": "use-pmc",
+ "namespace": "@majiayu000/claude-skill-registry/use-pmc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/use-pmc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/use-pmc/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

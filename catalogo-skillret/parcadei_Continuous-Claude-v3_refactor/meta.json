@@ -1,0 +1,15 @@
+{
+ "id": "d30bb297-5591-4092-909e-ae88593a8f7a",
+ "name": "refactor",
+ "namespace": "@parcadei/Continuous-Claude-v3/refactor",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/refactor",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

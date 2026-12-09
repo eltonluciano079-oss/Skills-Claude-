@@ -1,0 +1,15 @@
+{
+ "id": "adb2bd08-20fd-479e-97c1-36d3b49f37f5",
+ "name": "coreml-ref",
+ "namespace": "@CharlesWiltgen/Axiom/coreml-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-ml/coreml-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-ml/coreml-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "mobile"
+}

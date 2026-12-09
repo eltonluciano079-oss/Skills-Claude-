@@ -1,0 +1,15 @@
+{
+ "id": "530147c9-c6f0-4e46-8b80-1f2eb658c6b9",
+ "name": "update_json_localization_file",
+ "namespace": "@ericfitz/tmi-ux/update_json_localization_file",
+ "author": "ericfitz",
+ "license": "apache-2.0",
+ "repo": "ericfitz/tmi-ux",
+ "source_url": "https://github.com/ericfitz/tmi-ux/tree/main/.claude/skills/update_json_localization_file",
+ "raw_url": "https://raw.githubusercontent.com/ericfitz/tmi-ux/main/.claude/skills/update_json_localization_file/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

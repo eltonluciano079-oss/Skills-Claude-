@@ -1,0 +1,15 @@
+{
+ "id": "bd80051d-5bb4-4af3-a73a-c89b14e96b77",
+ "name": "ui-animation",
+ "namespace": "@travisjneuman/.claude/ui-animation",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/ui-animation",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/ui-animation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

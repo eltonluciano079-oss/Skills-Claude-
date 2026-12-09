@@ -1,0 +1,15 @@
+{
+ "id": "8ec15d72-c482-478c-84e0-b1ab1f0e1da1",
+ "name": "windows-kernel-security",
+ "namespace": "@gmh5225/awesome-game-security/windows-kernel",
+ "author": "gmh5225",
+ "license": "mit",
+ "repo": "gmh5225/awesome-game-security",
+ "source_url": "https://github.com/gmh5225/awesome-game-security/tree/main/.claude/skills/windows-kernel",
+ "raw_url": "https://raw.githubusercontent.com/gmh5225/awesome-game-security/main/.claude/skills/windows-kernel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

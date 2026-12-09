@@ -1,0 +1,15 @@
+{
+ "id": "93d8be9d-1336-4340-9010-73623b071380",
+ "name": "product-discovery",
+ "namespace": "@benshapyro/cadre-devkit-claude/product-discovery",
+ "author": "benshapyro",
+ "license": "mit",
+ "repo": "benshapyro/cadre-devkit-claude",
+ "source_url": "https://github.com/benshapyro/cadre-devkit-claude/tree/main/skills/product-discovery",
+ "raw_url": "https://raw.githubusercontent.com/benshapyro/cadre-devkit-claude/main/skills/product-discovery/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "product_design"
+}

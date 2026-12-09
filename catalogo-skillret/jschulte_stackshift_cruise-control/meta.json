@@ -1,0 +1,15 @@
+{
+ "id": "a247cf70-b532-4dc9-9ab8-9446f762db84",
+ "name": "cruise-control",
+ "namespace": "@jschulte/stackshift/cruise-control",
+ "author": "jschulte",
+ "license": "mit",
+ "repo": "jschulte/stackshift",
+ "source_url": "https://github.com/jschulte/stackshift/tree/main/skills/cruise-control",
+ "raw_url": "https://raw.githubusercontent.com/jschulte/stackshift/main/skills/cruise-control/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "971f5f9e-19c6-4e9f-b2da-a64bed702fc3",
+ "name": "analysing-attack",
+ "namespace": "@tsale/awesome-dfir-skills/analysing-attack-skill",
+ "author": "tsale",
+ "license": "apache-2.0",
+ "repo": "tsale/awesome-dfir-skills",
+ "source_url": "https://github.com/tsale/awesome-dfir-skills/tree/main/skills/analysis/analysing-attack-skill",
+ "raw_url": "https://raw.githubusercontent.com/tsale/awesome-dfir-skills/main/skills/analysis/analysing-attack-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "69e01120-117a-4240-8d8a-d360b8fbaa23",
+ "name": "imagemagick",
+ "namespace": "@kubiyabot/skill/imagemagick-skill",
+ "author": "kubiyabot",
+ "license": "apache-2.0",
+ "repo": "kubiyabot/skill",
+ "source_url": "https://github.com/kubiyabot/skill/tree/main/examples/docker-runtime-skills/imagemagick-skill",
+ "raw_url": "https://raw.githubusercontent.com/kubiyabot/skill/main/examples/docker-runtime-skills/imagemagick-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

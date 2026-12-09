@@ -1,0 +1,15 @@
+{
+ "id": "38a7114b-9ca0-4b7a-8fdf-762c681df5ba",
+ "name": "matchms",
+ "namespace": "@lifangda/claude-plugins/matchms",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/proteomics/matchms",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/proteomics/matchms/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

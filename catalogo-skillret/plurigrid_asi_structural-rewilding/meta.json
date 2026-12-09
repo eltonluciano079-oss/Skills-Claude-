@@ -1,0 +1,15 @@
+{
+ "id": "933370d6-dfdd-49d7-9424-f472de27be8e",
+ "name": "structural-rewilding",
+ "namespace": "@plurigrid/asi/structural-rewilding",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/structural-rewilding",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/structural-rewilding/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

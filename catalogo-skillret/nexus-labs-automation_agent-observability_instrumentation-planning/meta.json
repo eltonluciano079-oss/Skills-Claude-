@@ -1,0 +1,15 @@
+{
+ "id": "39fcdfd4-5e7b-4102-b74d-849f8cb5f6f6",
+ "name": "instrumentation-planning",
+ "namespace": "@nexus-labs-automation/agent-observability/instrumentation-planning",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/instrumentation-planning",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/instrumentation-planning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

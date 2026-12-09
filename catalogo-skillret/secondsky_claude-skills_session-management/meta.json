@@ -1,0 +1,15 @@
+{
+ "id": "0e5662c6-b7f0-4fc2-8639-667daa4c5ee8",
+ "name": "session-management",
+ "namespace": "@secondsky/claude-skills/session-management",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/session-management/skills/session-management",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/session-management/skills/session-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

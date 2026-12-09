@@ -1,0 +1,15 @@
+{
+ "id": "b162e585-0c17-47fb-97a2-914b2f4ed451",
+ "name": "requirement-validator",
+ "namespace": "@majiayu000/claude-skill-registry/requirement-validator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/requirement-validator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/requirement-validator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

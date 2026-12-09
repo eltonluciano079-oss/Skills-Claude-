@@ -1,0 +1,15 @@
+{
+ "id": "a8c9a470-4a0f-4b53-8e2b-09dbe2d2b25b",
+ "name": "axiom-realm-migration-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-realm-migration-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-realm-migration-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-realm-migration-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "678cf184-16a1-4d13-ae79-5a666ec650e0",
+ "name": "pickup",
+ "namespace": "@robynsmith/claude-code-skills-demo/pickup",
+ "author": "robynsmith",
+ "license": "mit",
+ "repo": "robynsmith/claude-code-skills-demo",
+ "source_url": "https://github.com/robynsmith/claude-code-skills-demo/tree/main/.claude/skills/pickup",
+ "raw_url": "https://raw.githubusercontent.com/robynsmith/claude-code-skills-demo/main/.claude/skills/pickup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

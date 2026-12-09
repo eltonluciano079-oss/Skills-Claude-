@@ -1,0 +1,15 @@
+{
+ "id": "c016d2f5-5e93-4356-a768-5a9bb9359b7b",
+ "name": "browser-discovery",
+ "namespace": "@Consiliency/treesitter-chunker/browser-discovery",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/browser-discovery",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/browser-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

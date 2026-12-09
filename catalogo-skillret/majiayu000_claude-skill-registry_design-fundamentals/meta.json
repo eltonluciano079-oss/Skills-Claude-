@@ -1,0 +1,15 @@
+{
+ "id": "44f76636-563f-4d29-9eca-975bc774b7ed",
+ "name": "design-fundamentals",
+ "namespace": "@majiayu000/claude-skill-registry/design-fundamentals",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/design-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/design-fundamentals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

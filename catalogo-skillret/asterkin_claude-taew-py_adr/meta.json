@@ -1,0 +1,15 @@
+{
+ "id": "a4a3d326-223a-4277-be90-fa1d1ed6dfc1",
+ "name": "adr",
+ "namespace": "@asterkin/claude-taew-py/adr",
+ "author": "asterkin",
+ "license": "mit",
+ "repo": "asterkin/claude-taew-py",
+ "source_url": "https://github.com/asterkin/claude-taew-py/tree/main/.claude/skills/adr",
+ "raw_url": "https://raw.githubusercontent.com/asterkin/claude-taew-py/main/.claude/skills/adr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

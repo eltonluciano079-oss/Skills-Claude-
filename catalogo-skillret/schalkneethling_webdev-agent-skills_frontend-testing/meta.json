@@ -1,0 +1,15 @@
+{
+ "id": "95ed46cf-5dd5-4c45-a30c-16dfcb6a7073",
+ "name": "frontend-testing",
+ "namespace": "@schalkneethling/webdev-agent-skills/frontend-testing",
+ "author": "schalkneethling",
+ "license": "mit",
+ "repo": "schalkneethling/webdev-agent-skills",
+ "source_url": "https://github.com/schalkneethling/webdev-agent-skills/tree/main/frontend-testing",
+ "raw_url": "https://raw.githubusercontent.com/schalkneethling/webdev-agent-skills/main/frontend-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7f2790ed-6fef-476a-a35b-741b8150c58c",
+ "name": "claude-code-hooks",
+ "namespace": "@emdashcodes/claude-code-plugins/claude-code-hooks",
+ "author": "emdashcodes",
+ "license": "mit",
+ "repo": "emdashcodes/claude-code-plugins",
+ "source_url": "https://github.com/emdashcodes/claude-code-plugins/tree/trunk/plugins/claude-code-meta/skills/claude-code-hooks",
+ "raw_url": "https://raw.githubusercontent.com/emdashcodes/claude-code-plugins/trunk/plugins/claude-code-meta/skills/claude-code-hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f3634629-fd54-4742-88c9-26df6e3fb269",
+ "name": "detecting-arbitrary-read",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-arbitrary-read",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-arbitrary-read",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-arbitrary-read/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

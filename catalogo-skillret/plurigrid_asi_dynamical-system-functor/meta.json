@@ -1,0 +1,15 @@
+{
+ "id": "391f1d3d-d665-40b0-ae23-2e13fe23e419",
+ "name": "dynamical-system-functor",
+ "namespace": "@plurigrid/asi/dynamical-system-functor",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/dynamical-system-functor",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/dynamical-system-functor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "systems"
+}

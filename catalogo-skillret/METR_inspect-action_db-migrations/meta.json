@@ -1,0 +1,15 @@
+{
+ "id": "30c6ff51-04c2-426a-b594-e6070b84b35a",
+ "name": "database-migrations",
+ "namespace": "@METR/inspect-action/db-migrations",
+ "author": "METR",
+ "license": "mit",
+ "repo": "METR/inspect-action",
+ "source_url": "https://github.com/METR/inspect-action/tree/main/.claude/skills/db-migrations",
+ "raw_url": "https://raw.githubusercontent.com/METR/inspect-action/main/.claude/skills/db-migrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

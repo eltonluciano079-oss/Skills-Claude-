@@ -1,0 +1,15 @@
+{
+ "id": "57a719b8-7fa1-4bce-af33-952ace3bb39b",
+ "name": "bake-site-compare",
+ "namespace": "@coreyja/dotfiles/bake-site-compare",
+ "author": "coreyja",
+ "license": "mit",
+ "repo": "coreyja/dotfiles",
+ "source_url": "https://github.com/coreyja/dotfiles/tree/main/.claude/skills/bake-site-compare",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/dotfiles/main/.claude/skills/bake-site-compare/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

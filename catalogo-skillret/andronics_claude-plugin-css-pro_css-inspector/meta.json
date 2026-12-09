@@ -1,0 +1,15 @@
+{
+ "id": "03d7bf92-daf4-42f3-a0cc-7c42a274b1b1",
+ "name": "css-inspector",
+ "namespace": "@andronics/claude-plugin-css-pro/css-inspector",
+ "author": "andronics",
+ "license": "mit",
+ "repo": "andronics/claude-plugin-css-pro",
+ "source_url": "https://github.com/andronics/claude-plugin-css-pro/tree/main/skills/css-inspector",
+ "raw_url": "https://raw.githubusercontent.com/andronics/claude-plugin-css-pro/main/skills/css-inspector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "008e4916-cca4-4344-bb1f-3bb952739dc6",
+ "name": "apple-developer-apis",
+ "namespace": "@cristianoaredes/mcp-apple-store/apple-developer-apis",
+ "author": "cristianoaredes",
+ "license": "mit",
+ "repo": "cristianoaredes/mcp-apple-store",
+ "source_url": "https://github.com/cristianoaredes/mcp-apple-store/tree/master/.claude/skills/apple-developer-apis",
+ "raw_url": "https://raw.githubusercontent.com/cristianoaredes/mcp-apple-store/master/.claude/skills/apple-developer-apis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

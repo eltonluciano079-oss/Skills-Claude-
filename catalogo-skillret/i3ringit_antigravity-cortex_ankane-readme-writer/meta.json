@@ -1,0 +1,15 @@
+{
+ "id": "4e37c06d-c3bf-46c5-ba9d-021df8e87edf",
+ "name": "ankane-readme-writer",
+ "namespace": "@i3ringit/antigravity-cortex/ankane-readme-writer",
+ "author": "i3ringit",
+ "license": "mit",
+ "repo": "i3ringit/antigravity-cortex",
+ "source_url": "https://github.com/i3ringit/antigravity-cortex/tree/main/.agent/skills/ankane-readme-writer",
+ "raw_url": "https://raw.githubusercontent.com/i3ringit/antigravity-cortex/main/.agent/skills/ankane-readme-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

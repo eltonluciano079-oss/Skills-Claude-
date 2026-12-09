@@ -1,0 +1,15 @@
+{
+ "id": "45c7771c-e6a8-450e-bc80-51772ce8d561",
+ "name": "context-setter",
+ "namespace": "@majiayu000/claude-skill-registry/context-setter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/context-setter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/context-setter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0fd43323-6a7a-4238-bf23-07882fd3842e",
+ "name": "thinking-sequentially",
+ "namespace": "@doanchienthangdev/omgkit/sequential-thinking",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/methodology/sequential-thinking",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/methodology/sequential-thinking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

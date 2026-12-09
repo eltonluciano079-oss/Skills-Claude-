@@ -1,0 +1,15 @@
+{
+ "id": "a48efdba-7a55-4ae6-8e92-3d66bb399e9c",
+ "name": "verify-web-change",
+ "namespace": "@fx/cc/verify-web-change",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/verify-web-change",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/verify-web-change/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

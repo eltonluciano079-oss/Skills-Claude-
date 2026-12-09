@@ -1,0 +1,15 @@
+{
+ "id": "dce1a52a-342c-44f7-af3e-9dd9333b979b",
+ "name": "kolmogorov-codex-quest",
+ "namespace": "@plurigrid/asi/kolmogorov-codex-quest",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/kolmogorov-codex-quest",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/kolmogorov-codex-quest/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

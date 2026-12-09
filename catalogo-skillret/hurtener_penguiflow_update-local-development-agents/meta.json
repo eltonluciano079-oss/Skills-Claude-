@@ -1,0 +1,15 @@
+{
+ "id": "d00cd405-e918-4465-8f0c-1258a6c095ee",
+ "name": "update-local-development-agents",
+ "namespace": "@hurtener/penguiflow/update-local-development-agents",
+ "author": "hurtener",
+ "license": "mit",
+ "repo": "hurtener/penguiflow",
+ "source_url": "https://github.com/hurtener/penguiflow/tree/main/.claude/skills/update-local-development-agents",
+ "raw_url": "https://raw.githubusercontent.com/hurtener/penguiflow/main/.claude/skills/update-local-development-agents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

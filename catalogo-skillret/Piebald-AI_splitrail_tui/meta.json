@@ -1,0 +1,15 @@
+{
+ "id": "8be5c0fa-bced-40d0-a48f-26a72e2e2e5e",
+ "name": "tui",
+ "namespace": "@Piebald-AI/splitrail/tui",
+ "author": "Piebald-AI",
+ "license": "mit",
+ "repo": "Piebald-AI/splitrail",
+ "source_url": "https://github.com/Piebald-AI/splitrail/tree/main/.claude/skills/tui",
+ "raw_url": "https://raw.githubusercontent.com/Piebald-AI/splitrail/main/.claude/skills/tui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

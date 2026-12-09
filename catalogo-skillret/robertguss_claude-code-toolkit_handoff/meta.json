@@ -1,0 +1,15 @@
+{
+ "id": "983ff03b-4cd4-4c3f-85b8-51d923ca4f7d",
+ "name": "handoff",
+ "namespace": "@robertguss/claude-code-toolkit/handoff",
+ "author": "robertguss",
+ "license": "mit",
+ "repo": "robertguss/claude-code-toolkit",
+ "source_url": "https://github.com/robertguss/claude-code-toolkit/tree/main/skills/handoff",
+ "raw_url": "https://raw.githubusercontent.com/robertguss/claude-code-toolkit/main/skills/handoff/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

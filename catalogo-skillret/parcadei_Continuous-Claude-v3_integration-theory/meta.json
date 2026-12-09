@@ -1,0 +1,15 @@
+{
+ "id": "f5b8ce75-6b04-4b6f-a648-f1eeec9ca147",
+ "name": "integration-theory",
+ "namespace": "@parcadei/Continuous-Claude-v3/integration-theory",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/measure-theory/integration-theory",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/measure-theory/integration-theory/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

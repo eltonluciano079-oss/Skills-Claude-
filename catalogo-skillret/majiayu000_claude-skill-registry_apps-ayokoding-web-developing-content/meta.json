@@ -1,0 +1,15 @@
+{
+ "id": "09592c82-5afc-4623-b662-90ae6d468f95",
+ "name": "apps-ayokoding-web__developing-content",
+ "namespace": "@majiayu000/claude-skill-registry/apps-ayokoding-web-developing-content",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/apps-ayokoding-web-developing-content",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/apps-ayokoding-web-developing-content/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

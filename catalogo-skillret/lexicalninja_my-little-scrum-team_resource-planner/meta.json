@@ -1,0 +1,15 @@
+{
+ "id": "bb487fde-fc0d-4ea6-8849-1cfc4b4b5dc4",
+ "name": "resource-planner",
+ "namespace": "@lexicalninja/my-little-scrum-team/resource-planner",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/resource-planner",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/resource-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

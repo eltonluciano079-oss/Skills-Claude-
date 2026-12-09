@@ -1,0 +1,15 @@
+{
+ "id": "487693ec-37c9-4ed7-b748-6c4865b1c1f1",
+ "name": "document-python-component",
+ "namespace": "@majiayu000/claude-skill-registry/document-python-component",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/document-python-component",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/document-python-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

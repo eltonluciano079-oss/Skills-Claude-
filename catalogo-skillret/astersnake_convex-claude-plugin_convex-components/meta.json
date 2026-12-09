@@ -1,0 +1,15 @@
+{
+ "id": "e8875af2-74db-4bc6-8f17-59514cd30218",
+ "name": "convex-components",
+ "namespace": "@astersnake/convex-claude-plugin/convex-components",
+ "author": "astersnake",
+ "license": "mit",
+ "repo": "astersnake/convex-claude-plugin",
+ "source_url": "https://github.com/astersnake/convex-claude-plugin/tree/main/skills/convex-components",
+ "raw_url": "https://raw.githubusercontent.com/astersnake/convex-claude-plugin/main/skills/convex-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

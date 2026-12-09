@@ -1,0 +1,15 @@
+{
+ "id": "6e5eb5f4-d2db-4218-ad63-9ff1bd2f91cc",
+ "name": "documentation",
+ "namespace": "@SalesforceCommerceCloud/b2c-developer-tooling/documentation",
+ "author": "SalesforceCommerceCloud",
+ "license": "apache-2.0",
+ "repo": "SalesforceCommerceCloud/b2c-developer-tooling",
+ "source_url": "https://github.com/SalesforceCommerceCloud/b2c-developer-tooling/tree/main/.claude/skills/documentation",
+ "raw_url": "https://raw.githubusercontent.com/SalesforceCommerceCloud/b2c-developer-tooling/main/.claude/skills/documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

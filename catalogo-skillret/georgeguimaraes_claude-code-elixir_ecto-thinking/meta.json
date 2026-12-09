@@ -1,0 +1,15 @@
+{
+ "id": "15d9fc13-8a58-4658-bb62-88c7c02eef7d",
+ "name": "ecto-thinking",
+ "namespace": "@georgeguimaraes/claude-code-elixir/ecto-thinking",
+ "author": "georgeguimaraes",
+ "license": "apache-2.0",
+ "repo": "georgeguimaraes/claude-code-elixir",
+ "source_url": "https://github.com/georgeguimaraes/claude-code-elixir/tree/main/plugins/elixir/skills/ecto-thinking",
+ "raw_url": "https://raw.githubusercontent.com/georgeguimaraes/claude-code-elixir/main/plugins/elixir/skills/ecto-thinking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fdec9ec5-9e5f-4e42-a2b9-8605faedb57d",
+ "name": "direction-marketing",
+ "namespace": "@truchot/claude-skills-test/direction-marketing",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/skills/direction-marketing",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/skills/direction-marketing/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

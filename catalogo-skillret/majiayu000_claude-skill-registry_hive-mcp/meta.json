@@ -1,0 +1,15 @@
+{
+ "id": "b1b08c60-8aed-41f3-90c2-fd3cc84a8797",
+ "name": "hive-mcp",
+ "namespace": "@majiayu000/claude-skill-registry/hive-mcp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/hive-mcp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/hive-mcp/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

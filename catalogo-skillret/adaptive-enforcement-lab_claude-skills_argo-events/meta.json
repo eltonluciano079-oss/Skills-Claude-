@@ -1,0 +1,15 @@
+{
+ "id": "ede2dca3-0c83-48d4-bdc8-9f2e9e8dd0b8",
+ "name": "argo-events",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/argo-events",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/argo-events",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/argo-events/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

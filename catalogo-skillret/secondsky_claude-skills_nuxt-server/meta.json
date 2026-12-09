@@ -1,0 +1,15 @@
+{
+ "id": "ef552032-814d-41ee-88c6-b652b772b65e",
+ "name": "nuxt-server",
+ "namespace": "@secondsky/claude-skills/nuxt-server",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/nuxt-v4/skills/nuxt-server",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/nuxt-v4/skills/nuxt-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

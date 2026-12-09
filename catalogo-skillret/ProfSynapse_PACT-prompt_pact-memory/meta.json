@@ -1,0 +1,15 @@
+{
+ "id": "b7db428b-e966-407f-9a5e-699602b80c18",
+ "name": "pact-memory",
+ "namespace": "@ProfSynapse/PACT-prompt/pact-memory",
+ "author": "ProfSynapse",
+ "license": "mit",
+ "repo": "ProfSynapse/PACT-prompt",
+ "source_url": "https://github.com/ProfSynapse/PACT-prompt/tree/main/pact-plugin/skills/pact-memory",
+ "raw_url": "https://raw.githubusercontent.com/ProfSynapse/PACT-prompt/main/pact-plugin/skills/pact-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5dc174bc-7c3f-4c60-89c2-2ddef43385c1",
+ "name": "serenity-discord-bot",
+ "namespace": "@ocn/zk-activity/serenity-discord-bot",
+ "author": "ocn",
+ "license": "mit",
+ "repo": "ocn/zk-activity",
+ "source_url": "https://github.com/ocn/zk-activity/tree/main/.claude/skills/serenity-discord-bot",
+ "raw_url": "https://raw.githubusercontent.com/ocn/zk-activity/main/.claude/skills/serenity-discord-bot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fabacb18-7e48-4432-a51b-19154bbc2f64",
+ "name": "prp-manager",
+ "namespace": "@willywg/prp-manager/prp-manager",
+ "author": "willywg",
+ "license": "mit",
+ "repo": "willywg/prp-manager",
+ "source_url": "https://github.com/willywg/prp-manager/tree/main/prp-manager",
+ "raw_url": "https://raw.githubusercontent.com/willywg/prp-manager/main/prp-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

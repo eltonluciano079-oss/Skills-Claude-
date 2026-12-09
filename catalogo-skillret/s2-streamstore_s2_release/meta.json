@@ -1,0 +1,15 @@
+{
+ "id": "ee60b32e-7cda-44f2-936c-688d5992d12c",
+ "name": "release",
+ "namespace": "@s2-streamstore/s2/release",
+ "author": "s2-streamstore",
+ "license": "mit",
+ "repo": "s2-streamstore/s2",
+ "source_url": "https://github.com/s2-streamstore/s2/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/s2-streamstore/s2/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

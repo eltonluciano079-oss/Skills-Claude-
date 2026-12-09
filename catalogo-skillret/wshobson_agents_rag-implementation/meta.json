@@ -1,0 +1,15 @@
+{
+ "id": "0044f009-15ad-4cc7-b1bb-2c9765539ab2",
+ "name": "rag-implementation",
+ "namespace": "@wshobson/agents/rag-implementation",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/llm-application-dev/skills/rag-implementation",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

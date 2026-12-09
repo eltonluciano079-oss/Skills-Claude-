@@ -1,0 +1,15 @@
+{
+ "id": "f0a1ef3c-212f-4ae0-a4d1-039d36bb228e",
+ "name": "GitHub Security Alert Fixer",
+ "namespace": "@bigandslow/cproj/github-security-fixer",
+ "author": "bigandslow",
+ "license": "mit",
+ "repo": "bigandslow/cproj",
+ "source_url": "https://github.com/bigandslow/cproj/tree/main/.claude/skills/github-security-fixer",
+ "raw_url": "https://raw.githubusercontent.com/bigandslow/cproj/main/.claude/skills/github-security-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

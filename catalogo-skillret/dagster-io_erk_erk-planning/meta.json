@@ -1,0 +1,15 @@
+{
+ "id": "1884c3bb-5034-4cb8-914d-bf356c34911b",
+ "name": "erk-planning",
+ "namespace": "@dagster-io/erk/erk-planning",
+ "author": "dagster-io",
+ "license": "mit",
+ "repo": "dagster-io/erk",
+ "source_url": "https://github.com/dagster-io/erk/tree/master/.claude/skills/erk-planning",
+ "raw_url": "https://raw.githubusercontent.com/dagster-io/erk/master/.claude/skills/erk-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

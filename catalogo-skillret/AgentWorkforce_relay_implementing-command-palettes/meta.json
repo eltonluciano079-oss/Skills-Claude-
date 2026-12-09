@@ -1,0 +1,15 @@
+{
+ "id": "7cde151c-77f6-4aca-9f6c-1ce3e548f891",
+ "name": "implementing-command-palettes",
+ "namespace": "@AgentWorkforce/relay/implementing-command-palettes",
+ "author": "AgentWorkforce",
+ "license": "apache-2.0",
+ "repo": "AgentWorkforce/relay",
+ "source_url": "https://github.com/AgentWorkforce/relay/tree/main/.claude/skills/implementing-command-palettes",
+ "raw_url": "https://raw.githubusercontent.com/AgentWorkforce/relay/main/.claude/skills/implementing-command-palettes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

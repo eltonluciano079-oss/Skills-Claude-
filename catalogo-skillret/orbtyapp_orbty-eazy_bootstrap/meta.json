@@ -1,0 +1,15 @@
+{
+ "id": "9ceb43d3-87b4-4895-934c-b15b3741f7aa",
+ "name": "bootstrap",
+ "namespace": "@orbtyapp/orbty-eazy/bootstrap",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/bootstrap",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/bootstrap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2c9f2f7b-c7ea-4d4d-b092-7282d4516023",
+ "name": "blockchain-rpc-provider-research",
+ "namespace": "@terrylica/gapless-network-data/blockchain-rpc-provider-research",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/gapless-network-data",
+ "source_url": "https://github.com/terrylica/gapless-network-data/tree/main/.claude/skills/blockchain-rpc-provider-research",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/gapless-network-data/main/.claude/skills/blockchain-rpc-provider-research/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

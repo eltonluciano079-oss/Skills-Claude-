@@ -1,0 +1,15 @@
+{
+ "id": "e7c2f0d9-3a63-44f0-8d70-7a626f46edc3",
+ "name": "Verification Before Completion",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/verification-before-completion",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/core/verification-before-completion",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/core/verification-before-completion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

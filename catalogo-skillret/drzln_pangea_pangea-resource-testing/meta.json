@@ -1,0 +1,15 @@
+{
+ "id": "eeff1b7c-75a8-4dd0-a962-61e3f76215cf",
+ "name": "pangea-resource-testing",
+ "namespace": "@drzln/pangea/pangea-resource-testing",
+ "author": "drzln",
+ "license": "apache-2.0",
+ "repo": "drzln/pangea",
+ "source_url": "https://github.com/drzln/pangea/tree/main/.claude/skills/pangea-resource-testing",
+ "raw_url": "https://raw.githubusercontent.com/drzln/pangea/main/.claude/skills/pangea-resource-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

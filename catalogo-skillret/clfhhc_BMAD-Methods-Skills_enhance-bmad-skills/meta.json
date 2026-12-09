@@ -1,0 +1,15 @@
+{
+ "id": "be684b4a-d2da-489c-bb78-e05d059001a8",
+ "name": "enhance-bmad-skills",
+ "namespace": "@clfhhc/BMAD-Methods-Skills/enhance-bmad-skills",
+ "author": "clfhhc",
+ "license": "mit",
+ "repo": "clfhhc/BMAD-Methods-Skills",
+ "source_url": "https://github.com/clfhhc/BMAD-Methods-Skills/tree/main/skills/enhance-bmad-skills",
+ "raw_url": "https://raw.githubusercontent.com/clfhhc/BMAD-Methods-Skills/main/skills/enhance-bmad-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

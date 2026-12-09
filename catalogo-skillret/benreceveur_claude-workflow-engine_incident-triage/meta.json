@@ -1,0 +1,15 @@
+{
+ "id": "1af2ce9b-f426-4d85-b7bb-b325576561de",
+ "name": "incident-triage",
+ "namespace": "@benreceveur/claude-workflow-engine/incident-triage",
+ "author": "benreceveur",
+ "license": "mit",
+ "repo": "benreceveur/claude-workflow-engine",
+ "source_url": "https://github.com/benreceveur/claude-workflow-engine/tree/master/skills/incident-triage",
+ "raw_url": "https://raw.githubusercontent.com/benreceveur/claude-workflow-engine/master/skills/incident-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

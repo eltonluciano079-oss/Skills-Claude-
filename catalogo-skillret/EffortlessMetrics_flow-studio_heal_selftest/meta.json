@@ -1,0 +1,15 @@
+{
+ "id": "909f441f-5234-44a3-805b-fb999edc3c96",
+ "name": "heal_selftest",
+ "namespace": "@EffortlessMetrics/flow-studio/heal_selftest",
+ "author": "EffortlessMetrics",
+ "license": "apache-2.0",
+ "repo": "EffortlessMetrics/flow-studio",
+ "source_url": "https://github.com/EffortlessMetrics/flow-studio/tree/main/.claude/skills/heal_selftest",
+ "raw_url": "https://raw.githubusercontent.com/EffortlessMetrics/flow-studio/main/.claude/skills/heal_selftest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

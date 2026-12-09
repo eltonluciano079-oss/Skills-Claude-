@@ -1,0 +1,15 @@
+{
+ "id": "7f7d50e7-1004-40c6-afd8-b7cff2ecdf76",
+ "name": "prompt-engineer",
+ "namespace": "@Jeffallan/claude-skills/prompt-engineer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

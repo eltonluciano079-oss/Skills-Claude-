@@ -1,0 +1,15 @@
+{
+ "id": "6566cf16-eaa3-4f03-ba03-9bedfae8f6e4",
+ "name": "Survival Analysis",
+ "namespace": "@aj-geddes/useful-ai-prompts/survival-analysis",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/survival-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/survival-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

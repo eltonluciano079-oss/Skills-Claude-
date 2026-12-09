@@ -1,0 +1,15 @@
+{
+ "id": "e87114cc-3c4e-4ccc-9190-73fddd2c003b",
+ "name": "sdlc-studio",
+ "namespace": "@DarrenBenson/sdlc-studio/sdlc-studio",
+ "author": "DarrenBenson",
+ "license": "mit",
+ "repo": "DarrenBenson/sdlc-studio",
+ "source_url": "https://github.com/DarrenBenson/sdlc-studio/tree/main/.claude/skills/sdlc-studio",
+ "raw_url": "https://raw.githubusercontent.com/DarrenBenson/sdlc-studio/main/.claude/skills/sdlc-studio/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

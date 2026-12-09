@@ -1,0 +1,15 @@
+{
+ "id": "e6452677-d455-45fd-b4f5-62ea42f64443",
+ "name": "project-analyze",
+ "namespace": "@majiayu000/claude-skill-registry/project-analyze",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/project-analyze",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/project-analyze/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

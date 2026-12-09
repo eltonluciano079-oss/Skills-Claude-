@@ -1,0 +1,15 @@
+{
+ "id": "3d21984a-0da2-4ce5-a334-3dfad1d440cd",
+ "name": "create-skill",
+ "namespace": "@zmre/nix-pai/create-skill",
+ "author": "zmre",
+ "license": "mit",
+ "repo": "zmre/nix-pai",
+ "source_url": "https://github.com/zmre/nix-pai/tree/main/claude/skills/create-skill",
+ "raw_url": "https://raw.githubusercontent.com/zmre/nix-pai/main/claude/skills/create-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

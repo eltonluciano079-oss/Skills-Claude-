@@ -1,0 +1,15 @@
+{
+ "id": "e478e7ab-5c79-4264-9f70-29c16c8baa56",
+ "name": "excel-parser",
+ "namespace": "@Harryoung/efka/excel-parser",
+ "author": "Harryoung",
+ "license": "apache-2.0",
+ "repo": "Harryoung/efka",
+ "source_url": "https://github.com/Harryoung/efka/tree/main/skills/excel-parser",
+ "raw_url": "https://raw.githubusercontent.com/Harryoung/efka/main/skills/excel-parser/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

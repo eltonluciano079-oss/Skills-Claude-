@@ -1,0 +1,15 @@
+{
+ "id": "3137bcbc-9e2c-410d-b459-8deced2837b1",
+ "name": "investigate-logs",
+ "namespace": "@ktat/photoclove/investigate-logs",
+ "author": "ktat",
+ "license": "mit",
+ "repo": "ktat/photoclove",
+ "source_url": "https://github.com/ktat/photoclove/tree/main/.claude/skills/investigate-logs",
+ "raw_url": "https://raw.githubusercontent.com/ktat/photoclove/main/.claude/skills/investigate-logs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "afbf928c-8ff9-4dcd-98c7-4c46918851a2",
+ "name": "Modeling Content",
+ "namespace": "@ddttom/allaboutv2/content-modeling",
+ "author": "ddttom",
+ "license": "apache-2.0",
+ "repo": "ddttom/allaboutv2",
+ "source_url": "https://github.com/ddttom/allaboutv2/tree/main/.claude/skills/content-modeling",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/allaboutv2/main/.claude/skills/content-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6b23a802-afd5-48cc-81c5-14f13314423c",
+ "name": "clickhouse-cloud-management",
+ "namespace": "@terrylica/cc-skills/clickhouse-cloud-management",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/devops-tools/skills/clickhouse-cloud-management",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/devops-tools/skills/clickhouse-cloud-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

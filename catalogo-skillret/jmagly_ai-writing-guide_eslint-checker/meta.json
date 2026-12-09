@@ -1,0 +1,15 @@
+{
+ "id": "05d78d6e-2087-4d05-bd01-fcab23105162",
+ "name": "eslint-checker",
+ "namespace": "@jmagly/ai-writing-guide/eslint-checker",
+ "author": "jmagly",
+ "license": "mit",
+ "repo": "jmagly/ai-writing-guide",
+ "source_url": "https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/frameworks/sdlc-complete/extensions/javascript/skills/eslint-checker",
+ "raw_url": "https://raw.githubusercontent.com/jmagly/ai-writing-guide/main/agentic/code/frameworks/sdlc-complete/extensions/javascript/skills/eslint-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

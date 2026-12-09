@@ -1,0 +1,15 @@
+{
+ "id": "e76fcff2-1545-4255-85ca-83e416cd8052",
+ "name": "ipd-meta-analysis",
+ "namespace": "@matheus-rech/meta-agent-mobile/ipd-meta-analysis",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent-mobile",
+ "source_url": "https://github.com/matheus-rech/meta-agent-mobile/tree/meta/agentskills/ipd-meta-analysis",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent-mobile/meta/agentskills/ipd-meta-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

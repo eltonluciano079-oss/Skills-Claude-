@@ -1,0 +1,15 @@
+{
+ "id": "c1b7bc56-eaaf-4ce7-95b3-3b354e4a9eba",
+ "name": "fraud-detection",
+ "namespace": "@gtmagents/gtm-agents/fraud-detection",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/referral-program-orchestration/skills/fraud-detection",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/referral-program-orchestration/skills/fraud-detection/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

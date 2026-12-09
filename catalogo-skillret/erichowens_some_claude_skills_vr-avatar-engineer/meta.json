@@ -1,0 +1,15 @@
+{
+ "id": "f251563e-9dfa-4ea2-9585-32d7e4f1ab77",
+ "name": "vr-avatar-engineer",
+ "namespace": "@erichowens/some_claude_skills/vr-avatar-engineer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/vr-avatar-engineer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/vr-avatar-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "46148c69-a69b-4a11-a680-ca2307148e40",
+ "name": "pdf-processor",
+ "namespace": "@aig787/agpm/pdf-processor",
+ "author": "aig787",
+ "license": "mit",
+ "repo": "aig787/agpm",
+ "source_url": "https://github.com/aig787/agpm/tree/main/examples/deps/skills/pdf-processor",
+ "raw_url": "https://raw.githubusercontent.com/aig787/agpm/main/examples/deps/skills/pdf-processor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

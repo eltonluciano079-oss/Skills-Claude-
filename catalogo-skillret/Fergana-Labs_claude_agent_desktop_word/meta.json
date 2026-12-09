@@ -1,0 +1,15 @@
+{
+ "id": "a2293e5d-6df1-4023-98f7-9ddda93c2018",
+ "name": "word",
+ "namespace": "@Fergana-Labs/claude_agent_desktop/word",
+ "author": "Fergana-Labs",
+ "license": "mit",
+ "repo": "Fergana-Labs/claude_agent_desktop",
+ "source_url": "https://github.com/Fergana-Labs/claude_agent_desktop/tree/main/.claude/skills/word",
+ "raw_url": "https://raw.githubusercontent.com/Fergana-Labs/claude_agent_desktop/main/.claude/skills/word/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

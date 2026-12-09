@@ -1,0 +1,15 @@
+{
+ "id": "69c6a3ea-4b44-4422-8a30-137ac82ec90b",
+ "name": "auditing-pre-release-security",
+ "namespace": "@majiayu000/claude-skill-registry/auditing-pre-release-security",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/auditing-pre-release-security",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/auditing-pre-release-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

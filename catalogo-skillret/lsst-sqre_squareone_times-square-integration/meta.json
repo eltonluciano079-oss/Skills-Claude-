@@ -1,0 +1,15 @@
+{
+ "id": "11875bd3-6aec-4c58-a707-789234bab2b4",
+ "name": "times-square-integration",
+ "namespace": "@lsst-sqre/squareone/times-square-integration",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/times-square-integration",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/times-square-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

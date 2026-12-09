@@ -1,0 +1,15 @@
+{
+ "id": "cec6662f-ff68-4ff2-9e2d-90fbdbf60a12",
+ "name": "poplar-direct-mail",
+ "namespace": "@ckorhonen/claude-skills/poplar-direct-mail",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/poplar-direct-mail",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/poplar-direct-mail/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

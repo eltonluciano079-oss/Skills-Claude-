@@ -1,0 +1,15 @@
+{
+ "id": "ed55ccde-bdb5-412c-ac0d-a4b3ad0d5bab",
+ "name": "claude-git-branching",
+ "namespace": "@jackspace/ClaudeSkillz/claude-git-branching",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/claude-git-branching",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/claude-git-branching/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

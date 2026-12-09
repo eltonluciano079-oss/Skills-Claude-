@@ -1,0 +1,15 @@
+{
+ "id": "ce7bd5c9-3b7a-4d16-8014-2739dc765420",
+ "name": "multi-source-investigation",
+ "namespace": "@poemswe/co-researcher/multi-source-investigation",
+ "author": "poemswe",
+ "license": "mit",
+ "repo": "poemswe/co-researcher",
+ "source_url": "https://github.com/poemswe/co-researcher/tree/main/skills/multi-source-investigation",
+ "raw_url": "https://raw.githubusercontent.com/poemswe/co-researcher/main/skills/multi-source-investigation/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8de62e0b-63fe-4432-89f6-667883b8b503",
+ "name": "skill-documentarian",
+ "namespace": "@erichowens/some_claude_skills/skill-documentarian",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/skill-documentarian",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/skill-documentarian/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

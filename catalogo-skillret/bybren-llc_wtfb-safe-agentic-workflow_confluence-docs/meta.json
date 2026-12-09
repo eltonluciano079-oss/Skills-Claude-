@@ -1,0 +1,15 @@
+{
+ "id": "fc5109fd-11aa-4293-a572-ebd4ab1c0044",
+ "name": "confluence-docs",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/confluence-docs",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/confluence-docs",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/confluence-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

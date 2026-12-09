@@ -1,0 +1,15 @@
+{
+ "id": "06ba4361-fcb2-4a06-b133-90edd68c6eb4",
+ "name": "executing-remote-plans",
+ "namespace": "@majiayu000/claude-skill-registry/executing-remote-plans",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/executing-remote-plans",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/executing-remote-plans/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

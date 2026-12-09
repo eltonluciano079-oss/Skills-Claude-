@@ -1,0 +1,15 @@
+{
+ "id": "e44f7dcf-b7f0-48a6-9d06-e849dea1f751",
+ "name": "resolve-conflicts",
+ "namespace": "@antinomyhq/forge/resolve-conflicts",
+ "author": "antinomyhq",
+ "license": "apache-2.0",
+ "repo": "antinomyhq/forge",
+ "source_url": "https://github.com/antinomyhq/forge/tree/main/.forge/skills/resolve-conflicts",
+ "raw_url": "https://raw.githubusercontent.com/antinomyhq/forge/main/.forge/skills/resolve-conflicts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

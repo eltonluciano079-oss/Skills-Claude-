@@ -1,0 +1,15 @@
+{
+ "id": "0a6cdcb3-9c1e-49e2-ba20-65a69ee9e0d0",
+ "name": "community-advocacy-toolkit",
+ "namespace": "@gtmagents/gtm-agents/community-advocacy-toolkit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/edtech-growth/skills/community-advocacy-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/edtech-growth/skills/community-advocacy-toolkit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

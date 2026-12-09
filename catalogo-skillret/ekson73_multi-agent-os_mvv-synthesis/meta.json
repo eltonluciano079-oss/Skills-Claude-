@@ -1,0 +1,15 @@
+{
+ "id": "eb327b0a-2e59-4c21-84a9-dd5eee4425bf",
+ "name": "mvv-synthesis",
+ "namespace": "@ekson73/multi-agent-os/mvv-synthesis",
+ "author": "ekson73",
+ "license": "mit",
+ "repo": "ekson73/multi-agent-os",
+ "source_url": "https://github.com/ekson73/multi-agent-os/tree/main/skills/mvv-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/ekson73/multi-agent-os/main/skills/mvv-synthesis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

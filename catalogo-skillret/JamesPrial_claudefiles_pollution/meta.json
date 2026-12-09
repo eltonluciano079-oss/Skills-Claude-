@@ -1,0 +1,15 @@
+{
+ "id": "9d5bbcc3-ebec-4036-896e-d05fef356441",
+ "name": "interface-pollution",
+ "namespace": "@JamesPrial/claudefiles/pollution",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/interfaces/pollution",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/interfaces/pollution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

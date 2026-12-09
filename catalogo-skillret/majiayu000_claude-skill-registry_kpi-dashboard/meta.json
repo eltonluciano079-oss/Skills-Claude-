@@ -1,0 +1,15 @@
+{
+ "id": "87e8403b-8f1c-4f46-88ab-bec1518bd062",
+ "name": "KPI Dashboard Builder",
+ "namespace": "@majiayu000/claude-skill-registry/kpi-dashboard",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/kpi-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/kpi-dashboard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

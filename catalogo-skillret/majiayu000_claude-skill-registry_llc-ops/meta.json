@@ -1,0 +1,15 @@
+{
+ "id": "847debcd-b9ba-470e-9521-02aef34fe722",
+ "name": "llc-ops",
+ "namespace": "@majiayu000/claude-skill-registry/llc-ops",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/llc-ops",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/llc-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

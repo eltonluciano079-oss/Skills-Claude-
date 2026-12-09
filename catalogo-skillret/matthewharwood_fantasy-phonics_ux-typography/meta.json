@@ -1,0 +1,15 @@
+{
+ "id": "c0289ad1-05a8-4e8e-b242-95c164843ce0",
+ "name": "ux-typography",
+ "namespace": "@matthewharwood/fantasy-phonics/ux-typography",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/ux-typography",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/ux-typography/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

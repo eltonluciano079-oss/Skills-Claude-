@@ -1,0 +1,15 @@
+{
+ "id": "3973275b-1980-4f77-9c0e-7608437c9baa",
+ "name": "event-driven-architecture",
+ "namespace": "@NickCrew/claude-ctx-plugin/event-driven-architecture",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/event-driven-architecture",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/event-driven-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

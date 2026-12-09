@@ -1,0 +1,15 @@
+{
+ "id": "9ae9ebf2-dfb7-41fe-924a-7a9dd6a08ae9",
+ "name": "td-acf",
+ "namespace": "@teradata-labs/claude-cookbooks/td-acf",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-acf",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-acf/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

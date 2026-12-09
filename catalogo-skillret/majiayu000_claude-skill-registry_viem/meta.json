@@ -1,0 +1,15 @@
+{
+ "id": "ec314344-af5f-46c4-9ce0-520d7c58b5eb",
+ "name": "viem",
+ "namespace": "@majiayu000/claude-skill-registry/viem",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/viem",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/viem/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

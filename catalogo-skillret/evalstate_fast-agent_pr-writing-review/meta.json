@@ -1,0 +1,15 @@
+{
+ "id": "133cbcb3-dfab-4fef-acf3-21097665d537",
+ "name": "pr-writing-review",
+ "namespace": "@evalstate/fast-agent/pr-writing-review",
+ "author": "evalstate",
+ "license": "apache-2.0",
+ "repo": "evalstate/fast-agent",
+ "source_url": "https://github.com/evalstate/fast-agent/tree/main/examples/hf-toad-cards/skills/pr-writing-review",
+ "raw_url": "https://raw.githubusercontent.com/evalstate/fast-agent/main/examples/hf-toad-cards/skills/pr-writing-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

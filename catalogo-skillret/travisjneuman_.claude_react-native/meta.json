@@ -1,0 +1,15 @@
+{
+ "id": "60043be6-304e-47b4-85a3-a4848f343066",
+ "name": "react-native",
+ "namespace": "@travisjneuman/.claude/react-native",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/react-native",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/react-native/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "47bfd098-4262-455d-8fbd-e98e78a670bc",
+ "name": "portfolio-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/portfolio-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/portfolio-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/portfolio-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

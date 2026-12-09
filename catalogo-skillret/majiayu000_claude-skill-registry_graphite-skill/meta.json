@@ -1,0 +1,15 @@
+{
+ "id": "c53eb7e8-408e-4639-9fb2-6245794a927b",
+ "name": "graphite-skill",
+ "namespace": "@majiayu000/claude-skill-registry/graphite-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/graphite-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/graphite-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

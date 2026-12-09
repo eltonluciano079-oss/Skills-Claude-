@@ -1,0 +1,15 @@
+{
+ "id": "37fa073b-1c65-4ea5-b93f-b223379f6193",
+ "name": "jira-work-starter",
+ "namespace": "@majiayu000/claude-skill-registry/jira-work-starter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/jira-work-starter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/jira-work-starter/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

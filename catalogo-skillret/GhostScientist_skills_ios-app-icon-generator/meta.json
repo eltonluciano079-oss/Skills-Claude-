@@ -1,0 +1,15 @@
+{
+ "id": "4a4f4b2a-80f4-4803-9608-167cc920850b",
+ "name": "ios-app-icon-generator",
+ "namespace": "@GhostScientist/skills/ios-app-icon-generator",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/skills/ios-app-icon-generator",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/skills/ios-app-icon-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "mobile"
+}

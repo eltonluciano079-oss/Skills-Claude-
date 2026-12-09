@@ -1,0 +1,15 @@
+{
+ "id": "1f60f9a3-30e7-4efe-aa2a-464c6f22c9c3",
+ "name": "reviewing-state-management",
+ "namespace": "@majiayu000/claude-skill-registry/reviewing-state-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/reviewing-state-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/reviewing-state-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

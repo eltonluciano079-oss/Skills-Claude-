@@ -1,0 +1,15 @@
+{
+ "id": "5d25dfb3-cd8e-429f-a0d3-b409a86ea91e",
+ "name": "ask-multi",
+ "namespace": "@Tony363/SuperClaude/ask-multi",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/ask-multi",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/ask-multi/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

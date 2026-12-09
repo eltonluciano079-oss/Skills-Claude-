@@ -1,0 +1,15 @@
+{
+ "id": "ac76ffdf-33be-428f-9963-7a1e5ef3dd7e",
+ "name": "tdd-powerhouse",
+ "namespace": "@anortham/mcp-toolbox-workflows/tdd-powerhouse",
+ "author": "anortham",
+ "license": "mit",
+ "repo": "anortham/mcp-toolbox-workflows",
+ "source_url": "https://github.com/anortham/mcp-toolbox-workflows/tree/main/skills/tdd-powerhouse",
+ "raw_url": "https://raw.githubusercontent.com/anortham/mcp-toolbox-workflows/main/skills/tdd-powerhouse/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

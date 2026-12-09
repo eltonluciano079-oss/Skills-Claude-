@@ -1,0 +1,15 @@
+{
+ "id": "9b9526f6-4e61-4f1b-b3f3-f60cc55b6a56",
+ "name": "document-lifecycle",
+ "namespace": "@groupzer0/vs-code-agents/document-lifecycle",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/document-lifecycle",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/document-lifecycle/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

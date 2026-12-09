@@ -1,0 +1,15 @@
+{
+ "id": "29ff2e33-89fa-4537-947f-e427b264844f",
+ "name": "nuxt-ui",
+ "namespace": "@colinmollenhour/dotfiles/nuxt-ui",
+ "author": "colinmollenhour",
+ "license": "apache-2.0",
+ "repo": "colinmollenhour/dotfiles",
+ "source_url": "https://github.com/colinmollenhour/dotfiles/tree/main/.claude/skills/nuxt-ui",
+ "raw_url": "https://raw.githubusercontent.com/colinmollenhour/dotfiles/main/.claude/skills/nuxt-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

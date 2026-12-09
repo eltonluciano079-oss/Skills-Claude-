@@ -1,0 +1,15 @@
+{
+ "id": "995c790e-2661-4b5b-9464-068d008fd649",
+ "name": "senior-prompt-engineer",
+ "namespace": "@alirezarezvani/claude-skills/senior-prompt-engineer",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering-team/senior-prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

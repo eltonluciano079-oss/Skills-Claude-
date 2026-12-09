@@ -1,0 +1,15 @@
+{
+ "id": "9cc72fb1-766e-4dcb-839e-390a9943bb52",
+ "name": "V3 Security Overhaul",
+ "namespace": "@ruvnet/claude-flow/v3-security-overhaul",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/mcp/.claude/skills/v3-security-overhaul",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/mcp/.claude/skills/v3-security-overhaul/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

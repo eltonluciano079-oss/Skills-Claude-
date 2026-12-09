@@ -1,0 +1,15 @@
+{
+ "id": "ab25630e-3611-4596-842b-158bbd589943",
+ "name": "elixir-tdd-enforcement",
+ "namespace": "@mkreyman/bmad-elixir/elixir-tdd-enforcement",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/elixir-tdd-enforcement",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/elixir-tdd-enforcement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

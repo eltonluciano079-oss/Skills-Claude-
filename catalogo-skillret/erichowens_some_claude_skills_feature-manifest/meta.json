@@ -1,0 +1,15 @@
+{
+ "id": "d041aa1b-13ee-41a4-8558-16cf6adda22c",
+ "name": "feature-manifest",
+ "namespace": "@erichowens/some_claude_skills/feature-manifest",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/feature-manifest",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/feature-manifest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

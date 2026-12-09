@@ -1,0 +1,15 @@
+{
+ "id": "8cd80a4d-f6b8-4deb-bb76-a935100ed1bc",
+ "name": "pr-comment-resolver",
+ "namespace": "@VdustR/vp-claude-code-marketplace/pr-comment-resolver",
+ "author": "VdustR",
+ "license": "mit",
+ "repo": "VdustR/vp-claude-code-marketplace",
+ "source_url": "https://github.com/VdustR/vp-claude-code-marketplace/tree/main/plugins/vp-pr-comment-resolver/skills/pr-comment-resolver",
+ "raw_url": "https://raw.githubusercontent.com/VdustR/vp-claude-code-marketplace/main/plugins/vp-pr-comment-resolver/skills/pr-comment-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

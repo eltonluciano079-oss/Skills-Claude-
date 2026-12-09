@@ -1,0 +1,15 @@
+{
+ "id": "d74712d4-bd05-4830-afcd-944953eb6ef6",
+ "name": "litestream",
+ "namespace": "@benbjohnson/litestream-skills/litestream",
+ "author": "benbjohnson",
+ "license": "apache-2.0",
+ "repo": "benbjohnson/litestream-skills",
+ "source_url": "https://github.com/benbjohnson/litestream-skills/tree/main/.gemini/skills/litestream",
+ "raw_url": "https://raw.githubusercontent.com/benbjohnson/litestream-skills/main/.gemini/skills/litestream/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

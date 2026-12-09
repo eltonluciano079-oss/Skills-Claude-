@@ -1,0 +1,15 @@
+{
+ "id": "91e49be0-e8eb-4529-9ba6-eaa497995b68",
+ "name": "hemingwayesque",
+ "namespace": "@bryonjacob/aug/hemingwayesque",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-core/skills/hemingwayesque",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-core/skills/hemingwayesque/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

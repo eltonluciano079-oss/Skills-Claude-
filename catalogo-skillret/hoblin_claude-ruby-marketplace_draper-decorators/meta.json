@@ -1,0 +1,15 @@
+{
+ "id": "3d955308-2dbc-43e3-bb15-5cbe281414e8",
+ "name": "Draper Decorators",
+ "namespace": "@hoblin/claude-ruby-marketplace/draper-decorators",
+ "author": "hoblin",
+ "license": "mit",
+ "repo": "hoblin/claude-ruby-marketplace",
+ "source_url": "https://github.com/hoblin/claude-ruby-marketplace/tree/main/plugins/draper/skills/draper-decorators",
+ "raw_url": "https://raw.githubusercontent.com/hoblin/claude-ruby-marketplace/main/plugins/draper/skills/draper-decorators/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

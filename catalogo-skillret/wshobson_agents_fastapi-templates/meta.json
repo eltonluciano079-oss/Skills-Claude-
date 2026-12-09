@@ -1,0 +1,15 @@
+{
+ "id": "3e409e8c-3e8d-46d1-ad30-fad52d029d7e",
+ "name": "fastapi-templates",
+ "namespace": "@wshobson/agents/fastapi-templates",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/api-scaffolding/skills/fastapi-templates",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

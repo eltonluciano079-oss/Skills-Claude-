@@ -1,0 +1,15 @@
+{
+ "id": "28876b1e-d048-4894-8536-36e8e11543a0",
+ "name": "execute-plan",
+ "namespace": "@antinomyhq/forge/execute-plan",
+ "author": "antinomyhq",
+ "license": "apache-2.0",
+ "repo": "antinomyhq/forge",
+ "source_url": "https://github.com/antinomyhq/forge/tree/main/crates/forge_repo/src/skills/execute-plan",
+ "raw_url": "https://raw.githubusercontent.com/antinomyhq/forge/main/crates/forge_repo/src/skills/execute-plan/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

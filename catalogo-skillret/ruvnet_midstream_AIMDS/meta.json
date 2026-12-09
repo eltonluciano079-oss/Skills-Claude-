@@ -1,0 +1,15 @@
+{
+ "id": "2df73502-1a49-4e65-be31-edbdf0f79744",
+ "name": "AIMDS",
+ "namespace": "@ruvnet/midstream/AIMDS",
+ "author": "ruvnet",
+ "license": "apache-2.0",
+ "repo": "ruvnet/midstream",
+ "source_url": "https://github.com/ruvnet/midstream/tree/main/.claude/skills/AIMDS",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/midstream/main/.claude/skills/AIMDS/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

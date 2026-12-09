@@ -1,0 +1,15 @@
+{
+ "id": "7758f5c9-d19b-4ce3-9be1-6bebc9b5198b",
+ "name": "ts-style",
+ "namespace": "@sids/airbot/ts-style",
+ "author": "sids",
+ "license": "apache-2.0",
+ "repo": "sids/airbot",
+ "source_url": "https://github.com/sids/airbot/tree/main/plugins/airbot-typescript/skills/ts-style",
+ "raw_url": "https://raw.githubusercontent.com/sids/airbot/main/plugins/airbot-typescript/skills/ts-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

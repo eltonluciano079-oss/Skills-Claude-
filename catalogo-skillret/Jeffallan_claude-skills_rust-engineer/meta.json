@@ -1,0 +1,15 @@
+{
+ "id": "f2ac55bc-b368-4a98-b6c2-0bbe169540b6",
+ "name": "rust-engineer",
+ "namespace": "@Jeffallan/claude-skills/rust-engineer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/rust-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/rust-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

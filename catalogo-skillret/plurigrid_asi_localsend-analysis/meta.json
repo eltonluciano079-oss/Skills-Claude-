@@ -1,0 +1,15 @@
+{
+ "id": "8c90b5a0-ee68-4ff8-b2a2-44e1b7bf0b1c",
+ "name": "localsend-analysis",
+ "namespace": "@plurigrid/asi/localsend-analysis",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/localsend-analysis",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/localsend-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

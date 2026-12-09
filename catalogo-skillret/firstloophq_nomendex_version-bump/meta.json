@@ -1,0 +1,15 @@
+{
+ "id": "2742354e-c093-4dd0-9f35-561c523316a5",
+ "name": "version-bump",
+ "namespace": "@firstloophq/nomendex/version-bump",
+ "author": "firstloophq",
+ "license": "mit",
+ "repo": "firstloophq/nomendex",
+ "source_url": "https://github.com/firstloophq/nomendex/tree/main/.claude/skills/version-bump",
+ "raw_url": "https://raw.githubusercontent.com/firstloophq/nomendex/main/.claude/skills/version-bump/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

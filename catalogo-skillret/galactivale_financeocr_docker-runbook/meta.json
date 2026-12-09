@@ -1,0 +1,15 @@
+{
+ "id": "eec3639d-12e2-4b9c-9e37-a3f62c2107cb",
+ "name": "docker-runbook",
+ "namespace": "@galactivale/financeocr/docker-runbook",
+ "author": "galactivale",
+ "license": "mit",
+ "repo": "galactivale/financeocr",
+ "source_url": "https://github.com/galactivale/financeocr/tree/main/.claude/skills/docker-runbook",
+ "raw_url": "https://raw.githubusercontent.com/galactivale/financeocr/main/.claude/skills/docker-runbook/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

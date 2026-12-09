@@ -1,0 +1,15 @@
+{
+ "id": "2e714df2-efb3-4566-b054-f4c66c38dd03",
+ "name": "code-explainer",
+ "namespace": "@CuriousLearner/devkit/code-explainer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/code-explainer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/code-explainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

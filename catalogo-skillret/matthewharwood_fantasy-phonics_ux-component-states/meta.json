@@ -1,0 +1,15 @@
+{
+ "id": "660e675a-e9d2-48b9-9fa4-e3622491ce24",
+ "name": "ux-component-states",
+ "namespace": "@matthewharwood/fantasy-phonics/ux-component-states",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/ux-component-states",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/ux-component-states/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5cdb2478-ec43-4365-a303-56d8df4cf1a8",
+ "name": "hello-extended",
+ "namespace": "@danielscholl/agent-base/hello-extended",
+ "author": "danielscholl",
+ "license": "mit",
+ "repo": "danielscholl/agent-base",
+ "source_url": "https://github.com/danielscholl/agent-base/tree/main/src/agent/_bundled_skills/hello-extended",
+ "raw_url": "https://raw.githubusercontent.com/danielscholl/agent-base/main/src/agent/_bundled_skills/hello-extended/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

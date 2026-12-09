@@ -1,0 +1,15 @@
+{
+ "id": "82ebc5b6-26f5-4aea-a462-b29c56a02a67",
+ "name": "natural-transformations",
+ "namespace": "@parcadei/Continuous-Claude-v3/natural-transformations",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/natural-transformations",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/category-theory/natural-transformations/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

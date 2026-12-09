@@ -1,0 +1,15 @@
+{
+ "id": "adcbcac2-8ee0-4c66-80ba-dc4598480d7d",
+ "name": "exa-get-contents",
+ "namespace": "@benjaminjackson/exa-skills/get-contents",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/exa-skills",
+ "source_url": "https://github.com/benjaminjackson/exa-skills/tree/main/exa-core/skills/get-contents",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/exa-skills/main/exa-core/skills/get-contents/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

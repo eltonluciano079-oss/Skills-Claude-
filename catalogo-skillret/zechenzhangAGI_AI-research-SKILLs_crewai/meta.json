@@ -1,0 +1,15 @@
+{
+ "id": "1485ff7a-1d14-4c89-a60e-1c43e0232fcb",
+ "name": "crewai-multi-agent",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/crewai",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/14-agents/crewai",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/14-agents/crewai/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

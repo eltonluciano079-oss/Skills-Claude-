@@ -1,0 +1,15 @@
+{
+ "id": "d873fb65-9f0d-40e6-94dc-f779d51715ed",
+ "name": "interview",
+ "namespace": "@VinniZP/lingx/interview",
+ "author": "VinniZP",
+ "license": "mit",
+ "repo": "VinniZP/lingx",
+ "source_url": "https://github.com/VinniZP/lingx/tree/main/.claude/skills/interview",
+ "raw_url": "https://raw.githubusercontent.com/VinniZP/lingx/main/.claude/skills/interview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

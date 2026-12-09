@@ -1,0 +1,15 @@
+{
+ "id": "fc5423fb-6104-488f-8dab-0c41327dc3ef",
+ "name": "git-worktree",
+ "namespace": "@vkkotha/claude-skills/git-worktree",
+ "author": "vkkotha",
+ "license": "mit",
+ "repo": "vkkotha/claude-skills",
+ "source_url": "https://github.com/vkkotha/claude-skills/tree/main/git-plugin/skills/git-worktree",
+ "raw_url": "https://raw.githubusercontent.com/vkkotha/claude-skills/main/git-plugin/skills/git-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

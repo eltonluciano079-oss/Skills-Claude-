@@ -1,0 +1,15 @@
+{
+ "id": "3c5cd6c4-2ee3-46a7-a629-9f1b2734902e",
+ "name": "telegram-bot-builder",
+ "namespace": "@paulpham157/cloudFall/telegram-bot-builder",
+ "author": "paulpham157",
+ "license": "mit",
+ "repo": "paulpham157/cloudFall",
+ "source_url": "https://github.com/paulpham157/cloudFall/tree/main/codex_gpt-5.2-codex/.codex/skills/telegram-bot-builder",
+ "raw_url": "https://raw.githubusercontent.com/paulpham157/cloudFall/main/codex_gpt-5.2-codex/.codex/skills/telegram-bot-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "42c06068-eccb-4a83-8b9e-1b7038e5546c",
+ "name": "qa-engineer",
+ "namespace": "@cwoodruff/morespeakers-com/qa-engineer",
+ "author": "cwoodruff",
+ "license": "mit",
+ "repo": "cwoodruff/morespeakers-com",
+ "source_url": "https://github.com/cwoodruff/morespeakers-com/tree/main/.claude/skills/qa-engineer",
+ "raw_url": "https://raw.githubusercontent.com/cwoodruff/morespeakers-com/main/.claude/skills/qa-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

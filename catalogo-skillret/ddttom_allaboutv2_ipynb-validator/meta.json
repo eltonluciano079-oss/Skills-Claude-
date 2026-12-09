@@ -1,0 +1,15 @@
+{
+ "id": "82d1ea04-cd5f-4c7a-bb64-e03d456629ff",
+ "name": "ipynb-validator",
+ "namespace": "@ddttom/allaboutv2/ipynb-validator",
+ "author": "ddttom",
+ "license": "apache-2.0",
+ "repo": "ddttom/allaboutv2",
+ "source_url": "https://github.com/ddttom/allaboutv2/tree/main/.claude/skills/ipynb-validator",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/allaboutv2/main/.claude/skills/ipynb-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

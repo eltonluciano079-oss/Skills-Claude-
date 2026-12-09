@@ -1,0 +1,15 @@
+{
+ "id": "e720a9a6-3e1a-4df4-8564-b1528453d814",
+ "name": "code-documenter",
+ "namespace": "@robertguss/claude-code-toolkit/code-documenter",
+ "author": "robertguss",
+ "license": "mit",
+ "repo": "robertguss/claude-code-toolkit",
+ "source_url": "https://github.com/robertguss/claude-code-toolkit/tree/main/skills/code-documenter",
+ "raw_url": "https://raw.githubusercontent.com/robertguss/claude-code-toolkit/main/skills/code-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

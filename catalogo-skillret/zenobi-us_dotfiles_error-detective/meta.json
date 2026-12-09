@@ -1,0 +1,15 @@
+{
+ "id": "a05b9dac-a9a0-45e9-83eb-a78c1663cfd1",
+ "name": "error-detective",
+ "namespace": "@zenobi-us/dotfiles/error-detective",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/quality-security/error-detective",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/quality-security/error-detective/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

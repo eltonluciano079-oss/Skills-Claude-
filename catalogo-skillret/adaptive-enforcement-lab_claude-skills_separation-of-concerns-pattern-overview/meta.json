@@ -1,0 +1,15 @@
+{
+ "id": "c310c3f5-479d-45d1-9de5-cbe01c166aae",
+ "name": "separation-of-concerns-pattern-overview",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/separation-of-concerns-pattern-overview",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/separation-of-concerns-pattern-overview",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/separation-of-concerns-pattern-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

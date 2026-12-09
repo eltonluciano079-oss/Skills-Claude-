@@ -1,0 +1,15 @@
+{
+ "id": "9ead9ed3-5515-4fc3-be6a-9a0f826f9443",
+ "name": "dune-analytics",
+ "namespace": "@plurigrid/asi/dune-analytics",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/dune-analytics",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/dune-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

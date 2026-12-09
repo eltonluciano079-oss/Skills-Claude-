@@ -1,0 +1,15 @@
+{
+ "id": "2acd2495-96a2-4e4b-956b-18a02ce5be6d",
+ "name": "duckdb-temporal-versioning",
+ "namespace": "@plurigrid/asi/duckdb-temporal-versioning",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/duckdb-temporal-versioning",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/duckdb-temporal-versioning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

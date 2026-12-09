@@ -1,0 +1,15 @@
+{
+ "id": "99c98f39-7147-4a7f-ad01-319183d7b3c3",
+ "name": "listing-branches",
+ "namespace": "@tilmon-engineering/claude-skills/listing-branches",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/listing-branches",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/listing-branches/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

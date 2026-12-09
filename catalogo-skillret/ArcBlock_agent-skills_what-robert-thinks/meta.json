@@ -1,0 +1,15 @@
+{
+ "id": "4f2a340f-09df-423a-ac88-9b230d45e33d",
+ "name": "what-robert-thinks",
+ "namespace": "@ArcBlock/agent-skills/what-robert-thinks",
+ "author": "ArcBlock",
+ "license": "mit",
+ "repo": "ArcBlock/agent-skills",
+ "source_url": "https://github.com/ArcBlock/agent-skills/tree/main/plugins/thinking-framework/skills/what-robert-thinks",
+ "raw_url": "https://raw.githubusercontent.com/ArcBlock/agent-skills/main/plugins/thinking-framework/skills/what-robert-thinks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

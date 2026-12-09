@@ -1,0 +1,15 @@
+{
+ "id": "89c3e8f0-2241-4352-af2b-60da8db5cf0a",
+ "name": "vector-store",
+ "namespace": "@homecity/langchain-forum/vector-store-SKILL.md",
+ "author": "homecity",
+ "license": "mit",
+ "repo": "homecity/langchain-forum",
+ "source_url": "https://github.com/homecity/langchain-forum/tree/main/skills/rag-specific/vector-store-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/homecity/langchain-forum/main/skills/rag-specific/vector-store-SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

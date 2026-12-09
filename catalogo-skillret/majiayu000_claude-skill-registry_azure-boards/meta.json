@@ -1,0 +1,15 @@
+{
+ "id": "c42ae0a8-1ccd-44c8-bbaa-826ae7d079ea",
+ "name": "azure-boards",
+ "namespace": "@majiayu000/claude-skill-registry/azure-boards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/azure-boards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/azure-boards/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

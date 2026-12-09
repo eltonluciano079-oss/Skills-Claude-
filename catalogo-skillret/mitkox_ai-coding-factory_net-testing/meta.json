@@ -1,0 +1,15 @@
+{
+ "id": "7c303d4e-e37f-47fa-9a20-382586afddcc",
+ "name": "net-testing",
+ "namespace": "@mitkox/ai-coding-factory/net-testing",
+ "author": "mitkox",
+ "license": "mit",
+ "repo": "mitkox/ai-coding-factory",
+ "source_url": "https://github.com/mitkox/ai-coding-factory/tree/master/.opencode/skill/net-testing",
+ "raw_url": "https://raw.githubusercontent.com/mitkox/ai-coding-factory/master/.opencode/skill/net-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

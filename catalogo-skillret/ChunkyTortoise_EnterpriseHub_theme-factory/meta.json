@@ -1,0 +1,15 @@
+{
+ "id": "9c66b746-f854-44a4-8e85-5768d8dfd873",
+ "name": "Theme Factory",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/theme-factory",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/design/theme-factory",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/design/theme-factory/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

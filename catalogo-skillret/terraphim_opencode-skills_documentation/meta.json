@@ -1,0 +1,15 @@
+{
+ "id": "78389f77-f74d-4727-b2d0-a9d7c5fa5860",
+ "name": "documentation",
+ "namespace": "@terraphim/opencode-skills/documentation",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/documentation",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

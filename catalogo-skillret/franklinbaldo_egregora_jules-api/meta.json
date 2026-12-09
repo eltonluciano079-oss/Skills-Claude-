@@ -1,0 +1,15 @@
+{
+ "id": "6552f805-f754-4f7d-bb59-61851bc22364",
+ "name": "jules-api",
+ "namespace": "@franklinbaldo/egregora/jules-api",
+ "author": "franklinbaldo",
+ "license": "mit",
+ "repo": "franklinbaldo/egregora",
+ "source_url": "https://github.com/franklinbaldo/egregora/tree/main/.claude/skills/jules-api",
+ "raw_url": "https://raw.githubusercontent.com/franklinbaldo/egregora/main/.claude/skills/jules-api/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

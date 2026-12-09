@@ -1,0 +1,15 @@
+{
+ "id": "b45df768-accd-4dea-a2b7-44a6f5f4c87d",
+ "name": "ruff-lint",
+ "namespace": "@tkoyama010/dotfiles/ruff-lint",
+ "author": "tkoyama010",
+ "license": "mit",
+ "repo": "tkoyama010/dotfiles",
+ "source_url": "https://github.com/tkoyama010/dotfiles/tree/main/.github/skills/ruff-lint",
+ "raw_url": "https://raw.githubusercontent.com/tkoyama010/dotfiles/main/.github/skills/ruff-lint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

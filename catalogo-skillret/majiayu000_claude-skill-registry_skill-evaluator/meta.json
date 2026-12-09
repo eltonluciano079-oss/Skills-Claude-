@@ -1,0 +1,15 @@
+{
+ "id": "12daf2ef-a503-4878-82d7-26c5f8107f24",
+ "name": "skill-evaluator",
+ "namespace": "@majiayu000/claude-skill-registry/skill-evaluator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/skill-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/skill-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0388a561-4792-457b-93ff-a2bcaba5bd63",
+ "name": "infrastructure-documenter",
+ "namespace": "@majiayu000/claude-skill-registry/infrastructure-documenter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/infrastructure-documenter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/infrastructure-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

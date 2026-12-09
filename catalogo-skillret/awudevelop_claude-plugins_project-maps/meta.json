@@ -1,0 +1,15 @@
+{
+ "id": "b7f52b64-1c16-4117-a34f-e01a71f28a91",
+ "name": "project-maps",
+ "namespace": "@awudevelop/claude-plugins/project-maps",
+ "author": "awudevelop",
+ "license": "mit",
+ "repo": "awudevelop/claude-plugins",
+ "source_url": "https://github.com/awudevelop/claude-plugins/tree/main/session/skills/project-maps",
+ "raw_url": "https://raw.githubusercontent.com/awudevelop/claude-plugins/main/session/skills/project-maps/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

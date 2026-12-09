@@ -1,0 +1,15 @@
+{
+ "id": "9a3e83b8-0ffe-45ef-bcac-d06953bad67d",
+ "name": "tech-debt-analysis",
+ "namespace": "@jaktestowac/awesome-copilot-for-testers/tech-debt-analysis",
+ "author": "jaktestowac",
+ "license": "mit",
+ "repo": "jaktestowac/awesome-copilot-for-testers",
+ "source_url": "https://github.com/jaktestowac/awesome-copilot-for-testers/tree/main/skills/tech-debt-analysis",
+ "raw_url": "https://raw.githubusercontent.com/jaktestowac/awesome-copilot-for-testers/main/skills/tech-debt-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

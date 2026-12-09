@@ -1,0 +1,15 @@
+{
+ "id": "baa83f3a-0b5e-4d01-95c1-aeaba1c39d0c",
+ "name": "glass-hopping",
+ "namespace": "@plurigrid/asi/glass-hopping",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/glass-hopping",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/glass-hopping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

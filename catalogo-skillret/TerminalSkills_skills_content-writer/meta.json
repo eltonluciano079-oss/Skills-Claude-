@@ -1,0 +1,15 @@
+{
+ "id": "79b3f628-b1df-4c16-840c-a8be46fc68c0",
+ "name": "content-writer",
+ "namespace": "@TerminalSkills/skills/content-writer",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/content-writer",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/content-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cd803d80-9b17-4ea9-96a9-68e5df2d67ca",
+ "name": "archive-increments",
+ "namespace": "@majiayu000/claude-skill-registry/archive-increments",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/archive-increments",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/archive-increments/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

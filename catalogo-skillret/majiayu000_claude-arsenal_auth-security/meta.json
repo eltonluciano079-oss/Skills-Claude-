@@ -1,0 +1,15 @@
+{
+ "id": "52bcefa3-226d-4e35-ba10-1e89b1c84f2f",
+ "name": "auth-security",
+ "namespace": "@majiayu000/claude-arsenal/auth-security",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/auth-security",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/auth-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

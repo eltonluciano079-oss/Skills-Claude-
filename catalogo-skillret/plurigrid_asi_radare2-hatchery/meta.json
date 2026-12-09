@@ -1,0 +1,15 @@
+{
+ "id": "1bbc015b-2471-4ea7-8d30-1b0223bdd0f9",
+ "name": "radare2-hatchery",
+ "namespace": "@plurigrid/asi/radare2-hatchery",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/radare2-hatchery",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/radare2-hatchery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3103a504-63de-4685-81d8-7ee2f3edde3a",
+ "name": "swift-6-migration",
+ "namespace": "@ivan-magda/claude-superpowers/swift-6-migration",
+ "author": "ivan-magda",
+ "license": "mit",
+ "repo": "ivan-magda/claude-superpowers",
+ "source_url": "https://github.com/ivan-magda/claude-superpowers/tree/main/plugins/swift/skills/swift-6-migration",
+ "raw_url": "https://raw.githubusercontent.com/ivan-magda/claude-superpowers/main/plugins/swift/skills/swift-6-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "92bbf7d1-8b1e-4901-b7d8-341b2a5c544d",
+ "name": "coderabbit",
+ "namespace": "@basher83/lunar-claude/coderabbit",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/meta/claude-dev-sandbox/skills/coderabbit",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/meta/claude-dev-sandbox/skills/coderabbit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4be59f89-8698-40c1-835d-69506e09455c",
+ "name": "style-format",
+ "namespace": "@MadAppGang/claude-code/style-format",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/nanobanana/skills/style-format",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/nanobanana/skills/style-format/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

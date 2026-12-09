@@ -1,0 +1,15 @@
+{
+ "id": "045e9697-85b5-4bb0-945a-9694a575773a",
+ "name": "AEM Block Reusability",
+ "namespace": "@samircaus/elsie/aem-block-reusability",
+ "author": "samircaus",
+ "license": "apache-2.0",
+ "repo": "samircaus/elsie",
+ "source_url": "https://github.com/samircaus/elsie/tree/main/.agents/skills/aem-block-reusability",
+ "raw_url": "https://raw.githubusercontent.com/samircaus/elsie/main/.agents/skills/aem-block-reusability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

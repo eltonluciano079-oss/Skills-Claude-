@@ -1,0 +1,15 @@
+{
+ "id": "697a74d1-0167-4ba9-8afd-c8c4cbcd75b5",
+ "name": "context-continuity",
+ "namespace": "@leegonzales/AISkills/context-continuity",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/ContextContinuity/context-continuity",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/ContextContinuity/context-continuity/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "700e78fd-f910-4bad-bc7c-ed1051745da8",
+ "name": "amp-team-usage",
+ "namespace": "@plurigrid/asi/amp-team-usage",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/amp-team-usage",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/amp-team-usage/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

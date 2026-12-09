@@ -1,0 +1,15 @@
+{
+ "id": "80f6ad12-5d5b-4df1-8ef2-1586fbf6e5b4",
+ "name": "realm-persistence",
+ "namespace": "@dagba/ios-mcp/realm-persistence",
+ "author": "dagba",
+ "license": "mit",
+ "repo": "dagba/ios-mcp",
+ "source_url": "https://github.com/dagba/ios-mcp/tree/main/skills/realm-persistence",
+ "raw_url": "https://raw.githubusercontent.com/dagba/ios-mcp/main/skills/realm-persistence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

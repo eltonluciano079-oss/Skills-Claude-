@@ -1,0 +1,15 @@
+{
+ "id": "71b7ff5f-feff-4d7c-bbcc-bf9bb9a487e1",
+ "name": "thread-spawner",
+ "namespace": "@hanibalsk/claude-threads/thread-spawner",
+ "author": "hanibalsk",
+ "license": "mit",
+ "repo": "hanibalsk/claude-threads",
+ "source_url": "https://github.com/hanibalsk/claude-threads/tree/main/skills/thread-spawner",
+ "raw_url": "https://raw.githubusercontent.com/hanibalsk/claude-threads/main/skills/thread-spawner/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

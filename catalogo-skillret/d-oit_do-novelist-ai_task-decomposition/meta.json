@@ -1,0 +1,15 @@
+{
+ "id": "db0e7b05-4774-47b1-9e50-04fa90234550",
+ "name": "task-decomposition",
+ "namespace": "@d-oit/do-novelist-ai/task-decomposition",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/do-novelist-ai",
+ "source_url": "https://github.com/d-oit/do-novelist-ai/tree/main/.claude/skills/task-decomposition",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/do-novelist-ai/main/.claude/skills/task-decomposition/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

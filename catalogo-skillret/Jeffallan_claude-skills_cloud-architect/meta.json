@@ -1,0 +1,15 @@
+{
+ "id": "abc6d3e4-8904-4603-ae01-0bafd2b6ed6a",
+ "name": "cloud-architect",
+ "namespace": "@Jeffallan/claude-skills/cloud-architect",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/cloud-architect",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/cloud-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

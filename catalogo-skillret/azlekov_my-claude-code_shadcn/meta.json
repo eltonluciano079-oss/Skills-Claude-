@@ -1,0 +1,15 @@
+{
+ "id": "d1233129-64f5-4caf-ab56-17518ed184ac",
+ "name": "shadcn",
+ "namespace": "@azlekov/my-claude-code/shadcn",
+ "author": "azlekov",
+ "license": "mit",
+ "repo": "azlekov/my-claude-code",
+ "source_url": "https://github.com/azlekov/my-claude-code/tree/main/skills/shadcn",
+ "raw_url": "https://raw.githubusercontent.com/azlekov/my-claude-code/main/skills/shadcn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

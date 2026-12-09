@@ -1,0 +1,15 @@
+{
+ "id": "43faa2db-538e-47b4-9ddc-cb5b75029f77",
+ "name": "arxiv-research",
+ "namespace": "@Ray0907/arxiv-research-skill/SKILL.md",
+ "author": "Ray0907",
+ "license": "mit",
+ "repo": "Ray0907/arxiv-research-skill",
+ "source_url": "https://github.com/Ray0907/arxiv-research-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Ray0907/arxiv-research-skill/main/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

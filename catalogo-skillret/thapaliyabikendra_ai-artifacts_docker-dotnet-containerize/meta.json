@@ -1,0 +1,15 @@
+{
+ "id": "82f81e4e-e8e2-4413-98b9-560536f935cf",
+ "name": "docker-dotnet-containerize",
+ "namespace": "@thapaliyabikendra/ai-artifacts/docker-dotnet-containerize",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/docker-dotnet-containerize",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/docker-dotnet-containerize/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b8123cd4-5e2c-477b-a6e4-1659d71786cd",
+ "name": "laravel-blade",
+ "namespace": "@fusengine/agents/laravel-blade",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/laravel-expert/skills/laravel-blade",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/laravel-expert/skills/laravel-blade/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

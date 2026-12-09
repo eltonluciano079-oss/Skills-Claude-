@@ -1,0 +1,15 @@
+{
+ "id": "e72ce0b8-a700-4ec0-9e57-7fa4ae5442be",
+ "name": "language-learning-kit",
+ "namespace": "@Hmbown/MiniMax-CLI/language-learning-kit",
+ "author": "Hmbown",
+ "license": "mit",
+ "repo": "Hmbown/MiniMax-CLI",
+ "source_url": "https://github.com/Hmbown/MiniMax-CLI/tree/main/skills/language-learning-kit",
+ "raw_url": "https://raw.githubusercontent.com/Hmbown/MiniMax-CLI/main/skills/language-learning-kit/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

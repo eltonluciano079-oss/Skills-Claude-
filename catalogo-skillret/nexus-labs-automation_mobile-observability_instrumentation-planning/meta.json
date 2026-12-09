@@ -1,0 +1,15 @@
+{
+ "id": "198bc7fc-4e39-4dd1-9618-f1c6146fc993",
+ "name": "instrumentation-planning",
+ "namespace": "@nexus-labs-automation/mobile-observability/instrumentation-planning",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/mobile-observability",
+ "source_url": "https://github.com/nexus-labs-automation/mobile-observability/tree/main/skills/instrumentation-planning",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/mobile-observability/main/skills/instrumentation-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

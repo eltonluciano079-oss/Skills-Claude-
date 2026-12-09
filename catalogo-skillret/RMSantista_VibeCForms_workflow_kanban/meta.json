@@ -1,0 +1,15 @@
+{
+ "id": "df104e48-895e-4141-b2f7-0e43f09e462f",
+ "name": "workflow_kanban",
+ "namespace": "@RMSantista/VibeCForms/workflow_kanban",
+ "author": "RMSantista",
+ "license": "mit",
+ "repo": "RMSantista/VibeCForms",
+ "source_url": "https://github.com/RMSantista/VibeCForms/tree/main/.claude/skills/workflow_kanban",
+ "raw_url": "https://raw.githubusercontent.com/RMSantista/VibeCForms/main/.claude/skills/workflow_kanban/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

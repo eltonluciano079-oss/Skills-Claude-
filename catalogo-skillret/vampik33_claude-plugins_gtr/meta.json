@@ -1,0 +1,15 @@
+{
+ "id": "13b7af50-72da-41b8-ae5c-0d0345900ec5",
+ "name": "gtr",
+ "namespace": "@vampik33/claude-plugins/gtr",
+ "author": "vampik33",
+ "license": "apache-2.0",
+ "repo": "vampik33/claude-plugins",
+ "source_url": "https://github.com/vampik33/claude-plugins/tree/main/plugins/gtr/skills/gtr",
+ "raw_url": "https://raw.githubusercontent.com/vampik33/claude-plugins/main/plugins/gtr/skills/gtr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

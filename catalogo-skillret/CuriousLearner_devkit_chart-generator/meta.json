@@ -1,0 +1,15 @@
+{
+ "id": "a850259c-e43d-4899-bbac-7a2c8f747e49",
+ "name": "chart-generator",
+ "namespace": "@CuriousLearner/devkit/chart-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/chart-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/chart-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

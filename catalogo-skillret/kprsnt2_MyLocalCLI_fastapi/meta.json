@@ -1,0 +1,15 @@
+{
+ "id": "d198a78c-1ab2-413d-b631-7e708f09779c",
+ "name": "fastapi",
+ "namespace": "@kprsnt2/MyLocalCLI/fastapi",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/fastapi",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/fastapi/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

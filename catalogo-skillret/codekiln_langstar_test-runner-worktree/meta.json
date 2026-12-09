@@ -1,0 +1,15 @@
+{
+ "id": "8643622a-4f02-41a8-b912-26fb207a0cb3",
+ "name": "test-runner-worktree",
+ "namespace": "@codekiln/langstar/test-runner-worktree",
+ "author": "codekiln",
+ "license": "mit",
+ "repo": "codekiln/langstar",
+ "source_url": "https://github.com/codekiln/langstar/tree/main/.claude/skills/test-runner-worktree",
+ "raw_url": "https://raw.githubusercontent.com/codekiln/langstar/main/.claude/skills/test-runner-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "developer_tools"
+}

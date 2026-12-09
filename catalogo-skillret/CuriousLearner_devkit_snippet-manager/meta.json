@@ -1,0 +1,15 @@
+{
+ "id": "6c9ed369-6dc3-4fac-adcf-b67c3186f0fb",
+ "name": "snippet-manager",
+ "namespace": "@CuriousLearner/devkit/snippet-manager",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/snippet-manager",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/snippet-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

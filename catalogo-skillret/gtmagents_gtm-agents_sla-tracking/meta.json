@@ -1,0 +1,15 @@
+{
+ "id": "9efdc4a7-fa07-48bb-b4cf-efa7ce95fe57",
+ "name": "sla-tracking",
+ "namespace": "@gtmagents/gtm-agents/sla-tracking",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-handoff-orchestration/skills/sla-tracking",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-handoff-orchestration/skills/sla-tracking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

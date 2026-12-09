@@ -1,0 +1,15 @@
+{
+ "id": "e4fc013c-f697-4c98-b943-e05483a2a38c",
+ "name": "lifesciences-genomics",
+ "namespace": "@donbr/lifesciences-research/lifesciences-genomics",
+ "author": "donbr",
+ "license": "mit",
+ "repo": "donbr/lifesciences-research",
+ "source_url": "https://github.com/donbr/lifesciences-research/tree/main/.claude/skills/lifesciences-genomics",
+ "raw_url": "https://raw.githubusercontent.com/donbr/lifesciences-research/main/.claude/skills/lifesciences-genomics/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

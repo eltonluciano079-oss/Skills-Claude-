@@ -1,0 +1,15 @@
+{
+ "id": "7abc6d4f-acd7-4805-abbc-8316921ad35d",
+ "name": "review-to-merge",
+ "namespace": "@jamesjlundin/full-stack-web-and-mobile-template/review-to-merge",
+ "author": "jamesjlundin",
+ "license": "mit",
+ "repo": "jamesjlundin/full-stack-web-and-mobile-template",
+ "source_url": "https://github.com/jamesjlundin/full-stack-web-and-mobile-template/tree/main/.claude/skills/review-to-merge",
+ "raw_url": "https://raw.githubusercontent.com/jamesjlundin/full-stack-web-and-mobile-template/main/.claude/skills/review-to-merge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

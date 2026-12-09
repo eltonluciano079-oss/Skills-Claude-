@@ -1,0 +1,15 @@
+{
+ "id": "3d51e86c-16c5-4046-af07-1839136c37e8",
+ "name": "chromatic-walk",
+ "namespace": "@plurigrid/asi/chromatic-walk",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/chromatic-walk",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/chromatic-walk/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

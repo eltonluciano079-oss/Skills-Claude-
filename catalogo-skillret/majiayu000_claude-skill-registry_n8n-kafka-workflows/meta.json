@@ -1,0 +1,15 @@
+{
+ "id": "1d791da4-5de9-4d04-837c-00a7de3cf73b",
+ "name": "n8n-kafka-workflows",
+ "namespace": "@majiayu000/claude-skill-registry/n8n-kafka-workflows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/n8n-kafka-workflows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/n8n-kafka-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

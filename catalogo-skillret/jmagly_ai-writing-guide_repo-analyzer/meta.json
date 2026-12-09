@@ -1,0 +1,15 @@
+{
+ "id": "caeadcb4-e840-47ee-aa73-52b36a48f4c8",
+ "name": "repo-analyzer",
+ "namespace": "@jmagly/ai-writing-guide/repo-analyzer",
+ "author": "jmagly",
+ "license": "mit",
+ "repo": "jmagly/ai-writing-guide",
+ "source_url": "https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/frameworks/sdlc-complete/extensions/github/skills/repo-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/jmagly/ai-writing-guide/main/agentic/code/frameworks/sdlc-complete/extensions/github/skills/repo-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "39379e8e-4cd9-4c9d-b58b-f791090a5bf3",
+ "name": "research-notebook",
+ "namespace": "@SimHacker/moollm/research-notebook",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/research-notebook",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/research-notebook/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

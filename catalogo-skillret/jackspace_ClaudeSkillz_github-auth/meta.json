@@ -1,0 +1,15 @@
+{
+ "id": "3746dd4e-aedd-41dc-8deb-f8daace34d4b",
+ "name": "github-auth",
+ "namespace": "@jackspace/ClaudeSkillz/github-auth",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/github-auth",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/github-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "44769a4f-f2e3-4453-a8ea-f20d522536d4",
+ "name": "documenting-with-claude-md",
+ "namespace": "@bryonjacob/aug/documenting-with-claude-md",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-dev/skills/documenting-with-claude-md",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-dev/skills/documenting-with-claude-md/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

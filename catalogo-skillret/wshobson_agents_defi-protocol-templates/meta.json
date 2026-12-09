@@ -1,0 +1,15 @@
+{
+ "id": "ad2aea95-d195-4fec-aaa2-bef50aa5371b",
+ "name": "defi-protocol-templates",
+ "namespace": "@wshobson/agents/defi-protocol-templates",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/blockchain-web3/skills/defi-protocol-templates",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

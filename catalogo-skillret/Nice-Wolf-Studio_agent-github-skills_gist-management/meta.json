@@ -1,0 +1,15 @@
+{
+ "id": "6e517b8f-5c45-40e5-8112-6620813abc25",
+ "name": "gist-management",
+ "namespace": "@Nice-Wolf-Studio/agent-github-skills/gist-management",
+ "author": "Nice-Wolf-Studio",
+ "license": "mit",
+ "repo": "Nice-Wolf-Studio/agent-github-skills",
+ "source_url": "https://github.com/Nice-Wolf-Studio/agent-github-skills/tree/main/skills/gist-management",
+ "raw_url": "https://raw.githubusercontent.com/Nice-Wolf-Studio/agent-github-skills/main/skills/gist-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

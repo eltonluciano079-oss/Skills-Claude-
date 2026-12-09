@@ -1,0 +1,15 @@
+{
+ "id": "1c1328ec-d41e-40ac-a565-cdf2097742d1",
+ "name": "mkdocs",
+ "namespace": "@barrydobson/dotfiles_extra/mkdocs",
+ "author": "barrydobson",
+ "license": "mit",
+ "repo": "barrydobson/dotfiles_extra",
+ "source_url": "https://github.com/barrydobson/dotfiles_extra/tree/main/packages/claude/.claude/skills/mkdocs",
+ "raw_url": "https://raw.githubusercontent.com/barrydobson/dotfiles_extra/main/packages/claude/.claude/skills/mkdocs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

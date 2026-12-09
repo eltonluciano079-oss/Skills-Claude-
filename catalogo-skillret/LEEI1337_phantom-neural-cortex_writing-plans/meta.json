@@ -1,0 +1,15 @@
+{
+ "id": "0e54ae10-a97e-43b9-a1a9-bde96b687e37",
+ "name": "writing-plans",
+ "namespace": "@LEEI1337/phantom-neural-cortex/writing-plans",
+ "author": "LEEI1337",
+ "license": "mit",
+ "repo": "LEEI1337/phantom-neural-cortex",
+ "source_url": "https://github.com/LEEI1337/phantom-neural-cortex/tree/master/.claude/skills/writing-plans",
+ "raw_url": "https://raw.githubusercontent.com/LEEI1337/phantom-neural-cortex/master/.claude/skills/writing-plans/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

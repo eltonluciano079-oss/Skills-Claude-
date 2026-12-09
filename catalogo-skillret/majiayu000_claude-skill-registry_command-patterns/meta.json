@@ -1,0 +1,15 @@
+{
+ "id": "b4b02f83-9f1d-4c3d-8a11-c53b217172a7",
+ "name": "command-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/command-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/command-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/command-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "37c72ce1-eb13-4ad9-801c-c1c2236ad447",
+ "name": "pdf-processing",
+ "namespace": "@MervinPraison/PraisonAI/pdf-processing",
+ "author": "MervinPraison",
+ "license": "mit",
+ "repo": "MervinPraison/PraisonAI",
+ "source_url": "https://github.com/MervinPraison/PraisonAI/tree/main/examples/skills/pdf-processing",
+ "raw_url": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/examples/skills/pdf-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

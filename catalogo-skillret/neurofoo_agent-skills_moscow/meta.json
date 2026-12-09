@@ -1,0 +1,15 @@
+{
+ "id": "476905b3-70cd-4ac1-b066-ec7bc7cc80d0",
+ "name": "moscow",
+ "namespace": "@neurofoo/agent-skills/moscow",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/moscow",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/moscow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

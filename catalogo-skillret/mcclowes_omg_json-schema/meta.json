@@ -1,0 +1,15 @@
+{
+ "id": "364d2070-92ad-48c2-b557-096f14f026d9",
+ "name": "json-schema",
+ "namespace": "@mcclowes/omg/json-schema",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/omg",
+ "source_url": "https://github.com/mcclowes/omg/tree/main/.claude/skills/json-schema",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/omg/main/.claude/skills/json-schema/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

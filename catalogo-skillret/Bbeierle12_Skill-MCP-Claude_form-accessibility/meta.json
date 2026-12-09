@@ -1,0 +1,15 @@
+{
+ "id": "8c355747-9a26-47a7-857d-4d7f2b7accc4",
+ "name": "form-accessibility",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/form-accessibility",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/form-accessibility",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/form-accessibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

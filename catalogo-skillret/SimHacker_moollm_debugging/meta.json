@@ -1,0 +1,15 @@
+{
+ "id": "e6b3ec8e-a53c-4ac2-a59c-08b8beb1cc38",
+ "name": "debugging",
+ "namespace": "@SimHacker/moollm/debugging",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/debugging",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9cb45b5c-3af2-4f02-bbd4-345d50bbbf57",
+ "name": "ai-accelerators",
+ "namespace": "@doanchienthangdev/omgkit/ai-accelerators",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/ai-accelerators",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/ai-accelerators/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

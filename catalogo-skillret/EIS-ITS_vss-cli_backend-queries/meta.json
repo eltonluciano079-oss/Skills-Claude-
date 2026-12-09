@@ -1,0 +1,15 @@
+{
+ "id": "8f0499db-ddde-4647-8083-f58dabfbfafd",
+ "name": "Backend Queries",
+ "namespace": "@EIS-ITS/vss-cli/backend-queries",
+ "author": "EIS-ITS",
+ "license": "mit",
+ "repo": "EIS-ITS/vss-cli",
+ "source_url": "https://github.com/EIS-ITS/vss-cli/tree/main/.claude/skills/backend-queries",
+ "raw_url": "https://raw.githubusercontent.com/EIS-ITS/vss-cli/main/.claude/skills/backend-queries/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

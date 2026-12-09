@@ -1,0 +1,15 @@
+{
+ "id": "e6aabb4d-1795-4af2-afe7-3ea3cd9e0a10",
+ "name": "convex-ai-card-generation",
+ "namespace": "@majiayu000/claude-skill-registry/convex-ai-card-generation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convex-ai-card-generation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convex-ai-card-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

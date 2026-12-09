@@ -1,0 +1,15 @@
+{
+ "id": "4cded05b-d6d6-433f-bca8-d751438bb1a1",
+ "name": "clickhouse-cloud-credentials",
+ "namespace": "@majiayu000/claude-skill-registry/clickhouse-cloud-credentials",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/clickhouse-cloud-credentials",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/clickhouse-cloud-credentials/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

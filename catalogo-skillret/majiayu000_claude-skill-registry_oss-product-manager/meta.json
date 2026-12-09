@@ -1,0 +1,15 @@
+{
+ "id": "9f6f8808-28d7-45f3-95bc-45529e2153d5",
+ "name": "oss-product-manager",
+ "namespace": "@majiayu000/claude-skill-registry/oss-product-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/oss-product-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/oss-product-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

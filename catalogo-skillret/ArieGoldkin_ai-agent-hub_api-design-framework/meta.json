@@ -1,0 +1,15 @@
+{
+ "id": "41a67e12-b658-4c98-83ec-d016241fb927",
+ "name": "api-design-framework",
+ "namespace": "@ArieGoldkin/ai-agent-hub/api-design-framework",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/api-design-framework",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/api-design-framework/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

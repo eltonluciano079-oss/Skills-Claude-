@@ -1,0 +1,15 @@
+{
+ "id": "879aca58-edfa-4602-a44e-13bb2e8bf3c0",
+ "name": "uloop-compile",
+ "namespace": "@hatayama/uLoopMCP/uloop-compile",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-compile",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-compile/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

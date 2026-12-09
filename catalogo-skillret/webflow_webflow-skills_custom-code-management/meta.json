@@ -1,0 +1,15 @@
+{
+ "id": "98ebcb98-0e9f-43cf-b9fe-dc878434cfc1",
+ "name": "custom-code-management",
+ "namespace": "@webflow/webflow-skills/custom-code-management",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/custom-code-management",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-skills/skills/custom-code-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

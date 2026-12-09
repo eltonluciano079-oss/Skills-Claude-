@@ -1,0 +1,15 @@
+{
+ "id": "3ccb679a-0962-4bc3-9619-a1a1ec8974fd",
+ "name": "xfi-debug-analysis",
+ "namespace": "@zotoio/x-fidelity/xfi-debug-analysis",
+ "author": "zotoio",
+ "license": "mit",
+ "repo": "zotoio/x-fidelity",
+ "source_url": "https://github.com/zotoio/x-fidelity/tree/master/.cursor/skills/xfi-debug-analysis",
+ "raw_url": "https://raw.githubusercontent.com/zotoio/x-fidelity/master/.cursor/skills/xfi-debug-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

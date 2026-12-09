@@ -1,0 +1,15 @@
+{
+ "id": "f57703d8-df80-441e-9a70-6b6fa404bf62",
+ "name": "refine-draft",
+ "namespace": "@southgateai/theunfinishablemap/refine-draft",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/refine-draft",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/refine-draft/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "refactor",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "00b05eef-9294-422d-918a-d3274ada8e20",
+ "name": "clinical-decision-support",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/clinical-decision-support",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/clinical-decision-support",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/clinical-decision-support/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

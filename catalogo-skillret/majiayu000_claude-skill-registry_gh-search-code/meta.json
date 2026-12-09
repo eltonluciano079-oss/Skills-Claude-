@@ -1,0 +1,15 @@
+{
+ "id": "7e5d6671-31a4-4940-9bee-dcd540fca636",
+ "name": "gh-search-code",
+ "namespace": "@majiayu000/claude-skill-registry/gh-search-code",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/gh-search-code",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/gh-search-code/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

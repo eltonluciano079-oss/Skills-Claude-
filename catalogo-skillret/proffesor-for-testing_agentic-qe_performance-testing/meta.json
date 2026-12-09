@@ -1,0 +1,15 @@
+{
+ "id": "5f59087c-3200-4d69-8208-0475c0b48582",
+ "name": "performance-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/performance-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/performance-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/performance-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

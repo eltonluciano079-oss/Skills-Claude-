@@ -1,0 +1,15 @@
+{
+ "id": "c6452283-940d-4f09-9a3a-b06fa7aa1aaa",
+ "name": "documentation-sync",
+ "namespace": "@jayteealao/agent-skills/documentation-sync",
+ "author": "jayteealao",
+ "license": "mit",
+ "repo": "jayteealao/agent-skills",
+ "source_url": "https://github.com/jayteealao/agent-skills/tree/master/plugins/release-automation/skills/documentation-sync",
+ "raw_url": "https://raw.githubusercontent.com/jayteealao/agent-skills/master/plugins/release-automation/skills/documentation-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

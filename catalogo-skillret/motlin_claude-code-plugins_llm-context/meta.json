@@ -1,0 +1,15 @@
+{
+ "id": "d28c52e4-ebd7-4620-8c2d-6e2d87aa8066",
+ "name": "llm-context",
+ "namespace": "@motlin/claude-code-plugins/llm-context",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/orchestration/skills/llm-context",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/orchestration/skills/llm-context/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

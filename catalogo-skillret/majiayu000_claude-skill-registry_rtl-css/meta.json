@@ -1,0 +1,15 @@
+{
+ "id": "4136118b-6f23-4084-962d-56ae328c05f3",
+ "name": "rtl-css",
+ "namespace": "@majiayu000/claude-skill-registry/rtl-css",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/rtl-css",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/rtl-css/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

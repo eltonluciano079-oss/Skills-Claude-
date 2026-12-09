@@ -1,0 +1,15 @@
+{
+ "id": "9d9eb7e2-24f3-4049-bb70-fe6f93bf33db",
+ "name": "crafting-effective-readmes",
+ "namespace": "@majiayu000/claude-skill-registry/crafting-effective-readmes",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/crafting-effective-readmes",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/crafting-effective-readmes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

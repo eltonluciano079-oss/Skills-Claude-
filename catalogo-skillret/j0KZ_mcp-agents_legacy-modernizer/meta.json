@@ -1,0 +1,15 @@
+{
+ "id": "ba8f602f-e32e-45a3-b991-052340dde6d8",
+ "name": "legacy-modernizer",
+ "namespace": "@j0KZ/mcp-agents/legacy-modernizer",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/docs/universal-skills/legacy-modernizer",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/docs/universal-skills/legacy-modernizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

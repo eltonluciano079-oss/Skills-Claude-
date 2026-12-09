@@ -1,0 +1,15 @@
+{
+ "id": "bd17ecf4-42fe-41e6-9c9f-19f0912bbba3",
+ "name": "analyze",
+ "namespace": "@poemswe/co-researcher/analyze",
+ "author": "poemswe",
+ "license": "mit",
+ "repo": "poemswe/co-researcher",
+ "source_url": "https://github.com/poemswe/co-researcher/tree/main/.codex/skills/analyze",
+ "raw_url": "https://raw.githubusercontent.com/poemswe/co-researcher/main/.codex/skills/analyze/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "96e37a7c-0df8-4812-bbe1-10ffa21979bd",
+ "name": "code-walk-thru",
+ "namespace": "@pchalasani/claude-code-tools/code-walk-thru",
+ "author": "pchalasani",
+ "license": "mit",
+ "repo": "pchalasani/claude-code-tools",
+ "source_url": "https://github.com/pchalasani/claude-code-tools/tree/main/plugins/workflow/skills/code-walk-thru",
+ "raw_url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/plugins/workflow/skills/code-walk-thru/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

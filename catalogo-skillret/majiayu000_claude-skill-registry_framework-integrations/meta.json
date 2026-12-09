@@ -1,0 +1,15 @@
+{
+ "id": "84d033ee-f536-4176-9ce4-bd40461c6c2c",
+ "name": "framework-integrations",
+ "namespace": "@majiayu000/claude-skill-registry/framework-integrations",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/framework-integrations",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/framework-integrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

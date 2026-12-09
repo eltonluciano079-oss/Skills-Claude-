@@ -1,0 +1,15 @@
+{
+ "id": "fbeb7dd9-62f1-43bc-aa0c-f6069cf74b78",
+ "name": "rust-project-structure",
+ "namespace": "@majiayu000/claude-skill-registry/rust-project-structure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/rust-project-structure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/rust-project-structure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "systems"
+}

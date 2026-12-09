@@ -1,0 +1,15 @@
+{
+ "id": "67496237-2915-4e4c-9d0f-afd9c3b81786",
+ "name": "knowledge-consolidation",
+ "namespace": "@huytieu/COG-second-brain/knowledge-consolidation",
+ "author": "huytieu",
+ "license": "mit",
+ "repo": "huytieu/COG-second-brain",
+ "source_url": "https://github.com/huytieu/COG-second-brain/tree/main/.claude/skills/knowledge-consolidation",
+ "raw_url": "https://raw.githubusercontent.com/huytieu/COG-second-brain/main/.claude/skills/knowledge-consolidation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5948ece7-64be-4417-aa57-8c504d3d0718",
+ "name": "deliverability-ops",
+ "namespace": "@gtmagents/gtm-agents/deliverability-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/email-marketing/skills/deliverability-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/email-marketing/skills/deliverability-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

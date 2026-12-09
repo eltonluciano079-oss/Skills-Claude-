@@ -1,0 +1,15 @@
+{
+ "id": "5d260d73-bb0f-421b-8413-6ed98d96823a",
+ "name": "image-ocr",
+ "namespace": "@benchflow-ai/skillsbench/image-ocr",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/jpg-ocr-stat/environment/skills/image-ocr",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/jpg-ocr-stat/environment/skills/image-ocr/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

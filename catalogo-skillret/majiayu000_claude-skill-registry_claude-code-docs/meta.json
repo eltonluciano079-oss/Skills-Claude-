@@ -1,0 +1,15 @@
+{
+ "id": "8cb3d1bf-8616-40e3-8ee4-254cf59d491e",
+ "name": "claude-code-docs",
+ "namespace": "@majiayu000/claude-skill-registry/claude-code-docs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/claude-code-docs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/claude-code-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

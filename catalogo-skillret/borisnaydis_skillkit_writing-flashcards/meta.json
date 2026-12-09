@@ -1,0 +1,15 @@
+{
+ "id": "093ef4d0-d47e-4a79-bbdd-6efbaf365c38",
+ "name": "writing-flashcards",
+ "namespace": "@borisnaydis/skillkit/writing-flashcards",
+ "author": "borisnaydis",
+ "license": "mit",
+ "repo": "borisnaydis/skillkit",
+ "source_url": "https://github.com/borisnaydis/skillkit/tree/main/writing-flashcards",
+ "raw_url": "https://raw.githubusercontent.com/borisnaydis/skillkit/main/writing-flashcards/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

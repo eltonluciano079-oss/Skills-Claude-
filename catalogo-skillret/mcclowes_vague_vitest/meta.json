@@ -1,0 +1,15 @@
+{
+ "id": "86f7f391-2ce0-4b22-9afe-4f759e7f99b4",
+ "name": "vitest",
+ "namespace": "@mcclowes/vague/vitest",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/vitest",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/vitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

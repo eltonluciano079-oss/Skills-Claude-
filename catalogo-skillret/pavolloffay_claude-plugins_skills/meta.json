@@ -1,0 +1,15 @@
+{
+ "id": "28474a00-1556-4883-b4ca-11717feb145b",
+ "name": "Konflux is a build tool",
+ "namespace": "@pavolloffay/claude-plugins/skills",
+ "author": "pavolloffay",
+ "license": "apache-2.0",
+ "repo": "pavolloffay/claude-plugins",
+ "source_url": "https://github.com/pavolloffay/claude-plugins/tree/main/plugins/konflux/skills",
+ "raw_url": "https://raw.githubusercontent.com/pavolloffay/claude-plugins/main/plugins/konflux/skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

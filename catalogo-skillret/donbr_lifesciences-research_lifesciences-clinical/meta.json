@@ -1,0 +1,15 @@
+{
+ "id": "74bb7adc-870a-4d76-aeb2-cd4a8f05408d",
+ "name": "lifesciences-clinical",
+ "namespace": "@donbr/lifesciences-research/lifesciences-clinical",
+ "author": "donbr",
+ "license": "mit",
+ "repo": "donbr/lifesciences-research",
+ "source_url": "https://github.com/donbr/lifesciences-research/tree/main/.claude/skills/lifesciences-clinical",
+ "raw_url": "https://raw.githubusercontent.com/donbr/lifesciences-research/main/.claude/skills/lifesciences-clinical/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

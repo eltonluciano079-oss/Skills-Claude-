@@ -1,0 +1,15 @@
+{
+ "id": "3eeab959-5536-42cd-b87d-5dafe20bce8a",
+ "name": "photo-content-recognition-curation-expert",
+ "namespace": "@erichowens/some_claude_skills/photo-content-recognition-curation-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/photo-content-recognition-curation-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/photo-content-recognition-curation-expert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

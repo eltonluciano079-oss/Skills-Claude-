@@ -1,0 +1,15 @@
+{
+ "id": "276856e9-d778-49f8-bb15-126cec5aaccb",
+ "name": "video-frame-processing-react",
+ "namespace": "@majiayu000/claude-skill-registry/video-frame-processing-react",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/video-frame-processing-react",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/video-frame-processing-react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

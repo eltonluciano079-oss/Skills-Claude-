@@ -1,0 +1,15 @@
+{
+ "id": "2a4383b4-7856-4a13-8a64-f9619266b02a",
+ "name": "standard-security-auth",
+ "namespace": "@salavender/antigravity-compound-engineering-plugin/standard-security-auth",
+ "author": "salavender",
+ "license": "mit",
+ "repo": "salavender/antigravity-compound-engineering-plugin",
+ "source_url": "https://github.com/salavender/antigravity-compound-engineering-plugin/tree/main/skills/standard-security-auth",
+ "raw_url": "https://raw.githubusercontent.com/salavender/antigravity-compound-engineering-plugin/main/skills/standard-security-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

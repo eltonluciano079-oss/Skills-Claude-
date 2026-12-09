@@ -1,0 +1,15 @@
+{
+ "id": "163e2619-78f3-433c-aeea-9163715124c3",
+ "name": "test-case-organizer",
+ "namespace": "@chaorenex1/coding-workflow/test-case-organizer",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-workflow/tree/main/skills/test-case-organizer",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-workflow/main/skills/test-case-organizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

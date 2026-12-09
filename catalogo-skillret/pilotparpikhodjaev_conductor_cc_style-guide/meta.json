@@ -1,0 +1,15 @@
+{
+ "id": "e490390a-26f8-4282-9842-8b607a25cb41",
+ "name": "style-guide",
+ "namespace": "@pilotparpikhodjaev/conductor_cc/style-guide",
+ "author": "pilotparpikhodjaev",
+ "license": "mit",
+ "repo": "pilotparpikhodjaev/conductor_cc",
+ "source_url": "https://github.com/pilotparpikhodjaev/conductor_cc/tree/main/skills/style-guide",
+ "raw_url": "https://raw.githubusercontent.com/pilotparpikhodjaev/conductor_cc/main/skills/style-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

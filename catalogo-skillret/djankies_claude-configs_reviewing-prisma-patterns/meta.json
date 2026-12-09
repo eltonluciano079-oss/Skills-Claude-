@@ -1,0 +1,15 @@
+{
+ "id": "c6ef061c-9bab-4318-bf6f-1b001229c61a",
+ "name": "reviewing-prisma-patterns",
+ "namespace": "@djankies/claude-configs/reviewing-prisma-patterns",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/reviewing-prisma-patterns",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/reviewing-prisma-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

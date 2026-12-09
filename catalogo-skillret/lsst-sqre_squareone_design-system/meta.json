@@ -1,0 +1,15 @@
+{
+ "id": "cca98ded-021c-4c03-a0f3-c4385df343e1",
+ "name": "design-system",
+ "namespace": "@lsst-sqre/squareone/design-system",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/design-system",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

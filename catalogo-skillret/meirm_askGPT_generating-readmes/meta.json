@@ -1,0 +1,15 @@
+{
+ "id": "662877d6-3908-42e8-bafb-f0182cb30053",
+ "name": "generating-readmes",
+ "namespace": "@meirm/askGPT/generating-readmes",
+ "author": "meirm",
+ "license": "mit",
+ "repo": "meirm/askGPT",
+ "source_url": "https://github.com/meirm/askGPT/tree/main/src/askGPT/data/builtin_skills/generating-readmes",
+ "raw_url": "https://raw.githubusercontent.com/meirm/askGPT/main/src/askGPT/data/builtin_skills/generating-readmes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

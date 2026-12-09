@@ -1,0 +1,15 @@
+{
+ "id": "c2200713-9110-4812-af0f-40f28d20b0db",
+ "name": "checkpoint-workflow-builder",
+ "namespace": "@jackspace/ClaudeSkillz/checkpoint-workflow-builder",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/checkpoint-workflow-builder",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/checkpoint-workflow-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

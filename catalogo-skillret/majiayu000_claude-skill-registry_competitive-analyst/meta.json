@@ -1,0 +1,15 @@
+{
+ "id": "0a1faf8c-adda-4195-993a-e534e349db40",
+ "name": "competitive-analyst",
+ "namespace": "@majiayu000/claude-skill-registry/competitive-analyst",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/competitive-analyst",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/competitive-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

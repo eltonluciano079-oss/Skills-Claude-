@@ -1,0 +1,15 @@
+{
+ "id": "f0e591db-5cfd-46e7-a7e4-e16aae655d50",
+ "name": "boundary-checker",
+ "namespace": "@jhlee0409/claude-plugins/boundary-checker",
+ "author": "jhlee0409",
+ "license": "mit",
+ "repo": "jhlee0409/claude-plugins",
+ "source_url": "https://github.com/jhlee0409/claude-plugins/tree/main/plugins/fsd-architect/skills/boundary-checker",
+ "raw_url": "https://raw.githubusercontent.com/jhlee0409/claude-plugins/main/plugins/fsd-architect/skills/boundary-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "040eb099-a60e-44ae-a17a-4401328efd73",
+ "name": "plugin-setup-creator",
+ "namespace": "@blueman82/conductor/plugin-setup-creator",
+ "author": "blueman82",
+ "license": "mit",
+ "repo": "blueman82/conductor",
+ "source_url": "https://github.com/blueman82/conductor/tree/main/skills/plugin-setup-creator",
+ "raw_url": "https://raw.githubusercontent.com/blueman82/conductor/main/skills/plugin-setup-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

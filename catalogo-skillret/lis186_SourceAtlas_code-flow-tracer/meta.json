@@ -1,0 +1,15 @@
+{
+ "id": "1e7ce77b-3a50-43a8-8ad4-f4bfb27a4b76",
+ "name": "code-flow-tracer",
+ "namespace": "@lis186/SourceAtlas/code-flow-tracer",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/skills/code-flow-tracer",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/skills/code-flow-tracer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

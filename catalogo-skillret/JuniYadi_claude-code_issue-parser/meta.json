@@ -1,0 +1,15 @@
+{
+ "id": "3c305f83-f624-427c-8ead-0847cf7a04ee",
+ "name": "issue-parser",
+ "namespace": "@JuniYadi/claude-code/issue-parser",
+ "author": "JuniYadi",
+ "license": "mit",
+ "repo": "JuniYadi/claude-code",
+ "source_url": "https://github.com/JuniYadi/claude-code/tree/main/issue-reviews/skills/issue-parser",
+ "raw_url": "https://raw.githubusercontent.com/JuniYadi/claude-code/main/issue-reviews/skills/issue-parser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

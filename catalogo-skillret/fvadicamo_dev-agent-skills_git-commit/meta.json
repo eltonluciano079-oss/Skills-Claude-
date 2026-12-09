@@ -1,0 +1,15 @@
+{
+ "id": "59526e79-b603-41f3-ad31-8ac45794283b",
+ "name": "git-commit",
+ "namespace": "@fvadicamo/dev-agent-skills/git-commit",
+ "author": "fvadicamo",
+ "license": "mit",
+ "repo": "fvadicamo/dev-agent-skills",
+ "source_url": "https://github.com/fvadicamo/dev-agent-skills/tree/main/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/fvadicamo/dev-agent-skills/main/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

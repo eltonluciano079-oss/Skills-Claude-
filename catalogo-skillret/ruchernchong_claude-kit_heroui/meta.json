@@ -1,0 +1,15 @@
+{
+ "id": "c794c1be-7086-4efb-9b66-68b5132d6f7b",
+ "name": "heroui",
+ "namespace": "@ruchernchong/claude-kit/heroui",
+ "author": "ruchernchong",
+ "license": "mit",
+ "repo": "ruchernchong/claude-kit",
+ "source_url": "https://github.com/ruchernchong/claude-kit/tree/main/skills/heroui",
+ "raw_url": "https://raw.githubusercontent.com/ruchernchong/claude-kit/main/skills/heroui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

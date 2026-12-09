@@ -1,0 +1,15 @@
+{
+ "id": "d1fc4a98-2f8a-4fd4-a8d6-7a73cdedc567",
+ "name": "threat-modeling",
+ "namespace": "@melodic-software/claude-code-plugins/threat-modeling",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/threat-modeling",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/threat-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

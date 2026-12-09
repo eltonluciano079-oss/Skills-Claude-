@@ -1,0 +1,15 @@
+{
+ "id": "32553c48-ab15-4c55-a5f5-69a9ccb6eccf",
+ "name": "representation-ethics",
+ "namespace": "@SimHacker/moollm/representation-ethics",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/representation-ethics",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/representation-ethics/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

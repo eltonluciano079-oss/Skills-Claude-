@@ -1,0 +1,15 @@
+{
+ "id": "c2260724-7327-4a3e-982b-b2c871bc168d",
+ "name": "ctx-plan-execution",
+ "namespace": "@NickCrew/claude-ctx-plugin/executing-plans",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/collaboration/executing-plans",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/collaboration/executing-plans/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

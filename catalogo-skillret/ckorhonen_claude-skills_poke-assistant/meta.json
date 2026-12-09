@@ -1,0 +1,15 @@
+{
+ "id": "c15237ab-2e00-4dd6-a06f-b83a98c4ce5c",
+ "name": "poke-assistant",
+ "namespace": "@ckorhonen/claude-skills/poke-assistant",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/poke-assistant",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/poke-assistant/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

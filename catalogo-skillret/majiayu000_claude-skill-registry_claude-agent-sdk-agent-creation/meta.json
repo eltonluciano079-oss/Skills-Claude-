@@ -1,0 +1,15 @@
+{
+ "id": "f1c2cb26-bebf-488c-ad5e-245d25ae230f",
+ "name": "claude-agent-sdk-agent-creation",
+ "namespace": "@majiayu000/claude-skill-registry/claude-agent-sdk-agent-creation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/claude-agent-sdk-agent-creation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/claude-agent-sdk-agent-creation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

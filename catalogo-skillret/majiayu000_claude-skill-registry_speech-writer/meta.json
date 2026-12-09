@@ -1,0 +1,15 @@
+{
+ "id": "5baa4f09-4df7-4b9a-af70-214683d13077",
+ "name": "Speech Writer",
+ "namespace": "@majiayu000/claude-skill-registry/speech-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/speech-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/speech-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

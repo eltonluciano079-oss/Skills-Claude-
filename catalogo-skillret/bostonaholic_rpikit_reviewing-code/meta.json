@@ -1,0 +1,15 @@
+{
+ "id": "02297762-0f77-423a-a273-e44b904e734c",
+ "name": "reviewing-code",
+ "namespace": "@bostonaholic/rpikit/reviewing-code",
+ "author": "bostonaholic",
+ "license": "mit",
+ "repo": "bostonaholic/rpikit",
+ "source_url": "https://github.com/bostonaholic/rpikit/tree/main/skills/reviewing-code",
+ "raw_url": "https://raw.githubusercontent.com/bostonaholic/rpikit/main/skills/reviewing-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

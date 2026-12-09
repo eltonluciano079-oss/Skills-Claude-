@@ -1,0 +1,15 @@
+{
+ "id": "fdd40cca-5b19-4d34-9a86-5b3dbeda6831",
+ "name": "pr-formatting",
+ "namespace": "@olioapps/claude-code-plugins/pr-formatting",
+ "author": "olioapps",
+ "license": "mit",
+ "repo": "olioapps/claude-code-plugins",
+ "source_url": "https://github.com/olioapps/claude-code-plugins/tree/main/git-actions/skills/pr-formatting",
+ "raw_url": "https://raw.githubusercontent.com/olioapps/claude-code-plugins/main/git-actions/skills/pr-formatting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

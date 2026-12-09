@@ -1,0 +1,15 @@
+{
+ "id": "ec3d0da8-1e5d-4f40-a744-7b46d1777027",
+ "name": "claude-code-mcp",
+ "namespace": "@emdashcodes/claude-code-plugins/claude-code-mcp",
+ "author": "emdashcodes",
+ "license": "mit",
+ "repo": "emdashcodes/claude-code-plugins",
+ "source_url": "https://github.com/emdashcodes/claude-code-plugins/tree/trunk/plugins/claude-code-meta/skills/claude-code-mcp",
+ "raw_url": "https://raw.githubusercontent.com/emdashcodes/claude-code-plugins/trunk/plugins/claude-code-meta/skills/claude-code-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "54a30a7c-f588-4015-a013-0fe6f194ec57",
+ "name": "dh-domains",
+ "namespace": "@rjroy/adventure-engine-corvran/dh-domains",
+ "author": "rjroy",
+ "license": "mit",
+ "repo": "rjroy/adventure-engine-corvran",
+ "source_url": "https://github.com/rjroy/adventure-engine-corvran/tree/master/daggerheart-system/skills/dh-domains",
+ "raw_url": "https://raw.githubusercontent.com/rjroy/adventure-engine-corvran/master/daggerheart-system/skills/dh-domains/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

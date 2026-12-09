@@ -1,0 +1,15 @@
+{
+ "id": "24c3e866-5814-4be4-82b2-e9e100e2d47c",
+ "name": "path-tactics",
+ "namespace": "@majiayu000/claude-skill-registry/path-tactics",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/path-tactics",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/path-tactics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

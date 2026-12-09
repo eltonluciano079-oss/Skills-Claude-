@@ -1,0 +1,15 @@
+{
+ "id": "4b3a72fd-7526-47dd-9fce-c3bf165ec5f3",
+ "name": "spec-flow-analyzer",
+ "namespace": "@i3ringit/antigravity-cortex/spec-flow-analyzer",
+ "author": "i3ringit",
+ "license": "mit",
+ "repo": "i3ringit/antigravity-cortex",
+ "source_url": "https://github.com/i3ringit/antigravity-cortex/tree/main/.agent/skills/spec-flow-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/i3ringit/antigravity-cortex/main/.agent/skills/spec-flow-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

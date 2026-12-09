@@ -1,0 +1,15 @@
+{
+ "id": "e2ae5f73-9c6d-46b3-b128-55f9c656df36",
+ "name": "lab-intelligence-planning",
+ "namespace": "@marcmtk/agentskills/lab-intelligence-planning",
+ "author": "marcmtk",
+ "license": "mit",
+ "repo": "marcmtk/agentskills",
+ "source_url": "https://github.com/marcmtk/agentskills/tree/main/lab-intelligence-planning",
+ "raw_url": "https://raw.githubusercontent.com/marcmtk/agentskills/main/lab-intelligence-planning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

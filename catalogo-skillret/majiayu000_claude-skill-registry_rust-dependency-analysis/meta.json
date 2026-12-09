@@ -1,0 +1,15 @@
+{
+ "id": "ad328294-677b-428e-af7d-f2f33ee7b9a0",
+ "name": "rust-dependency-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/rust-dependency-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/rust-dependency-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/rust-dependency-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

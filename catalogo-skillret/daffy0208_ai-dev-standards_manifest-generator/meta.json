@@ -1,0 +1,15 @@
+{
+ "id": "48947e9c-b32c-4a51-a96b-c46b623e1aea",
+ "name": "Manifest Generator",
+ "namespace": "@daffy0208/ai-dev-standards/manifest-generator",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/manifest-generator",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/manifest-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

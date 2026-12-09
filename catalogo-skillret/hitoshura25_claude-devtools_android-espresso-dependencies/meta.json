@@ -1,0 +1,15 @@
+{
+ "id": "243ae4b6-d185-4464-8fa8-6434e3ca0bba",
+ "name": "android-espresso-dependencies",
+ "namespace": "@hitoshura25/claude-devtools/android-espresso-dependencies",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-espresso-dependencies",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-espresso-dependencies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "test_suite",
+ "domain": "mobile"
+}

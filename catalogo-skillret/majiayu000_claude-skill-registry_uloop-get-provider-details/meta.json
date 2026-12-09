@@ -1,0 +1,15 @@
+{
+ "id": "b48dc1b6-d73b-4529-97c0-5961f10c392d",
+ "name": "uloop-get-provider-details",
+ "namespace": "@majiayu000/claude-skill-registry/uloop-get-provider-details",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/uloop-get-provider-details",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/uloop-get-provider-details/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

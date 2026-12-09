@@ -1,0 +1,15 @@
+{
+ "id": "94f66282-3f5e-4c26-8f20-a33ea1bdf249",
+ "name": "shadcn-vue",
+ "namespace": "@secondsky/claude-skills/shadcn-vue",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/shadcn-vue/skills/shadcn-vue",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/shadcn-vue/skills/shadcn-vue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

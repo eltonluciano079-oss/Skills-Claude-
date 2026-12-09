@@ -1,0 +1,15 @@
+{
+ "id": "8b928b74-0f11-4b77-b72d-69ae97b2de94",
+ "name": "uv-run",
+ "namespace": "@laurigates/claude-plugins/uv-run",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/python-plugin/skills/uv-run",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/python-plugin/skills/uv-run/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

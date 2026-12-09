@@ -1,0 +1,15 @@
+{
+ "id": "f50aec0a-9181-405a-ba4f-604ddaa44e07",
+ "name": "github-issue-creator",
+ "namespace": "@alex-ilgayev/MCPSpy/github-issue-creator",
+ "author": "alex-ilgayev",
+ "license": "apache-2.0",
+ "repo": "alex-ilgayev/MCPSpy",
+ "source_url": "https://github.com/alex-ilgayev/MCPSpy/tree/main/.claude/skills/github-issue-creator",
+ "raw_url": "https://raw.githubusercontent.com/alex-ilgayev/MCPSpy/main/.claude/skills/github-issue-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

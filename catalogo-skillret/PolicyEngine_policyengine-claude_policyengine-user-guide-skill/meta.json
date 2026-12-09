@@ -1,0 +1,15 @@
+{
+ "id": "83c09c8d-85be-49af-a0ea-ed93878133c4",
+ "name": "policyengine-user-guide",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-user-guide-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/documentation/policyengine-user-guide-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/documentation/policyengine-user-guide-skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

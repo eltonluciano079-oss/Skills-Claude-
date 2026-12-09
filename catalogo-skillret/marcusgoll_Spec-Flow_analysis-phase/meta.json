@@ -1,0 +1,15 @@
+{
+ "id": "fd8b75c3-0c9f-44c0-991a-1f0a7b578910",
+ "name": "analysis-phase",
+ "namespace": "@marcusgoll/Spec-Flow/analysis-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.codex/skills/analysis-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.codex/skills/analysis-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

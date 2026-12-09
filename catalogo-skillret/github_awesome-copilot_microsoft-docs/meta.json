@@ -1,0 +1,15 @@
+{
+ "id": "d34afe39-b9fb-4358-8976-2e723c322212",
+ "name": "microsoft-docs",
+ "namespace": "@github/awesome-copilot/microsoft-docs",
+ "author": "github",
+ "license": "mit",
+ "repo": "github/awesome-copilot",
+ "source_url": "https://github.com/github/awesome-copilot/tree/main/skills/microsoft-docs",
+ "raw_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/microsoft-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

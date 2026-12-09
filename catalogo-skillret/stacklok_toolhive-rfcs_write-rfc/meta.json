@@ -1,0 +1,15 @@
+{
+ "id": "3145b85e-0de3-4057-8be4-a723c937e1f4",
+ "name": "write-rfc",
+ "namespace": "@stacklok/toolhive-rfcs/write-rfc",
+ "author": "stacklok",
+ "license": "apache-2.0",
+ "repo": "stacklok/toolhive-rfcs",
+ "source_url": "https://github.com/stacklok/toolhive-rfcs/tree/main/.claude/skills/write-rfc",
+ "raw_url": "https://raw.githubusercontent.com/stacklok/toolhive-rfcs/main/.claude/skills/write-rfc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

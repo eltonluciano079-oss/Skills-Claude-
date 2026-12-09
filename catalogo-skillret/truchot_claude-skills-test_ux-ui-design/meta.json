@@ -1,0 +1,15 @@
+{
+ "id": "7ec58522-b120-4b2d-bca7-3dd5b336d14e",
+ "name": "ux-ui-design",
+ "namespace": "@truchot/claude-skills-test/ux-ui-design",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/skills/ux-ui-design",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/skills/ux-ui-design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

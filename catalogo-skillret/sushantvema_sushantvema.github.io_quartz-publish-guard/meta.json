@@ -1,0 +1,15 @@
+{
+ "id": "140bad13-ce5c-4936-8b03-5a90f4072351",
+ "name": "quartz-publish-guard",
+ "namespace": "@sushantvema/sushantvema.github.io/quartz-publish-guard",
+ "author": "sushantvema",
+ "license": "mit",
+ "repo": "sushantvema/sushantvema.github.io",
+ "source_url": "https://github.com/sushantvema/sushantvema.github.io/tree/v4/.claude/skills/quartz-publish-guard",
+ "raw_url": "https://raw.githubusercontent.com/sushantvema/sushantvema.github.io/v4/.claude/skills/quartz-publish-guard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

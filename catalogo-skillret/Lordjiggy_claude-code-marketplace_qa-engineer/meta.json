@@ -1,0 +1,15 @@
+{
+ "id": "fcfbd277-062b-4e51-ab3b-fc497038caf0",
+ "name": "qa-engineer",
+ "namespace": "@Lordjiggy/claude-code-marketplace/qa-engineer",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/agents/qa-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/agents/qa-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

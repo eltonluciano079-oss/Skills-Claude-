@@ -1,0 +1,15 @@
+{
+ "id": "2a6059b2-4513-4b67-98f4-a45d3b1fe416",
+ "name": "code-review-request",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/code-review-request",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/code-review-request",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/code-review-request/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

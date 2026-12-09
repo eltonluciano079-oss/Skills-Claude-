@@ -1,0 +1,15 @@
+{
+ "id": "0a7b62bb-267a-476a-96f0-7e4512341401",
+ "name": "minimal-example",
+ "namespace": "@jbabin91/super-claude/minimal-skill",
+ "author": "jbabin91",
+ "license": "mit",
+ "repo": "jbabin91/super-claude",
+ "source_url": "https://github.com/jbabin91/super-claude/tree/main/examples/minimal-skill",
+ "raw_url": "https://raw.githubusercontent.com/jbabin91/super-claude/main/examples/minimal-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

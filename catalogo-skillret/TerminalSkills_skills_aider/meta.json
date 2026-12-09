@@ -1,0 +1,15 @@
+{
+ "id": "fc825331-2fd6-4c49-beec-41e324be15c1",
+ "name": "aider",
+ "namespace": "@TerminalSkills/skills/aider",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/aider",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/aider/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

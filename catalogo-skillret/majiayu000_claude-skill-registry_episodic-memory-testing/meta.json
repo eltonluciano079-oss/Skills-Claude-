@@ -1,0 +1,15 @@
+{
+ "id": "4bd27f06-72b6-4ea5-8508-94104b6db7a5",
+ "name": "episodic-memory-testing",
+ "namespace": "@majiayu000/claude-skill-registry/episodic-memory-testing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/episodic-memory-testing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/episodic-memory-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "ai_agents"
+}

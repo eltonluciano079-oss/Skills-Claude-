@@ -1,0 +1,15 @@
+{
+ "id": "b8a5da51-078d-464b-b8fb-b22a8f3f1807",
+ "name": "generate-e2e-test",
+ "namespace": "@colinmollenhour/dotfiles/generate-e2e-test",
+ "author": "colinmollenhour",
+ "license": "apache-2.0",
+ "repo": "colinmollenhour/dotfiles",
+ "source_url": "https://github.com/colinmollenhour/dotfiles/tree/main/.claude/skills/generate-e2e-test",
+ "raw_url": "https://raw.githubusercontent.com/colinmollenhour/dotfiles/main/.claude/skills/generate-e2e-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

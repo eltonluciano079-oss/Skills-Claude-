@@ -1,0 +1,15 @@
+{
+ "id": "0bddb0bf-6b79-47af-b4ee-11835094f6d0",
+ "name": "analyze-function",
+ "namespace": "@majiayu000/claude-skill-registry/analyze-function",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/analyze-function",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/analyze-function/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

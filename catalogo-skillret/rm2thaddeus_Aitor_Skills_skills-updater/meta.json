@@ -1,0 +1,15 @@
+{
+ "id": "ec63fa17-24c4-4ebd-91dc-cad10ae394b2",
+ "name": "skills-updater",
+ "namespace": "@rm2thaddeus/Aitor_Skills/skills-updater",
+ "author": "rm2thaddeus",
+ "license": "mit",
+ "repo": "rm2thaddeus/Aitor_Skills",
+ "source_url": "https://github.com/rm2thaddeus/Aitor_Skills/tree/main/skills-updater",
+ "raw_url": "https://raw.githubusercontent.com/rm2thaddeus/Aitor_Skills/main/skills-updater/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

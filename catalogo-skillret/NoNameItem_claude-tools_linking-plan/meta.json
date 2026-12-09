@@ -1,0 +1,15 @@
+{
+ "id": "853fc57e-1c59-4a75-8827-23b82d6fef1c",
+ "name": "linking-plan",
+ "namespace": "@NoNameItem/claude-tools/linking-plan",
+ "author": "NoNameItem",
+ "license": "mit",
+ "repo": "NoNameItem/claude-tools",
+ "source_url": "https://github.com/NoNameItem/claude-tools/tree/master/plugins/flow/skills/linking-plan",
+ "raw_url": "https://raw.githubusercontent.com/NoNameItem/claude-tools/master/plugins/flow/skills/linking-plan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

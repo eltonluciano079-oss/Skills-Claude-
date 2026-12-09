@@ -1,0 +1,15 @@
+{
+ "id": "0a2394b8-f2d2-4b35-99e8-9807871826b1",
+ "name": "adapter-factory",
+ "namespace": "@blueman82/ai-counsel/adapter-factory",
+ "author": "blueman82",
+ "license": "mit",
+ "repo": "blueman82/ai-counsel",
+ "source_url": "https://github.com/blueman82/ai-counsel/tree/main/.claude/skills/adapter-factory",
+ "raw_url": "https://raw.githubusercontent.com/blueman82/ai-counsel/main/.claude/skills/adapter-factory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

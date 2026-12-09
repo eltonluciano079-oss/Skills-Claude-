@@ -1,0 +1,15 @@
+{
+ "id": "2794c6a0-33f7-4ddb-8405-d52059a304dd",
+ "name": "template-skill",
+ "namespace": "@feiskyer/koder/template-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/koder",
+ "source_url": "https://github.com/feiskyer/koder/tree/main/tests/fixtures/skills/template-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/koder/main/tests/fixtures/skills/template-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

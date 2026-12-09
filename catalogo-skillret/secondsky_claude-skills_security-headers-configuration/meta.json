@@ -1,0 +1,15 @@
+{
+ "id": "2ad55f98-37bb-4c06-935a-c2dbd94ffb6d",
+ "name": "security-headers-configuration",
+ "namespace": "@secondsky/claude-skills/security-headers-configuration",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/security-headers-configuration/skills/security-headers-configuration",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/security-headers-configuration/skills/security-headers-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

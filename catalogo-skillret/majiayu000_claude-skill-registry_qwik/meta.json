@@ -1,0 +1,15 @@
+{
+ "id": "403fc5ca-6039-49e1-b7d9-14bf0b27568c",
+ "name": "qwik",
+ "namespace": "@majiayu000/claude-skill-registry/qwik",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/qwik",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/qwik/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

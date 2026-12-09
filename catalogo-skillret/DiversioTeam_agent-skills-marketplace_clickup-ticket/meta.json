@@ -1,0 +1,15 @@
+{
+ "id": "e0fbc829-660d-42e1-a417-5a4e5c8baff9",
+ "name": "clickup-ticket",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/clickup-ticket",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/clickup-ticket/skills/clickup-ticket",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/clickup-ticket/skills/clickup-ticket/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

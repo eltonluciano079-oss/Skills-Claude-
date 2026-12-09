@@ -1,0 +1,15 @@
+{
+ "id": "840a6c65-efb1-4f05-9d13-98d644481f6d",
+ "name": "traceability",
+ "namespace": "@Smith-Happens/xlightsfpptester/traceability",
+ "author": "Smith-Happens",
+ "license": "mit",
+ "repo": "Smith-Happens/xlightsfpptester",
+ "source_url": "https://github.com/Smith-Happens/xlightsfpptester/tree/claude/create-new-codebase-cIo6g/skills/traceability",
+ "raw_url": "https://raw.githubusercontent.com/Smith-Happens/xlightsfpptester/claude/create-new-codebase-cIo6g/skills/traceability/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

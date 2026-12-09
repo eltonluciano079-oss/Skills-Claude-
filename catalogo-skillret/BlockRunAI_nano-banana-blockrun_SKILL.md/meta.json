@@ -1,0 +1,15 @@
+{
+ "id": "beba8b3a-a66a-4b28-8ff8-9ab2c526d875",
+ "name": "nano-banana-blockrun",
+ "namespace": "@BlockRunAI/nano-banana-blockrun/SKILL.md",
+ "author": "BlockRunAI",
+ "license": "apache-2.0",
+ "repo": "BlockRunAI/nano-banana-blockrun",
+ "source_url": "https://github.com/BlockRunAI/nano-banana-blockrun/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/BlockRunAI/nano-banana-blockrun/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

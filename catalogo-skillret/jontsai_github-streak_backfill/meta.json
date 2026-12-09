@@ -1,0 +1,15 @@
+{
+ "id": "38bb32ff-2922-4800-b349-8c1d83fd00f9",
+ "name": "backfill",
+ "namespace": "@jontsai/github-streak/backfill",
+ "author": "jontsai",
+ "license": "mit",
+ "repo": "jontsai/github-streak",
+ "source_url": "https://github.com/jontsai/github-streak/tree/master/.claude/skills/backfill",
+ "raw_url": "https://raw.githubusercontent.com/jontsai/github-streak/master/.claude/skills/backfill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

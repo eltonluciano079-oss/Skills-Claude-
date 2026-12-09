@@ -1,0 +1,15 @@
+{
+ "id": "2d8e921e-a722-45ae-ab7b-10ade23c36b7",
+ "name": "secops-hunt",
+ "namespace": "@google/mcp-security/hunt",
+ "author": "google",
+ "license": "apache-2.0",
+ "repo": "google/mcp-security",
+ "source_url": "https://github.com/google/mcp-security/tree/main/extensions/google-secops/skills/hunt",
+ "raw_url": "https://raw.githubusercontent.com/google/mcp-security/main/extensions/google-secops/skills/hunt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

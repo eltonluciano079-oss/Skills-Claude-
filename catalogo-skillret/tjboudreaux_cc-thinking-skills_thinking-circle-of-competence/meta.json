@@ -1,0 +1,15 @@
+{
+ "id": "83b525e9-0c7e-4f58-9ad7-4ab0a4b71ae4",
+ "name": "thinking-circle-of-competence",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-circle-of-competence",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-circle-of-competence",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-circle-of-competence/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

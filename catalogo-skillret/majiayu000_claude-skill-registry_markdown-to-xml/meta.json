@@ -1,0 +1,15 @@
+{
+ "id": "3ad1cfe8-29de-4e37-8ac6-68d5b42b92a4",
+ "name": "markdown-to-xml",
+ "namespace": "@majiayu000/claude-skill-registry/markdown-to-xml",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/markdown-to-xml",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/markdown-to-xml/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

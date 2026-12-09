@@ -1,0 +1,15 @@
+{
+ "id": "49282a3c-c75c-40af-baaf-9f8df4d8a6ca",
+ "name": "financial-model-architect",
+ "namespace": "@majiayu000/claude-skill-registry/financial-model-architect",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/financial-model-architect",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/financial-model-architect/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

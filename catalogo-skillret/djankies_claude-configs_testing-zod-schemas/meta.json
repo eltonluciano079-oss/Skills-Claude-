@@ -1,0 +1,15 @@
+{
+ "id": "f925f17d-727a-44b1-97b0-981a4cf60966",
+ "name": "testing-zod-schemas",
+ "namespace": "@djankies/claude-configs/testing-zod-schemas",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/zod-4/skills/testing-zod-schemas",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/zod-4/skills/testing-zod-schemas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

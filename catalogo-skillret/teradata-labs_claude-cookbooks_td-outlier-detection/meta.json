@@ -1,0 +1,15 @@
+{
+ "id": "5d645816-6e73-4222-8c64-5ec6f08af455",
+ "name": "td-outlier-detection",
+ "namespace": "@teradata-labs/claude-cookbooks/td-outlier-detection",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-outlier-detection",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-outlier-detection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

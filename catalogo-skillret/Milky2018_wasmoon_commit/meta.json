@@ -1,0 +1,15 @@
+{
+ "id": "ba81c3ec-2b5f-46a6-8cde-fd68d5301962",
+ "name": "commit",
+ "namespace": "@Milky2018/wasmoon/commit",
+ "author": "Milky2018",
+ "license": "apache-2.0",
+ "repo": "Milky2018/wasmoon",
+ "source_url": "https://github.com/Milky2018/wasmoon/tree/main/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/Milky2018/wasmoon/main/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

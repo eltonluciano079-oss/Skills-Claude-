@@ -1,0 +1,15 @@
+{
+ "id": "f2fee6b7-5351-4c9b-9c0e-44d8e43dc64e",
+ "name": "llms-txt-support",
+ "namespace": "@majiayu000/claude-skill-registry/llms-txt-support",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/llms-txt-support",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/llms-txt-support/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

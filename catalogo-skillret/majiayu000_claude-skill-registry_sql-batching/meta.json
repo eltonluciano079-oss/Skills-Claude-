@@ -1,0 +1,15 @@
+{
+ "id": "c1899cd7-308c-41b8-b859-7117c9c2535f",
+ "name": "sql-batching",
+ "namespace": "@majiayu000/claude-skill-registry/sql-batching",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sql-batching",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sql-batching/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

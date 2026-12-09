@@ -1,0 +1,15 @@
+{
+ "id": "f0180c80-207c-45fb-a87c-78685b56b891",
+ "name": "color-tools",
+ "namespace": "@andronics/claude-plugin-css-pro/color-tools",
+ "author": "andronics",
+ "license": "mit",
+ "repo": "andronics/claude-plugin-css-pro",
+ "source_url": "https://github.com/andronics/claude-plugin-css-pro/tree/main/skills/color-tools",
+ "raw_url": "https://raw.githubusercontent.com/andronics/claude-plugin-css-pro/main/skills/color-tools/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

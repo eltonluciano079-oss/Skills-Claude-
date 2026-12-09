@@ -1,0 +1,15 @@
+{
+ "id": "8b38fea1-9764-4000-a042-53e07b34db2b",
+ "name": "arbtr-architectural-governance",
+ "namespace": "@adam-b-marsh/arbtr-claude-code-plugin/governance",
+ "author": "adam-b-marsh",
+ "license": "mit",
+ "repo": "adam-b-marsh/arbtr-claude-code-plugin",
+ "source_url": "https://github.com/adam-b-marsh/arbtr-claude-code-plugin/tree/main/plugins/arbtr/skills/governance",
+ "raw_url": "https://raw.githubusercontent.com/adam-b-marsh/arbtr-claude-code-plugin/main/plugins/arbtr/skills/governance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "34e844b8-dfe6-4d4d-bbac-fa19c06e2a7c",
+ "name": "unit-test-writer",
+ "namespace": "@matteocervelli/llms/unit-test-writer",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/unit-test-writer",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/unit-test-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

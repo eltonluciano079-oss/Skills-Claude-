@@ -1,0 +1,15 @@
+{
+ "id": "e827a3a6-a6f6-4962-9880-351992d38b32",
+ "name": "code-reviewer",
+ "namespace": "@Masked-Kunsiquat/crm-orbit2/code-reviewer",
+ "author": "Masked-Kunsiquat",
+ "license": "mit",
+ "repo": "Masked-Kunsiquat/crm-orbit2",
+ "source_url": "https://github.com/Masked-Kunsiquat/crm-orbit2/tree/master/.codex/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/Masked-Kunsiquat/crm-orbit2/master/.codex/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

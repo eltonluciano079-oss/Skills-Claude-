@@ -1,0 +1,15 @@
+{
+ "id": "1463f09e-4b66-481b-9f85-80b11d26166f",
+ "name": "agent-websocket-engineer",
+ "namespace": "@majiayu000/claude-skill-registry/agent-websocket-engineer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/agent-websocket-engineer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/agent-websocket-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

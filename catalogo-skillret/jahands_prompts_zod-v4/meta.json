@@ -1,0 +1,15 @@
+{
+ "id": "ebcff8ce-8b3c-48e2-9548-bbf90c7d0390",
+ "name": "zod-v4",
+ "namespace": "@jahands/prompts/zod-v4",
+ "author": "jahands",
+ "license": "mit",
+ "repo": "jahands/prompts",
+ "source_url": "https://github.com/jahands/prompts/tree/main/skills/zod-v4",
+ "raw_url": "https://raw.githubusercontent.com/jahands/prompts/main/skills/zod-v4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

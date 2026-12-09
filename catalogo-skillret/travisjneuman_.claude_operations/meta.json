@@ -1,0 +1,15 @@
+{
+ "id": "72fcfa1b-3d07-4801-abe4-aef94018b1b3",
+ "name": "operations",
+ "namespace": "@travisjneuman/.claude/operations",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/operations",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/operations/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

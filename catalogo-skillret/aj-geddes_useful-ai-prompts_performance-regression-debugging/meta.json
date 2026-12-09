@@ -1,0 +1,15 @@
+{
+ "id": "fcd48e09-a637-4782-a287-a9e130983344",
+ "name": "performance-regression-debugging",
+ "namespace": "@aj-geddes/useful-ai-prompts/performance-regression-debugging",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/performance-regression-debugging",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/performance-regression-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

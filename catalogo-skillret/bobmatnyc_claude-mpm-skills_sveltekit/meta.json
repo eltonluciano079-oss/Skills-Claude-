@@ -1,0 +1,15 @@
+{
+ "id": "e461789a-6b75-48a0-83ae-64f8e7a41b41",
+ "name": "sveltekit",
+ "namespace": "@bobmatnyc/claude-mpm-skills/sveltekit",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/sveltekit",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/sveltekit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

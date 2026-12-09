@@ -1,0 +1,15 @@
+{
+ "id": "68fabc61-910b-4dce-b19f-f013bf28cf75",
+ "name": "brainstorm",
+ "namespace": "@mguilarducci/vrau/brainstorm",
+ "author": "mguilarducci",
+ "license": "mit",
+ "repo": "mguilarducci/vrau",
+ "source_url": "https://github.com/mguilarducci/vrau/tree/main/skills/brainstorm",
+ "raw_url": "https://raw.githubusercontent.com/mguilarducci/vrau/main/skills/brainstorm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dbcbfd8a-534f-407f-a091-fd51e6313791",
+ "name": "powerpoint",
+ "namespace": "@Fergana-Labs/claude_agent_desktop/powerpoint",
+ "author": "Fergana-Labs",
+ "license": "mit",
+ "repo": "Fergana-Labs/claude_agent_desktop",
+ "source_url": "https://github.com/Fergana-Labs/claude_agent_desktop/tree/main/.claude/skills/powerpoint",
+ "raw_url": "https://raw.githubusercontent.com/Fergana-Labs/claude_agent_desktop/main/.claude/skills/powerpoint/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

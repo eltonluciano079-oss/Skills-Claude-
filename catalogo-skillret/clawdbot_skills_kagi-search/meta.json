@@ -1,0 +1,15 @@
+{
+ "id": "9bcfb453-1522-4bcf-812c-c760b5744f49",
+ "name": "kagi-search",
+ "namespace": "@clawdbot/skills/kagi-search",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/silversteez/kagi-search",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/silversteez/kagi-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

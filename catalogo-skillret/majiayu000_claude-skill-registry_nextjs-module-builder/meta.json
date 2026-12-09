@@ -1,0 +1,15 @@
+{
+ "id": "7b86c329-d4f2-4fa5-bc3c-2cabaa29a65c",
+ "name": "nextjs-module-builder",
+ "namespace": "@majiayu000/claude-skill-registry/nextjs-module-builder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/nextjs-module-builder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/nextjs-module-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

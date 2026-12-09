@@ -1,0 +1,15 @@
+{
+ "id": "0f3bdd9e-8ff6-451f-bbf3-eebc0b946605",
+ "name": "mashup",
+ "namespace": "@majiayu000/claude-skill-registry/mashup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/mashup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/mashup/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

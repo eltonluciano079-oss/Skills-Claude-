@@ -1,0 +1,15 @@
+{
+ "id": "b22f5a78-b315-4508-a6af-9d52e7425c49",
+ "name": "typescript-detector",
+ "namespace": "@alex-popov-tech/.dotfiles/typescript-detector",
+ "author": "alex-popov-tech",
+ "license": "mit",
+ "repo": "alex-popov-tech/.dotfiles",
+ "source_url": "https://github.com/alex-popov-tech/.dotfiles/tree/master/claude/.claude/skills/typescript-detector",
+ "raw_url": "https://raw.githubusercontent.com/alex-popov-tech/.dotfiles/master/claude/.claude/skills/typescript-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

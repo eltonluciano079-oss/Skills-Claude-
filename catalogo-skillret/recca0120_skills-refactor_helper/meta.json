@@ -1,0 +1,15 @@
+{
+ "id": "f6efd0ef-7579-4a96-8f87-026caa2f3618",
+ "name": "claude-helper",
+ "namespace": "@recca0120/skills-refactor/helper",
+ "author": "recca0120",
+ "license": "mit",
+ "repo": "recca0120/skills-refactor",
+ "source_url": "https://github.com/recca0120/skills-refactor/tree/main/examples/sample-skills/helper",
+ "raw_url": "https://raw.githubusercontent.com/recca0120/skills-refactor/main/examples/sample-skills/helper/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

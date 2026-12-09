@@ -1,0 +1,15 @@
+{
+ "id": "9e28d2e9-1562-491c-ae76-ccc1769f16d9",
+ "name": "human-in-the-loop",
+ "namespace": "@nexus-labs-automation/agent-observability/human-in-the-loop",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/human-in-the-loop",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/human-in-the-loop/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

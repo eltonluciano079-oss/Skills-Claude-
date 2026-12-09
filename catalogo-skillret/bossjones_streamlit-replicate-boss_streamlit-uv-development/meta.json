@@ -1,0 +1,15 @@
+{
+ "id": "9ef6c8e1-1d42-4b2b-9852-b65f432d9c79",
+ "name": "streamlit-uv-development",
+ "namespace": "@bossjones/streamlit-replicate-boss/streamlit-uv-development",
+ "author": "bossjones",
+ "license": "mit",
+ "repo": "bossjones/streamlit-replicate-boss",
+ "source_url": "https://github.com/bossjones/streamlit-replicate-boss/tree/main/.claude/skills/streamlit-uv-development",
+ "raw_url": "https://raw.githubusercontent.com/bossjones/streamlit-replicate-boss/main/.claude/skills/streamlit-uv-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

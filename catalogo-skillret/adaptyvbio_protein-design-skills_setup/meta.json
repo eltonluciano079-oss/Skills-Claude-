@@ -1,0 +1,15 @@
+{
+ "id": "9f235ca2-5843-40ab-abce-c43903f663a4",
+ "name": "setup",
+ "namespace": "@adaptyvbio/protein-design-skills/setup",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/setup",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

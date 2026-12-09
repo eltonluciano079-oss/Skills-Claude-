@@ -1,0 +1,15 @@
+{
+ "id": "894edf5b-1bea-46c0-a3a1-2c84fe103373",
+ "name": "chatgpt-app-builder",
+ "namespace": "@BayramAnnakov/chatgpt-app-skill/chatgpt-app-builder",
+ "author": "BayramAnnakov",
+ "license": "mit",
+ "repo": "BayramAnnakov/chatgpt-app-skill",
+ "source_url": "https://github.com/BayramAnnakov/chatgpt-app-skill/tree/main/chatgpt-app-builder",
+ "raw_url": "https://raw.githubusercontent.com/BayramAnnakov/chatgpt-app-skill/main/chatgpt-app-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

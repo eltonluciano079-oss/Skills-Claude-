@@ -1,0 +1,15 @@
+{
+ "id": "fba504c9-e61b-4722-b788-cd17470388e7",
+ "name": "gitlab-ci-debugger",
+ "namespace": "@mprpic/claude-gitlab-tools/gitlab-ci-debugger",
+ "author": "mprpic",
+ "license": "mit",
+ "repo": "mprpic/claude-gitlab-tools",
+ "source_url": "https://github.com/mprpic/claude-gitlab-tools/tree/main/skills/gitlab-ci-debugger",
+ "raw_url": "https://raw.githubusercontent.com/mprpic/claude-gitlab-tools/main/skills/gitlab-ci-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

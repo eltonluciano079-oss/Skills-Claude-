@@ -1,0 +1,15 @@
+{
+ "id": "f8babd22-9a41-4944-8956-a8d68dd66e6c",
+ "name": "Figma to Streamlit Component",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/figma-to-component",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/design/figma-to-component",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/design/figma-to-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

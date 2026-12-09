@@ -1,0 +1,15 @@
+{
+ "id": "8d14bbcc-436b-462d-ae88-f14f62373fae",
+ "name": "openssf-scorecard-achievement-guide",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/openssf-scorecard-achievement-guide",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/openssf-scorecard-achievement-guide",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/openssf-scorecard-achievement-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "460b164a-4477-42f1-a9aa-a515df97956f",
+ "name": "svelte-testing",
+ "namespace": "@spences10/sveltest/svelte-testing",
+ "author": "spences10",
+ "license": "mit",
+ "repo": "spences10/sveltest",
+ "source_url": "https://github.com/spences10/sveltest/tree/main/.claude/skills/svelte-testing",
+ "raw_url": "https://raw.githubusercontent.com/spences10/sveltest/main/.claude/skills/svelte-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

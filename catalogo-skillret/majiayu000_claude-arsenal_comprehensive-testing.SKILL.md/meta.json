@@ -1,0 +1,15 @@
+{
+ "id": "a29889d2-9de6-4ee1-878a-8505ddb097b1",
+ "name": "comprehensive-testing",
+ "namespace": "@majiayu000/claude-arsenal/comprehensive-testing.SKILL.md",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/comprehensive-testing.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/comprehensive-testing.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

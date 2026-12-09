@@ -1,0 +1,15 @@
+{
+ "id": "325fb112-cf30-436b-a071-4e7eccbeeca6",
+ "name": "gh",
+ "namespace": "@plurigrid/asi/gh",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/gh",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/gh/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

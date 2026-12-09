@@ -1,0 +1,15 @@
+{
+ "id": "53a85d64-3202-44eb-84c8-80f93d3bcef4",
+ "name": "handoff",
+ "namespace": "@steveyegge/beads/handoff",
+ "author": "steveyegge",
+ "license": "mit",
+ "repo": "steveyegge/beads",
+ "source_url": "https://github.com/steveyegge/beads/tree/main/.claude/skills/handoff",
+ "raw_url": "https://raw.githubusercontent.com/steveyegge/beads/main/.claude/skills/handoff/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

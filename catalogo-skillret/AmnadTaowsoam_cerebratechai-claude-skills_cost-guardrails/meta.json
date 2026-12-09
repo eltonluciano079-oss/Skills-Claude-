@@ -1,0 +1,15 @@
+{
+ "id": "0a356f28-ba74-4709-8ca8-9d71add06bf0",
+ "name": "Cost Guardrails",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/cost-guardrails",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/42-cost-engineering/cost-guardrails",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/42-cost-engineering/cost-guardrails/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

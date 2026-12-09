@@ -1,0 +1,15 @@
+{
+ "id": "6bd30457-118d-4c7d-82d6-cbc9930c45d3",
+ "name": "project-initialization-phase",
+ "namespace": "@marcusgoll/Spec-Flow/project-initialization-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.codex/skills/project-initialization-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.codex/skills/project-initialization-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

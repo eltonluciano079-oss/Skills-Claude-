@@ -1,0 +1,15 @@
+{
+ "id": "1861bdac-6a59-4abb-a96d-fc44c1e55a20",
+ "name": "axiom-ios-ai",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-ai",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-ai",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

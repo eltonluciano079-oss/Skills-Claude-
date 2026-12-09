@@ -1,0 +1,15 @@
+{
+ "id": "abd6d987-8e99-4c04-85cb-2e8a92e10532",
+ "name": "cr-local",
+ "namespace": "@ThrownLemon/claude-code-plugins/cr-local",
+ "author": "ThrownLemon",
+ "license": "mit",
+ "repo": "ThrownLemon/claude-code-plugins",
+ "source_url": "https://github.com/ThrownLemon/claude-code-plugins/tree/main/plugins/coderabbit/skills/cr-local",
+ "raw_url": "https://raw.githubusercontent.com/ThrownLemon/claude-code-plugins/main/plugins/coderabbit/skills/cr-local/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

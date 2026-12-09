@@ -1,0 +1,15 @@
+{
+ "id": "1a764220-ff06-4a26-b868-5d1520a38cb7",
+ "name": "comment-cleanup",
+ "namespace": "@motlin/claude-code-plugins/comment-cleanup",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/code/skills/comment-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/code/skills/comment-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

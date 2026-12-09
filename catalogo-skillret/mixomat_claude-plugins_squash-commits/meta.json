@@ -1,0 +1,15 @@
+{
+ "id": "ba134860-0ad4-4d02-ad2c-faece01f1672",
+ "name": "squash-commits",
+ "namespace": "@mixomat/claude-plugins/squash-commits",
+ "author": "mixomat",
+ "license": "mit",
+ "repo": "mixomat/claude-plugins",
+ "source_url": "https://github.com/mixomat/claude-plugins/tree/main/plugins/git-workflow/skills/squash-commits",
+ "raw_url": "https://raw.githubusercontent.com/mixomat/claude-plugins/main/plugins/git-workflow/skills/squash-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

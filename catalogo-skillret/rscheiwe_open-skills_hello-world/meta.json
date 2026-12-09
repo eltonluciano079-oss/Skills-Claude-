@@ -1,0 +1,15 @@
+{
+ "id": "4614f9d4-ec5d-4105-a144-1498bcaf9a98",
+ "name": "hello_world",
+ "namespace": "@rscheiwe/open-skills/hello-world",
+ "author": "rscheiwe",
+ "license": "mit",
+ "repo": "rscheiwe/open-skills",
+ "source_url": "https://github.com/rscheiwe/open-skills/tree/main/examples/hello-world",
+ "raw_url": "https://raw.githubusercontent.com/rscheiwe/open-skills/main/examples/hello-world/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

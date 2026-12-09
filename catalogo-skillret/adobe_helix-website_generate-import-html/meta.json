@@ -1,0 +1,15 @@
+{
+ "id": "09c04513-f669-45de-817f-5c3b39f7404c",
+ "name": "generate-import-html",
+ "namespace": "@adobe/helix-website/generate-import-html",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/generate-import-html",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/generate-import-html/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

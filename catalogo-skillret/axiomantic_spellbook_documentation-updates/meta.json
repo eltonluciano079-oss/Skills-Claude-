@@ -1,0 +1,15 @@
+{
+ "id": "eb534072-1e60-480f-88ab-50bbde547318",
+ "name": "documentation-updates",
+ "namespace": "@axiomantic/spellbook/documentation-updates",
+ "author": "axiomantic",
+ "license": "mit",
+ "repo": "axiomantic/spellbook",
+ "source_url": "https://github.com/axiomantic/spellbook/tree/main/.claude/skills/documentation-updates",
+ "raw_url": "https://raw.githubusercontent.com/axiomantic/spellbook/main/.claude/skills/documentation-updates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

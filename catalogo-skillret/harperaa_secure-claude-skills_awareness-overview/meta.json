@@ -1,0 +1,15 @@
+{
+ "id": "5ab026b7-d052-4093-b15b-3d7549c24752",
+ "name": "vibe-coding-security-awareness-overview",
+ "namespace": "@harperaa/secure-claude-skills/awareness-overview",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-awareness/awareness-overview",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-awareness/awareness-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

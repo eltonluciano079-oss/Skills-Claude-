@@ -1,0 +1,15 @@
+{
+ "id": "5e2bb0ab-2635-4cd4-9548-3f05589abb62",
+ "name": "tdd-red-phase",
+ "namespace": "@pagerguild/guilde-plugins/tdd-red-phase",
+ "author": "pagerguild",
+ "license": "mit",
+ "repo": "pagerguild/guilde-plugins",
+ "source_url": "https://github.com/pagerguild/guilde-plugins/tree/main/plugins/tdd-automation/skills/tdd-red-phase",
+ "raw_url": "https://raw.githubusercontent.com/pagerguild/guilde-plugins/main/plugins/tdd-automation/skills/tdd-red-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cbb8745e-64d2-4fe4-8f99-dd61481bc050",
+ "name": "lorcana-test-generation",
+ "namespace": "@TheCardGoat/tcg-engines/lorcana-test-generation",
+ "author": "TheCardGoat",
+ "license": "mit",
+ "repo": "TheCardGoat/tcg-engines",
+ "source_url": "https://github.com/TheCardGoat/tcg-engines/tree/main/.claude/skills/lorcana-test-generation",
+ "raw_url": "https://raw.githubusercontent.com/TheCardGoat/tcg-engines/main/.claude/skills/lorcana-test-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

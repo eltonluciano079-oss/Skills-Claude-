@@ -1,0 +1,15 @@
+{
+ "id": "ccd88018-bbe9-4537-bfd1-270a6d890cdf",
+ "name": "code-philosophy",
+ "namespace": "@kdcokenny/opencode-workspace/code-philosophy",
+ "author": "kdcokenny",
+ "license": "mit",
+ "repo": "kdcokenny/opencode-workspace",
+ "source_url": "https://github.com/kdcokenny/opencode-workspace/tree/main/src/skill/code-philosophy",
+ "raw_url": "https://raw.githubusercontent.com/kdcokenny/opencode-workspace/main/src/skill/code-philosophy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

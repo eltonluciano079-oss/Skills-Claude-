@@ -1,0 +1,15 @@
+{
+ "id": "85ea5b1a-714d-4fa9-9dd1-dd2acc350761",
+ "name": "airtable",
+ "namespace": "@TerminalSkills/skills/airtable",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/airtable",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/airtable/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a28b8ee3-5eea-40ae-8b12-01cfae2e11e8",
+ "name": "memory",
+ "namespace": "@julwrites/agent-harness/memory",
+ "author": "julwrites",
+ "license": "mit",
+ "repo": "julwrites/agent-harness",
+ "source_url": "https://github.com/julwrites/agent-harness/tree/main/.claude/skills/memory",
+ "raw_url": "https://raw.githubusercontent.com/julwrites/agent-harness/main/.claude/skills/memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

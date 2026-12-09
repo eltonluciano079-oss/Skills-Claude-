@@ -1,0 +1,15 @@
+{
+ "id": "083622e1-1a0a-4f97-8836-701b1c4c0c8f",
+ "name": "fix-lint",
+ "namespace": "@majiayu000/claude-skill-registry/fix-lint",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/fix-lint",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/fix-lint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

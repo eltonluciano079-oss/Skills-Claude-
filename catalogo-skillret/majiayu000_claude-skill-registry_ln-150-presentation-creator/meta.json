@@ -1,0 +1,15 @@
+{
+ "id": "75de8211-9d71-4ea3-baad-e43909dcec4c",
+ "name": "ln-150-presentation-creator",
+ "namespace": "@majiayu000/claude-skill-registry/ln-150-presentation-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ln-150-presentation-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ln-150-presentation-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "df0b7748-1f5a-4577-a3e9-0080793ab656",
+ "name": "pinpoint",
+ "namespace": "@ncssm-robotics/ftc-claude/pinpoint",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/plugins/pinpoint/skills/pinpoint",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/plugins/pinpoint/skills/pinpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "systems"
+}

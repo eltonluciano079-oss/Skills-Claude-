@@ -1,0 +1,15 @@
+{
+ "id": "1d44bfda-ddf6-4982-9e47-00ece89870c4",
+ "name": "standalone-service",
+ "namespace": "@juanre/pgdbm/standalone-service",
+ "author": "juanre",
+ "license": "mit",
+ "repo": "juanre/pgdbm",
+ "source_url": "https://github.com/juanre/pgdbm/tree/main/skills/standalone-service",
+ "raw_url": "https://raw.githubusercontent.com/juanre/pgdbm/main/skills/standalone-service/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

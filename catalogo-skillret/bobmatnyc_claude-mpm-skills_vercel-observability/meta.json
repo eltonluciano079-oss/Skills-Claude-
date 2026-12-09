@@ -1,0 +1,15 @@
+{
+ "id": "5a9b2b39-fe36-490f-b537-d459eca14bae",
+ "name": "vercel-observability",
+ "namespace": "@bobmatnyc/claude-mpm-skills/vercel-observability",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/platforms/deployment/vercel-observability",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/platforms/deployment/vercel-observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1b534e8e-ff27-40d9-a942-8ac742d9c456",
+ "name": "Schema Drift Handling",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/schema-drift-handling",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/43-data-reliability/schema-drift-handling",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/43-data-reliability/schema-drift-handling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

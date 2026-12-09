@@ -1,0 +1,15 @@
+{
+ "id": "9b173871-f7e4-46ca-8b8c-1c707103784b",
+ "name": "conductor-setup",
+ "namespace": "@rmyndharis/antigravity-skills/conductor-setup",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/conductor-setup",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/conductor-setup/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

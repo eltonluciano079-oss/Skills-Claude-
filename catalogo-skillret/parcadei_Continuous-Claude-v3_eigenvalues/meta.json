@@ -1,0 +1,15 @@
+{
+ "id": "a62008fe-348e-4d6e-8664-32b345373104",
+ "name": "eigenvalues",
+ "namespace": "@parcadei/Continuous-Claude-v3/eigenvalues",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/linear-algebra/eigenvalues",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/linear-algebra/eigenvalues/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

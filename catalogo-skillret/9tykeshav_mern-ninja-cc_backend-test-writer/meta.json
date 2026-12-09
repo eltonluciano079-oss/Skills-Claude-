@@ -1,0 +1,15 @@
+{
+ "id": "07582e78-01c1-482c-b6ec-3d60fae0ea47",
+ "name": "backend-test-writer",
+ "namespace": "@9tykeshav/mern-ninja-cc/backend-test-writer",
+ "author": "9tykeshav",
+ "license": "mit",
+ "repo": "9tykeshav/mern-ninja-cc",
+ "source_url": "https://github.com/9tykeshav/mern-ninja-cc/tree/main/skills/backend-test-writer",
+ "raw_url": "https://raw.githubusercontent.com/9tykeshav/mern-ninja-cc/main/skills/backend-test-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

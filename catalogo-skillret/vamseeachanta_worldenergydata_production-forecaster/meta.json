@@ -1,0 +1,15 @@
+{
+ "id": "5df72fd9-de1d-40cd-ad1e-96d0b9f36316",
+ "name": "production-forecaster",
+ "namespace": "@vamseeachanta/worldenergydata/production-forecaster",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/production-forecaster",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/production-forecaster/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

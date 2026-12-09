@@ -1,0 +1,15 @@
+{
+ "id": "42f838aa-0d3a-42ef-b69b-fd23593dd18c",
+ "name": "thinking-cynefin",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-cynefin",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-cynefin",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-cynefin/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

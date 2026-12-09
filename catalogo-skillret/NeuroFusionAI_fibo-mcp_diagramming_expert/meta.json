@@ -1,0 +1,15 @@
+{
+ "id": "c349d963-e69f-40ba-ba94-64e3302d4d23",
+ "name": "diagramming-expert",
+ "namespace": "@NeuroFusionAI/fibo-mcp/diagramming_expert",
+ "author": "NeuroFusionAI",
+ "license": "mit",
+ "repo": "NeuroFusionAI/fibo-mcp",
+ "source_url": "https://github.com/NeuroFusionAI/fibo-mcp/tree/main/.claude/skills/diagramming_expert",
+ "raw_url": "https://raw.githubusercontent.com/NeuroFusionAI/fibo-mcp/main/.claude/skills/diagramming_expert/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

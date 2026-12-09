@@ -1,0 +1,15 @@
+{
+ "id": "3cf1a733-1ba0-422e-a65c-beaf0104eb26",
+ "name": "arch-draw",
+ "namespace": "@dddpaul/claude-skills/arch-draw",
+ "author": "dddpaul",
+ "license": "apache-2.0",
+ "repo": "dddpaul/claude-skills",
+ "source_url": "https://github.com/dddpaul/claude-skills/tree/master/arch-draw",
+ "raw_url": "https://raw.githubusercontent.com/dddpaul/claude-skills/master/arch-draw/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

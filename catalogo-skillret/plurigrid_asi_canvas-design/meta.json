@@ -1,0 +1,15 @@
+{
+ "id": "c32afdcb-6864-4c84-94f3-23b1c13667d4",
+ "name": "canvas-design",
+ "namespace": "@plurigrid/asi/canvas-design",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/canvas-design",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/canvas-design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

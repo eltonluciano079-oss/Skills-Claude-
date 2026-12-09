@@ -1,0 +1,15 @@
+{
+ "id": "ba84aee5-1ff2-4f27-a790-73bd90d77df3",
+ "name": "finding-agents",
+ "namespace": "@letta-ai/letta-code/finding-agents",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta-code",
+ "source_url": "https://github.com/letta-ai/letta-code/tree/main/src/skills/builtin/finding-agents",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta-code/main/src/skills/builtin/finding-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e1c82ec4-ed27-4874-99d9-8f5ead29cf9f",
+ "name": "session-analyzer",
+ "namespace": "@team-attention/plugins-for-claude-natives/session-analyzer",
+ "author": "team-attention",
+ "license": "mit",
+ "repo": "team-attention/plugins-for-claude-natives",
+ "source_url": "https://github.com/team-attention/plugins-for-claude-natives/tree/main/plugins/session-wrap/skills/session-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/team-attention/plugins-for-claude-natives/main/plugins/session-wrap/skills/session-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

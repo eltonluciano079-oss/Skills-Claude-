@@ -1,0 +1,15 @@
+{
+ "id": "c0d87198-b80a-4fa6-9740-328d0a12aa7a",
+ "name": "Worktree Feature Development",
+ "namespace": "@kadel/claude-plugins/worktree-feature",
+ "author": "kadel",
+ "license": "mit",
+ "repo": "kadel/claude-plugins",
+ "source_url": "https://github.com/kadel/claude-plugins/tree/main/plugins/worktree-feature/skills/worktree-feature",
+ "raw_url": "https://raw.githubusercontent.com/kadel/claude-plugins/main/plugins/worktree-feature/skills/worktree-feature/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

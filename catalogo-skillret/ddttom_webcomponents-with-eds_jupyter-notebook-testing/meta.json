@@ -1,0 +1,15 @@
+{
+ "id": "a6d76e2b-01bb-49ed-b8ac-04bf0086145b",
+ "name": "jupyter-notebook-testing",
+ "namespace": "@ddttom/webcomponents-with-eds/jupyter-notebook-testing",
+ "author": "ddttom",
+ "license": "mit",
+ "repo": "ddttom/webcomponents-with-eds",
+ "source_url": "https://github.com/ddttom/webcomponents-with-eds/tree/main/.claude/skills/jupyter-notebook-testing",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/webcomponents-with-eds/main/.claude/skills/jupyter-notebook-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

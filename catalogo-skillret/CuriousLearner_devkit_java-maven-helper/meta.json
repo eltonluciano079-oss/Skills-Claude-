@@ -1,0 +1,15 @@
+{
+ "id": "22b572a2-13d4-45f8-a238-ec1e62c082b4",
+ "name": "java-maven-helper",
+ "namespace": "@CuriousLearner/devkit/java-maven-helper",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/java-maven-helper",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/java-maven-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

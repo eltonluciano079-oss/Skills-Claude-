@@ -1,0 +1,15 @@
+{
+ "id": "10d150bb-ba48-42d5-9b8a-fcee17438651",
+ "name": "legacy-migration",
+ "namespace": "@majiayu000/claude-skill-registry/legacy-migration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/legacy-migration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/legacy-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

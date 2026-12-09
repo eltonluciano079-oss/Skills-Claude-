@@ -1,0 +1,15 @@
+{
+ "id": "76115371-ce16-4a22-a1be-311e442e3a3f",
+ "name": "xlsx",
+ "namespace": "@derekross/soapbox-flow/xlsx",
+ "author": "derekross",
+ "license": "mit",
+ "repo": "derekross/soapbox-flow",
+ "source_url": "https://github.com/derekross/soapbox-flow/tree/main/skills/xlsx",
+ "raw_url": "https://raw.githubusercontent.com/derekross/soapbox-flow/main/skills/xlsx/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

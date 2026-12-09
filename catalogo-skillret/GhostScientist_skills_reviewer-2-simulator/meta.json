@@ -1,0 +1,15 @@
+{
+ "id": "d830416c-4b13-42f4-8e2d-d7b8768c4254",
+ "name": "reviewer-2-simulator",
+ "namespace": "@GhostScientist/skills/reviewer-2-simulator",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/skills/reviewer-2-simulator",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/skills/reviewer-2-simulator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

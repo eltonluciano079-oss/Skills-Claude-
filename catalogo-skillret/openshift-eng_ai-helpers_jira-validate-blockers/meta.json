@@ -1,0 +1,15 @@
+{
+ "id": "728e0cd6-e075-4db3-ac4b-043019e610ab",
+ "name": "JIRA Release Blocker Validator",
+ "namespace": "@openshift-eng/ai-helpers/jira-validate-blockers",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/jira-validate-blockers",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/jira-validate-blockers/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

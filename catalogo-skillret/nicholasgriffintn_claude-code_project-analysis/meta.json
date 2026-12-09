@@ -1,0 +1,15 @@
+{
+ "id": "a0c2940a-4c7a-44f7-99d8-4d411a939bc3",
+ "name": "project-analysis",
+ "namespace": "@nicholasgriffintn/claude-code/project-analysis",
+ "author": "nicholasgriffintn",
+ "license": "apache-2.0",
+ "repo": "nicholasgriffintn/claude-code",
+ "source_url": "https://github.com/nicholasgriffintn/claude-code/tree/main/skills/project-analysis",
+ "raw_url": "https://raw.githubusercontent.com/nicholasgriffintn/claude-code/main/skills/project-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

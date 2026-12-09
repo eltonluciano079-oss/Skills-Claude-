@@ -1,0 +1,15 @@
+{
+ "id": "5c0fe12d-9259-4f8d-942f-358cf1c3c1fb",
+ "name": "n8n-security-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/n8n-security-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/n8n-security-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/n8n-security-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

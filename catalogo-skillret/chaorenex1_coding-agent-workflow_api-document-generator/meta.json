@@ -1,0 +1,15 @@
+{
+ "id": "d01a87de-3ca6-4833-aa05-61800bd1c9f4",
+ "name": "api-document-generator",
+ "namespace": "@chaorenex1/coding-agent-workflow/api-document-generator",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-agent-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-agent-workflow/tree/main/skills/api-document-generator",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-agent-workflow/main/skills/api-document-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

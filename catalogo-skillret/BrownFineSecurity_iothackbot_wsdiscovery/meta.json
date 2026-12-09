@@ -1,0 +1,15 @@
+{
+ "id": "d91e968e-91a9-478c-a1be-f115a1b68024",
+ "name": "wsdiscovery",
+ "namespace": "@BrownFineSecurity/iothackbot/wsdiscovery",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/wsdiscovery",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/wsdiscovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "search",
+ "primary_object": "infrastructure",
+ "domain": "security"
+}

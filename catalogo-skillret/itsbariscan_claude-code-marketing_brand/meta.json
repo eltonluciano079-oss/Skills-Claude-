@@ -1,0 +1,15 @@
+{
+ "id": "83299613-35ed-4074-8cb8-4bd9f3a69516",
+ "name": "brand",
+ "namespace": "@itsbariscan/claude-code-marketing/brand",
+ "author": "itsbariscan",
+ "license": "mit",
+ "repo": "itsbariscan/claude-code-marketing",
+ "source_url": "https://github.com/itsbariscan/claude-code-marketing/tree/main/skills/brand",
+ "raw_url": "https://raw.githubusercontent.com/itsbariscan/claude-code-marketing/main/skills/brand/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

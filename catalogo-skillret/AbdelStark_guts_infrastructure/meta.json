@@ -1,0 +1,15 @@
+{
+ "id": "4ad2eb28-1e21-474a-8fca-27b76f406155",
+ "name": "infrastructure",
+ "namespace": "@AbdelStark/guts/infrastructure",
+ "author": "AbdelStark",
+ "license": "apache-2.0",
+ "repo": "AbdelStark/guts",
+ "source_url": "https://github.com/AbdelStark/guts/tree/main/.claude/skills/infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/AbdelStark/guts/main/.claude/skills/infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

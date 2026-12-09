@@ -1,0 +1,15 @@
+{
+ "id": "1b8ca9f6-729c-4ac7-af60-173463718265",
+ "name": "npm-trustme",
+ "namespace": "@regenrek/npm-trustme/npm-trustme",
+ "author": "regenrek",
+ "license": "mit",
+ "repo": "regenrek/npm-trustme",
+ "source_url": "https://github.com/regenrek/npm-trustme/tree/main/.codex/skills/npm-trustme",
+ "raw_url": "https://raw.githubusercontent.com/regenrek/npm-trustme/main/.codex/skills/npm-trustme/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

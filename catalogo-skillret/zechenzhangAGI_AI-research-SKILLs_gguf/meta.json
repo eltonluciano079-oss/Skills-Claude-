@@ -1,0 +1,15 @@
+{
+ "id": "49a2188e-aa5e-4a1e-99a3-642d556c7c17",
+ "name": "gguf-quantization",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/gguf",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/10-optimization/gguf",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/10-optimization/gguf/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0b627a88-0668-46de-8c2d-f8d56778b675",
+ "name": "obsidian-vault-manager",
+ "namespace": "@eugenepyvovarov/obsidian-agent-skill/SKILL.md",
+ "author": "eugenepyvovarov",
+ "license": "mit",
+ "repo": "eugenepyvovarov/obsidian-agent-skill",
+ "source_url": "https://github.com/eugenepyvovarov/obsidian-agent-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/eugenepyvovarov/obsidian-agent-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

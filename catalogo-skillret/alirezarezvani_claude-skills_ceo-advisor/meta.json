@@ -1,0 +1,15 @@
+{
+ "id": "d3107e75-4fe1-463e-aa9f-0674c0262efd",
+ "name": "ceo-advisor",
+ "namespace": "@alirezarezvani/claude-skills/ceo-advisor",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/c-level-advisor/ceo-advisor",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/c-level-advisor/ceo-advisor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "31528afb-c81d-4bfe-9d69-51ac628c7100",
+ "name": "view-transitions",
+ "namespace": "@majiayu000/claude-skill-registry/view-transitions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/view-transitions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/view-transitions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f2f98631-48d2-4a84-ad34-289731385472",
+ "name": "ios-cicd-github-actions",
+ "namespace": "@timheuer/copilot-instructions/ios-cicd-github-actions",
+ "author": "timheuer",
+ "license": "mit",
+ "repo": "timheuer/copilot-instructions",
+ "source_url": "https://github.com/timheuer/copilot-instructions/tree/main/skills/ios-cicd-github-actions",
+ "raw_url": "https://raw.githubusercontent.com/timheuer/copilot-instructions/main/skills/ios-cicd-github-actions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

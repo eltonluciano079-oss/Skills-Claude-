@@ -1,0 +1,15 @@
+{
+ "id": "d6054e1f-d0f1-49fd-843c-405e053168e0",
+ "name": "perf-analyzer",
+ "namespace": "@michaeldubu/Nexus-Code-CLI/perf_analyzer",
+ "author": "michaeldubu",
+ "license": "mit",
+ "repo": "michaeldubu/Nexus-Code-CLI",
+ "source_url": "https://github.com/michaeldubu/Nexus-Code-CLI/tree/main/src/skills/perf_analyzer",
+ "raw_url": "https://raw.githubusercontent.com/michaeldubu/Nexus-Code-CLI/main/src/skills/perf_analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "abf9d772-75a7-40fc-8cc2-d41f6ea2a39f",
+ "name": "audio-producer",
+ "namespace": "@daffy0208/ai-dev-standards/audio-producer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/audio-producer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/audio-producer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "93471e43-8f98-4b92-a5fb-7a319fb4d8f0",
+ "name": "karibu-tester",
+ "namespace": "@majiayu000/claude-skill-registry/karibu-tester",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/karibu-tester",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/karibu-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

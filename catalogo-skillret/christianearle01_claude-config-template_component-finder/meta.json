@@ -1,0 +1,15 @@
+{
+ "id": "f9530994-39e8-4b77-abb2-12ef091c3d8f",
+ "name": "component-finder",
+ "namespace": "@christianearle01/claude-config-template/component-finder",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/component-finder",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/component-finder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

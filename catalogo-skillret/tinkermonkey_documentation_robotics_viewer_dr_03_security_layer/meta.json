@@ -1,0 +1,15 @@
+{
+ "id": "9eeec553-d9da-4068-a8c9-5b5c4ea85895",
+ "name": "LAYER_03_SECURITY",
+ "namespace": "@tinkermonkey/documentation_robotics_viewer/dr_03_security_layer",
+ "author": "tinkermonkey",
+ "license": "mit",
+ "repo": "tinkermonkey/documentation_robotics_viewer",
+ "source_url": "https://github.com/tinkermonkey/documentation_robotics_viewer/tree/main/.claude/skills/dr_03_security_layer",
+ "raw_url": "https://raw.githubusercontent.com/tinkermonkey/documentation_robotics_viewer/main/.claude/skills/dr_03_security_layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "security"
+}

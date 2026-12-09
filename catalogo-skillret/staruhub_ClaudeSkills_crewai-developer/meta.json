@@ -1,0 +1,15 @@
+{
+ "id": "afdaa8f1-2de2-4ee9-b9df-045f893b7715",
+ "name": "crewai-developer",
+ "namespace": "@staruhub/ClaudeSkills/crewai-developer",
+ "author": "staruhub",
+ "license": "mit",
+ "repo": "staruhub/ClaudeSkills",
+ "source_url": "https://github.com/staruhub/ClaudeSkills/tree/main/skills/crewai-developer/crewai-developer",
+ "raw_url": "https://raw.githubusercontent.com/staruhub/ClaudeSkills/main/skills/crewai-developer/crewai-developer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

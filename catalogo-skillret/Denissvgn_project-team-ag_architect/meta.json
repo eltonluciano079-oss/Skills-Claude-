@@ -1,0 +1,15 @@
+{
+ "id": "e01de704-c671-40fb-b20b-33519d58be53",
+ "name": "architect",
+ "namespace": "@Denissvgn/project-team-ag/architect",
+ "author": "Denissvgn",
+ "license": "mit",
+ "repo": "Denissvgn/project-team-ag",
+ "source_url": "https://github.com/Denissvgn/project-team-ag/tree/main/.agent/skills/architect",
+ "raw_url": "https://raw.githubusercontent.com/Denissvgn/project-team-ag/main/.agent/skills/architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

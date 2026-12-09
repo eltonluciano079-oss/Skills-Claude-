@@ -1,0 +1,15 @@
+{
+ "id": "dbb44f24-7af4-4a72-80b0-b95e92f24d45",
+ "name": "arc-collection",
+ "namespace": "@cwensel/arcaneum/arc-collection",
+ "author": "cwensel",
+ "license": "mit",
+ "repo": "cwensel/arcaneum",
+ "source_url": "https://github.com/cwensel/arcaneum/tree/main/.claude-plugin/skills/arc-collection",
+ "raw_url": "https://raw.githubusercontent.com/cwensel/arcaneum/main/.claude-plugin/skills/arc-collection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

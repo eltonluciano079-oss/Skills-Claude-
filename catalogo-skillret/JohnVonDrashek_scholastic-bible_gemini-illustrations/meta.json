@@ -1,0 +1,15 @@
+{
+ "id": "b606a284-8280-41e7-869b-2307072ecf99",
+ "name": "gemini-illustrations",
+ "namespace": "@JohnVonDrashek/scholastic-bible/gemini-illustrations",
+ "author": "JohnVonDrashek",
+ "license": "mit",
+ "repo": "JohnVonDrashek/scholastic-bible",
+ "source_url": "https://github.com/JohnVonDrashek/scholastic-bible/tree/main/.claude/skills/gemini-illustrations",
+ "raw_url": "https://raw.githubusercontent.com/JohnVonDrashek/scholastic-bible/main/.claude/skills/gemini-illustrations/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

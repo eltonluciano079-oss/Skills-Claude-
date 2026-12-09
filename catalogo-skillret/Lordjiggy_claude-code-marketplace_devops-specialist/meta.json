@@ -1,0 +1,15 @@
+{
+ "id": "32dfaf79-abda-4b93-9b19-7c8d421b80c6",
+ "name": "devops-specialist",
+ "namespace": "@Lordjiggy/claude-code-marketplace/devops-specialist",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/agents/devops-specialist",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/agents/devops-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

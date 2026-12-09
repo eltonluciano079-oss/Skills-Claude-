@@ -1,0 +1,15 @@
+{
+ "id": "b8e2063a-d25c-4db2-8531-63f8d228332c",
+ "name": "re-evaluate",
+ "namespace": "@brazil-bench/pourpoise/re-evaluate",
+ "author": "brazil-bench",
+ "license": "apache-2.0",
+ "repo": "brazil-bench/pourpoise",
+ "source_url": "https://github.com/brazil-bench/pourpoise/tree/main/skills/re-evaluate",
+ "raw_url": "https://raw.githubusercontent.com/brazil-bench/pourpoise/main/skills/re-evaluate/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

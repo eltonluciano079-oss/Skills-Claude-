@@ -1,0 +1,15 @@
+{
+ "id": "3d2e0e2b-ed13-48fa-890e-3c9cac79ea71",
+ "name": "discovery-desktop",
+ "namespace": "@CaseMark/discovery-desktop/.skill",
+ "author": "CaseMark",
+ "license": "apache-2.0",
+ "repo": "CaseMark/discovery-desktop",
+ "source_url": "https://github.com/CaseMark/discovery-desktop/tree/main/.skill",
+ "raw_url": "https://raw.githubusercontent.com/CaseMark/discovery-desktop/main/.skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

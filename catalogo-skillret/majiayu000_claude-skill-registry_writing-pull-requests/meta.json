@@ -1,0 +1,15 @@
+{
+ "id": "22a64e5a-2d6d-4227-98ec-8286715f13a7",
+ "name": "gh-pr",
+ "namespace": "@majiayu000/claude-skill-registry/writing-pull-requests",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/writing-pull-requests",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/writing-pull-requests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

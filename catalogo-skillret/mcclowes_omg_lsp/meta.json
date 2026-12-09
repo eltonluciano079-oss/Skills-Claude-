@@ -1,0 +1,15 @@
+{
+ "id": "c92d54aa-c61e-4b51-834e-e04855208dc2",
+ "name": "lsp",
+ "namespace": "@mcclowes/omg/lsp",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/omg",
+ "source_url": "https://github.com/mcclowes/omg/tree/main/.claude/skills/lsp",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/omg/main/.claude/skills/lsp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

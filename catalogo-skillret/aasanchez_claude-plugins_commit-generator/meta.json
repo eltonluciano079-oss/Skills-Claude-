@@ -1,0 +1,15 @@
+{
+ "id": "599fcd8c-604c-4eef-a32a-5e2dbf5bbb89",
+ "name": "generating-conventional-commits",
+ "namespace": "@aasanchez/claude-plugins/commit-generator",
+ "author": "aasanchez",
+ "license": "mit",
+ "repo": "aasanchez/claude-plugins",
+ "source_url": "https://github.com/aasanchez/claude-plugins/tree/main/skills/commit-generator",
+ "raw_url": "https://raw.githubusercontent.com/aasanchez/claude-plugins/main/skills/commit-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

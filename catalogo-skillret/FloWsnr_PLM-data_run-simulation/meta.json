@@ -1,0 +1,15 @@
+{
+ "id": "78f7b53e-20b9-4f06-bb32-73d359a0a4c2",
+ "name": "Run Simulation",
+ "namespace": "@FloWsnr/PLM-data/run-simulation",
+ "author": "FloWsnr",
+ "license": "mit",
+ "repo": "FloWsnr/PLM-data",
+ "source_url": "https://github.com/FloWsnr/PLM-data/tree/main/.claude/skills/run-simulation",
+ "raw_url": "https://raw.githubusercontent.com/FloWsnr/PLM-data/main/.claude/skills/run-simulation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

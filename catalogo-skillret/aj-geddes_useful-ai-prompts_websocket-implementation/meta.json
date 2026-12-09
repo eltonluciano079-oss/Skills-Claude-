@@ -1,0 +1,15 @@
+{
+ "id": "5790a38e-43c6-4441-a1c7-9137b60213e9",
+ "name": "websocket-implementation",
+ "namespace": "@aj-geddes/useful-ai-prompts/websocket-implementation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/websocket-implementation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/websocket-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

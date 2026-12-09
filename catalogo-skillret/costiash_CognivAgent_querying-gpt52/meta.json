@@ -1,0 +1,15 @@
+{
+ "id": "1cf8e657-ee34-446a-8095-ffce72b3cdf7",
+ "name": "querying-gpt52",
+ "namespace": "@costiash/CognivAgent/querying-gpt52",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/.claude/skills/querying-gpt52",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/.claude/skills/querying-gpt52/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

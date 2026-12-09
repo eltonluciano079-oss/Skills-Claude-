@@ -1,0 +1,15 @@
+{
+ "id": "25d0b8c9-39f3-4c1b-87c9-5d1b63b32989",
+ "name": "sf-testing",
+ "namespace": "@majiayu000/claude-skill-registry/sf-testing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/sf-testing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/sf-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

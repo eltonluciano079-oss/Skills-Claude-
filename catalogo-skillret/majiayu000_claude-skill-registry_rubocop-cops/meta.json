@@ -1,0 +1,15 @@
+{
+ "id": "26da4d1f-1b6a-4a61-90da-f39255e90510",
+ "name": "rubocop-cops",
+ "namespace": "@majiayu000/claude-skill-registry/rubocop-cops",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rubocop-cops",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rubocop-cops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

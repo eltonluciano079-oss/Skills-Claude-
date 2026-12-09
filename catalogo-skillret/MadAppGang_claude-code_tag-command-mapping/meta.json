@@ -1,0 +1,15 @@
+{
+ "id": "71459ce1-f083-4b11-9284-3609fc8008ba",
+ "name": "tag-command-mapping",
+ "namespace": "@MadAppGang/claude-code/tag-command-mapping",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/autopilot/skills/tag-command-mapping",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/autopilot/skills/tag-command-mapping/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

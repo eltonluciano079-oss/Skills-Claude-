@@ -1,0 +1,15 @@
+{
+ "id": "55e2e261-5f8c-4e67-8535-fffd13cf0a6b",
+ "name": "preview-markdown",
+ "namespace": "@veelenga/preview-skills/preview-markdown",
+ "author": "veelenga",
+ "license": "mit",
+ "repo": "veelenga/preview-skills",
+ "source_url": "https://github.com/veelenga/preview-skills/tree/main/skills/preview-markdown",
+ "raw_url": "https://raw.githubusercontent.com/veelenga/preview-skills/main/skills/preview-markdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

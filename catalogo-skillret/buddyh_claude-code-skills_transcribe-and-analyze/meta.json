@@ -1,0 +1,15 @@
+{
+ "id": "67212e81-afc4-41a2-aa20-e606767a8a9d",
+ "name": "transcribe-and-analyze",
+ "namespace": "@buddyh/claude-code-skills/transcribe-and-analyze",
+ "author": "buddyh",
+ "license": "mit",
+ "repo": "buddyh/claude-code-skills",
+ "source_url": "https://github.com/buddyh/claude-code-skills/tree/main/transcribe-and-analyze",
+ "raw_url": "https://raw.githubusercontent.com/buddyh/claude-code-skills/main/transcribe-and-analyze/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "141e113c-8d98-44ec-b28a-3d11cfb729e5",
+ "name": "review",
+ "namespace": "@doodledood/codex-workflow/review",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

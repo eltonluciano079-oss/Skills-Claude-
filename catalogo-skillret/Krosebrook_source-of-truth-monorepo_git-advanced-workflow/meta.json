@@ -1,0 +1,15 @@
+{
+ "id": "fc243b62-7353-48e4-b13e-b925012f35ca",
+ "name": "Git Advanced Workflow Expert",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/git-advanced-workflow",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/.claude-custom/skills/git-advanced-workflow",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/.claude-custom/skills/git-advanced-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "676d9781-8594-4cb7-9757-aa7e410e0cce",
+ "name": "convex-expert-2025",
+ "namespace": "@Ghostspeak/GhostSpeak/convex",
+ "author": "Ghostspeak",
+ "license": "mit",
+ "repo": "Ghostspeak/GhostSpeak",
+ "source_url": "https://github.com/Ghostspeak/GhostSpeak/tree/pivot/.claude/skills/convex",
+ "raw_url": "https://raw.githubusercontent.com/Ghostspeak/GhostSpeak/pivot/.claude/skills/convex/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

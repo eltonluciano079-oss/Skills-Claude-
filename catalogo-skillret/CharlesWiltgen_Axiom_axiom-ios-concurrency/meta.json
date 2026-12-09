@@ -1,0 +1,15 @@
+{
+ "id": "f756e925-920f-428b-8584-88c76404193e",
+ "name": "axiom-ios-concurrency",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-concurrency",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-concurrency",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-concurrency/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

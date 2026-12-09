@@ -1,0 +1,15 @@
+{
+ "id": "2f3ebfa3-14f5-4db6-bbac-b615a1cb59e2",
+ "name": "rapid-prototyping",
+ "namespace": "@HermeticOrmus/LibreUIUX-Claude-Code/rapid-prototyping",
+ "author": "HermeticOrmus",
+ "license": "mit",
+ "repo": "HermeticOrmus/LibreUIUX-Claude-Code",
+ "source_url": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/tree/main/plugins/vibe-coding/skills/rapid-prototyping",
+ "raw_url": "https://raw.githubusercontent.com/HermeticOrmus/LibreUIUX-Claude-Code/main/plugins/vibe-coding/skills/rapid-prototyping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

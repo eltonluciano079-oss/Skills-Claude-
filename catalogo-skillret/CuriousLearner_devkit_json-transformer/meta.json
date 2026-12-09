@@ -1,0 +1,15 @@
+{
+ "id": "1dbe8e48-0ab7-4cb1-b797-9f4cb86e9494",
+ "name": "json-transformer",
+ "namespace": "@CuriousLearner/devkit/json-transformer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/json-transformer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/json-transformer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

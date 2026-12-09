@@ -1,0 +1,15 @@
+{
+ "id": "284bb736-ae10-474b-8722-f1c3bbb46e46",
+ "name": "cv-writer",
+ "namespace": "@adedayoagarau/-cv-writer-skill/cv-writer",
+ "author": "adedayoagarau",
+ "license": "mit",
+ "repo": "adedayoagarau/-cv-writer-skill",
+ "source_url": "https://github.com/adedayoagarau/-cv-writer-skill/tree/main/cv-writer",
+ "raw_url": "https://raw.githubusercontent.com/adedayoagarau/-cv-writer-skill/main/cv-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

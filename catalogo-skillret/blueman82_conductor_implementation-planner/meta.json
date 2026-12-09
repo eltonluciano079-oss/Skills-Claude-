@@ -1,0 +1,15 @@
+{
+ "id": "cc13dc10-3de2-4721-b256-79772a9b21e2",
+ "name": "implementation-planner",
+ "namespace": "@blueman82/conductor/implementation-planner",
+ "author": "blueman82",
+ "license": "mit",
+ "repo": "blueman82/conductor",
+ "source_url": "https://github.com/blueman82/conductor/tree/main/skills/implementation-planner",
+ "raw_url": "https://raw.githubusercontent.com/blueman82/conductor/main/skills/implementation-planner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

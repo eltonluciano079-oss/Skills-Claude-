@@ -1,0 +1,15 @@
+{
+ "id": "41f81bc6-59ca-44fb-9bbd-95d20984b470",
+ "name": "site-audit",
+ "namespace": "@webflow/webflow-skills/site-audit",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/site-audit",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-skills/skills/site-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

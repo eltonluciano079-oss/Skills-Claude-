@@ -1,0 +1,15 @@
+{
+ "id": "4dd1756e-c1c3-490f-aa45-1aebca2da9fc",
+ "name": "whatsapp-messaging",
+ "namespace": "@AsharibAli/whatsapp-me/whatsapp-messaging",
+ "author": "AsharibAli",
+ "license": "mit",
+ "repo": "AsharibAli/whatsapp-me",
+ "source_url": "https://github.com/AsharibAli/whatsapp-me/tree/main/skills/whatsapp-messaging",
+ "raw_url": "https://raw.githubusercontent.com/AsharibAli/whatsapp-me/main/skills/whatsapp-messaging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

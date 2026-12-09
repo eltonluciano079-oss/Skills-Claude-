@@ -1,0 +1,15 @@
+{
+ "id": "060e172a-fccc-4bb3-bb4e-4c920a00e4ea",
+ "name": "using-zenpowers",
+ "namespace": "@alexsandrocruz/ZenPowers/using-zenpowers",
+ "author": "alexsandrocruz",
+ "license": "mit",
+ "repo": "alexsandrocruz/ZenPowers",
+ "source_url": "https://github.com/alexsandrocruz/ZenPowers/tree/main/skills/using-zenpowers",
+ "raw_url": "https://raw.githubusercontent.com/alexsandrocruz/ZenPowers/main/skills/using-zenpowers/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

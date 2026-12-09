@@ -1,0 +1,15 @@
+{
+ "id": "a66f3642-f43d-4470-9168-5dc9937beb70",
+ "name": "headless-api-design",
+ "namespace": "@majiayu000/claude-skill-registry/headless-api-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/headless-api-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/headless-api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

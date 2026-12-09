@@ -1,0 +1,15 @@
+{
+ "id": "66299fff-fa1c-4635-84bd-4250638b2103",
+ "name": "1password-direnv-secrets",
+ "namespace": "@clearfunction/cf-devtools/1password-direnv-secrets",
+ "author": "clearfunction",
+ "license": "apache-2.0",
+ "repo": "clearfunction/cf-devtools",
+ "source_url": "https://github.com/clearfunction/cf-devtools/tree/main/skills/1password-direnv-secrets",
+ "raw_url": "https://raw.githubusercontent.com/clearfunction/cf-devtools/main/skills/1password-direnv-secrets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

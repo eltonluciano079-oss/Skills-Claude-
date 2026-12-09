@@ -1,0 +1,15 @@
+{
+ "id": "853210a9-b99c-417e-8438-f255157ea379",
+ "name": "enhance-prompt",
+ "namespace": "@google-labs-code/stitch-skills/enhance-prompt",
+ "author": "google-labs-code",
+ "license": "apache-2.0",
+ "repo": "google-labs-code/stitch-skills",
+ "source_url": "https://github.com/google-labs-code/stitch-skills/tree/main/skills/enhance-prompt",
+ "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/skills/enhance-prompt/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "208e3b40-7294-4da2-bbbc-5c39fc6e6b2c",
+ "name": "tdd-migration-pipeline",
+ "namespace": "@parcadei/Continuous-Claude-v3/tdd-migration-pipeline",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/tdd-migration-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/tdd-migration-pipeline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

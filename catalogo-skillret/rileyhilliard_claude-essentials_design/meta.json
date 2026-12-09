@@ -1,0 +1,15 @@
+{
+ "id": "dfa8d5c6-f3bf-4a1d-8a30-d25c1183d148",
+ "name": "design",
+ "namespace": "@rileyhilliard/claude-essentials/design",
+ "author": "rileyhilliard",
+ "license": "mit",
+ "repo": "rileyhilliard/claude-essentials",
+ "source_url": "https://github.com/rileyhilliard/claude-essentials/tree/main/plugins/ce/skills/design",
+ "raw_url": "https://raw.githubusercontent.com/rileyhilliard/claude-essentials/main/plugins/ce/skills/design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

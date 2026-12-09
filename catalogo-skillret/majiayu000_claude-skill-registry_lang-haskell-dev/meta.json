@@ -1,0 +1,15 @@
+{
+ "id": "721a8c71-8b13-4d25-aac1-e9e789fb22e9",
+ "name": "lang-haskell-dev",
+ "namespace": "@majiayu000/claude-skill-registry/lang-haskell-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lang-haskell-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lang-haskell-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

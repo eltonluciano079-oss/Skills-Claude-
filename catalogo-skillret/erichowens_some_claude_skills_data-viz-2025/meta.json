@@ -1,0 +1,15 @@
+{
+ "id": "047c41d3-7e6c-4809-bc66-82f418f39dbe",
+ "name": "data-viz-2025",
+ "namespace": "@erichowens/some_claude_skills/data-viz-2025",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/data-viz-2025",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/data-viz-2025/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

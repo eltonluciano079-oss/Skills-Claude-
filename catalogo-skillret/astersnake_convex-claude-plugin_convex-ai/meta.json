@@ -1,0 +1,15 @@
+{
+ "id": "8b85e8c0-727d-4c18-ae81-62914ce1d719",
+ "name": "convex-ai",
+ "namespace": "@astersnake/convex-claude-plugin/convex-ai",
+ "author": "astersnake",
+ "license": "mit",
+ "repo": "astersnake/convex-claude-plugin",
+ "source_url": "https://github.com/astersnake/convex-claude-plugin/tree/main/skills/convex-ai",
+ "raw_url": "https://raw.githubusercontent.com/astersnake/convex-claude-plugin/main/skills/convex-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

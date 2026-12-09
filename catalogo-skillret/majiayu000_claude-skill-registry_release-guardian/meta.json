@@ -1,0 +1,15 @@
+{
+ "id": "0fe6a78e-7d45-4b6b-97b9-35c6bbd17fa1",
+ "name": "release-guardian",
+ "namespace": "@majiayu000/claude-skill-registry/release-guardian",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/release-guardian",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/release-guardian/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9cb15bb6-9909-4dfa-a484-4075c64bd73c",
+ "name": "fetch-rss-api",
+ "namespace": "@paulpham157/cloudFall/fetch-rss-api",
+ "author": "paulpham157",
+ "license": "mit",
+ "repo": "paulpham157/cloudFall",
+ "source_url": "https://github.com/paulpham157/cloudFall/tree/main/codex_gpt-5.2-codex/.codex/skills/fetch-rss-api",
+ "raw_url": "https://raw.githubusercontent.com/paulpham157/cloudFall/main/codex_gpt-5.2-codex/.codex/skills/fetch-rss-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4de22209-7901-4c6f-aaa6-191298aab4f5",
+ "name": "tandoor-recipe-conversion",
+ "namespace": "@it-bens/claude-code-plugins/tandoor-recipe-conversion",
+ "author": "it-bens",
+ "license": "mit",
+ "repo": "it-bens/claude-code-plugins",
+ "source_url": "https://github.com/it-bens/claude-code-plugins/tree/main/plugins/tandoor-recipe-converter/skills/tandoor-recipe-conversion",
+ "raw_url": "https://raw.githubusercontent.com/it-bens/claude-code-plugins/main/plugins/tandoor-recipe-converter/skills/tandoor-recipe-conversion/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

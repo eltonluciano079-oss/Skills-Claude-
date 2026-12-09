@@ -1,0 +1,15 @@
+{
+ "id": "d73a7544-d35a-4c3b-8b33-f56df5f4c056",
+ "name": "writing-skills",
+ "namespace": "@samjhecht/wrangler/writing-skills",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/writing-skills",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/writing-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

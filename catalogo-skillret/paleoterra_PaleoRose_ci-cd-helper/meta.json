@@ -1,0 +1,15 @@
+{
+ "id": "6b16d53b-999a-49f7-93a6-4d83d5343947",
+ "name": "ci-cd-helper",
+ "namespace": "@paleoterra/PaleoRose/ci-cd-helper",
+ "author": "paleoterra",
+ "license": "mit",
+ "repo": "paleoterra/PaleoRose",
+ "source_url": "https://github.com/paleoterra/PaleoRose/tree/main/.claude/skills/ci-cd-helper",
+ "raw_url": "https://raw.githubusercontent.com/paleoterra/PaleoRose/main/.claude/skills/ci-cd-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

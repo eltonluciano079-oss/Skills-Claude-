@@ -1,0 +1,15 @@
+{
+ "id": "858b1398-7e30-453b-acb9-b8843c289cfc",
+ "name": "autogpt-agents",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/autogpt",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/14-agents/autogpt",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/14-agents/autogpt/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

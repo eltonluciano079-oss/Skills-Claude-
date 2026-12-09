@@ -1,0 +1,15 @@
+{
+ "id": "194e8d45-0354-4cc8-9c01-bb44484d0323",
+ "name": "reviewing-performance-patterns",
+ "namespace": "@djankies/claude-configs/reviewing-performance-patterns",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/reviewing-performance-patterns",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/reviewing-performance-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

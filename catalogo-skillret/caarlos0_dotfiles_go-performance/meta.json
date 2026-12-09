@@ -1,0 +1,15 @@
+{
+ "id": "44b7cb56-e60e-4384-b05e-9f9dc2a5c311",
+ "name": "go-performance",
+ "namespace": "@caarlos0/dotfiles/go-performance",
+ "author": "caarlos0",
+ "license": "mit",
+ "repo": "caarlos0/dotfiles",
+ "source_url": "https://github.com/caarlos0/dotfiles/tree/main/crush/skills/go-performance",
+ "raw_url": "https://raw.githubusercontent.com/caarlos0/dotfiles/main/crush/skills/go-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

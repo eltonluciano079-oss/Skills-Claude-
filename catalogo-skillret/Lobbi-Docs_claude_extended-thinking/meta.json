@@ -1,0 +1,15 @@
+{
+ "id": "60669d9a-6cc8-4deb-bacf-a992fb34fb13",
+ "name": "extended-thinking",
+ "namespace": "@Lobbi-Docs/claude/extended-thinking",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/extended-thinking",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/extended-thinking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

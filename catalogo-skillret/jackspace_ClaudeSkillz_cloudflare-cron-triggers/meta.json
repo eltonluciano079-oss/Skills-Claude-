@@ -1,0 +1,15 @@
+{
+ "id": "775cde4f-6f71-4811-98e9-ace7cf622a48",
+ "name": "cloudflare-cron-triggers",
+ "namespace": "@jackspace/ClaudeSkillz/cloudflare-cron-triggers",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/cloudflare-cron-triggers",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/cloudflare-cron-triggers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

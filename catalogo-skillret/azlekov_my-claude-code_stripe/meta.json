@@ -1,0 +1,15 @@
+{
+ "id": "a34e7c99-e1a5-4eeb-99f8-4f6f381a7ac9",
+ "name": "stripe",
+ "namespace": "@azlekov/my-claude-code/stripe",
+ "author": "azlekov",
+ "license": "mit",
+ "repo": "azlekov/my-claude-code",
+ "source_url": "https://github.com/azlekov/my-claude-code/tree/main/skills/stripe",
+ "raw_url": "https://raw.githubusercontent.com/azlekov/my-claude-code/main/skills/stripe/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

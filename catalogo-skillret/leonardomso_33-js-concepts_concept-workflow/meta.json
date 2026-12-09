@@ -1,0 +1,15 @@
+{
+ "id": "75c42dfc-5891-478e-8f4a-8bb1bfb50b27",
+ "name": "concept-workflow",
+ "namespace": "@leonardomso/33-js-concepts/concept-workflow",
+ "author": "leonardomso",
+ "license": "mit",
+ "repo": "leonardomso/33-js-concepts",
+ "source_url": "https://github.com/leonardomso/33-js-concepts/tree/master/.opencode/skill/concept-workflow",
+ "raw_url": "https://raw.githubusercontent.com/leonardomso/33-js-concepts/master/.opencode/skill/concept-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

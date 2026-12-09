@@ -1,0 +1,15 @@
+{
+ "id": "e5692003-d390-46a2-8997-60ff2b6343a4",
+ "name": "reduce-delegate-framework",
+ "namespace": "@melodic-software/claude-code-plugins/reduce-delegate-framework",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/reduce-delegate-framework",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/reduce-delegate-framework/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

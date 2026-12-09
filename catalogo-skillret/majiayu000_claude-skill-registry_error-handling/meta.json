@@ -1,0 +1,15 @@
+{
+ "id": "b01181e2-b476-46d0-a6a0-cadaf1fe968a",
+ "name": "error-handling",
+ "namespace": "@majiayu000/claude-skill-registry/error-handling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/error-handling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

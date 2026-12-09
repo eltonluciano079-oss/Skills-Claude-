@@ -1,0 +1,15 @@
+{
+ "id": "f8d66f08-ea55-4a82-956b-9a73eff3b056",
+ "name": "unity-compile-fixer",
+ "namespace": "@Dev-GOM/claude-code-marketplace/unity-compile-fixer",
+ "author": "Dev-GOM",
+ "license": "apache-2.0",
+ "repo": "Dev-GOM/claude-code-marketplace",
+ "source_url": "https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/unity-dev-toolkit/skills/unity-compile-fixer",
+ "raw_url": "https://raw.githubusercontent.com/Dev-GOM/claude-code-marketplace/main/plugins/unity-dev-toolkit/skills/unity-compile-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

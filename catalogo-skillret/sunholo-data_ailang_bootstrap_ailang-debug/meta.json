@@ -1,0 +1,15 @@
+{
+ "id": "587cc29a-e2be-4eef-976c-8888fd586d8c",
+ "name": "AILANG Debug",
+ "namespace": "@sunholo-data/ailang_bootstrap/ailang-debug",
+ "author": "sunholo-data",
+ "license": "mit",
+ "repo": "sunholo-data/ailang_bootstrap",
+ "source_url": "https://github.com/sunholo-data/ailang_bootstrap/tree/stable/skills/ailang-debug",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang_bootstrap/stable/skills/ailang-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

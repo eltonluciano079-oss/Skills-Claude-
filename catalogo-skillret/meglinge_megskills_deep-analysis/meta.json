@@ -1,0 +1,15 @@
+{
+ "id": "e3adb4c1-d186-4d4e-a2c3-01dca859274f",
+ "name": "deep-analysis",
+ "namespace": "@meglinge/megskills/deep-analysis",
+ "author": "meglinge",
+ "license": "mit",
+ "repo": "meglinge/megskills",
+ "source_url": "https://github.com/meglinge/megskills/tree/main/skills/deep-analysis",
+ "raw_url": "https://raw.githubusercontent.com/meglinge/megskills/main/skills/deep-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

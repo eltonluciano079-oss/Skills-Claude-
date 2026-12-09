@@ -1,0 +1,15 @@
+{
+ "id": "aeb5a529-7ecc-429e-b720-16497f4cfea9",
+ "name": "project",
+ "namespace": "@bendrucker/route-agent/project",
+ "author": "bendrucker",
+ "license": "mit",
+ "repo": "bendrucker/route-agent",
+ "source_url": "https://github.com/bendrucker/route-agent/tree/main/.claude/skills/project",
+ "raw_url": "https://raw.githubusercontent.com/bendrucker/route-agent/main/.claude/skills/project/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d0a1d53b-118f-4b23-bb5e-958909a7722e",
+ "name": "loop-breaker",
+ "namespace": "@majiayu000/claude-skill-registry/loop-breaker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/loop-breaker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/loop-breaker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3d732c21-4761-4fd7-8403-d5cbc9b63bd8",
+ "name": "query-builder",
+ "namespace": "@CuriousLearner/devkit/query-builder",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/query-builder",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/query-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "database"
+}

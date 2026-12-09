@@ -1,0 +1,15 @@
+{
+ "id": "b07d5867-a05b-4ca3-a088-a6e4eb629351",
+ "name": "policyengine-uk",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-uk-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/domain-knowledge/policyengine-uk-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/domain-knowledge/policyengine-uk-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

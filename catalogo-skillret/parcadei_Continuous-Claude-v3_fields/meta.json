@@ -1,0 +1,15 @@
+{
+ "id": "c717b19f-f168-407b-a77d-b8731ddc7a75",
+ "name": "fields",
+ "namespace": "@parcadei/Continuous-Claude-v3/fields",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/abstract-algebra/fields",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/abstract-algebra/fields/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

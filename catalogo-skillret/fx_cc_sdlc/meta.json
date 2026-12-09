@@ -1,0 +1,15 @@
+{
+ "id": "9a769cbf-3bb7-4d9d-ab15-dc7207f4e90c",
+ "name": "sdlc",
+ "namespace": "@fx/cc/sdlc",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/sdlc",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/sdlc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

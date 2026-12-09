@@ -1,0 +1,15 @@
+{
+ "id": "5df31cf4-1695-45da-8cc4-7cb14a098557",
+ "name": "typography-spacing-enforcer",
+ "namespace": "@sgcarstrends/sgcarstrends/typography-spacing-enforcer",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/apps/web/.claude/skills/typography-spacing-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/apps/web/.claude/skills/typography-spacing-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

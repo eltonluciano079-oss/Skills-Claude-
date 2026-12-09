@@ -1,0 +1,15 @@
+{
+ "id": "a0426f6e-331f-46e7-914a-e14230679d40",
+ "name": "hoon-development",
+ "namespace": "@mjohngreene/nockup-prover/hoon-development",
+ "author": "mjohngreene",
+ "license": "mit",
+ "repo": "mjohngreene/nockup-prover",
+ "source_url": "https://github.com/mjohngreene/nockup-prover/tree/master/.claude/skills/hoon-development",
+ "raw_url": "https://raw.githubusercontent.com/mjohngreene/nockup-prover/master/.claude/skills/hoon-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

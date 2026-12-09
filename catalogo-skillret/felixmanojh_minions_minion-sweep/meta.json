@@ -1,0 +1,15 @@
+{
+ "id": "b8527832-73ef-4fca-8350-9eef2424d332",
+ "name": "minion-sweep",
+ "namespace": "@felixmanojh/minions/minion-sweep",
+ "author": "felixmanojh",
+ "license": "mit",
+ "repo": "felixmanojh/minions",
+ "source_url": "https://github.com/felixmanojh/minions/tree/main/skills/minion-sweep",
+ "raw_url": "https://raw.githubusercontent.com/felixmanojh/minions/main/skills/minion-sweep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

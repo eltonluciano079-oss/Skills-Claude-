@@ -1,0 +1,15 @@
+{
+ "id": "96f43ffd-71d6-4349-ab0f-0d3605511955",
+ "name": "swimlane-visualization",
+ "namespace": "@melodic-software/claude-code-plugins/swimlane-visualization",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/swimlane-visualization",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/swimlane-visualization/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

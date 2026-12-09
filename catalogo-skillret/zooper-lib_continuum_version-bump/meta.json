@@ -1,0 +1,15 @@
+{
+ "id": "294158c6-9ad8-4865-9a89-5885b8830f74",
+ "name": "dart-version-bumping",
+ "namespace": "@zooper-lib/continuum/version-bump",
+ "author": "zooper-lib",
+ "license": "mit",
+ "repo": "zooper-lib/continuum",
+ "source_url": "https://github.com/zooper-lib/continuum/tree/develop/.github/skills/version-bump",
+ "raw_url": "https://raw.githubusercontent.com/zooper-lib/continuum/develop/.github/skills/version-bump/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

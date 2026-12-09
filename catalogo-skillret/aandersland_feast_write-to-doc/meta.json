@@ -1,0 +1,15 @@
+{
+ "id": "a3e87feb-3df9-48cb-94f9-e93fc71bc870",
+ "name": "write-to-doc",
+ "namespace": "@aandersland/feast/write-to-doc",
+ "author": "aandersland",
+ "license": "mit",
+ "repo": "aandersland/feast",
+ "source_url": "https://github.com/aandersland/feast/tree/main/.claude/skills/write-to-doc",
+ "raw_url": "https://raw.githubusercontent.com/aandersland/feast/main/.claude/skills/write-to-doc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9951186c-a5b6-401c-a701-b36b1c7dbe34",
+ "name": "jira-cli",
+ "namespace": "@xdg/xdg-claude/jira-cli",
+ "author": "xdg",
+ "license": "apache-2.0",
+ "repo": "xdg/xdg-claude",
+ "source_url": "https://github.com/xdg/xdg-claude/tree/main/jira-cli/skills/jira-cli",
+ "raw_url": "https://raw.githubusercontent.com/xdg/xdg-claude/main/jira-cli/skills/jira-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f0f6a0fc-f66a-4513-94cb-82ad3be8d535",
+ "name": "rp-explorer",
+ "namespace": "@gmickel/gmickel-claude-marketplace/rp-explorer",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/rp-explorer",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/rp-explorer/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

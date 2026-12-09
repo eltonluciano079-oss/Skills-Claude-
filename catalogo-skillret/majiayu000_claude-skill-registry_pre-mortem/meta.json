@@ -1,0 +1,15 @@
+{
+ "id": "8edad633-1af2-4e25-a17b-b8f0dcdc1230",
+ "name": "pre-mortem",
+ "namespace": "@majiayu000/claude-skill-registry/pre-mortem",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pre-mortem",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pre-mortem/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "product_design"
+}

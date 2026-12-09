@@ -1,0 +1,15 @@
+{
+ "id": "e575b3e6-d541-45bb-be93-84d2f8a921f2",
+ "name": "multipeerconnectivity-p2p-streaming",
+ "namespace": "@co-labs-co/context-harness-skills/multipeerconnectivity-p2p-streaming",
+ "author": "co-labs-co",
+ "license": "mit",
+ "repo": "co-labs-co/context-harness-skills",
+ "source_url": "https://github.com/co-labs-co/context-harness-skills/tree/main/skill/multipeerconnectivity-p2p-streaming",
+ "raw_url": "https://raw.githubusercontent.com/co-labs-co/context-harness-skills/main/skill/multipeerconnectivity-p2p-streaming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

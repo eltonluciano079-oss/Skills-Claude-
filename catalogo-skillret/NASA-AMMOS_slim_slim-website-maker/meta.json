@@ -1,0 +1,15 @@
+{
+ "id": "7568c490-d1cf-48de-9248-28fc80ac78ad",
+ "name": "slim-website-maker",
+ "namespace": "@NASA-AMMOS/slim/slim-website-maker",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-website-maker",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-website-maker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

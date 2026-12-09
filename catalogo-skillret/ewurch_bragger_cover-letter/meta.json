@@ -1,0 +1,15 @@
+{
+ "id": "d83609b0-5995-4bdf-a228-2e8ff8e45bf8",
+ "name": "cover-letter",
+ "namespace": "@ewurch/bragger/cover-letter",
+ "author": "ewurch",
+ "license": "mit",
+ "repo": "ewurch/bragger",
+ "source_url": "https://github.com/ewurch/bragger/tree/main/templates/skills/cover-letter",
+ "raw_url": "https://raw.githubusercontent.com/ewurch/bragger/main/templates/skills/cover-letter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

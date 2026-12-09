@@ -1,0 +1,15 @@
+{
+ "id": "aa4d29ef-71fc-4f51-b9c1-32072277f4e9",
+ "name": "ship-learn-next",
+ "namespace": "@ryanhudson/tapestry-skills-for-claude-code/ship-learn-next",
+ "author": "ryanhudson",
+ "license": "mit",
+ "repo": "ryanhudson/tapestry-skills-for-claude-code",
+ "source_url": "https://github.com/ryanhudson/tapestry-skills-for-claude-code/tree/main/skills/ship-learn-next",
+ "raw_url": "https://raw.githubusercontent.com/ryanhudson/tapestry-skills-for-claude-code/main/skills/ship-learn-next/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

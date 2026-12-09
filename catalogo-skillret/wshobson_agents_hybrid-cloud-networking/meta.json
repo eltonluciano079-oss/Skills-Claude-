@@ -1,0 +1,15 @@
+{
+ "id": "b23bc85e-fc51-4963-86dc-c8c69b64f34b",
+ "name": "hybrid-cloud-networking",
+ "namespace": "@wshobson/agents/hybrid-cloud-networking",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

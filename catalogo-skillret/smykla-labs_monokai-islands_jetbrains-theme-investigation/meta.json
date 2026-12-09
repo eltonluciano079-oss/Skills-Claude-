@@ -1,0 +1,15 @@
+{
+ "id": "ba055339-2878-44a4-8f8e-a5c87e0a932c",
+ "name": "jetbrains-theme-investigation",
+ "namespace": "@smykla-labs/monokai-islands/jetbrains-theme-investigation",
+ "author": "smykla-labs",
+ "license": "mit",
+ "repo": "smykla-labs/monokai-islands",
+ "source_url": "https://github.com/smykla-labs/monokai-islands/tree/main/.claude/skills/jetbrains-theme-investigation",
+ "raw_url": "https://raw.githubusercontent.com/smykla-labs/monokai-islands/main/.claude/skills/jetbrains-theme-investigation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8253846c-7f01-4294-b71e-9309dbb080f3",
+ "name": "reviewing-security",
+ "namespace": "@djankies/claude-configs/reviewing-security",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/review/skills/reviewing-security",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/review/skills/reviewing-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

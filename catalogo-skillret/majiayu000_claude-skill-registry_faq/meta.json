@@ -1,0 +1,15 @@
+{
+ "id": "fbb71851-0b82-47ba-b62b-f55d7e757a52",
+ "name": "faq",
+ "namespace": "@majiayu000/claude-skill-registry/faq",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/faq",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/faq/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

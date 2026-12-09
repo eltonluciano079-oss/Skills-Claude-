@@ -1,0 +1,15 @@
+{
+ "id": "ab88d8e7-a405-4785-a1b4-37b252649ab8",
+ "name": "multi-source-policy-aggregation",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/multi-source-policy-aggregation",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/multi-source-policy-aggregation",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/multi-source-policy-aggregation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

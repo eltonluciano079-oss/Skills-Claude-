@@ -1,0 +1,15 @@
+{
+ "id": "68011ff8-9ffe-4ca6-a12a-6a3fcda1b51d",
+ "name": "react-skills",
+ "namespace": "@llama-farm/llamafarm/react-skills",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/react-skills",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/react-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

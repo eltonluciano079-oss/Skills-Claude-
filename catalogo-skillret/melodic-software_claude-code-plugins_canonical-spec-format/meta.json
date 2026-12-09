@@ -1,0 +1,15 @@
+{
+ "id": "06b0a783-764c-47d3-8754-f16f015f34b5",
+ "name": "canonical-spec-format",
+ "namespace": "@melodic-software/claude-code-plugins/canonical-spec-format",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/spec-driven-development/skills/canonical-spec-format",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/spec-driven-development/skills/canonical-spec-format/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c3ee7e0f-78a4-4c6b-87a4-fbff88bb0fd8",
+ "name": "implementation-guide",
+ "namespace": "@majiayu000/claude-skill-registry/implementation-guide",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/implementation-guide",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/implementation-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

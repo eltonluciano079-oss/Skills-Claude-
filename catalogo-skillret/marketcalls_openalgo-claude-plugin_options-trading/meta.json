@@ -1,0 +1,15 @@
+{
+ "id": "339f503c-936e-41fa-9033-7142ddb39f91",
+ "name": "options-trading",
+ "namespace": "@marketcalls/openalgo-claude-plugin/options-trading",
+ "author": "marketcalls",
+ "license": "mit",
+ "repo": "marketcalls/openalgo-claude-plugin",
+ "source_url": "https://github.com/marketcalls/openalgo-claude-plugin/tree/main/plugins/openalgo-python/skills/options-trading",
+ "raw_url": "https://raw.githubusercontent.com/marketcalls/openalgo-claude-plugin/main/plugins/openalgo-python/skills/options-trading/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

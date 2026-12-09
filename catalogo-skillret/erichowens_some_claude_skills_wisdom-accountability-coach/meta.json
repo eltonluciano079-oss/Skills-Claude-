@@ -1,0 +1,15 @@
+{
+ "id": "e99a9976-ef85-4d3c-adbe-ed322a241f1f",
+ "name": "wisdom-accountability-coach",
+ "namespace": "@erichowens/some_claude_skills/wisdom-accountability-coach",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/wisdom-accountability-coach",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/wisdom-accountability-coach/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

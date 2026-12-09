@@ -1,0 +1,15 @@
+{
+ "id": "c7ce1730-b289-45ba-a251-c0939f480bf0",
+ "name": "Global Validation",
+ "namespace": "@dpietersz/n8n-nodes-pleo/global-validation",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/global-validation",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/global-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

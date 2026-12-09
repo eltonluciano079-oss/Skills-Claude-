@@ -1,0 +1,15 @@
+{
+ "id": "af34843c-dbc0-4a14-9bea-8211b30d3a26",
+ "name": "git-commit-composer",
+ "namespace": "@majiayu000/claude-skill-registry/git-commit-composer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/git-commit-composer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/git-commit-composer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

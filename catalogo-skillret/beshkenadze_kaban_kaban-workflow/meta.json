@@ -1,0 +1,15 @@
+{
+ "id": "bf9be91c-7ac3-4fdb-9746-e865ed4891e5",
+ "name": "kaban-workflow",
+ "namespace": "@beshkenadze/kaban/kaban-workflow",
+ "author": "beshkenadze",
+ "license": "mit",
+ "repo": "beshkenadze/kaban",
+ "source_url": "https://github.com/beshkenadze/kaban/tree/main/kaban-workflow/skills/kaban-workflow",
+ "raw_url": "https://raw.githubusercontent.com/beshkenadze/kaban/main/kaban-workflow/skills/kaban-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

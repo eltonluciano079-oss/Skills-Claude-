@@ -1,0 +1,15 @@
+{
+ "id": "795890f1-915f-4b03-ab54-391b92f09c9d",
+ "name": "vue",
+ "namespace": "@antfu/skills/vue",
+ "author": "antfu",
+ "license": "mit",
+ "repo": "antfu/skills",
+ "source_url": "https://github.com/antfu/skills/tree/main/skills/vue",
+ "raw_url": "https://raw.githubusercontent.com/antfu/skills/main/skills/vue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

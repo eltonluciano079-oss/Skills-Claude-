@@ -1,0 +1,15 @@
+{
+ "id": "ce8c79e7-b2f5-4b17-ad1c-dd73162ae986",
+ "name": "json-parser",
+ "namespace": "@maxvaega/skillkit/json-parser",
+ "author": "maxvaega",
+ "license": "mit",
+ "repo": "maxvaega/skillkit",
+ "source_url": "https://github.com/maxvaega/skillkit/tree/main/examples/skills/example-plugin/skills/json-parser",
+ "raw_url": "https://raw.githubusercontent.com/maxvaega/skillkit/main/examples/skills/example-plugin/skills/json-parser/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6e5070b4-e5c6-40a8-a021-9823ab786b40",
+ "name": "journalist-editor",
+ "namespace": "@majiayu000/claude-skill-registry/journalist-editor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/journalist-editor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/journalist-editor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

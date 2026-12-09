@@ -1,0 +1,15 @@
+{
+ "id": "a0b8d372-50e6-4ff6-8957-0c7d987d743b",
+ "name": "autonomous-coding-agent",
+ "namespace": "@ShunsukeHayashi/Miyabi/autonomous-coding-agent",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/.claude/skills/autonomous-coding-agent",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/.claude/skills/autonomous-coding-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

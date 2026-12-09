@@ -1,0 +1,15 @@
+{
+ "id": "ee2fb1c9-dc9f-403e-91c9-10ea7b68a1bd",
+ "name": "go-doc",
+ "namespace": "@caarlos0/dotfiles/go-doc",
+ "author": "caarlos0",
+ "license": "mit",
+ "repo": "caarlos0/dotfiles",
+ "source_url": "https://github.com/caarlos0/dotfiles/tree/main/crush/skills/go-doc",
+ "raw_url": "https://raw.githubusercontent.com/caarlos0/dotfiles/main/crush/skills/go-doc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "54f6142c-456f-4944-be86-6f538ab915ec",
+ "name": "reddit",
+ "namespace": "@clawdbot/skills/reddit",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/theglove44/reddit",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/theglove44/reddit/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

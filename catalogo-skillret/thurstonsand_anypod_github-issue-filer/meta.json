@@ -1,0 +1,15 @@
+{
+ "id": "03ebfc6c-37e2-4abc-9d23-71d26cbf45f1",
+ "name": "github-issue-filer",
+ "namespace": "@thurstonsand/anypod/github-issue-filer",
+ "author": "thurstonsand",
+ "license": "mit",
+ "repo": "thurstonsand/anypod",
+ "source_url": "https://github.com/thurstonsand/anypod/tree/main/.claude/skills/github-issue-filer",
+ "raw_url": "https://raw.githubusercontent.com/thurstonsand/anypod/main/.claude/skills/github-issue-filer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

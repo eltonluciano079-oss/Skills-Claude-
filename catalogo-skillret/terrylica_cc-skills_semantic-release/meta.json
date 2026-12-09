@@ -1,0 +1,15 @@
+{
+ "id": "db713167-eedb-4a25-8a4a-c0e5a28e5cd6",
+ "name": "semantic-release",
+ "namespace": "@terrylica/cc-skills/semantic-release",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/itp/skills/semantic-release",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/itp/skills/semantic-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

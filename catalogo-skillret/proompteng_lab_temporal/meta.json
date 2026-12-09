@@ -1,0 +1,15 @@
+{
+ "id": "74d6a1a1-15d2-43e5-b18a-84d00822cab2",
+ "name": "temporal",
+ "namespace": "@proompteng/lab/temporal",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/temporal",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/temporal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

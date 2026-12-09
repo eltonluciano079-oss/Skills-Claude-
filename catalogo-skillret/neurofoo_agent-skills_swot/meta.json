@@ -1,0 +1,15 @@
+{
+ "id": "58ff3456-e360-4475-a0f6-326f48b30d98",
+ "name": "swot",
+ "namespace": "@neurofoo/agent-skills/swot",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/swot",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/swot/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

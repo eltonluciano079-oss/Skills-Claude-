@@ -1,0 +1,15 @@
+{
+ "id": "c2188dbb-9d0b-42c6-935b-66c6077da587",
+ "name": "api-design-principles",
+ "namespace": "@wshobson/agents/api-design-principles",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/api-design-principles",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/backend-development/skills/api-design-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

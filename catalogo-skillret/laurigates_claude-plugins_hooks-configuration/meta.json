@@ -1,0 +1,15 @@
+{
+ "id": "8b90a3e8-2b16-467a-83ba-7db69e8bb96a",
+ "name": "hooks-configuration",
+ "namespace": "@laurigates/claude-plugins/hooks-configuration",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/hooks-plugin/skills/hooks-configuration",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/hooks-plugin/skills/hooks-configuration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

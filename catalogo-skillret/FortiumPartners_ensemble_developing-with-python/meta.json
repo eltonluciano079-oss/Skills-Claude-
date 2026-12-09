@@ -1,0 +1,15 @@
+{
+ "id": "6556f5d7-2ba8-40cb-ba4e-c9b1637ae1c7",
+ "name": "developing-with-python",
+ "namespace": "@FortiumPartners/ensemble/developing-with-python",
+ "author": "FortiumPartners",
+ "license": "mit",
+ "repo": "FortiumPartners/ensemble",
+ "source_url": "https://github.com/FortiumPartners/ensemble/tree/main/packages/development/skills/developing-with-python",
+ "raw_url": "https://raw.githubusercontent.com/FortiumPartners/ensemble/main/packages/development/skills/developing-with-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

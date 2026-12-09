@@ -1,0 +1,15 @@
+{
+ "id": "85ef1639-6403-40b5-b697-6ef95f1874c0",
+ "name": "jq",
+ "namespace": "@xdg/xdg-claude/jq",
+ "author": "xdg",
+ "license": "apache-2.0",
+ "repo": "xdg/xdg-claude",
+ "source_url": "https://github.com/xdg/xdg-claude/tree/main/context-efficient-tools/skills/jq",
+ "raw_url": "https://raw.githubusercontent.com/xdg/xdg-claude/main/context-efficient-tools/skills/jq/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

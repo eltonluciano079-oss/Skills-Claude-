@@ -1,0 +1,15 @@
+{
+ "id": "09483cb0-9609-4627-aa49-55e0548277e1",
+ "name": "atlas-agent-product-manager",
+ "namespace": "@majiayu000/claude-skill-registry/atlas-agent-product-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/atlas-agent-product-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/atlas-agent-product-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

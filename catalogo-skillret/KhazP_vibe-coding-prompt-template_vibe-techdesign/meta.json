@@ -1,0 +1,15 @@
+{
+ "id": "239e558f-7fdf-4456-ab76-ed42178eb3b3",
+ "name": "vibe-techdesign",
+ "namespace": "@KhazP/vibe-coding-prompt-template/vibe-techdesign",
+ "author": "KhazP",
+ "license": "mit",
+ "repo": "KhazP/vibe-coding-prompt-template",
+ "source_url": "https://github.com/KhazP/vibe-coding-prompt-template/tree/main/.claude/skills/vibe-techdesign",
+ "raw_url": "https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/.claude/skills/vibe-techdesign/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1980c77e-9432-4444-9049-62bfa4c4029b",
+ "name": "testing-verification",
+ "namespace": "@HazAT/poe-item-search/testing-verification",
+ "author": "HazAT",
+ "license": "mit",
+ "repo": "HazAT/poe-item-search",
+ "source_url": "https://github.com/HazAT/poe-item-search/tree/main/.claude/skills/testing-verification",
+ "raw_url": "https://raw.githubusercontent.com/HazAT/poe-item-search/main/.claude/skills/testing-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

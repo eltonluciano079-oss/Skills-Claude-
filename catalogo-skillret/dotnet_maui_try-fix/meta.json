@@ -1,0 +1,15 @@
+{
+ "id": "23012972-cff5-40e9-87b7-83e109abbd09",
+ "name": "try-fix",
+ "namespace": "@dotnet/maui/try-fix",
+ "author": "dotnet",
+ "license": "mit",
+ "repo": "dotnet/maui",
+ "source_url": "https://github.com/dotnet/maui/tree/main/.github/skills/try-fix",
+ "raw_url": "https://raw.githubusercontent.com/dotnet/maui/main/.github/skills/try-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

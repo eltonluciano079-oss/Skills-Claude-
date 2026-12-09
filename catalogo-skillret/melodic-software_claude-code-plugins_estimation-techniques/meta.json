@@ -1,0 +1,15 @@
+{
+ "id": "3aee78c6-b2ce-4f01-bff8-41f36542257b",
+ "name": "estimation-techniques",
+ "namespace": "@melodic-software/claude-code-plugins/estimation-techniques",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/estimation-techniques",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/estimation-techniques/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

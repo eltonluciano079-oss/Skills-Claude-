@@ -1,0 +1,15 @@
+{
+ "id": "80877dff-b3c7-42ed-a442-028694b89dc9",
+ "name": "Deprecation Policy",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/deprecation-policy",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/59-architecture-decision/deprecation-policy",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/59-architecture-decision/deprecation-policy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

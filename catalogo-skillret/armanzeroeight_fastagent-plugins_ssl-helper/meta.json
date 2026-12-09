@@ -1,0 +1,15 @@
+{
+ "id": "851aba31-53b6-46fe-9239-335b22f4de92",
+ "name": "ssl-helper",
+ "namespace": "@armanzeroeight/fastagent-plugins/ssl-helper",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/nginx-toolkit/skills/ssl-helper",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/nginx-toolkit/skills/ssl-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

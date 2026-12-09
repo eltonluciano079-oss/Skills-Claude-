@@ -1,0 +1,15 @@
+{
+ "id": "e235f92d-b3f5-41b0-98a3-e59ae32c2b95",
+ "name": "diff-review-doc",
+ "namespace": "@ArcBlock/agent-skills/diff-review-doc",
+ "author": "ArcBlock",
+ "license": "mit",
+ "repo": "ArcBlock/agent-skills",
+ "source_url": "https://github.com/ArcBlock/agent-skills/tree/main/plugins/devflow/skills/diff-review-doc",
+ "raw_url": "https://raw.githubusercontent.com/ArcBlock/agent-skills/main/plugins/devflow/skills/diff-review-doc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7d84f197-c32a-48a6-8aa3-643f8dd58274",
+ "name": "ssr-ssg-advisor",
+ "namespace": "@armanzeroeight/fastagent-plugins/ssr-ssg-advisor",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/nextjs-toolkit/skills/ssr-ssg-advisor",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/nextjs-toolkit/skills/ssr-ssg-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

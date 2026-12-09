@@ -1,0 +1,15 @@
+{
+ "id": "8c723b86-1ad8-4a38-8e5f-39133be4742a",
+ "name": "database-design-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/database-design-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/database-design-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/database-design-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

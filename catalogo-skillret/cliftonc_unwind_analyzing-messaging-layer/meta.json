@@ -1,0 +1,15 @@
+{
+ "id": "ba8162c5-27ef-448f-88e0-b0dce9a0be9f",
+ "name": "analyzing-messaging-layer",
+ "namespace": "@cliftonc/unwind/analyzing-messaging-layer",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/unwind",
+ "source_url": "https://github.com/cliftonc/unwind/tree/main/skills/analyzing-messaging-layer",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/unwind/main/skills/analyzing-messaging-layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

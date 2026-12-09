@@ -1,0 +1,15 @@
+{
+ "id": "43c4a0c3-85d4-4148-92cc-c670575f04f3",
+ "name": "query-writing",
+ "namespace": "@langchain-ai/deepagents/query-writing",
+ "author": "langchain-ai",
+ "license": "mit",
+ "repo": "langchain-ai/deepagents",
+ "source_url": "https://github.com/langchain-ai/deepagents/tree/master/examples/text-to-sql-agent/skills/query-writing",
+ "raw_url": "https://raw.githubusercontent.com/langchain-ai/deepagents/master/examples/text-to-sql-agent/skills/query-writing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

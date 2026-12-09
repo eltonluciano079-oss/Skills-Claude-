@@ -1,0 +1,15 @@
+{
+ "id": "1eef8ba9-eba3-4ee8-a727-8ce8a1d64c8d",
+ "name": "control-mapper",
+ "namespace": "@euCann/OSCAL-GRC-SKILLS/control-mapper",
+ "author": "euCann",
+ "license": "mit",
+ "repo": "euCann/OSCAL-GRC-SKILLS",
+ "source_url": "https://github.com/euCann/OSCAL-GRC-SKILLS/tree/main/skills/control-mapper",
+ "raw_url": "https://raw.githubusercontent.com/euCann/OSCAL-GRC-SKILLS/main/skills/control-mapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

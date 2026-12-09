@@ -1,0 +1,15 @@
+{
+ "id": "1b39e924-572d-41df-ace0-248fa36d8fb5",
+ "name": "query-language",
+ "namespace": "@yaniv-golan/affinity-sdk/query-language",
+ "author": "yaniv-golan",
+ "license": "mit",
+ "repo": "yaniv-golan/affinity-sdk",
+ "source_url": "https://github.com/yaniv-golan/affinity-sdk/tree/main/mcp/.claude-plugin/skills/query-language",
+ "raw_url": "https://raw.githubusercontent.com/yaniv-golan/affinity-sdk/main/mcp/.claude-plugin/skills/query-language/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

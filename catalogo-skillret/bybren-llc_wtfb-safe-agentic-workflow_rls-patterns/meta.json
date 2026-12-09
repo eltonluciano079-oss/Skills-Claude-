@@ -1,0 +1,15 @@
+{
+ "id": "7c7ed2c5-76cd-46db-9373-e7e77fdec02e",
+ "name": "rls-patterns",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/rls-patterns",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.gemini/skills/rls-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.gemini/skills/rls-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e77f2006-2819-4739-a162-3084980c7dcd",
+ "name": "api-testing",
+ "namespace": "@meirm/askGPT/api-testing",
+ "author": "meirm",
+ "license": "mit",
+ "repo": "meirm/askGPT",
+ "source_url": "https://github.com/meirm/askGPT/tree/main/examples/skills/api-testing",
+ "raw_url": "https://raw.githubusercontent.com/meirm/askGPT/main/examples/skills/api-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

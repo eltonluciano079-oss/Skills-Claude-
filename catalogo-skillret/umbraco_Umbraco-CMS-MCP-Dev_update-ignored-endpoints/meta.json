@@ -1,0 +1,15 @@
+{
+ "id": "bf6d87f3-b063-4e26-b4bf-6afc012b4a18",
+ "name": "update-ignored-endpoints",
+ "namespace": "@umbraco/Umbraco-CMS-MCP-Dev/update-ignored-endpoints",
+ "author": "umbraco",
+ "license": "mit",
+ "repo": "umbraco/Umbraco-CMS-MCP-Dev",
+ "source_url": "https://github.com/umbraco/Umbraco-CMS-MCP-Dev/tree/main/.claude/skills/update-ignored-endpoints",
+ "raw_url": "https://raw.githubusercontent.com/umbraco/Umbraco-CMS-MCP-Dev/main/.claude/skills/update-ignored-endpoints/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

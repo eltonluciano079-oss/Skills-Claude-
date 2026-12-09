@@ -1,0 +1,15 @@
+{
+ "id": "ce2ff076-1970-4f13-924b-64af77ce7641",
+ "name": "vibe-agents",
+ "namespace": "@KhazP/vibe-coding-prompt-template/vibe-agents",
+ "author": "KhazP",
+ "license": "mit",
+ "repo": "KhazP/vibe-coding-prompt-template",
+ "source_url": "https://github.com/KhazP/vibe-coding-prompt-template/tree/main/.claude/skills/vibe-agents",
+ "raw_url": "https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/.claude/skills/vibe-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

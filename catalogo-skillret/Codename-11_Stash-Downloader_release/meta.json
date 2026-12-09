@@ -1,0 +1,15 @@
+{
+ "id": "ceab1e5e-5a71-4230-8131-28c69ba4ede0",
+ "name": "release",
+ "namespace": "@Codename-11/Stash-Downloader/release",
+ "author": "Codename-11",
+ "license": "mit",
+ "repo": "Codename-11/Stash-Downloader",
+ "source_url": "https://github.com/Codename-11/Stash-Downloader/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/Codename-11/Stash-Downloader/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

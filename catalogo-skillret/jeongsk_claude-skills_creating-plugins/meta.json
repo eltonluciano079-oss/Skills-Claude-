@@ -1,0 +1,15 @@
+{
+ "id": "93bc8083-cd25-4e99-a73f-c1b6da2c4e5c",
+ "name": "creating-plugins",
+ "namespace": "@jeongsk/claude-skills/creating-plugins",
+ "author": "jeongsk",
+ "license": "mit",
+ "repo": "jeongsk/claude-skills",
+ "source_url": "https://github.com/jeongsk/claude-skills/tree/main/.claude/skills/creating-plugins",
+ "raw_url": "https://raw.githubusercontent.com/jeongsk/claude-skills/main/.claude/skills/creating-plugins/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7fdb8242-a711-4a8f-b9cc-82534feff34d",
+ "name": "managing-railway",
+ "namespace": "@FortiumPartners/ensemble/managing-railway",
+ "author": "FortiumPartners",
+ "license": "mit",
+ "repo": "FortiumPartners/ensemble",
+ "source_url": "https://github.com/FortiumPartners/ensemble/tree/main/packages/infrastructure/skills/managing-railway",
+ "raw_url": "https://raw.githubusercontent.com/FortiumPartners/ensemble/main/packages/infrastructure/skills/managing-railway/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "73e6854f-b26c-496e-a721-b3c27814091d",
+ "name": "clarification-phase",
+ "namespace": "@marcusgoll/Spec-Flow/clarification-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.codex/skills/clarification-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.codex/skills/clarification-phase/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "72ece5bc-f0c6-4af8-b236-4e8f8773961e",
+ "name": "dexter",
+ "namespace": "@clawdbot/skills/dexter",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/igorhvr/dexter",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/igorhvr/dexter/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

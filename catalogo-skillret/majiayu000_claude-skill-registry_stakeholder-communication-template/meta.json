@@ -1,0 +1,15 @@
+{
+ "id": "a984f057-5473-441b-94b5-27bfbe3f61d3",
+ "name": "stakeholder-communication-template",
+ "namespace": "@majiayu000/claude-skill-registry/stakeholder-communication-template",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/stakeholder-communication-template",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/stakeholder-communication-template/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

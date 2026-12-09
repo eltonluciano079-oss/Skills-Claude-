@@ -1,0 +1,15 @@
+{
+ "id": "25fae03c-4ed7-49b2-989a-aadeb455c204",
+ "name": "synthetic-monitoring",
+ "namespace": "@aj-geddes/useful-ai-prompts/synthetic-monitoring",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/synthetic-monitoring",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/synthetic-monitoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

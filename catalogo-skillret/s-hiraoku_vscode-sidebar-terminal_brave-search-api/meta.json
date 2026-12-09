@@ -1,0 +1,15 @@
+{
+ "id": "e97a67fa-3adf-4334-a742-b1530ba0a215",
+ "name": "brave-search-api",
+ "namespace": "@s-hiraoku/vscode-sidebar-terminal/brave-search-api",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/vscode-sidebar-terminal",
+ "source_url": "https://github.com/s-hiraoku/vscode-sidebar-terminal/tree/main/.claude/skills/brave-search-api",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/vscode-sidebar-terminal/main/.claude/skills/brave-search-api/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

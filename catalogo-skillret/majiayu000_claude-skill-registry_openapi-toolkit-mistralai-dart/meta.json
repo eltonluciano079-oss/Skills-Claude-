@@ -1,0 +1,15 @@
+{
+ "id": "b1cad83d-f347-4bd4-8b45-b721ac0774db",
+ "name": "openapi-toolkit-mistralai-dart",
+ "namespace": "@majiayu000/claude-skill-registry/openapi-toolkit-mistralai-dart",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/openapi-toolkit-mistralai-dart",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/openapi-toolkit-mistralai-dart/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

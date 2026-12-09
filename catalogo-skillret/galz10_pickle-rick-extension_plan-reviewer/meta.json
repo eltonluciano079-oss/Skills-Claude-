@@ -1,0 +1,15 @@
+{
+ "id": "83b21db1-f266-4ee2-909e-52711cf1332f",
+ "name": "plan-reviewer",
+ "namespace": "@galz10/pickle-rick-extension/plan-reviewer",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/plan-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/plan-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

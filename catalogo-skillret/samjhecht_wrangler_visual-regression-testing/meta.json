@@ -1,0 +1,15 @@
+{
+ "id": "a0b8d524-81d4-49d0-a71c-609bf08204ac",
+ "name": "frontend-visual-regression-testing",
+ "namespace": "@samjhecht/wrangler/visual-regression-testing",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/frontend/visual-regression-testing",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/frontend/visual-regression-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

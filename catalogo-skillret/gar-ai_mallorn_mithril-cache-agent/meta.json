@@ -1,0 +1,15 @@
+{
+ "id": "dcc257b2-c3d6-4cf7-99fb-0dfa57dae8ba",
+ "name": "mithril-cache-agent",
+ "namespace": "@gar-ai/mallorn/mithril-cache-agent",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/mithril-cache-agent",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/mithril-cache-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "97822582-a434-4653-92f9-200ec4a86371",
+ "name": "go-idioms",
+ "namespace": "@ptdewey/dotfiles/go-idioms",
+ "author": "ptdewey",
+ "license": "mit",
+ "repo": "ptdewey/dotfiles",
+ "source_url": "https://github.com/ptdewey/dotfiles/tree/main/config/opencode/skill/go-idioms",
+ "raw_url": "https://raw.githubusercontent.com/ptdewey/dotfiles/main/config/opencode/skill/go-idioms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b681254c-4a49-4f79-bc27-fbfabe39a749",
+ "name": "mcp-server-developer",
+ "namespace": "@hummbl-dev/hummbl-claude-skills/mcp-server-developer",
+ "author": "hummbl-dev",
+ "license": "mit",
+ "repo": "hummbl-dev/hummbl-claude-skills",
+ "source_url": "https://github.com/hummbl-dev/hummbl-claude-skills/tree/main/mcp-server-developer",
+ "raw_url": "https://raw.githubusercontent.com/hummbl-dev/hummbl-claude-skills/main/mcp-server-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "14ea97a9-2282-42ea-8caf-8181dce46e5f",
+ "name": "doctrine-assessment",
+ "namespace": "@melodic-software/claude-code-plugins/doctrine-assessment",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/wardley-mapping/skills/doctrine-assessment",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/wardley-mapping/skills/doctrine-assessment/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

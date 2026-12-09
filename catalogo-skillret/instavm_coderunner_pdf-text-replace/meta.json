@@ -1,0 +1,15 @@
+{
+ "id": "8b58cb4c-3a88-4128-9eed-f456fe57b7ca",
+ "name": "pdf-text-replace",
+ "namespace": "@instavm/coderunner/pdf-text-replace",
+ "author": "instavm",
+ "license": "apache-2.0",
+ "repo": "instavm/coderunner",
+ "source_url": "https://github.com/instavm/coderunner/tree/main/skills/public/pdf-text-replace",
+ "raw_url": "https://raw.githubusercontent.com/instavm/coderunner/main/skills/public/pdf-text-replace/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

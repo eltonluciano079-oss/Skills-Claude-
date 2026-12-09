@@ -1,0 +1,15 @@
+{
+ "id": "8f63c33a-5095-409e-b717-93d5486811a2",
+ "name": "tech-advisor",
+ "namespace": "@vjrivmon/Setup-Software-IA/tech-advisor",
+ "author": "vjrivmon",
+ "license": "mit",
+ "repo": "vjrivmon/Setup-Software-IA",
+ "source_url": "https://github.com/vjrivmon/Setup-Software-IA/tree/main/.claude/skills/tech-advisor",
+ "raw_url": "https://raw.githubusercontent.com/vjrivmon/Setup-Software-IA/main/.claude/skills/tech-advisor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

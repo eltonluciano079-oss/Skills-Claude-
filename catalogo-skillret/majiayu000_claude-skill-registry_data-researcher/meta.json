@@ -1,0 +1,15 @@
+{
+ "id": "7709ff08-1af3-43f3-b226-6fcaa092ba15",
+ "name": "data-researcher",
+ "namespace": "@majiayu000/claude-skill-registry/data-researcher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/data-researcher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/data-researcher/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

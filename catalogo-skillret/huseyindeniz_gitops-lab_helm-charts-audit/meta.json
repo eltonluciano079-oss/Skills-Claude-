@@ -1,0 +1,15 @@
+{
+ "id": "1bb19296-398a-437e-8591-1515109fb526",
+ "name": "helm-charts-audit",
+ "namespace": "@huseyindeniz/gitops-lab/helm-charts-audit",
+ "author": "huseyindeniz",
+ "license": "mit",
+ "repo": "huseyindeniz/gitops-lab",
+ "source_url": "https://github.com/huseyindeniz/gitops-lab/tree/main/.claude/skills/helm-charts-audit",
+ "raw_url": "https://raw.githubusercontent.com/huseyindeniz/gitops-lab/main/.claude/skills/helm-charts-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

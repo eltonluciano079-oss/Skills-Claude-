@@ -1,0 +1,15 @@
+{
+ "id": "16ad5537-13a1-406e-aad7-4c6644d40e2b",
+ "name": "react",
+ "namespace": "@blencorp/claude-code-kit/react",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/react/skills/react",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/react/skills/react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

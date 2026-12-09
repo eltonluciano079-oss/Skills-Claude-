@@ -1,0 +1,15 @@
+{
+ "id": "6a34b27e-a892-4346-ab9e-e9d51e179246",
+ "name": "logseq-outline",
+ "namespace": "@kerim/logseq-outline-skill/SKILL.md",
+ "author": "kerim",
+ "license": "mit",
+ "repo": "kerim/logseq-outline-skill",
+ "source_url": "https://github.com/kerim/logseq-outline-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/kerim/logseq-outline-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

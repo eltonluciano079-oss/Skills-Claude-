@@ -1,0 +1,15 @@
+{
+ "id": "e2364347-7326-42ca-9c96-3f4d58e00891",
+ "name": "code-formatting",
+ "namespace": "@pollinations/pollinations/code-formatting",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/code-formatting",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/code-formatting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

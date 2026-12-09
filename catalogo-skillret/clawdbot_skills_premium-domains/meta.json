@@ -1,0 +1,15 @@
+{
+ "id": "6a5190b1-9404-4856-a8f6-7f816a8efc19",
+ "name": "premium-domains",
+ "namespace": "@clawdbot/skills/premium-domains",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/julianengel/premium-domains",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/julianengel/premium-domains/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

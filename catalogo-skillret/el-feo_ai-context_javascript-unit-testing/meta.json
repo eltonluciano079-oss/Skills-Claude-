@@ -1,0 +1,15 @@
+{
+ "id": "bfb8669a-2403-48e3-b415-afade34bc496",
+ "name": "javascript-unit-testing",
+ "namespace": "@el-feo/ai-context/javascript-unit-testing",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/js-ts/skills/javascript-unit-testing",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/js-ts/skills/javascript-unit-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

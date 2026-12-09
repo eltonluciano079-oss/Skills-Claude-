@@ -1,0 +1,15 @@
+{
+ "id": "687bb458-da6b-4548-9d6c-2237c725d729",
+ "name": "user-insight-synthesis",
+ "namespace": "@majiayu000/claude-skill-registry/user-insight-synthesis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/user-insight-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/user-insight-synthesis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

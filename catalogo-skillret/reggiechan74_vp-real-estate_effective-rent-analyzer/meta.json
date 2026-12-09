@@ -1,0 +1,15 @@
+{
+ "id": "74b09bd1-8a33-4b39-a738-f557235968a0",
+ "name": "effective-rent-analyzer",
+ "namespace": "@reggiechan74/vp-real-estate/effective-rent-analyzer",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/effective-rent-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/effective-rent-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

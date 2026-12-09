@@ -1,0 +1,15 @@
+{
+ "id": "1b3ee874-789a-42a7-855a-ff883654fbc3",
+ "name": "github",
+ "namespace": "@OpenHands/skills/github",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

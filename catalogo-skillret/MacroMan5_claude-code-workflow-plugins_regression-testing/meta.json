@@ -1,0 +1,15 @@
+{
+ "id": "c0150dd7-ee12-4d2a-a601-8057d3724474",
+ "name": "regression-testing",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/regression-testing",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/regression-testing",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/regression-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "772f9b75-0965-4d7f-bb1a-35a171ac511b",
+ "name": "astro-dev",
+ "namespace": "@majiayu000/claude-skill-registry/astro-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/astro-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/astro-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

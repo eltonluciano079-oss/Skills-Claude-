@@ -1,0 +1,15 @@
+{
+ "id": "42b03e67-c9c2-4efc-8454-b2ebe2469649",
+ "name": "runs-derive",
+ "namespace": "@EffortlessMetrics/demo-swarm/runs-derive",
+ "author": "EffortlessMetrics",
+ "license": "apache-2.0",
+ "repo": "EffortlessMetrics/demo-swarm",
+ "source_url": "https://github.com/EffortlessMetrics/demo-swarm/tree/main/.claude/skills/runs-derive",
+ "raw_url": "https://raw.githubusercontent.com/EffortlessMetrics/demo-swarm/main/.claude/skills/runs-derive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

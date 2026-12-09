@@ -1,0 +1,15 @@
+{
+ "id": "aa4c4b02-fba7-4c29-b816-fd0d51a16ca4",
+ "name": "distributed-tracing",
+ "namespace": "@melodic-software/claude-code-plugins/distributed-tracing",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/distributed-tracing",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/distributed-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

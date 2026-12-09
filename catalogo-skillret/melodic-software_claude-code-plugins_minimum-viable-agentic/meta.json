@@ -1,0 +1,15 @@
+{
+ "id": "beec0296-fa2f-44f3-96f4-09eac3a92757",
+ "name": "minimum-viable-agentic",
+ "namespace": "@melodic-software/claude-code-plugins/minimum-viable-agentic",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/minimum-viable-agentic",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/minimum-viable-agentic/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

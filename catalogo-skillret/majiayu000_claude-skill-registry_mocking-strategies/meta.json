@@ -1,0 +1,15 @@
+{
+ "id": "1bc692c6-98e1-43ab-8ba1-7824dc5ca832",
+ "name": "mocking-strategies",
+ "namespace": "@majiayu000/claude-skill-registry/mocking-strategies",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/mocking-strategies",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/mocking-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

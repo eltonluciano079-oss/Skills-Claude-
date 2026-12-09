@@ -1,0 +1,15 @@
+{
+ "id": "febb61a4-1c2d-4ae6-9213-653e4fb5a226",
+ "name": "academic-writing-style",
+ "namespace": "@majiayu000/claude-skill-registry/academic-writing-style",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/academic-writing-style",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/academic-writing-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

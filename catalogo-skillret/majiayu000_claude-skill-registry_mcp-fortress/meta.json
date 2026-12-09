@@ -1,0 +1,15 @@
+{
+ "id": "fc27e7a0-7197-4b0d-8062-fed6d45d33d6",
+ "name": "mcp-fortress",
+ "namespace": "@majiayu000/claude-skill-registry/mcp-fortress",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/mcp-fortress",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/mcp-fortress/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

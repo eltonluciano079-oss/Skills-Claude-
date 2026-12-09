@@ -1,0 +1,15 @@
+{
+ "id": "e04968e7-cea4-4d3c-9040-ec5bb9f6008c",
+ "name": "mermaid-tools",
+ "namespace": "@daymade/claude-code-skills/mermaid-tools",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/mermaid-tools",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/mermaid-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c9710430-37fb-4090-87c2-57293cabe190",
+ "name": "ai-integration",
+ "namespace": "@doanchienthangdev/omgkit/ai-integration",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/integrations/ai-integration",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/integrations/ai-integration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

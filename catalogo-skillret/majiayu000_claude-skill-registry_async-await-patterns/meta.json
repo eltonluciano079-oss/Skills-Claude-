@@ -1,0 +1,15 @@
+{
+ "id": "dc88ac71-9838-49e2-8af6-f8d3db5e1cda",
+ "name": "async-await-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/async-await-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/async-await-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/async-await-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

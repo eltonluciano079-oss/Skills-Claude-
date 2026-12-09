@@ -1,0 +1,15 @@
+{
+ "id": "aecabed4-6fab-41e5-9634-f61a825b64be",
+ "name": "security-environment-standards",
+ "namespace": "@findinfinitelabs/chuuk/security-environment-standards",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/security-environment-standards",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/security-environment-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

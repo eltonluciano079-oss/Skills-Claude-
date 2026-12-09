@@ -1,0 +1,15 @@
+{
+ "id": "6a63b89d-9af6-4998-885e-f08e3e65cd5b",
+ "name": "type-scale",
+ "namespace": "@dylantarre/design-system-skills/type-scale",
+ "author": "dylantarre",
+ "license": "mit",
+ "repo": "dylantarre/design-system-skills",
+ "source_url": "https://github.com/dylantarre/design-system-skills/tree/main/skills/tokens/type-scale",
+ "raw_url": "https://raw.githubusercontent.com/dylantarre/design-system-skills/main/skills/tokens/type-scale/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

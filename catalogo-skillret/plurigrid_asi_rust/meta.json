@@ -1,0 +1,15 @@
+{
+ "id": "7540be27-a6ea-4c61-bd5e-edb966aeeb84",
+ "name": "rust",
+ "namespace": "@plurigrid/asi/rust",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/rust",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/rust/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

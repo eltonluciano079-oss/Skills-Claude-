@@ -1,0 +1,15 @@
+{
+ "id": "eba44d7b-9d7a-4564-ba69-d494975c7ea5",
+ "name": "kpi-dashboard-design",
+ "namespace": "@secondsky/claude-skills/kpi-dashboard-design",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/kpi-dashboard-design/skills/kpi-dashboard-design",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/kpi-dashboard-design/skills/kpi-dashboard-design/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

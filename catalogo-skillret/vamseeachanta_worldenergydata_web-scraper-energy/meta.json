@@ -1,0 +1,15 @@
+{
+ "id": "ca5e8400-dd7b-43ab-92e5-909a68a47d1a",
+ "name": "web-scraper-energy",
+ "namespace": "@vamseeachanta/worldenergydata/web-scraper-energy",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/web-scraper-energy",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/web-scraper-energy/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

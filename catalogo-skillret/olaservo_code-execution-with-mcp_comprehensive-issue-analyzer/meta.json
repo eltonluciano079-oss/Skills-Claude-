@@ -1,0 +1,15 @@
+{
+ "id": "276a7225-ee35-49b4-9647-03d2be257b24",
+ "name": "comprehensive-issue-analyzer",
+ "namespace": "@olaservo/code-execution-with-mcp/comprehensive-issue-analyzer",
+ "author": "olaservo",
+ "license": "mit",
+ "repo": "olaservo/code-execution-with-mcp",
+ "source_url": "https://github.com/olaservo/code-execution-with-mcp/tree/main/.claude/skills/comprehensive-issue-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/olaservo/code-execution-with-mcp/main/.claude/skills/comprehensive-issue-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

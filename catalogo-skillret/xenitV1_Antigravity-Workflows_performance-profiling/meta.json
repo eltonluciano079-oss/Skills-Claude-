@@ -1,0 +1,15 @@
+{
+ "id": "07738b6c-8ac1-48d4-973c-4a89ab1bb15a",
+ "name": "performance-profiling",
+ "namespace": "@xenitV1/Antigravity-Workflows/performance-profiling",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/performance-profiling",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/performance-profiling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

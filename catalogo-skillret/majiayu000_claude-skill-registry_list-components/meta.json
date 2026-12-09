@@ -1,0 +1,15 @@
+{
+ "id": "b40730d6-8c33-41df-b946-084d3ab9dc8d",
+ "name": "List Components",
+ "namespace": "@majiayu000/claude-skill-registry/list-components",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/list-components",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/list-components/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

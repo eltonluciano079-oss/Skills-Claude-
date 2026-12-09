@@ -1,0 +1,15 @@
+{
+ "id": "bb673709-252a-4f36-ac2a-222a89673f0e",
+ "name": "postgresql-rails-analyzer",
+ "namespace": "@el-feo/ai-context/postgresql-rails-analyzer",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/ruby-rails/skills/postgresql-rails-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/ruby-rails/skills/postgresql-rails-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8ca1e15b-9868-40a5-9fc3-eb3b07ea51cb",
+ "name": "use-sharpitect",
+ "namespace": "@nick-boey/Sharpitect/use-sharpitect",
+ "author": "nick-boey",
+ "license": "mit",
+ "repo": "nick-boey/Sharpitect",
+ "source_url": "https://github.com/nick-boey/Sharpitect/tree/main/sharpitect-plugin/skills/use-sharpitect",
+ "raw_url": "https://raw.githubusercontent.com/nick-boey/Sharpitect/main/sharpitect-plugin/skills/use-sharpitect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "271f2ba6-1e08-40c3-869b-cdf917558b99",
+ "name": "django-expert",
+ "namespace": "@Jeffallan/claude-skills/django-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/django-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/django-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

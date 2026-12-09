@@ -1,0 +1,15 @@
+{
+ "id": "bdd0f3bd-56ec-4552-9258-d2621dd89943",
+ "name": "creating-copilot-packages",
+ "namespace": "@pr-pm/prpm/creating-copilot-packages",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/creating-copilot-packages",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/creating-copilot-packages/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

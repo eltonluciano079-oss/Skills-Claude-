@@ -1,0 +1,15 @@
+{
+ "id": "fa8d4629-7e8e-46fa-9c3d-b2847e35ba7d",
+ "name": "api-authentication",
+ "namespace": "@secondsky/claude-skills/api-authentication",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-authentication/skills/api-authentication",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-authentication/skills/api-authentication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

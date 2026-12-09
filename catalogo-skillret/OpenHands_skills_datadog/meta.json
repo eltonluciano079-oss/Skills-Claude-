@@ -1,0 +1,15 @@
+{
+ "id": "d2c42793-2b06-4b5d-90a3-c8b00450b699",
+ "name": "datadog",
+ "namespace": "@OpenHands/skills/datadog",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/datadog",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/datadog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

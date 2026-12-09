@@ -1,0 +1,15 @@
+{
+ "id": "9ef255af-b55d-4af9-ac03-5a4e2f8e9bb9",
+ "name": "roman-numerals",
+ "namespace": "@indexedlabs/pydantic-ai-gepa/roman-numerals",
+ "author": "indexedlabs",
+ "license": "mit",
+ "repo": "indexedlabs/pydantic-ai-gepa",
+ "source_url": "https://github.com/indexedlabs/pydantic-ai-gepa/tree/main/examples/skills/roman-numerals",
+ "raw_url": "https://raw.githubusercontent.com/indexedlabs/pydantic-ai-gepa/main/examples/skills/roman-numerals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

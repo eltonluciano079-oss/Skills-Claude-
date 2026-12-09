@@ -1,0 +1,15 @@
+{
+ "id": "a1264236-9f46-4f11-905b-f79ecf589a03",
+ "name": "github",
+ "namespace": "@fx/cc/github",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

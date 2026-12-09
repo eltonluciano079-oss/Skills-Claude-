@@ -1,0 +1,15 @@
+{
+ "id": "31ac8630-38d8-4c97-a44d-ed968df5d1cf",
+ "name": "conventional-commits",
+ "namespace": "@bastos/skills/conventional-commits",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/skills",
+ "source_url": "https://github.com/bastos/skills/tree/main/conventional-commits",
+ "raw_url": "https://raw.githubusercontent.com/bastos/skills/main/conventional-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3caada29-e5c7-45c7-a2d7-dd539d670733",
+ "name": "jira-workflow",
+ "namespace": "@fwojciec/jira4claude/jira-workflow",
+ "author": "fwojciec",
+ "license": "mit",
+ "repo": "fwojciec/jira4claude",
+ "source_url": "https://github.com/fwojciec/jira4claude/tree/main/.claude/skills/jira-workflow",
+ "raw_url": "https://raw.githubusercontent.com/fwojciec/jira4claude/main/.claude/skills/jira-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

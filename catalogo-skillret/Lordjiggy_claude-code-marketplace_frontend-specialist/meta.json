@@ -1,0 +1,15 @@
+{
+ "id": "e810dbc0-06c4-47ea-95ab-42a6dd3b670c",
+ "name": "frontend-specialist",
+ "namespace": "@Lordjiggy/claude-code-marketplace/frontend-specialist",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/agents/frontend-specialist",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/agents/frontend-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

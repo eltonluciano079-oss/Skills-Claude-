@@ -1,0 +1,15 @@
+{
+ "id": "0cc83b79-5e42-4009-89ef-b058e52c37cd",
+ "name": "legacy-modernizer",
+ "namespace": "@Jeffallan/claude-skills/legacy-modernizer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/legacy-modernizer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/legacy-modernizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

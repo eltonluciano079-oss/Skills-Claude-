@@ -1,0 +1,15 @@
+{
+ "id": "043bf6e7-6451-4f28-a381-b6b5c8a226ac",
+ "name": "doc-generator",
+ "namespace": "@ShunsukeHayashi/Miyabi/doc-generator",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/.claude/skills/doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/.claude/skills/doc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

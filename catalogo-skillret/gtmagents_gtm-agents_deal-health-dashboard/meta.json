@@ -1,0 +1,15 @@
+{
+ "id": "e06887d1-c81a-4cbb-89dc-d217c504d508",
+ "name": "deal-health-dashboard",
+ "namespace": "@gtmagents/gtm-agents/deal-health-dashboard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/manufacturing-sales/skills/deal-health-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/manufacturing-sales/skills/deal-health-dashboard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

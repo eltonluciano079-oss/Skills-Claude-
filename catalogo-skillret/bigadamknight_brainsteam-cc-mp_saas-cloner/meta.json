@@ -1,0 +1,15 @@
+{
+ "id": "53cd4a02-b57c-45e5-ac49-9981d5ad6734",
+ "name": "saas-cloner",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/saas-cloner",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/saas-cloner",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/saas-cloner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6468daae-4f2e-4f83-9b5e-b2361c2a2290",
+ "name": "monthly-financials",
+ "namespace": "@dazuck/operator-skills/monthly-financials",
+ "author": "dazuck",
+ "license": "mit",
+ "repo": "dazuck/operator-skills",
+ "source_url": "https://github.com/dazuck/operator-skills/tree/main/skills/monthly-financials",
+ "raw_url": "https://raw.githubusercontent.com/dazuck/operator-skills/main/skills/monthly-financials/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

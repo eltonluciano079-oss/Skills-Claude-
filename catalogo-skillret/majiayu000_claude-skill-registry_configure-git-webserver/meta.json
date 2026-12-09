@@ -1,0 +1,15 @@
+{
+ "id": "dba7a1df-40cb-4ec3-a1c4-d3d24ae47c43",
+ "name": "configure-git-webserver",
+ "namespace": "@majiayu000/claude-skill-registry/configure-git-webserver",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/configure-git-webserver",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/configure-git-webserver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

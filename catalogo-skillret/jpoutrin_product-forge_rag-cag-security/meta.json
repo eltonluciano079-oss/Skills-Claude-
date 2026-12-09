@@ -1,0 +1,15 @@
+{
+ "id": "a8128928-d32b-4123-b17e-5e138fe555cc",
+ "name": "rag-cag-security",
+ "namespace": "@jpoutrin/product-forge/rag-cag-security",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/rag-cag/skills/rag-cag-security",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/rag-cag/skills/rag-cag-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

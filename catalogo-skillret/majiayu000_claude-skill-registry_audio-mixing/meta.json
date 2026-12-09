@@ -1,0 +1,15 @@
+{
+ "id": "35ee70e6-d729-4e11-91ae-05a9f32040cd",
+ "name": "Audio Mixing & Mastering",
+ "namespace": "@majiayu000/claude-skill-registry/audio-mixing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/audio-mixing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/audio-mixing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

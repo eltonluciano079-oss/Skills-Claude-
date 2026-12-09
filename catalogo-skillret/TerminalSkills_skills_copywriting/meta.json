@@ -1,0 +1,15 @@
+{
+ "id": "08c74246-ef2a-4b45-9831-20d0d74c8ec5",
+ "name": "copywriting",
+ "namespace": "@TerminalSkills/skills/copywriting",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/copywriting",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/copywriting/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

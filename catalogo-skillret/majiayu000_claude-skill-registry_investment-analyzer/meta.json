@@ -1,0 +1,15 @@
+{
+ "id": "1e804295-5c71-4e3d-ace8-0c5d779aceb5",
+ "name": "Investment Analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/investment-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/investment-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/investment-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

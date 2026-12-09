@@ -1,0 +1,15 @@
+{
+ "id": "47581c0f-3079-4ea9-8211-ba84f8b003a4",
+ "name": "feature-walkthrough",
+ "namespace": "@majiayu000/claude-skill-registry/feature-walkthrough",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/feature-walkthrough",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/feature-walkthrough/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "testing_qa"
+}

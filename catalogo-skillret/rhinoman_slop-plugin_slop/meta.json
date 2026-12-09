@@ -1,0 +1,15 @@
+{
+ "id": "21a31f97-5c54-4874-97a2-9e3b7f94b6ea",
+ "name": "slop",
+ "namespace": "@rhinoman/slop-plugin/slop",
+ "author": "rhinoman",
+ "license": "apache-2.0",
+ "repo": "rhinoman/slop-plugin",
+ "source_url": "https://github.com/rhinoman/slop-plugin/tree/main/skills/slop",
+ "raw_url": "https://raw.githubusercontent.com/rhinoman/slop-plugin/main/skills/slop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

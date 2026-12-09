@@ -1,0 +1,15 @@
+{
+ "id": "0073361d-60eb-4891-b31e-7d904e6be7ae",
+ "name": "code-review",
+ "namespace": "@ProviderProtocol/ai/code-review",
+ "author": "ProviderProtocol",
+ "license": "mit",
+ "repo": "ProviderProtocol/ai",
+ "source_url": "https://github.com/ProviderProtocol/ai/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/ProviderProtocol/ai/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

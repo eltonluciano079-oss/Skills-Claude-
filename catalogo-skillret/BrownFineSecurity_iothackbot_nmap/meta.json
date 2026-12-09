@@ -1,0 +1,15 @@
+{
+ "id": "32fefd15-9eb4-41d0-b742-883223732981",
+ "name": "nmap",
+ "namespace": "@BrownFineSecurity/iothackbot/nmap",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/nmap",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/nmap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

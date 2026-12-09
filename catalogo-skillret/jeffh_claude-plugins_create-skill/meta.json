@@ -1,0 +1,15 @@
+{
+ "id": "7e5d2da8-0392-4e5d-8775-d8a17d47aeec",
+ "name": "create-skill",
+ "namespace": "@jeffh/claude-plugins/create-skill",
+ "author": "jeffh",
+ "license": "apache-2.0",
+ "repo": "jeffh/claude-plugins",
+ "source_url": "https://github.com/jeffh/claude-plugins/tree/main/pai/skills/create-skill",
+ "raw_url": "https://raw.githubusercontent.com/jeffh/claude-plugins/main/pai/skills/create-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

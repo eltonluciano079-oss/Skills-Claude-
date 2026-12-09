@@ -1,0 +1,15 @@
+{
+ "id": "0221598e-993b-42f5-a19b-6ee5146bc973",
+ "name": "locating-code",
+ "namespace": "@samjhecht/wrangler/locating-code",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/locating-code",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/locating-code/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

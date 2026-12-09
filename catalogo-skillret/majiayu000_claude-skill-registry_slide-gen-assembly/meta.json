@@ -1,0 +1,15 @@
+{
+ "id": "c58f4f65-86df-4fce-9c93-b28f91a97276",
+ "name": "slide-gen-assembly",
+ "namespace": "@majiayu000/claude-skill-registry/slide-gen-assembly",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/slide-gen-assembly",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/slide-gen-assembly/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "de4612c6-f9be-496c-b604-d40d82ea0244",
+ "name": "queue-observability",
+ "namespace": "@nexus-labs-automation/backend-observability/queue-observability",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/backend-observability",
+ "source_url": "https://github.com/nexus-labs-automation/backend-observability/tree/main/skills/queue-observability",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/backend-observability/main/skills/queue-observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

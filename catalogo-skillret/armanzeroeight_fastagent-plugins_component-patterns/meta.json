@@ -1,0 +1,15 @@
+{
+ "id": "5e00a5c8-6193-4515-b811-be87f2be9776",
+ "name": "component-patterns",
+ "namespace": "@armanzeroeight/fastagent-plugins/component-patterns",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/react-toolkit/skills/component-patterns",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/react-toolkit/skills/component-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

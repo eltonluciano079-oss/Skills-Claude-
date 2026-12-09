@@ -1,0 +1,15 @@
+{
+ "id": "605cf69f-43f0-483b-a4ac-935073cfe23c",
+ "name": "ralph-wiggum",
+ "namespace": "@CleanExpo/NodeJS-Starter-V1/ralph-wiggum.skill.md",
+ "author": "CleanExpo",
+ "license": "mit",
+ "repo": "CleanExpo/NodeJS-Starter-V1",
+ "source_url": "https://github.com/CleanExpo/NodeJS-Starter-V1/tree/main/skills/workflow/ralph-wiggum.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/CleanExpo/NodeJS-Starter-V1/main/skills/workflow/ralph-wiggum.skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

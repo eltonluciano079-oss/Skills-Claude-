@@ -1,0 +1,15 @@
+{
+ "id": "d963bb4f-f346-43af-a519-ad01cc02350e",
+ "name": "server-components",
+ "namespace": "@davepoon/buildwithclaude/server-components",
+ "author": "davepoon",
+ "license": "mit",
+ "repo": "davepoon/buildwithclaude",
+ "source_url": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/nextjs-expert/skills/server-components",
+ "raw_url": "https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/nextjs-expert/skills/server-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

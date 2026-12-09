@@ -1,0 +1,15 @@
+{
+ "id": "8f1844f8-d01c-46e6-811e-671765b75207",
+ "name": "pytest-advanced",
+ "namespace": "@laurigates/claude-plugins/pytest-advanced",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/python-plugin/skills/pytest-advanced",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/python-plugin/skills/pytest-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

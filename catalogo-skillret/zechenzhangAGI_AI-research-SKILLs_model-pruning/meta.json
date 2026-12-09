@@ -1,0 +1,15 @@
+{
+ "id": "778491b9-4d40-40ae-9148-08c2782604f4",
+ "name": "model-pruning",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/model-pruning",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/19-emerging-techniques/model-pruning",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/19-emerging-techniques/model-pruning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

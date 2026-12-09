@@ -1,0 +1,15 @@
+{
+ "id": "58300665-69cc-42fe-a584-db4f490a07f1",
+ "name": "ai-organizer-ui-consolidation",
+ "namespace": "@thebearwithabite/ai-file-organizer/ai-organizer-ui-consolidation",
+ "author": "thebearwithabite",
+ "license": "mit",
+ "repo": "thebearwithabite/ai-file-organizer",
+ "source_url": "https://github.com/thebearwithabite/ai-file-organizer/tree/master/.claude/skills/ai-organizer-ui-consolidation",
+ "raw_url": "https://raw.githubusercontent.com/thebearwithabite/ai-file-organizer/master/.claude/skills/ai-organizer-ui-consolidation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "df22f303-5f0b-40ea-bd3e-d7286d03fdb5",
+ "name": "create-haskell-bazel-target",
+ "namespace": "@majiayu000/claude-skill-registry/create-haskell-bazel-target",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/create-haskell-bazel-target",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/create-haskell-bazel-target/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

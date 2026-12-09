@@ -1,0 +1,15 @@
+{
+ "id": "de324866-8deb-46a4-9c3f-1e4ab1276851",
+ "name": "documentation-lookup",
+ "namespace": "@krmcbride/claude-plugins/documentation-lookup",
+ "author": "krmcbride",
+ "license": "mit",
+ "repo": "krmcbride/claude-plugins",
+ "source_url": "https://github.com/krmcbride/claude-plugins/tree/master/essentials/skills/documentation-lookup",
+ "raw_url": "https://raw.githubusercontent.com/krmcbride/claude-plugins/master/essentials/skills/documentation-lookup/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

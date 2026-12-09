@@ -1,0 +1,15 @@
+{
+ "id": "f16fd2b8-e52a-4d99-aac2-f5b10b28c60a",
+ "name": "question-refiner",
+ "namespace": "@yeheng/research/question-refiner",
+ "author": "yeheng",
+ "license": "mit",
+ "repo": "yeheng/research",
+ "source_url": "https://github.com/yeheng/research/tree/main/.claude/skills/question-refiner",
+ "raw_url": "https://raw.githubusercontent.com/yeheng/research/main/.claude/skills/question-refiner/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

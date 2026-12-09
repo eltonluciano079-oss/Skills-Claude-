@@ -1,0 +1,15 @@
+{
+ "id": "3540ed66-027b-4622-97dd-cdb1dd5aef0b",
+ "name": "mcp-converter",
+ "namespace": "@majiayu000/claude-skill-registry/mcp-converter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/mcp-converter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/mcp-converter/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

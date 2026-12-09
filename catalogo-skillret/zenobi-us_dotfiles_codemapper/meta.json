@@ -1,0 +1,15 @@
+{
+ "id": "ae186f17-2930-4fdb-88be-572204618304",
+ "name": "codemapper",
+ "namespace": "@zenobi-us/dotfiles/codemapper",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/devtools/codemapper",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/devtools/codemapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

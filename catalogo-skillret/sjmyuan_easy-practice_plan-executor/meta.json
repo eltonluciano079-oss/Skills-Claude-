@@ -1,0 +1,15 @@
+{
+ "id": "b1ca29e8-5a39-4958-a930-1ec1d9444031",
+ "name": "plan-executor",
+ "namespace": "@sjmyuan/easy-practice/plan-executor",
+ "author": "sjmyuan",
+ "license": "mit",
+ "repo": "sjmyuan/easy-practice",
+ "source_url": "https://github.com/sjmyuan/easy-practice/tree/main/.github/skills/plan-executor",
+ "raw_url": "https://raw.githubusercontent.com/sjmyuan/easy-practice/main/.github/skills/plan-executor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

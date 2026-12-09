@@ -1,0 +1,15 @@
+{
+ "id": "e89cc548-d464-4f94-ad91-2c883cf391b7",
+ "name": "rust-code-organization",
+ "namespace": "@gar-ai/mallorn/rust-patterns-code-organization",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-patterns-code-organization",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-patterns-code-organization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

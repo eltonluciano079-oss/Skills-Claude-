@@ -1,0 +1,15 @@
+{
+ "id": "e0ef75c4-7ded-4b36-9200-c0acdec17e1c",
+ "name": "cloudflare-hyperdrive",
+ "namespace": "@secondsky/claude-skills/cloudflare-hyperdrive",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-hyperdrive/skills/cloudflare-hyperdrive",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-hyperdrive/skills/cloudflare-hyperdrive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

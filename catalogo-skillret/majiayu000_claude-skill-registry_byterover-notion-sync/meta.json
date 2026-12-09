@@ -1,0 +1,15 @@
+{
+ "id": "ed6f0eec-4286-41b1-84f5-5bfab2e89de2",
+ "name": "byterover-notion-sync",
+ "namespace": "@majiayu000/claude-skill-registry/byterover-notion-sync",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/byterover-notion-sync",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/byterover-notion-sync/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

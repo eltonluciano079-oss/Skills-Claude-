@@ -1,0 +1,15 @@
+{
+ "id": "45223c52-dd13-4e0b-bba1-f1a1c5ecb806",
+ "name": "faf-migrate",
+ "namespace": "@Wolfe-Jam/faf-skills/faf-migrate",
+ "author": "Wolfe-Jam",
+ "license": "mit",
+ "repo": "Wolfe-Jam/faf-skills",
+ "source_url": "https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/faf-migrate",
+ "raw_url": "https://raw.githubusercontent.com/Wolfe-Jam/faf-skills/main/skills/faf-migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

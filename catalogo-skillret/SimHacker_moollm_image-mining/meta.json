@@ -1,0 +1,15 @@
+{
+ "id": "1c440fe7-9318-434d-a9b4-9ca943892179",
+ "name": "image-mining",
+ "namespace": "@SimHacker/moollm/image-mining",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/image-mining",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/image-mining/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

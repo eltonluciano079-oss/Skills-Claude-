@@ -1,0 +1,15 @@
+{
+ "id": "b6253266-5f71-4765-b18e-1ab14e56a2d9",
+ "name": "app-store-aso",
+ "namespace": "@TimBroddin/app-store-aso-skill/SKILL.md",
+ "author": "TimBroddin",
+ "license": "mit",
+ "repo": "TimBroddin/app-store-aso-skill",
+ "source_url": "https://github.com/TimBroddin/app-store-aso-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/TimBroddin/app-store-aso-skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

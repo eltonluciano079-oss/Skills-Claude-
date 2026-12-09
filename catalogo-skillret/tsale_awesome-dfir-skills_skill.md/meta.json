@@ -1,0 +1,15 @@
+{
+ "id": "d4019926-0f8c-4cf3-96c6-9b2b84bca5fc",
+ "name": "Windows intrusion timeline (targeted)",
+ "namespace": "@tsale/awesome-dfir-skills/skill.md",
+ "author": "tsale",
+ "license": "apache-2.0",
+ "repo": "tsale/awesome-dfir-skills",
+ "source_url": "https://github.com/tsale/awesome-dfir-skills/tree/main/skills/analysis/windows-intrusion-timeline/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/tsale/awesome-dfir-skills/main/skills/analysis/windows-intrusion-timeline/skill.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

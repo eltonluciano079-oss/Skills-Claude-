@@ -1,0 +1,15 @@
+{
+ "id": "ccba0dd6-3904-441a-9d48-c5ce93efd56e",
+ "name": "seoulsemi",
+ "namespace": "@Cantara/lib-electronic-components/seoulsemi",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/seoulsemi",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/seoulsemi/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1833a45c-1c07-4d84-aca8-71ef4e8e0cde",
+ "name": "release",
+ "namespace": "@henkisdabro/Claude-Code-MCP-Server-Selector/release",
+ "author": "henkisdabro",
+ "license": "mit",
+ "repo": "henkisdabro/Claude-Code-MCP-Server-Selector",
+ "source_url": "https://github.com/henkisdabro/Claude-Code-MCP-Server-Selector/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/henkisdabro/Claude-Code-MCP-Server-Selector/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

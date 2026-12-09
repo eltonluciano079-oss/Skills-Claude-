@@ -1,0 +1,15 @@
+{
+ "id": "81e03ae2-fdf7-4feb-9183-2d7a4c6342eb",
+ "name": "security",
+ "namespace": "@parcadei/Continuous-Claude-v3/security",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/security",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

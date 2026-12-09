@@ -1,0 +1,15 @@
+{
+ "id": "f5871aa2-6771-4437-94b2-9b9c6e4d1e6e",
+ "name": "damage-control",
+ "namespace": "@cfircoo/claude-code-toolkit/damage-control",
+ "author": "cfircoo",
+ "license": "mit",
+ "repo": "cfircoo/claude-code-toolkit",
+ "source_url": "https://github.com/cfircoo/claude-code-toolkit/tree/main/skills/damage-control",
+ "raw_url": "https://raw.githubusercontent.com/cfircoo/claude-code-toolkit/main/skills/damage-control/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

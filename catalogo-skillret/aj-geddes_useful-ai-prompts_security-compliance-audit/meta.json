@@ -1,0 +1,15 @@
+{
+ "id": "873f72a2-1135-4fe9-abf1-aa0c62c218a8",
+ "name": "security-compliance-audit",
+ "namespace": "@aj-geddes/useful-ai-prompts/security-compliance-audit",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/security-compliance-audit",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/security-compliance-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

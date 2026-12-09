@@ -1,0 +1,15 @@
+{
+ "id": "be57f9a8-8427-4613-95fb-8174f4625a8f",
+ "name": "vercel-kv",
+ "namespace": "@secondsky/claude-skills/vercel-kv",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/vercel-kv/skills/vercel-kv",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/vercel-kv/skills/vercel-kv/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

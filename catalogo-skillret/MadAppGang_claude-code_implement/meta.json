@@ -1,0 +1,15 @@
+{
+ "id": "1803399d-05ef-4308-9d3f-5d30caafe865",
+ "name": "implement",
+ "namespace": "@MadAppGang/claude-code/implement",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/conductor/skills/implement",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/conductor/skills/implement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

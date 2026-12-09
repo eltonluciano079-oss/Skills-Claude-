@@ -1,0 +1,15 @@
+{
+ "id": "9fa22c94-6d14-4839-9da8-0162c6fc1f94",
+ "name": "slim-rebranding",
+ "namespace": "@NASA-AMMOS/slim/slim-rebranding",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-rebranding",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-rebranding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

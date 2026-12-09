@@ -1,0 +1,15 @@
+{
+ "id": "a2297f9b-e2a8-46b2-ae5a-1d90332e2766",
+ "name": "seo-optimizer",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/seo-optimizer",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/seo-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/seo-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bc64f183-2daa-4594-90f4-07cb5b3aa56c",
+ "name": "database-query",
+ "namespace": "@Lordjiggy/claude-code-marketplace/database-query",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/integrations/database-query",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/integrations/database-query/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "search",
+ "primary_object": "database",
+ "domain": "database"
+}

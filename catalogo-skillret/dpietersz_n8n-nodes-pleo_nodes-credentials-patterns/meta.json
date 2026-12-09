@@ -1,0 +1,15 @@
+{
+ "id": "7bdf7e49-7339-4f8a-b9c5-72392b08d961",
+ "name": "Nodes Credentials Patterns",
+ "namespace": "@dpietersz/n8n-nodes-pleo/nodes-credentials-patterns",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/nodes-credentials-patterns",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/nodes-credentials-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

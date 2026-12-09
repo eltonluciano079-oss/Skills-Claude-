@@ -1,0 +1,15 @@
+{
+ "id": "c9001be2-4e00-476b-9e7c-b0a2bc8060a8",
+ "name": "inductor",
+ "namespace": "@Cantara/lib-electronic-components/inductor",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/inductor",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/inductor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

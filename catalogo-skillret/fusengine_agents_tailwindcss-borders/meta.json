@@ -1,0 +1,15 @@
+{
+ "id": "388d4c12-e166-402f-84cd-d5b56693e85e",
+ "name": "tailwindcss-borders",
+ "namespace": "@fusengine/agents/tailwindcss-borders",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-borders",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-borders/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

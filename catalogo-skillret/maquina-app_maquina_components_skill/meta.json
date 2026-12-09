@@ -1,0 +1,15 @@
+{
+ "id": "3a523b0b-11b4-4695-84f3-d27ae4585dc7",
+ "name": "maquina-ui-standards",
+ "namespace": "@maquina-app/maquina_components/skill",
+ "author": "maquina-app",
+ "license": "mit",
+ "repo": "maquina-app/maquina_components",
+ "source_url": "https://github.com/maquina-app/maquina_components/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/maquina-app/maquina_components/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

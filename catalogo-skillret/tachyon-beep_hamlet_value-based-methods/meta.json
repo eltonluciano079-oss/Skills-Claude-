@@ -1,0 +1,15 @@
+{
+ "id": "6ff06094-16e9-4087-a2ae-13664ce8b704",
+ "name": "value-based-methods",
+ "namespace": "@tachyon-beep/hamlet/value-based-methods",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/value-based-methods",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/value-based-methods/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

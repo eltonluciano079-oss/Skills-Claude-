@@ -1,0 +1,15 @@
+{
+ "id": "04c79221-78e0-4e04-8414-39b383295064",
+ "name": "playwright-browser",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/playwright-browser",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/playwright-browser",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/playwright-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

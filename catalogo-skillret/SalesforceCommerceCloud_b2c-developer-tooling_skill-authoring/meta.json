@@ -1,0 +1,15 @@
+{
+ "id": "0b87aced-b0ef-40db-b483-11b3ff1613ff",
+ "name": "skill-authoring",
+ "namespace": "@SalesforceCommerceCloud/b2c-developer-tooling/skill-authoring",
+ "author": "SalesforceCommerceCloud",
+ "license": "apache-2.0",
+ "repo": "SalesforceCommerceCloud/b2c-developer-tooling",
+ "source_url": "https://github.com/SalesforceCommerceCloud/b2c-developer-tooling/tree/main/.claude/skills/skill-authoring",
+ "raw_url": "https://raw.githubusercontent.com/SalesforceCommerceCloud/b2c-developer-tooling/main/.claude/skills/skill-authoring/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

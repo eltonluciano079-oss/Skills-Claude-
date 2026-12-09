@@ -1,0 +1,15 @@
+{
+ "id": "5d634220-1c5f-47d4-94ae-a90f8c83e8e7",
+ "name": "pre-dev-api-design",
+ "namespace": "@majiayu000/claude-skill-registry/pre-dev-api-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/pre-dev-api-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/pre-dev-api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5f8b9a66-e9c6-44fa-9cd4-51a162938f2b",
+ "name": "aceternity-ui",
+ "namespace": "@secondsky/claude-skills/aceternity-ui",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/aceternity-ui/skills/aceternity-ui",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/aceternity-ui/skills/aceternity-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1e2f3c54-4e36-4723-b68f-e043ee9ffaf3",
+ "name": "financial-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/financial-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/financial-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/financial-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

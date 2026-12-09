@@ -1,0 +1,15 @@
+{
+ "id": "c1aa5365-e965-4bc3-a89c-49bdc145edd3",
+ "name": "shadcn",
+ "namespace": "@blencorp/claude-code-kit/shadcn",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/shadcn/skills/shadcn",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/shadcn/skills/shadcn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

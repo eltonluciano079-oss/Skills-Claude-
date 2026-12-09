@@ -1,0 +1,15 @@
+{
+ "id": "17faa998-4c1e-440f-9098-1372cc6f55bb",
+ "name": "dsql",
+ "namespace": "@awslabs/mcp/dsql-skill",
+ "author": "awslabs",
+ "license": "apache-2.0",
+ "repo": "awslabs/mcp",
+ "source_url": "https://github.com/awslabs/mcp/tree/main/src/aurora-dsql-mcp-server/skills/dsql-skill",
+ "raw_url": "https://raw.githubusercontent.com/awslabs/mcp/main/src/aurora-dsql-mcp-server/skills/dsql-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f40cbc91-c77e-44af-b752-aa331a87cdaf",
+ "name": "lading-optimize-review",
+ "namespace": "@DataDog/lading/lading-optimize-review",
+ "author": "DataDog",
+ "license": "mit",
+ "repo": "DataDog/lading",
+ "source_url": "https://github.com/DataDog/lading/tree/main/.claude/skills/lading-optimize-review",
+ "raw_url": "https://raw.githubusercontent.com/DataDog/lading/main/.claude/skills/lading-optimize-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

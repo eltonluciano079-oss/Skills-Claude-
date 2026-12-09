@@ -1,0 +1,15 @@
+{
+ "id": "f45e99b9-b64d-446f-b1a1-b8d728de33d2",
+ "name": "rainze-code-writer",
+ "namespace": "@DCRepairCenter/Rainze/rainze-code-writer",
+ "author": "DCRepairCenter",
+ "license": "mit",
+ "repo": "DCRepairCenter/Rainze",
+ "source_url": "https://github.com/DCRepairCenter/Rainze/tree/main/skills/rainze-code-writer",
+ "raw_url": "https://raw.githubusercontent.com/DCRepairCenter/Rainze/main/skills/rainze-code-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

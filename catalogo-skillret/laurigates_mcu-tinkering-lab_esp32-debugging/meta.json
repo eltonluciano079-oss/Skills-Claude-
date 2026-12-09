@@ -1,0 +1,15 @@
+{
+ "id": "5684c80a-d951-45d4-8e78-843f167f6474",
+ "name": "esp32-debugging",
+ "namespace": "@laurigates/mcu-tinkering-lab/esp32-debugging",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/mcu-tinkering-lab",
+ "source_url": "https://github.com/laurigates/mcu-tinkering-lab/tree/main/.claude/skills/esp32-debugging",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/mcu-tinkering-lab/main/.claude/skills/esp32-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

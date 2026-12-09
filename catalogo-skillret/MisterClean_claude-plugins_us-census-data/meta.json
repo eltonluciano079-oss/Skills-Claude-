@@ -1,0 +1,15 @@
+{
+ "id": "7cd7ffba-508e-4a74-90ba-5e3e55681a31",
+ "name": "us-census-data",
+ "namespace": "@MisterClean/claude-plugins/us-census-data",
+ "author": "MisterClean",
+ "license": "mit",
+ "repo": "MisterClean/claude-plugins",
+ "source_url": "https://github.com/MisterClean/claude-plugins/tree/main/skills/us-census-data",
+ "raw_url": "https://raw.githubusercontent.com/MisterClean/claude-plugins/main/skills/us-census-data/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

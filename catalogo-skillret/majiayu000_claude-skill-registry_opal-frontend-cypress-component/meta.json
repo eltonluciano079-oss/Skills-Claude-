@@ -1,0 +1,15 @@
+{
+ "id": "9138f295-67ce-4546-9544-bc8eeea702d3",
+ "name": "opal-frontend-cypress-component",
+ "namespace": "@majiayu000/claude-skill-registry/opal-frontend-cypress-component",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/opal-frontend-cypress-component",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/opal-frontend-cypress-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

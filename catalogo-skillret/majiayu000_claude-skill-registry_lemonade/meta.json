@@ -1,0 +1,15 @@
+{
+ "id": "157c11b1-d693-43f2-9250-4f00776b4909",
+ "name": "lemonade",
+ "namespace": "@majiayu000/claude-skill-registry/lemonade",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lemonade",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lemonade/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

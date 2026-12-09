@@ -1,0 +1,15 @@
+{
+ "id": "ee0772f7-1c3a-4540-9770-05b409366633",
+ "name": "test-generator",
+ "namespace": "@CuriousLearner/devkit/test-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/test-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/test-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

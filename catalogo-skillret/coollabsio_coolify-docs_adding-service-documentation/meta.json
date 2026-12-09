@@ -1,0 +1,15 @@
+{
+ "id": "a851afc3-ac2a-4ddb-9ef8-c8b5eed86328",
+ "name": "adding-service-documentation",
+ "namespace": "@coollabsio/coolify-docs/adding-service-documentation",
+ "author": "coollabsio",
+ "license": "apache-2.0",
+ "repo": "coollabsio/coolify-docs",
+ "source_url": "https://github.com/coollabsio/coolify-docs/tree/v4.x/.claude/skills/adding-service-documentation",
+ "raw_url": "https://raw.githubusercontent.com/coollabsio/coolify-docs/v4.x/.claude/skills/adding-service-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

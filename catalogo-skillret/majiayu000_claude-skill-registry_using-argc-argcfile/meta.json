@@ -1,0 +1,15 @@
+{
+ "id": "c40be44f-c820-4ffd-8a12-785ce1998c73",
+ "name": "Using `argc` / `Argcfile`",
+ "namespace": "@majiayu000/claude-skill-registry/using-argc-argcfile",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/using-argc-argcfile",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/using-argc-argcfile/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

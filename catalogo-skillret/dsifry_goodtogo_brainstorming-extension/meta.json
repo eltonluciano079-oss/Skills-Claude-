@@ -1,0 +1,15 @@
+{
+ "id": "d3123ad6-1232-4bb8-912c-afcff07bb1f1",
+ "name": "brainstorming-extension",
+ "namespace": "@dsifry/goodtogo/brainstorming-extension",
+ "author": "dsifry",
+ "license": "mit",
+ "repo": "dsifry/goodtogo",
+ "source_url": "https://github.com/dsifry/goodtogo/tree/main/.claude/plugins/goodtogo/skills/brainstorming-extension",
+ "raw_url": "https://raw.githubusercontent.com/dsifry/goodtogo/main/.claude/plugins/goodtogo/skills/brainstorming-extension/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

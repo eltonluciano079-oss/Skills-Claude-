@@ -1,0 +1,15 @@
+{
+ "id": "314ace08-20ce-446a-824f-fdb8ca827a7c",
+ "name": "generic-fullstack-ux-designer",
+ "namespace": "@travisjneuman/.claude/generic-fullstack-ux-designer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-fullstack-ux-designer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-fullstack-ux-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

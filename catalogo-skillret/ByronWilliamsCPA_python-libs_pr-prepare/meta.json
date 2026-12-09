@@ -1,0 +1,15 @@
+{
+ "id": "37407355-5cb8-472b-8fef-55e072e5865e",
+ "name": "pr-prepare",
+ "namespace": "@ByronWilliamsCPA/python-libs/pr-prepare",
+ "author": "ByronWilliamsCPA",
+ "license": "mit",
+ "repo": "ByronWilliamsCPA/python-libs",
+ "source_url": "https://github.com/ByronWilliamsCPA/python-libs/tree/main/.claude/skills/pr-prepare",
+ "raw_url": "https://raw.githubusercontent.com/ByronWilliamsCPA/python-libs/main/.claude/skills/pr-prepare/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

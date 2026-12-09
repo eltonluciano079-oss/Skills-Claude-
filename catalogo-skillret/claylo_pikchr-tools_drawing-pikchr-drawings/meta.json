@@ -1,0 +1,15 @@
+{
+ "id": "5e9e18ba-1a48-4e63-8972-67fa42bfd438",
+ "name": "generating-pikchr",
+ "namespace": "@claylo/pikchr-tools/drawing-pikchr-drawings",
+ "author": "claylo",
+ "license": "apache-2.0",
+ "repo": "claylo/pikchr-tools",
+ "source_url": "https://github.com/claylo/pikchr-tools/tree/main/.claude/skills/drawing-pikchr-drawings",
+ "raw_url": "https://raw.githubusercontent.com/claylo/pikchr-tools/main/.claude/skills/drawing-pikchr-drawings/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "068dd44f-b689-4df9-b217-a3ce9e4da9dc",
+ "name": "viral-youtube-titles",
+ "namespace": "@majiayu000/claude-skill-registry/viral-youtube-titles",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/viral-youtube-titles",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/viral-youtube-titles/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

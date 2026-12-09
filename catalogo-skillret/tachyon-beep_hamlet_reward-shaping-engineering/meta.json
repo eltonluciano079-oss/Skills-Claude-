@@ -1,0 +1,15 @@
+{
+ "id": "f4aa7ba1-c9e3-4ffd-938b-bb1c4e9d836f",
+ "name": "reward-shaping-engineering",
+ "namespace": "@tachyon-beep/hamlet/reward-shaping-engineering",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/reward-shaping-engineering",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/reward-shaping-engineering/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

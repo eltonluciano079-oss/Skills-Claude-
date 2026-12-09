@@ -1,0 +1,15 @@
+{
+ "id": "d81c18fc-c7f7-4ebe-9735-2e98572d1032",
+ "name": "rg-flow-acset",
+ "namespace": "@plurigrid/asi/rg-flow-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/rg-flow-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/rg-flow-acset/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "02196b03-3a18-418f-9cff-74b947293744",
+ "name": "project-analysis",
+ "namespace": "@OrdinalDragons/ultimate-workflow/project-analysis",
+ "author": "OrdinalDragons",
+ "license": "mit",
+ "repo": "OrdinalDragons/ultimate-workflow",
+ "source_url": "https://github.com/OrdinalDragons/ultimate-workflow/tree/main/skills/project-analysis",
+ "raw_url": "https://raw.githubusercontent.com/OrdinalDragons/ultimate-workflow/main/skills/project-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

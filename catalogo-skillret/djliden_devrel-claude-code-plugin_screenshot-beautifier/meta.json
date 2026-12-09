@@ -1,0 +1,15 @@
+{
+ "id": "774cb4e3-a8e8-455f-bdf8-c2be96c26de5",
+ "name": "screenshot-beautifier",
+ "namespace": "@djliden/devrel-claude-code-plugin/screenshot-beautifier",
+ "author": "djliden",
+ "license": "mit",
+ "repo": "djliden/devrel-claude-code-plugin",
+ "source_url": "https://github.com/djliden/devrel-claude-code-plugin/tree/main/devrel-autonomy/skills/screenshot-beautifier",
+ "raw_url": "https://raw.githubusercontent.com/djliden/devrel-claude-code-plugin/main/devrel-autonomy/skills/screenshot-beautifier/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

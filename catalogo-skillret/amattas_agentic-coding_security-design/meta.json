@@ -1,0 +1,15 @@
+{
+ "id": "dff2b014-0f9b-4676-9880-28cabc36aac7",
+ "name": "security-design",
+ "namespace": "@amattas/agentic-coding/security-design",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/security-design",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/security-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

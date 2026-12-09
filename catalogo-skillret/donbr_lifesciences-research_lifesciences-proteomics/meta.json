@@ -1,0 +1,15 @@
+{
+ "id": "09e0b717-8518-4fd8-aebd-a9e3bcd775e6",
+ "name": "lifesciences-proteomics",
+ "namespace": "@donbr/lifesciences-research/lifesciences-proteomics",
+ "author": "donbr",
+ "license": "mit",
+ "repo": "donbr/lifesciences-research",
+ "source_url": "https://github.com/donbr/lifesciences-research/tree/main/.claude/skills/lifesciences-proteomics",
+ "raw_url": "https://raw.githubusercontent.com/donbr/lifesciences-research/main/.claude/skills/lifesciences-proteomics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

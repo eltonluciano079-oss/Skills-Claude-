@@ -1,0 +1,15 @@
+{
+ "id": "917a5838-8d53-4b50-a786-be878bbb5672",
+ "name": "persistence-setup",
+ "namespace": "@rshankras/claude-code-apple-skills/persistence-setup",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/generators/persistence-setup",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/generators/persistence-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

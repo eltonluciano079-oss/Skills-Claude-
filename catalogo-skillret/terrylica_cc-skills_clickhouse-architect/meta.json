@@ -1,0 +1,15 @@
+{
+ "id": "db77cfcc-bed3-4e10-94be-b37ebc69e9a6",
+ "name": "clickhouse-architect",
+ "namespace": "@terrylica/cc-skills/clickhouse-architect",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/quality-tools/skills/clickhouse-architect",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/quality-tools/skills/clickhouse-architect/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

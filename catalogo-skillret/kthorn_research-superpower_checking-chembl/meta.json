@@ -1,0 +1,15 @@
+{
+ "id": "43f3f66a-f635-4c76-91cf-54227f65d8e4",
+ "name": "Checking ChEMBL for Structured SAR Data",
+ "namespace": "@kthorn/research-superpower/checking-chembl",
+ "author": "kthorn",
+ "license": "mit",
+ "repo": "kthorn/research-superpower",
+ "source_url": "https://github.com/kthorn/research-superpower/tree/main/skills/research/checking-chembl",
+ "raw_url": "https://raw.githubusercontent.com/kthorn/research-superpower/main/skills/research/checking-chembl/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7aa7fb30-f5ef-407b-b8e6-3f6dd2ecebe0",
+ "name": "rust-ui-architecture",
+ "namespace": "@geoffjay/claude-plugins/rust-ui-architecture",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/rust-gpui-developer/skills/rust-ui-architecture",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/rust-gpui-developer/skills/rust-ui-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fc2556f6-81b5-4396-9342-85045509a890",
+ "name": "shadcn-svelte-skill",
+ "namespace": "@majiayu000/claude-skill-registry/shadcn-svelte-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/shadcn-svelte-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/shadcn-svelte-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

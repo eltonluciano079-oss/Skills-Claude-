@@ -1,0 +1,15 @@
+{
+ "id": "93e29577-d656-483f-8900-e06c0469b874",
+ "name": "shadcn-mcp",
+ "namespace": "@majiayu000/claude-skill-registry/shadcn-mcp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/shadcn-mcp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/shadcn-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

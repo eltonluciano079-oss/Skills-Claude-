@@ -1,0 +1,15 @@
+{
+ "id": "204a2154-f70f-49be-982b-d88e5c10a1e8",
+ "name": "overview-exploration",
+ "namespace": "@mnthe/hardworker-marketplace/overview-exploration",
+ "author": "mnthe",
+ "license": "mit",
+ "repo": "mnthe/hardworker-marketplace",
+ "source_url": "https://github.com/mnthe/hardworker-marketplace/tree/main/plugins/ultrawork/skills/overview-exploration",
+ "raw_url": "https://raw.githubusercontent.com/mnthe/hardworker-marketplace/main/plugins/ultrawork/skills/overview-exploration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

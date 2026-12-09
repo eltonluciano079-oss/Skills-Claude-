@@ -1,0 +1,15 @@
+{
+ "id": "84e69e9c-72c8-49a9-9ffc-9dd4297e943b",
+ "name": "ai-consultants",
+ "namespace": "@matteoscurati/ai-consultants/SKILL.md",
+ "author": "matteoscurati",
+ "license": "mit",
+ "repo": "matteoscurati/ai-consultants",
+ "source_url": "https://github.com/matteoscurati/ai-consultants/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/matteoscurati/ai-consultants/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

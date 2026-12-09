@@ -1,0 +1,15 @@
+{
+ "id": "fe29c63d-bc6b-485c-b766-e91543c7ca5f",
+ "name": "codereview-observability",
+ "namespace": "@xinbenlv/codereview-skills/codereview-observability",
+ "author": "xinbenlv",
+ "license": "mit",
+ "repo": "xinbenlv/codereview-skills",
+ "source_url": "https://github.com/xinbenlv/codereview-skills/tree/main/skills/codereview-observability",
+ "raw_url": "https://raw.githubusercontent.com/xinbenlv/codereview-skills/main/skills/codereview-observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

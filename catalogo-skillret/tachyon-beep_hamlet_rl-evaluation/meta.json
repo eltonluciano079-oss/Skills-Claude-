@@ -1,0 +1,15 @@
+{
+ "id": "6372e55d-634c-43af-9533-b57951526f72",
+ "name": "rl-evaluation",
+ "namespace": "@tachyon-beep/hamlet/rl-evaluation",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/rl-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/rl-evaluation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

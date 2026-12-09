@@ -1,0 +1,15 @@
+{
+ "id": "24f63282-25f0-4372-83aa-0d13a641def7",
+ "name": "managing-google-workspace",
+ "namespace": "@binome-dev/humcp/google",
+ "author": "binome-dev",
+ "license": "mit",
+ "repo": "binome-dev/humcp",
+ "source_url": "https://github.com/binome-dev/humcp/tree/main/src/tools/google",
+ "raw_url": "https://raw.githubusercontent.com/binome-dev/humcp/main/src/tools/google/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9a7df058-d9a3-4497-8fa8-fe295a6daa98",
+ "name": "frontend-ai-guide",
+ "namespace": "@shinpr/claude-code-workflows/frontend-ai-guide",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/frontend-ai-guide",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/frontend-ai-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "web_frontend"
+}

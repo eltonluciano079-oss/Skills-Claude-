@@ -1,0 +1,15 @@
+{
+ "id": "b47fb5cb-82a7-411c-a41e-e92a4d453640",
+ "name": "django-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/django-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/django-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/django-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

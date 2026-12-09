@@ -1,0 +1,15 @@
+{
+ "id": "98694887-b5f1-4972-9315-30d4d86b3c7f",
+ "name": "slack",
+ "namespace": "@clawdbot/clawdbot/slack",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/slack",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/slack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

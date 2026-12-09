@@ -1,0 +1,15 @@
+{
+ "id": "28ae1073-4506-4338-b270-8b2553733473",
+ "name": "springboot-migration",
+ "namespace": "@a-pavithraa/springboot-skills-marketplace/springboot-migration",
+ "author": "a-pavithraa",
+ "license": "mit",
+ "repo": "a-pavithraa/springboot-skills-marketplace",
+ "source_url": "https://github.com/a-pavithraa/springboot-skills-marketplace/tree/main/plugins/springboot-architecture/skills/springboot-migration",
+ "raw_url": "https://raw.githubusercontent.com/a-pavithraa/springboot-skills-marketplace/main/plugins/springboot-architecture/skills/springboot-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

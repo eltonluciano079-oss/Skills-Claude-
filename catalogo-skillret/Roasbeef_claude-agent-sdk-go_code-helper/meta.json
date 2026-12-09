@@ -1,0 +1,15 @@
+{
+ "id": "0a23ecdc-900e-431f-8890-c4662d277275",
+ "name": "Code Helper",
+ "namespace": "@Roasbeef/claude-agent-sdk-go/code-helper",
+ "author": "Roasbeef",
+ "license": "mit",
+ "repo": "Roasbeef/claude-agent-sdk-go",
+ "source_url": "https://github.com/Roasbeef/claude-agent-sdk-go/tree/main/testdata/skills/code-helper",
+ "raw_url": "https://raw.githubusercontent.com/Roasbeef/claude-agent-sdk-go/main/testdata/skills/code-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

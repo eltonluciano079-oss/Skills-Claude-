@@ -1,0 +1,15 @@
+{
+ "id": "4d570133-cad4-4e91-a3fb-97d36c2f152d",
+ "name": "git-workflow",
+ "namespace": "@Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite/git-workflow",
+ "author": "Till-Crazy-Tears-Us-Apart",
+ "license": "mit",
+ "repo": "Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite",
+ "source_url": "https://github.com/Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite/tree/main/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/Till-Crazy-Tears-Us-Apart/Claude-Code-Engineering-Suite/main/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

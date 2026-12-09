@@ -1,0 +1,15 @@
+{
+ "id": "b3a353a6-9763-4936-b0b6-c41cf9746c5e",
+ "name": "sveltia-cms",
+ "namespace": "@secondsky/claude-skills/sveltia-cms",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/sveltia-cms/skills/sveltia-cms",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/sveltia-cms/skills/sveltia-cms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

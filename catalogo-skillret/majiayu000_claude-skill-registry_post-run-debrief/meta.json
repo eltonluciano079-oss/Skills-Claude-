@@ -1,0 +1,15 @@
+{
+ "id": "0878f170-e215-4452-9fbd-472100640933",
+ "name": "post-run-debrief",
+ "namespace": "@majiayu000/claude-skill-registry/post-run-debrief",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/post-run-debrief",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/post-run-debrief/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

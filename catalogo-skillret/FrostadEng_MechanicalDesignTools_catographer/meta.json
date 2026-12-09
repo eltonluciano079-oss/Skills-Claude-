@@ -1,0 +1,15 @@
+{
+ "id": "58225e5c-c905-4547-859e-f0ca7246c881",
+ "name": "cartographer",
+ "namespace": "@FrostadEng/MechanicalDesignTools/catographer",
+ "author": "FrostadEng",
+ "license": "mit",
+ "repo": "FrostadEng/MechanicalDesignTools",
+ "source_url": "https://github.com/FrostadEng/MechanicalDesignTools/tree/main/.claude/skills/catographer",
+ "raw_url": "https://raw.githubusercontent.com/FrostadEng/MechanicalDesignTools/main/.claude/skills/catographer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "acdd47f5-21b7-432b-bd42-66fa4cebeaa4",
+ "name": "reference",
+ "namespace": "@zph/dotfiles/reference",
+ "author": "zph",
+ "license": "mit",
+ "repo": "zph/dotfiles",
+ "source_url": "https://github.com/zph/dotfiles/tree/master/home/dot_config/claude/skills/reference",
+ "raw_url": "https://raw.githubusercontent.com/zph/dotfiles/master/home/dot_config/claude/skills/reference/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "74745b40-0312-4225-b19c-2bfef7bf6bf8",
+ "name": "e2e-testing-backend",
+ "namespace": "@majiayu000/claude-skill-registry/e2e-testing-backend",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/e2e-testing-backend",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/e2e-testing-backend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

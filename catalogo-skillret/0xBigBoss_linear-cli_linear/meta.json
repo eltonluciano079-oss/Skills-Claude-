@@ -1,0 +1,15 @@
+{
+ "id": "3ef5f355-af54-4759-af52-43626c601b76",
+ "name": "linear",
+ "namespace": "@0xBigBoss/linear-cli/linear",
+ "author": "0xBigBoss",
+ "license": "mit",
+ "repo": "0xBigBoss/linear-cli",
+ "source_url": "https://github.com/0xBigBoss/linear-cli/tree/main/skills/linear",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/linear-cli/main/skills/linear/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

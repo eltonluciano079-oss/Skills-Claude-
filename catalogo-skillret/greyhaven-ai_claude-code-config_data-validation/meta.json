@@ -1,0 +1,15 @@
+{
+ "id": "e4fe0787-3648-42e5-9d0b-e1fde4f44caf",
+ "name": "grey-haven-data-validation",
+ "namespace": "@greyhaven-ai/claude-code-config/data-validation",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/data-quality/skills/data-validation",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/data-quality/skills/data-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

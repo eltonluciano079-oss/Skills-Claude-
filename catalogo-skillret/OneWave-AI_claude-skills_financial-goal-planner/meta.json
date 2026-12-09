@@ -1,0 +1,15 @@
+{
+ "id": "96986b3c-8e8a-4665-b26b-55b25a38ec40",
+ "name": "financial-goal-planner",
+ "namespace": "@OneWave-AI/claude-skills/financial-goal-planner",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/financial-goal-planner",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/financial-goal-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

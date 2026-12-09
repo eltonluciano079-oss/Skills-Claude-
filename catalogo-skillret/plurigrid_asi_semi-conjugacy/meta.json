@@ -1,0 +1,15 @@
+{
+ "id": "3264f229-aab1-47a7-8a6d-6838197701c8",
+ "name": "semi-conjugacy",
+ "namespace": "@plurigrid/asi/semi-conjugacy",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/semi-conjugacy",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/semi-conjugacy/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9d29c0eb-8109-41e2-a7d4-75e1476aa293",
+ "name": "writer",
+ "namespace": "@krishagel/geoffrey/writer",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/writer",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

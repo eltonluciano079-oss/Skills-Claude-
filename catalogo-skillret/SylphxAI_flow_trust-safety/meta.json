@@ -1,0 +1,15 @@
+{
+ "id": "84d665f3-7b29-4581-9da1-fff9ad1436a3",
+ "name": "trust-safety",
+ "namespace": "@SylphxAI/flow/trust-safety",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/trust-safety",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/trust-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "54b9f603-57cd-4a46-8ab5-e110fb5905ae",
+ "name": "code-generation-template",
+ "namespace": "@aj-geddes/useful-ai-prompts/code-generation-template",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/code-generation-template",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/code-generation-template/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

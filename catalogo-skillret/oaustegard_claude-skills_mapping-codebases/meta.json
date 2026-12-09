@@ -1,0 +1,15 @@
+{
+ "id": "374d591e-7b9e-457e-8e66-e9b974e2637b",
+ "name": "mapping-codebases",
+ "namespace": "@oaustegard/claude-skills/mapping-codebases",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/mapping-codebases",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/mapping-codebases/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

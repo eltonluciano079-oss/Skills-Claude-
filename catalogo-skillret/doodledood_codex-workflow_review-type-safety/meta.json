@@ -1,0 +1,15 @@
+{
+ "id": "8e85b4bd-723f-492f-9ae2-0d764c4f7ab8",
+ "name": "review-type-safety",
+ "namespace": "@doodledood/codex-workflow/review-type-safety",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/skills/review-type-safety",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/skills/review-type-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

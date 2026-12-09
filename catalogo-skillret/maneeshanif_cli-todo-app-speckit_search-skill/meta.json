@@ -1,0 +1,15 @@
+{
+ "id": "defa2107-0afb-4a0a-a804-f272fbafbaa7",
+ "name": "search-skill",
+ "namespace": "@maneeshanif/cli-todo-app-speckit/search-skill",
+ "author": "maneeshanif",
+ "license": "mit",
+ "repo": "maneeshanif/cli-todo-app-speckit",
+ "source_url": "https://github.com/maneeshanif/cli-todo-app-speckit/tree/main/.claude/skills/search-skill",
+ "raw_url": "https://raw.githubusercontent.com/maneeshanif/cli-todo-app-speckit/main/.claude/skills/search-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

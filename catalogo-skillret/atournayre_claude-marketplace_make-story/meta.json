@@ -1,0 +1,15 @@
+{
+ "id": "437b37e0-11c4-43b4-af1c-62701467760f",
+ "name": "framework:make:story",
+ "namespace": "@atournayre/claude-marketplace/make-story",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/framework/skills/make-story",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/framework/skills/make-story/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

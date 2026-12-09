@@ -1,0 +1,15 @@
+{
+ "id": "cb7e30ec-e2cf-4459-b632-0456d4681350",
+ "name": "angular-testing",
+ "namespace": "@analogjs/angular-skills/angular-testing",
+ "author": "analogjs",
+ "license": "mit",
+ "repo": "analogjs/angular-skills",
+ "source_url": "https://github.com/analogjs/angular-skills/tree/main/skills/angular-testing",
+ "raw_url": "https://raw.githubusercontent.com/analogjs/angular-skills/main/skills/angular-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

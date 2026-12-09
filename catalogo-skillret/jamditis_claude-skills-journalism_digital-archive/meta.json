@@ -1,0 +1,15 @@
+{
+ "id": "b681cb1f-8b80-4662-92f0-96cc8d9d5857",
+ "name": "digital-archive",
+ "namespace": "@jamditis/claude-skills-journalism/digital-archive",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/digital-archive",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/digital-archive/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6c4ac8a6-28e2-49d5-bab3-eedb000d7e6c",
+ "name": "uv",
+ "namespace": "@stickystyle/claude-skills/uv",
+ "author": "stickystyle",
+ "license": "mit",
+ "repo": "stickystyle/claude-skills",
+ "source_url": "https://github.com/stickystyle/claude-skills/tree/main/skills/uv",
+ "raw_url": "https://raw.githubusercontent.com/stickystyle/claude-skills/main/skills/uv/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

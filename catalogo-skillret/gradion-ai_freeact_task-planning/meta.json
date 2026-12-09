@@ -1,0 +1,15 @@
+{
+ "id": "2f764bdf-57b2-4a7b-982b-f12907961c6d",
+ "name": "task-planning",
+ "namespace": "@gradion-ai/freeact/task-planning",
+ "author": "gradion-ai",
+ "license": "apache-2.0",
+ "repo": "gradion-ai/freeact",
+ "source_url": "https://github.com/gradion-ai/freeact/tree/main/freeact/agent/config/templates/skills/task-planning",
+ "raw_url": "https://raw.githubusercontent.com/gradion-ai/freeact/main/freeact/agent/config/templates/skills/task-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "600585f4-5c2e-4a12-a147-d07269c95d5e",
+ "name": "gradient-methods",
+ "namespace": "@parcadei/Continuous-Claude-v3/gradient-methods",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/optimization/gradient-methods",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/optimization/gradient-methods/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

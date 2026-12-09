@@ -1,0 +1,15 @@
+{
+ "id": "94769c2c-a6c6-4bfc-9b03-9581b4606fef",
+ "name": "shared-pool-pattern",
+ "namespace": "@majiayu000/claude-skill-registry/shared-pool-pattern",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/shared-pool-pattern",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/shared-pool-pattern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

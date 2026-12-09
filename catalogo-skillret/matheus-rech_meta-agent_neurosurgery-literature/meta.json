@@ -1,0 +1,15 @@
+{
+ "id": "37aa00e7-801b-4701-94c5-3dcaa2a96cf8",
+ "name": "neurosurgery-literature",
+ "namespace": "@matheus-rech/meta-agent/neurosurgery-literature",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent",
+ "source_url": "https://github.com/matheus-rech/meta-agent/tree/main/packages/skills/neurosurgery-literature",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent/main/packages/skills/neurosurgery-literature/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

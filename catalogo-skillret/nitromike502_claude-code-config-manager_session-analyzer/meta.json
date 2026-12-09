@@ -1,0 +1,15 @@
+{
+ "id": "2724ae6e-d7fe-4ffd-bf6f-9f2a32bae647",
+ "name": "session-analyzer",
+ "namespace": "@nitromike502/claude-code-config-manager/session-analyzer",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/claude-code-config-manager",
+ "source_url": "https://github.com/nitromike502/claude-code-config-manager/tree/main/.claude/skills/session-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/claude-code-config-manager/main/.claude/skills/session-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

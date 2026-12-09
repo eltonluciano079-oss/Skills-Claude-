@@ -1,0 +1,15 @@
+{
+ "id": "0cea4756-aff7-462f-9a90-a2c36c009f7a",
+ "name": "api-documenter",
+ "namespace": "@zenobi-us/dotfiles/api-documenter",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/specialized-domains/api-documenter",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/specialized-domains/api-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

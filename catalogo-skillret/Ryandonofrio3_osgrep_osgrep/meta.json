@@ -1,0 +1,15 @@
+{
+ "id": "bcda8ff2-ca6a-46e8-96e7-5835881750bd",
+ "name": "osgrep",
+ "namespace": "@Ryandonofrio3/osgrep/osgrep",
+ "author": "Ryandonofrio3",
+ "license": "apache-2.0",
+ "repo": "Ryandonofrio3/osgrep",
+ "source_url": "https://github.com/Ryandonofrio3/osgrep/tree/main/plugins/osgrep/skills/osgrep",
+ "raw_url": "https://raw.githubusercontent.com/Ryandonofrio3/osgrep/main/plugins/osgrep/skills/osgrep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

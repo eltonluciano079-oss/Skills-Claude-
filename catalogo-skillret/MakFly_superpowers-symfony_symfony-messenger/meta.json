@@ -1,0 +1,15 @@
+{
+ "id": "1e23f274-10c3-4e71-af97-37b0d035f02a",
+ "name": "symfony:symfony-messenger",
+ "namespace": "@MakFly/superpowers-symfony/symfony-messenger",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/symfony-messenger",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/symfony-messenger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

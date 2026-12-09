@@ -1,0 +1,15 @@
+{
+ "id": "22ad473d-2875-44d9-b4fa-f955b7bff02b",
+ "name": "glab",
+ "namespace": "@bendrucker/claude/glab",
+ "author": "bendrucker",
+ "license": "mit",
+ "repo": "bendrucker/claude",
+ "source_url": "https://github.com/bendrucker/claude/tree/main/plugins/gitlab/skills/glab",
+ "raw_url": "https://raw.githubusercontent.com/bendrucker/claude/main/plugins/gitlab/skills/glab/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

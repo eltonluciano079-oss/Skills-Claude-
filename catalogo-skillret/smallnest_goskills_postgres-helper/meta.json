@@ -1,0 +1,15 @@
+{
+ "id": "d39a07d0-7627-4046-a46e-39bd5543bfae",
+ "name": "postgres-helper",
+ "namespace": "@smallnest/goskills/postgres-helper",
+ "author": "smallnest",
+ "license": "mit",
+ "repo": "smallnest/goskills",
+ "source_url": "https://github.com/smallnest/goskills/tree/master/examples/skill-creator/my-skills/postgres-helper",
+ "raw_url": "https://raw.githubusercontent.com/smallnest/goskills/master/examples/skill-creator/my-skills/postgres-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

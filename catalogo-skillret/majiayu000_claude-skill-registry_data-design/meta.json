@@ -1,0 +1,15 @@
+{
+ "id": "947a0800-5126-4cd5-92ae-62af35998c1d",
+ "name": "data-design",
+ "namespace": "@majiayu000/claude-skill-registry/data-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/data-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/data-design/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f6eff6ae-903a-41a5-927c-3f02d9a42355",
+ "name": "pbt-workflow-guide",
+ "namespace": "@f4ah6o/aletheia.mbt/pbt-workflow-guide",
+ "author": "f4ah6o",
+ "license": "apache-2.0",
+ "repo": "f4ah6o/aletheia.mbt",
+ "source_url": "https://github.com/f4ah6o/aletheia.mbt/tree/main/.claude-plugin/plugins/pbt-workflow-guide",
+ "raw_url": "https://raw.githubusercontent.com/f4ah6o/aletheia.mbt/main/.claude-plugin/plugins/pbt-workflow-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

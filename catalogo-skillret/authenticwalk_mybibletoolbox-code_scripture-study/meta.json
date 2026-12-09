@@ -1,0 +1,15 @@
+{
+ "id": "fe54cf3a-317d-49f3-9ece-764543051b1f",
+ "name": "scripture-study",
+ "namespace": "@authenticwalk/mybibletoolbox-code/scripture-study",
+ "author": "authenticwalk",
+ "license": "mit",
+ "repo": "authenticwalk/mybibletoolbox-code",
+ "source_url": "https://github.com/authenticwalk/mybibletoolbox-code/tree/main/.claude/skills/scripture-study",
+ "raw_url": "https://raw.githubusercontent.com/authenticwalk/mybibletoolbox-code/main/.claude/skills/scripture-study/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

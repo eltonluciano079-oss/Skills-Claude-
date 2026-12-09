@@ -1,0 +1,15 @@
+{
+ "id": "45fa2a22-c2b1-473d-b50d-250566f5e7fc",
+ "name": "slim-governance",
+ "namespace": "@NASA-AMMOS/slim/slim-governance",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-governance",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-governance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

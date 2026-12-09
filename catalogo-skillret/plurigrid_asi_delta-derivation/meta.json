@@ -1,0 +1,15 @@
+{
+ "id": "d649b6bf-f1b6-46b3-a998-08a4661b4bd3",
+ "name": "delta-derivation",
+ "namespace": "@plurigrid/asi/delta-derivation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/delta-derivation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/delta-derivation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

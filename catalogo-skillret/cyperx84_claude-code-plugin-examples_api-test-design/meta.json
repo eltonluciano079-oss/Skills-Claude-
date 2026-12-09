@@ -1,0 +1,15 @@
+{
+ "id": "6ba32644-57a4-4e91-aba1-aec2385d94e1",
+ "name": "API Test Design",
+ "namespace": "@cyperx84/claude-code-plugin-examples/api-test-design",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/04-real-world/api-testing-plugin/skills/api-test-design",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/04-real-world/api-testing-plugin/skills/api-test-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

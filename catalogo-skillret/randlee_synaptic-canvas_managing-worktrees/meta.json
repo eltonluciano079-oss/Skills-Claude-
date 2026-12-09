@@ -1,0 +1,15 @@
+{
+ "id": "60996d99-3c8a-4bac-8cae-3f0a0ba29c9d",
+ "name": "sc-managing-worktrees",
+ "namespace": "@randlee/synaptic-canvas/managing-worktrees",
+ "author": "randlee",
+ "license": "mit",
+ "repo": "randlee/synaptic-canvas",
+ "source_url": "https://github.com/randlee/synaptic-canvas/tree/main/.claude.local-backup-20251130130230/skills/managing-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/randlee/synaptic-canvas/main/.claude.local-backup-20251130130230/skills/managing-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

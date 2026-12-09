@@ -1,0 +1,15 @@
+{
+ "id": "49436498-1202-4f60-8534-b75cdcf43cad",
+ "name": "web-content",
+ "namespace": "@vrslev/dotfiles/web-content",
+ "author": "vrslev",
+ "license": "mit",
+ "repo": "vrslev/dotfiles",
+ "source_url": "https://github.com/vrslev/dotfiles/tree/main/home/.pi/agent/skills/web-content",
+ "raw_url": "https://raw.githubusercontent.com/vrslev/dotfiles/main/home/.pi/agent/skills/web-content/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

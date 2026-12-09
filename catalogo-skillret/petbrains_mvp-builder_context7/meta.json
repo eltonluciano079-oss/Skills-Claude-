@@ -1,0 +1,15 @@
+{
+ "id": "6049c416-5f52-4add-846c-0f8189520b99",
+ "name": "context7",
+ "namespace": "@petbrains/mvp-builder/context7",
+ "author": "petbrains",
+ "license": "mit",
+ "repo": "petbrains/mvp-builder",
+ "source_url": "https://github.com/petbrains/mvp-builder/tree/main/.claude/skills/context7",
+ "raw_url": "https://raw.githubusercontent.com/petbrains/mvp-builder/main/.claude/skills/context7/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

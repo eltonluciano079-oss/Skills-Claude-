@@ -1,0 +1,15 @@
+{
+ "id": "6d682efd-6cb6-4634-b5f9-5a3cc3a8d30e",
+ "name": "cook-county-data-portal",
+ "namespace": "@MisterClean/claude-plugins/cook-county-data-portal",
+ "author": "MisterClean",
+ "license": "mit",
+ "repo": "MisterClean/claude-plugins",
+ "source_url": "https://github.com/MisterClean/claude-plugins/tree/main/skills/cook-county-data-portal",
+ "raw_url": "https://raw.githubusercontent.com/MisterClean/claude-plugins/main/skills/cook-county-data-portal/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

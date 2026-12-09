@@ -1,0 +1,15 @@
+{
+ "id": "7da7403b-ca48-4f17-a762-51623595f696",
+ "name": "wa-reliability-review",
+ "namespace": "@brendankowitz/agent-session-search-tools/wa-reliability-review",
+ "author": "brendankowitz",
+ "license": "mit",
+ "repo": "brendankowitz/agent-session-search-tools",
+ "source_url": "https://github.com/brendankowitz/agent-session-search-tools/tree/main/.github/skills/wa-reliability-review",
+ "raw_url": "https://raw.githubusercontent.com/brendankowitz/agent-session-search-tools/main/.github/skills/wa-reliability-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

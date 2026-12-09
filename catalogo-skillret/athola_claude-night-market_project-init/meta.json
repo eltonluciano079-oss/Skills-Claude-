@@ -1,0 +1,15 @@
+{
+ "id": "5cb8e5a0-2c5d-4803-b826-1c7793c3409a",
+ "name": "project-init",
+ "namespace": "@athola/claude-night-market/project-init",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/attune/skills/project-init",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/attune/skills/project-init/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

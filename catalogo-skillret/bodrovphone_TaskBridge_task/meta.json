@@ -1,0 +1,15 @@
+{
+ "id": "6d428721-3a01-40e7-a0ea-cf6e4e36bdac",
+ "name": "task",
+ "namespace": "@bodrovphone/TaskBridge/task",
+ "author": "bodrovphone",
+ "license": "mit",
+ "repo": "bodrovphone/TaskBridge",
+ "source_url": "https://github.com/bodrovphone/TaskBridge/tree/main/.claude/skills/task",
+ "raw_url": "https://raw.githubusercontent.com/bodrovphone/TaskBridge/main/.claude/skills/task/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

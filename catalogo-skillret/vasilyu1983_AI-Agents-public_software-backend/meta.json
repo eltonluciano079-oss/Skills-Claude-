@@ -1,0 +1,15 @@
+{
+ "id": "12743546-59b1-49c4-93fb-f651692ba38f",
+ "name": "software-backend",
+ "namespace": "@vasilyu1983/AI-Agents-public/software-backend",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/software-backend",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/software-backend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

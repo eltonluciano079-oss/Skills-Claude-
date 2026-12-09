@@ -1,0 +1,15 @@
+{
+ "id": "62a454a1-3f14-4edc-a03c-f1c2597c021c",
+ "name": "session-continuity",
+ "namespace": "@jagreehal/jagreehal-claude-skills/session-continuity",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/session-continuity",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/session-continuity/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

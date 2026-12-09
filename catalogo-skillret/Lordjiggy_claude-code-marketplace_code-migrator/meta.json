@@ -1,0 +1,15 @@
+{
+ "id": "cd93ac9c-d03c-4130-b238-94281b628ff0",
+ "name": "code-migrator",
+ "namespace": "@Lordjiggy/claude-code-marketplace/code-migrator",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/development/code-migrator",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/development/code-migrator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

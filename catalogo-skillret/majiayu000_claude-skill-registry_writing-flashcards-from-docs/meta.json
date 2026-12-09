@@ -1,0 +1,15 @@
+{
+ "id": "751a0bdf-7879-4e7b-98ac-e5908412481e",
+ "name": "writing-flashcards-from-docs",
+ "namespace": "@majiayu000/claude-skill-registry/writing-flashcards-from-docs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/writing-flashcards-from-docs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/writing-flashcards-from-docs/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

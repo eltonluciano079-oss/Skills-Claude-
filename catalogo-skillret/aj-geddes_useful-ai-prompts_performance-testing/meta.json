@@ -1,0 +1,15 @@
+{
+ "id": "2db67aba-2e30-4299-9a35-e96c253bada1",
+ "name": "performance-testing",
+ "namespace": "@aj-geddes/useful-ai-prompts/performance-testing",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/performance-testing",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/performance-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

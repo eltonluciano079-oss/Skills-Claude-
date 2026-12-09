@@ -1,0 +1,15 @@
+{
+ "id": "a3f85bf7-143d-4b2b-b7b3-6c6aa689c4ef",
+ "name": "github-api",
+ "namespace": "@jchidley/github-sdk-manager/github-api",
+ "author": "jchidley",
+ "license": "apache-2.0",
+ "repo": "jchidley/github-sdk-manager",
+ "source_url": "https://github.com/jchidley/github-sdk-manager/tree/main/.claude/skills/github-api",
+ "raw_url": "https://raw.githubusercontent.com/jchidley/github-sdk-manager/main/.claude/skills/github-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

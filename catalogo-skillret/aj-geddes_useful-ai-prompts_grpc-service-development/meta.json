@@ -1,0 +1,15 @@
+{
+ "id": "a2f76b5a-16d0-494d-b3b3-b70d5b91bb9c",
+ "name": "grpc-service-development",
+ "namespace": "@aj-geddes/useful-ai-prompts/grpc-service-development",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/grpc-service-development",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/grpc-service-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

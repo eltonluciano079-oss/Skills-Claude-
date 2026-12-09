@@ -1,0 +1,15 @@
+{
+ "id": "5a1f493e-c286-4cdf-9938-8d5847af3b5a",
+ "name": "python-async",
+ "namespace": "@athola/claude-night-market/python-async",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/parseltongue/skills/python-async",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/parseltongue/skills/python-async/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

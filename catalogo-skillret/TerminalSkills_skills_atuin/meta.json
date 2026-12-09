@@ -1,0 +1,15 @@
+{
+ "id": "2e939d6c-9f65-4377-8c9b-87109e4881e4",
+ "name": "atuin",
+ "namespace": "@TerminalSkills/skills/atuin",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/atuin",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/atuin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

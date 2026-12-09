@@ -1,0 +1,15 @@
+{
+ "id": "9b105d0d-4c45-4028-922b-c1be9cd2f354",
+ "name": "hugo-template-dev",
+ "namespace": "@influxdata/docs-v2/hugo-template-dev",
+ "author": "influxdata",
+ "license": "mit",
+ "repo": "influxdata/docs-v2",
+ "source_url": "https://github.com/influxdata/docs-v2/tree/master/.claude/skills/hugo-template-dev",
+ "raw_url": "https://raw.githubusercontent.com/influxdata/docs-v2/master/.claude/skills/hugo-template-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

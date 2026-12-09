@@ -1,0 +1,15 @@
+{
+ "id": "9cb21826-5b93-4200-87d0-1ea01ceeb6d6",
+ "name": "gemini-imagen",
+ "namespace": "@notque/gemini-imagen/gemini-imagen",
+ "author": "notque",
+ "license": "mit",
+ "repo": "notque/gemini-imagen",
+ "source_url": "https://github.com/notque/gemini-imagen/tree/main/skills/gemini-imagen",
+ "raw_url": "https://raw.githubusercontent.com/notque/gemini-imagen/main/skills/gemini-imagen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

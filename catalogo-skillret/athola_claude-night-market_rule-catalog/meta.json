@@ -1,0 +1,15 @@
+{
+ "id": "1245c2f7-e8fa-4823-a3df-32018d6a5477",
+ "name": "rule-catalog",
+ "namespace": "@athola/claude-night-market/rule-catalog",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/hookify/skills/rule-catalog",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/hookify/skills/rule-catalog/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

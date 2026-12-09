@@ -1,0 +1,15 @@
+{
+ "id": "a8f444c6-6e71-4616-b72b-155b2b41c513",
+ "name": "command-development",
+ "namespace": "@sjnims/plugin-dev/command-development",
+ "author": "sjnims",
+ "license": "mit",
+ "repo": "sjnims/plugin-dev",
+ "source_url": "https://github.com/sjnims/plugin-dev/tree/main/plugins/plugin-dev/skills/command-development",
+ "raw_url": "https://raw.githubusercontent.com/sjnims/plugin-dev/main/plugins/plugin-dev/skills/command-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ef096479-04b9-4442-9ca7-5f7f2a44b9e8",
+ "name": "cui-css",
+ "namespace": "@cuioss/cui-llm-rules/cui-css",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-frontend-expert/skills/cui-css",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-frontend-expert/skills/cui-css/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

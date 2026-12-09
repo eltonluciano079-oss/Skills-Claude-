@@ -1,0 +1,15 @@
+{
+ "id": "91e97a5e-ab28-4bb6-bd99-12c3ba3a0e25",
+ "name": "asset-audit",
+ "namespace": "@webflow/webflow-skills/asset-audit",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/asset-audit",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-skills/skills/asset-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

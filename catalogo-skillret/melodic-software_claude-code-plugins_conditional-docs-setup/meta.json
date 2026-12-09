@@ -1,0 +1,15 @@
+{
+ "id": "109fdd6a-21b1-48f9-bfce-de01e3e49e09",
+ "name": "conditional-docs-setup",
+ "namespace": "@melodic-software/claude-code-plugins/conditional-docs-setup",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/conditional-docs-setup",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/conditional-docs-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

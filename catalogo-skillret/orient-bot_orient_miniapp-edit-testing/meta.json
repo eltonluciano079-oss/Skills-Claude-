@@ -1,0 +1,15 @@
+{
+ "id": "aa7686bc-cff2-47da-9477-ea388732953f",
+ "name": "miniapp-edit-testing",
+ "namespace": "@orient-bot/orient/miniapp-edit-testing",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/miniapp-edit-testing",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/miniapp-edit-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

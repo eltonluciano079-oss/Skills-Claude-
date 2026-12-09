@@ -1,0 +1,15 @@
+{
+ "id": "476215ea-d279-4680-ad55-62444d062e79",
+ "name": "ai-engineer",
+ "namespace": "@rmyndharis/antigravity-skills/ai-engineer",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/ai-engineer",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/ai-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

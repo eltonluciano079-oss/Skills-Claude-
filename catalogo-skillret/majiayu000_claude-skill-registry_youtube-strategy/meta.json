@@ -1,0 +1,15 @@
+{
+ "id": "84bd9b0a-0c4f-401e-9a51-48e50bf88315",
+ "name": "youtube-strategy",
+ "namespace": "@majiayu000/claude-skill-registry/youtube-strategy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/youtube-strategy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/youtube-strategy/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

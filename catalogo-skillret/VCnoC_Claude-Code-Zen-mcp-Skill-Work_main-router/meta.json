@@ -1,0 +1,15 @@
+{
+ "id": "638a984c-7102-4f72-82dc-8be905b364df",
+ "name": "main-router",
+ "namespace": "@VCnoC/Claude-Code-Zen-mcp-Skill-Work/main-router",
+ "author": "VCnoC",
+ "license": "apache-2.0",
+ "repo": "VCnoC/Claude-Code-Zen-mcp-Skill-Work",
+ "source_url": "https://github.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/tree/main/skills/main-router",
+ "raw_url": "https://raw.githubusercontent.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/main/skills/main-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

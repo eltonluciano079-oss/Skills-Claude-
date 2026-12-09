@@ -1,0 +1,15 @@
+{
+ "id": "6a30aac1-d115-4a08-b9b5-a66379a252dd",
+ "name": "code-review",
+ "namespace": "@seosd97/unwrap.fm/code-review",
+ "author": "seosd97",
+ "license": "mit",
+ "repo": "seosd97/unwrap.fm",
+ "source_url": "https://github.com/seosd97/unwrap.fm/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/seosd97/unwrap.fm/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

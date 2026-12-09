@@ -1,0 +1,15 @@
+{
+ "id": "ec6ddb26-0c80-4666-8c44-8fc43ff6a87f",
+ "name": "Failure Postmortem",
+ "namespace": "@Sounder25/Google-Antigravity-Skills-Library/20_failure_postmortem",
+ "author": "Sounder25",
+ "license": "apache-2.0",
+ "repo": "Sounder25/Google-Antigravity-Skills-Library",
+ "source_url": "https://github.com/Sounder25/Google-Antigravity-Skills-Library/tree/main/20_failure_postmortem",
+ "raw_url": "https://raw.githubusercontent.com/Sounder25/Google-Antigravity-Skills-Library/main/20_failure_postmortem/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

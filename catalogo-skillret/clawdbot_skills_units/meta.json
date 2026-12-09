@@ -1,0 +1,15 @@
+{
+ "id": "d7bf4464-9ee4-4697-9920-b1bb4a01523a",
+ "name": "units",
+ "namespace": "@clawdbot/skills/units",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/asleep123/units",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/asleep123/units/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

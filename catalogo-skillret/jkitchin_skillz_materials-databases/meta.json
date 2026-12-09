@@ -1,0 +1,15 @@
+{
+ "id": "2260c62a-1bdb-465d-9af9-97745dab52d2",
+ "name": "materials-databases",
+ "namespace": "@jkitchin/skillz/materials-databases",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/research/materials-databases",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/research/materials-databases/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

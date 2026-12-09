@@ -1,0 +1,15 @@
+{
+ "id": "78ef656b-f6a0-46b8-ba6a-9287397b37bf",
+ "name": "ellies-frontend-standards",
+ "namespace": "@majiayu000/claude-skill-registry/ellies-frontend-standards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/ellies-frontend-standards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/ellies-frontend-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

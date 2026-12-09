@@ -1,0 +1,15 @@
+{
+ "id": "cfbd16bb-ad4d-4104-8ed4-8b0d2198e737",
+ "name": "triangle-metrics",
+ "namespace": "@plurigrid/asi/triangle-metrics",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/triangle-metrics",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/triangle-metrics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

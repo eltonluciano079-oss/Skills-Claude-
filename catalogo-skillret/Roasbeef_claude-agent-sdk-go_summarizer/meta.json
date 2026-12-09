@@ -1,0 +1,15 @@
+{
+ "id": "5c0738db-6ec7-4fab-89db-a794c58c454d",
+ "name": "Summarizer",
+ "namespace": "@Roasbeef/claude-agent-sdk-go/summarizer",
+ "author": "Roasbeef",
+ "license": "mit",
+ "repo": "Roasbeef/claude-agent-sdk-go",
+ "source_url": "https://github.com/Roasbeef/claude-agent-sdk-go/tree/main/testdata/skills/summarizer",
+ "raw_url": "https://raw.githubusercontent.com/Roasbeef/claude-agent-sdk-go/main/testdata/skills/summarizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8b499394-9e6c-482f-9ef6-3bd11df1e2c1",
+ "name": "onboarding",
+ "namespace": "@melodic-software/claude-code-plugins/onboarding",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/melodic-software/skills/onboarding",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/melodic-software/skills/onboarding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

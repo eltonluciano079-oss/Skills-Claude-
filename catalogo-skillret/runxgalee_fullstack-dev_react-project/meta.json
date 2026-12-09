@@ -1,0 +1,15 @@
+{
+ "id": "f8038efd-401f-46d7-99d8-b3bb1f4a8144",
+ "name": "react-project",
+ "namespace": "@runxgalee/fullstack-dev/react-project",
+ "author": "runxgalee",
+ "license": "mit",
+ "repo": "runxgalee/fullstack-dev",
+ "source_url": "https://github.com/runxgalee/fullstack-dev/tree/main/plugins/onboarding/skills/react-project",
+ "raw_url": "https://raw.githubusercontent.com/runxgalee/fullstack-dev/main/plugins/onboarding/skills/react-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

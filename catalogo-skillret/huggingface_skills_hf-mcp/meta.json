@@ -1,0 +1,15 @@
+{
+ "id": "4482cbf3-4d7d-4ff8-b5b4-955968324ec7",
+ "name": "hf-mcp",
+ "namespace": "@huggingface/skills/hf-mcp",
+ "author": "huggingface",
+ "license": "apache-2.0",
+ "repo": "huggingface/skills",
+ "source_url": "https://github.com/huggingface/skills/tree/main/hf-mcp/skills/hf-mcp",
+ "raw_url": "https://raw.githubusercontent.com/huggingface/skills/main/hf-mcp/skills/hf-mcp/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

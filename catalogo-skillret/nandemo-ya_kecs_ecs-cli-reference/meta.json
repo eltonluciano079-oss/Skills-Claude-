@@ -1,0 +1,15 @@
+{
+ "id": "bb934be5-f5f6-48f3-8b81-03a47c58a934",
+ "name": "ecs-cli-reference",
+ "namespace": "@nandemo-ya/kecs/ecs-cli-reference",
+ "author": "nandemo-ya",
+ "license": "apache-2.0",
+ "repo": "nandemo-ya/kecs",
+ "source_url": "https://github.com/nandemo-ya/kecs/tree/main/.claude/skills/ecs-cli-reference",
+ "raw_url": "https://raw.githubusercontent.com/nandemo-ya/kecs/main/.claude/skills/ecs-cli-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

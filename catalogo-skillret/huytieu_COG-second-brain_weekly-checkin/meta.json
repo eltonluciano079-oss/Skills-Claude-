@@ -1,0 +1,15 @@
+{
+ "id": "f42569b5-19b6-4ee9-89c5-09db7eea32ff",
+ "name": "weekly-checkin",
+ "namespace": "@huytieu/COG-second-brain/weekly-checkin",
+ "author": "huytieu",
+ "license": "mit",
+ "repo": "huytieu/COG-second-brain",
+ "source_url": "https://github.com/huytieu/COG-second-brain/tree/main/.claude/skills/weekly-checkin",
+ "raw_url": "https://raw.githubusercontent.com/huytieu/COG-second-brain/main/.claude/skills/weekly-checkin/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9f58da08-5e8f-4eed-88d4-67e05fa600c0",
+ "name": "ward-identity-checker",
+ "namespace": "@plurigrid/asi/ward-identity-checker",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ward-identity-checker",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ward-identity-checker/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

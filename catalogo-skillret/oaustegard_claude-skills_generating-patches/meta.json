@@ -1,0 +1,15 @@
+{
+ "id": "b7b271fa-3772-48c9-8c47-b6d474d83736",
+ "name": "generating-patches",
+ "namespace": "@oaustegard/claude-skills/generating-patches",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/generating-patches",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/generating-patches/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

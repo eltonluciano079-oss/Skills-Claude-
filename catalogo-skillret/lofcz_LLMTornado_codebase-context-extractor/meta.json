@@ -1,0 +1,15 @@
+{
+ "id": "8f60818d-a803-42e8-845c-0e7d05f81a20",
+ "name": "codebase-context-extractor",
+ "namespace": "@lofcz/LLMTornado/codebase-context-extractor",
+ "author": "lofcz",
+ "license": "mit",
+ "repo": "lofcz/LLMTornado",
+ "source_url": "https://github.com/lofcz/LLMTornado/tree/master/src/LlmTornado.Tests/Static/Files/Skills/codebase-context-extractor",
+ "raw_url": "https://raw.githubusercontent.com/lofcz/LLMTornado/master/src/LlmTornado.Tests/Static/Files/Skills/codebase-context-extractor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

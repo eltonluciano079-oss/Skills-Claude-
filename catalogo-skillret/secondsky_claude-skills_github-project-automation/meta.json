@@ -1,0 +1,15 @@
+{
+ "id": "452b795d-8ee8-4af4-bf3e-4569b6dc448a",
+ "name": "github-project-automation",
+ "namespace": "@secondsky/claude-skills/github-project-automation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/github-project-automation/skills/github-project-automation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/github-project-automation/skills/github-project-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1854dae2-43b0-466c-83a9-90244c1fc17d",
+ "name": "axiom-using-axiom",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-using-axiom",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-using-axiom",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-using-axiom/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

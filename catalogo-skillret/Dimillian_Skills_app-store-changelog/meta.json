@@ -1,0 +1,15 @@
+{
+ "id": "a63de00e-e2df-44f2-9100-54982c943e49",
+ "name": "app-store-changelog",
+ "namespace": "@Dimillian/Skills/app-store-changelog",
+ "author": "Dimillian",
+ "license": "mit",
+ "repo": "Dimillian/Skills",
+ "source_url": "https://github.com/Dimillian/Skills/tree/main/app-store-changelog",
+ "raw_url": "https://raw.githubusercontent.com/Dimillian/Skills/main/app-store-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

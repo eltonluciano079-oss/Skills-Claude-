@@ -1,0 +1,15 @@
+{
+ "id": "57cf40ea-7bb8-4698-a340-d54d9ab13eb1",
+ "name": "permissions-manager",
+ "namespace": "@SpillwaveSolutions/claude_permissions_skill/SKILL.md",
+ "author": "SpillwaveSolutions",
+ "license": "mit",
+ "repo": "SpillwaveSolutions/claude_permissions_skill",
+ "source_url": "https://github.com/SpillwaveSolutions/claude_permissions_skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/SpillwaveSolutions/claude_permissions_skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

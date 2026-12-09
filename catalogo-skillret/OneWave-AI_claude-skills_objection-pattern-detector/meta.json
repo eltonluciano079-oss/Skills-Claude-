@@ -1,0 +1,15 @@
+{
+ "id": "4871ac11-fb10-4889-8f3c-e9cd1559d4ee",
+ "name": "objection-pattern-detector",
+ "namespace": "@OneWave-AI/claude-skills/objection-pattern-detector",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/objection-pattern-detector",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/objection-pattern-detector/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

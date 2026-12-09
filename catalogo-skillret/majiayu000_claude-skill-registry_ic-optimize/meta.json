@@ -1,0 +1,15 @@
+{
+ "id": "776d59df-6adb-498f-a158-f844f19b8976",
+ "name": "ic-optimize",
+ "namespace": "@majiayu000/claude-skill-registry/ic-optimize",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ic-optimize",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ic-optimize/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "df063725-5476-445c-9b5c-53954e5fc9b2",
+ "name": "new-workflow",
+ "namespace": "@Narcis13/workscript/new-workflow",
+ "author": "Narcis13",
+ "license": "mit",
+ "repo": "Narcis13/workscript",
+ "source_url": "https://github.com/Narcis13/workscript/tree/main/.claude/skills/new-workflow",
+ "raw_url": "https://raw.githubusercontent.com/Narcis13/workscript/main/.claude/skills/new-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

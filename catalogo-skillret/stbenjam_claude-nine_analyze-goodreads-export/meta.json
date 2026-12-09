@@ -1,0 +1,15 @@
+{
+ "id": "64194bbe-1b8c-48ae-9a04-bc77c0201491",
+ "name": "use-goodreads-export",
+ "namespace": "@stbenjam/claude-nine/analyze-goodreads-export",
+ "author": "stbenjam",
+ "license": "mit",
+ "repo": "stbenjam/claude-nine",
+ "source_url": "https://github.com/stbenjam/claude-nine/tree/main/plugins/goodreads/skills/analyze-goodreads-export",
+ "raw_url": "https://raw.githubusercontent.com/stbenjam/claude-nine/main/plugins/goodreads/skills/analyze-goodreads-export/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

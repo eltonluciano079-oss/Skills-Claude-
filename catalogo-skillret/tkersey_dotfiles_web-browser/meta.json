@@ -1,0 +1,15 @@
+{
+ "id": "7b87a147-f2da-4ff0-b528-1de383141d74",
+ "name": "web-browser",
+ "namespace": "@tkersey/dotfiles/web-browser",
+ "author": "tkersey",
+ "license": "mit",
+ "repo": "tkersey/dotfiles",
+ "source_url": "https://github.com/tkersey/dotfiles/tree/main/codex/skills/web-browser",
+ "raw_url": "https://raw.githubusercontent.com/tkersey/dotfiles/main/codex/skills/web-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

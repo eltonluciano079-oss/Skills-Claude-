@@ -1,0 +1,15 @@
+{
+ "id": "181be87b-d2b1-427f-af9e-e3650fd32315",
+ "name": "git-worktree",
+ "namespace": "@v1truv1us/ai-eng-system/git-worktree",
+ "author": "v1truv1us",
+ "license": "mit",
+ "repo": "v1truv1us/ai-eng-system",
+ "source_url": "https://github.com/v1truv1us/ai-eng-system/tree/main/skills/git-worktree",
+ "raw_url": "https://raw.githubusercontent.com/v1truv1us/ai-eng-system/main/skills/git-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1c21fcac-b1a1-4c83-a923-cc99d94e8c63",
+ "name": "dependency-upgrade",
+ "namespace": "@sgcarstrends/sgcarstrends/dependency-upgrade",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/dependency-upgrade",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/dependency-upgrade/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

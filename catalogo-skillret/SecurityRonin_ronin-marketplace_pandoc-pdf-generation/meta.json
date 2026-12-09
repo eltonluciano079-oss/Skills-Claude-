@@ -1,0 +1,15 @@
+{
+ "id": "a39788c8-4001-4e24-8d82-05b3e66d5c39",
+ "name": "pandoc-pdf-generation",
+ "namespace": "@SecurityRonin/ronin-marketplace/pandoc-pdf-generation",
+ "author": "SecurityRonin",
+ "license": "mit",
+ "repo": "SecurityRonin/ronin-marketplace",
+ "source_url": "https://github.com/SecurityRonin/ronin-marketplace/tree/main/plugins/docs-skills/skills/pandoc-pdf-generation",
+ "raw_url": "https://raw.githubusercontent.com/SecurityRonin/ronin-marketplace/main/plugins/docs-skills/skills/pandoc-pdf-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

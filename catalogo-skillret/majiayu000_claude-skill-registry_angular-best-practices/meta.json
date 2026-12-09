@@ -1,0 +1,15 @@
+{
+ "id": "ffbbfa44-d3c9-47fe-ae2d-a658251675bc",
+ "name": "angular-best-practices",
+ "namespace": "@majiayu000/claude-skill-registry/angular-best-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/angular-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/angular-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

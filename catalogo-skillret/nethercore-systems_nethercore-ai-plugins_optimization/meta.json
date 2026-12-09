@@ -1,0 +1,15 @@
+{
+ "id": "dac49e73-b3fe-44a4-9cce-cc038a96fd5f",
+ "name": "Nethercore Optimization",
+ "namespace": "@nethercore-systems/nethercore-ai-plugins/optimization",
+ "author": "nethercore-systems",
+ "license": "apache-2.0",
+ "repo": "nethercore-systems/nethercore-ai-plugins",
+ "source_url": "https://github.com/nethercore-systems/nethercore-ai-plugins/tree/main/nethercore/skills/optimization",
+ "raw_url": "https://raw.githubusercontent.com/nethercore-systems/nethercore-ai-plugins/main/nethercore/skills/optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

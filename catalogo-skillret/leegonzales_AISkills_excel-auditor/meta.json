@@ -1,0 +1,15 @@
+{
+ "id": "65b72f0f-1a16-4ff6-a80f-4723342825ae",
+ "name": "excel-auditor",
+ "namespace": "@leegonzales/AISkills/excel-auditor",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/ExcelAuditor/excel-auditor",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/ExcelAuditor/excel-auditor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

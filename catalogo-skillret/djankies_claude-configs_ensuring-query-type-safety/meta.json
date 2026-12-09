@@ -1,0 +1,15 @@
+{
+ "id": "74904e41-ffd5-4d8e-9b2b-e8b3c9336e9d",
+ "name": "ensuring-query-type-safety",
+ "namespace": "@djankies/claude-configs/ensuring-query-type-safety",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/ensuring-query-type-safety",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/ensuring-query-type-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

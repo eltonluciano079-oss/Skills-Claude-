@@ -1,0 +1,15 @@
+{
+ "id": "c05dcf42-7a89-4454-8d8d-eacd804f6143",
+ "name": "startup-validator",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/startup-validator",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/startup-validator",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/startup-validator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

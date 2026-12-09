@@ -1,0 +1,15 @@
+{
+ "id": "15e69dd0-887e-4bdd-bff9-420389ac211e",
+ "name": "land-adopt-expand-blueprint",
+ "namespace": "@gtmagents/gtm-agents/land-adopt-expand-blueprint",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/b2b-saas/skills/land-adopt-expand-blueprint",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/b2b-saas/skills/land-adopt-expand-blueprint/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

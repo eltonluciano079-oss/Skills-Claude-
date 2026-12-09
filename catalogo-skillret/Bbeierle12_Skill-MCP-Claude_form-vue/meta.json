@@ -1,0 +1,15 @@
+{
+ "id": "f31dbb26-d54a-4dc9-96c4-c0f1c688e231",
+ "name": "form-vue",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/form-vue",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/form-vue",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/form-vue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

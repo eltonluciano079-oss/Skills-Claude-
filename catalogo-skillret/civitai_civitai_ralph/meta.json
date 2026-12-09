@@ -1,0 +1,15 @@
+{
+ "id": "7835c12f-d09e-4fc1-a416-a0cf420f6250",
+ "name": "ralph",
+ "namespace": "@civitai/civitai/ralph",
+ "author": "civitai",
+ "license": "apache-2.0",
+ "repo": "civitai/civitai",
+ "source_url": "https://github.com/civitai/civitai/tree/main/.claude/skills/ralph",
+ "raw_url": "https://raw.githubusercontent.com/civitai/civitai/main/.claude/skills/ralph/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

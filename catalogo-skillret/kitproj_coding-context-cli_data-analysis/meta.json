@@ -1,0 +1,15 @@
+{
+ "id": "76e990f0-2e3f-4c07-9b4b-dcd5ccb5495d",
+ "name": "data-analysis",
+ "namespace": "@kitproj/coding-context-cli/data-analysis",
+ "author": "kitproj",
+ "license": "mit",
+ "repo": "kitproj/coding-context-cli",
+ "source_url": "https://github.com/kitproj/coding-context-cli/tree/main/examples/agents/skills/data-analysis",
+ "raw_url": "https://raw.githubusercontent.com/kitproj/coding-context-cli/main/examples/agents/skills/data-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

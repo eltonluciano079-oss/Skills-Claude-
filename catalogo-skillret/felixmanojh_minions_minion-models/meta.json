@@ -1,0 +1,15 @@
+{
+ "id": "dd04bec9-6af5-470f-b599-109216f217bb",
+ "name": "minion-models",
+ "namespace": "@felixmanojh/minions/minion-models",
+ "author": "felixmanojh",
+ "license": "mit",
+ "repo": "felixmanojh/minions",
+ "source_url": "https://github.com/felixmanojh/minions/tree/main/skills/minion-models",
+ "raw_url": "https://raw.githubusercontent.com/felixmanojh/minions/main/skills/minion-models/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

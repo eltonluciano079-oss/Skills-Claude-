@@ -1,0 +1,15 @@
+{
+ "id": "fc0f13a5-416f-4131-aca9-c306e71d724f",
+ "name": "frontend-testing",
+ "namespace": "@arbgjr/sdlc_agentico/frontend-testing",
+ "author": "arbgjr",
+ "license": "mit",
+ "repo": "arbgjr/sdlc_agentico",
+ "source_url": "https://github.com/arbgjr/sdlc_agentico/tree/main/.claude/skills/frontend-testing",
+ "raw_url": "https://raw.githubusercontent.com/arbgjr/sdlc_agentico/main/.claude/skills/frontend-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

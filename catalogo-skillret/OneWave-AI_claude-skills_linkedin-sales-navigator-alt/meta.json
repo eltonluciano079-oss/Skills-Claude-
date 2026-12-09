@@ -1,0 +1,15 @@
+{
+ "id": "eaf363fc-f8e5-46b8-9bdc-0e94cb24ddde",
+ "name": "linkedin-sales-navigator-alt",
+ "namespace": "@OneWave-AI/claude-skills/linkedin-sales-navigator-alt",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/linkedin-sales-navigator-alt",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/linkedin-sales-navigator-alt/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

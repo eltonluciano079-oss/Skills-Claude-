@@ -1,0 +1,15 @@
+{
+ "id": "b84fa95d-a8dd-420e-bc51-20732fd37cc0",
+ "name": "assemblyai-transcribe",
+ "namespace": "@clawdbot/skills/assemblyai-transcribe",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/tristanmanchester/assemblyai-transcribe",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/tristanmanchester/assemblyai-transcribe/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

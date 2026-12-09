@@ -1,0 +1,15 @@
+{
+ "id": "fd99482e-66b8-4301-89d7-f963a1e898ef",
+ "name": "oxygen-migrate",
+ "namespace": "@wso2/oxygen-ui/oxygen-migrate",
+ "author": "wso2",
+ "license": "apache-2.0",
+ "repo": "wso2/oxygen-ui",
+ "source_url": "https://github.com/wso2/oxygen-ui/tree/main/packages/oxygen-ui/.claude/skills/oxygen-migrate",
+ "raw_url": "https://raw.githubusercontent.com/wso2/oxygen-ui/main/packages/oxygen-ui/.claude/skills/oxygen-migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

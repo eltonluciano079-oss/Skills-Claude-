@@ -1,0 +1,15 @@
+{
+ "id": "d52a66b9-e51c-4163-8fee-8fd9ad742f70",
+ "name": "lookup-lc-doc",
+ "namespace": "@refractionPOINT/lc-ai/lookup-lc-doc",
+ "author": "refractionPOINT",
+ "license": "apache-2.0",
+ "repo": "refractionPOINT/lc-ai",
+ "source_url": "https://github.com/refractionPOINT/lc-ai/tree/master/marketplace/plugins/lc-essentials/skills/lookup-lc-doc",
+ "raw_url": "https://raw.githubusercontent.com/refractionPOINT/lc-ai/master/marketplace/plugins/lc-essentials/skills/lookup-lc-doc/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "security"
+}

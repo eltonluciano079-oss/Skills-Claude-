@@ -1,0 +1,15 @@
+{
+ "id": "14a26f1f-f18b-42d9-9b0c-d319f11286ed",
+ "name": "generate-translations",
+ "namespace": "@payloadcms/payload/generate-translations",
+ "author": "payloadcms",
+ "license": "mit",
+ "repo": "payloadcms/payload",
+ "source_url": "https://github.com/payloadcms/payload/tree/main/.claude/skills/generate-translations",
+ "raw_url": "https://raw.githubusercontent.com/payloadcms/payload/main/.claude/skills/generate-translations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

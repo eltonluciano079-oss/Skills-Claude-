@@ -1,0 +1,15 @@
+{
+ "id": "3ace8614-f7fe-4e2c-b7d6-173ab9ddc1c3",
+ "name": "testability-scoring",
+ "namespace": "@proffesor-for-testing/agentic-qe/testability-scoring",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/testability-scoring",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/testability-scoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4ed686ba-d38d-48cb-9b85-0198851da745",
+ "name": "otp-thinking",
+ "namespace": "@georgeguimaraes/claude-code-elixir/otp-thinking",
+ "author": "georgeguimaraes",
+ "license": "apache-2.0",
+ "repo": "georgeguimaraes/claude-code-elixir",
+ "source_url": "https://github.com/georgeguimaraes/claude-code-elixir/tree/main/plugins/elixir/skills/otp-thinking",
+ "raw_url": "https://raw.githubusercontent.com/georgeguimaraes/claude-code-elixir/main/plugins/elixir/skills/otp-thinking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

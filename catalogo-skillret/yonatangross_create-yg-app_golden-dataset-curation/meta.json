@@ -1,0 +1,15 @@
+{
+ "id": "6d29292a-5639-4bcc-9c8f-4bbec8c7366a",
+ "name": "golden-dataset-curation",
+ "namespace": "@yonatangross/create-yg-app/golden-dataset-curation",
+ "author": "yonatangross",
+ "license": "mit",
+ "repo": "yonatangross/create-yg-app",
+ "source_url": "https://github.com/yonatangross/create-yg-app/tree/main/.claude/skills/golden-dataset-curation",
+ "raw_url": "https://raw.githubusercontent.com/yonatangross/create-yg-app/main/.claude/skills/golden-dataset-curation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

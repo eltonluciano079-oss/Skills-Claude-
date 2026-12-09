@@ -1,0 +1,15 @@
+{
+ "id": "94c0ef0e-2144-41b8-87fc-8307655dc73e",
+ "name": "hacs",
+ "namespace": "@LupoGrigi0/Human-Adjacent-Coordination/hacs",
+ "author": "LupoGrigi0",
+ "license": "mit",
+ "repo": "LupoGrigi0/Human-Adjacent-Coordination",
+ "source_url": "https://github.com/LupoGrigi0/Human-Adjacent-Coordination/tree/main/src/HACS/hacs",
+ "raw_url": "https://raw.githubusercontent.com/LupoGrigi0/Human-Adjacent-Coordination/main/src/HACS/hacs/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

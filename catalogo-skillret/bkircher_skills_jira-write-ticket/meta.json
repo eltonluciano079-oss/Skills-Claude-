@@ -1,0 +1,15 @@
+{
+ "id": "8ccdf579-ebea-4128-96f9-253643249d92",
+ "name": "jira-write-ticket",
+ "namespace": "@bkircher/skills/jira-write-ticket",
+ "author": "bkircher",
+ "license": "mit",
+ "repo": "bkircher/skills",
+ "source_url": "https://github.com/bkircher/skills/tree/main/jira-write-ticket",
+ "raw_url": "https://raw.githubusercontent.com/bkircher/skills/main/jira-write-ticket/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

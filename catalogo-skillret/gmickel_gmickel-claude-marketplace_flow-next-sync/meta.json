@@ -1,0 +1,15 @@
+{
+ "id": "008b96c1-95f8-47d9-8967-b1395a9e4c83",
+ "name": "flow-next-sync",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-sync",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-sync",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bf8d3d91-86e1-4131-aa8c-63f518049173",
+ "name": "data-classification",
+ "namespace": "@melodic-software/claude-code-plugins/data-classification",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/compliance-planning/skills/data-classification",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/compliance-planning/skills/data-classification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

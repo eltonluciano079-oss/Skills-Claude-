@@ -1,0 +1,15 @@
+{
+ "id": "71718582-b70e-49dd-a78c-ddb248538eb1",
+ "name": "appconfig-system",
+ "namespace": "@lsst-sqre/squareone/appconfig-system",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/appconfig-system",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/appconfig-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

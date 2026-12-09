@@ -1,0 +1,15 @@
+{
+ "id": "19c4630e-2db0-472e-8f8e-81be46a35714",
+ "name": "tidying",
+ "namespace": "@atusy/dotfiles/tidying",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/dotfiles",
+ "source_url": "https://github.com/atusy/dotfiles/tree/main/dot_claude/skills/tidying",
+ "raw_url": "https://raw.githubusercontent.com/atusy/dotfiles/main/dot_claude/skills/tidying/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

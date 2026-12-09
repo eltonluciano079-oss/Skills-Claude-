@@ -1,0 +1,15 @@
+{
+ "id": "d2c1f812-d945-4c5e-89f2-6e0a5c60d8ce",
+ "name": "pinak-frontend-guru",
+ "namespace": "@clawdbot/skills/pinak-frontend-guru",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/sharanga10/pinak-frontend-guru",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/sharanga10/pinak-frontend-guru/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

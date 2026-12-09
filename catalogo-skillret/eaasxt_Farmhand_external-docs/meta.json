@@ -1,0 +1,15 @@
+{
+ "id": "8c55a5b4-4a30-4f33-9a4c-43fb17d2eaa5",
+ "name": "external-docs",
+ "namespace": "@eaasxt/Farmhand/external-docs",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/external-docs",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/external-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

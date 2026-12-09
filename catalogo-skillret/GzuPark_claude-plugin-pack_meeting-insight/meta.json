@@ -1,0 +1,15 @@
+{
+ "id": "c2dff2bc-e3cc-4607-b392-bc70862c3316",
+ "name": "meeting-insight",
+ "namespace": "@GzuPark/claude-plugin-pack/meeting-insight",
+ "author": "GzuPark",
+ "license": "mit",
+ "repo": "GzuPark/claude-plugin-pack",
+ "source_url": "https://github.com/GzuPark/claude-plugin-pack/tree/main/plugins/task-forge/skills/meeting-insight",
+ "raw_url": "https://raw.githubusercontent.com/GzuPark/claude-plugin-pack/main/plugins/task-forge/skills/meeting-insight/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

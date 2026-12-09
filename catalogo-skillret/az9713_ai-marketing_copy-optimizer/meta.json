@@ -1,0 +1,15 @@
+{
+ "id": "b7453cd4-4d51-4f55-8a00-5de62ef06a4a",
+ "name": "copy-optimizer",
+ "namespace": "@az9713/ai-marketing/copy-optimizer",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/ai-marketing",
+ "source_url": "https://github.com/az9713/ai-marketing/tree/main/.claude/plugins/ai-marketer/skills/copy-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/az9713/ai-marketing/main/.claude/plugins/ai-marketer/skills/copy-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

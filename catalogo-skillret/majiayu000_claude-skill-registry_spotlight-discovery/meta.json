@@ -1,0 +1,15 @@
+{
+ "id": "3a2875bf-85bf-4f3f-8f5d-5de30e1bba1b",
+ "name": "spotlight-discovery",
+ "namespace": "@majiayu000/claude-skill-registry/spotlight-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/spotlight-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/spotlight-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6deea073-b179-430b-a921-a9f5f0381045",
+ "name": "project-analyzer",
+ "namespace": "@FunkyOz/funkyoz-plugins/project-analyzer",
+ "author": "FunkyOz",
+ "license": "mit",
+ "repo": "FunkyOz/funkyoz-plugins",
+ "source_url": "https://github.com/FunkyOz/funkyoz-plugins/tree/main/software-engineer/skills/project-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/FunkyOz/funkyoz-plugins/main/software-engineer/skills/project-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

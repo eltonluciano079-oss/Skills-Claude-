@@ -1,0 +1,15 @@
+{
+ "id": "61bd1231-93f5-44b5-a3d9-83d2d57e72d1",
+ "name": "TDD for FastAPI",
+ "namespace": "@sajankp/to-do/tdd-fastapi",
+ "author": "sajankp",
+ "license": "apache-2.0",
+ "repo": "sajankp/to-do",
+ "source_url": "https://github.com/sajankp/to-do/tree/main/.agent/skills/tdd-fastapi",
+ "raw_url": "https://raw.githubusercontent.com/sajankp/to-do/main/.agent/skills/tdd-fastapi/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

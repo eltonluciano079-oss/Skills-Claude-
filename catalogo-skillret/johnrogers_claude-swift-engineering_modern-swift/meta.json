@@ -1,0 +1,15 @@
+{
+ "id": "d80d2fbb-a01d-4446-888b-543774dec181",
+ "name": "modern-swift",
+ "namespace": "@johnrogers/claude-swift-engineering/modern-swift",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/modern-swift",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/modern-swift/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "91a517de-9f95-4b09-9661-1aa95c895259",
+ "name": "dspy-agent-framework-integration",
+ "namespace": "@Qredence/agentic-fleet/dspy-agent-framework-integration",
+ "author": "Qredence",
+ "license": "mit",
+ "repo": "Qredence/agentic-fleet",
+ "source_url": "https://github.com/Qredence/agentic-fleet/tree/main/.fleet/context/skills/dspy-agent-framework-integration",
+ "raw_url": "https://raw.githubusercontent.com/Qredence/agentic-fleet/main/.fleet/context/skills/dspy-agent-framework-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

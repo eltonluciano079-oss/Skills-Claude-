@@ -1,0 +1,15 @@
+{
+ "id": "4a5176df-a1c9-4f1e-8f3d-75bd5a1a7829",
+ "name": "aws-sigv4-req-builder",
+ "namespace": "@DiscreteTom/aws-sigv4-req-builder-skill/aws-sigv4-req-builder",
+ "author": "DiscreteTom",
+ "license": "mit",
+ "repo": "DiscreteTom/aws-sigv4-req-builder-skill",
+ "source_url": "https://github.com/DiscreteTom/aws-sigv4-req-builder-skill/tree/main/aws-sigv4-req-builder",
+ "raw_url": "https://raw.githubusercontent.com/DiscreteTom/aws-sigv4-req-builder-skill/main/aws-sigv4-req-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

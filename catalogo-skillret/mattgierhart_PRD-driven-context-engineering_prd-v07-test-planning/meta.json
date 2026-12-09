@@ -1,0 +1,15 @@
+{
+ "id": "6d816c2e-cb7a-4c15-80f0-60790580058a",
+ "name": "prd-v07-test-planning",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v07-test-planning",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v07-test-planning",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v07-test-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

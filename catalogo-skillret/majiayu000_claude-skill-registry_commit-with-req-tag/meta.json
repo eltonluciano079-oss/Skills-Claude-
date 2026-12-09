@@ -1,0 +1,15 @@
+{
+ "id": "d0adf064-88fd-4a1d-9a7e-3a5f7c3539bf",
+ "name": "commit-with-req-tag",
+ "namespace": "@majiayu000/claude-skill-registry/commit-with-req-tag",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/commit-with-req-tag",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/commit-with-req-tag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

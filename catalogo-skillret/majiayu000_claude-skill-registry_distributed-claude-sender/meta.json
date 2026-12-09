@@ -1,0 +1,15 @@
+{
+ "id": "69b590a7-0094-4ccd-b4bb-30df81595d1f",
+ "name": "distributed-claude-sender",
+ "namespace": "@majiayu000/claude-skill-registry/distributed-claude-sender",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/distributed-claude-sender",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/distributed-claude-sender/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

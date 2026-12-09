@@ -1,0 +1,15 @@
+{
+ "id": "276f5ad4-fb42-4df4-b268-718cf6f51659",
+ "name": "executing-hecras-plans",
+ "namespace": "@majiayu000/claude-skill-registry/executing-hecras-plans",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/executing-hecras-plans",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/executing-hecras-plans/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

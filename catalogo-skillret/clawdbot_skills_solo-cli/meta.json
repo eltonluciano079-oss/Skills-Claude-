@@ -1,0 +1,15 @@
+{
+ "id": "a03a3cc7-123b-42ad-8079-5d860624e50e",
+ "name": "solo-cli",
+ "namespace": "@clawdbot/skills/solo-cli",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/rursache/solo-cli",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/rursache/solo-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

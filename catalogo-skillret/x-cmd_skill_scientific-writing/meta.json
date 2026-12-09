@@ -1,0 +1,15 @@
+{
+ "id": "c71aa0d4-7f8c-452a-a293-80550e343647",
+ "name": "scientific-writing",
+ "namespace": "@x-cmd/skill/scientific-writing",
+ "author": "x-cmd",
+ "license": "apache-2.0",
+ "repo": "x-cmd/skill",
+ "source_url": "https://github.com/x-cmd/skill/tree/main/data/k-dense-ai/scientific-writing",
+ "raw_url": "https://raw.githubusercontent.com/x-cmd/skill/main/data/k-dense-ai/scientific-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

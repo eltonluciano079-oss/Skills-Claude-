@@ -1,0 +1,15 @@
+{
+ "id": "8eab935c-8e56-4e4c-8ef0-27d1cfd0cb02",
+ "name": "polysimy-effect-chains",
+ "namespace": "@plurigrid/asi/polysimy-effect-chains",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/polysimy-effect-chains",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/polysimy-effect-chains/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

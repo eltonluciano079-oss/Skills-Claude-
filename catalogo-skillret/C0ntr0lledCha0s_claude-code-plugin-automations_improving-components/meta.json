@@ -1,0 +1,15 @@
+{
+ "id": "6797abfe-d0c2-4094-8154-2dda5cc707f0",
+ "name": "improving-components",
+ "namespace": "@C0ntr0lledCha0s/claude-code-plugin-automations/improving-components",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/claude-code-plugin-automations",
+ "source_url": "https://github.com/C0ntr0lledCha0s/claude-code-plugin-automations/tree/main/self-improvement/skills/improving-components",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/claude-code-plugin-automations/main/self-improvement/skills/improving-components/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

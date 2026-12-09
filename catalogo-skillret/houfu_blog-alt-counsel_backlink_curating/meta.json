@@ -1,0 +1,15 @@
+{
+ "id": "be55e63d-110d-478b-b1b0-365ba4c0db1b",
+ "name": "Curating backlinks for a post",
+ "namespace": "@houfu/blog-alt-counsel/backlink_curating",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/blog-alt-counsel",
+ "source_url": "https://github.com/houfu/blog-alt-counsel/tree/main/.claude/skills/backlink_curating",
+ "raw_url": "https://raw.githubusercontent.com/houfu/blog-alt-counsel/main/.claude/skills/backlink_curating/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

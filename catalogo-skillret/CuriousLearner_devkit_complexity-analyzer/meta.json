@@ -1,0 +1,15 @@
+{
+ "id": "505499a1-3867-4550-a372-f7b4ddaa1184",
+ "name": "complexity-analyzer",
+ "namespace": "@CuriousLearner/devkit/complexity-analyzer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/complexity-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/complexity-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

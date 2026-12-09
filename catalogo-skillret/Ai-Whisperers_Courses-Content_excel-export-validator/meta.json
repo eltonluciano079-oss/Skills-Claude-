@@ -1,0 +1,15 @@
+{
+ "id": "8a5c8b94-0525-409f-84c4-335f6c5325d5",
+ "name": "excel-export-validator",
+ "namespace": "@Ai-Whisperers/Courses-Content/excel-export-validator",
+ "author": "Ai-Whisperers",
+ "license": "mit",
+ "repo": "Ai-Whisperers/Courses-Content",
+ "source_url": "https://github.com/Ai-Whisperers/Courses-Content/tree/main/.claude/skills/excel-export-validator",
+ "raw_url": "https://raw.githubusercontent.com/Ai-Whisperers/Courses-Content/main/.claude/skills/excel-export-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9670f2e0-7b7b-485c-a6d2-ba7cf2f74ab1",
+ "name": "pre-commit-review",
+ "namespace": "@majiayu000/claude-skill-registry/pre-commit-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pre-commit-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pre-commit-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

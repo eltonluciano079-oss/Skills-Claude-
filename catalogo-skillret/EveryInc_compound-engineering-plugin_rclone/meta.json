@@ -1,0 +1,15 @@
+{
+ "id": "d9e4d884-89c6-48a8-8de9-0bceb31a3c95",
+ "name": "rclone",
+ "namespace": "@EveryInc/compound-engineering-plugin/rclone",
+ "author": "EveryInc",
+ "license": "mit",
+ "repo": "EveryInc/compound-engineering-plugin",
+ "source_url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/rclone",
+ "raw_url": "https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/main/plugins/compound-engineering/skills/rclone/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

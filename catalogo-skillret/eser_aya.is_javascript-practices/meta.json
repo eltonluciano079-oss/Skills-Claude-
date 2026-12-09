@@ -1,0 +1,15 @@
+{
+ "id": "f403f804-be2a-4eb8-9df5-925986d3fdb5",
+ "name": "javascript-practices",
+ "namespace": "@eser/aya.is/javascript-practices",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/aya.is",
+ "source_url": "https://github.com/eser/aya.is/tree/main/.claude/skills/javascript-practices",
+ "raw_url": "https://raw.githubusercontent.com/eser/aya.is/main/.claude/skills/javascript-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a1acfc26-406e-4d8b-840b-dc62b1f0fc06",
+ "name": "log-analysis",
+ "namespace": "@dloss/kelora/log-analysis",
+ "author": "dloss",
+ "license": "mit",
+ "repo": "dloss/kelora",
+ "source_url": "https://github.com/dloss/kelora/tree/main/skills/log-analysis",
+ "raw_url": "https://raw.githubusercontent.com/dloss/kelora/main/skills/log-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

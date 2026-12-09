@@ -1,0 +1,15 @@
+{
+ "id": "21a2c805-39a2-4e87-a8b5-4d11d5f22091",
+ "name": "Model Serving & Inference",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/model-serving-inference",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/61-ai-production/model-serving-inference",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/61-ai-production/model-serving-inference/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

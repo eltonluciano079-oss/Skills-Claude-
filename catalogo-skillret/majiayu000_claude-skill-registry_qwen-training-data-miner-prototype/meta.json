@@ -1,0 +1,15 @@
+{
+ "id": "3b4d40e4-978c-47dc-bd3c-4542f3cfc34d",
+ "name": "qwen_training_data_miner_prototype",
+ "namespace": "@majiayu000/claude-skill-registry/qwen-training-data-miner-prototype",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/qwen-training-data-miner-prototype",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/qwen-training-data-miner-prototype/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "393bc0ae-7c64-4e44-9663-184b15fb711e",
+ "name": "follow-through-overlapping",
+ "namespace": "@majiayu000/claude-skill-registry/follow-through-overlapping",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/follow-through-overlapping",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/follow-through-overlapping/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

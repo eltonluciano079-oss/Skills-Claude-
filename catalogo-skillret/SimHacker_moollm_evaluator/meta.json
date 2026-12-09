@@ -1,0 +1,15 @@
+{
+ "id": "24aa84f9-7366-4dc1-8cad-2a1577b8d4b3",
+ "name": "evaluator",
+ "namespace": "@SimHacker/moollm/evaluator",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/evaluator",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6fc7cd56-81f4-43c5-b7c6-2008666cbc5c",
+ "name": "cp-writing-style",
+ "namespace": "@majiayu000/claude-skill-registry/cp-writing-style",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cp-writing-style",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cp-writing-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

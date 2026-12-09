@@ -1,0 +1,15 @@
+{
+ "id": "da2f9b04-9b67-4544-bd33-d1fbd09d2526",
+ "name": "mr-tracker",
+ "namespace": "@majiayu000/claude-skill-registry/mr-tracker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/mr-tracker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/mr-tracker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

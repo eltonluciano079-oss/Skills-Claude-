@@ -1,0 +1,15 @@
+{
+ "id": "5fca19a1-f06b-4154-9e2e-9c2613622456",
+ "name": "sprint-planner",
+ "namespace": "@matteocervelli/llms/sprint-planner",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/user-story-system/.claude/skills/sprint-planner",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/user-story-system/.claude/skills/sprint-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fe2424f9-379f-4091-b6d2-91f6a9683ad2",
+ "name": "rayven-integration",
+ "namespace": "@saltzberg/RAYVEN/rayven",
+ "author": "saltzberg",
+ "license": "mit",
+ "repo": "saltzberg/RAYVEN",
+ "source_url": "https://github.com/saltzberg/RAYVEN/tree/main/src/rayven/claude_plugin/skills/rayven",
+ "raw_url": "https://raw.githubusercontent.com/saltzberg/RAYVEN/main/src/rayven/claude_plugin/skills/rayven/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

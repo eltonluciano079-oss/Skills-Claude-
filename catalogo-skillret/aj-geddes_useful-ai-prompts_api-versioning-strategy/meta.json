@@ -1,0 +1,15 @@
+{
+ "id": "2722eb7f-d601-4944-b377-4890852a8bd7",
+ "name": "api-versioning-strategy",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-versioning-strategy",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-versioning-strategy",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-versioning-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

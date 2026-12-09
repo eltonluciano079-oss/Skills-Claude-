@@ -1,0 +1,15 @@
+{
+ "id": "3e9de3ab-c80a-407a-a960-0880519de645",
+ "name": "worker-cleanup",
+ "namespace": "@schmug/karkinos/worker-cleanup",
+ "author": "schmug",
+ "license": "mit",
+ "repo": "schmug/karkinos",
+ "source_url": "https://github.com/schmug/karkinos/tree/main/src/karkinos/data/skills/worker-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/schmug/karkinos/main/src/karkinos/data/skills/worker-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

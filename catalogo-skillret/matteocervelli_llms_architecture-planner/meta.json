@@ -1,0 +1,15 @@
+{
+ "id": "5798018d-8546-4129-b402-5af7cfdf0215",
+ "name": "architecture-planner",
+ "namespace": "@matteocervelli/llms/architecture-planner",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/architecture-planner",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/architecture-planner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

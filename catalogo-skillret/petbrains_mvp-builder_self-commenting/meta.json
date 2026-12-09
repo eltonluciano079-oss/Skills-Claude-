@@ -1,0 +1,15 @@
+{
+ "id": "60a7d67f-9efb-4957-8d8a-52c0dfc63805",
+ "name": "self-commenting",
+ "namespace": "@petbrains/mvp-builder/self-commenting",
+ "author": "petbrains",
+ "license": "mit",
+ "repo": "petbrains/mvp-builder",
+ "source_url": "https://github.com/petbrains/mvp-builder/tree/main/.claude/skills/self-commenting",
+ "raw_url": "https://raw.githubusercontent.com/petbrains/mvp-builder/main/.claude/skills/self-commenting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

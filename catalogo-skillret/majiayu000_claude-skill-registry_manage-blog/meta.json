@@ -1,0 +1,15 @@
+{
+ "id": "389c6c72-6344-466b-aafc-e85824a9d996",
+ "name": "manage-blog",
+ "namespace": "@majiayu000/claude-skill-registry/manage-blog",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/manage-blog",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/manage-blog/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

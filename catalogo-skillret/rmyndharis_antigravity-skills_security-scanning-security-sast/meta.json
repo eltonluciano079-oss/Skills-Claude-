@@ -1,0 +1,15 @@
+{
+ "id": "b63e7faf-704f-4379-9d2c-f61c51d9e1f1",
+ "name": "security-scanning-security-sast",
+ "namespace": "@rmyndharis/antigravity-skills/security-scanning-security-sast",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/security-scanning-security-sast",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/security-scanning-security-sast/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

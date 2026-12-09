@@ -1,0 +1,15 @@
+{
+ "id": "1f23d966-d0a9-4787-afb3-2018aecb224b",
+ "name": "pitch-worksheet",
+ "namespace": "@bybren-llc/wtfb-projects-template/pitch-worksheet",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.claude/skills/pitch-worksheet",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.claude/skills/pitch-worksheet/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

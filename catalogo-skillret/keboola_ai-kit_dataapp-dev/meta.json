@@ -1,0 +1,15 @@
+{
+ "id": "49502863-bfcb-4b1c-9e12-749cff5de707",
+ "name": "dataapp-dev",
+ "namespace": "@keboola/ai-kit/dataapp-dev",
+ "author": "keboola",
+ "license": "mit",
+ "repo": "keboola/ai-kit",
+ "source_url": "https://github.com/keboola/ai-kit/tree/main/plugins/dataapp-developer/skills/dataapp-dev",
+ "raw_url": "https://raw.githubusercontent.com/keboola/ai-kit/main/plugins/dataapp-developer/skills/dataapp-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

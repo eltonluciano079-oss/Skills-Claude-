@@ -1,0 +1,15 @@
+{
+ "id": "d8c526cc-9579-4211-894b-5d47bf5dc100",
+ "name": "devsecops-practices",
+ "namespace": "@melodic-software/claude-code-plugins/devsecops-practices",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/devsecops-practices",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/devsecops-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "security"
+}

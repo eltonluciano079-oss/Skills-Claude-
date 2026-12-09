@@ -1,0 +1,15 @@
+{
+ "id": "e57710d1-ef59-473b-b5ca-291e5f34e0dc",
+ "name": "eptr2-generation-tracking",
+ "namespace": "@Tideseed/eptr2/eptr2-generation-tracking",
+ "author": "Tideseed",
+ "license": "apache-2.0",
+ "repo": "Tideseed/eptr2",
+ "source_url": "https://github.com/Tideseed/eptr2/tree/main/.claude/skills/eptr2-generation-tracking",
+ "raw_url": "https://raw.githubusercontent.com/Tideseed/eptr2/main/.claude/skills/eptr2-generation-tracking/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

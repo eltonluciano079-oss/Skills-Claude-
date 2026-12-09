@@ -1,0 +1,15 @@
+{
+ "id": "da109735-dcf5-4ecb-9803-c45b76b2ea34",
+ "name": "multi-agent",
+ "namespace": "@sakthiram/chitti/multi-agent",
+ "author": "sakthiram",
+ "license": "apache-2.0",
+ "repo": "sakthiram/chitti",
+ "source_url": "https://github.com/sakthiram/chitti/tree/main/skills/multi-agent",
+ "raw_url": "https://raw.githubusercontent.com/sakthiram/chitti/main/skills/multi-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

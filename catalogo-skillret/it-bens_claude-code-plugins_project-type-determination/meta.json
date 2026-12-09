@@ -1,0 +1,15 @@
+{
+ "id": "3de08dbe-29af-41ad-be9c-ec881d2cf647",
+ "name": "project-type-determination",
+ "namespace": "@it-bens/claude-code-plugins/project-type-determination",
+ "author": "it-bens",
+ "license": "mit",
+ "repo": "it-bens/claude-code-plugins",
+ "source_url": "https://github.com/it-bens/claude-code-plugins/tree/main/plugins/python-plan-optimizer/skills/project-type-determination",
+ "raw_url": "https://raw.githubusercontent.com/it-bens/claude-code-plugins/main/plugins/python-plan-optimizer/skills/project-type-determination/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f2632599-2f43-4637-94ad-b3618e2a140f",
+ "name": "agent-o-rama",
+ "namespace": "@plurigrid/asi/agent-o-rama",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/agent-o-rama",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/agent-o-rama/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

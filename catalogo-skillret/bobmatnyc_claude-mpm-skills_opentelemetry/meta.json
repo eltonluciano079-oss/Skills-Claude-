@@ -1,0 +1,15 @@
+{
+ "id": "06ba0569-36bd-4630-a9ca-4ff6765a4a54",
+ "name": "opentelemetry",
+ "namespace": "@bobmatnyc/claude-mpm-skills/opentelemetry",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/observability/opentelemetry",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/observability/opentelemetry/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

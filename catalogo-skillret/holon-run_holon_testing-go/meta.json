@@ -1,0 +1,15 @@
+{
+ "id": "33df7233-3358-4ad9-8417-d40b899b9aff",
+ "name": "testing-go",
+ "namespace": "@holon-run/holon/testing-go",
+ "author": "holon-run",
+ "license": "apache-2.0",
+ "repo": "holon-run/holon",
+ "source_url": "https://github.com/holon-run/holon/tree/main/examples/skills/testing-go",
+ "raw_url": "https://raw.githubusercontent.com/holon-run/holon/main/examples/skills/testing-go/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

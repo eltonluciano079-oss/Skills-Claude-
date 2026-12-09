@@ -1,0 +1,15 @@
+{
+ "id": "2bd2e0b7-be7f-43ed-a730-2fd319c8e195",
+ "name": "create-custom-prompt",
+ "namespace": "@LongbowXXX/terraformer/arc-create-custom-prompt",
+ "author": "LongbowXXX",
+ "license": "mit",
+ "repo": "LongbowXXX/terraformer",
+ "source_url": "https://github.com/LongbowXXX/terraformer/tree/main/.github/skills/arc-create-custom-prompt",
+ "raw_url": "https://raw.githubusercontent.com/LongbowXXX/terraformer/main/.github/skills/arc-create-custom-prompt/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

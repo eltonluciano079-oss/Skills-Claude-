@@ -1,0 +1,15 @@
+{
+ "id": "f7970118-19d2-466a-a925-a2ff1bf8d241",
+ "name": "skills-search",
+ "namespace": "@daymade/claude-code-skills/skills-search",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/skills-search",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/skills-search/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

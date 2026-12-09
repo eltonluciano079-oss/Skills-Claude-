@@ -1,0 +1,15 @@
+{
+ "id": "2661731e-5792-4df5-a228-4da4f807df52",
+ "name": "httpx",
+ "namespace": "@bossjones/logging-lab/httpx",
+ "author": "bossjones",
+ "license": "mit",
+ "repo": "bossjones/logging-lab",
+ "source_url": "https://github.com/bossjones/logging-lab/tree/main/.claude/skills/httpx",
+ "raw_url": "https://raw.githubusercontent.com/bossjones/logging-lab/main/.claude/skills/httpx/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

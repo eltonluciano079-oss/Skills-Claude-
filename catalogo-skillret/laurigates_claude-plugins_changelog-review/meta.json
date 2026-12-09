@@ -1,0 +1,15 @@
+{
+ "id": "1678ae1b-0883-40cd-9a00-9066d2d4ea32",
+ "name": "changelog-review",
+ "namespace": "@laurigates/claude-plugins/changelog-review",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/project-plugin/skills/changelog-review",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/project-plugin/skills/changelog-review/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

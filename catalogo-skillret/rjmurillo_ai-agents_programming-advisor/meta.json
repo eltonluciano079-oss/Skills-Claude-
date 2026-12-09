@@ -1,0 +1,15 @@
+{
+ "id": "28db9f55-98c4-4fb4-bd65-ebf8ae725b96",
+ "name": "programming-advisor",
+ "namespace": "@rjmurillo/ai-agents/programming-advisor",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/programming-advisor",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/programming-advisor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

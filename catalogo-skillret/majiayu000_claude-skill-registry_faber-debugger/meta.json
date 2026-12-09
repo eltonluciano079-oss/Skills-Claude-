@@ -1,0 +1,15 @@
+{
+ "id": "ea29690a-43c1-4c05-b0eb-a04d53af65d1",
+ "name": "faber-debugger",
+ "namespace": "@majiayu000/claude-skill-registry/faber-debugger",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/faber-debugger",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/faber-debugger/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

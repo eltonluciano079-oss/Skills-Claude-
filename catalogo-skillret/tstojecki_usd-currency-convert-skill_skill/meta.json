@@ -1,0 +1,15 @@
+{
+ "id": "f3c2d140-4f47-4df9-8e15-746eb67e76ba",
+ "name": "usd-currency-convert",
+ "namespace": "@tstojecki/usd-currency-convert-skill/skill",
+ "author": "tstojecki",
+ "license": "apache-2.0",
+ "repo": "tstojecki/usd-currency-convert-skill",
+ "source_url": "https://github.com/tstojecki/usd-currency-convert-skill/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/tstojecki/usd-currency-convert-skill/main/skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

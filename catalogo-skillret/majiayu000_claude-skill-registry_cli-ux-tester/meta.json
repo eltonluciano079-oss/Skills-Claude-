@@ -1,0 +1,15 @@
+{
+ "id": "258c3194-d7cd-49c1-b012-c0d5ec8493c9",
+ "name": "cli-ux-tester",
+ "namespace": "@majiayu000/claude-skill-registry/cli-ux-tester",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/cli-ux-tester",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/cli-ux-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

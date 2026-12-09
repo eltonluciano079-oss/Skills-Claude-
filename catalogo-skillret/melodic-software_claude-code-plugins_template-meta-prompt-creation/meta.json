@@ -1,0 +1,15 @@
+{
+ "id": "dd69c959-167f-46de-b697-08ca968a9472",
+ "name": "template-meta-prompt-creation",
+ "namespace": "@melodic-software/claude-code-plugins/template-meta-prompt-creation",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/template-meta-prompt-creation",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/template-meta-prompt-creation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

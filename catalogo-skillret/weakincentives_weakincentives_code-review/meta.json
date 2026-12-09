@@ -1,0 +1,15 @@
+{
+ "id": "f5a3cebd-d581-4459-b9da-f45cb8de3f5d",
+ "name": "code-review",
+ "namespace": "@weakincentives/weakincentives/code-review",
+ "author": "weakincentives",
+ "license": "apache-2.0",
+ "repo": "weakincentives/weakincentives",
+ "source_url": "https://github.com/weakincentives/weakincentives/tree/main/demo-skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/weakincentives/weakincentives/main/demo-skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

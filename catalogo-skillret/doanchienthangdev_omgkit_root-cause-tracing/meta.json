@@ -1,0 +1,15 @@
+{
+ "id": "95a25a5c-8f24-43d3-9d13-395c2c1c267e",
+ "name": "tracing-root-causes",
+ "namespace": "@doanchienthangdev/omgkit/root-cause-tracing",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/methodology/root-cause-tracing",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/methodology/root-cause-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

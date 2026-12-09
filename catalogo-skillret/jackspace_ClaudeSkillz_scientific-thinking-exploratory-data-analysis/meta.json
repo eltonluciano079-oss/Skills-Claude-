@@ -1,0 +1,15 @@
+{
+ "id": "66c24c1e-e321-4168-be33-f151f60dd3a7",
+ "name": "exploratory-data-analysis",
+ "namespace": "@jackspace/ClaudeSkillz/scientific-thinking-exploratory-data-analysis",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/scientific-thinking-exploratory-data-analysis",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/scientific-thinking-exploratory-data-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

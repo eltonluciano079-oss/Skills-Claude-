@@ -1,0 +1,15 @@
+{
+ "id": "775f0b02-0203-46ee-9764-94813ff30214",
+ "name": "using-type-guards",
+ "namespace": "@djankies/claude-configs/using-type-guards",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/using-type-guards",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/using-type-guards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

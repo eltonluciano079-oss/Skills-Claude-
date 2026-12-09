@@ -1,0 +1,15 @@
+{
+ "id": "cb57efa8-134f-42d5-81f6-76d735cf4a22",
+ "name": "docusaurus-plugins",
+ "namespace": "@codatio/codat-docs/docusaurus-plugins",
+ "author": "codatio",
+ "license": "apache-2.0",
+ "repo": "codatio/codat-docs",
+ "source_url": "https://github.com/codatio/codat-docs/tree/main/.claude/skills/docusaurus-plugins",
+ "raw_url": "https://raw.githubusercontent.com/codatio/codat-docs/main/.claude/skills/docusaurus-plugins/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

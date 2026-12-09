@@ -1,0 +1,15 @@
+{
+ "id": "013724ae-dcf9-411d-88f3-e3dcca69d9e5",
+ "name": "leta",
+ "namespace": "@majiayu000/claude-skill-registry/leta",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/leta",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/leta/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

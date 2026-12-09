@@ -1,0 +1,15 @@
+{
+ "id": "ad755269-324c-4221-9378-17f331d03ecd",
+ "name": "temp-files",
+ "namespace": "@llama-farm/llamafarm/temp-files",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/temp-files",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/temp-files/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

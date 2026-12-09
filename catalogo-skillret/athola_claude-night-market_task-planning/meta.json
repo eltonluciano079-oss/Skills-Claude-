@@ -1,0 +1,15 @@
+{
+ "id": "fdc5ae76-202d-4ee2-b9c3-c76f1164bd2d",
+ "name": "task-planning",
+ "namespace": "@athola/claude-night-market/task-planning",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/spec-kit/skills/task-planning",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/spec-kit/skills/task-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

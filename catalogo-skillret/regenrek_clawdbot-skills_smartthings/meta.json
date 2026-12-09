@@ -1,0 +1,15 @@
+{
+ "id": "659fedae-306f-4867-a2ca-6d0f05086ec5",
+ "name": "samsung-smart-tv",
+ "namespace": "@regenrek/clawdbot-skills/smartthings",
+ "author": "regenrek",
+ "license": "mit",
+ "repo": "regenrek/clawdbot-skills",
+ "source_url": "https://github.com/regenrek/clawdbot-skills/tree/main/skills/smartthings",
+ "raw_url": "https://raw.githubusercontent.com/regenrek/clawdbot-skills/main/skills/smartthings/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

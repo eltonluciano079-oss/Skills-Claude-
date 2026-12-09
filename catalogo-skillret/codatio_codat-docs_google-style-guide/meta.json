@@ -1,0 +1,15 @@
+{
+ "id": "3da58b32-8424-421b-92a4-3512db907da7",
+ "name": "google-style-guide",
+ "namespace": "@codatio/codat-docs/google-style-guide",
+ "author": "codatio",
+ "license": "apache-2.0",
+ "repo": "codatio/codat-docs",
+ "source_url": "https://github.com/codatio/codat-docs/tree/main/.claude/skills/google-style-guide",
+ "raw_url": "https://raw.githubusercontent.com/codatio/codat-docs/main/.claude/skills/google-style-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

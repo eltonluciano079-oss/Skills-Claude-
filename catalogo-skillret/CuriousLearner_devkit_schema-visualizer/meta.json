@@ -1,0 +1,15 @@
+{
+ "id": "bf5420c0-cf07-4ef6-bd1c-fddac381adaf",
+ "name": "schema-visualizer",
+ "namespace": "@CuriousLearner/devkit/schema-visualizer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/schema-visualizer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/schema-visualizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "database",
+ "domain": "database"
+}

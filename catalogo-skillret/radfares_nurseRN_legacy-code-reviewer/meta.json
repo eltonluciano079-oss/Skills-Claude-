@@ -1,0 +1,15 @@
+{
+ "id": "35c3e656-8aa3-4ca7-a6c5-0499e1878e01",
+ "name": "Legacy Code Reviewer",
+ "namespace": "@radfares/nurseRN/legacy-code-reviewer",
+ "author": "radfares",
+ "license": "apache-2.0",
+ "repo": "radfares/nurseRN",
+ "source_url": "https://github.com/radfares/nurseRN/tree/main/.claude/skills/legacy-code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/radfares/nurseRN/main/.claude/skills/legacy-code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

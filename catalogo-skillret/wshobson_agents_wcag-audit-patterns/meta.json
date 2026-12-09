@@ -1,0 +1,15 @@
+{
+ "id": "fd5ca50d-e3ed-49bc-a3c5-0a7cd70de5f9",
+ "name": "wcag-audit-patterns",
+ "namespace": "@wshobson/agents/wcag-audit-patterns",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/accessibility-compliance/skills/wcag-audit-patterns",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c76e2341-c341-43f5-a3de-363528e90968",
+ "name": "customer-success-manager",
+ "namespace": "@majiayu000/claude-skill-registry/customer-success-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/customer-success-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/customer-success-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

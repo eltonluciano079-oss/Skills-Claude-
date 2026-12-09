@@ -1,0 +1,15 @@
+{
+ "id": "4be43321-a190-45cd-8498-0d75670f9128",
+ "name": "terraform-best-practices",
+ "namespace": "@NickCrew/claude-cortex/terraform-best-practices",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/terraform-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/terraform-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

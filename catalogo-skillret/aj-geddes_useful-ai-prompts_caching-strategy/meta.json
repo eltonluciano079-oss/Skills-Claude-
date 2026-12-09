@@ -1,0 +1,15 @@
+{
+ "id": "bfb6cb42-dcc0-455a-8d1a-448ff300aa3d",
+ "name": "caching-strategy",
+ "namespace": "@aj-geddes/useful-ai-prompts/caching-strategy",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/caching-strategy",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/caching-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

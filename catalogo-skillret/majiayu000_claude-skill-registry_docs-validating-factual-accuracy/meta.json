@@ -1,0 +1,15 @@
+{
+ "id": "0ea83ecf-0e10-4381-9f37-369d7f838142",
+ "name": "docs-validating-factual-accuracy",
+ "namespace": "@majiayu000/claude-skill-registry/docs-validating-factual-accuracy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/docs-validating-factual-accuracy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/docs-validating-factual-accuracy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "aafcb397-6388-4725-98b4-a35e5ec0449c",
+ "name": "existing-repo",
+ "namespace": "@alinaqi/claude-bootstrap/existing-repo",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/existing-repo",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/existing-repo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

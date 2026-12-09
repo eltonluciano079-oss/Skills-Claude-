@@ -1,0 +1,15 @@
+{
+ "id": "dafcc759-563f-4469-97f7-30cc077e8aad",
+ "name": "ado-resource-validator",
+ "namespace": "@majiayu000/claude-skill-registry/ado-resource-validator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ado-resource-validator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ado-resource-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

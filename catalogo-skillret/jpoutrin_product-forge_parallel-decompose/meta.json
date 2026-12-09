@@ -1,0 +1,15 @@
+{
+ "id": "b424777f-1cbd-4fc4-bf70-1527b6e50566",
+ "name": "parallel-decompose",
+ "namespace": "@jpoutrin/product-forge/parallel-decompose",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/parallel-decompose",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/parallel-decompose/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

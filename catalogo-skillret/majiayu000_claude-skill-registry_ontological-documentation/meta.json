@@ -1,0 +1,15 @@
+{
+ "id": "627ac6d0-0e6e-40f6-9f57-4ef173617af3",
+ "name": "ontological-documentation",
+ "namespace": "@majiayu000/claude-skill-registry/ontological-documentation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/ontological-documentation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/ontological-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

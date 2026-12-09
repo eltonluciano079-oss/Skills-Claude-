@@ -1,0 +1,15 @@
+{
+ "id": "fd9be188-5a16-4fd6-94f7-9782cb3d8bab",
+ "name": "puya",
+ "namespace": "@Cantara/lib-electronic-components/puya",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/puya",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/puya/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

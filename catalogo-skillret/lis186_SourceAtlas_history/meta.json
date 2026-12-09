@@ -1,0 +1,15 @@
+{
+ "id": "48e7d30e-acc9-480a-8d47-ab2c2a23820a",
+ "name": "history",
+ "namespace": "@lis186/SourceAtlas/history",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/commands/history",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/commands/history/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

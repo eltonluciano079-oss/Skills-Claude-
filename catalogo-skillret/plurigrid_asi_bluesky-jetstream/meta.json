@@ -1,0 +1,15 @@
+{
+ "id": "514dc21e-3c50-4487-803f-895413a8e9da",
+ "name": "bluesky-jetstream",
+ "namespace": "@plurigrid/asi/bluesky-jetstream",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/bluesky-jetstream",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/bluesky-jetstream/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

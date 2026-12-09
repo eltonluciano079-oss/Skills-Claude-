@@ -1,0 +1,15 @@
+{
+ "id": "49737bc4-71e1-45d1-b0f9-4896b9d9bbfb",
+ "name": "market-researcher",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/market-researcher",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/market-researcher",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/market-researcher/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

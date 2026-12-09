@@ -1,0 +1,15 @@
+{
+ "id": "e3750795-4df9-45af-9ca5-05d73c3373f1",
+ "name": "code-documentation-standards",
+ "namespace": "@majiayu000/claude-skill-registry/code-documentation-standards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/code-documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/code-documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

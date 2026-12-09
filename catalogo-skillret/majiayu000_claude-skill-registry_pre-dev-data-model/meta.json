@@ -1,0 +1,15 @@
+{
+ "id": "b5ff80ac-0a1b-466e-8e17-4622ae9b6864",
+ "name": "pre-dev-data-model",
+ "namespace": "@majiayu000/claude-skill-registry/pre-dev-data-model",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pre-dev-data-model",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pre-dev-data-model/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "96b552bb-379a-4c85-92f3-a74fad76aefa",
+ "name": "Bun WebSocket Server",
+ "namespace": "@secondsky/claude-skills/bun-websocket-server",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-websocket-server",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-websocket-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

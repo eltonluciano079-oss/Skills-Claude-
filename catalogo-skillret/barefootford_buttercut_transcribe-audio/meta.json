@@ -1,0 +1,15 @@
+{
+ "id": "f1b79496-f6b6-4b39-927a-cf0afe3b43e5",
+ "name": "transcribe-audio",
+ "namespace": "@barefootford/buttercut/transcribe-audio",
+ "author": "barefootford",
+ "license": "mit",
+ "repo": "barefootford/buttercut",
+ "source_url": "https://github.com/barefootford/buttercut/tree/main/.claude/skills/transcribe-audio",
+ "raw_url": "https://raw.githubusercontent.com/barefootford/buttercut/main/.claude/skills/transcribe-audio/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

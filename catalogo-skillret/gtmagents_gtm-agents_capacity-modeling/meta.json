@@ -1,0 +1,15 @@
+{
+ "id": "ba9e3d42-d27e-4fa7-9669-baff555574d4",
+ "name": "capacity-modeling",
+ "namespace": "@gtmagents/gtm-agents/capacity-modeling",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-operations/skills/capacity-modeling",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-operations/skills/capacity-modeling/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

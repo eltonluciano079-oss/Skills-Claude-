@@ -1,0 +1,15 @@
+{
+ "id": "7448a0b9-2e9d-41bc-bed7-369578e296db",
+ "name": "partner-ops",
+ "namespace": "@gtmagents/gtm-agents/partner-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/referral-program-orchestration/skills/partner-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/referral-program-orchestration/skills/partner-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "162abb88-0e2b-43e9-a3c2-a15fce5e152e",
+ "name": "sfh-viz",
+ "namespace": "@majiayu000/claude-skill-registry/sfh-viz",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/sfh-viz",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/sfh-viz/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

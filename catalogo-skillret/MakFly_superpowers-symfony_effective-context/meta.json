@@ -1,0 +1,15 @@
+{
+ "id": "ab6fba77-49de-4d58-a1db-3842ae1c56e8",
+ "name": "symfony:effective-context",
+ "namespace": "@MakFly/superpowers-symfony/effective-context",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/effective-context",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/effective-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4f079672-34a0-44dd-9249-0d703b8e1673",
+ "name": "design-masters",
+ "namespace": "@majiayu000/claude-skill-registry/design-masters",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/design-masters",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/design-masters/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

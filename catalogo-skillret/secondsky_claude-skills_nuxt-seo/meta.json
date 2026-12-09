@@ -1,0 +1,15 @@
+{
+ "id": "18389705-2fbe-4b5a-bf91-c5c8ae5383b9",
+ "name": "nuxt-seo",
+ "namespace": "@secondsky/claude-skills/nuxt-seo",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/nuxt-seo/skills/nuxt-seo",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/nuxt-seo/skills/nuxt-seo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

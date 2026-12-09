@@ -1,0 +1,15 @@
+{
+ "id": "08140fbc-e38c-4516-a385-53387d541ebd",
+ "name": "gno",
+ "namespace": "@gmickel/gno/skill",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gno",
+ "source_url": "https://github.com/gmickel/gno/tree/main/assets/skill",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gno/main/assets/skill/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ac30d782-f083-468b-a2e3-6c7166dd2cee",
+ "name": "browser-devtools",
+ "namespace": "@majiayu000/claude-skill-registry/browser-devtools",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/browser-devtools",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/browser-devtools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

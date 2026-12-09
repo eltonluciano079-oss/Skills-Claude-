@@ -1,0 +1,15 @@
+{
+ "id": "ea10cf5a-8b00-46fd-8a8f-875f7e3fff09",
+ "name": "vitest-targeted-testing",
+ "namespace": "@localtaskrepo/lotar/vitest-targeted-testing",
+ "author": "localtaskrepo",
+ "license": "mit",
+ "repo": "localtaskrepo/lotar",
+ "source_url": "https://github.com/localtaskrepo/lotar/tree/main/.github/skills/vitest-targeted-testing",
+ "raw_url": "https://raw.githubusercontent.com/localtaskrepo/lotar/main/.github/skills/vitest-targeted-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

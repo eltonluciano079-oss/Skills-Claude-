@@ -1,0 +1,15 @@
+{
+ "id": "066171f6-f677-40cf-bf3c-78c77964997c",
+ "name": "1password-cli",
+ "namespace": "@research-developer/1password-cli-skill/SKILL.md",
+ "author": "research-developer",
+ "license": "mit",
+ "repo": "research-developer/1password-cli-skill",
+ "source_url": "https://github.com/research-developer/1password-cli-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/research-developer/1password-cli-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b8fd0ad4-9089-4daf-90f4-3074e9239dd2",
+ "name": "code-style",
+ "namespace": "@oaknational/oak-ai-lesson-assistant/code-style",
+ "author": "oaknational",
+ "license": "mit",
+ "repo": "oaknational/oak-ai-lesson-assistant",
+ "source_url": "https://github.com/oaknational/oak-ai-lesson-assistant/tree/main/.claude/skills/code-style",
+ "raw_url": "https://raw.githubusercontent.com/oaknational/oak-ai-lesson-assistant/main/.claude/skills/code-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

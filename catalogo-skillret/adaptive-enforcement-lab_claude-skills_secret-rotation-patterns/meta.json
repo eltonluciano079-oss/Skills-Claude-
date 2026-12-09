@@ -1,0 +1,15 @@
+{
+ "id": "b62d936f-7e3e-4f9b-a4a7-752b0d6106e4",
+ "name": "secret-rotation-patterns",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/secret-rotation-patterns",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/secret-rotation-patterns",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/secret-rotation-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

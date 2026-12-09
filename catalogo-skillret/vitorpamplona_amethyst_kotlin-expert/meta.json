@@ -1,0 +1,15 @@
+{
+ "id": "2c646f1c-25ce-42d4-8dda-c40cd583c58d",
+ "name": "kotlin-expert",
+ "namespace": "@vitorpamplona/amethyst/kotlin-expert",
+ "author": "vitorpamplona",
+ "license": "mit",
+ "repo": "vitorpamplona/amethyst",
+ "source_url": "https://github.com/vitorpamplona/amethyst/tree/main/.claude/skills/kotlin-expert",
+ "raw_url": "https://raw.githubusercontent.com/vitorpamplona/amethyst/main/.claude/skills/kotlin-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

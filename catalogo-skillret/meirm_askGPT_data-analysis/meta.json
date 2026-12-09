@@ -1,0 +1,15 @@
+{
+ "id": "39e07d01-4c53-4bb6-a6e5-7d01c28ea57b",
+ "name": "data-analysis",
+ "namespace": "@meirm/askGPT/data-analysis",
+ "author": "meirm",
+ "license": "mit",
+ "repo": "meirm/askGPT",
+ "source_url": "https://github.com/meirm/askGPT/tree/main/examples/skills/data-analysis",
+ "raw_url": "https://raw.githubusercontent.com/meirm/askGPT/main/examples/skills/data-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

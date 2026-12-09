@@ -1,0 +1,15 @@
+{
+ "id": "a0ee1e99-e6a6-4ca8-82cf-9ef40378a767",
+ "name": "Writing Tests",
+ "namespace": "@hotovo/aider-desk/writing-tests",
+ "author": "hotovo",
+ "license": "apache-2.0",
+ "repo": "hotovo/aider-desk",
+ "source_url": "https://github.com/hotovo/aider-desk/tree/main/.aider-desk/skills/writing-tests",
+ "raw_url": "https://raw.githubusercontent.com/hotovo/aider-desk/main/.aider-desk/skills/writing-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

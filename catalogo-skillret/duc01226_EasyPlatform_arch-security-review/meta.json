@@ -1,0 +1,15 @@
+{
+ "id": "3ec1c65d-8796-49b6-8cf2-7c9d74df273b",
+ "name": "security-review",
+ "namespace": "@duc01226/EasyPlatform/arch-security-review",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/arch-security-review",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/arch-security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

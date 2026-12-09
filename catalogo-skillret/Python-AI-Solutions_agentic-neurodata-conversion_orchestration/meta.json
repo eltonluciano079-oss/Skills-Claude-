@@ -1,0 +1,15 @@
+{
+ "id": "a9d34efe-1c3c-4064-ad42-a2707929c2c7",
+ "name": "orchestration",
+ "namespace": "@Python-AI-Solutions/agentic-neurodata-conversion/orchestration",
+ "author": "Python-AI-Solutions",
+ "license": "mit",
+ "repo": "Python-AI-Solutions/agentic-neurodata-conversion",
+ "source_url": "https://github.com/Python-AI-Solutions/agentic-neurodata-conversion/tree/main/skill_documentation/orchestration",
+ "raw_url": "https://raw.githubusercontent.com/Python-AI-Solutions/agentic-neurodata-conversion/main/skill_documentation/orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

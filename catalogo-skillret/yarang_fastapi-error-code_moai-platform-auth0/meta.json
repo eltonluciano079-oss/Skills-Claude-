@@ -1,0 +1,15 @@
+{
+ "id": "e385d360-d9e7-44e7-9ed0-59649fedde73",
+ "name": "moai-platform-auth0",
+ "namespace": "@yarang/fastapi-error-code/moai-platform-auth0",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-platform-auth0",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-platform-auth0/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

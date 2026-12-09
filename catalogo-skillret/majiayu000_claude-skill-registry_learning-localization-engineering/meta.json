@@ -1,0 +1,15 @@
+{
+ "id": "3ec7ff85-0e72-4146-b1c0-431059bc8849",
+ "name": "learning-localization-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/learning-localization-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/learning-localization-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/learning-localization-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

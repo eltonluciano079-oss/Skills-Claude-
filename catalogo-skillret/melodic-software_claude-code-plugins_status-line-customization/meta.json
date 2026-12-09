@@ -1,0 +1,15 @@
+{
+ "id": "7e684fac-855e-42b6-8194-2fc84a832c00",
+ "name": "status-line-customization",
+ "namespace": "@melodic-software/claude-code-plugins/status-line-customization",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/claude-ecosystem/skills/status-line-customization",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/claude-ecosystem/skills/status-line-customization/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

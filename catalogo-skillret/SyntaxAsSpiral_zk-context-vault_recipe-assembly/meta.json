@@ -1,0 +1,15 @@
+{
+ "id": "d9898637-f8e5-43a7-a977-d0d5057a33a1",
+ "name": "recipe-assembly",
+ "namespace": "@SyntaxAsSpiral/zk-context-vault/recipe-assembly",
+ "author": "SyntaxAsSpiral",
+ "license": "mit",
+ "repo": "SyntaxAsSpiral/zk-context-vault",
+ "source_url": "https://github.com/SyntaxAsSpiral/zk-context-vault/tree/master/skills/recipe-assembly",
+ "raw_url": "https://raw.githubusercontent.com/SyntaxAsSpiral/zk-context-vault/master/skills/recipe-assembly/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

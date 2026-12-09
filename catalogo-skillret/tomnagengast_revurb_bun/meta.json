@@ -1,0 +1,15 @@
+{
+ "id": "eaec125b-e014-4827-9c35-bc1487e68b8f",
+ "name": "bun-usage",
+ "namespace": "@tomnagengast/revurb/bun",
+ "author": "tomnagengast",
+ "license": "mit",
+ "repo": "tomnagengast/revurb",
+ "source_url": "https://github.com/tomnagengast/revurb/tree/main/.claude/skills/bun",
+ "raw_url": "https://raw.githubusercontent.com/tomnagengast/revurb/main/.claude/skills/bun/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

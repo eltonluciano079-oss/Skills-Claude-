@@ -1,0 +1,15 @@
+{
+ "id": "d9ff18cf-a800-449c-a03d-4bb7dfa5abb7",
+ "name": "api-resource-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/api-resource-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/api-resource-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/api-resource-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

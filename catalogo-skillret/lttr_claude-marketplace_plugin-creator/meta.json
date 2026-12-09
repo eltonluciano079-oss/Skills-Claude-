@@ -1,0 +1,15 @@
+{
+ "id": "728b584e-58d2-4b8f-8940-eb119f65e46b",
+ "name": "plugin-creator",
+ "namespace": "@lttr/claude-marketplace/plugin-creator",
+ "author": "lttr",
+ "license": "mit",
+ "repo": "lttr/claude-marketplace",
+ "source_url": "https://github.com/lttr/claude-marketplace/tree/master/plugins/cc/skills/plugin-creator",
+ "raw_url": "https://raw.githubusercontent.com/lttr/claude-marketplace/master/plugins/cc/skills/plugin-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

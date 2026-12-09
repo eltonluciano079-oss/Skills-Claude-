@@ -1,0 +1,15 @@
+{
+ "id": "8d1a4ac6-258b-4795-940f-1e7b32399f15",
+ "name": "task-management",
+ "namespace": "@visualDust/exobrain/task-management",
+ "author": "visualDust",
+ "license": "mit",
+ "repo": "visualDust/exobrain",
+ "source_url": "https://github.com/visualDust/exobrain/tree/main/exobrain/skills/exobrain/task-management",
+ "raw_url": "https://raw.githubusercontent.com/visualDust/exobrain/main/exobrain/skills/exobrain/task-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

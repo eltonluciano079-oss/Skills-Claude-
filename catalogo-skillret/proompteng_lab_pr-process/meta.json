@@ -1,0 +1,15 @@
+{
+ "id": "db0783b4-bdb6-42a6-a682-16f03d8e8b70",
+ "name": "pr-process",
+ "namespace": "@proompteng/lab/pr-process",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/pr-process",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/pr-process/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

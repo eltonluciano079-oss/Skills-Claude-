@@ -1,0 +1,15 @@
+{
+ "id": "7364b3c1-1a69-4028-aba3-f3a80404a7b7",
+ "name": "plain-text",
+ "namespace": "@SimHacker/moollm/plain-text",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/plain-text",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/plain-text/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7e42316a-b56b-453c-bb16-6ceb742d4c3c",
+ "name": "using-interactive-transactions",
+ "namespace": "@djankies/claude-configs/using-interactive-transactions",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/using-interactive-transactions",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/using-interactive-transactions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

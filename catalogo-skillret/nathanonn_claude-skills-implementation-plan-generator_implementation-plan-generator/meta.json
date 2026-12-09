@@ -1,0 +1,15 @@
+{
+ "id": "89febf89-fff4-4c3e-ac5f-1005462864ce",
+ "name": "implementation-plan-generator",
+ "namespace": "@nathanonn/claude-skills-implementation-plan-generator/implementation-plan-generator",
+ "author": "nathanonn",
+ "license": "mit",
+ "repo": "nathanonn/claude-skills-implementation-plan-generator",
+ "source_url": "https://github.com/nathanonn/claude-skills-implementation-plan-generator/tree/main/.claude/skills/implementation-plan-generator",
+ "raw_url": "https://raw.githubusercontent.com/nathanonn/claude-skills-implementation-plan-generator/main/.claude/skills/implementation-plan-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

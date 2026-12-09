@@ -1,0 +1,15 @@
+{
+ "id": "f9e87f67-7ace-41c8-bd15-4b1d412fa877",
+ "name": "plugin-checker",
+ "namespace": "@a-ariff/ariff-claude-plugins/plugin-checker",
+ "author": "a-ariff",
+ "license": "mit",
+ "repo": "a-ariff/ariff-claude-plugins",
+ "source_url": "https://github.com/a-ariff/ariff-claude-plugins/tree/main/plugins/plugin-checker/skills/plugin-checker",
+ "raw_url": "https://raw.githubusercontent.com/a-ariff/ariff-claude-plugins/main/plugins/plugin-checker/skills/plugin-checker/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

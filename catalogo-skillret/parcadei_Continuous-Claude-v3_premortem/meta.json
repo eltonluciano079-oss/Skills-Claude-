@@ -1,0 +1,15 @@
+{
+ "id": "232fd480-8102-49d4-9eb6-68811720c81c",
+ "name": "premortem",
+ "namespace": "@parcadei/Continuous-Claude-v3/premortem",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/premortem",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/premortem/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

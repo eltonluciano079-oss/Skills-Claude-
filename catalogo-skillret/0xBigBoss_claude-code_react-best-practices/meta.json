@@ -1,0 +1,15 @@
+{
+ "id": "ae4a402d-4cf7-4e3b-ace0-c6743364ffba",
+ "name": "react-best-practices",
+ "namespace": "@0xBigBoss/claude-code/react-best-practices",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/react-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/react-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

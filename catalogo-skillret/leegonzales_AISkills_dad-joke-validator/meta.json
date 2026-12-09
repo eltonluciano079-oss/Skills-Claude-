@@ -1,0 +1,15 @@
+{
+ "id": "d298b7c7-256f-4000-95b6-85f8493b921a",
+ "name": "dad-joke-validator",
+ "namespace": "@leegonzales/AISkills/dad-joke-validator",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/DadJokeValidator/dad-joke-validator",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/DadJokeValidator/dad-joke-validator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

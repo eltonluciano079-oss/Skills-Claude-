@@ -1,0 +1,15 @@
+{
+ "id": "ef4f632c-c8ad-42dc-aa7a-0b6dbf21ef7b",
+ "name": "csharp-developer",
+ "namespace": "@Jeffallan/claude-skills/csharp-developer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/csharp-developer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/csharp-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

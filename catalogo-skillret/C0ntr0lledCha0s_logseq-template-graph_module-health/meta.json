@@ -1,0 +1,15 @@
+{
+ "id": "299bcc44-1677-496c-90cc-bb537816ddf3",
+ "name": "module-health",
+ "namespace": "@C0ntr0lledCha0s/logseq-template-graph/module-health",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/logseq-template-graph",
+ "source_url": "https://github.com/C0ntr0lledCha0s/logseq-template-graph/tree/main/.claude/skills/module-health",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/logseq-template-graph/main/.claude/skills/module-health/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

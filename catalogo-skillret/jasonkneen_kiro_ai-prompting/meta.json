@@ -1,0 +1,15 @@
+{
+ "id": "c981a1f2-e7d1-4c48-ab28-04f1be7ad5d0",
+ "name": "ai-prompting",
+ "namespace": "@jasonkneen/kiro/ai-prompting",
+ "author": "jasonkneen",
+ "license": "mit",
+ "repo": "jasonkneen/kiro",
+ "source_url": "https://github.com/jasonkneen/kiro/tree/main/skills/ai-prompting",
+ "raw_url": "https://raw.githubusercontent.com/jasonkneen/kiro/main/skills/ai-prompting/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

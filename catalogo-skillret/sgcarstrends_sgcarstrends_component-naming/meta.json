@@ -1,0 +1,15 @@
+{
+ "id": "33f66e2e-48af-4531-a6e6-49edcd431b6c",
+ "name": "component-naming",
+ "namespace": "@sgcarstrends/sgcarstrends/component-naming",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/component-naming",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/component-naming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

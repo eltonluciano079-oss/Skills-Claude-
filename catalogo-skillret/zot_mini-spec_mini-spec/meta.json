@@ -1,0 +1,15 @@
+{
+ "id": "f7f259c0-de90-4526-ad2f-95a573fc9419",
+ "name": "mini-spec",
+ "namespace": "@zot/mini-spec/mini-spec",
+ "author": "zot",
+ "license": "mit",
+ "repo": "zot/mini-spec",
+ "source_url": "https://github.com/zot/mini-spec/tree/main/.claude/skills/mini-spec",
+ "raw_url": "https://raw.githubusercontent.com/zot/mini-spec/main/.claude/skills/mini-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

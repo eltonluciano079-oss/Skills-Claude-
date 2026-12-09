@@ -1,0 +1,15 @@
+{
+ "id": "74c00334-6e4f-459d-8041-1551b42dc42d",
+ "name": "requesting-code-review",
+ "namespace": "@samjhecht/wrangler/requesting-code-review",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/requesting-code-review",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/requesting-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

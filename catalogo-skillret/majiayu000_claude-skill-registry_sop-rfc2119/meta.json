@@ -1,0 +1,15 @@
+{
+ "id": "880d875c-e136-4aa9-9bfe-eff94ba7b5db",
+ "name": "sop-rfc2119",
+ "namespace": "@majiayu000/claude-skill-registry/sop-rfc2119",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/sop-rfc2119",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/sop-rfc2119/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

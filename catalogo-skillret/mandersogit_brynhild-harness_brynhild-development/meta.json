@@ -1,0 +1,15 @@
+{
+ "id": "2a069fe6-6401-4a77-b73a-c22297370f0d",
+ "name": "brynhild-development",
+ "namespace": "@mandersogit/brynhild-harness/brynhild-development",
+ "author": "mandersogit",
+ "license": "mit",
+ "repo": "mandersogit/brynhild-harness",
+ "source_url": "https://github.com/mandersogit/brynhild-harness/tree/main/.brynhild/skills/brynhild-development",
+ "raw_url": "https://raw.githubusercontent.com/mandersogit/brynhild-harness/main/.brynhild/skills/brynhild-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

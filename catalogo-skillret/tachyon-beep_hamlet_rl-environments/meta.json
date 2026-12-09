@@ -1,0 +1,15 @@
+{
+ "id": "940a2925-d2f4-4d27-b7fb-60f77e0c0c51",
+ "name": "rl-environments",
+ "namespace": "@tachyon-beep/hamlet/rl-environments",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/rl-environments",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/rl-environments/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

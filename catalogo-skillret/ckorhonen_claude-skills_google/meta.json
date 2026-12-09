@@ -1,0 +1,15 @@
+{
+ "id": "53ae24ce-c72c-4a81-ba99-9fb3f9264aa9",
+ "name": "google",
+ "namespace": "@ckorhonen/claude-skills/google",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/google",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/google/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

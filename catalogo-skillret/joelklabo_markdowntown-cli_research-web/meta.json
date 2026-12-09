@@ -1,0 +1,15 @@
+{
+ "id": "24e8cb4a-0fd4-4916-923e-a1b5b7cc234d",
+ "name": "research-web",
+ "namespace": "@joelklabo/markdowntown-cli/research-web",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/research-web",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/research-web/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

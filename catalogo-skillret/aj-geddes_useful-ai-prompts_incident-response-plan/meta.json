@@ -1,0 +1,15 @@
+{
+ "id": "b24d03f2-0b8c-444d-94c9-60f296d83f3d",
+ "name": "incident-response-plan",
+ "namespace": "@aj-geddes/useful-ai-prompts/incident-response-plan",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/incident-response-plan",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/incident-response-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

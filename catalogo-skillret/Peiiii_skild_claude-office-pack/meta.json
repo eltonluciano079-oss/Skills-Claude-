@@ -1,0 +1,15 @@
+{
+ "id": "1a4f5d9e-13a5-4eee-a8e9-b9ec33c226f9",
+ "name": "claude-office-pack",
+ "namespace": "@Peiiii/skild/claude-office-pack",
+ "author": "Peiiii",
+ "license": "mit",
+ "repo": "Peiiii/skild",
+ "source_url": "https://github.com/Peiiii/skild/tree/main/skillsets/claude-office-pack",
+ "raw_url": "https://raw.githubusercontent.com/Peiiii/skild/main/skillsets/claude-office-pack/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

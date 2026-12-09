@@ -1,0 +1,15 @@
+{
+ "id": "f0a89dc1-c474-43ad-95bc-2ea5419e5c03",
+ "name": "dbt-commands",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/dbt-commands",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/dbt-commands",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/dbt-commands/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

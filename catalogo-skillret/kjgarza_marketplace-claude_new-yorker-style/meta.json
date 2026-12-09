@@ -1,0 +1,15 @@
+{
+ "id": "fd8559a4-e99e-4314-854f-3c3e39acc818",
+ "name": "new-yorker-style",
+ "namespace": "@kjgarza/marketplace-claude/new-yorker-style",
+ "author": "kjgarza",
+ "license": "mit",
+ "repo": "kjgarza/marketplace-claude",
+ "source_url": "https://github.com/kjgarza/marketplace-claude/tree/main/plugins/kjgarza-product/skills/new-yorker-style",
+ "raw_url": "https://raw.githubusercontent.com/kjgarza/marketplace-claude/main/plugins/kjgarza-product/skills/new-yorker-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

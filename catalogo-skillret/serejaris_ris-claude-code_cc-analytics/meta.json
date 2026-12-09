@@ -1,0 +1,15 @@
+{
+ "id": "b2a70bb0-0443-4169-a0cf-b6b880aa8960",
+ "name": "cc-analytics",
+ "namespace": "@serejaris/ris-claude-code/cc-analytics",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/cc-analytics",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/cc-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

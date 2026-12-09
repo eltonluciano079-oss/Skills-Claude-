@@ -1,0 +1,15 @@
+{
+ "id": "acd2be29-8532-48cf-87b2-89e2cfe8ec99",
+ "name": "mcp-config",
+ "namespace": "@majiayu000/claude-skill-registry/mcp-config",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/mcp-config",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/mcp-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

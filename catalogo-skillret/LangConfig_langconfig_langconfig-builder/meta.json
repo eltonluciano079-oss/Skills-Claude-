@@ -1,0 +1,15 @@
+{
+ "id": "8ba1d42d-8951-4bb0-8e68-b34e5802ccd0",
+ "name": "langconfig-builder",
+ "namespace": "@LangConfig/langconfig/langconfig-builder",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/langconfig-builder",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/langconfig-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

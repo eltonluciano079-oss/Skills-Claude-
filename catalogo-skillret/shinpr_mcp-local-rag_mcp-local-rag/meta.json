@@ -1,0 +1,15 @@
+{
+ "id": "48553a19-5bd0-4938-91a6-5731dc2f88df",
+ "name": "mcp-local-rag",
+ "namespace": "@shinpr/mcp-local-rag/mcp-local-rag",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/mcp-local-rag",
+ "source_url": "https://github.com/shinpr/mcp-local-rag/tree/main/skills/mcp-local-rag",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/mcp-local-rag/main/skills/mcp-local-rag/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

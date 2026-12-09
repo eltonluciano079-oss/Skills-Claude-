@@ -1,0 +1,15 @@
+{
+ "id": "9a267c1e-dea5-433f-860b-128902f40040",
+ "name": "dashboard-auto-generation-client",
+ "namespace": "@sellersessions/Sub-Agents/dashboard-auto-generation-client",
+ "author": "sellersessions",
+ "license": "mit",
+ "repo": "sellersessions/Sub-Agents",
+ "source_url": "https://github.com/sellersessions/Sub-Agents/tree/main/Agent-33-Skills-Maker/output/dashboard-auto-generation-client",
+ "raw_url": "https://raw.githubusercontent.com/sellersessions/Sub-Agents/main/Agent-33-Skills-Maker/output/dashboard-auto-generation-client/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

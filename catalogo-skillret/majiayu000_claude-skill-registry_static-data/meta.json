@@ -1,0 +1,15 @@
+{
+ "id": "5dafc06b-5da0-45a5-b93b-d7e6be8d1f9a",
+ "name": "static-data",
+ "namespace": "@majiayu000/claude-skill-registry/static-data",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/static-data",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/static-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

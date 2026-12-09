@@ -1,0 +1,15 @@
+{
+ "id": "0e6e1da4-0691-41fc-8415-d9a626ac2f74",
+ "name": "Refactor",
+ "namespace": "@channingwalton/claude-skills-test/refactor",
+ "author": "channingwalton",
+ "license": "mit",
+ "repo": "channingwalton/claude-skills-test",
+ "source_url": "https://github.com/channingwalton/claude-skills-test/tree/main/xp-scala/.claude/skills/refactor",
+ "raw_url": "https://raw.githubusercontent.com/channingwalton/claude-skills-test/main/xp-scala/.claude/skills/refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

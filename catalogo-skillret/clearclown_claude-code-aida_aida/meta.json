@@ -1,0 +1,15 @@
+{
+ "id": "d03e3461-7523-447f-9100-0e869ad93336",
+ "name": "aida",
+ "namespace": "@clearclown/claude-code-aida/aida",
+ "author": "clearclown",
+ "license": "mit",
+ "repo": "clearclown/claude-code-aida",
+ "source_url": "https://github.com/clearclown/claude-code-aida/tree/main/skills/aida",
+ "raw_url": "https://raw.githubusercontent.com/clearclown/claude-code-aida/main/skills/aida/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

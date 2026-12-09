@@ -1,0 +1,15 @@
+{
+ "id": "02a27feb-192e-4fd9-b649-296166a99c7e",
+ "name": "webflow-code-component:component-scaffold",
+ "namespace": "@webflow/webflow-skills/component-scaffold",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-code-component-skills/skills/component-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-code-component-skills/skills/component-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

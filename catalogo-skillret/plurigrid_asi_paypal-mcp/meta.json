@@ -1,0 +1,15 @@
+{
+ "id": "621f12c7-18e3-4674-91dc-1cde47371f1f",
+ "name": "paypal-mcp",
+ "namespace": "@plurigrid/asi/paypal-mcp",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/paypal-mcp",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/paypal-mcp/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

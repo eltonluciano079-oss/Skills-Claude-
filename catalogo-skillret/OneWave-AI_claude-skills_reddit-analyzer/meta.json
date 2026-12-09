@@ -1,0 +1,15 @@
+{
+ "id": "b881f3d8-d6d8-42a8-8dd9-acaca271e877",
+ "name": "reddit-thread-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/reddit-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/reddit-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/reddit-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9b27492d-1de8-4442-a66d-4c4ed6865e97",
+ "name": "code-review",
+ "namespace": "@Factory-AI/skills/code-review",
+ "author": "Factory-AI",
+ "license": "mit",
+ "repo": "Factory-AI/skills",
+ "source_url": "https://github.com/Factory-AI/skills/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/Factory-AI/skills/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

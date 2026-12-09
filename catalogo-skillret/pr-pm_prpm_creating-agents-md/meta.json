@@ -1,0 +1,15 @@
+{
+ "id": "251eda82-06e2-4f64-a83b-0ad65c3fb678",
+ "name": "creating-agents-md",
+ "namespace": "@pr-pm/prpm/creating-agents-md",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/creating-agents-md",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/creating-agents-md/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

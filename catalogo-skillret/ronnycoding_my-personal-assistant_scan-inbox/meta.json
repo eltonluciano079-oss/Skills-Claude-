@@ -1,0 +1,15 @@
+{
+ "id": "f2335f63-82f5-4b7b-a947-0864c030b07f",
+ "name": "scan-inbox",
+ "namespace": "@ronnycoding/my-personal-assistant/scan-inbox",
+ "author": "ronnycoding",
+ "license": "mit",
+ "repo": "ronnycoding/my-personal-assistant",
+ "source_url": "https://github.com/ronnycoding/my-personal-assistant/tree/main/.claude/skills/scan-inbox",
+ "raw_url": "https://raw.githubusercontent.com/ronnycoding/my-personal-assistant/main/.claude/skills/scan-inbox/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

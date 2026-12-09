@@ -1,0 +1,15 @@
+{
+ "id": "25583c8d-62bb-4e4b-a8c6-f3ca374a12c9",
+ "name": "sinatra-patterns",
+ "namespace": "@geoffjay/claude-plugins/sinatra-patterns",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/ruby-sinatra-advanced/skills/sinatra-patterns",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/ruby-sinatra-advanced/skills/sinatra-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

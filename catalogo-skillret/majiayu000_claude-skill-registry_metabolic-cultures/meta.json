@@ -1,0 +1,15 @@
+{
+ "id": "3641920d-ca8f-4c32-864a-578cd6a97f7c",
+ "name": "metabolic-cultures",
+ "namespace": "@majiayu000/claude-skill-registry/metabolic-cultures",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/metabolic-cultures",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/metabolic-cultures/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

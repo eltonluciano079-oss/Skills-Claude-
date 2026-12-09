@@ -1,0 +1,15 @@
+{
+ "id": "22e7cf6b-40d7-4c4f-be79-ea3503114919",
+ "name": "lors-knowledge-master",
+ "namespace": "@Official-MoonDao/LORS/lors-knowledge",
+ "author": "Official-MoonDao",
+ "license": "mit",
+ "repo": "Official-MoonDao/LORS",
+ "source_url": "https://github.com/Official-MoonDao/LORS/tree/main/skills/lors-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/Official-MoonDao/LORS/main/skills/lors-knowledge/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

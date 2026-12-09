@@ -1,0 +1,15 @@
+{
+ "id": "3fecec39-2daf-47c4-b831-27170a4926a7",
+ "name": "acx.ux.evaluator",
+ "namespace": "@chrislyons/carbon-acx/acx-ux-evaluator",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/project/acx-ux-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/project/acx-ux-evaluator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

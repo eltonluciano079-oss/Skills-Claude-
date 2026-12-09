@@ -1,0 +1,15 @@
+{
+ "id": "40c19bc9-95a1-487a-a552-14efff1b4f53",
+ "name": "Frontend State Management",
+ "namespace": "@jaypaulb/CanvusAPI-LLMDemo/frontend-state-management",
+ "author": "jaypaulb",
+ "license": "mit",
+ "repo": "jaypaulb/CanvusAPI-LLMDemo",
+ "source_url": "https://github.com/jaypaulb/CanvusAPI-LLMDemo/tree/main/.claude/skills/frontend-state-management",
+ "raw_url": "https://raw.githubusercontent.com/jaypaulb/CanvusAPI-LLMDemo/main/.claude/skills/frontend-state-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

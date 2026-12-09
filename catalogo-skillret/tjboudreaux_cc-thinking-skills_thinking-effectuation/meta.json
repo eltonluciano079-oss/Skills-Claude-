@@ -1,0 +1,15 @@
+{
+ "id": "606f12e5-e445-48c5-b08f-942100a552ff",
+ "name": "thinking-effectuation",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-effectuation",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-effectuation",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-effectuation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b32d0af3-b0bd-47e8-bd98-baed0ff68f42",
+ "name": "documentation-review",
+ "namespace": "@Fannon/u-he-preset-randomizer/documentation-review",
+ "author": "Fannon",
+ "license": "mit",
+ "repo": "Fannon/u-he-preset-randomizer",
+ "source_url": "https://github.com/Fannon/u-he-preset-randomizer/tree/main/.claude/skills/documentation-review",
+ "raw_url": "https://raw.githubusercontent.com/Fannon/u-he-preset-randomizer/main/.claude/skills/documentation-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

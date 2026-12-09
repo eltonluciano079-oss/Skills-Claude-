@@ -1,0 +1,15 @@
+{
+ "id": "5c4b21fd-3c7d-44a9-a06e-569f01387cfa",
+ "name": "rubric",
+ "namespace": "@SimHacker/moollm/rubric",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/rubric",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/rubric/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

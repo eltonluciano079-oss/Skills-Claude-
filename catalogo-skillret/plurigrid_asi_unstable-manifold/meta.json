@@ -1,0 +1,15 @@
+{
+ "id": "3c8ee0a2-b455-4b98-a612-f6ac78351b83",
+ "name": "unstable-manifold",
+ "namespace": "@plurigrid/asi/unstable-manifold",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/unstable-manifold",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/unstable-manifold/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

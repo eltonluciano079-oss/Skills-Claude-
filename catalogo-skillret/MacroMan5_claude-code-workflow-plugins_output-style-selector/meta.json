@@ -1,0 +1,15 @@
+{
+ "id": "b4991a68-874d-4fd6-992a-196a3fa22b64",
+ "name": "output-style-selector",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/output-style-selector",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/output-style-selector",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/output-style-selector/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

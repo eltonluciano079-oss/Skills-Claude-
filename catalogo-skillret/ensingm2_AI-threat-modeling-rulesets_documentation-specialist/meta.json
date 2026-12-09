@@ -1,0 +1,15 @@
+{
+ "id": "577e3114-91da-45f1-9ada-2ef0830d9121",
+ "name": "documentation-specialist",
+ "namespace": "@ensingm2/AI-threat-modeling-rulesets/documentation-specialist",
+ "author": "ensingm2",
+ "license": "mit",
+ "repo": "ensingm2/AI-threat-modeling-rulesets",
+ "source_url": "https://github.com/ensingm2/AI-threat-modeling-rulesets/tree/main/.ai-instructions/skills/documentation-specialist",
+ "raw_url": "https://raw.githubusercontent.com/ensingm2/AI-threat-modeling-rulesets/main/.ai-instructions/skills/documentation-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

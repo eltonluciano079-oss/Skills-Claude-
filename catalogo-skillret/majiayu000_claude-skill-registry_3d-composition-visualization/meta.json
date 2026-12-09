@@ -1,0 +1,15 @@
+{
+ "id": "950be688-83b4-42f6-a1ce-81a2210cef32",
+ "name": "3D Composition Visualization",
+ "namespace": "@majiayu000/claude-skill-registry/3d-composition-visualization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/3d-composition-visualization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/3d-composition-visualization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2a99dea4-7ac8-4e18-bb18-9392b232d5ca",
+ "name": "blender-3d-modeling",
+ "namespace": "@TerminalSkills/skills/blender-3d-modeling",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/blender-3d-modeling",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/blender-3d-modeling/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

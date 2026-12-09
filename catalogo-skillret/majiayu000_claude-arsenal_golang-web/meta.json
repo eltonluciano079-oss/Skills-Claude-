@@ -1,0 +1,15 @@
+{
+ "id": "e6e6458f-51eb-45a9-9143-9408643abb75",
+ "name": "golang-web",
+ "namespace": "@majiayu000/claude-arsenal/golang-web",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/golang-web",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/golang-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

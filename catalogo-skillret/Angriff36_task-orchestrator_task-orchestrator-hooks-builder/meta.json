@@ -1,0 +1,15 @@
+{
+ "id": "fa81285e-6443-4755-a331-706bbf0bc83e",
+ "name": "Task Orchestrator Hooks Builder",
+ "namespace": "@Angriff36/task-orchestrator/task-orchestrator-hooks-builder",
+ "author": "Angriff36",
+ "license": "mit",
+ "repo": "Angriff36/task-orchestrator",
+ "source_url": "https://github.com/Angriff36/task-orchestrator/tree/main/claude-plugins/task-orchestrator/skills/task-orchestrator-hooks-builder",
+ "raw_url": "https://raw.githubusercontent.com/Angriff36/task-orchestrator/main/claude-plugins/task-orchestrator/skills/task-orchestrator-hooks-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

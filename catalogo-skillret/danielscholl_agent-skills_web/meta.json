@@ -1,0 +1,15 @@
+{
+ "id": "359f8a0b-d819-4a52-b973-94a22e730f44",
+ "name": "web",
+ "namespace": "@danielscholl/agent-skills/web",
+ "author": "danielscholl",
+ "license": "mit",
+ "repo": "danielscholl/agent-skills",
+ "source_url": "https://github.com/danielscholl/agent-skills/tree/main/plugins/agent-tools/skills/web",
+ "raw_url": "https://raw.githubusercontent.com/danielscholl/agent-skills/main/plugins/agent-tools/skills/web/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

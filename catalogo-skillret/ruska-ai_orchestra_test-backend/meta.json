@@ -1,0 +1,15 @@
+{
+ "id": "b623d525-9270-47fe-b9ee-b29cced4c2f4",
+ "name": "Test Backend",
+ "namespace": "@ruska-ai/orchestra/test-backend",
+ "author": "ruska-ai",
+ "license": "apache-2.0",
+ "repo": "ruska-ai/orchestra",
+ "source_url": "https://github.com/ruska-ai/orchestra/tree/development/.claude/skills/test-backend",
+ "raw_url": "https://raw.githubusercontent.com/ruska-ai/orchestra/development/.claude/skills/test-backend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

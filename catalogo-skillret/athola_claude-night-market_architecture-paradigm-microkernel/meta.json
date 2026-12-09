@@ -1,0 +1,15 @@
+{
+ "id": "a7532140-ae18-4cce-a9e3-1c843da728f2",
+ "name": "architecture-paradigm-microkernel",
+ "namespace": "@athola/claude-night-market/architecture-paradigm-microkernel",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/archetypes/skills/architecture-paradigm-microkernel",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/archetypes/skills/architecture-paradigm-microkernel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

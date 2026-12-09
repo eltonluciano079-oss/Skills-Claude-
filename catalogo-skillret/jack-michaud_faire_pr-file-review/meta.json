@@ -1,0 +1,15 @@
+{
+ "id": "b90c73aa-a359-42c9-bd6c-700a29370160",
+ "name": "Pull Request File Review",
+ "namespace": "@jack-michaud/faire/pr-file-review",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/jack-software/skills/code-review/pr-file-review",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/jack-software/skills/code-review/pr-file-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

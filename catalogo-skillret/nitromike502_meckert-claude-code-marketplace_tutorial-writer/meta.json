@@ -1,0 +1,15 @@
+{
+ "id": "a254224f-e5cb-4f8b-b5e2-301713f1eafa",
+ "name": "tutorial-writer",
+ "namespace": "@nitromike502/meckert-claude-code-marketplace/tutorial-writer",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/meckert-claude-code-marketplace",
+ "source_url": "https://github.com/nitromike502/meckert-claude-code-marketplace/tree/main/plugins/docs-management/skills/tutorial-writer",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/meckert-claude-code-marketplace/main/plugins/docs-management/skills/tutorial-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

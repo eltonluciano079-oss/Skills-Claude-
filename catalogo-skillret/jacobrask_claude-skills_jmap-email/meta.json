@@ -1,0 +1,15 @@
+{
+ "id": "f964e945-cee0-4813-8fd3-1586a05cdc58",
+ "name": "jmap-email",
+ "namespace": "@jacobrask/claude-skills/jmap-email",
+ "author": "jacobrask",
+ "license": "mit",
+ "repo": "jacobrask/claude-skills",
+ "source_url": "https://github.com/jacobrask/claude-skills/tree/main/skills/jmap-email",
+ "raw_url": "https://raw.githubusercontent.com/jacobrask/claude-skills/main/skills/jmap-email/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d0c37835-a020-44bd-adac-135fcdd57c8a",
+ "name": "composing-components",
+ "namespace": "@djankies/claude-configs/composing-components",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/composing-components",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/composing-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

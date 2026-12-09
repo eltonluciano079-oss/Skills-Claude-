@@ -1,0 +1,15 @@
+{
+ "id": "78915c3d-82f1-4329-b4a8-b3ad0e43753d",
+ "name": "update",
+ "namespace": "@methuz/methuz-claude-marketplace/update",
+ "author": "methuz",
+ "license": "mit",
+ "repo": "methuz/methuz-claude-marketplace",
+ "source_url": "https://github.com/methuz/methuz-claude-marketplace/tree/main/plugins/clickup-workflow/skills/update",
+ "raw_url": "https://raw.githubusercontent.com/methuz/methuz-claude-marketplace/main/plugins/clickup-workflow/skills/update/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4e015ebf-0cab-4edc-8f1e-82e8a76b33cb",
+ "name": "cloudflare-full-stack-integration",
+ "namespace": "@jackspace/ClaudeSkillz/cloudflare-full-stack-integration",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/cloudflare-full-stack-integration",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/cloudflare-full-stack-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

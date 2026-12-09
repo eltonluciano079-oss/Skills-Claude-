@@ -1,0 +1,15 @@
+{
+ "id": "b81d5c60-92bc-4802-b81d-1360b86c3332",
+ "name": "test-pattern-analysis",
+ "namespace": "@mehdic/bazinga/test-pattern-analysis",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/test-pattern-analysis",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/test-pattern-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

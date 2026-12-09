@@ -1,0 +1,15 @@
+{
+ "id": "20f13cb7-0c26-484f-b163-fe79b9d80fcf",
+ "name": "orchestration:executing-workflows",
+ "namespace": "@mbruhler/claude-orchestration/executing-workflows",
+ "author": "mbruhler",
+ "license": "mit",
+ "repo": "mbruhler/claude-orchestration",
+ "source_url": "https://github.com/mbruhler/claude-orchestration/tree/main/skills/executing-workflows",
+ "raw_url": "https://raw.githubusercontent.com/mbruhler/claude-orchestration/main/skills/executing-workflows/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

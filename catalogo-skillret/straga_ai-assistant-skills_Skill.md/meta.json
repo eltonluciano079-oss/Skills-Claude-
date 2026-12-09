@@ -1,0 +1,15 @@
+{
+ "id": "41269214-6720-42a7-be75-62fe8507293c",
+ "name": "odoo-model-inspector",
+ "namespace": "@straga/ai-assistant-skills/Skill.md",
+ "author": "straga",
+ "license": "mit",
+ "repo": "straga/ai-assistant-skills",
+ "source_url": "https://github.com/straga/ai-assistant-skills/tree/master/odoo/odoo_model_inspector/Skill.md",
+ "raw_url": "https://raw.githubusercontent.com/straga/ai-assistant-skills/master/odoo/odoo_model_inspector/Skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

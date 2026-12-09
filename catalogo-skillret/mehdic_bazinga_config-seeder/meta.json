@@ -1,0 +1,15 @@
+{
+ "id": "de9b3457-e955-418e-9d71-ee2445ad201e",
+ "name": "config-seeder",
+ "namespace": "@mehdic/bazinga/config-seeder",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/config-seeder",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/config-seeder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

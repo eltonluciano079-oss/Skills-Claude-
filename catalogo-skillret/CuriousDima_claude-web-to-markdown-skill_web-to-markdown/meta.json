@@ -1,0 +1,15 @@
+{
+ "id": "9bd7c000-6952-4cbe-a5d4-7b2fc25de3b3",
+ "name": "web-to-markdown",
+ "namespace": "@CuriousDima/claude-web-to-markdown-skill/web-to-markdown",
+ "author": "CuriousDima",
+ "license": "mit",
+ "repo": "CuriousDima/claude-web-to-markdown-skill",
+ "source_url": "https://github.com/CuriousDima/claude-web-to-markdown-skill/tree/main/web-to-markdown",
+ "raw_url": "https://raw.githubusercontent.com/CuriousDima/claude-web-to-markdown-skill/main/web-to-markdown/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

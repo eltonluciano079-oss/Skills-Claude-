@@ -1,0 +1,15 @@
+{
+ "id": "930e39fe-4809-429c-9ecb-0415d1487aa8",
+ "name": "update-agents-md",
+ "namespace": "@nozomi-koborinai/koborin-ai/update-agents-md",
+ "author": "nozomi-koborinai",
+ "license": "mit",
+ "repo": "nozomi-koborinai/koborin-ai",
+ "source_url": "https://github.com/nozomi-koborinai/koborin-ai/tree/main/.claude/skills/update-agents-md",
+ "raw_url": "https://raw.githubusercontent.com/nozomi-koborinai/koborin-ai/main/.claude/skills/update-agents-md/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

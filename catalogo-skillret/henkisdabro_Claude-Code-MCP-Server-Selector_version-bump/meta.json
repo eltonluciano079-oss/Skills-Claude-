@@ -1,0 +1,15 @@
+{
+ "id": "e802bc66-81d2-454c-b80a-f1256cae2f18",
+ "name": "version-bump",
+ "namespace": "@henkisdabro/Claude-Code-MCP-Server-Selector/version-bump",
+ "author": "henkisdabro",
+ "license": "mit",
+ "repo": "henkisdabro/Claude-Code-MCP-Server-Selector",
+ "source_url": "https://github.com/henkisdabro/Claude-Code-MCP-Server-Selector/tree/main/.claude/skills/version-bump",
+ "raw_url": "https://raw.githubusercontent.com/henkisdabro/Claude-Code-MCP-Server-Selector/main/.claude/skills/version-bump/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

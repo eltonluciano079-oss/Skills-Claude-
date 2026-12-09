@@ -1,0 +1,15 @@
+{
+ "id": "bf0d4a4e-2408-48b5-abaf-ba71e89c4c6d",
+ "name": "shadcn-components",
+ "namespace": "@sgcarstrends/sgcarstrends/shadcn-components",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/shadcn-components",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/shadcn-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

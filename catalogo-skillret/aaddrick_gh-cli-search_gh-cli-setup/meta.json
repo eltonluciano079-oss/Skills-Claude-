@@ -1,0 +1,15 @@
+{
+ "id": "76c7088a-1016-44ab-a2bb-e7a36b578054",
+ "name": "gh-cli-setup",
+ "namespace": "@aaddrick/gh-cli-search/gh-cli-setup",
+ "author": "aaddrick",
+ "license": "mit",
+ "repo": "aaddrick/gh-cli-search",
+ "source_url": "https://github.com/aaddrick/gh-cli-search/tree/main/skills/gh-cli-setup",
+ "raw_url": "https://raw.githubusercontent.com/aaddrick/gh-cli-search/main/skills/gh-cli-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

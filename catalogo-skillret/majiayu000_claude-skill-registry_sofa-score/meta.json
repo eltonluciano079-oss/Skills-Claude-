@@ -1,0 +1,15 @@
+{
+ "id": "2a92de58-c7c2-4927-b96d-a6f2ca8b31dc",
+ "name": "sofa-score",
+ "namespace": "@majiayu000/claude-skill-registry/sofa-score",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sofa-score",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sofa-score/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

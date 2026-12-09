@@ -1,0 +1,15 @@
+{
+ "id": "e5d61b32-fd64-4d66-8e5f-cc0b73c0efe6",
+ "name": "Rewriting Git Commits",
+ "namespace": "@dherman/claude-plugins/rewriting-git-commits",
+ "author": "dherman",
+ "license": "mit",
+ "repo": "dherman/claude-plugins",
+ "source_url": "https://github.com/dherman/claude-plugins/tree/main/plugins/historian/skills/rewriting-git-commits",
+ "raw_url": "https://raw.githubusercontent.com/dherman/claude-plugins/main/plugins/historian/skills/rewriting-git-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

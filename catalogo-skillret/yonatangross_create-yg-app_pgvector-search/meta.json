@@ -1,0 +1,15 @@
+{
+ "id": "f7fa3886-07ad-41f1-a3ab-22718bc864e2",
+ "name": "pgvector-search",
+ "namespace": "@yonatangross/create-yg-app/pgvector-search",
+ "author": "yonatangross",
+ "license": "mit",
+ "repo": "yonatangross/create-yg-app",
+ "source_url": "https://github.com/yonatangross/create-yg-app/tree/main/.claude/skills/pgvector-search",
+ "raw_url": "https://raw.githubusercontent.com/yonatangross/create-yg-app/main/.claude/skills/pgvector-search/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

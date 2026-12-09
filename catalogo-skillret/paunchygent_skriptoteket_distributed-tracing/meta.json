@@ -1,0 +1,15 @@
+{
+ "id": "1832225d-2e42-414b-9e8c-92ef18a4ab14",
+ "name": "distributed-tracing-specialist",
+ "namespace": "@paunchygent/skriptoteket/distributed-tracing",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/distributed-tracing",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/distributed-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

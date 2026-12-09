@@ -1,0 +1,15 @@
+{
+ "id": "e1faf68c-fc65-4a49-a47e-7d41dbf2e5c1",
+ "name": "route-tester",
+ "namespace": "@jhouser/actionphase/route-tester",
+ "author": "jhouser",
+ "license": "mit",
+ "repo": "jhouser/actionphase",
+ "source_url": "https://github.com/jhouser/actionphase/tree/master/.claude/skills/route-tester",
+ "raw_url": "https://raw.githubusercontent.com/jhouser/actionphase/master/.claude/skills/route-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

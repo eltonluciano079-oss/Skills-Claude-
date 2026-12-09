@@ -1,0 +1,15 @@
+{
+ "id": "e1d6a57d-ad2d-4ff8-9a8b-56ab605d9ba4",
+ "name": "security-review",
+ "namespace": "@nicholasgriffintn/claude-code/security-review",
+ "author": "nicholasgriffintn",
+ "license": "apache-2.0",
+ "repo": "nicholasgriffintn/claude-code",
+ "source_url": "https://github.com/nicholasgriffintn/claude-code/tree/main/skills/security-review",
+ "raw_url": "https://raw.githubusercontent.com/nicholasgriffintn/claude-code/main/skills/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

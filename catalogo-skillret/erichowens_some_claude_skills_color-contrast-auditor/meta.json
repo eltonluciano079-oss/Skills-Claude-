@@ -1,0 +1,15 @@
+{
+ "id": "c96b4580-c1e0-48be-8ba5-4e5ce5ba6be4",
+ "name": "color-contrast-auditor",
+ "namespace": "@erichowens/some_claude_skills/color-contrast-auditor",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/color-contrast-auditor",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/color-contrast-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "41c6c2fa-1456-46e6-8c04-a455153de5e1",
+ "name": "event-sourcing-design",
+ "namespace": "@melodic-software/claude-code-plugins/event-sourcing-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/event-modeling/skills/event-sourcing-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/event-modeling/skills/event-sourcing-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

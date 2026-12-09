@@ -1,0 +1,15 @@
+{
+ "id": "7d55c59e-bb71-4cbc-9934-f380cf06f738",
+ "name": "model-based-rl",
+ "namespace": "@tachyon-beep/hamlet/model-based-rl",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/model-based-rl",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/model-based-rl/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

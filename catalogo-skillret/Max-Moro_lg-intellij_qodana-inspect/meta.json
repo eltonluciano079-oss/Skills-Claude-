@@ -1,0 +1,15 @@
+{
+ "id": "e98b7496-fa6d-448c-b156-5d3279c97cd9",
+ "name": "qodana-inspect",
+ "namespace": "@Max-Moro/lg-intellij/qodana-inspect",
+ "author": "Max-Moro",
+ "license": "apache-2.0",
+ "repo": "Max-Moro/lg-intellij",
+ "source_url": "https://github.com/Max-Moro/lg-intellij/tree/main/.claude/skills/qodana-inspect",
+ "raw_url": "https://raw.githubusercontent.com/Max-Moro/lg-intellij/main/.claude/skills/qodana-inspect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

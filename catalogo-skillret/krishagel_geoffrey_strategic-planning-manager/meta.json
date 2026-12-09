@@ -1,0 +1,15 @@
+{
+ "id": "543dacc5-d344-49bb-bc15-7be1884edd6d",
+ "name": "strategic-planning-manager",
+ "namespace": "@krishagel/geoffrey/strategic-planning-manager",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/strategic-planning-manager",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/strategic-planning-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

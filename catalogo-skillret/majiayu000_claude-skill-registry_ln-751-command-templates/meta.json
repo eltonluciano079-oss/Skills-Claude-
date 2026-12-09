@@ -1,0 +1,15 @@
+{
+ "id": "9bc40b6d-ab67-4e29-a2ac-cefbbfc8a59d",
+ "name": "ln-751-command-templates",
+ "namespace": "@majiayu000/claude-skill-registry/ln-751-command-templates",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-751-command-templates",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-751-command-templates/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

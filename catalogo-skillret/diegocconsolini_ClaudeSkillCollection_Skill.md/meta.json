@@ -1,0 +1,15 @@
+{
+ "id": "3b240fe1-c94f-4d05-ad62-4b1d015c2bb5",
+ "name": "claude-guide",
+ "namespace": "@diegocconsolini/ClaudeSkillCollection/Skill.md",
+ "author": "diegocconsolini",
+ "license": "mit",
+ "repo": "diegocconsolini/ClaudeSkillCollection",
+ "source_url": "https://github.com/diegocconsolini/ClaudeSkillCollection/tree/main/claude-guide/Skill.md",
+ "raw_url": "https://raw.githubusercontent.com/diegocconsolini/ClaudeSkillCollection/main/claude-guide/Skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

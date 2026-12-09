@@ -1,0 +1,15 @@
+{
+ "id": "d078f6e3-22f7-470a-9682-cc790a5d1b5f",
+ "name": "claude-code-docs",
+ "namespace": "@JokeJason/local-context7/claude-code-docs",
+ "author": "JokeJason",
+ "license": "mit",
+ "repo": "JokeJason/local-context7",
+ "source_url": "https://github.com/JokeJason/local-context7/tree/main/dotfiles/opencode/skills/claude-code-docs",
+ "raw_url": "https://raw.githubusercontent.com/JokeJason/local-context7/main/dotfiles/opencode/skills/claude-code-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

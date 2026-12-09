@@ -1,0 +1,15 @@
+{
+ "id": "d0ba23b8-3ebc-4648-b8ff-70f926b18dc9",
+ "name": "pr-push",
+ "namespace": "@syntrixbase/syntrix/pr-push",
+ "author": "syntrixbase",
+ "license": "mit",
+ "repo": "syntrixbase/syntrix",
+ "source_url": "https://github.com/syntrixbase/syntrix/tree/main/.claude/skills/pr-push",
+ "raw_url": "https://raw.githubusercontent.com/syntrixbase/syntrix/main/.claude/skills/pr-push/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "de895832-5768-4de8-be61-443bbe40a5d6",
+ "name": "cloudflare-browser-rendering",
+ "namespace": "@secondsky/claude-skills/cloudflare-browser-rendering",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-browser-rendering/skills/cloudflare-browser-rendering",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-browser-rendering/skills/cloudflare-browser-rendering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

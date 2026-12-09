@@ -1,0 +1,15 @@
+{
+ "id": "efcccb1b-debb-4b88-8887-29f4602130e0",
+ "name": "DOM Reader",
+ "namespace": "@andreamk/ipsum-claude-marketplace/dom-reader",
+ "author": "andreamk",
+ "license": "mit",
+ "repo": "andreamk/ipsum-claude-marketplace",
+ "source_url": "https://github.com/andreamk/ipsum-claude-marketplace/tree/master/plugins/ipsum-web-inspector/skills/dom-reader",
+ "raw_url": "https://raw.githubusercontent.com/andreamk/ipsum-claude-marketplace/master/plugins/ipsum-web-inspector/skills/dom-reader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

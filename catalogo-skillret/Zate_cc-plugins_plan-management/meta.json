@@ -1,0 +1,15 @@
+{
+ "id": "f2fe0ca9-370a-461c-88ee-b12f6e71f4e5",
+ "name": "plan-management",
+ "namespace": "@Zate/cc-plugins/plan-management",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/plan-management",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/plan-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

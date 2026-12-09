@@ -1,0 +1,15 @@
+{
+ "id": "6b063a61-12da-459e-a92f-f98d8dd0cdab",
+ "name": "BPM Knowledge Guide",
+ "namespace": "@jgtolentino/opex/bpm_knowledge_agent",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/.claude/skills/bpm_knowledge_agent",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/.claude/skills/bpm_knowledge_agent/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

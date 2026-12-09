@@ -1,0 +1,15 @@
+{
+ "id": "be959ce5-5d8b-41b3-ac6a-170d2206bd19",
+ "name": "brainstorming",
+ "namespace": "@marcos-abreu/connect_kit/brainstorming",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/brainstorming/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

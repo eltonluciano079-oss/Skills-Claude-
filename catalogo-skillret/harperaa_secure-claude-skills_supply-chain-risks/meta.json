@@ -1,0 +1,15 @@
+{
+ "id": "98ec561f-43cb-486f-86fa-6a2ea6493f94",
+ "name": "supply-chain-dependency-risks-ai-code",
+ "namespace": "@harperaa/secure-claude-skills/supply-chain-risks",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-awareness/supply-chain-risks",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-awareness/supply-chain-risks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

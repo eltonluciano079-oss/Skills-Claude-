@@ -1,0 +1,15 @@
+{
+ "id": "c37be028-e0d1-450b-b789-614ac78b29f8",
+ "name": "writing-python",
+ "namespace": "@majiayu000/claude-skill-registry/writing-python",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/writing-python",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/writing-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

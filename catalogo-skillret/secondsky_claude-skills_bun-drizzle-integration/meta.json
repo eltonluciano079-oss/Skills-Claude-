@@ -1,0 +1,15 @@
+{
+ "id": "49a2f27a-f5c5-4057-92b8-51d94e0c5aff",
+ "name": "Bun Drizzle Integration",
+ "namespace": "@secondsky/claude-skills/bun-drizzle-integration",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-drizzle-integration",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-drizzle-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

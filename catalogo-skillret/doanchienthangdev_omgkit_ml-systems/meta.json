@@ -1,0 +1,15 @@
+{
+ "id": "d72e6047-3d0a-4c72-b29b-49f3a6c75cb3",
+ "name": "ml-systems",
+ "namespace": "@doanchienthangdev/omgkit/ml-systems",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

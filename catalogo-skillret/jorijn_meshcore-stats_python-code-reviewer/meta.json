@@ -1,0 +1,15 @@
+{
+ "id": "5dbe9cf2-8504-46d3-bc36-9ce903bd04b8",
+ "name": "python-code-reviewer",
+ "namespace": "@jorijn/meshcore-stats/python-code-reviewer",
+ "author": "jorijn",
+ "license": "mit",
+ "repo": "jorijn/meshcore-stats",
+ "source_url": "https://github.com/jorijn/meshcore-stats/tree/main/.codex/skills/python-code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/jorijn/meshcore-stats/main/.codex/skills/python-code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

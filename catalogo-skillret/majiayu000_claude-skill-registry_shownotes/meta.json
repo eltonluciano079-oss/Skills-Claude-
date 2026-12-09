@@ -1,0 +1,15 @@
+{
+ "id": "cf4ed424-54bc-4a14-8857-f245ed4030d3",
+ "name": "shownotes",
+ "namespace": "@majiayu000/claude-skill-registry/shownotes",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/shownotes",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/shownotes/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bf9a9134-7047-4d35-87e8-56e6d5d8c96d",
+ "name": "gemini-mcp-integration",
+ "namespace": "@melodic-software/claude-code-plugins/gemini-mcp-integration",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/gemini-mcp-integration",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/gemini-mcp-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

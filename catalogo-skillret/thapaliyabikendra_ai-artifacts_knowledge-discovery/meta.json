@@ -1,0 +1,15 @@
+{
+ "id": "acc56f5a-eb35-4c29-9e00-1f5ce85c50f7",
+ "name": "knowledge-discovery",
+ "namespace": "@thapaliyabikendra/ai-artifacts/knowledge-discovery",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/knowledge-discovery",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/knowledge-discovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3ece873f-275d-413a-a29f-53e3c4c038b0",
+ "name": "sub-agent-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/sub-agent-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sub-agent-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sub-agent-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

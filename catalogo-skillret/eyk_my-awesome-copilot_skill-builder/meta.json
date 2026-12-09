@@ -1,0 +1,15 @@
+{
+ "id": "1dfba81d-020e-437a-9863-460828a790de",
+ "name": "skill-builder",
+ "namespace": "@eyk/my-awesome-copilot/skill-builder",
+ "author": "eyk",
+ "license": "mit",
+ "repo": "eyk/my-awesome-copilot",
+ "source_url": "https://github.com/eyk/my-awesome-copilot/tree/main/.github/skills/skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/eyk/my-awesome-copilot/main/.github/skills/skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

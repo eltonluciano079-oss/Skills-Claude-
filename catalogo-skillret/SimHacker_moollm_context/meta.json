@@ -1,0 +1,15 @@
+{
+ "id": "6ce143ea-2273-4391-a6ba-7f9d278d96b8",
+ "name": "context",
+ "namespace": "@SimHacker/moollm/context",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/context",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dca0e213-20ff-4e29-b65e-c795d3de0311",
+ "name": "github-script",
+ "namespace": "@githubnext/gh-aw/github-script",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/github-script",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/github-script/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

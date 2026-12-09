@@ -1,0 +1,15 @@
+{
+ "id": "dedf85c0-3e04-4dda-b0e8-43fc0c3e67ab",
+ "name": "session-inspector",
+ "namespace": "@dagster-io/erk/session-inspector",
+ "author": "dagster-io",
+ "license": "mit",
+ "repo": "dagster-io/erk",
+ "source_url": "https://github.com/dagster-io/erk/tree/master/.claude/skills/session-inspector",
+ "raw_url": "https://raw.githubusercontent.com/dagster-io/erk/master/.claude/skills/session-inspector/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

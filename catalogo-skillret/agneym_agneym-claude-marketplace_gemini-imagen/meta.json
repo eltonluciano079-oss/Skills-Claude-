@@ -1,0 +1,15 @@
+{
+ "id": "22e57ee3-a0ef-407f-a7df-62b50eed0613",
+ "name": "gemini-imagegen",
+ "namespace": "@agneym/agneym-claude-marketplace/gemini-imagen",
+ "author": "agneym",
+ "license": "mit",
+ "repo": "agneym/agneym-claude-marketplace",
+ "source_url": "https://github.com/agneym/agneym-claude-marketplace/tree/main/plugins/explore-with-illustrations/skills/gemini-imagen",
+ "raw_url": "https://raw.githubusercontent.com/agneym/agneym-claude-marketplace/main/plugins/explore-with-illustrations/skills/gemini-imagen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

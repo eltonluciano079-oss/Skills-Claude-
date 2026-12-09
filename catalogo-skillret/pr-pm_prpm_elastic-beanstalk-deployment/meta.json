@@ -1,0 +1,15 @@
+{
+ "id": "b6d6be89-3e6f-42fb-947f-eda4dd8e9a75",
+ "name": "elastic-beanstalk-deployment",
+ "namespace": "@pr-pm/prpm/elastic-beanstalk-deployment",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/elastic-beanstalk-deployment",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/elastic-beanstalk-deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

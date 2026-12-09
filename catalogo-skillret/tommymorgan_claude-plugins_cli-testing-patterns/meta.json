@@ -1,0 +1,15 @@
+{
+ "id": "f1e32317-c0e1-448d-ac6e-e66679f0fe43",
+ "name": "CLI Testing Patterns",
+ "namespace": "@tommymorgan/claude-plugins/cli-testing-patterns",
+ "author": "tommymorgan",
+ "license": "mit",
+ "repo": "tommymorgan/claude-plugins",
+ "source_url": "https://github.com/tommymorgan/claude-plugins/tree/main/tommymorgan/testing/skills/cli-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/tommymorgan/claude-plugins/main/tommymorgan/testing/skills/cli-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

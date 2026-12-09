@@ -1,0 +1,15 @@
+{
+ "id": "978a17a7-2239-4ba8-b36c-e131ebbce55d",
+ "name": "local-knowledge",
+ "namespace": "@terraphim/opencode-skills/local-knowledge",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/local-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/local-knowledge/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

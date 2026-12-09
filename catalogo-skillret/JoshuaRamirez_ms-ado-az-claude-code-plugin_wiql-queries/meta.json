@@ -1,0 +1,15 @@
+{
+ "id": "5e972860-d8fc-45ab-bda9-ee6ffd23b389",
+ "name": "wiql-queries",
+ "namespace": "@JoshuaRamirez/ms-ado-az-claude-code-plugin/wiql-queries",
+ "author": "JoshuaRamirez",
+ "license": "mit",
+ "repo": "JoshuaRamirez/ms-ado-az-claude-code-plugin",
+ "source_url": "https://github.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/tree/master/skills/wiql-queries",
+ "raw_url": "https://raw.githubusercontent.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/master/skills/wiql-queries/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "database",
+ "domain": "devops_infra"
+}

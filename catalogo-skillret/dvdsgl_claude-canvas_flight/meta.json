@@ -1,0 +1,15 @@
+{
+ "id": "0280d0f1-d755-4582-9030-6aa52329351d",
+ "name": "flight",
+ "namespace": "@dvdsgl/claude-canvas/flight",
+ "author": "dvdsgl",
+ "license": "mit",
+ "repo": "dvdsgl/claude-canvas",
+ "source_url": "https://github.com/dvdsgl/claude-canvas/tree/main/canvas/skills/flight",
+ "raw_url": "https://raw.githubusercontent.com/dvdsgl/claude-canvas/main/canvas/skills/flight/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

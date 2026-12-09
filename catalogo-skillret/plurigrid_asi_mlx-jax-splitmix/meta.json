@@ -1,0 +1,15 @@
+{
+ "id": "85cb3a7b-6b04-4ab6-a61d-203ef8eb0239",
+ "name": "mlx-jax-splitmix",
+ "namespace": "@plurigrid/asi/mlx-jax-splitmix",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/mlx-jax-splitmix",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/mlx-jax-splitmix/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

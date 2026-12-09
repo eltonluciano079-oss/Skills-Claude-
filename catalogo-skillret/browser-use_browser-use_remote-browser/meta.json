@@ -1,0 +1,15 @@
+{
+ "id": "7249d350-a714-4ea9-8a11-47c20814cc44",
+ "name": "remote-browser",
+ "namespace": "@browser-use/browser-use/remote-browser",
+ "author": "browser-use",
+ "license": "mit",
+ "repo": "browser-use/browser-use",
+ "source_url": "https://github.com/browser-use/browser-use/tree/main/skills/remote-browser",
+ "raw_url": "https://raw.githubusercontent.com/browser-use/browser-use/main/skills/remote-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

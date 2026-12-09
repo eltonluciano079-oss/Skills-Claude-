@@ -1,0 +1,15 @@
+{
+ "id": "018c476d-2842-4501-b7ec-e857be029c69",
+ "name": "sports-meme-creator",
+ "namespace": "@OneWave-AI/claude-skills/sports-meme-creator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/sports-meme-creator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sports-meme-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

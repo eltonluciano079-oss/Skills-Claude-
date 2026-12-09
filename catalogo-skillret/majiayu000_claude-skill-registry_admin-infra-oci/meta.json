@@ -1,0 +1,15 @@
+{
+ "id": "ba42bc92-675e-436f-b6f4-9498e86c042d",
+ "name": "admin-infra-oci",
+ "namespace": "@majiayu000/claude-skill-registry/admin-infra-oci",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/admin-infra-oci",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/admin-infra-oci/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

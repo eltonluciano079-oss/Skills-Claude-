@@ -1,0 +1,15 @@
+{
+ "id": "3f68087e-5694-41bd-942f-ee8ea663dbc7",
+ "name": "metric-governance-kit",
+ "namespace": "@gtmagents/gtm-agents/metric-governance-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/business-intelligence/skills/metric-governance-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/business-intelligence/skills/metric-governance-kit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

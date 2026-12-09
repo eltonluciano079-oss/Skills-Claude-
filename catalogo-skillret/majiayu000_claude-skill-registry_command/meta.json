@@ -1,0 +1,15 @@
+{
+ "id": "f5404b2d-cf3d-4406-b1f9-151743e66f33",
+ "name": "patterns/command",
+ "namespace": "@majiayu000/claude-skill-registry/command",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/command",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/command/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

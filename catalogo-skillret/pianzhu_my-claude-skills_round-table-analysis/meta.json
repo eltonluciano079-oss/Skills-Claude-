@@ -1,0 +1,15 @@
+{
+ "id": "9cdcd1e1-1501-4f97-a793-bc5dfd2d1c3b",
+ "name": "round-table-analysis",
+ "namespace": "@pianzhu/my-claude-skills/round-table-analysis",
+ "author": "pianzhu",
+ "license": "apache-2.0",
+ "repo": "pianzhu/my-claude-skills",
+ "source_url": "https://github.com/pianzhu/my-claude-skills/tree/main/round-table-analysis",
+ "raw_url": "https://raw.githubusercontent.com/pianzhu/my-claude-skills/main/round-table-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

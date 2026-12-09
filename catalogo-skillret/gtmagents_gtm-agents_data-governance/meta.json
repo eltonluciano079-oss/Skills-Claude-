@@ -1,0 +1,15 @@
+{
+ "id": "e3acbb5a-db25-4c97-8c9e-d141edfbbaff",
+ "name": "data-governance",
+ "namespace": "@gtmagents/gtm-agents/data-governance",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/marketing-automation/skills/data-governance",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/marketing-automation/skills/data-governance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

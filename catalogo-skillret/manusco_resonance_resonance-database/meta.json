@@ -1,0 +1,15 @@
+{
+ "id": "8f8f07a7-7d56-4ebe-ba05-56c9c920ec09",
+ "name": "resonance-database",
+ "namespace": "@manusco/resonance/resonance-database",
+ "author": "manusco",
+ "license": "mit",
+ "repo": "manusco/resonance",
+ "source_url": "https://github.com/manusco/resonance/tree/main/.agent/skills/resonance-database",
+ "raw_url": "https://raw.githubusercontent.com/manusco/resonance/main/.agent/skills/resonance-database/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

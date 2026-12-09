@@ -1,0 +1,15 @@
+{
+ "id": "c0e77350-34b5-4e1f-bae7-34113083e01b",
+ "name": "commit-message",
+ "namespace": "@thecarlo/carlo-marketplace/commit-message",
+ "author": "thecarlo",
+ "license": "mit",
+ "repo": "thecarlo/carlo-marketplace",
+ "source_url": "https://github.com/thecarlo/carlo-marketplace/tree/master/plugins/commit-message/skills/commit-message",
+ "raw_url": "https://raw.githubusercontent.com/thecarlo/carlo-marketplace/master/plugins/commit-message/skills/commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

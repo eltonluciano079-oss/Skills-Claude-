@@ -1,0 +1,15 @@
+{
+ "id": "8cf26c22-501b-44ba-9e96-a45aea5ccfd4",
+ "name": "parallel-agent-dispatch",
+ "namespace": "@jagreehal/jagreehal-claude-skills/parallel-agent-dispatch",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/parallel-agent-dispatch",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/parallel-agent-dispatch/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

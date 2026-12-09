@@ -1,0 +1,15 @@
+{
+ "id": "221be710-c8e0-49e5-a06f-fe705c44f6f1",
+ "name": "dependency-audit",
+ "namespace": "@armanzeroeight/fastagent-plugins/dependency-audit",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/security-toolkit/skills/dependency-audit",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/security-toolkit/skills/dependency-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

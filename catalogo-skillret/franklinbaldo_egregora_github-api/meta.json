@@ -1,0 +1,15 @@
+{
+ "id": "a2bf4409-0d37-436e-9544-d044a48d2db3",
+ "name": "github-api",
+ "namespace": "@franklinbaldo/egregora/github-api",
+ "author": "franklinbaldo",
+ "license": "mit",
+ "repo": "franklinbaldo/egregora",
+ "source_url": "https://github.com/franklinbaldo/egregora/tree/main/.claude/skills/github-api",
+ "raw_url": "https://raw.githubusercontent.com/franklinbaldo/egregora/main/.claude/skills/github-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

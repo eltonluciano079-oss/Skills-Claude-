@@ -1,0 +1,15 @@
+{
+ "id": "582bed2e-e4d4-4bd2-93d5-5455aa8abb12",
+ "name": "webviewbridge-guide",
+ "namespace": "@majiayu000/claude-skill-registry/webviewbridge-guide",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/webviewbridge-guide",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/webviewbridge-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

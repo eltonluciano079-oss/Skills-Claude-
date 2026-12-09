@@ -1,0 +1,15 @@
+{
+ "id": "3bbc1fba-e8a9-43b1-ae4a-4a6ae45035ab",
+ "name": "github-actions-2025",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/github-actions-2025",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/git-master/skills/github-actions-2025",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/git-master/skills/github-actions-2025/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

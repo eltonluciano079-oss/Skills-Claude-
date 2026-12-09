@@ -1,0 +1,15 @@
+{
+ "id": "324b0338-a477-45f6-a954-9f1bf06a11e0",
+ "name": "ralph-tui-prd",
+ "namespace": "@subsy/ralph-tui/ralph-tui-prd",
+ "author": "subsy",
+ "license": "mit",
+ "repo": "subsy/ralph-tui",
+ "source_url": "https://github.com/subsy/ralph-tui/tree/main/skills/ralph-tui-prd",
+ "raw_url": "https://raw.githubusercontent.com/subsy/ralph-tui/main/skills/ralph-tui-prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

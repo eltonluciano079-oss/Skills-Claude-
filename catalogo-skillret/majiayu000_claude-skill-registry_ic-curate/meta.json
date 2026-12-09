@@ -1,0 +1,15 @@
+{
+ "id": "a538f7b4-a30b-4a99-a749-388beb001562",
+ "name": "ic-curate",
+ "namespace": "@majiayu000/claude-skill-registry/ic-curate",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ic-curate",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ic-curate/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

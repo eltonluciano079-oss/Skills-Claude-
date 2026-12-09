@@ -1,0 +1,15 @@
+{
+ "id": "b0a6f3dc-4e6b-409e-9500-3a8df754bbe2",
+ "name": "tripartite-decompositions",
+ "namespace": "@plurigrid/asi/tripartite-decompositions",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/tripartite-decompositions",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/tripartite-decompositions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

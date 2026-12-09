@@ -1,0 +1,15 @@
+{
+ "id": "362c6ab0-d3e2-4578-bfef-fa634992a0e1",
+ "name": "baml-codegen",
+ "namespace": "@FryrAI/BAML-Claude-Skill/baml-codegen",
+ "author": "FryrAI",
+ "license": "apache-2.0",
+ "repo": "FryrAI/BAML-Claude-Skill",
+ "source_url": "https://github.com/FryrAI/BAML-Claude-Skill/tree/main/.claude/skills/baml-codegen",
+ "raw_url": "https://raw.githubusercontent.com/FryrAI/BAML-Claude-Skill/main/.claude/skills/baml-codegen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

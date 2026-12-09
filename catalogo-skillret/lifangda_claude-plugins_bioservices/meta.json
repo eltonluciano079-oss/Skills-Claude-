@@ -1,0 +1,15 @@
+{
+ "id": "11a91ecf-a166-43b4-9058-d293954cffdb",
+ "name": "bioservices",
+ "namespace": "@lifangda/claude-plugins/bioservices",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/bioinformatics/bioservices",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/bioinformatics/bioservices/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

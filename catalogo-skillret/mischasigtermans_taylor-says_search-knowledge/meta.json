@@ -1,0 +1,15 @@
+{
+ "id": "e3f483e1-494d-4e98-bf34-15ee2c723e31",
+ "name": "search-knowledge",
+ "namespace": "@mischasigtermans/taylor-says/search-knowledge",
+ "author": "mischasigtermans",
+ "license": "mit",
+ "repo": "mischasigtermans/taylor-says",
+ "source_url": "https://github.com/mischasigtermans/taylor-says/tree/main/skills/search-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/mischasigtermans/taylor-says/main/skills/search-knowledge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

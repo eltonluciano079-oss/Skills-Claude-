@@ -1,0 +1,15 @@
+{
+ "id": "9ed3039c-ca93-4a67-af90-9205b967fa7f",
+ "name": "permission-management",
+ "namespace": "@melodic-software/claude-code-plugins/permission-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/claude-ecosystem/skills/permission-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/claude-ecosystem/skills/permission-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

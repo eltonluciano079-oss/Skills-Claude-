@@ -1,0 +1,15 @@
+{
+ "id": "23448119-811f-46d8-b109-cecf6bd07f96",
+ "name": "quick-mockups",
+ "namespace": "@civitai/civitai/quick-mockups",
+ "author": "civitai",
+ "license": "apache-2.0",
+ "repo": "civitai/civitai",
+ "source_url": "https://github.com/civitai/civitai/tree/main/.claude/skills/quick-mockups",
+ "raw_url": "https://raw.githubusercontent.com/civitai/civitai/main/.claude/skills/quick-mockups/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "44f7d300-2799-4226-86b4-1477c5737e43",
+ "name": "git-hooks-manager",
+ "namespace": "@Lordjiggy/claude-code-marketplace/git-hooks-manager",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/automation/git-hooks-manager",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/automation/git-hooks-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

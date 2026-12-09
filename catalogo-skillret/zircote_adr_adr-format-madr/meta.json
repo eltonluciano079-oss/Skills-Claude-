@@ -1,0 +1,15 @@
+{
+ "id": "ec99fa45-6d8c-43e1-9349-ee78f2073404",
+ "name": "MADR Format",
+ "namespace": "@zircote/adr/adr-format-madr",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/adr",
+ "source_url": "https://github.com/zircote/adr/tree/main/skills/adr-format-madr",
+ "raw_url": "https://raw.githubusercontent.com/zircote/adr/main/skills/adr-format-madr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7ce600c7-e5b4-4b3e-9cad-ef948ec04893",
+ "name": "spec-creation-workflow",
+ "namespace": "@marcos-abreu/connect_kit/spec-creation-workflow",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/spec-creation-workflow",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/spec-creation-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

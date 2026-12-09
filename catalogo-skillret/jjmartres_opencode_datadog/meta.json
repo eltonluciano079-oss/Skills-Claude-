@@ -1,0 +1,15 @@
+{
+ "id": "024f71d7-275a-4463-b98a-cf80b7e51e23",
+ "name": "datadog-cli",
+ "namespace": "@jjmartres/opencode/datadog",
+ "author": "jjmartres",
+ "license": "mit",
+ "repo": "jjmartres/opencode",
+ "source_url": "https://github.com/jjmartres/opencode/tree/main/opencode/skill/datadog",
+ "raw_url": "https://raw.githubusercontent.com/jjmartres/opencode/main/opencode/skill/datadog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

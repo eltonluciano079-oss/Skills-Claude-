@@ -1,0 +1,15 @@
+{
+ "id": "643ad564-0da6-4fa0-810d-3c425206424e",
+ "name": "google-search-skill",
+ "namespace": "@ShogoOkamoto/officialsitefinder_skills/google_search_skill",
+ "author": "ShogoOkamoto",
+ "license": "mit",
+ "repo": "ShogoOkamoto/officialsitefinder_skills",
+ "source_url": "https://github.com/ShogoOkamoto/officialsitefinder_skills/tree/main/.claude/skills/google_search_skill",
+ "raw_url": "https://raw.githubusercontent.com/ShogoOkamoto/officialsitefinder_skills/main/.claude/skills/google_search_skill/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

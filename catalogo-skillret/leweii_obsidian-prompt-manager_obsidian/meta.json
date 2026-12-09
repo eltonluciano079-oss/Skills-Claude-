@@ -1,0 +1,15 @@
+{
+ "id": "99bd7362-6238-40bd-bd8f-5cd5651d76f7",
+ "name": "obsidian",
+ "namespace": "@leweii/obsidian-prompt-manager/obsidian",
+ "author": "leweii",
+ "license": "mit",
+ "repo": "leweii/obsidian-prompt-manager",
+ "source_url": "https://github.com/leweii/obsidian-prompt-manager/tree/main/skills/obsidian",
+ "raw_url": "https://raw.githubusercontent.com/leweii/obsidian-prompt-manager/main/skills/obsidian/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9d7de04e-6b11-45d3-a7ca-d205d71af1f0",
+ "name": "when-releasing-new-product-orchestrate-product-launch",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-releasing-new-product-orchestrate-product-launch",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/when-releasing-new-product-orchestrate-product-launch",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/when-releasing-new-product-orchestrate-product-launch/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

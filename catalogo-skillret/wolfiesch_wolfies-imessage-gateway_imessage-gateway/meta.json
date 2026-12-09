@@ -1,0 +1,15 @@
+{
+ "id": "c72affd5-e56e-42eb-9421-68a97ee44777",
+ "name": "imessage-gateway",
+ "namespace": "@wolfiesch/wolfies-imessage-gateway/imessage-gateway",
+ "author": "wolfiesch",
+ "license": "mit",
+ "repo": "wolfiesch/wolfies-imessage-gateway",
+ "source_url": "https://github.com/wolfiesch/wolfies-imessage-gateway/tree/master/skills/imessage-gateway",
+ "raw_url": "https://raw.githubusercontent.com/wolfiesch/wolfies-imessage-gateway/master/skills/imessage-gateway/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

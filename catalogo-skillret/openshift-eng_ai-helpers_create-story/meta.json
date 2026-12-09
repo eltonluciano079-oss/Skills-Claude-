@@ -1,0 +1,15 @@
+{
+ "id": "cc8f3c53-2883-4d06-86a8-bacddb3400bf",
+ "name": "Create Jira Story",
+ "namespace": "@openshift-eng/ai-helpers/create-story",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/create-story",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/create-story/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

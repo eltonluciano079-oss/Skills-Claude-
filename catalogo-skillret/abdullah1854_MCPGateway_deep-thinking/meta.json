@@ -1,0 +1,15 @@
+{
+ "id": "e44f6122-e96d-4a87-b0ac-7927aa79c908",
+ "name": "deep-thinking",
+ "namespace": "@abdullah1854/MCPGateway/deep-thinking",
+ "author": "abdullah1854",
+ "license": "mit",
+ "repo": "abdullah1854/MCPGateway",
+ "source_url": "https://github.com/abdullah1854/MCPGateway/tree/main/.agents/skills/deep-thinking",
+ "raw_url": "https://raw.githubusercontent.com/abdullah1854/MCPGateway/main/.agents/skills/deep-thinking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

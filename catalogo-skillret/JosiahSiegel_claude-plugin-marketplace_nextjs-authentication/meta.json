@@ -1,0 +1,15 @@
+{
+ "id": "abc30f6b-d1a7-4ba9-9975-d8a5b520e78c",
+ "name": "nextjs-authentication",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/nextjs-authentication",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/nextjs-master/skills/nextjs-authentication",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/nextjs-master/skills/nextjs-authentication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

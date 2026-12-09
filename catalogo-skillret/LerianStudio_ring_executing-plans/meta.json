@@ -1,0 +1,15 @@
+{
+ "id": "3816c83c-82ab-4740-924a-0b9e1fb2e992",
+ "name": "ring:executing-plans",
+ "namespace": "@LerianStudio/ring/executing-plans",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/executing-plans",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/executing-plans/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

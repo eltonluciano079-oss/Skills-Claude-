@@ -1,0 +1,15 @@
+{
+ "id": "5ee8145d-a490-43c0-92f0-b7daeffd2341",
+ "name": "atlas-standard",
+ "namespace": "@ajstack22/StackMap/atlas-standard",
+ "author": "ajstack22",
+ "license": "mit",
+ "repo": "ajstack22/StackMap",
+ "source_url": "https://github.com/ajstack22/StackMap/tree/main/atlas-skills/atlas-standard",
+ "raw_url": "https://raw.githubusercontent.com/ajstack22/StackMap/main/atlas-skills/atlas-standard/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

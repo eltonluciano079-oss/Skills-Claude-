@@ -1,0 +1,15 @@
+{
+ "id": "f1796d7f-2b0a-4f5a-871c-c2b20f70186d",
+ "name": "vscode-rest-client-generator",
+ "namespace": "@patricio0312rev/skills/vscode-rest-client-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/testing/vscode-rest-client-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/testing/vscode-rest-client-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

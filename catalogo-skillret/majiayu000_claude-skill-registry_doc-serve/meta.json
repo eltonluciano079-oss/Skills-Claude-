@@ -1,0 +1,15 @@
+{
+ "id": "33412aa9-9d8f-401a-9b95-534f708742bf",
+ "name": "doc-serve",
+ "namespace": "@majiayu000/claude-skill-registry/doc-serve",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/doc-serve",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/doc-serve/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

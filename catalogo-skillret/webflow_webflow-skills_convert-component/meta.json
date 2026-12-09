@@ -1,0 +1,15 @@
+{
+ "id": "dd9bb55c-44a1-4804-9855-f64da4738376",
+ "name": "webflow-code-component:convert-component",
+ "namespace": "@webflow/webflow-skills/convert-component",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-code-component-skills/skills/convert-component",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-code-component-skills/skills/convert-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

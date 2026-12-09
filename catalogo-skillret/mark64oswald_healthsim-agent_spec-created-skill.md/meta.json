@@ -1,0 +1,15 @@
+{
+ "id": "a854175f-9ce3-4a2b-b772-32f66dcd527e",
+ "name": "spec-created-skill",
+ "namespace": "@mark64oswald/healthsim-agent/spec-created-skill.md",
+ "author": "mark64oswald",
+ "license": "apache-2.0",
+ "repo": "mark64oswald/healthsim-agent",
+ "source_url": "https://github.com/mark64oswald/healthsim-agent/tree/main/skills/patientsim/spec-created-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/mark64oswald/healthsim-agent/main/skills/patientsim/spec-created-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

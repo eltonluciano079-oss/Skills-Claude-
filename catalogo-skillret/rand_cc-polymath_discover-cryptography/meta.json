@@ -1,0 +1,15 @@
+{
+ "id": "01783067-c938-49e8-aa70-6c412d1fc53d",
+ "name": "discover-cryptography",
+ "namespace": "@rand/cc-polymath/discover-cryptography",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-cryptography",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-cryptography/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "security"
+}

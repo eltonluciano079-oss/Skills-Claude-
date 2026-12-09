@@ -1,0 +1,15 @@
+{
+ "id": "66e212f2-df21-410f-83a7-3bb63b3af18d",
+ "name": "ipad-pro-design",
+ "namespace": "@matthewharwood/fantasy-phonics/ipad-pro-design",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/ipad-pro-design",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/ipad-pro-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

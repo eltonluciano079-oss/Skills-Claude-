@@ -1,0 +1,15 @@
+{
+ "id": "a810c59a-43fb-4c1c-a99c-362b52b3c594",
+ "name": "prd-v05-technical-stack-selection",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v05-technical-stack-selection",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v05-technical-stack-selection",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v05-technical-stack-selection/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

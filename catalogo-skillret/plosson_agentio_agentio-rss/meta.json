@@ -1,0 +1,15 @@
+{
+ "id": "7eacf33a-0684-43ae-8351-91878f406d09",
+ "name": "agentio-rss",
+ "namespace": "@plosson/agentio/agentio-rss",
+ "author": "plosson",
+ "license": "mit",
+ "repo": "plosson/agentio",
+ "source_url": "https://github.com/plosson/agentio/tree/main/claude/skills/agentio-rss",
+ "raw_url": "https://raw.githubusercontent.com/plosson/agentio/main/claude/skills/agentio-rss/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

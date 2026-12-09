@@ -1,0 +1,15 @@
+{
+ "id": "415485bc-eb8c-4358-8866-e79663da648f",
+ "name": "patterns/result-type",
+ "namespace": "@majiayu000/claude-skill-registry/patternsresult-type",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/patternsresult-type",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/patternsresult-type/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

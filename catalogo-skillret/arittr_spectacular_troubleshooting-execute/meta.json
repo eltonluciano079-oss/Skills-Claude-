@@ -1,0 +1,15 @@
+{
+ "id": "53400549-9fc3-4a79-a3f9-1c50248b0196",
+ "name": "troubleshooting-execute",
+ "namespace": "@arittr/spectacular/troubleshooting-execute",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/troubleshooting-execute",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/troubleshooting-execute/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "debug",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4363c187-6591-4ad0-8acd-34354dec99a5",
+ "name": "gemini-cli-execution",
+ "namespace": "@melodic-software/claude-code-plugins/gemini-cli-execution",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/gemini-cli-execution",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/gemini-cli-execution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

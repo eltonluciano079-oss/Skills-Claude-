@@ -1,0 +1,15 @@
+{
+ "id": "4bddef08-f508-44d5-bfb0-e4a9ec42c6b6",
+ "name": "e2e-testing-automation",
+ "namespace": "@aj-geddes/useful-ai-prompts/e2e-testing-automation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/e2e-testing-automation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/e2e-testing-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1b694b7f-5957-48e2-90f4-4285518811fe",
+ "name": "tokio-troubleshooting",
+ "namespace": "@geoffjay/claude-plugins/tokio-troubleshooting",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/rust-tokio-expert/skills/tokio-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/rust-tokio-expert/skills/tokio-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

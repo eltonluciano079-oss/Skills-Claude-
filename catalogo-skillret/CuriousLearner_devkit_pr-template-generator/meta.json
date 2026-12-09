@@ -1,0 +1,15 @@
+{
+ "id": "65666af8-f9bd-451d-af74-96db722dd9b1",
+ "name": "pr-template-generator",
+ "namespace": "@CuriousLearner/devkit/pr-template-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/pr-template-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/pr-template-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

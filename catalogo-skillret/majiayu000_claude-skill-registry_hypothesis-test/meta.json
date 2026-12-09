@@ -1,0 +1,15 @@
+{
+ "id": "34c67e1d-ea9b-4e0a-8ca3-05fad342ce66",
+ "name": "hypothesis-test",
+ "namespace": "@majiayu000/claude-skill-registry/hypothesis-test",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/hypothesis-test",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/hypothesis-test/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

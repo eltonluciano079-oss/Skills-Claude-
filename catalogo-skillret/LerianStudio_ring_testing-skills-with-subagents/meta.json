@@ -1,0 +1,15 @@
+{
+ "id": "2bdea5b4-6d25-461b-8edc-71aa8a10af0d",
+ "name": "testing-skills-with-subagents",
+ "namespace": "@LerianStudio/ring/testing-skills-with-subagents",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/testing-skills-with-subagents",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/testing-skills-with-subagents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

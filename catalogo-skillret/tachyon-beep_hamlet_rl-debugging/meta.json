@@ -1,0 +1,15 @@
+{
+ "id": "d8d5b092-af47-46cb-a2c3-ba3a2e2e256d",
+ "name": "rl-debugging",
+ "namespace": "@tachyon-beep/hamlet/rl-debugging",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/yzmir-deep-rl/skills/rl-debugging",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/yzmir-deep-rl/skills/rl-debugging/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

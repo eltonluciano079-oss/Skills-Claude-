@@ -1,0 +1,15 @@
+{
+ "id": "0f377068-ccb0-428c-82db-b1e6d9fdccaf",
+ "name": "vasp",
+ "namespace": "@jkitchin/skillz/vasp",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/programming/vasp",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/programming/vasp/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

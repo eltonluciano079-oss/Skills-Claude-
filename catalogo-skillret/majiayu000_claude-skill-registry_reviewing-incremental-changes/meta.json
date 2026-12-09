@@ -1,0 +1,15 @@
+{
+ "id": "22c5c233-5510-4a89-9047-ba11cf8a374e",
+ "name": "reviewing-incremental-changes",
+ "namespace": "@majiayu000/claude-skill-registry/reviewing-incremental-changes",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/reviewing-incremental-changes",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/reviewing-incremental-changes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f56691d7-84d2-4b50-984d-95892d9331e5",
+ "name": "github-authenticator",
+ "namespace": "@majiayu000/claude-skill-registry/github-authenticator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/github-authenticator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/github-authenticator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

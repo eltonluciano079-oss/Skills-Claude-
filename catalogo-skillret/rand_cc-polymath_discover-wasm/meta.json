@@ -1,0 +1,15 @@
+{
+ "id": "5437adc2-55da-4d0d-933d-8fe75214b488",
+ "name": "discover-wasm",
+ "namespace": "@rand/cc-polymath/discover-wasm",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-wasm",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-wasm/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

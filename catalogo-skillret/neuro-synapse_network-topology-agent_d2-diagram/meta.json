@@ -1,0 +1,15 @@
+{
+ "id": "5288354c-8203-44f6-8528-075a03fbf71b",
+ "name": "d2-diagram",
+ "namespace": "@neuro-synapse/network-topology-agent/d2-diagram",
+ "author": "neuro-synapse",
+ "license": "mit",
+ "repo": "neuro-synapse/network-topology-agent",
+ "source_url": "https://github.com/neuro-synapse/network-topology-agent/tree/master/.claude/skills/d2-diagram",
+ "raw_url": "https://raw.githubusercontent.com/neuro-synapse/network-topology-agent/master/.claude/skills/d2-diagram/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

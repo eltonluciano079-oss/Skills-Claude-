@@ -1,0 +1,15 @@
+{
+ "id": "45167819-b4ec-4817-836c-db19bab7ad6b",
+ "name": "retrieve-diff-from-commit",
+ "namespace": "@xinbenlv/codereview-skills/retrieve-diff-from-commit",
+ "author": "xinbenlv",
+ "license": "mit",
+ "repo": "xinbenlv/codereview-skills",
+ "source_url": "https://github.com/xinbenlv/codereview-skills/tree/main/skills/retrieve-diff-from-commit",
+ "raw_url": "https://raw.githubusercontent.com/xinbenlv/codereview-skills/main/skills/retrieve-diff-from-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "347a4b48-2d0e-4087-b877-b918e5085f0f",
+ "name": "architecture-decisioning",
+ "namespace": "@majiayu000/claude-skill-registry/architecture-decisioning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/architecture-decisioning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/architecture-decisioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

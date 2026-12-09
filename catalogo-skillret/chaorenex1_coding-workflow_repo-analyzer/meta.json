@@ -1,0 +1,15 @@
+{
+ "id": "db503028-5bea-4e28-b276-e4a6a6ec2bfc",
+ "name": "repo-analyzer",
+ "namespace": "@chaorenex1/coding-workflow/repo-analyzer",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-workflow/tree/main/skills/repo-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-workflow/main/skills/repo-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

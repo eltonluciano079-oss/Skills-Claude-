@@ -1,0 +1,15 @@
+{
+ "id": "bed55d59-5b06-4197-9211-4479a39a2ed5",
+ "name": "beads-bridge",
+ "namespace": "@wellmaintained/skills/beads-bridge",
+ "author": "wellmaintained",
+ "license": "mit",
+ "repo": "wellmaintained/skills",
+ "source_url": "https://github.com/wellmaintained/skills/tree/main/plugins/beads-bridge",
+ "raw_url": "https://raw.githubusercontent.com/wellmaintained/skills/main/plugins/beads-bridge/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

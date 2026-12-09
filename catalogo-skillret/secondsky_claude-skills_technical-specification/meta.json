@@ -1,0 +1,15 @@
+{
+ "id": "08c6d190-b7af-4588-a136-cab2667af66c",
+ "name": "technical-specification",
+ "namespace": "@secondsky/claude-skills/technical-specification",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/technical-specification/skills/technical-specification",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/technical-specification/skills/technical-specification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

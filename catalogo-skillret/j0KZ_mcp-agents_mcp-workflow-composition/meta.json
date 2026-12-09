@@ -1,0 +1,15 @@
+{
+ "id": "ebd5246d-6aae-457e-9c82-6f7ec4548319",
+ "name": "mcp-workflow-composition",
+ "namespace": "@j0KZ/mcp-agents/mcp-workflow-composition",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/mcp-workflow-composition",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/mcp-workflow-composition/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

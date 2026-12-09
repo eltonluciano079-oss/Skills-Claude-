@@ -1,0 +1,15 @@
+{
+ "id": "a07f27bb-c5c0-4d30-9bd3-974ddd5f0a1d",
+ "name": "discopy-operads",
+ "namespace": "@plurigrid/asi/discopy-operads",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/discopy-operads",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/discopy-operads/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

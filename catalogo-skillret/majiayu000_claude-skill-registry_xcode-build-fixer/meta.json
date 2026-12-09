@@ -1,0 +1,15 @@
+{
+ "id": "aefaa17c-ef7f-4e9b-8b56-2f4284d86165",
+ "name": "Xcode Build Fixer",
+ "namespace": "@majiayu000/claude-skill-registry/xcode-build-fixer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/xcode-build-fixer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/xcode-build-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

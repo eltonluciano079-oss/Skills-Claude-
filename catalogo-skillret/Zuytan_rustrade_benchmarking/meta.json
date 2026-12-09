@@ -1,0 +1,15 @@
+{
+ "id": "4b67051a-b386-4dda-8c4e-6217d0949135",
+ "name": "Benchmarking & Performance",
+ "namespace": "@Zuytan/rustrade/benchmarking",
+ "author": "Zuytan",
+ "license": "mit",
+ "repo": "Zuytan/rustrade",
+ "source_url": "https://github.com/Zuytan/rustrade/tree/main/.agent/skills/benchmarking",
+ "raw_url": "https://raw.githubusercontent.com/Zuytan/rustrade/main/.agent/skills/benchmarking/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

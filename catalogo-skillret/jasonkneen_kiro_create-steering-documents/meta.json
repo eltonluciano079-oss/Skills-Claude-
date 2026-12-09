@@ -1,0 +1,15 @@
+{
+ "id": "0e47574b-ef69-4ced-98ee-a52aff2ee2cb",
+ "name": "create-steering-documents",
+ "namespace": "@jasonkneen/kiro/create-steering-documents",
+ "author": "jasonkneen",
+ "license": "mit",
+ "repo": "jasonkneen/kiro",
+ "source_url": "https://github.com/jasonkneen/kiro/tree/main/skills/create-steering-documents",
+ "raw_url": "https://raw.githubusercontent.com/jasonkneen/kiro/main/skills/create-steering-documents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

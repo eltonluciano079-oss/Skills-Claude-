@@ -1,0 +1,15 @@
+{
+ "id": "e8049a3d-e0a7-4c9d-a2de-098703aed819",
+ "name": "stig",
+ "namespace": "@majiayu000/claude-skill-registry/stig",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/stig",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/stig/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1d194cf8-c518-4dbd-90c8-c4138b11a24f",
+ "name": "brainstorming",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/brainstorming",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/brainstorming/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

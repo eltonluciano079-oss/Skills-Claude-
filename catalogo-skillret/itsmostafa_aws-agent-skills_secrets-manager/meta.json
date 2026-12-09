@@ -1,0 +1,15 @@
+{
+ "id": "a70bd492-29eb-4652-b288-697012aaaec8",
+ "name": "secrets-manager",
+ "namespace": "@itsmostafa/aws-agent-skills/secrets-manager",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/secrets-manager",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/secrets-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

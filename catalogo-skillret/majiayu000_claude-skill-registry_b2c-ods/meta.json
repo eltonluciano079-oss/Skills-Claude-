@@ -1,0 +1,15 @@
+{
+ "id": "8cf8be56-cb9b-440a-a83e-e665b8361000",
+ "name": "b2c-ods",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-ods",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-ods",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-ods/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

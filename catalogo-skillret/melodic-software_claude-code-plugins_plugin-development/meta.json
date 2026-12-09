@@ -1,0 +1,15 @@
+{
+ "id": "0d137ca7-77fe-4c0d-8307-e19bdd8087f9",
+ "name": "plugin-development",
+ "namespace": "@melodic-software/claude-code-plugins/plugin-development",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/claude-ecosystem/skills/plugin-development",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/claude-ecosystem/skills/plugin-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

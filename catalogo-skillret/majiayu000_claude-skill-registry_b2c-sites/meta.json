@@ -1,0 +1,15 @@
+{
+ "id": "f5b090bd-0157-481a-909c-211e0af16fae",
+ "name": "b2c-sites",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-sites",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-sites",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-sites/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

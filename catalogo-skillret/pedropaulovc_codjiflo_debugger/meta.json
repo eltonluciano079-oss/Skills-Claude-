@@ -1,0 +1,15 @@
+{
+ "id": "b5107bdf-9edb-495e-908c-aa5990843e89",
+ "name": "debugger",
+ "namespace": "@pedropaulovc/codjiflo/debugger",
+ "author": "pedropaulovc",
+ "license": "mit",
+ "repo": "pedropaulovc/codjiflo",
+ "source_url": "https://github.com/pedropaulovc/codjiflo/tree/main/.claude/skills/debugger",
+ "raw_url": "https://raw.githubusercontent.com/pedropaulovc/codjiflo/main/.claude/skills/debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

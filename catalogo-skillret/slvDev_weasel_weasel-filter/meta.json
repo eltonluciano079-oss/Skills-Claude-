@@ -1,0 +1,15 @@
+{
+ "id": "fa44de85-8e47-4a2c-8586-ea14f117361c",
+ "name": "weasel-filter",
+ "namespace": "@slvDev/weasel/weasel-filter",
+ "author": "slvDev",
+ "license": "mit",
+ "repo": "slvDev/weasel",
+ "source_url": "https://github.com/slvDev/weasel/tree/main/weasel/skills/weasel-filter",
+ "raw_url": "https://raw.githubusercontent.com/slvDev/weasel/main/weasel/skills/weasel-filter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

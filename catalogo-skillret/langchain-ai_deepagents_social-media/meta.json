@@ -1,0 +1,15 @@
+{
+ "id": "5f300f09-02b8-425e-aa1a-f336b078938f",
+ "name": "social-media",
+ "namespace": "@langchain-ai/deepagents/social-media",
+ "author": "langchain-ai",
+ "license": "mit",
+ "repo": "langchain-ai/deepagents",
+ "source_url": "https://github.com/langchain-ai/deepagents/tree/master/examples/content-builder-agent/skills/social-media",
+ "raw_url": "https://raw.githubusercontent.com/langchain-ai/deepagents/master/examples/content-builder-agent/skills/social-media/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

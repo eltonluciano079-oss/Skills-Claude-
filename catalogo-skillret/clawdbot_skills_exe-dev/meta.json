@@ -1,0 +1,15 @@
+{
+ "id": "bfe36505-aae4-4a59-9076-38d65b5db6f1",
+ "name": "exe-dev",
+ "namespace": "@clawdbot/skills/exe-dev",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/bjesuiter/exe-dev",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/bjesuiter/exe-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

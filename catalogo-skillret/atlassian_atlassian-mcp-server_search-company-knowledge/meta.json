@@ -1,0 +1,15 @@
+{
+ "id": "a5010f19-a10f-438a-9f89-7648c9d2d3f4",
+ "name": "search-company-knowledge",
+ "namespace": "@atlassian/atlassian-mcp-server/search-company-knowledge",
+ "author": "atlassian",
+ "license": "apache-2.0",
+ "repo": "atlassian/atlassian-mcp-server",
+ "source_url": "https://github.com/atlassian/atlassian-mcp-server/tree/main/skills/search-company-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/atlassian/atlassian-mcp-server/main/skills/search-company-knowledge/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

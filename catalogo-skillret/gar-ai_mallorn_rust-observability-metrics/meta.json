@@ -1,0 +1,15 @@
+{
+ "id": "058aad17-5371-47da-90ca-eee5db835d84",
+ "name": "rust-metrics",
+ "namespace": "@gar-ai/mallorn/rust-observability-metrics",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-observability-metrics",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-observability-metrics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

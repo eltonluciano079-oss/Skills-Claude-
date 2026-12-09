@@ -1,0 +1,15 @@
+{
+ "id": "15c54617-e189-40e4-8fa9-b28e99a6cbe5",
+ "name": "start-feature",
+ "namespace": "@majiayu000/claude-skill-registry/start-feature",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/start-feature",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/start-feature/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

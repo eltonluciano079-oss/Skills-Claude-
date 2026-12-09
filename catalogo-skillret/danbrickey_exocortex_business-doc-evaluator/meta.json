@@ -1,0 +1,15 @@
+{
+ "id": "fde40ecf-ba36-471f-afa7-0f2c234eb201",
+ "name": "business-doc-evaluator",
+ "namespace": "@danbrickey/exocortex/business-doc-evaluator",
+ "author": "danbrickey",
+ "license": "mit",
+ "repo": "danbrickey/exocortex",
+ "source_url": "https://github.com/danbrickey/exocortex/tree/main/shared/ai-resources/prompts/documentation/business-doc-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/danbrickey/exocortex/main/shared/ai-resources/prompts/documentation/business-doc-evaluator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "eeff5810-ac56-4251-8b25-e88eee72a204",
+ "name": "sdd-commit",
+ "namespace": "@yi-john-huang/sdd-mcp/sdd-commit",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/sdd-commit",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/sdd-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

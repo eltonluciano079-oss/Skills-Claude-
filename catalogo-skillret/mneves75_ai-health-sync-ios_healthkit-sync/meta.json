@@ -1,0 +1,15 @@
+{
+ "id": "2306b6d9-938e-4a06-bf58-0bd84e5f7f08",
+ "name": "healthkit-sync",
+ "namespace": "@mneves75/ai-health-sync-ios/healthkit-sync",
+ "author": "mneves75",
+ "license": "apache-2.0",
+ "repo": "mneves75/ai-health-sync-ios",
+ "source_url": "https://github.com/mneves75/ai-health-sync-ios/tree/master/skills/healthkit-sync",
+ "raw_url": "https://raw.githubusercontent.com/mneves75/ai-health-sync-ios/master/skills/healthkit-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "mobile"
+}

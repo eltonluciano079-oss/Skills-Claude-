@@ -1,0 +1,15 @@
+{
+ "id": "c6e66469-6336-4e19-9901-3acbf4751629",
+ "name": "hub-news-posts",
+ "namespace": "@galaxyproject/skills/hub-news-posts",
+ "author": "galaxyproject",
+ "license": "mit",
+ "repo": "galaxyproject/skills",
+ "source_url": "https://github.com/galaxyproject/skills/tree/main/hub-news-posts",
+ "raw_url": "https://raw.githubusercontent.com/galaxyproject/skills/main/hub-news-posts/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2ddf4d40-75d9-41c7-ab5b-3f6b68e6cc03",
+ "name": "slack-block-kit",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/slack-block-kit",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/slack-block-kit-builder/skills/slack-block-kit",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/slack-block-kit-builder/skills/slack-block-kit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

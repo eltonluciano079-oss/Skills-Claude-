@@ -1,0 +1,15 @@
+{
+ "id": "6f20ab06-b269-4564-af97-5c16dce39544",
+ "name": "performance-principles",
+ "namespace": "@amattas/agentic-coding/performance-principles",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/performance-principles",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/performance-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

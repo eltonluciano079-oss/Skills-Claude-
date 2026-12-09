@@ -1,0 +1,15 @@
+{
+ "id": "5c45f8f8-d7de-448e-8cbe-92815b580672",
+ "name": "webex",
+ "namespace": "@majiayu000/claude-skill-registry/webex",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/webex",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/webex/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

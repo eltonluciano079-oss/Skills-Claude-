@@ -1,0 +1,15 @@
+{
+ "id": "9f1b26ad-bb45-4887-a17d-dc4e57cfacde",
+ "name": "frontend-flow",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-flow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/frontend-flow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/frontend-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

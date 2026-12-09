@@ -1,0 +1,15 @@
+{
+ "id": "fca4cff7-3737-4d59-aca4-b0b6449f1598",
+ "name": "ash-graphql",
+ "namespace": "@majiayu000/claude-skill-registry/ash-graphql",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ash-graphql",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ash-graphql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

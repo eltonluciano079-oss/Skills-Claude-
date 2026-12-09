@@ -1,0 +1,15 @@
+{
+ "id": "e23c9c8d-d83b-4489-b311-9d0ede0593bf",
+ "name": "terraform-documentation-generator",
+ "namespace": "@armanzeroeight/fastagent-plugins/terraform-documentation-generator",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/terraform-toolkit/skills/terraform-documentation-generator",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/terraform-toolkit/skills/terraform-documentation-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f2c6ed5f-f2c7-4db7-a9b1-8adc96952f97",
+ "name": "reddit-browser-automation",
+ "namespace": "@MassLab-SII/open-agent-skills/reddit",
+ "author": "MassLab-SII",
+ "license": "apache-2.0",
+ "repo": "MassLab-SII/open-agent-skills",
+ "source_url": "https://github.com/MassLab-SII/open-agent-skills/tree/main/skills/reddit",
+ "raw_url": "https://raw.githubusercontent.com/MassLab-SII/open-agent-skills/main/skills/reddit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

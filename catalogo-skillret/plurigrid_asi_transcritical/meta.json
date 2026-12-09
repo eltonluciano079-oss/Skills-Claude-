@@ -1,0 +1,15 @@
+{
+ "id": "5d33d647-a5b5-483f-9f67-9c50158142f7",
+ "name": "transcritical",
+ "namespace": "@plurigrid/asi/transcritical",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/transcritical",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/transcritical/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

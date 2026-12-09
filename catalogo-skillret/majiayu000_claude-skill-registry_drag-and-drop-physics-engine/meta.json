@@ -1,0 +1,15 @@
+{
+ "id": "90c82989-4393-450c-8b54-d9fdd802e6b8",
+ "name": "drag-and-drop-physics-engine",
+ "namespace": "@majiayu000/claude-skill-registry/drag-and-drop-physics-engine",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/drag-and-drop-physics-engine",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/drag-and-drop-physics-engine/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

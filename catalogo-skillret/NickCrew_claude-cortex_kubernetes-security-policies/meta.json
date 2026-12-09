@@ -1,0 +1,15 @@
+{
+ "id": "b68a78db-43ba-41a1-b601-38442f2f93fa",
+ "name": "kubernetes-security-policies",
+ "namespace": "@NickCrew/claude-cortex/kubernetes-security-policies",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/kubernetes-security-policies",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/kubernetes-security-policies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

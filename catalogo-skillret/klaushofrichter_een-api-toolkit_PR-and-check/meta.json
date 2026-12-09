@@ -1,0 +1,15 @@
+{
+ "id": "df244ce5-4876-4a3a-a01f-fc62ba996cc3",
+ "name": "PR-and-check",
+ "namespace": "@klaushofrichter/een-api-toolkit/PR-and-check",
+ "author": "klaushofrichter",
+ "license": "mit",
+ "repo": "klaushofrichter/een-api-toolkit",
+ "source_url": "https://github.com/klaushofrichter/een-api-toolkit/tree/develop/.claude/skills/PR-and-check",
+ "raw_url": "https://raw.githubusercontent.com/klaushofrichter/een-api-toolkit/develop/.claude/skills/PR-and-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

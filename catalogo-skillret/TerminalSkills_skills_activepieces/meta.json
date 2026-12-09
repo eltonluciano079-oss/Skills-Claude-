@@ -1,0 +1,15 @@
+{
+ "id": "07e61a27-8c7c-4971-aa67-1037f07051f0",
+ "name": "activepieces",
+ "namespace": "@TerminalSkills/skills/activepieces",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/activepieces",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/activepieces/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

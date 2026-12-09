@@ -1,0 +1,15 @@
+{
+ "id": "bef27dd6-cf19-4fab-8237-b8b694bd45bf",
+ "name": "prisma",
+ "namespace": "@majiayu000/claude-skill-registry/prisma",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/prisma",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/prisma/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

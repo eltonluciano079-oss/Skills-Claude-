@@ -1,0 +1,15 @@
+{
+ "id": "21cd677a-648c-4842-890d-925b1617e922",
+ "name": "compliance-automation",
+ "namespace": "@vivekgana/databricks-platform-marketplace/compliance-automation",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-governance/skills/compliance-automation",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-governance/skills/compliance-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "security"
+}

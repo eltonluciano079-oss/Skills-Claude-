@@ -1,0 +1,15 @@
+{
+ "id": "ade0fda6-08e6-4ab5-bf8f-cd65c79702bb",
+ "name": "compass",
+ "namespace": "@majiayu000/claude-skill-registry/compass",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/compass",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/compass/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

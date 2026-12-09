@@ -1,0 +1,15 @@
+{
+ "id": "38e97e51-599c-4551-bc52-14e0480fa127",
+ "name": "karabiner",
+ "namespace": "@whilp/dotfiles/karabiner",
+ "author": "whilp",
+ "license": "mit",
+ "repo": "whilp/dotfiles",
+ "source_url": "https://github.com/whilp/dotfiles/tree/main/.claude/skills/karabiner",
+ "raw_url": "https://raw.githubusercontent.com/whilp/dotfiles/main/.claude/skills/karabiner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

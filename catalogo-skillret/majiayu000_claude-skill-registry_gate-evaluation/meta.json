@@ -1,0 +1,15 @@
+{
+ "id": "831bdaf4-bf6a-443b-8bf5-862d3f3e6785",
+ "name": "gate-evaluation",
+ "namespace": "@majiayu000/claude-skill-registry/gate-evaluation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gate-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gate-evaluation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

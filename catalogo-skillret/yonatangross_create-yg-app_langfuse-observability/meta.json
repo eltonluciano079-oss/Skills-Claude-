@@ -1,0 +1,15 @@
+{
+ "id": "3cf43919-53e2-4bdb-91fa-5f610a8e06f3",
+ "name": "langfuse-observability",
+ "namespace": "@yonatangross/create-yg-app/langfuse-observability",
+ "author": "yonatangross",
+ "license": "mit",
+ "repo": "yonatangross/create-yg-app",
+ "source_url": "https://github.com/yonatangross/create-yg-app/tree/main/.claude/skills/langfuse-observability",
+ "raw_url": "https://raw.githubusercontent.com/yonatangross/create-yg-app/main/.claude/skills/langfuse-observability/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "216e85ce-5d7d-4a75-955a-d459c6b55511",
+ "name": "axiom-vision-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-vision-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-vision-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-vision-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

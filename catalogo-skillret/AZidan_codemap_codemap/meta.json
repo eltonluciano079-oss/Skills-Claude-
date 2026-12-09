@@ -1,0 +1,15 @@
+{
+ "id": "a2d38ec1-629f-43bc-9b67-c1815d137f70",
+ "name": "codemap",
+ "namespace": "@AZidan/codemap/codemap",
+ "author": "AZidan",
+ "license": "mit",
+ "repo": "AZidan/codemap",
+ "source_url": "https://github.com/AZidan/codemap/tree/main/plugin/skills/codemap",
+ "raw_url": "https://raw.githubusercontent.com/AZidan/codemap/main/plugin/skills/codemap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "78b069ad-6d89-4735-9e60-a74965f01ed0",
+ "name": "when-mapping-dependencies-use-dependency-mapper",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-mapping-dependencies-use-dependency-mapper",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/dependencies/when-mapping-dependencies-use-dependency-mapper",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/dependencies/when-mapping-dependencies-use-dependency-mapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6be72028-1b40-4071-911b-5164f550032b",
+ "name": "security-detection",
+ "namespace": "@rjmurillo/ai-agents/security-detection",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/security-detection",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/security-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

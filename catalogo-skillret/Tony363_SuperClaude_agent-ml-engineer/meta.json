@@ -1,0 +1,15 @@
+{
+ "id": "feee7ba4-a6b6-4762-ace9-0ccc96a487a3",
+ "name": "agent-ml-engineer",
+ "namespace": "@Tony363/SuperClaude/agent-ml-engineer",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/agent-ml-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/agent-ml-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

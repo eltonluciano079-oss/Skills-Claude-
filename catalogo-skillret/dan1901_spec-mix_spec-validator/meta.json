@@ -1,0 +1,15 @@
+{
+ "id": "ac8a450b-44ad-4e04-88fc-f907b481785c",
+ "name": "spec-validator",
+ "namespace": "@dan1901/spec-mix/spec-validator",
+ "author": "dan1901",
+ "license": "mit",
+ "repo": "dan1901/spec-mix",
+ "source_url": "https://github.com/dan1901/spec-mix/tree/main/.claude/skills/spec-validator",
+ "raw_url": "https://raw.githubusercontent.com/dan1901/spec-mix/main/.claude/skills/spec-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3a68c624-09b2-4ad6-9194-e687f7c63ef6",
+ "name": "orchestrator-planner",
+ "namespace": "@parallax-ai-llc/claude-orchestrator/orchestrator-planner",
+ "author": "parallax-ai-llc",
+ "license": "mit",
+ "repo": "parallax-ai-llc/claude-orchestrator",
+ "source_url": "https://github.com/parallax-ai-llc/claude-orchestrator/tree/main/src/skills/orchestrator-planner",
+ "raw_url": "https://raw.githubusercontent.com/parallax-ai-llc/claude-orchestrator/main/src/skills/orchestrator-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4a052425-e549-43bf-a949-eca874215c8d",
+ "name": "skill-generator",
+ "namespace": "@autonomous-bits/nomos-provider-terraform-remote-state/skill-generator",
+ "author": "autonomous-bits",
+ "license": "mit",
+ "repo": "autonomous-bits/nomos-provider-terraform-remote-state",
+ "source_url": "https://github.com/autonomous-bits/nomos-provider-terraform-remote-state/tree/main/.github/skills/skill-generator",
+ "raw_url": "https://raw.githubusercontent.com/autonomous-bits/nomos-provider-terraform-remote-state/main/.github/skills/skill-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

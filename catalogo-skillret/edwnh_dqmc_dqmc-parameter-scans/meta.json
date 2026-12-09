@@ -1,0 +1,15 @@
+{
+ "id": "fa569b5d-5872-4bc1-b82a-769a07efc575",
+ "name": "dqmc-parameter-scans",
+ "namespace": "@edwnh/dqmc/dqmc-parameter-scans",
+ "author": "edwnh",
+ "license": "mit",
+ "repo": "edwnh/dqmc",
+ "source_url": "https://github.com/edwnh/dqmc/tree/master/.claude/skills/dqmc-parameter-scans",
+ "raw_url": "https://raw.githubusercontent.com/edwnh/dqmc/master/.claude/skills/dqmc-parameter-scans/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

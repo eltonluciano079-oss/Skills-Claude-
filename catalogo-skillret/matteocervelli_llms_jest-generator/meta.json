@@ -1,0 +1,15 @@
+{
+ "id": "49ead747-2555-4547-bd9d-690d1f5fe15c",
+ "name": "jest-generator",
+ "namespace": "@matteocervelli/llms/jest-generator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/jest-generator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/jest-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3693c958-4b1a-4525-ab2a-f9eb97ee4723",
+ "name": "mkdocs-generation",
+ "namespace": "@amattas/agentic-coding/mkdocs-generation",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/mkdocs-generation",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/mkdocs-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

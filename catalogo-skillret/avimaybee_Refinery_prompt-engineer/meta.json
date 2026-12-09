@@ -1,0 +1,15 @@
+{
+ "id": "3c88e2ef-15cc-479a-86a5-e3a985006f1b",
+ "name": "prompt-engineer",
+ "namespace": "@avimaybee/Refinery/prompt-engineer",
+ "author": "avimaybee",
+ "license": "mit",
+ "repo": "avimaybee/Refinery",
+ "source_url": "https://github.com/avimaybee/Refinery/tree/main/.skills/prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/avimaybee/Refinery/main/.skills/prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

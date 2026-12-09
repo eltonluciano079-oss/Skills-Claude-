@@ -1,0 +1,15 @@
+{
+ "id": "bde7c86a-d7dc-4e47-8305-fafbadb16ef6",
+ "name": "laravel-query-builders",
+ "namespace": "@leeovery/claude-laravel/laravel-query-builders",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-query-builders",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-query-builders/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

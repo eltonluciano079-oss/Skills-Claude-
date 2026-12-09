@@ -1,0 +1,15 @@
+{
+ "id": "4023a16a-e864-4e67-894e-266a28f1d720",
+ "name": "template-validator",
+ "namespace": "@armanzeroeight/fastagent-plugins/template-validator",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/cloudformation-toolkit/skills/template-validator",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/cloudformation-toolkit/skills/template-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

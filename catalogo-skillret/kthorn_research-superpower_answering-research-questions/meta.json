@@ -1,0 +1,15 @@
+{
+ "id": "72db88eb-82c7-49a8-9766-6076b6baafc7",
+ "name": "Answering Research Questions",
+ "namespace": "@kthorn/research-superpower/answering-research-questions",
+ "author": "kthorn",
+ "license": "mit",
+ "repo": "kthorn/research-superpower",
+ "source_url": "https://github.com/kthorn/research-superpower/tree/main/skills/research/answering-research-questions",
+ "raw_url": "https://raw.githubusercontent.com/kthorn/research-superpower/main/skills/research/answering-research-questions/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

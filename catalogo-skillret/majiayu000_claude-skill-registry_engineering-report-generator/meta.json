@@ -1,0 +1,15 @@
+{
+ "id": "4dd3487f-40eb-405a-a632-a6b3bd446dcb",
+ "name": "engineering-report-generator",
+ "namespace": "@majiayu000/claude-skill-registry/engineering-report-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/engineering-report-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/engineering-report-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

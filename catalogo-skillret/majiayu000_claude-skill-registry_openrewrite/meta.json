@@ -1,0 +1,15 @@
+{
+ "id": "63176e70-be6d-4e57-a37c-8184cf1f72d5",
+ "name": "openrewrite",
+ "namespace": "@majiayu000/claude-skill-registry/openrewrite",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/openrewrite",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/openrewrite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1b6fc7c4-47ae-4cea-bf7a-747cce20e567",
+ "name": "verify",
+ "namespace": "@jongwony/epistemic-protocols/verify",
+ "author": "jongwony",
+ "license": "mit",
+ "repo": "jongwony/epistemic-protocols",
+ "source_url": "https://github.com/jongwony/epistemic-protocols/tree/main/.claude/skills/verify",
+ "raw_url": "https://raw.githubusercontent.com/jongwony/epistemic-protocols/main/.claude/skills/verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "beb9a3c2-b77f-48a6-a3bc-f75258085751",
+ "name": "github-release",
+ "namespace": "@decentpaste/decentpaste/github-release",
+ "author": "decentpaste",
+ "license": "apache-2.0",
+ "repo": "decentpaste/decentpaste",
+ "source_url": "https://github.com/decentpaste/decentpaste/tree/dev/.claude/skills/github-release",
+ "raw_url": "https://raw.githubusercontent.com/decentpaste/decentpaste/dev/.claude/skills/github-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

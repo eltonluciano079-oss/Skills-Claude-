@@ -1,0 +1,15 @@
+{
+ "id": "31eda432-08bc-4269-9a9f-c4472a05647c",
+ "name": "pr-creator",
+ "namespace": "@matteocervelli/llms/pr-creator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/pr-creator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/pr-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

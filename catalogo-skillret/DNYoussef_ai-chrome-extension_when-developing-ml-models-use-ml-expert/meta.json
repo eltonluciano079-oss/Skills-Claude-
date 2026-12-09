@@ -1,0 +1,15 @@
+{
+ "id": "e0994263-ce9d-44a9-b8db-07d6bfe60640",
+ "name": "when-developing-ml-models-use-ml-expert",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-developing-ml-models-use-ml-expert",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/machine-learning/when-developing-ml-models-use-ml-expert",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/machine-learning/when-developing-ml-models-use-ml-expert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

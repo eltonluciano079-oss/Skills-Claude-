@@ -1,0 +1,15 @@
+{
+ "id": "91fb2070-3dec-4255-8bfb-292bd8217fdb",
+ "name": "python-expert",
+ "namespace": "@rstarkey/s5y-plugins/python-expert",
+ "author": "rstarkey",
+ "license": "mit",
+ "repo": "rstarkey/s5y-plugins",
+ "source_url": "https://github.com/rstarkey/s5y-plugins/tree/main/skills/python-expert",
+ "raw_url": "https://raw.githubusercontent.com/rstarkey/s5y-plugins/main/skills/python-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

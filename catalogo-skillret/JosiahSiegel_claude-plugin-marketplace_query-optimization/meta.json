@@ -1,0 +1,15 @@
+{
+ "id": "a468302a-aa68-4912-9d94-965a863bc854",
+ "name": "query-optimization",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/query-optimization",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/tsql-master/skills/query-optimization",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/tsql-master/skills/query-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a58dfe01-bd84-4ecb-b689-9d23f034e5ad",
+ "name": "Developing with Prisma",
+ "namespace": "@doanchienthangdev/omgkit/prisma",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/databases/prisma",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/databases/prisma/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

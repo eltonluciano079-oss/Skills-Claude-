@@ -1,0 +1,15 @@
+{
+ "id": "53629819-bb16-4069-94d9-4f75328817ef",
+ "name": "cargo-llvm-cov",
+ "namespace": "@laurigates/claude-plugins/cargo-llvm-cov",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/rust-plugin/skills/cargo-llvm-cov",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/rust-plugin/skills/cargo-llvm-cov/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

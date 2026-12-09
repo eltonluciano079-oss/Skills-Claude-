@@ -1,0 +1,15 @@
+{
+ "id": "50f9f92e-bb5a-4fc8-bbe4-2e3414bb9211",
+ "name": "weasel-poc",
+ "namespace": "@slvDev/weasel/weasel-poc",
+ "author": "slvDev",
+ "license": "mit",
+ "repo": "slvDev/weasel",
+ "source_url": "https://github.com/slvDev/weasel/tree/main/weasel/skills/weasel-poc",
+ "raw_url": "https://raw.githubusercontent.com/slvDev/weasel/main/weasel/skills/weasel-poc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

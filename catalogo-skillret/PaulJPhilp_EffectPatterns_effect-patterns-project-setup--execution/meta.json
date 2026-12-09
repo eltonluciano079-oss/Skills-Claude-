@@ -1,0 +1,15 @@
+{
+ "id": "984f561b-b070-476c-a345-be6a13d59ab0",
+ "name": "effect-patterns-project-setup--execution",
+ "namespace": "@PaulJPhilp/EffectPatterns/effect-patterns-project-setup--execution",
+ "author": "PaulJPhilp",
+ "license": "mit",
+ "repo": "PaulJPhilp/EffectPatterns",
+ "source_url": "https://github.com/PaulJPhilp/EffectPatterns/tree/main/config/.claude-plugin/plugins/effect-patterns/skills/effect-patterns-project-setup--execution",
+ "raw_url": "https://raw.githubusercontent.com/PaulJPhilp/EffectPatterns/main/config/.claude-plugin/plugins/effect-patterns/skills/effect-patterns-project-setup--execution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

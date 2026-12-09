@@ -1,0 +1,15 @@
+{
+ "id": "d8e67374-7fe3-454f-bb5f-6dbdb43d62c9",
+ "name": "exe",
+ "namespace": "@majiayu000/claude-skill-registry/exe",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/exe",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/exe/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

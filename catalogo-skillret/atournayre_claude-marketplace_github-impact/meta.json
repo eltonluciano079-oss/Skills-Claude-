@@ -1,0 +1,15 @@
+{
+ "id": "fb611d82-a37c-4aed-ab17-a206ecf55144",
+ "name": "github-impact",
+ "namespace": "@atournayre/claude-marketplace/github-impact",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/github/skills/github-impact",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/github/skills/github-impact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

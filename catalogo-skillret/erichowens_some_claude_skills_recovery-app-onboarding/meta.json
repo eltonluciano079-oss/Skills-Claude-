@@ -1,0 +1,15 @@
+{
+ "id": "6b472026-f236-4efa-88c5-0bbab10c5340",
+ "name": "recovery-app-onboarding",
+ "namespace": "@erichowens/some_claude_skills/recovery-app-onboarding",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/recovery-app-onboarding",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/recovery-app-onboarding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

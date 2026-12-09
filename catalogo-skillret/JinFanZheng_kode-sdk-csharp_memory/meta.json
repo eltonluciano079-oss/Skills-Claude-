@@ -1,0 +1,15 @@
+{
+ "id": "fd7cb059-d125-4c60-89e9-7cc44619f392",
+ "name": "memory",
+ "namespace": "@JinFanZheng/kode-sdk-csharp/memory",
+ "author": "JinFanZheng",
+ "license": "mit",
+ "repo": "JinFanZheng/kode-sdk-csharp",
+ "source_url": "https://github.com/JinFanZheng/kode-sdk-csharp/tree/main/examples/Kode.Agent.WebApiAssistant/skills/memory",
+ "raw_url": "https://raw.githubusercontent.com/JinFanZheng/kode-sdk-csharp/main/examples/Kode.Agent.WebApiAssistant/skills/memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

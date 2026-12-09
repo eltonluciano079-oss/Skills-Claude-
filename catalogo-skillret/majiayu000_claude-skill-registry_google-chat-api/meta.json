@@ -1,0 +1,15 @@
+{
+ "id": "11ba3898-4bd9-4d0e-91b9-4ca4bf9737f4",
+ "name": "google-chat-api",
+ "namespace": "@majiayu000/claude-skill-registry/google-chat-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/google-chat-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/google-chat-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

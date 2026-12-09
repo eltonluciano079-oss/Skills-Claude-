@@ -1,0 +1,15 @@
+{
+ "id": "534ab9f3-94f8-4c0d-b2bc-72061bed2b5d",
+ "name": "git-diff",
+ "namespace": "@majiayu000/claude-skill-registry/git-diff",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/git-diff",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/git-diff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

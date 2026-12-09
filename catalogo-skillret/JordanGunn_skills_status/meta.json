@@ -1,0 +1,15 @@
+{
+ "id": "6dfadb19-09c6-4be3-84a4-7870b166d713",
+ "name": "plan-status",
+ "namespace": "@JordanGunn/skills/status",
+ "author": "JordanGunn",
+ "license": "mit",
+ "repo": "JordanGunn/skills",
+ "source_url": "https://github.com/JordanGunn/skills/tree/master/skills/plan/status",
+ "raw_url": "https://raw.githubusercontent.com/JordanGunn/skills/master/skills/plan/status/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

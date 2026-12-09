@@ -1,0 +1,15 @@
+{
+ "id": "6926ce1f-c90a-4587-a46e-faccde190993",
+ "name": "star-planreview",
+ "namespace": "@andreyvit/rockstar/star-planreview",
+ "author": "andreyvit",
+ "license": "mit",
+ "repo": "andreyvit/rockstar",
+ "source_url": "https://github.com/andreyvit/rockstar/tree/main/skills/star-planreview",
+ "raw_url": "https://raw.githubusercontent.com/andreyvit/rockstar/main/skills/star-planreview/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "349dc1fa-980f-49aa-8bf8-e511cfe5405c",
+ "name": "convert-elixir-roc",
+ "namespace": "@majiayu000/claude-skill-registry/convert-elixir-roc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convert-elixir-roc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convert-elixir-roc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

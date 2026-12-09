@@ -1,0 +1,15 @@
+{
+ "id": "11fcf75d-4c11-4a6d-86dc-ef9ab01ce59a",
+ "name": "db-query",
+ "namespace": "@virgoC0der/awesome-claude-code/db-query",
+ "author": "virgoC0der",
+ "license": "mit",
+ "repo": "virgoC0der/awesome-claude-code",
+ "source_url": "https://github.com/virgoC0der/awesome-claude-code/tree/main/skills/db-query",
+ "raw_url": "https://raw.githubusercontent.com/virgoC0der/awesome-claude-code/main/skills/db-query/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "af457164-6067-467b-8e2c-cb8455032fa0",
+ "name": "create-prd",
+ "namespace": "@yokharian/AIBoilerplate/create-prd",
+ "author": "yokharian",
+ "license": "mit",
+ "repo": "yokharian/AIBoilerplate",
+ "source_url": "https://github.com/yokharian/AIBoilerplate/tree/master/.agents/skills/create-prd",
+ "raw_url": "https://raw.githubusercontent.com/yokharian/AIBoilerplate/master/.agents/skills/create-prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

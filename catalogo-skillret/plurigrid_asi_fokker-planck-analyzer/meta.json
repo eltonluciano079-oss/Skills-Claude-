@@ -1,0 +1,15 @@
+{
+ "id": "6c0cc476-5729-4052-a77d-2402e9e224ac",
+ "name": "fokker-planck-analyzer",
+ "namespace": "@plurigrid/asi/fokker-planck-analyzer",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/fokker-planck-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/fokker-planck-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

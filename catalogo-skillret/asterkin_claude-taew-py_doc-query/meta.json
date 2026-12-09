@@ -1,0 +1,15 @@
+{
+ "id": "7bcc657b-b087-44f2-8b09-b9fdac2edcdf",
+ "name": "doc-query",
+ "namespace": "@asterkin/claude-taew-py/doc-query",
+ "author": "asterkin",
+ "license": "mit",
+ "repo": "asterkin/claude-taew-py",
+ "source_url": "https://github.com/asterkin/claude-taew-py/tree/main/.claude/skills/doc-query",
+ "raw_url": "https://raw.githubusercontent.com/asterkin/claude-taew-py/main/.claude/skills/doc-query/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

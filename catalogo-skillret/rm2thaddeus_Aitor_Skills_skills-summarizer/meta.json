@@ -1,0 +1,15 @@
+{
+ "id": "a7a35fc2-1d26-4e83-b686-af269e7c7a6a",
+ "name": "skills-summarizer",
+ "namespace": "@rm2thaddeus/Aitor_Skills/skills-summarizer",
+ "author": "rm2thaddeus",
+ "license": "mit",
+ "repo": "rm2thaddeus/Aitor_Skills",
+ "source_url": "https://github.com/rm2thaddeus/Aitor_Skills/tree/main/skills-summarizer",
+ "raw_url": "https://raw.githubusercontent.com/rm2thaddeus/Aitor_Skills/main/skills-summarizer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

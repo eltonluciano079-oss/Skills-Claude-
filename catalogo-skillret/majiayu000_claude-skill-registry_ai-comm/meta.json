@@ -1,0 +1,15 @@
+{
+ "id": "aaadff87-6f02-4c29-8057-204c157a6a33",
+ "name": "ai-comm",
+ "namespace": "@majiayu000/claude-skill-registry/ai-comm",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ai-comm",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ai-comm/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

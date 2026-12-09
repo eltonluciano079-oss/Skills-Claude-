@@ -1,0 +1,15 @@
+{
+ "id": "50d7cbc4-1d85-406d-b043-7393237ffef3",
+ "name": "chronicle-assistant-guide",
+ "namespace": "@ChandlerHardy/chronicle/chronicle-assistant-guide",
+ "author": "ChandlerHardy",
+ "license": "mit",
+ "repo": "ChandlerHardy/chronicle",
+ "source_url": "https://github.com/ChandlerHardy/chronicle/tree/main/chronicle-skills/chronicle-assistant-guide",
+ "raw_url": "https://raw.githubusercontent.com/ChandlerHardy/chronicle/main/chronicle-skills/chronicle-assistant-guide/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "13e5c9a6-010f-4e68-8550-0b9b31d3e310",
+ "name": "slack-skill",
+ "namespace": "@kubiyabot/skill/slack-skill",
+ "author": "kubiyabot",
+ "license": "apache-2.0",
+ "repo": "kubiyabot/skill",
+ "source_url": "https://github.com/kubiyabot/skill/tree/main/examples/wasm-skills/slack-skill",
+ "raw_url": "https://raw.githubusercontent.com/kubiyabot/skill/main/examples/wasm-skills/slack-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

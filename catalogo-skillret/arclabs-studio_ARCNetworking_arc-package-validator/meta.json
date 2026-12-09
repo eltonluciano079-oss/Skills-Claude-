@@ -1,0 +1,15 @@
+{
+ "id": "e9e2afe7-f477-4674-9ec9-7a91c49437c2",
+ "name": "arc-package-validator",
+ "namespace": "@arclabs-studio/ARCNetworking/arc-package-validator",
+ "author": "arclabs-studio",
+ "license": "mit",
+ "repo": "arclabs-studio/ARCNetworking",
+ "source_url": "https://github.com/arclabs-studio/ARCNetworking/tree/main/.claude/skills/arc-package-validator",
+ "raw_url": "https://raw.githubusercontent.com/arclabs-studio/ARCNetworking/main/.claude/skills/arc-package-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

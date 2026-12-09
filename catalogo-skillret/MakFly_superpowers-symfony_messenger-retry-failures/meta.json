@@ -1,0 +1,15 @@
+{
+ "id": "b11d6d71-ca94-46d4-9445-2115130a1582",
+ "name": "symfony:messenger-retry-failures",
+ "namespace": "@MakFly/superpowers-symfony/messenger-retry-failures",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/messenger-retry-failures",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/messenger-retry-failures/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

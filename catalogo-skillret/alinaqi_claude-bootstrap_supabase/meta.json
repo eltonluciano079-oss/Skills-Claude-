@@ -1,0 +1,15 @@
+{
+ "id": "e97641ed-88ab-4ac6-9fdb-98ffc0a8867d",
+ "name": "supabase",
+ "namespace": "@alinaqi/claude-bootstrap/supabase",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/supabase",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/supabase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "757a9b2e-cc69-4bf2-9bee-c4c701b04c00",
+ "name": "testing/performance-testing",
+ "namespace": "@doanchienthangdev/omgkit/performance-testing",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/testing/performance-testing",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/testing/performance-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

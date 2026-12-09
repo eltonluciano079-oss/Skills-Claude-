@@ -1,0 +1,15 @@
+{
+ "id": "6128019e-9077-4d89-becc-8d533099a7c6",
+ "name": "latex-check",
+ "namespace": "@astoreyai/claude-skills/latex-check",
+ "author": "astoreyai",
+ "license": "mit",
+ "repo": "astoreyai/claude-skills",
+ "source_url": "https://github.com/astoreyai/claude-skills/tree/master/skills/review/latex-check",
+ "raw_url": "https://raw.githubusercontent.com/astoreyai/claude-skills/master/skills/review/latex-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

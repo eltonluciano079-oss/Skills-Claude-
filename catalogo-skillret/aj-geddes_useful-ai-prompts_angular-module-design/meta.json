@@ -1,0 +1,15 @@
+{
+ "id": "26b4d101-6c11-4bf7-96f5-76d218c653ef",
+ "name": "angular-module-design",
+ "namespace": "@aj-geddes/useful-ai-prompts/angular-module-design",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/angular-module-design",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/angular-module-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

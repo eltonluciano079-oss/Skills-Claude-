@@ -1,0 +1,15 @@
+{
+ "id": "0b88d6ff-1287-495a-adfa-0810e9298716",
+ "name": "apple-health-fitness",
+ "namespace": "@majiayu000/claude-skill-registry/apple-health-fitness",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/apple-health-fitness",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/apple-health-fitness/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8ecb7de1-2b2d-4659-ba73-cea761256cbe",
+ "name": "database-migration",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/database-migration",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/database-migration",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/database-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dfd89f84-47ed-454d-9000-e71b93ef9cbb",
+ "name": "git.branch.manage",
+ "namespace": "@chrislyons/carbon-acx/git-branch-manage",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/shared/git-branch-manage",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/shared/git-branch-manage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f955b7d3-4115-4086-817b-b226cc021337",
+ "name": "iroh-p2p",
+ "namespace": "@plurigrid/asi/iroh-p2p",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/iroh-p2p",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/iroh-p2p/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

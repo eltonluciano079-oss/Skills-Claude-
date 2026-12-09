@@ -1,0 +1,15 @@
+{
+ "id": "56080b53-dfb4-4ca1-b65c-47b92883fb5b",
+ "name": "voice-podcast-kit",
+ "namespace": "@Hmbown/MiniMax-CLI/voice-podcast-kit",
+ "author": "Hmbown",
+ "license": "mit",
+ "repo": "Hmbown/MiniMax-CLI",
+ "source_url": "https://github.com/Hmbown/MiniMax-CLI/tree/main/skills/voice-podcast-kit",
+ "raw_url": "https://raw.githubusercontent.com/Hmbown/MiniMax-CLI/main/skills/voice-podcast-kit/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

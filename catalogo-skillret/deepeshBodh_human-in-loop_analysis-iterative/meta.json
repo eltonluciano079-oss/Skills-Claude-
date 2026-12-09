@@ -1,0 +1,15 @@
+{
+ "id": "b6c71bf1-87f0-4644-a132-a7c4e26cb0a2",
+ "name": "analysis-iterative",
+ "namespace": "@deepeshBodh/human-in-loop/analysis-iterative",
+ "author": "deepeshBodh",
+ "license": "mit",
+ "repo": "deepeshBodh/human-in-loop",
+ "source_url": "https://github.com/deepeshBodh/human-in-loop/tree/main/plugins/humaninloop/skills/analysis-iterative",
+ "raw_url": "https://raw.githubusercontent.com/deepeshBodh/human-in-loop/main/plugins/humaninloop/skills/analysis-iterative/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

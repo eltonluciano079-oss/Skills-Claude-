@@ -1,0 +1,15 @@
+{
+ "id": "79885ce3-dc66-4f90-b7f5-ef0113ae56e4",
+ "name": "hy-emacs",
+ "namespace": "@plurigrid/asi/hy-emacs",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/hy-emacs",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/hy-emacs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

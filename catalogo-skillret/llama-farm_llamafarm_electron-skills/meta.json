@@ -1,0 +1,15 @@
+{
+ "id": "f50b2100-d92f-4abd-916f-4d744d133df4",
+ "name": "electron-skills",
+ "namespace": "@llama-farm/llamafarm/electron-skills",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/electron-skills",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/electron-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "94772a5e-48f8-46b6-ad18-524255c6e293",
+ "name": "p5-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/p5-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/p5-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/p5-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

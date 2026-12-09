@@ -1,0 +1,15 @@
+{
+ "id": "becd01c6-3bc6-489b-9c0d-ccbe01e7c7bb",
+ "name": "alphafold",
+ "namespace": "@adaptyvbio/protein-design-skills/alphafold",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/alphafold",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/alphafold/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

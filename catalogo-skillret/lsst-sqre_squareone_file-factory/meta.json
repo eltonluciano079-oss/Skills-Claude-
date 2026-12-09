@@ -1,0 +1,15 @@
+{
+ "id": "70e93df3-d616-4c64-a5b3-62fff800ada2",
+ "name": "file-factory",
+ "namespace": "@lsst-sqre/squareone/file-factory",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/file-factory",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/file-factory/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

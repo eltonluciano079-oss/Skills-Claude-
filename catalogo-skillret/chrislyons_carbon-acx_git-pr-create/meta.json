@@ -1,0 +1,15 @@
+{
+ "id": "ee62eebc-0b5b-463d-bd16-1499aca9b8b1",
+ "name": "git.pr.create",
+ "namespace": "@chrislyons/carbon-acx/git-pr-create",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/shared/git-pr-create",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/shared/git-pr-create/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

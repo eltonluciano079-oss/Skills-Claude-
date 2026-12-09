@@ -1,0 +1,15 @@
+{
+ "id": "59ed3709-d1d3-407e-811c-237d021e209e",
+ "name": "social-media-analyzer",
+ "namespace": "@alirezarezvani/claude-code-skill-factory/social-media-analyzer",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-skill-factory",
+ "source_url": "https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills/social-media-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-skill-factory/dev/generated-skills/social-media-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

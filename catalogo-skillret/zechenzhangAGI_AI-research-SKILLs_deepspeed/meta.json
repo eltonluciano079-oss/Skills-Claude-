@@ -1,0 +1,15 @@
+{
+ "id": "16f1fe0d-90e7-4f77-a3e2-c90975537a0d",
+ "name": "deepspeed",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/deepspeed",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/08-distributed-training/deepspeed",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/08-distributed-training/deepspeed/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

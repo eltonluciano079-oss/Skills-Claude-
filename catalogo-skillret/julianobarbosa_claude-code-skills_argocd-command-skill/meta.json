@@ -1,0 +1,15 @@
+{
+ "id": "6cad7e1f-d54a-4350-8a88-2949eefca0f0",
+ "name": "ArgoCdCommand",
+ "namespace": "@julianobarbosa/claude-code-skills/argocd-command-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/argocd-command-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/argocd-command-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

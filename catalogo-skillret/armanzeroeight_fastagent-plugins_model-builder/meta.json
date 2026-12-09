@@ -1,0 +1,15 @@
+{
+ "id": "6c3bb112-094f-4613-8d5b-9956507963dc",
+ "name": "model-builder",
+ "namespace": "@armanzeroeight/fastagent-plugins/model-builder",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/dbt-toolkit/skills/model-builder",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/dbt-toolkit/skills/model-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

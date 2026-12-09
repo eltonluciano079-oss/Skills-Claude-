@@ -1,0 +1,15 @@
+{
+ "id": "5d265ca8-9802-4fb7-8642-6680b6afda30",
+ "name": "article-writer",
+ "namespace": "@ShunsukeHayashi/ppal-skill-library/article-writer",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/ppal-skill-library",
+ "source_url": "https://github.com/ShunsukeHayashi/ppal-skill-library/tree/main/content/article-writer",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/ppal-skill-library/main/content/article-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

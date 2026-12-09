@@ -1,0 +1,15 @@
+{
+ "id": "faa226d0-71f7-461f-8d31-7ec5ab9784f4",
+ "name": "file-issues",
+ "namespace": "@brazil-bench/pourpoise/file-issues",
+ "author": "brazil-bench",
+ "license": "apache-2.0",
+ "repo": "brazil-bench/pourpoise",
+ "source_url": "https://github.com/brazil-bench/pourpoise/tree/main/skills/file-issues",
+ "raw_url": "https://raw.githubusercontent.com/brazil-bench/pourpoise/main/skills/file-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

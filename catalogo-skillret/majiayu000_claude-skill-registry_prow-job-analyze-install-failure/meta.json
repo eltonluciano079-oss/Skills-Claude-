@@ -1,0 +1,15 @@
+{
+ "id": "09ea33f2-e1b5-4e1d-a729-abad72974688",
+ "name": "Prow Job Analyze Install Failure",
+ "namespace": "@majiayu000/claude-skill-registry/prow-job-analyze-install-failure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/prow-job-analyze-install-failure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/prow-job-analyze-install-failure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

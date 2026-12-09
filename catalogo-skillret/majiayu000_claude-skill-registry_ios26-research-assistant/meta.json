@@ -1,0 +1,15 @@
+{
+ "id": "cdf758a8-f33b-4091-8c0b-0d81f1ed91b9",
+ "name": "ios26-research-assistant",
+ "namespace": "@majiayu000/claude-skill-registry/ios26-research-assistant",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/ios26-research-assistant",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/ios26-research-assistant/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

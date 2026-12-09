@@ -1,0 +1,15 @@
+{
+ "id": "5fddf43a-ba86-4bd2-9cf7-dd09c61fc54d",
+ "name": "astro-content",
+ "namespace": "@nozomi-koborinai/koborin-ai/astro-content",
+ "author": "nozomi-koborinai",
+ "license": "mit",
+ "repo": "nozomi-koborinai/koborin-ai",
+ "source_url": "https://github.com/nozomi-koborinai/koborin-ai/tree/main/.claude/skills/astro-content",
+ "raw_url": "https://raw.githubusercontent.com/nozomi-koborinai/koborin-ai/main/.claude/skills/astro-content/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

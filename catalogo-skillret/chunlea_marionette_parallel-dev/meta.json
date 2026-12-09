@@ -1,0 +1,15 @@
+{
+ "id": "5d98b2c8-8802-4b78-ab1f-32554956450d",
+ "name": "parallel-dev",
+ "namespace": "@chunlea/marionette/parallel-dev",
+ "author": "chunlea",
+ "license": "mit",
+ "repo": "chunlea/marionette",
+ "source_url": "https://github.com/chunlea/marionette/tree/main/.claude/skills/parallel-dev",
+ "raw_url": "https://raw.githubusercontent.com/chunlea/marionette/main/.claude/skills/parallel-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

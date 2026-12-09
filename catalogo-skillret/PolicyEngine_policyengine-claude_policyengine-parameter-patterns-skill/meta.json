@@ -1,0 +1,15 @@
+{
+ "id": "714daaee-e230-4d91-a52b-a70cb3c56410",
+ "name": "policyengine-parameter-patterns",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-parameter-patterns-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/technical-patterns/policyengine-parameter-patterns-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/technical-patterns/policyengine-parameter-patterns-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

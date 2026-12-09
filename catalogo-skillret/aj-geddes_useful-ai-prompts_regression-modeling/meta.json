@@ -1,0 +1,15 @@
+{
+ "id": "6a5ddb88-4cb7-4d31-8c78-3d212ce8eb79",
+ "name": "Regression Modeling",
+ "namespace": "@aj-geddes/useful-ai-prompts/regression-modeling",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/regression-modeling",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/regression-modeling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

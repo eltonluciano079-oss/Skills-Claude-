@@ -1,0 +1,15 @@
+{
+ "id": "e8163475-14b8-462d-9a0a-422f8e35c7f7",
+ "name": "zero-trust-security",
+ "namespace": "@williamzujkowski/standards/zero-trust",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/security/zero-trust",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/security/zero-trust/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cacac0c9-dee9-469b-bf56-4aba09f39d23",
+ "name": "igniter",
+ "namespace": "@majiayu000/claude-skill-registry/igniter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/igniter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/igniter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

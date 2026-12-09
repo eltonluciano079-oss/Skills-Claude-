@@ -1,0 +1,15 @@
+{
+ "id": "918d5c3b-75fb-4ea7-9c65-74c1f325b829",
+ "name": "init",
+ "namespace": "@jero2rome/compounder/init",
+ "author": "jero2rome",
+ "license": "mit",
+ "repo": "jero2rome/compounder",
+ "source_url": "https://github.com/jero2rome/compounder/tree/main/skills/init",
+ "raw_url": "https://raw.githubusercontent.com/jero2rome/compounder/main/skills/init/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

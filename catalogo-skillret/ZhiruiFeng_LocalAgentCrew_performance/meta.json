@@ -1,0 +1,15 @@
+{
+ "id": "b82bdc12-dbfc-4d05-88b5-bfac32599b2a",
+ "name": "performance",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/performance",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/performance",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

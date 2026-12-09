@@ -1,0 +1,15 @@
+{
+ "id": "84c6e97a-d814-40f4-b7c6-558e778a5cdc",
+ "name": "cw-prose-writing",
+ "namespace": "@haowjy/creative-writing-skills/cw-prose-writing",
+ "author": "haowjy",
+ "license": "apache-2.0",
+ "repo": "haowjy/creative-writing-skills",
+ "source_url": "https://github.com/haowjy/creative-writing-skills/tree/main/creative-writing-skills/cw-prose-writing",
+ "raw_url": "https://raw.githubusercontent.com/haowjy/creative-writing-skills/main/creative-writing-skills/cw-prose-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

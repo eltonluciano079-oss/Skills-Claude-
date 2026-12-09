@@ -1,0 +1,15 @@
+{
+ "id": "46d9c151-0e03-4a93-b66d-c59e4e16e3a5",
+ "name": "remote-system-maintenance",
+ "namespace": "@majiayu000/claude-skill-registry/remote-system-maintenance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/remote-system-maintenance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/remote-system-maintenance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

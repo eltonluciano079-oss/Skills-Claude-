@@ -1,0 +1,15 @@
+{
+ "id": "5e8ffef5-4646-4624-9e4f-0458a68908dc",
+ "name": "worm",
+ "namespace": "@SimHacker/moollm/worm",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/worm",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/worm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

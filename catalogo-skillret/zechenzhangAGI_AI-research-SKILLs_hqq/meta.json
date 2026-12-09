@@ -1,0 +1,15 @@
+{
+ "id": "7e10e5c5-5045-4387-8d0b-3a397b4630f6",
+ "name": "hqq-quantization",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/hqq",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/10-optimization/hqq",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/10-optimization/hqq/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

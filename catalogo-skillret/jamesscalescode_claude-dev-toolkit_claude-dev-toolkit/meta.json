@@ -1,0 +1,15 @@
+{
+ "id": "f76db71c-7526-4962-90a2-b73474d8b5cd",
+ "name": "claude-dev-toolkit",
+ "namespace": "@jamesscalescode/claude-dev-toolkit/claude-dev-toolkit",
+ "author": "jamesscalescode",
+ "license": "mit",
+ "repo": "jamesscalescode/claude-dev-toolkit",
+ "source_url": "https://github.com/jamesscalescode/claude-dev-toolkit/tree/main/skills/claude-dev-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/jamesscalescode/claude-dev-toolkit/main/skills/claude-dev-toolkit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

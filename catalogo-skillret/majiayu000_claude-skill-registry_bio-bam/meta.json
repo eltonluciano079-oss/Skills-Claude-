@@ -1,0 +1,15 @@
+{
+ "id": "0806f62f-4acf-4afc-b045-2582f6552981",
+ "name": "bio-bam",
+ "namespace": "@majiayu000/claude-skill-registry/bio-bam",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/bio-bam",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/bio-bam/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

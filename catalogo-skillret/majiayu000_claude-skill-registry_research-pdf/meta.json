@@ -1,0 +1,15 @@
+{
+ "id": "ea373571-cab9-4162-a5e6-0770d440a764",
+ "name": "research-pdf",
+ "namespace": "@majiayu000/claude-skill-registry/research-pdf",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/research-pdf",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/research-pdf/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8e2ea1bf-9e2c-4997-93ab-ba2a6adde7f1",
+ "name": "review-mr",
+ "namespace": "@zbruhnke/claude-code-starter/review-mr",
+ "author": "zbruhnke",
+ "license": "mit",
+ "repo": "zbruhnke/claude-code-starter",
+ "source_url": "https://github.com/zbruhnke/claude-code-starter/tree/main/.claude/skills/review-mr",
+ "raw_url": "https://raw.githubusercontent.com/zbruhnke/claude-code-starter/main/.claude/skills/review-mr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "91823ed1-b996-4557-a92c-f5901dda723b",
+ "name": "tailwindcss-accessibility",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/tailwindcss-accessibility",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/tailwindcss-master/skills/tailwindcss-accessibility",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/tailwindcss-master/skills/tailwindcss-accessibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

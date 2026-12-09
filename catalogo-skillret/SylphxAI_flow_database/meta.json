@@ -1,0 +1,15 @@
+{
+ "id": "14c3d299-3240-4f3a-9f22-6f73ed5c0f1c",
+ "name": "database",
+ "namespace": "@SylphxAI/flow/database",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/database",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

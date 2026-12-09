@@ -1,0 +1,15 @@
+{
+ "id": "4818d2fa-c7a6-4c8b-b86d-4e0aefca49e9",
+ "name": "Active Directory Attacks",
+ "namespace": "@zebbern/claude-code-guide/active-directory-attacks",
+ "author": "zebbern",
+ "license": "mit",
+ "repo": "zebbern/claude-code-guide",
+ "source_url": "https://github.com/zebbern/claude-code-guide/tree/main/skills/active-directory-attacks",
+ "raw_url": "https://raw.githubusercontent.com/zebbern/claude-code-guide/main/skills/active-directory-attacks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

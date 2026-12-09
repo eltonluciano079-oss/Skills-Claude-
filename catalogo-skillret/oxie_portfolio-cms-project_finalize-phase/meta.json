@@ -1,0 +1,15 @@
+{
+ "id": "74ca8ef9-0caa-4dbc-ba56-9fb17ef85368",
+ "name": "finalize-phase",
+ "namespace": "@oxie/portfolio-cms-project/finalize-phase",
+ "author": "oxie",
+ "license": "mit",
+ "repo": "oxie/portfolio-cms-project",
+ "source_url": "https://github.com/oxie/portfolio-cms-project/tree/main/.claude/skills/finalize-phase",
+ "raw_url": "https://raw.githubusercontent.com/oxie/portfolio-cms-project/main/.claude/skills/finalize-phase/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

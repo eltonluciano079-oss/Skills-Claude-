@@ -1,0 +1,15 @@
+{
+ "id": "e3786c07-6bec-4fbd-a489-9a6eba5c8e8f",
+ "name": "mobile-app-debugging",
+ "namespace": "@secondsky/claude-skills/mobile-app-debugging",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/mobile-app-debugging/skills/mobile-app-debugging",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/mobile-app-debugging/skills/mobile-app-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

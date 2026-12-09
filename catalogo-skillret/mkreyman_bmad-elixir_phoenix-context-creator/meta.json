@@ -1,0 +1,15 @@
+{
+ "id": "24e81ede-ea6c-412f-9baf-aba52895d798",
+ "name": "phoenix-context-creator",
+ "namespace": "@mkreyman/bmad-elixir/phoenix-context-creator",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/phoenix-context-creator",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/phoenix-context-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

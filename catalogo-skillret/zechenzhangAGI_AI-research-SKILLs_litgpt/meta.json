@@ -1,0 +1,15 @@
+{
+ "id": "ac3b80ec-acba-42fa-8399-4a0fbcfc1b57",
+ "name": "implementing-llms-litgpt",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/litgpt",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/01-model-architecture/litgpt",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/01-model-architecture/litgpt/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

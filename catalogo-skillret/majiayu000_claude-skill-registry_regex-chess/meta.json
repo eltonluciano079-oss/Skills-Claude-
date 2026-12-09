@@ -1,0 +1,15 @@
+{
+ "id": "230ac4e9-0c7a-4401-b197-a8c11f82c327",
+ "name": "regex-chess",
+ "namespace": "@majiayu000/claude-skill-registry/regex-chess",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/regex-chess",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/regex-chess/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

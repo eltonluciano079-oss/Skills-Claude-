@@ -1,0 +1,15 @@
+{
+ "id": "327ea1cf-46a2-4eb2-a7bb-01e41b66b3cc",
+ "name": "product-analytics",
+ "namespace": "@majiayu000/claude-arsenal/product-analytics",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/product-analytics",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/product-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

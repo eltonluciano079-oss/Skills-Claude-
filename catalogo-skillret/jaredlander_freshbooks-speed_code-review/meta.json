@@ -1,0 +1,15 @@
+{
+ "id": "a2f33a3e-1b93-480e-bd6c-f7e14077ebfe",
+ "name": "code-review",
+ "namespace": "@jaredlander/freshbooks-speed/code-review",
+ "author": "jaredlander",
+ "license": "mit",
+ "repo": "jaredlander/freshbooks-speed",
+ "source_url": "https://github.com/jaredlander/freshbooks-speed/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/jaredlander/freshbooks-speed/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

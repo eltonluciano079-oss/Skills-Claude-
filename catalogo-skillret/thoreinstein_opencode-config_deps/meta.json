@@ -1,0 +1,15 @@
+{
+ "id": "4df00371-1945-47c1-b3dc-a57212e601e5",
+ "name": "deps",
+ "namespace": "@thoreinstein/opencode-config/deps",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/deps",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/deps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

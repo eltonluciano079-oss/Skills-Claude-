@@ -1,0 +1,15 @@
+{
+ "id": "05589602-2724-46e2-b67f-b167775eb4e4",
+ "name": "trakt",
+ "namespace": "@clawdbot/skills/trakt",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mjrussell/trakt",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mjrussell/trakt/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

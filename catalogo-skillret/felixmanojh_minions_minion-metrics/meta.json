@@ -1,0 +1,15 @@
+{
+ "id": "63082319-6772-4952-bf3d-823ab3fd1c1b",
+ "name": "minion-metrics",
+ "namespace": "@felixmanojh/minions/minion-metrics",
+ "author": "felixmanojh",
+ "license": "mit",
+ "repo": "felixmanojh/minions",
+ "source_url": "https://github.com/felixmanojh/minions/tree/main/skills/minion-metrics",
+ "raw_url": "https://raw.githubusercontent.com/felixmanojh/minions/main/skills/minion-metrics/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

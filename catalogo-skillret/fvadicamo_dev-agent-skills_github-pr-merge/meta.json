@@ -1,0 +1,15 @@
+{
+ "id": "84f27047-5cf6-4e01-b1ee-86448d72f599",
+ "name": "github-pr-merge",
+ "namespace": "@fvadicamo/dev-agent-skills/github-pr-merge",
+ "author": "fvadicamo",
+ "license": "mit",
+ "repo": "fvadicamo/dev-agent-skills",
+ "source_url": "https://github.com/fvadicamo/dev-agent-skills/tree/main/skills/github-pr-merge",
+ "raw_url": "https://raw.githubusercontent.com/fvadicamo/dev-agent-skills/main/skills/github-pr-merge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

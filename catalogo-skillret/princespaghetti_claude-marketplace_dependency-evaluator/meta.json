@@ -1,0 +1,15 @@
+{
+ "id": "222196ce-2942-4aa8-bebf-d262954ec423",
+ "name": "dependency-evaluator",
+ "namespace": "@princespaghetti/claude-marketplace/dependency-evaluator",
+ "author": "princespaghetti",
+ "license": "mit",
+ "repo": "princespaghetti/claude-marketplace",
+ "source_url": "https://github.com/princespaghetti/claude-marketplace/tree/main/learnfrompast/skills/dependency-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/princespaghetti/claude-marketplace/main/learnfrompast/skills/dependency-evaluator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

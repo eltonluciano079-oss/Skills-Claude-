@@ -1,0 +1,15 @@
+{
+ "id": "614faf4c-173f-4475-a10d-3f9f284d219a",
+ "name": "dbt-core",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/dbt-core",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/dbt-core",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/dbt-core/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7b51bf0c-6c5d-44f9-90d9-3528b58fcf64",
+ "name": "axolotl-config-management",
+ "namespace": "@tzervas/axolotl-rs/axolotl-config-management",
+ "author": "tzervas",
+ "license": "mit",
+ "repo": "tzervas/axolotl-rs",
+ "source_url": "https://github.com/tzervas/axolotl-rs/tree/main/.github/skills/axolotl-config-management",
+ "raw_url": "https://raw.githubusercontent.com/tzervas/axolotl-rs/main/.github/skills/axolotl-config-management/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

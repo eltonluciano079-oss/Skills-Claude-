@@ -68,3 +68,7 @@ servidor MCP do Serena, CLI ccusage, CLI browser-use e goose CLI.
 1. Crie `<categoria>/<nome>/SKILL.md` com `name` e `description`; comece a descrição com a área (`Área: Design.`).
 2. Traga junto a licença da origem, se for de terceiros, e acrescente uma linha na tabela acima.
 3. Categoria nova é só uma pasta nova: o `install.sh` lê todas.
+
+## Catálogo SkillRet (`catalogo-skillret/`)
+
+17.810 skills do dataset público `ThakiCloud/SKILLRET` (MIT e Apache-2.0). Não são instaladas por padrão. Veja `catalogo-skillret/LEIA-ME.md` e o índice `catalogo-skillret/INDICE.csv`.

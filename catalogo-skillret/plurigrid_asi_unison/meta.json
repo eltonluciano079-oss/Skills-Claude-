@@ -1,0 +1,15 @@
+{
+ "id": "f5ae1472-1875-462c-bc04-b029bf696fcb",
+ "name": "unison",
+ "namespace": "@plurigrid/asi/unison",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/unison",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/unison/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

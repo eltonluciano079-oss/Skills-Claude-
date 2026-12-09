@@ -1,0 +1,15 @@
+{
+ "id": "654e11c2-e752-42e3-a136-5c87b7ccd97d",
+ "name": "domain-management",
+ "namespace": "@sgcarstrends/sgcarstrends/domain-management",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/domain-management",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/domain-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

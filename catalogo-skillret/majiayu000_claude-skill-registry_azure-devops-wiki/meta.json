@@ -1,0 +1,15 @@
+{
+ "id": "ee8eed53-a0df-4922-a361-6a5a3af00937",
+ "name": "azure-devops-wiki",
+ "namespace": "@majiayu000/claude-skill-registry/azure-devops-wiki",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/azure-devops-wiki",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/azure-devops-wiki/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

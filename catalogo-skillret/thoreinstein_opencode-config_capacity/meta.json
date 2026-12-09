@@ -1,0 +1,15 @@
+{
+ "id": "256c2ac7-87f7-4267-baa3-491aed18e170",
+ "name": "capacity",
+ "namespace": "@thoreinstein/opencode-config/capacity",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/capacity",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/capacity/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

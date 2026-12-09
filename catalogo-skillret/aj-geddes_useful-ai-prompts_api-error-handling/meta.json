@@ -1,0 +1,15 @@
+{
+ "id": "aa19c530-8a4c-4d64-a30f-1978d6255b4c",
+ "name": "api-error-handling",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-error-handling",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-error-handling",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a10a3d4c-3d9f-4e95-b243-aa3a74643512",
+ "name": "bch-development",
+ "namespace": "@hiromaily/go-crypto-wallet/bch-development",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/bch-development",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/bch-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

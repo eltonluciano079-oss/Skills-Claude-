@@ -1,0 +1,15 @@
+{
+ "id": "019fc0bd-d749-4f17-82dc-b30a79235a06",
+ "name": "eslint-rules",
+ "namespace": "@majiayu000/claude-skill-registry/eslint-rules",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/eslint-rules",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/eslint-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

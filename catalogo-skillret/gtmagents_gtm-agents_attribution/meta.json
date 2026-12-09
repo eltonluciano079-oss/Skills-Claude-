@@ -1,0 +1,15 @@
+{
+ "id": "07bf4132-d664-4e65-bb5d-d221301ef65b",
+ "name": "attribution",
+ "namespace": "@gtmagents/gtm-agents/attribution",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/partner-co-marketing-orchestration/skills/attribution",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/partner-co-marketing-orchestration/skills/attribution/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

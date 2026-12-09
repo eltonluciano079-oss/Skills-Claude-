@@ -1,0 +1,15 @@
+{
+ "id": "cfe5bfa6-5a8e-4217-8549-385aa7b70deb",
+ "name": "setup",
+ "namespace": "@melodic-software/claude-code-plugins/setup",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/git/skills/setup",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/git/skills/setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

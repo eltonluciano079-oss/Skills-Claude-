@@ -1,0 +1,15 @@
+{
+ "id": "2662a119-84b1-4bcc-be8b-2097e789be57",
+ "name": "spec-builder",
+ "namespace": "@ngocp-0847/agent-kit/spec-builder",
+ "author": "ngocp-0847",
+ "license": "mit",
+ "repo": "ngocp-0847/agent-kit",
+ "source_url": "https://github.com/ngocp-0847/agent-kit/tree/master/templates/skills/spec-builder",
+ "raw_url": "https://raw.githubusercontent.com/ngocp-0847/agent-kit/master/templates/skills/spec-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

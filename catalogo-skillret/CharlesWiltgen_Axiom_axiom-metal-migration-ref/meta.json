@@ -1,0 +1,15 @@
+{
+ "id": "44c2898d-1e2e-4427-9110-c98b26c53bff",
+ "name": "axiom-metal-migration-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-metal-migration-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-metal-migration-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-metal-migration-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

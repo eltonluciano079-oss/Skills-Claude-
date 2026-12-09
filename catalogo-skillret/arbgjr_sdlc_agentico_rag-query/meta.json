@@ -1,0 +1,15 @@
+{
+ "id": "f72f12fc-175a-4ea7-a46c-983f44322ec8",
+ "name": "rag-query",
+ "namespace": "@arbgjr/sdlc_agentico/rag-query",
+ "author": "arbgjr",
+ "license": "mit",
+ "repo": "arbgjr/sdlc_agentico",
+ "source_url": "https://github.com/arbgjr/sdlc_agentico/tree/main/.claude/skills/rag-query",
+ "raw_url": "https://raw.githubusercontent.com/arbgjr/sdlc_agentico/main/.claude/skills/rag-query/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

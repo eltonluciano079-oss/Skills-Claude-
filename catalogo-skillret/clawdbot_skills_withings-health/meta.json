@@ -1,0 +1,15 @@
+{
+ "id": "2f19f96a-dc6f-43a6-95c9-d06d818d1a3c",
+ "name": "withings-health",
+ "namespace": "@clawdbot/skills/withings-health",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/hisxo/withings-health",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/hisxo/withings-health/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

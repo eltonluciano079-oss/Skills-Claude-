@@ -1,0 +1,15 @@
+{
+ "id": "444dbcd7-1838-4025-90cd-2362bd0a58e6",
+ "name": "zig-best-practices",
+ "namespace": "@0xBigBoss/claude-code/zig-best-practices",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/zig-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/zig-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

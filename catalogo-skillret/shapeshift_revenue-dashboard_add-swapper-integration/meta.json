@@ -1,0 +1,15 @@
+{
+ "id": "f965bae9-554a-4760-b696-cec90be0cc46",
+ "name": "add-swapper-integration",
+ "namespace": "@shapeshift/revenue-dashboard/add-swapper-integration",
+ "author": "shapeshift",
+ "license": "mit",
+ "repo": "shapeshift/revenue-dashboard",
+ "source_url": "https://github.com/shapeshift/revenue-dashboard/tree/main/.claude/skills/add-swapper-integration",
+ "raw_url": "https://raw.githubusercontent.com/shapeshift/revenue-dashboard/main/.claude/skills/add-swapper-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

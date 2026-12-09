@@ -1,0 +1,15 @@
+{
+ "id": "ff508ca6-8a83-4a8c-b946-0afeccf22c51",
+ "name": "effect-patterns-platform-getting-started",
+ "namespace": "@PaulJPhilp/EffectPatterns/effect-patterns-platform-getting-started",
+ "author": "PaulJPhilp",
+ "license": "mit",
+ "repo": "PaulJPhilp/EffectPatterns",
+ "source_url": "https://github.com/PaulJPhilp/EffectPatterns/tree/main/config/.claude-plugin/plugins/effect-patterns/skills/effect-patterns-platform-getting-started",
+ "raw_url": "https://raw.githubusercontent.com/PaulJPhilp/EffectPatterns/main/config/.claude-plugin/plugins/effect-patterns/skills/effect-patterns-platform-getting-started/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

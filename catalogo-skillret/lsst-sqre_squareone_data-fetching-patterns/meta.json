@@ -1,0 +1,15 @@
+{
+ "id": "5d702c9f-5ecd-44ef-a8db-ba768a16f949",
+ "name": "data-fetching-patterns",
+ "namespace": "@lsst-sqre/squareone/data-fetching-patterns",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/data-fetching-patterns",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/data-fetching-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

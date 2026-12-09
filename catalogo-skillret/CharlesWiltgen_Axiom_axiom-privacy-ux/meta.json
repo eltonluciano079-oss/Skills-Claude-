@@ -1,0 +1,15 @@
+{
+ "id": "d694f8fe-f3c7-4da8-b8d7-a2244580065a",
+ "name": "axiom-privacy-ux",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-privacy-ux",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-privacy-ux",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-privacy-ux/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "mobile"
+}

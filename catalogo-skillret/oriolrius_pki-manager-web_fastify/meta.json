@@ -1,0 +1,15 @@
+{
+ "id": "29f7e673-7f96-4584-85ab-face97bd8fa0",
+ "name": "Fastify",
+ "namespace": "@oriolrius/pki-manager-web/fastify",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/fastify",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/fastify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

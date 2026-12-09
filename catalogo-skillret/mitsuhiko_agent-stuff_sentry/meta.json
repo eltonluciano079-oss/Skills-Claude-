@@ -1,0 +1,15 @@
+{
+ "id": "9f53b2da-ad2b-4fae-9bff-3c100d08f29f",
+ "name": "sentry",
+ "namespace": "@mitsuhiko/agent-stuff/sentry",
+ "author": "mitsuhiko",
+ "license": "apache-2.0",
+ "repo": "mitsuhiko/agent-stuff",
+ "source_url": "https://github.com/mitsuhiko/agent-stuff/tree/main/skills/sentry",
+ "raw_url": "https://raw.githubusercontent.com/mitsuhiko/agent-stuff/main/skills/sentry/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

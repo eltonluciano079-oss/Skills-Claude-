@@ -1,0 +1,15 @@
+{
+ "id": "db42d8e9-fec3-40a9-8ffe-d13d7b0fe4c4",
+ "name": "add-vault-note",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/add-vault-note",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/add-vault-note",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/add-vault-note/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

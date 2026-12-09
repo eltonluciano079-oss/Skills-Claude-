@@ -1,0 +1,15 @@
+{
+ "id": "8af81403-b844-44fe-8244-477bf9e30d9a",
+ "name": "github-summary",
+ "namespace": "@gokhanarkan/claude-github-summary/SKILL.md",
+ "author": "gokhanarkan",
+ "license": "mit",
+ "repo": "gokhanarkan/claude-github-summary",
+ "source_url": "https://github.com/gokhanarkan/claude-github-summary/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/gokhanarkan/claude-github-summary/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

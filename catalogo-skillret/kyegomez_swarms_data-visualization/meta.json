@@ -1,0 +1,15 @@
+{
+ "id": "48f2b7fe-3610-43a4-94a6-eef692bab3b6",
+ "name": "data-visualization",
+ "namespace": "@kyegomez/swarms/data-visualization",
+ "author": "kyegomez",
+ "license": "apache-2.0",
+ "repo": "kyegomez/swarms",
+ "source_url": "https://github.com/kyegomez/swarms/tree/master/examples/single_agent/agent_skill_examples/data-visualization",
+ "raw_url": "https://raw.githubusercontent.com/kyegomez/swarms/master/examples/single_agent/agent_skill_examples/data-visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

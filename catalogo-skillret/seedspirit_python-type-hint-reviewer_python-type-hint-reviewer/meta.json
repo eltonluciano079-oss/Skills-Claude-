@@ -1,0 +1,15 @@
+{
+ "id": "9cf1d218-e195-4246-983f-aaa62e1afae4",
+ "name": "Python Type Hint Reviewer",
+ "namespace": "@seedspirit/python-type-hint-reviewer/python-type-hint-reviewer",
+ "author": "seedspirit",
+ "license": "mit",
+ "repo": "seedspirit/python-type-hint-reviewer",
+ "source_url": "https://github.com/seedspirit/python-type-hint-reviewer/tree/main/skills/python-type-hint-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/seedspirit/python-type-hint-reviewer/main/skills/python-type-hint-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

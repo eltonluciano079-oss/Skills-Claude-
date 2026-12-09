@@ -1,0 +1,15 @@
+{
+ "id": "5aa5ac75-c6c2-4c7f-859a-da72001dd31e",
+ "name": "yanex-experiment-tracking",
+ "namespace": "@rueckstiess/yanex/claude-skill",
+ "author": "rueckstiess",
+ "license": "mit",
+ "repo": "rueckstiess/yanex",
+ "source_url": "https://github.com/rueckstiess/yanex/tree/main/yanex/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/rueckstiess/yanex/main/yanex/claude-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

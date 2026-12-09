@@ -1,0 +1,15 @@
+{
+ "id": "397332ec-6fdb-46e8-910d-b594f1f3e2bd",
+ "name": "manage-solution-outline",
+ "namespace": "@majiayu000/claude-skill-registry/manage-solution-outline",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/manage-solution-outline",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/manage-solution-outline/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

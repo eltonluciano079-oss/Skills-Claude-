@@ -1,0 +1,15 @@
+{
+ "id": "9a4f5b3f-7666-4b0e-8d69-69ae0b0aa829",
+ "name": "execute",
+ "namespace": "@eaasxt/Farmhand/execute",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/execute",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/execute/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

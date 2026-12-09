@@ -1,0 +1,15 @@
+{
+ "id": "932c336c-9378-49a2-9791-2c2feb15ccdc",
+ "name": "product-management",
+ "namespace": "@travisjneuman/.claude/product-management",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/product-management",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/product-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

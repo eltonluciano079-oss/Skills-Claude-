@@ -1,0 +1,15 @@
+{
+ "id": "49074967-5826-4831-a716-ff3f3331e46e",
+ "name": "data-export-formats",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/data-export-formats",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/data-export-formats",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/data-export-formats/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

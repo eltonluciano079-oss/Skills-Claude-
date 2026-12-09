@@ -1,0 +1,15 @@
+{
+ "id": "e2ddb7fb-f301-44cf-b85c-d95f5d4492b9",
+ "name": "skill-neovim-research",
+ "namespace": "@majiayu000/claude-skill-registry/skill-neovim-research",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/skill-neovim-research",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/skill-neovim-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

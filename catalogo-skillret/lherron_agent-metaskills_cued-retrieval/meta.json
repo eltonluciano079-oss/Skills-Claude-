@@ -1,0 +1,15 @@
+{
+ "id": "9b1c51dd-c28a-4bf5-be2a-8809fa0bd150",
+ "name": "cued-retrieval",
+ "namespace": "@lherron/agent-metaskills/cued-retrieval",
+ "author": "lherron",
+ "license": "mit",
+ "repo": "lherron/agent-metaskills",
+ "source_url": "https://github.com/lherron/agent-metaskills/tree/main/skills/cued-retrieval",
+ "raw_url": "https://raw.githubusercontent.com/lherron/agent-metaskills/main/skills/cued-retrieval/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4d02fb24-2a90-422d-9c62-4657e6221190",
+ "name": "skill-hunter",
+ "namespace": "@zenobi-us/dotfiles/skill-hunter",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/skill-development/skill-hunter",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/skill-development/skill-hunter/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

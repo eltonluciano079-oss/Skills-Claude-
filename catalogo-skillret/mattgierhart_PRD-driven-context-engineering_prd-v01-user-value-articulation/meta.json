@@ -1,0 +1,15 @@
+{
+ "id": "e8b37214-1608-472b-8b4f-8908f0853cbf",
+ "name": "prd-v01-user-value-articulation",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v01-user-value-articulation",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v01-user-value-articulation",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v01-user-value-articulation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

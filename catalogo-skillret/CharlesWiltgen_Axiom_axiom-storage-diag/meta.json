@@ -1,0 +1,15 @@
+{
+ "id": "52a70678-4a18-4d3e-949c-bb74a126c059",
+ "name": "axiom-storage-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-storage-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-storage-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-storage-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "systems"
+}

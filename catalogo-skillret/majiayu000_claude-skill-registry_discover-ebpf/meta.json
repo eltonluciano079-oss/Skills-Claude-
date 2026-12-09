@@ -1,0 +1,15 @@
+{
+ "id": "5e2f582f-546e-4a25-af22-3c3ac167c0a5",
+ "name": "discover-ebpf",
+ "namespace": "@majiayu000/claude-skill-registry/discover-ebpf",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/discover-ebpf",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/discover-ebpf/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "systems"
+}

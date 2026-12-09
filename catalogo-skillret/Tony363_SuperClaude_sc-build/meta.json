@@ -1,0 +1,15 @@
+{
+ "id": "4cb1684b-1c80-48c6-b73b-e84726b86607",
+ "name": "sc-build",
+ "namespace": "@Tony363/SuperClaude/sc-build",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/sc-build",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/sc-build/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

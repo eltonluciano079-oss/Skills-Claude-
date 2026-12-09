@@ -1,0 +1,15 @@
+{
+ "id": "bc3761e9-0d56-4c15-bba6-3c44e6feb224",
+ "name": "harshit-rules",
+ "namespace": "@QuantumByteStudios/FlatFile-Blog/harshit-rules",
+ "author": "QuantumByteStudios",
+ "license": "mit",
+ "repo": "QuantumByteStudios/FlatFile-Blog",
+ "source_url": "https://github.com/QuantumByteStudios/FlatFile-Blog/tree/main/.cursor/skills/harshit-rules",
+ "raw_url": "https://raw.githubusercontent.com/QuantumByteStudios/FlatFile-Blog/main/.cursor/skills/harshit-rules/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

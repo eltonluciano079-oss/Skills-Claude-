@@ -1,0 +1,15 @@
+{
+ "id": "20a9f161-3a8d-42ba-a444-564376e97ccd",
+ "name": "ctx:researcher",
+ "namespace": "@Shakes-tzd/contextune/researcher",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/skills/researcher",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/skills/researcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

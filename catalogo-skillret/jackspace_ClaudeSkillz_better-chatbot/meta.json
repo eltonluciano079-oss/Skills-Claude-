@@ -1,0 +1,15 @@
+{
+ "id": "4c69fa98-63e1-4b6d-ad47-79dea90daa07",
+ "name": "better-chatbot",
+ "namespace": "@jackspace/ClaudeSkillz/better-chatbot",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/better-chatbot",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/better-chatbot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

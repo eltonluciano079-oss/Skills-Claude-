@@ -1,0 +1,15 @@
+{
+ "id": "e4b29d68-3ec8-44db-bbed-ef415f240bd0",
+ "name": "architecture",
+ "namespace": "@Cantara/lib-electronic-components/architecture",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/architecture",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8eb4ecd7-c61e-40d0-90ef-e4b7d52148bc",
+ "name": "book-sft-pipeline",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/book-sft-pipeline",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/examples/book-sft-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/examples/book-sft-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

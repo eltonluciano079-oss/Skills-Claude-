@@ -1,0 +1,15 @@
+{
+ "id": "c89263f3-be04-40c3-8514-eb45a16b6734",
+ "name": "prowler-ui",
+ "namespace": "@prowler-cloud/prowler/prowler-ui",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/prowler-ui",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/prowler-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

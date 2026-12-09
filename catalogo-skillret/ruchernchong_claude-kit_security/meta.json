@@ -1,0 +1,15 @@
+{
+ "id": "c4c8621c-52df-4e81-87f8-4bcdab4fd2a3",
+ "name": "security",
+ "namespace": "@ruchernchong/claude-kit/security",
+ "author": "ruchernchong",
+ "license": "mit",
+ "repo": "ruchernchong/claude-kit",
+ "source_url": "https://github.com/ruchernchong/claude-kit/tree/main/skills/security",
+ "raw_url": "https://raw.githubusercontent.com/ruchernchong/claude-kit/main/skills/security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

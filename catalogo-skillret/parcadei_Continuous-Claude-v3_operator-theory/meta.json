@@ -1,0 +1,15 @@
+{
+ "id": "78ed12ee-d661-4219-9cdc-75436b82d3ad",
+ "name": "operator-theory",
+ "namespace": "@parcadei/Continuous-Claude-v3/operator-theory",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/functional-analysis/operator-theory",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/functional-analysis/operator-theory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9666fa39-5b8d-43bf-adcc-496d1a5c8ad7",
+ "name": "skill-claude-code-scheduler",
+ "namespace": "@dnvriend/claude-code-scheduler/claude-code-scheduler",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/claude-code-scheduler",
+ "source_url": "https://github.com/dnvriend/claude-code-scheduler/tree/main/plugins/claude-code-scheduler/skills/claude-code-scheduler",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/claude-code-scheduler/main/plugins/claude-code-scheduler/skills/claude-code-scheduler/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

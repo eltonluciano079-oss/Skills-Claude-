@@ -1,0 +1,15 @@
+{
+ "id": "9214e54a-c0a2-4a8b-a977-1933c3ab3e10",
+ "name": "prowler-changelog",
+ "namespace": "@prowler-cloud/prowler/prowler-changelog",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/prowler-changelog",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/prowler-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

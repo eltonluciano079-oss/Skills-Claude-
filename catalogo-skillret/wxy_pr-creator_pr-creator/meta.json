@@ -1,0 +1,15 @@
+{
+ "id": "6396afbd-a775-42ec-bff0-49012c5d2ef0",
+ "name": "pr-creator",
+ "namespace": "@wxy/pr-creator/pr-creator",
+ "author": "wxy",
+ "license": "mit",
+ "repo": "wxy/pr-creator",
+ "source_url": "https://github.com/wxy/pr-creator/tree/master/skills/pr-creator",
+ "raw_url": "https://raw.githubusercontent.com/wxy/pr-creator/master/skills/pr-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

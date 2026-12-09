@@ -1,0 +1,15 @@
+{
+ "id": "04e19060-74ca-4e1d-bc44-07ce98845882",
+ "name": "n8n-automation",
+ "namespace": "@majiayu000/claude-skill-registry/n8n-automation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/n8n-automation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/n8n-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

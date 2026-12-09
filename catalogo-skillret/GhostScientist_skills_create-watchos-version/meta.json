@@ -1,0 +1,15 @@
+{
+ "id": "b1f16b0e-d9d7-43c8-aa23-2bda77a59287",
+ "name": "create-watchos-version",
+ "namespace": "@GhostScientist/skills/create-watchos-version",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/skills/create-watchos-version",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/skills/create-watchos-version/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "mobile"
+}

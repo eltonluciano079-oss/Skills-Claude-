@@ -1,0 +1,15 @@
+{
+ "id": "076f1b01-e7d5-4d4f-8446-84c8f3377c90",
+ "name": "devkit-knowledge",
+ "namespace": "@benshapyro/cadre-devkit-claude/devkit-knowledge",
+ "author": "benshapyro",
+ "license": "mit",
+ "repo": "benshapyro/cadre-devkit-claude",
+ "source_url": "https://github.com/benshapyro/cadre-devkit-claude/tree/main/skills/devkit-knowledge",
+ "raw_url": "https://raw.githubusercontent.com/benshapyro/cadre-devkit-claude/main/skills/devkit-knowledge/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

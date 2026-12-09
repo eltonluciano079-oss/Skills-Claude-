@@ -1,0 +1,15 @@
+{
+ "id": "7e3c6d95-846f-4548-b650-cffa10e079bc",
+ "name": "developer-onboarding",
+ "namespace": "@aj-geddes/useful-ai-prompts/developer-onboarding",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/developer-onboarding",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/developer-onboarding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

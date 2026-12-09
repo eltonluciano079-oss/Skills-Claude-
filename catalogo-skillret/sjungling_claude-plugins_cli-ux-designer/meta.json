@@ -1,0 +1,15 @@
+{
+ "id": "f44c96a4-c6a5-4ddf-a630-c52dc9552803",
+ "name": "cli-ux-designer",
+ "namespace": "@sjungling/claude-plugins/cli-ux-designer",
+ "author": "sjungling",
+ "license": "mit",
+ "repo": "sjungling/claude-plugins",
+ "source_url": "https://github.com/sjungling/claude-plugins/tree/main/plugins/cli-developer/skills/cli-ux-designer",
+ "raw_url": "https://raw.githubusercontent.com/sjungling/claude-plugins/main/plugins/cli-developer/skills/cli-ux-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

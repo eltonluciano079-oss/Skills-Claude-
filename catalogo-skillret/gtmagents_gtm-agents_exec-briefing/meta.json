@@ -1,0 +1,15 @@
+{
+ "id": "fc27d78d-9073-408b-a1db-d82d278e6299",
+ "name": "exec-briefing",
+ "namespace": "@gtmagents/gtm-agents/exec-briefing",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/account-management/skills/exec-briefing",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/account-management/skills/exec-briefing/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

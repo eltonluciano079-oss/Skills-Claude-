@@ -1,0 +1,15 @@
+{
+ "id": "8155bb76-2294-4122-a6fa-316f85d720c4",
+ "name": "auth-system-setup",
+ "namespace": "@TerminalSkills/skills/auth-system-setup",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/auth-system-setup",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/auth-system-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "04fd6441-a338-4532-94e1-8a60d5983679",
+ "name": "documenting-with-audit",
+ "namespace": "@majiayu000/claude-skill-registry/documenting-with-audit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/documenting-with-audit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/documenting-with-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

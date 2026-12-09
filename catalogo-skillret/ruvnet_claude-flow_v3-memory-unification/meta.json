@@ -1,0 +1,15 @@
+{
+ "id": "3cfa0cee-a0c4-4883-b69c-063c5ba480b6",
+ "name": "V3 Memory Unification",
+ "namespace": "@ruvnet/claude-flow/v3-memory-unification",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/cli/.claude/skills/v3-memory-unification",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/cli/.claude/skills/v3-memory-unification/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

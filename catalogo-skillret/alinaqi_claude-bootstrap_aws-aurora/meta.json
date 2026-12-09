@@ -1,0 +1,15 @@
+{
+ "id": "532f9cd6-bf31-43b2-ac5f-31b061903f66",
+ "name": "aws-aurora",
+ "namespace": "@alinaqi/claude-bootstrap/aws-aurora",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/aws-aurora",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/aws-aurora/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

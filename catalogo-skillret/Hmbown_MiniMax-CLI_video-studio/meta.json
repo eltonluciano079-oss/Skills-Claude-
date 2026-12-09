@@ -1,0 +1,15 @@
+{
+ "id": "36d0275f-b429-4f79-9d44-b546ffba5f81",
+ "name": "video-studio",
+ "namespace": "@Hmbown/MiniMax-CLI/video-studio",
+ "author": "Hmbown",
+ "license": "mit",
+ "repo": "Hmbown/MiniMax-CLI",
+ "source_url": "https://github.com/Hmbown/MiniMax-CLI/tree/main/skills/video-studio",
+ "raw_url": "https://raw.githubusercontent.com/Hmbown/MiniMax-CLI/main/skills/video-studio/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

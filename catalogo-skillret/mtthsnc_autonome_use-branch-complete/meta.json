@@ -1,0 +1,15 @@
+{
+ "id": "c34e8d8d-378b-41ff-b698-23b226142b9d",
+ "name": "use-branch-complete",
+ "namespace": "@mtthsnc/autonome/use-branch-complete",
+ "author": "mtthsnc",
+ "license": "mit",
+ "repo": "mtthsnc/autonome",
+ "source_url": "https://github.com/mtthsnc/autonome/tree/main/skills/use-branch-complete",
+ "raw_url": "https://raw.githubusercontent.com/mtthsnc/autonome/main/skills/use-branch-complete/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

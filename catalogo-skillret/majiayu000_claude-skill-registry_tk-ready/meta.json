@@ -1,0 +1,15 @@
+{
+ "id": "f404b45a-3478-4d13-8db6-4d80508d83b7",
+ "name": "tk-ready",
+ "namespace": "@majiayu000/claude-skill-registry/tk-ready",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tk-ready",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tk-ready/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

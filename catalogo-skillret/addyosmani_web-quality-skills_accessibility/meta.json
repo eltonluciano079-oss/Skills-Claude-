@@ -1,0 +1,15 @@
+{
+ "id": "27e28a36-9850-4e51-b834-f766ea1b7adb",
+ "name": "accessibility",
+ "namespace": "@addyosmani/web-quality-skills/accessibility",
+ "author": "addyosmani",
+ "license": "mit",
+ "repo": "addyosmani/web-quality-skills",
+ "source_url": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/accessibility",
+ "raw_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/main/skills/accessibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

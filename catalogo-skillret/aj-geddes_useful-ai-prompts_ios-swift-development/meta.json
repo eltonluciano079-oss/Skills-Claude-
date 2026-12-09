@@ -1,0 +1,15 @@
+{
+ "id": "86ccdd62-af90-4c3a-b668-0449cdbd4b83",
+ "name": "ios-swift-development",
+ "namespace": "@aj-geddes/useful-ai-prompts/ios-swift-development",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/ios-swift-development",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/ios-swift-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

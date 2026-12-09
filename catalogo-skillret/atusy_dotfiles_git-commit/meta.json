@@ -1,0 +1,15 @@
+{
+ "id": "16c01aef-dbd5-43a7-8e21-08993269c32b",
+ "name": "git-commit",
+ "namespace": "@atusy/dotfiles/git-commit",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/dotfiles",
+ "source_url": "https://github.com/atusy/dotfiles/tree/main/dot_claude/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/atusy/dotfiles/main/dot_claude/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e2f12cbb-0358-4d73-ad59-44e75787f9b6",
+ "name": "docs-applying-content-quality",
+ "namespace": "@majiayu000/claude-skill-registry/docs-applying-content-quality",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/docs-applying-content-quality",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/docs-applying-content-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

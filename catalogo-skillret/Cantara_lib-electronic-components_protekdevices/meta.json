@@ -1,0 +1,15 @@
+{
+ "id": "861716d1-225b-4dfe-b7ea-468cd9d5d238",
+ "name": "protekdevices",
+ "namespace": "@Cantara/lib-electronic-components/protekdevices",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/protekdevices",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/protekdevices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

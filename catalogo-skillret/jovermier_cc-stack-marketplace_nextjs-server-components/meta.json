@@ -1,0 +1,15 @@
+{
+ "id": "4f3359a8-e004-4f5a-9ca8-5158797ffb00",
+ "name": "nextjs-server-components",
+ "namespace": "@jovermier/cc-stack-marketplace/nextjs-server-components",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/cc-stack-marketplace",
+ "source_url": "https://github.com/jovermier/cc-stack-marketplace/tree/main/plugins/cc-nextjs/skills/nextjs-server-components",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/cc-stack-marketplace/main/plugins/cc-nextjs/skills/nextjs-server-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

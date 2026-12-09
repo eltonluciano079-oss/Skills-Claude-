@@ -1,0 +1,15 @@
+{
+ "id": "7a15208f-d65e-44be-8bea-afc567844259",
+ "name": "finding-duplicate-functions",
+ "namespace": "@obra/superpowers-lab/finding-duplicate-functions",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers-lab",
+ "source_url": "https://github.com/obra/superpowers-lab/tree/main/skills/finding-duplicate-functions",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers-lab/main/skills/finding-duplicate-functions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

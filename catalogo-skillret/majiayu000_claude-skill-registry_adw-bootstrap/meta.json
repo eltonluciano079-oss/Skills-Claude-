@@ -1,0 +1,15 @@
+{
+ "id": "221be228-7984-47e6-9ae0-df0aad4e5302",
+ "name": "adw-bootstrap",
+ "namespace": "@majiayu000/claude-skill-registry/adw-bootstrap",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/adw-bootstrap",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/adw-bootstrap/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

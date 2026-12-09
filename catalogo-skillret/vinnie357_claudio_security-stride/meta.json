@@ -1,0 +1,15 @@
+{
+ "id": "11db8143-25ec-43c0-acc0-80bbf6413059",
+ "name": "security-stride-methodology",
+ "namespace": "@vinnie357/claudio/security-stride",
+ "author": "vinnie357",
+ "license": "mit",
+ "repo": "vinnie357/claudio",
+ "source_url": "https://github.com/vinnie357/claudio/tree/main/skills/security-stride",
+ "raw_url": "https://raw.githubusercontent.com/vinnie357/claudio/main/skills/security-stride/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

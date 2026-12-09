@@ -1,0 +1,15 @@
+{
+ "id": "67620a1b-6ad3-46eb-a0b5-67d8c9049fea",
+ "name": "sinatra-security",
+ "namespace": "@geoffjay/claude-plugins/sinatra-security",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/ruby-sinatra-advanced/skills/sinatra-security",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/ruby-sinatra-advanced/skills/sinatra-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

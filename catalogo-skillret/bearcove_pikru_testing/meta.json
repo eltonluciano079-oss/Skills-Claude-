@@ -1,0 +1,15 @@
+{
+ "id": "d35754fb-a608-459c-a0de-c59134ebcc13",
+ "name": "testing",
+ "namespace": "@bearcove/pikru/testing",
+ "author": "bearcove",
+ "license": "apache-2.0",
+ "repo": "bearcove/pikru",
+ "source_url": "https://github.com/bearcove/pikru/tree/main/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/bearcove/pikru/main/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a7fbf56a-a3e5-4938-ab9f-2e531213a8d5",
+ "name": "react-patterns",
+ "namespace": "@Zate/cc-plugins/react-patterns",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/react-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/react-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

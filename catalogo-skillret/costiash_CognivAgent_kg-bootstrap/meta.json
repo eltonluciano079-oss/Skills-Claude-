@@ -1,0 +1,15 @@
+{
+ "id": "53a4a573-0c10-403c-94ee-05e12b8ef04e",
+ "name": "kg-bootstrap",
+ "namespace": "@costiash/CognivAgent/kg-bootstrap",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/app/agent/resources/.claude/skills/kg-bootstrap",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/app/agent/resources/.claude/skills/kg-bootstrap/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "23dfee08-5f54-412f-bf5f-9124c8434bdc",
+ "name": "skill-vector-rag-tool",
+ "namespace": "@dnvriend/vector-rag-tool/vector-rag-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/vector-rag-tool",
+ "source_url": "https://github.com/dnvriend/vector-rag-tool/tree/main/plugins/vector-rag-tool/skills/vector-rag-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/vector-rag-tool/main/plugins/vector-rag-tool/skills/vector-rag-tool/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

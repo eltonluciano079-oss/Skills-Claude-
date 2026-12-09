@@ -1,0 +1,15 @@
+{
+ "id": "e0ecfe39-6689-42b9-961b-e2d0228e7d7b",
+ "name": "lemonsqueezy",
+ "namespace": "@majiayu000/claude-skill-registry/lemonsqueezy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lemonsqueezy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lemonsqueezy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8ffa45fe-3780-437e-b640-bff45b2905a3",
+ "name": "skill-concat-glob-tool",
+ "namespace": "@dnvriend/concat-glob-tool/concat-glob-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/concat-glob-tool",
+ "source_url": "https://github.com/dnvriend/concat-glob-tool/tree/main/plugins/concat-glob-tool/skills/concat-glob-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/concat-glob-tool/main/plugins/concat-glob-tool/skills/concat-glob-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

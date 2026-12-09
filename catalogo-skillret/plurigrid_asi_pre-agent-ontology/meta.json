@@ -1,0 +1,15 @@
+{
+ "id": "f4c299b0-a69a-48ae-b50d-021e77eb68cc",
+ "name": "pre-agent-ontology",
+ "namespace": "@plurigrid/asi/pre-agent-ontology",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pre-agent-ontology",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pre-agent-ontology/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

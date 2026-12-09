@@ -1,0 +1,15 @@
+{
+ "id": "7dd8255b-acd5-4b0a-9e33-a1424d846ba6",
+ "name": "programming-advisor",
+ "namespace": "@gaupoit/programming-advisor/programming-advisor",
+ "author": "gaupoit",
+ "license": "mit",
+ "repo": "gaupoit/programming-advisor",
+ "source_url": "https://github.com/gaupoit/programming-advisor/tree/main/skills/programming-advisor",
+ "raw_url": "https://raw.githubusercontent.com/gaupoit/programming-advisor/main/skills/programming-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "88329353-49a1-44a3-83da-7d23bfddc1ad",
+ "name": "styling",
+ "namespace": "@Higashi-Kota/drawing-explorer/styling",
+ "author": "Higashi-Kota",
+ "license": "mit",
+ "repo": "Higashi-Kota/drawing-explorer",
+ "source_url": "https://github.com/Higashi-Kota/drawing-explorer/tree/main/.claude/skills/styling",
+ "raw_url": "https://raw.githubusercontent.com/Higashi-Kota/drawing-explorer/main/.claude/skills/styling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

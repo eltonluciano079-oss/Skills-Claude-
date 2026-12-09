@@ -1,0 +1,15 @@
+{
+ "id": "05a46a2d-3fc2-4059-a3a2-a94d49b4e524",
+ "name": "git-pr-changelog",
+ "namespace": "@lolopinto/ent/git-pr-changelog",
+ "author": "lolopinto",
+ "license": "mit",
+ "repo": "lolopinto/ent",
+ "source_url": "https://github.com/lolopinto/ent/tree/main/.codex/skills/git-pr-changelog",
+ "raw_url": "https://raw.githubusercontent.com/lolopinto/ent/main/.codex/skills/git-pr-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

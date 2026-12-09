@@ -1,0 +1,15 @@
+{
+ "id": "4a36a6d6-265b-432a-8d77-2dc80e25d156",
+ "name": "fetch-diff",
+ "namespace": "@mlflow/mlflow/fetch-diff",
+ "author": "mlflow",
+ "license": "apache-2.0",
+ "repo": "mlflow/mlflow",
+ "source_url": "https://github.com/mlflow/mlflow/tree/master/.claude/skills/fetch-diff",
+ "raw_url": "https://raw.githubusercontent.com/mlflow/mlflow/master/.claude/skills/fetch-diff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "958568fb-c6c1-426a-a46c-c101044fd918",
+ "name": "implementing-server-actions",
+ "namespace": "@djankies/claude-configs/implementing-server-actions",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/implementing-server-actions",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/implementing-server-actions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

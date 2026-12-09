@@ -1,0 +1,15 @@
+{
+ "id": "70be28da-2a49-4531-ab19-e4bff242bb51",
+ "name": "user-feedback",
+ "namespace": "@doanchienthangdev/omgkit/user-feedback",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ai-engineering/user-feedback",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ai-engineering/user-feedback/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

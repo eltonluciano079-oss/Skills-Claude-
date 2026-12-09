@@ -1,0 +1,15 @@
+{
+ "id": "f5ed9766-d8c4-4a04-a145-1d9bba1c4cca",
+ "name": "rpg-map-creator",
+ "namespace": "@aa-parky/pipemind-comfyui/rpg-map-creator",
+ "author": "aa-parky",
+ "license": "mit",
+ "repo": "aa-parky/pipemind-comfyui",
+ "source_url": "https://github.com/aa-parky/pipemind-comfyui/tree/master/.claude/skills/rpg-map-creator",
+ "raw_url": "https://raw.githubusercontent.com/aa-parky/pipemind-comfyui/master/.claude/skills/rpg-map-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

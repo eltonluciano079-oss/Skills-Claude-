@@ -1,0 +1,15 @@
+{
+ "id": "ca9a87ff-4140-48b3-b56d-467ebc02696b",
+ "name": "honest-forget",
+ "namespace": "@SimHacker/moollm/honest-forget",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/honest-forget",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/honest-forget/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c0ae957f-d576-4e03-83a5-87f6c53de7aa",
+ "name": "test-coverage",
+ "namespace": "@mehdic/bazinga/test-coverage",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/test-coverage",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/test-coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

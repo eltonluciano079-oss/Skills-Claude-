@@ -1,0 +1,15 @@
+{
+ "id": "97e22543-ac80-46cf-b570-78a33596c195",
+ "name": "video-generation-skill",
+ "namespace": "@majiayu000/claude-skill-registry/video-generation-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/video-generation-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/video-generation-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

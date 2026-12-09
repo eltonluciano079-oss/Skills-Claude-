@@ -1,0 +1,15 @@
+{
+ "id": "6de59f83-fffc-4d66-bc17-e1dcb0923a1f",
+ "name": "start-project",
+ "namespace": "@aplaceforallmystuff/minervia-starter-kit/start-project",
+ "author": "aplaceforallmystuff",
+ "license": "mit",
+ "repo": "aplaceforallmystuff/minervia-starter-kit",
+ "source_url": "https://github.com/aplaceforallmystuff/minervia-starter-kit/tree/main/skills/start-project",
+ "raw_url": "https://raw.githubusercontent.com/aplaceforallmystuff/minervia-starter-kit/main/skills/start-project/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

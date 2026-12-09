@@ -1,0 +1,15 @@
+{
+ "id": "1b7cc7c2-6d90-4622-983a-7e3d72577126",
+ "name": "hive-mind-advanced",
+ "namespace": "@ruvnet/ruvector/hive-mind-advanced",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/ruvector",
+ "source_url": "https://github.com/ruvnet/ruvector/tree/main/.claude/skills/hive-mind-advanced",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/ruvector/main/.claude/skills/hive-mind-advanced/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

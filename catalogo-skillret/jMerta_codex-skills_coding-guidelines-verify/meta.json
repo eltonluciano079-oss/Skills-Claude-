@@ -1,0 +1,15 @@
+{
+ "id": "d4c2989b-b964-43a5-8253-81c4d2127a0e",
+ "name": "coding-guidelines-verify",
+ "namespace": "@jMerta/codex-skills/coding-guidelines-verify",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/coding-guidelines-verify",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/coding-guidelines-verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b99e9b06-a2a0-45ab-bddf-efd27ebbd57f",
+ "name": "reportlab",
+ "namespace": "@lifangda/claude-plugins/reportlab",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/data-visualization/reportlab",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/data-visualization/reportlab/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7dbbbf2f-ab06-4b31-9bde-8d7aa0ecdf82",
+ "name": "audio-transcription-cleanup",
+ "namespace": "@MacHu-GWU/sanhe-claude-code-plugins/audio-transcript-cleanup",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/sanhe-claude-code-plugins",
+ "source_url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins/tree/main/plugins/social-media-network/youtube/skills/audio-transcript-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/sanhe-claude-code-plugins/main/plugins/social-media-network/youtube/skills/audio-transcript-cleanup/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "refactor",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

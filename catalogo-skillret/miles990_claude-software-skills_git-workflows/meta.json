@@ -1,0 +1,15 @@
+{
+ "id": "e9528eb5-5ad1-41ac-9058-fa2862a3dc43",
+ "name": "git-workflows",
+ "namespace": "@miles990/claude-software-skills/git-workflows",
+ "author": "miles990",
+ "license": "mit",
+ "repo": "miles990/claude-software-skills",
+ "source_url": "https://github.com/miles990/claude-software-skills/tree/main/tools-integrations/git-workflows",
+ "raw_url": "https://raw.githubusercontent.com/miles990/claude-software-skills/main/tools-integrations/git-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

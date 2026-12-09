@@ -1,0 +1,15 @@
+{
+ "id": "f3306056-85ee-42eb-9edc-b9c309bce07b",
+ "name": "protocol-evolution-markets",
+ "namespace": "@plurigrid/asi/protocol-evolution-markets",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/protocol-evolution-markets",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/protocol-evolution-markets/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

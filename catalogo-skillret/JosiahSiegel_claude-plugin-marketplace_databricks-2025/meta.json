@@ -1,0 +1,15 @@
+{
+ "id": "6df5a7ea-2283-4861-8cac-a0dd165b2aa1",
+ "name": "databricks-2025",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/databricks-2025",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/adf-master/skills/databricks-2025",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/adf-master/skills/databricks-2025/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

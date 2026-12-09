@@ -1,0 +1,15 @@
+{
+ "id": "4fbc6104-5fe4-4596-b24d-f2a7a6c8601b",
+ "name": "webflow-cli:devlink",
+ "namespace": "@webflow/webflow-skills/devlink-command",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-cli-skills/skills/devlink-command",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-cli-skills/skills/devlink-command/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

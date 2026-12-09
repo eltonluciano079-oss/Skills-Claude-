@@ -1,0 +1,15 @@
+{
+ "id": "b70af572-2d19-499b-979c-8aaaa1bb7c12",
+ "name": "Hono Documentation Search",
+ "namespace": "@elct9620/claude-hono-plugin/hono",
+ "author": "elct9620",
+ "license": "mit",
+ "repo": "elct9620/claude-hono-plugin",
+ "source_url": "https://github.com/elct9620/claude-hono-plugin/tree/main/skills/hono",
+ "raw_url": "https://raw.githubusercontent.com/elct9620/claude-hono-plugin/main/skills/hono/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

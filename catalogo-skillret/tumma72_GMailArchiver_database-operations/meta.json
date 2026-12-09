@@ -1,0 +1,15 @@
+{
+ "id": "5c969aaa-8ef0-4589-95de-eef014bcd4dd",
+ "name": "database-operations",
+ "namespace": "@tumma72/GMailArchiver/database-operations",
+ "author": "tumma72",
+ "license": "apache-2.0",
+ "repo": "tumma72/GMailArchiver",
+ "source_url": "https://github.com/tumma72/GMailArchiver/tree/main/.claude/skills/database-operations",
+ "raw_url": "https://raw.githubusercontent.com/tumma72/GMailArchiver/main/.claude/skills/database-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

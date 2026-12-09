@@ -1,0 +1,15 @@
+{
+ "id": "9a576a36-845f-4210-935f-7e4adb497917",
+ "name": "media-writer",
+ "namespace": "@shareAI-lab/shareAI-skills/media-writer",
+ "author": "shareAI-lab",
+ "license": "apache-2.0",
+ "repo": "shareAI-lab/shareAI-skills",
+ "source_url": "https://github.com/shareAI-lab/shareAI-skills/tree/main/skills/media-writer",
+ "raw_url": "https://raw.githubusercontent.com/shareAI-lab/shareAI-skills/main/skills/media-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

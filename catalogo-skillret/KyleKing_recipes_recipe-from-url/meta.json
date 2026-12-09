@@ -1,0 +1,15 @@
+{
+ "id": "902400f7-a86e-4151-8644-489d865667f1",
+ "name": "recipe-from-url",
+ "namespace": "@KyleKing/recipes/recipe-from-url",
+ "author": "KyleKing",
+ "license": "mit",
+ "repo": "KyleKing/recipes",
+ "source_url": "https://github.com/KyleKing/recipes/tree/main/.claude/skills/recipe-from-url",
+ "raw_url": "https://raw.githubusercontent.com/KyleKing/recipes/main/.claude/skills/recipe-from-url/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

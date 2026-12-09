@@ -1,0 +1,15 @@
+{
+ "id": "e3e8aec7-5634-4c81-b21c-821646ba8cf8",
+ "name": "check",
+ "namespace": "@bodrovphone/TaskBridge/check",
+ "author": "bodrovphone",
+ "license": "mit",
+ "repo": "bodrovphone/TaskBridge",
+ "source_url": "https://github.com/bodrovphone/TaskBridge/tree/main/.claude/skills/check",
+ "raw_url": "https://raw.githubusercontent.com/bodrovphone/TaskBridge/main/.claude/skills/check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

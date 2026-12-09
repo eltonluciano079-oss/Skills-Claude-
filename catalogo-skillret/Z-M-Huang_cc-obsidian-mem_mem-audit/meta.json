@@ -1,0 +1,15 @@
+{
+ "id": "0c9515b6-7521-4231-bcd9-41e66abd1ec9",
+ "name": "mem-audit",
+ "namespace": "@Z-M-Huang/cc-obsidian-mem/mem-audit",
+ "author": "Z-M-Huang",
+ "license": "mit",
+ "repo": "Z-M-Huang/cc-obsidian-mem",
+ "source_url": "https://github.com/Z-M-Huang/cc-obsidian-mem/tree/main/plugin/skills/mem-audit",
+ "raw_url": "https://raw.githubusercontent.com/Z-M-Huang/cc-obsidian-mem/main/plugin/skills/mem-audit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

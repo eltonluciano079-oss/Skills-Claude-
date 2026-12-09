@@ -1,0 +1,15 @@
+{
+ "id": "36a88b7b-dc0e-492d-88bd-b00c9e450643",
+ "name": "openapi-gen",
+ "namespace": "@mindhiveoy/pyopenapi_gen/openapi-gen",
+ "author": "mindhiveoy",
+ "license": "mit",
+ "repo": "mindhiveoy/pyopenapi_gen",
+ "source_url": "https://github.com/mindhiveoy/pyopenapi_gen/tree/develop/.claude/skills/openapi-gen",
+ "raw_url": "https://raw.githubusercontent.com/mindhiveoy/pyopenapi_gen/develop/.claude/skills/openapi-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

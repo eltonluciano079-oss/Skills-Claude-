@@ -1,0 +1,15 @@
+{
+ "id": "05bbd4b8-33f9-4268-bf8a-06a56b4e0213",
+ "name": "Zellij Specialist",
+ "namespace": "@majiayu000/claude-skill-registry/zellij-specialist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/zellij-specialist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/zellij-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

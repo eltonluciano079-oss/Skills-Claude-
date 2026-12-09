@@ -1,0 +1,15 @@
+{
+ "id": "0d0a998b-67fd-4087-8e0d-93be39f46fe6",
+ "name": "curriculum-package-lms",
+ "namespace": "@majiayu000/claude-skill-registry/curriculum-package-lms",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/curriculum-package-lms",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/curriculum-package-lms/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

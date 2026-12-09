@@ -1,0 +1,15 @@
+{
+ "id": "82b24304-10db-470f-97bc-25c83d03a7a9",
+ "name": "cli-spec",
+ "namespace": "@jscraik/Agent-Skills/cli-spec",
+ "author": "jscraik",
+ "license": "apache-2.0",
+ "repo": "jscraik/Agent-Skills",
+ "source_url": "https://github.com/jscraik/Agent-Skills/tree/main/backend/cli-spec",
+ "raw_url": "https://raw.githubusercontent.com/jscraik/Agent-Skills/main/backend/cli-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "50ebdf37-c919-4242-ac47-9500603996c8",
+ "name": "auto-commit",
+ "namespace": "@jahands/prompts/auto-commit",
+ "author": "jahands",
+ "license": "mit",
+ "repo": "jahands/prompts",
+ "source_url": "https://github.com/jahands/prompts/tree/main/skills/auto-commit",
+ "raw_url": "https://raw.githubusercontent.com/jahands/prompts/main/skills/auto-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

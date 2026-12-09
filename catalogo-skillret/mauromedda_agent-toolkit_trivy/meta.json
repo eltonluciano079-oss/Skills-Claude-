@@ -1,0 +1,15 @@
+{
+ "id": "42f57c01-be54-4abf-92f8-d74c45ad4a99",
+ "name": "trivy",
+ "namespace": "@mauromedda/agent-toolkit/trivy",
+ "author": "mauromedda",
+ "license": "mit",
+ "repo": "mauromedda/agent-toolkit",
+ "source_url": "https://github.com/mauromedda/agent-toolkit/tree/main/skills/trivy",
+ "raw_url": "https://raw.githubusercontent.com/mauromedda/agent-toolkit/main/skills/trivy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

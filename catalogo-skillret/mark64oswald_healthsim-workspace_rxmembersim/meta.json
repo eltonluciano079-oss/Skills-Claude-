@@ -1,0 +1,15 @@
+{
+ "id": "75ae6901-9a3d-40b2-bee5-d782ff9e1141",
+ "name": "healthsim-rxmembersim",
+ "namespace": "@mark64oswald/healthsim-workspace/rxmembersim",
+ "author": "mark64oswald",
+ "license": "apache-2.0",
+ "repo": "mark64oswald/healthsim-workspace",
+ "source_url": "https://github.com/mark64oswald/healthsim-workspace/tree/main/skills/rxmembersim",
+ "raw_url": "https://raw.githubusercontent.com/mark64oswald/healthsim-workspace/main/skills/rxmembersim/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fdc04683-3719-4f0e-b2cc-41aed1ad765d",
+ "name": "spring-boot-data-ddd",
+ "namespace": "@majiayu000/claude-skill-registry/spring-boot-data-ddd",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/spring-boot-data-ddd",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/spring-boot-data-ddd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

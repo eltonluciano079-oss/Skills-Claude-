@@ -1,0 +1,15 @@
+{
+ "id": "95050f08-72f4-4f5e-84d5-965c963e6d3a",
+ "name": "research",
+ "namespace": "@ryantking/agentctl/research",
+ "author": "ryantking",
+ "license": "mit",
+ "repo": "ryantking/agentctl",
+ "source_url": "https://github.com/ryantking/agentctl/tree/master/internal/templates/templates/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/ryantking/agentctl/master/internal/templates/templates/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

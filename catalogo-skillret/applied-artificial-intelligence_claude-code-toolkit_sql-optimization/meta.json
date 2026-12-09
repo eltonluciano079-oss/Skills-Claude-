@@ -1,0 +1,15 @@
+{
+ "id": "99b4fdc2-8bb8-42f5-81f3-80953e52456e",
+ "name": "sql-optimization",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/sql-optimization",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/skills/general-dev/sql-optimization",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/skills/general-dev/sql-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

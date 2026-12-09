@@ -1,0 +1,15 @@
+{
+ "id": "8c0fa749-2821-43e6-8d6c-3cdf70261a9d",
+ "name": "Saga Pattern",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/saga-pattern",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/09-microservices/saga-pattern",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/09-microservices/saga-pattern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

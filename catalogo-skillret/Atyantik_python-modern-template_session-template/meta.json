@@ -1,0 +1,15 @@
+{
+ "id": "95990ad9-6200-4fa7-933b-470d5a178871",
+ "name": "session-template",
+ "namespace": "@Atyantik/python-modern-template/session-template",
+ "author": "Atyantik",
+ "license": "mit",
+ "repo": "Atyantik/python-modern-template",
+ "source_url": "https://github.com/Atyantik/python-modern-template/tree/main/.claude/skills/session-template",
+ "raw_url": "https://raw.githubusercontent.com/Atyantik/python-modern-template/main/.claude/skills/session-template/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

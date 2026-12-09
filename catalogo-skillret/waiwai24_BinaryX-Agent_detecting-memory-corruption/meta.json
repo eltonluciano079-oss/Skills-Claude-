@@ -1,0 +1,15 @@
+{
+ "id": "462bacbb-e607-4f4e-9889-c6ce6309afc7",
+ "name": "detecting-memory-corruption",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-memory-corruption",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-memory-corruption",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-memory-corruption/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

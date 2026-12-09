@@ -1,0 +1,15 @@
+{
+ "id": "9d9ffeca-e041-4087-8c89-7acf033cbbd5",
+ "name": "frontend-ui",
+ "namespace": "@valuecodes/agentic-monorepo-starter/frontend-ui",
+ "author": "valuecodes",
+ "license": "mit",
+ "repo": "valuecodes/agentic-monorepo-starter",
+ "source_url": "https://github.com/valuecodes/agentic-monorepo-starter/tree/main/.cursor/skills/frontend-ui",
+ "raw_url": "https://raw.githubusercontent.com/valuecodes/agentic-monorepo-starter/main/.cursor/skills/frontend-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

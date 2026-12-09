@@ -1,0 +1,15 @@
+{
+ "id": "1f4d464d-6442-4c05-a353-c23b9eb3bd2d",
+ "name": "nightly",
+ "namespace": "@majiayu000/claude-skill-registry/nightly",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/nightly",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/nightly/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

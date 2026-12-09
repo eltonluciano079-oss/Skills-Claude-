@@ -1,0 +1,15 @@
+{
+ "id": "034397e4-1174-49c1-9e5f-4689a43aa064",
+ "name": "github-actions-writer",
+ "namespace": "@JamesPrial/go-reddit-api-wrapper/github-actions-writer",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/go-reddit-api-wrapper",
+ "source_url": "https://github.com/JamesPrial/go-reddit-api-wrapper/tree/main/.claude/skills/github-actions-writer",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/go-reddit-api-wrapper/main/.claude/skills/github-actions-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

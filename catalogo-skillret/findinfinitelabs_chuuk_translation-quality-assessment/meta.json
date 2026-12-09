@@ -1,0 +1,15 @@
+{
+ "id": "fa001020-c5df-4121-b9e9-2173769dd878",
+ "name": "translation-quality-assessment",
+ "namespace": "@findinfinitelabs/chuuk/translation-quality-assessment",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/translation-quality-assessment",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/translation-quality-assessment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "data_ml"
+}

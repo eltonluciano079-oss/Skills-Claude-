@@ -1,0 +1,15 @@
+{
+ "id": "d594524e-58c1-44fa-9639-8bee7a184aea",
+ "name": "sql-query-optimization",
+ "namespace": "@aj-geddes/useful-ai-prompts/sql-query-optimization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/sql-query-optimization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/sql-query-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

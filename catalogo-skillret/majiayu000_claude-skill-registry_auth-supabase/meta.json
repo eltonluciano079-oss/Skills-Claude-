@@ -1,0 +1,15 @@
+{
+ "id": "e987c47d-de3f-47a5-9df6-2a2caeebdd91",
+ "name": "auth-supabase",
+ "namespace": "@majiayu000/claude-skill-registry/auth-supabase",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/auth-supabase",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/auth-supabase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

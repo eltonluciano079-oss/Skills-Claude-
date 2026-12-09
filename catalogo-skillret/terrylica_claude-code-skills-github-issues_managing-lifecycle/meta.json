@@ -1,0 +1,15 @@
+{
+ "id": "ebe132e7-a1d4-4980-b2cf-d9e712036627",
+ "name": "managing-lifecycle",
+ "namespace": "@terrylica/claude-code-skills-github-issues/managing-lifecycle",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/claude-code-skills-github-issues",
+ "source_url": "https://github.com/terrylica/claude-code-skills-github-issues/tree/main/skills/github-issues/managing-lifecycle",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/claude-code-skills-github-issues/main/skills/github-issues/managing-lifecycle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

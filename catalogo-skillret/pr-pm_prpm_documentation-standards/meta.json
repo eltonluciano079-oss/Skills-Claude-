@@ -1,0 +1,15 @@
+{
+ "id": "7407042b-89ff-4994-9138-43a47225180a",
+ "name": "documentation-standards",
+ "namespace": "@pr-pm/prpm/documentation-standards",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

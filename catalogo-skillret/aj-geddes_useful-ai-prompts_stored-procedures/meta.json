@@ -1,0 +1,15 @@
+{
+ "id": "4dc934cf-b42d-43b3-9b8e-85c096f27a67",
+ "name": "stored-procedures",
+ "namespace": "@aj-geddes/useful-ai-prompts/stored-procedures",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/stored-procedures",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/stored-procedures/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

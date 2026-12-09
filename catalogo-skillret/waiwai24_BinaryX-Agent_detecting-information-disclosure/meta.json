@@ -1,0 +1,15 @@
+{
+ "id": "d2fdd662-4329-4bee-87c8-65688102a4c0",
+ "name": "detecting-information-disclosure",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-information-disclosure",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-information-disclosure",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-information-disclosure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

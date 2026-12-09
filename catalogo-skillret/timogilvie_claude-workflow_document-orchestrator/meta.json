@@ -1,0 +1,15 @@
+{
+ "id": "528e7650-9ff2-451a-958d-0e50673001a4",
+ "name": "document-orchestrator",
+ "namespace": "@timogilvie/claude-workflow/document-orchestrator",
+ "author": "timogilvie",
+ "license": "mit",
+ "repo": "timogilvie/claude-workflow",
+ "source_url": "https://github.com/timogilvie/claude-workflow/tree/main/skills/document-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/timogilvie/claude-workflow/main/skills/document-orchestrator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

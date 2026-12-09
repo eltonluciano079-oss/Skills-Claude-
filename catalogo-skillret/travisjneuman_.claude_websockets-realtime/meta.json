@@ -1,0 +1,15 @@
+{
+ "id": "979c5895-7aff-49ab-8bb9-e4e216b2ea34",
+ "name": "websockets-realtime",
+ "namespace": "@travisjneuman/.claude/websockets-realtime",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/websockets-realtime",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/websockets-realtime/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

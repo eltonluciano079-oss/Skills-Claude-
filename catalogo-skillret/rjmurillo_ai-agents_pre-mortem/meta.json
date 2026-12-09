@@ -1,0 +1,15 @@
+{
+ "id": "509052d0-1803-4eb7-85eb-cf705416e0e6",
+ "name": "pre-mortem",
+ "namespace": "@rjmurillo/ai-agents/pre-mortem",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/pre-mortem",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/pre-mortem/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

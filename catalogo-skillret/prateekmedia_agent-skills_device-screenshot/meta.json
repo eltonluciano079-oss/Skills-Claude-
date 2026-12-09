@@ -1,0 +1,15 @@
+{
+ "id": "52c1f15e-0829-4d4d-a6eb-a74c6e22a417",
+ "name": "device-screenshot",
+ "namespace": "@prateekmedia/agent-skills/device-screenshot",
+ "author": "prateekmedia",
+ "license": "apache-2.0",
+ "repo": "prateekmedia/agent-skills",
+ "source_url": "https://github.com/prateekmedia/agent-skills/tree/main/device-screenshot",
+ "raw_url": "https://raw.githubusercontent.com/prateekmedia/agent-skills/main/device-screenshot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

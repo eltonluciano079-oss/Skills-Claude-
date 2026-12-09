@@ -1,0 +1,15 @@
+{
+ "id": "07a746ae-d37a-43da-8269-d638aa9943c0",
+ "name": "devflow-tdd-enforcer",
+ "namespace": "@majiayu000/claude-skill-registry/devflow-tdd-enforcer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/devflow-tdd-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/devflow-tdd-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bbe42926-7566-47e4-a388-8ca464f8bbe5",
+ "name": "postel",
+ "namespace": "@SimHacker/moollm/postel",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/postel",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/postel/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

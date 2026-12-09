@@ -1,0 +1,15 @@
+{
+ "id": "5cb83cd2-1a93-4ce9-8dc6-c440281223de",
+ "name": "webapp-wow-mechanic-creator",
+ "namespace": "@majiayu000/claude-skill-registry/webapp-wow-mechanic-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/webapp-wow-mechanic-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/webapp-wow-mechanic-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

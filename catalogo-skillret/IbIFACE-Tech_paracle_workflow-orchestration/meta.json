@@ -1,0 +1,15 @@
+{
+ "id": "07b3247b-1a2a-409f-9406-42093e183fc0",
+ "name": "workflow-orchestration",
+ "namespace": "@IbIFACE-Tech/paracle/workflow-orchestration",
+ "author": "IbIFACE-Tech",
+ "license": "apache-2.0",
+ "repo": "IbIFACE-Tech/paracle",
+ "source_url": "https://github.com/IbIFACE-Tech/paracle/tree/main/.parac/agents/skills/workflow-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/IbIFACE-Tech/paracle/main/.parac/agents/skills/workflow-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

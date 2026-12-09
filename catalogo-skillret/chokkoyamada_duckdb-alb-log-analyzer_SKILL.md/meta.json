@@ -1,0 +1,15 @@
+{
+ "id": "45f6bda3-df12-483b-adbd-99ddc46430f8",
+ "name": "duckdb-alb-log-analyzer",
+ "namespace": "@chokkoyamada/duckdb-alb-log-analyzer/SKILL.md",
+ "author": "chokkoyamada",
+ "license": "mit",
+ "repo": "chokkoyamada/duckdb-alb-log-analyzer",
+ "source_url": "https://github.com/chokkoyamada/duckdb-alb-log-analyzer/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/chokkoyamada/duckdb-alb-log-analyzer/main/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

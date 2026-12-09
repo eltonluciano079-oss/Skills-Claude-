@@ -1,0 +1,15 @@
+{
+ "id": "379cf984-2070-4bda-9ab5-77ac90451139",
+ "name": "eptr2-imbalance-costs",
+ "namespace": "@Tideseed/eptr2/eptr2-imbalance-costs",
+ "author": "Tideseed",
+ "license": "apache-2.0",
+ "repo": "Tideseed/eptr2",
+ "source_url": "https://github.com/Tideseed/eptr2/tree/main/.claude/skills/eptr2-imbalance-costs",
+ "raw_url": "https://raw.githubusercontent.com/Tideseed/eptr2/main/.claude/skills/eptr2-imbalance-costs/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

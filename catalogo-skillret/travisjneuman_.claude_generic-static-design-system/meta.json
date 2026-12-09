@@ -1,0 +1,15 @@
+{
+ "id": "3a482cdc-3536-4c3e-96ee-1a9cce82da20",
+ "name": "generic-static-design-system",
+ "namespace": "@travisjneuman/.claude/generic-static-design-system",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-static-design-system",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-static-design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

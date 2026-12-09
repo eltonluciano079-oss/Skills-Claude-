@@ -1,0 +1,15 @@
+{
+ "id": "108b4d55-1cf9-49a0-8c5a-baed51d31d09",
+ "name": "beads-validation",
+ "namespace": "@timequity/vibe-coder/beads-validation",
+ "author": "timequity",
+ "license": "mit",
+ "repo": "timequity/vibe-coder",
+ "source_url": "https://github.com/timequity/vibe-coder/tree/main/skills/beads-validation",
+ "raw_url": "https://raw.githubusercontent.com/timequity/vibe-coder/main/skills/beads-validation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

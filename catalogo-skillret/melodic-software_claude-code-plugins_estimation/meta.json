@@ -1,0 +1,15 @@
+{
+ "id": "347ae19b-a9ef-4826-b8ea-e21c9fb0529c",
+ "name": "estimation",
+ "namespace": "@melodic-software/claude-code-plugins/estimation",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/estimation",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/estimation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3a82b5c1-ec3b-4ce4-916e-f002f4933bcc",
+ "name": "test-design-techniques",
+ "namespace": "@proffesor-for-testing/agentic-qe/test-design-techniques",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/test-design-techniques",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/test-design-techniques/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

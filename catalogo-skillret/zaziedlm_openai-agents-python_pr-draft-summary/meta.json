@@ -1,0 +1,15 @@
+{
+ "id": "43e6fa49-69cf-4ae0-a538-36d3311ff946",
+ "name": "pr-draft-summary",
+ "namespace": "@zaziedlm/openai-agents-python/pr-draft-summary",
+ "author": "zaziedlm",
+ "license": "mit",
+ "repo": "zaziedlm/openai-agents-python",
+ "source_url": "https://github.com/zaziedlm/openai-agents-python/tree/main/.codex/skills/pr-draft-summary",
+ "raw_url": "https://raw.githubusercontent.com/zaziedlm/openai-agents-python/main/.codex/skills/pr-draft-summary/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

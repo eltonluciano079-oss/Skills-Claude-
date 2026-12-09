@@ -1,0 +1,15 @@
+{
+ "id": "d100ee2d-041e-4cdf-b6db-f3ef57801260",
+ "name": "project-analyzer",
+ "namespace": "@SawanoLab/adaptive-claude-agents/project-analyzer",
+ "author": "SawanoLab",
+ "license": "mit",
+ "repo": "SawanoLab/adaptive-claude-agents",
+ "source_url": "https://github.com/SawanoLab/adaptive-claude-agents/tree/main/skills/project-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/SawanoLab/adaptive-claude-agents/main/skills/project-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

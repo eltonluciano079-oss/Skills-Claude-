@@ -1,0 +1,15 @@
+{
+ "id": "59c4787f-f547-4143-a086-4fb08934cbca",
+ "name": "velociraptor",
+ "namespace": "@refractionPOINT/lc-ai/velociraptor",
+ "author": "refractionPOINT",
+ "license": "apache-2.0",
+ "repo": "refractionPOINT/lc-ai",
+ "source_url": "https://github.com/refractionPOINT/lc-ai/tree/master/marketplace/plugins/lc-essentials/skills/velociraptor",
+ "raw_url": "https://raw.githubusercontent.com/refractionPOINT/lc-ai/master/marketplace/plugins/lc-essentials/skills/velociraptor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

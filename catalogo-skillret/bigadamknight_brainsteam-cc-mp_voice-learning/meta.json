@@ -1,0 +1,15 @@
+{
+ "id": "a162f903-6b88-438b-a00a-1ed5f77a57b4",
+ "name": "voice-learning",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/voice-learning",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/voice-learning",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/voice-learning/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6935318d-12c8-42d9-8331-9f05e0ab31c4",
+ "name": "model-deployment",
+ "namespace": "@secondsky/claude-skills/model-deployment",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/model-deployment/skills/model-deployment",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/model-deployment/skills/model-deployment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

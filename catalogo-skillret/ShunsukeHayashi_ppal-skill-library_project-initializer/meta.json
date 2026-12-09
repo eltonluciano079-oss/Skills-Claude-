@@ -1,0 +1,15 @@
+{
+ "id": "450054ee-b19c-4bce-9811-4fad6a4b1725",
+ "name": "project-initializer",
+ "namespace": "@ShunsukeHayashi/ppal-skill-library/project-initializer",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/ppal-skill-library",
+ "source_url": "https://github.com/ShunsukeHayashi/ppal-skill-library/tree/main/basic/project-initializer",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/ppal-skill-library/main/basic/project-initializer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fceab35a-6ba6-4f0c-ae34-ade4b3e3efcf",
+ "name": "agent-history",
+ "namespace": "@kvsankar/agent-history/SKILL.md",
+ "author": "kvsankar",
+ "license": "mit",
+ "repo": "kvsankar/agent-history",
+ "source_url": "https://github.com/kvsankar/agent-history/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/kvsankar/agent-history/master/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

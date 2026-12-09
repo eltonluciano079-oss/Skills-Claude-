@@ -1,0 +1,15 @@
+{
+ "id": "04e386e7-a7bd-4b2e-bb94-e4e086479661",
+ "name": "simple-task",
+ "namespace": "@yi-john-huang/sdd-mcp/simple-task",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/simple-task",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/simple-task/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

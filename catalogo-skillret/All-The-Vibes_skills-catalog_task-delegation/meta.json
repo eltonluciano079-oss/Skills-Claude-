@@ -1,0 +1,15 @@
+{
+ "id": "45adcc1b-d2b1-4a5f-99a3-ec671c532ae7",
+ "name": "task-delegation",
+ "namespace": "@All-The-Vibes/skills-catalog/task-delegation",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/core/task-delegation",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/core/task-delegation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

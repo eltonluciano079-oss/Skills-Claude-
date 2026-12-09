@@ -1,0 +1,15 @@
+{
+ "id": "38afe2e9-4e10-44ec-b841-fcef6274540d",
+ "name": "analyzing-crypto-weakness",
+ "namespace": "@waiwai24/BinaryX-Agent/analyzing-crypto-weakness",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/analyzing-crypto-weakness",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/analyzing-crypto-weakness/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

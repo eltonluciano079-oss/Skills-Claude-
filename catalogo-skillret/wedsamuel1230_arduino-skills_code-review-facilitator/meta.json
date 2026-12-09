@@ -1,0 +1,15 @@
+{
+ "id": "6980850d-f323-48d8-be33-7c6822edc5e4",
+ "name": "code-review-facilitator",
+ "namespace": "@wedsamuel1230/arduino-skills/code-review-facilitator",
+ "author": "wedsamuel1230",
+ "license": "mit",
+ "repo": "wedsamuel1230/arduino-skills",
+ "source_url": "https://github.com/wedsamuel1230/arduino-skills/tree/main/skills/code-review-facilitator",
+ "raw_url": "https://raw.githubusercontent.com/wedsamuel1230/arduino-skills/main/skills/code-review-facilitator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

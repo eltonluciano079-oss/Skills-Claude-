@@ -1,0 +1,15 @@
+{
+ "id": "95818396-415c-4ba3-b0ea-713e035aaa91",
+ "name": "ml-serving-optimization",
+ "namespace": "@doanchienthangdev/omgkit/ml-serving-optimization",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/ml-serving-optimization",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/ml-serving-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

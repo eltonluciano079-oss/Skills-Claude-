@@ -1,0 +1,15 @@
+{
+ "id": "8e2d5d43-78bf-4225-a779-8bab828280a7",
+ "name": "sc-repomix-nuget",
+ "namespace": "@randlee/synaptic-canvas/sc-repomix-nuget",
+ "author": "randlee",
+ "license": "mit",
+ "repo": "randlee/synaptic-canvas",
+ "source_url": "https://github.com/randlee/synaptic-canvas/tree/main/packages/sc-repomix-nuget/skills/sc-repomix-nuget",
+ "raw_url": "https://raw.githubusercontent.com/randlee/synaptic-canvas/main/packages/sc-repomix-nuget/skills/sc-repomix-nuget/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

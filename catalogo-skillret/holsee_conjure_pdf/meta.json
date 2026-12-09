@@ -1,0 +1,15 @@
+{
+ "id": "ebdd1bd8-54f1-4fd4-94b9-765454a86e4a",
+ "name": "pdf",
+ "namespace": "@holsee/conjure/pdf",
+ "author": "holsee",
+ "license": "apache-2.0",
+ "repo": "holsee/conjure",
+ "source_url": "https://github.com/holsee/conjure/tree/main/test/fixtures/skills/pdf",
+ "raw_url": "https://raw.githubusercontent.com/holsee/conjure/main/test/fixtures/skills/pdf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

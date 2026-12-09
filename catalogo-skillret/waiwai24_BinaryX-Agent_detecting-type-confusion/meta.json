@@ -1,0 +1,15 @@
+{
+ "id": "f87d2fd7-a2b8-4544-8895-11bc1aa68d5a",
+ "name": "detecting-type-confusion",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-type-confusion",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-type-confusion",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-type-confusion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

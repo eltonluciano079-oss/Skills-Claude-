@@ -1,0 +1,15 @@
+{
+ "id": "a5a08300-bcec-452d-88a7-6a4309e8701a",
+ "name": "ansible-secrets",
+ "namespace": "@basher83/lunar-claude/ansible-secrets",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/infrastructure/ansible-workflows/skills/ansible-secrets",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/infrastructure/ansible-workflows/skills/ansible-secrets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

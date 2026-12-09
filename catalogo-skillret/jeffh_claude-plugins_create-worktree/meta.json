@@ -1,0 +1,15 @@
+{
+ "id": "c775536a-e4c2-483b-bc2d-b8487c0a4a6f",
+ "name": "create-worktree",
+ "namespace": "@jeffh/claude-plugins/create-worktree",
+ "author": "jeffh",
+ "license": "apache-2.0",
+ "repo": "jeffh/claude-plugins",
+ "source_url": "https://github.com/jeffh/claude-plugins/tree/main/humanlayer/skills/create-worktree",
+ "raw_url": "https://raw.githubusercontent.com/jeffh/claude-plugins/main/humanlayer/skills/create-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

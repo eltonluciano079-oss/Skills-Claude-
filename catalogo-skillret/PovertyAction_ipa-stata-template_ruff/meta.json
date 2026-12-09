@@ -1,0 +1,15 @@
+{
+ "id": "6ec227aa-f969-4a99-b2e1-086a5328519b",
+ "name": "ruff",
+ "namespace": "@PovertyAction/ipa-stata-template/ruff",
+ "author": "PovertyAction",
+ "license": "mit",
+ "repo": "PovertyAction/ipa-stata-template",
+ "source_url": "https://github.com/PovertyAction/ipa-stata-template/tree/main/.claude/skills/ruff",
+ "raw_url": "https://raw.githubusercontent.com/PovertyAction/ipa-stata-template/main/.claude/skills/ruff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

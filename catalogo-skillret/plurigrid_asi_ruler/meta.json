@@ -1,0 +1,15 @@
+{
+ "id": "50fb5f7d-4ac3-417a-86cd-a109375bcb23",
+ "name": "ruler",
+ "namespace": "@plurigrid/asi/ruler",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ruler",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ruler/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "89391ef7-7dd9-405d-881f-c8416adb5167",
+ "name": "playwright",
+ "namespace": "@secondsky/claude-skills/playwright",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/playwright/skills/playwright",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/playwright/skills/playwright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

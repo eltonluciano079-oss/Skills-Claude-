@@ -1,0 +1,15 @@
+{
+ "id": "eec77881-14ef-4763-869e-f0f0ddd3e97d",
+ "name": "title-expert",
+ "namespace": "@reggiechan74/vp-real-estate/title-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/title-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/title-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

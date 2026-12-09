@@ -1,0 +1,15 @@
+{
+ "id": "26167f2d-80c1-456d-b7eb-9b0c03b0d730",
+ "name": "target-be-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/target-be-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/target-be-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/target-be-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

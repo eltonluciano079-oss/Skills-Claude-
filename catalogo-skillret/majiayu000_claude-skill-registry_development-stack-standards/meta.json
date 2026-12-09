@@ -1,0 +1,15 @@
+{
+ "id": "7e95acec-f08f-4e00-a267-2494ebbb5754",
+ "name": "development-stack-standards",
+ "namespace": "@majiayu000/claude-skill-registry/development-stack-standards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/development-stack-standards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/development-stack-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

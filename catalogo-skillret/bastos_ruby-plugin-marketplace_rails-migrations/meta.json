@@ -1,0 +1,15 @@
+{
+ "id": "bd3b7564-5a5c-45de-9242-c8be44ee87ec",
+ "name": "rails-migrations",
+ "namespace": "@bastos/ruby-plugin-marketplace/rails-migrations",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/ruby-plugin-marketplace",
+ "source_url": "https://github.com/bastos/ruby-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/rails-migrations",
+ "raw_url": "https://raw.githubusercontent.com/bastos/ruby-plugin-marketplace/main/plugins/ruby-on-rails/skills/rails-migrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

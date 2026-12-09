@@ -1,0 +1,15 @@
+{
+ "id": "e9a5491e-6cdb-42bd-a143-6b5e52883e27",
+ "name": "healthsim-populationsim",
+ "namespace": "@mark64oswald/healthsim-workspace/populationsim",
+ "author": "mark64oswald",
+ "license": "apache-2.0",
+ "repo": "mark64oswald/healthsim-workspace",
+ "source_url": "https://github.com/mark64oswald/healthsim-workspace/tree/main/skills/populationsim",
+ "raw_url": "https://raw.githubusercontent.com/mark64oswald/healthsim-workspace/main/skills/populationsim/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

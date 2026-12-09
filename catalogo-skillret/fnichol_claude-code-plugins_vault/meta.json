@@ -1,0 +1,15 @@
+{
+ "id": "8e85da51-27aa-487c-b524-bf7e268a6cb3",
+ "name": "vault",
+ "namespace": "@fnichol/claude-code-plugins/vault",
+ "author": "fnichol",
+ "license": "mit",
+ "repo": "fnichol/claude-code-plugins",
+ "source_url": "https://github.com/fnichol/claude-code-plugins/tree/main/plugins/obsidian/skills/vault",
+ "raw_url": "https://raw.githubusercontent.com/fnichol/claude-code-plugins/main/plugins/obsidian/skills/vault/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

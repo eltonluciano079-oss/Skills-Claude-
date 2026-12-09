@@ -1,0 +1,15 @@
+{
+ "id": "4f7ae558-4363-4057-8064-d9cb1e1fdccf",
+ "name": "task-manager",
+ "namespace": "@julwrites/agent-harness/task-manager",
+ "author": "julwrites",
+ "license": "mit",
+ "repo": "julwrites/agent-harness",
+ "source_url": "https://github.com/julwrites/agent-harness/tree/main/.claude/skills/task-manager",
+ "raw_url": "https://raw.githubusercontent.com/julwrites/agent-harness/main/.claude/skills/task-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

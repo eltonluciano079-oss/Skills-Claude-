@@ -1,0 +1,15 @@
+{
+ "id": "4347e9aa-6449-4cd4-b324-0410edb9afff",
+ "name": "xfi-create-archetype",
+ "namespace": "@zotoio/x-fidelity/xfi-create-archetype",
+ "author": "zotoio",
+ "license": "mit",
+ "repo": "zotoio/x-fidelity",
+ "source_url": "https://github.com/zotoio/x-fidelity/tree/master/.cursor/skills/xfi-create-archetype",
+ "raw_url": "https://raw.githubusercontent.com/zotoio/x-fidelity/master/.cursor/skills/xfi-create-archetype/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

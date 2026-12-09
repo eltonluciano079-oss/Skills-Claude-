@@ -1,0 +1,15 @@
+{
+ "id": "09e71a3e-069d-4a64-a055-feaff1e106c6",
+ "name": "library-detection",
+ "namespace": "@Consiliency/treesitter-chunker/library-detection",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/library-detection",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/library-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

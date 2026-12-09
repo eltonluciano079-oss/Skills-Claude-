@@ -1,0 +1,15 @@
+{
+ "id": "11f6ea35-44e5-40c4-89e8-3ccbeefe1a71",
+ "name": "analyze-attachments",
+ "namespace": "@fatbobman/mail-mcp-bridge/analyze-attachments",
+ "author": "fatbobman",
+ "license": "mit",
+ "repo": "fatbobman/mail-mcp-bridge",
+ "source_url": "https://github.com/fatbobman/mail-mcp-bridge/tree/master/plugins/mail-attachment-analyzer/skills/analyze-attachments",
+ "raw_url": "https://raw.githubusercontent.com/fatbobman/mail-mcp-bridge/master/plugins/mail-attachment-analyzer/skills/analyze-attachments/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

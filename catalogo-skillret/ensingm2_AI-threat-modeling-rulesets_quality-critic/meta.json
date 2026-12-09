@@ -1,0 +1,15 @@
+{
+ "id": "95244937-d67a-491d-82cd-bdeb1280349f",
+ "name": "quality-critic",
+ "namespace": "@ensingm2/AI-threat-modeling-rulesets/quality-critic",
+ "author": "ensingm2",
+ "license": "mit",
+ "repo": "ensingm2/AI-threat-modeling-rulesets",
+ "source_url": "https://github.com/ensingm2/AI-threat-modeling-rulesets/tree/main/.ai-instructions/skills/quality-critic",
+ "raw_url": "https://raw.githubusercontent.com/ensingm2/AI-threat-modeling-rulesets/main/.ai-instructions/skills/quality-critic/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

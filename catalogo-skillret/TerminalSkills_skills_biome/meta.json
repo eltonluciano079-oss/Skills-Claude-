@@ -1,0 +1,15 @@
+{
+ "id": "458cd963-f4b9-494a-b3f3-a2c6bae7ba24",
+ "name": "biome",
+ "namespace": "@TerminalSkills/skills/biome",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/biome",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/biome/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

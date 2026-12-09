@@ -1,0 +1,15 @@
+{
+ "id": "8145999e-c20b-41e1-96e5-76842d3ced20",
+ "name": "iot-device-provisioning",
+ "namespace": "@plurigrid/asi/iot-device-provisioning",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/iot-device-provisioning",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/iot-device-provisioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

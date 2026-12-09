@@ -1,0 +1,15 @@
+{
+ "id": "38d21463-e814-43cc-903a-136600c5042c",
+ "name": "tRPC",
+ "namespace": "@oriolrius/pki-manager-web/trpc",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/trpc",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/trpc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "92f7565b-c9e6-4ad3-a20c-a1bc7cde0e9a",
+ "name": "research",
+ "namespace": "@parcadei/Continuous-Claude-v3/research",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/research/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

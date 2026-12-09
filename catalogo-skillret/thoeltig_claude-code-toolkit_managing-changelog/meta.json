@@ -1,0 +1,15 @@
+{
+ "id": "5dc368db-fc0e-4491-9443-7508b38cb910",
+ "name": "managing-changelog",
+ "namespace": "@thoeltig/claude-code-toolkit/managing-changelog",
+ "author": "thoeltig",
+ "license": "mit",
+ "repo": "thoeltig/claude-code-toolkit",
+ "source_url": "https://github.com/thoeltig/claude-code-toolkit/tree/main/plugins/changelog/skills/managing-changelog",
+ "raw_url": "https://raw.githubusercontent.com/thoeltig/claude-code-toolkit/main/plugins/changelog/skills/managing-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

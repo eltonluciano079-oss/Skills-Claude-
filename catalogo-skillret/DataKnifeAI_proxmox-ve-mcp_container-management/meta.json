@@ -1,0 +1,15 @@
+{
+ "id": "b0c8c986-d030-447b-b292-043a6683ddbc",
+ "name": "container-management",
+ "namespace": "@DataKnifeAI/proxmox-ve-mcp/container-management",
+ "author": "DataKnifeAI",
+ "license": "mit",
+ "repo": "DataKnifeAI/proxmox-ve-mcp",
+ "source_url": "https://github.com/DataKnifeAI/proxmox-ve-mcp/tree/main/.github/skills/container-management",
+ "raw_url": "https://raw.githubusercontent.com/DataKnifeAI/proxmox-ve-mcp/main/.github/skills/container-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

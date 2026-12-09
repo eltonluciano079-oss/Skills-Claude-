@@ -1,0 +1,15 @@
+{
+ "id": "35e6b5ef-037b-4015-882a-ae5adedf00e2",
+ "name": "vialabs",
+ "namespace": "@Cantara/lib-electronic-components/vialabs",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/vialabs",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/vialabs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

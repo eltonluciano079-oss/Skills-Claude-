@@ -1,0 +1,15 @@
+{
+ "id": "fcd6f8f8-9ba5-4be5-a5c2-398f145dec66",
+ "name": "postmortem",
+ "namespace": "@neurofoo/agent-skills/postmortem",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/postmortem",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/postmortem/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

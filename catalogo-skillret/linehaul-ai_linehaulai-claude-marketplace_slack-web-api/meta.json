@@ -1,0 +1,15 @@
+{
+ "id": "3974fe20-cec0-4623-bb9f-fb2b02358efb",
+ "name": "slack-web-api",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/slack-web-api",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/slack-go-sdk/skills/slack-web-api",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/slack-go-sdk/skills/slack-web-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

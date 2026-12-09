@@ -1,0 +1,15 @@
+{
+ "id": "96df1c3e-b315-4822-8837-82f0a05ef118",
+ "name": "ring:using-ring",
+ "namespace": "@LerianStudio/ring/using-ring",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/using-ring",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/using-ring/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

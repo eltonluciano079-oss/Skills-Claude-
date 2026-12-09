@@ -1,0 +1,15 @@
+{
+ "id": "175204ec-9165-4f79-8625-24c5510c3197",
+ "name": "github-issues-from-spec",
+ "namespace": "@adryanev/.dotfiles/github-issues-from-spec",
+ "author": "adryanev",
+ "license": "mit",
+ "repo": "adryanev/.dotfiles",
+ "source_url": "https://github.com/adryanev/.dotfiles/tree/main/.claude/commands/github-issues-from-spec",
+ "raw_url": "https://raw.githubusercontent.com/adryanev/.dotfiles/main/.claude/commands/github-issues-from-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "43eec6f3-743f-4acb-9d4b-9f7864f1d9d0",
+ "name": "service-mesh-expert",
+ "namespace": "@rmyndharis/antigravity-skills/service-mesh-expert",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/service-mesh-expert",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/service-mesh-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

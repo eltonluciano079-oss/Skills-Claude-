@@ -1,0 +1,15 @@
+{
+ "id": "243a3c44-842e-48a3-b16e-2b241838415a",
+ "name": "rfc-process",
+ "namespace": "@melodic-software/claude-code-plugins/rfc-process",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/documentation-standards/skills/rfc-process",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/documentation-standards/skills/rfc-process/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

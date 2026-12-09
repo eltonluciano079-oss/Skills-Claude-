@@ -1,0 +1,15 @@
+{
+ "id": "7b1372b1-8605-4a43-a5aa-815589211758",
+ "name": "gioia-analysis",
+ "namespace": "@carlheath/ogmios/gioia-analysis",
+ "author": "carlheath",
+ "license": "mit",
+ "repo": "carlheath/ogmios",
+ "source_url": "https://github.com/carlheath/ogmios/tree/main/.claude/skills/gioia-analysis",
+ "raw_url": "https://raw.githubusercontent.com/carlheath/ogmios/main/.claude/skills/gioia-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

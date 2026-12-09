@@ -1,0 +1,15 @@
+{
+ "id": "48ca6cb0-15ea-4089-acc4-16dbc4093ea5",
+ "name": "license-advisor",
+ "namespace": "@s-celles/ai-config/license-advisor",
+ "author": "s-celles",
+ "license": "mit",
+ "repo": "s-celles/ai-config",
+ "source_url": "https://github.com/s-celles/ai-config/tree/main/ai/skills/license-advisor",
+ "raw_url": "https://raw.githubusercontent.com/s-celles/ai-config/main/ai/skills/license-advisor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8c002829-a786-43b6-a8d5-0ebdebd2ff05",
+ "name": "plan-writing",
+ "namespace": "@vudovn/antigravity-kit/plan-writing",
+ "author": "vudovn",
+ "license": "mit",
+ "repo": "vudovn/antigravity-kit",
+ "source_url": "https://github.com/vudovn/antigravity-kit/tree/main/.agent/skills/plan-writing",
+ "raw_url": "https://raw.githubusercontent.com/vudovn/antigravity-kit/main/.agent/skills/plan-writing/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

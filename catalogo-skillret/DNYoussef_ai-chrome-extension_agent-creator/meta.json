@@ -1,0 +1,15 @@
+{
+ "id": "06dfa71e-1301-4ed0-b12c-c18a142e1071",
+ "name": "agent-creator",
+ "namespace": "@DNYoussef/ai-chrome-extension/agent-creator",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/agent-creator",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/agent-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

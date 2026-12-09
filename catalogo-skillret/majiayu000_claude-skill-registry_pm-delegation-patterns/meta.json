@@ -1,0 +1,15 @@
+{
+ "id": "72e6dc44-f4b7-45ae-b438-dc2f263ecaca",
+ "name": "pm-delegation-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/pm-delegation-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pm-delegation-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pm-delegation-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

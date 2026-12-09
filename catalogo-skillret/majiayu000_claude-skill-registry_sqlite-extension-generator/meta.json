@@ -1,0 +1,15 @@
+{
+ "id": "6237687b-df6a-4f47-bd17-81ce2a220d54",
+ "name": "sqlite-extension-generator",
+ "namespace": "@majiayu000/claude-skill-registry/sqlite-extension-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sqlite-extension-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sqlite-extension-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dab9d02c-b99d-4d9a-93eb-16e8dc21f06b",
+ "name": "theme-creation",
+ "namespace": "@etewiah/property_web_builder/theme-creation",
+ "author": "etewiah",
+ "license": "mit",
+ "repo": "etewiah/property_web_builder",
+ "source_url": "https://github.com/etewiah/property_web_builder/tree/master/.claude/skills/theme-creation",
+ "raw_url": "https://raw.githubusercontent.com/etewiah/property_web_builder/master/.claude/skills/theme-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

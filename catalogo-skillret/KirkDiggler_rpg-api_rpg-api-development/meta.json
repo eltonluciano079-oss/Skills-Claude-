@@ -1,0 +1,15 @@
+{
+ "id": "b9ca47a0-273c-4cdd-81c4-258d734030b3",
+ "name": "rpg-api-development",
+ "namespace": "@KirkDiggler/rpg-api/rpg-api-development",
+ "author": "KirkDiggler",
+ "license": "mit",
+ "repo": "KirkDiggler/rpg-api",
+ "source_url": "https://github.com/KirkDiggler/rpg-api/tree/main/.claude/skills/rpg-api-development",
+ "raw_url": "https://raw.githubusercontent.com/KirkDiggler/rpg-api/main/.claude/skills/rpg-api-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

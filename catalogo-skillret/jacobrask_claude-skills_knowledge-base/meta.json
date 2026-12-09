@@ -1,0 +1,15 @@
+{
+ "id": "6bf94682-a67b-4647-bf46-7dfb4574df35",
+ "name": "knowledge-base",
+ "namespace": "@jacobrask/claude-skills/knowledge-base",
+ "author": "jacobrask",
+ "license": "mit",
+ "repo": "jacobrask/claude-skills",
+ "source_url": "https://github.com/jacobrask/claude-skills/tree/main/skills/knowledge-base",
+ "raw_url": "https://raw.githubusercontent.com/jacobrask/claude-skills/main/skills/knowledge-base/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

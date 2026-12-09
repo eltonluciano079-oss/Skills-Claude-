@@ -1,0 +1,15 @@
+{
+ "id": "fac06912-2f34-4a3f-9696-7ba5289006bd",
+ "name": "unity-development",
+ "namespace": "@akiojin/unity-mcp-server/unity-development",
+ "author": "akiojin",
+ "license": "mit",
+ "repo": "akiojin/unity-mcp-server",
+ "source_url": "https://github.com/akiojin/unity-mcp-server/tree/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-development",
+ "raw_url": "https://raw.githubusercontent.com/akiojin/unity-mcp-server/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

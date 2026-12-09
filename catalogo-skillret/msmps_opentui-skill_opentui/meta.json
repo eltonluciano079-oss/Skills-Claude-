@@ -1,0 +1,15 @@
+{
+ "id": "630e1fb3-1c1f-4d00-a29e-e2f66ddc6c1b",
+ "name": "opentui",
+ "namespace": "@msmps/opentui-skill/opentui",
+ "author": "msmps",
+ "license": "mit",
+ "repo": "msmps/opentui-skill",
+ "source_url": "https://github.com/msmps/opentui-skill/tree/main/skill/opentui",
+ "raw_url": "https://raw.githubusercontent.com/msmps/opentui-skill/main/skill/opentui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

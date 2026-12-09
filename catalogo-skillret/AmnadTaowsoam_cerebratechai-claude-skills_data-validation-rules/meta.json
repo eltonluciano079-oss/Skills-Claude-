@@ -1,0 +1,15 @@
+{
+ "id": "1ee58ec5-2e25-462c-a7bb-ae7888fda7fb",
+ "name": "Data Validation Rules",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/data-validation-rules",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/43-data-reliability/data-validation-rules",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/43-data-reliability/data-validation-rules/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "62012ded-b793-4777-b650-cfbd813cde16",
+ "name": "skill-validator",
+ "namespace": "@chaorenex1/coding-workflow/skill-validator",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-workflow/tree/main/skills/skill-validator",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-workflow/main/skills/skill-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

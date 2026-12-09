@@ -1,0 +1,15 @@
+{
+ "id": "25da959e-8284-49e6-a083-49d5d652db0e",
+ "name": "git-commit-helper",
+ "namespace": "@alirezarezvani/claude-code-tresor/git-commit-helper",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-tresor",
+ "source_url": "https://github.com/alirezarezvani/claude-code-tresor/tree/main/skills/development/git-commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-tresor/main/skills/development/git-commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

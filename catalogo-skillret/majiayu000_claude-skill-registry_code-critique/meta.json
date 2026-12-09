@@ -1,0 +1,15 @@
+{
+ "id": "4d6b6634-5a71-46ff-89bd-8155785b059b",
+ "name": "code-critique",
+ "namespace": "@majiayu000/claude-skill-registry/code-critique",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/code-critique",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/code-critique/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

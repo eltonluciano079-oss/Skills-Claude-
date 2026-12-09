@@ -1,0 +1,15 @@
+{
+ "id": "4a826950-00fe-408f-92d0-b385ebb50381",
+ "name": "workflow-executor-inline",
+ "namespace": "@majiayu000/claude-skill-registry/workflow-executor-inline",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/workflow-executor-inline",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/workflow-executor-inline/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

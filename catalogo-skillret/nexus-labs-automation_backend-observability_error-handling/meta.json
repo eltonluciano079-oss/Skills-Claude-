@@ -1,0 +1,15 @@
+{
+ "id": "65356381-b07c-48fd-aaef-19e59f27588e",
+ "name": "error-handling",
+ "namespace": "@nexus-labs-automation/backend-observability/error-handling",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/backend-observability",
+ "source_url": "https://github.com/nexus-labs-automation/backend-observability/tree/main/skills/error-handling",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/backend-observability/main/skills/error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

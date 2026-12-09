@@ -1,0 +1,15 @@
+{
+ "id": "3dd959c8-4b80-489e-8407-0b58639e64ff",
+ "name": "e2e-playwright",
+ "namespace": "@majiayu000/claude-skill-registry/e2e-playwright",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/e2e-playwright",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/e2e-playwright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

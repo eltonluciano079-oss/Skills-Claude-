@@ -1,0 +1,15 @@
+{
+ "id": "b199b101-cd8a-4226-b07b-4b986af1bbaa",
+ "name": "refresh-claude",
+ "namespace": "@zbruhnke/claude-code-starter/refresh-claude",
+ "author": "zbruhnke",
+ "license": "mit",
+ "repo": "zbruhnke/claude-code-starter",
+ "source_url": "https://github.com/zbruhnke/claude-code-starter/tree/main/.claude/skills/refresh-claude",
+ "raw_url": "https://raw.githubusercontent.com/zbruhnke/claude-code-starter/main/.claude/skills/refresh-claude/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

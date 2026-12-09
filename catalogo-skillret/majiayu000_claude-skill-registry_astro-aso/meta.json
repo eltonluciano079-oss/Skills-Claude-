@@ -1,0 +1,15 @@
+{
+ "id": "84da36fe-00fd-4d04-91ad-df7e6fb8766b",
+ "name": "astro-aso",
+ "namespace": "@majiayu000/claude-skill-registry/astro-aso",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/astro-aso",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/astro-aso/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

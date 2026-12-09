@@ -1,0 +1,15 @@
+{
+ "id": "8dd4280d-fc01-4caa-94b2-e62598345946",
+ "name": "JIRA Activity Type Categorizer",
+ "namespace": "@openshift-eng/ai-helpers/categorize-activity-type",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/categorize-activity-type",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/categorize-activity-type/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

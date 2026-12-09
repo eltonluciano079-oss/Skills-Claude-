@@ -1,0 +1,15 @@
+{
+ "id": "fdc1b756-10ec-47e2-8811-d7af7f7cefb7",
+ "name": "SOLID Principles Code Review",
+ "namespace": "@jack-michaud/faire/solid-principles-review",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/jack-software/skills/code-review/solid-principles-review",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/jack-software/skills/code-review/solid-principles-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ad09212-841c-422d-8478-d1a276f31b6f",
+ "name": "tmdb",
+ "namespace": "@majiayu000/claude-skill-registry/tmdb",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tmdb",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tmdb/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

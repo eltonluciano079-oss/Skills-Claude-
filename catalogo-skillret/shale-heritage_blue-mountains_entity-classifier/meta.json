@@ -1,0 +1,15 @@
+{
+ "id": "d31fb11b-1a9e-473b-928d-df043ee36a38",
+ "name": "entity-classifier",
+ "namespace": "@shale-heritage/blue-mountains/entity-classifier",
+ "author": "shale-heritage",
+ "license": "apache-2.0",
+ "repo": "shale-heritage/blue-mountains",
+ "source_url": "https://github.com/shale-heritage/blue-mountains/tree/main/.claude/skills/entity-classifier",
+ "raw_url": "https://raw.githubusercontent.com/shale-heritage/blue-mountains/main/.claude/skills/entity-classifier/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

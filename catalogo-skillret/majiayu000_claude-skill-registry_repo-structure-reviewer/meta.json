@@ -1,0 +1,15 @@
+{
+ "id": "0ab17045-ff64-40fa-a2ca-3b71b38ab58c",
+ "name": "repo-structure-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/repo-structure-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/repo-structure-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/repo-structure-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

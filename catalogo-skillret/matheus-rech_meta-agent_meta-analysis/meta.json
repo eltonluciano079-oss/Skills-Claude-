@@ -1,0 +1,15 @@
+{
+ "id": "4bde35d4-0426-4afb-8410-cf1c0fdb10cb",
+ "name": "meta-analysis",
+ "namespace": "@matheus-rech/meta-agent/meta-analysis",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent",
+ "source_url": "https://github.com/matheus-rech/meta-agent/tree/main/packages/skills/meta-analysis",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent/main/packages/skills/meta-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

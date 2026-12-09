@@ -1,0 +1,15 @@
+{
+ "id": "359ca09e-09c4-4404-a154-911d99ce6033",
+ "name": "anime-mj-prompt-builder",
+ "namespace": "@jawhnycooke/claude-code-midjourney/skills",
+ "author": "jawhnycooke",
+ "license": "mit",
+ "repo": "jawhnycooke/claude-code-midjourney",
+ "source_url": "https://github.com/jawhnycooke/claude-code-midjourney/tree/main/plugins/anime-mj/skills",
+ "raw_url": "https://raw.githubusercontent.com/jawhnycooke/claude-code-midjourney/main/plugins/anime-mj/skills/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

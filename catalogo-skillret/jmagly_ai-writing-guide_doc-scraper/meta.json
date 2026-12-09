@@ -1,0 +1,15 @@
+{
+ "id": "1fda078c-1c2f-4646-a5a9-e8f52fb80bc6",
+ "name": "doc-scraper",
+ "namespace": "@jmagly/ai-writing-guide/doc-scraper",
+ "author": "jmagly",
+ "license": "mit",
+ "repo": "jmagly/ai-writing-guide",
+ "source_url": "https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/addons/doc-intelligence/skills/doc-scraper",
+ "raw_url": "https://raw.githubusercontent.com/jmagly/ai-writing-guide/main/agentic/code/addons/doc-intelligence/skills/doc-scraper/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

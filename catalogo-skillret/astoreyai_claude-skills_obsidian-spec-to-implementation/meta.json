@@ -1,0 +1,15 @@
+{
+ "id": "429369b6-95f9-48fb-9553-e28a3007ab0d",
+ "name": "obsidian-spec-to-implementation",
+ "namespace": "@astoreyai/claude-skills/obsidian-spec-to-implementation",
+ "author": "astoreyai",
+ "license": "mit",
+ "repo": "astoreyai/claude-skills",
+ "source_url": "https://github.com/astoreyai/claude-skills/tree/master/skills/obsidian/obsidian-spec-to-implementation",
+ "raw_url": "https://raw.githubusercontent.com/astoreyai/claude-skills/master/skills/obsidian/obsidian-spec-to-implementation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

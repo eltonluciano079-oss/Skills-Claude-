@@ -1,0 +1,15 @@
+{
+ "id": "a42f1eda-6aeb-4bea-b6f6-872db8b96adb",
+ "name": "flow-next-interview",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-interview",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-interview",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-interview/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

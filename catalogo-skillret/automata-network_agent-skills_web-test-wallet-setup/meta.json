@@ -1,0 +1,15 @@
+{
+ "id": "454941c6-5257-42f8-86ef-5fa85a0a8562",
+ "name": "web-test-wallet-setup",
+ "namespace": "@automata-network/agent-skills/web-test-wallet-setup",
+ "author": "automata-network",
+ "license": "mit",
+ "repo": "automata-network/agent-skills",
+ "source_url": "https://github.com/automata-network/agent-skills/tree/main/web-test-wallet-setup",
+ "raw_url": "https://raw.githubusercontent.com/automata-network/agent-skills/main/web-test-wallet-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

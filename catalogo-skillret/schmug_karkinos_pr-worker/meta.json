@@ -1,0 +1,15 @@
+{
+ "id": "9132944b-29dc-4366-b9e6-4fdbf7a9f68f",
+ "name": "pr-worker",
+ "namespace": "@schmug/karkinos/pr-worker",
+ "author": "schmug",
+ "license": "mit",
+ "repo": "schmug/karkinos",
+ "source_url": "https://github.com/schmug/karkinos/tree/main/karkinos-plugin/skills/pr-worker",
+ "raw_url": "https://raw.githubusercontent.com/schmug/karkinos/main/karkinos-plugin/skills/pr-worker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

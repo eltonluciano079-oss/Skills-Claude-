@@ -1,0 +1,15 @@
+{
+ "id": "56b1b4a4-29d8-4cf9-aafe-8b7ea9f9c752",
+ "name": "triage-ci-flake",
+ "namespace": "@payloadcms/payload/triage-ci-flake",
+ "author": "payloadcms",
+ "license": "mit",
+ "repo": "payloadcms/payload",
+ "source_url": "https://github.com/payloadcms/payload/tree/main/.claude/skills/triage-ci-flake",
+ "raw_url": "https://raw.githubusercontent.com/payloadcms/payload/main/.claude/skills/triage-ci-flake/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

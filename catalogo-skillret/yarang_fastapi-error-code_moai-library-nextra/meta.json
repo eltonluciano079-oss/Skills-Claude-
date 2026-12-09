@@ -1,0 +1,15 @@
+{
+ "id": "99017cf4-5225-4edd-a43c-33227e2678aa",
+ "name": "moai-library-nextra",
+ "namespace": "@yarang/fastapi-error-code/moai-library-nextra",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-library-nextra",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-library-nextra/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7aaa2139-28b9-4c8b-80a2-d4c798fc791e",
+ "name": "output-style-governance",
+ "namespace": "@majiayu000/claude-skill-registry/output-style-governance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/output-style-governance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/output-style-governance/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

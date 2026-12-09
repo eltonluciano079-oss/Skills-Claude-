@@ -1,0 +1,15 @@
+{
+ "id": "c5d7745a-1f0e-4097-a3a8-f9b430b113ba",
+ "name": "adf-validation-rules",
+ "namespace": "@JosiahSiegel/claude-code-marketplace/adf-validation-rules",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-code-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-code-marketplace/tree/main/plugins/adf-master/skills/adf-validation-rules",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-code-marketplace/main/plugins/adf-master/skills/adf-validation-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

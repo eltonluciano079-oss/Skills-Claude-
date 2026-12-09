@@ -1,0 +1,15 @@
+{
+ "id": "3d731b91-2f85-4eb2-92b7-ea4e5bbabc37",
+ "name": "Distill Memory",
+ "namespace": "@majiayu000/claude-skill-registry/distill-memory",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/distill-memory",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/distill-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

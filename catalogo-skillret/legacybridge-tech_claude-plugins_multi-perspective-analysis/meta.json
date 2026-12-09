@@ -1,0 +1,15 @@
+{
+ "id": "ef7f35bc-f7b8-45a5-993f-034ce16f0a6c",
+ "name": "multi-perspective-analysis",
+ "namespace": "@legacybridge-tech/claude-plugins/multi-perspective-analysis",
+ "author": "legacybridge-tech",
+ "license": "mit",
+ "repo": "legacybridge-tech/claude-plugins",
+ "source_url": "https://github.com/legacybridge-tech/claude-plugins/tree/main/multi-perspective/skills/multi-perspective-analysis",
+ "raw_url": "https://raw.githubusercontent.com/legacybridge-tech/claude-plugins/main/multi-perspective/skills/multi-perspective-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

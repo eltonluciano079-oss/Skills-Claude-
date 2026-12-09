@@ -1,0 +1,15 @@
+{
+ "id": "eab1b7d0-ae0c-4fa0-b6dc-5d0b76e0cfa9",
+ "name": "bmad-story-planning",
+ "namespace": "@bacoco/BMad-Skills/bmad-story-planning",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-story-planning",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-story-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "product_design"
+}

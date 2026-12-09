@@ -1,0 +1,15 @@
+{
+ "id": "1c11cd9d-9959-452b-96a3-b8b43edc7e81",
+ "name": "avoiding-non-null-assertions",
+ "namespace": "@djankies/claude-configs/avoiding-non-null-assertions",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/avoiding-non-null-assertions",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/avoiding-non-null-assertions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

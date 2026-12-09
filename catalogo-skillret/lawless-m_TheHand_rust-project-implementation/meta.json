@@ -1,0 +1,15 @@
+{
+ "id": "2399410e-82ec-4620-83e2-113ddbba1ef4",
+ "name": "rust-project-implementation",
+ "namespace": "@lawless-m/TheHand/rust-project-implementation",
+ "author": "lawless-m",
+ "license": "mit",
+ "repo": "lawless-m/TheHand",
+ "source_url": "https://github.com/lawless-m/TheHand/tree/main/.claude/skills/rust-project-implementation",
+ "raw_url": "https://raw.githubusercontent.com/lawless-m/TheHand/main/.claude/skills/rust-project-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

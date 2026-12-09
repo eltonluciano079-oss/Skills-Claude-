@@ -1,0 +1,15 @@
+{
+ "id": "c091b6aa-f1da-48bc-953f-090849153809",
+ "name": "english-to-thai-cultural-translation",
+ "namespace": "@tkhongsap/ai-dev-workflow/english-to-thai-cultural-translation",
+ "author": "tkhongsap",
+ "license": "apache-2.0",
+ "repo": "tkhongsap/ai-dev-workflow",
+ "source_url": "https://github.com/tkhongsap/ai-dev-workflow/tree/main/.claude/skills/english-to-thai-cultural-translation",
+ "raw_url": "https://raw.githubusercontent.com/tkhongsap/ai-dev-workflow/main/.claude/skills/english-to-thai-cultural-translation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

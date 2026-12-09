@@ -1,0 +1,15 @@
+{
+ "id": "6b0996a0-1998-42f6-82fb-377006cf1b52",
+ "name": "senior-data-scientist",
+ "namespace": "@alirezarezvani/claude-skills/senior-data-scientist",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-scientist",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering-team/senior-data-scientist/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b0907fcf-da8e-4d21-a14d-14d055e21516",
+ "name": "security-operations-deployment",
+ "namespace": "@harperaa/secure-claude-skills/security-operations",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-operations",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7e9ac0e9-0840-4a63-aab0-d5b5890f4ef6",
+ "name": "insomnia-collection-generator",
+ "namespace": "@patricio0312rev/skills/insomnia-collection-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/testing/insomnia-collection-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/testing/insomnia-collection-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

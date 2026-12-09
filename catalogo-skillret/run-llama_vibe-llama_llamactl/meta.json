@@ -1,0 +1,15 @@
+{
+ "id": "7d05b1e7-b9eb-4625-a1f2-6f3a06a36596",
+ "name": "Use llamactl - a CLI tool for LlamaAgents",
+ "namespace": "@run-llama/vibe-llama/llamactl",
+ "author": "run-llama",
+ "license": "mit",
+ "repo": "run-llama/vibe-llama",
+ "source_url": "https://github.com/run-llama/vibe-llama/tree/main/documentation/skills/llamactl",
+ "raw_url": "https://raw.githubusercontent.com/run-llama/vibe-llama/main/documentation/skills/llamactl/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "deploy",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

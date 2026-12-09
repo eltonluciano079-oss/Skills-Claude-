@@ -1,0 +1,15 @@
+{
+ "id": "1e31447b-1330-47a0-a4b1-b24049f513af",
+ "name": "python-cleanup",
+ "namespace": "@majiayu000/claude-skill-registry/python-cleanup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/python-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/python-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

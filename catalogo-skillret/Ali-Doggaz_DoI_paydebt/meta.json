@@ -1,0 +1,15 @@
+{
+ "id": "aa76285c-29c9-4bf1-a033-c721b1a86dff",
+ "name": "paydebt",
+ "namespace": "@Ali-Doggaz/DoI/paydebt",
+ "author": "Ali-Doggaz",
+ "license": "mit",
+ "repo": "Ali-Doggaz/DoI",
+ "source_url": "https://github.com/Ali-Doggaz/DoI/tree/main/.claude/skills/paydebt",
+ "raw_url": "https://raw.githubusercontent.com/Ali-Doggaz/DoI/main/.claude/skills/paydebt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

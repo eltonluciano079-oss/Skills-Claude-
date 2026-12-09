@@ -1,0 +1,15 @@
+{
+ "id": "affe0e2a-486f-4456-8a0e-475e595833f0",
+ "name": "anoma-intents",
+ "namespace": "@plurigrid/asi/anoma-intents",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/anoma-intents",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/anoma-intents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

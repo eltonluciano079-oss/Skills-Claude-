@@ -1,0 +1,15 @@
+{
+ "id": "f3a36ca9-9de9-48a4-90a0-79f6c4e3716e",
+ "name": "go-code-review",
+ "namespace": "@cxuu/golang-skills/go-code-review",
+ "author": "cxuu",
+ "license": "apache-2.0",
+ "repo": "cxuu/golang-skills",
+ "source_url": "https://github.com/cxuu/golang-skills/tree/main/skills/go-code-review",
+ "raw_url": "https://raw.githubusercontent.com/cxuu/golang-skills/main/skills/go-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

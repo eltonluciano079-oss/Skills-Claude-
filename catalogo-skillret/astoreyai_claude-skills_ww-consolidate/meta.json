@@ -1,0 +1,15 @@
+{
+ "id": "adeb7246-9030-44c0-8bf9-591a89780abf",
+ "name": "ww-consolidate",
+ "namespace": "@astoreyai/claude-skills/ww-consolidate",
+ "author": "astoreyai",
+ "license": "mit",
+ "repo": "astoreyai/claude-skills",
+ "source_url": "https://github.com/astoreyai/claude-skills/tree/master/skills/memory/world-weaver/skills/ww-consolidate",
+ "raw_url": "https://raw.githubusercontent.com/astoreyai/claude-skills/master/skills/memory/world-weaver/skills/ww-consolidate/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

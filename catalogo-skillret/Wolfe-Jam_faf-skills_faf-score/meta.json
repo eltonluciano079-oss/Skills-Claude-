@@ -1,0 +1,15 @@
+{
+ "id": "2536d4c6-6876-4cd5-9fa7-71247b9559cc",
+ "name": "faf-score",
+ "namespace": "@Wolfe-Jam/faf-skills/faf-score",
+ "author": "Wolfe-Jam",
+ "license": "mit",
+ "repo": "Wolfe-Jam/faf-skills",
+ "source_url": "https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/faf-score",
+ "raw_url": "https://raw.githubusercontent.com/Wolfe-Jam/faf-skills/main/skills/faf-score/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

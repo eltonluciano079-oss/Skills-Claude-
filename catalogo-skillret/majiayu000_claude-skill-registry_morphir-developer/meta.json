@@ -1,0 +1,15 @@
+{
+ "id": "fc5de5f0-eaaf-428d-b38b-cd6e56830c28",
+ "name": "morphir-developer",
+ "namespace": "@majiayu000/claude-skill-registry/morphir-developer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/morphir-developer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/morphir-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

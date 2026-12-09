@@ -1,0 +1,15 @@
+{
+ "id": "06cbe0af-76d4-4d9b-b77e-0b8ea41f32d0",
+ "name": "macroblock",
+ "namespace": "@Cantara/lib-electronic-components/macroblock",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/macroblock",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/macroblock/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

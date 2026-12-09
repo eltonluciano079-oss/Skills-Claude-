@@ -1,0 +1,15 @@
+{
+ "id": "c0679be3-cad8-451e-a4e0-5a22a46a0799",
+ "name": "wallet-send-bsv",
+ "namespace": "@majiayu000/claude-skill-registry/wallet-send-bsv",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/wallet-send-bsv",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/wallet-send-bsv/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

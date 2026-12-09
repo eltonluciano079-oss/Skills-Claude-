@@ -1,0 +1,15 @@
+{
+ "id": "4ecee4b5-4777-47d8-aa5f-7cf28a160441",
+ "name": "GitHub CLI",
+ "namespace": "@oriolrius/pki-manager-web/github-cli",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/github-cli",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/github-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

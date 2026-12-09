@@ -1,0 +1,15 @@
+{
+ "id": "9e71f389-1aeb-4a52-b5ba-1eedbeb53584",
+ "name": "receiving-code-review",
+ "namespace": "@HankLiu447/SuperSpec/receiving-code-review",
+ "author": "HankLiu447",
+ "license": "mit",
+ "repo": "HankLiu447/SuperSpec",
+ "source_url": "https://github.com/HankLiu447/SuperSpec/tree/main/skills/receiving-code-review",
+ "raw_url": "https://raw.githubusercontent.com/HankLiu447/SuperSpec/main/skills/receiving-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

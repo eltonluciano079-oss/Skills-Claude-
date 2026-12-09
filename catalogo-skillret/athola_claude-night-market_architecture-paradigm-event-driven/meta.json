@@ -1,0 +1,15 @@
+{
+ "id": "9b33d50e-0eae-43c6-b6de-280d04ff30cd",
+ "name": "architecture-paradigm-event-driven",
+ "namespace": "@athola/claude-night-market/architecture-paradigm-event-driven",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/archetypes/skills/architecture-paradigm-event-driven",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/archetypes/skills/architecture-paradigm-event-driven/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

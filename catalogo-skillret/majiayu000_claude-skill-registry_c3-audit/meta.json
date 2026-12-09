@@ -1,0 +1,15 @@
+{
+ "id": "d1281660-6a44-43c2-abd8-c98ec9a87161",
+ "name": "c3-audit",
+ "namespace": "@majiayu000/claude-skill-registry/c3-audit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/c3-audit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/c3-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

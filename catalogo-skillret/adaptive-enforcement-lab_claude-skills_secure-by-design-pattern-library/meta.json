@@ -1,0 +1,15 @@
+{
+ "id": "e20b8d65-fc35-4feb-9d79-b4858d47cbf6",
+ "name": "secure-by-design-pattern-library",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/secure-by-design-pattern-library",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/secure-by-design-pattern-library",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/secure-by-design-pattern-library/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c2184df0-7806-4ca7-ba1b-c17d12cfea5b",
+ "name": "report-generator",
+ "namespace": "@CuriousLearner/devkit/report-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/report-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/report-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

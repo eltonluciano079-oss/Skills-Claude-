@@ -1,0 +1,15 @@
+{
+ "id": "9f7f4da8-e627-4de2-901c-ccebd1f11a6a",
+ "name": "universal-example",
+ "namespace": "@JiangDing1990/universal-skill-kit/universal-skill",
+ "author": "JiangDing1990",
+ "license": "mit",
+ "repo": "JiangDing1990/universal-skill-kit",
+ "source_url": "https://github.com/JiangDing1990/universal-skill-kit/tree/main/examples/universal-skill",
+ "raw_url": "https://raw.githubusercontent.com/JiangDing1990/universal-skill-kit/main/examples/universal-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ea25d48-d79c-40b6-85e8-01b829ee4a9a",
+ "name": "progress-sync",
+ "namespace": "@anton-abyzov/specweave/progress-sync",
+ "author": "anton-abyzov",
+ "license": "mit",
+ "repo": "anton-abyzov/specweave",
+ "source_url": "https://github.com/anton-abyzov/specweave/tree/develop/plugins/specweave/skills/progress-sync",
+ "raw_url": "https://raw.githubusercontent.com/anton-abyzov/specweave/develop/plugins/specweave/skills/progress-sync/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

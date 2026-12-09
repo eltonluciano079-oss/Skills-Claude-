@@ -1,0 +1,15 @@
+{
+ "id": "817dbdf9-e699-4881-a99a-29f3082c7e15",
+ "name": "argocd-audit",
+ "namespace": "@huseyindeniz/gitops-lab/argocd-audit",
+ "author": "huseyindeniz",
+ "license": "mit",
+ "repo": "huseyindeniz/gitops-lab",
+ "source_url": "https://github.com/huseyindeniz/gitops-lab/tree/main/.claude/skills/argocd-audit",
+ "raw_url": "https://raw.githubusercontent.com/huseyindeniz/gitops-lab/main/.claude/skills/argocd-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

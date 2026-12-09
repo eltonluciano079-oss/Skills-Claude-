@@ -1,0 +1,15 @@
+{
+ "id": "c4437484-7cfa-4a5c-bee0-54ef10be3aca",
+ "name": "patent-diagram-generator",
+ "namespace": "@RobThePCGuy/Claude-Patent-Creator/patent-diagram-generator",
+ "author": "RobThePCGuy",
+ "license": "mit",
+ "repo": "RobThePCGuy/Claude-Patent-Creator",
+ "source_url": "https://github.com/RobThePCGuy/Claude-Patent-Creator/tree/main/skills/patent-diagram-generator",
+ "raw_url": "https://raw.githubusercontent.com/RobThePCGuy/Claude-Patent-Creator/main/skills/patent-diagram-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

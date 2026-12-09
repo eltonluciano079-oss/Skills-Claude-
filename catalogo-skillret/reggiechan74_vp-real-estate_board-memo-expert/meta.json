@@ -1,0 +1,15 @@
+{
+ "id": "30a79030-22cf-43c9-a41f-fde1f30eab39",
+ "name": "board-memo-expert",
+ "namespace": "@reggiechan74/vp-real-estate/board-memo-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/board-memo-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/board-memo-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

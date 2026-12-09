@@ -1,0 +1,15 @@
+{
+ "id": "dd427af5-f9e0-4aa8-aa0a-b5bc06381ec3",
+ "name": "pattern-finder",
+ "namespace": "@lis186/SourceAtlas/pattern-finder",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/skills/pattern-finder",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/skills/pattern-finder/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

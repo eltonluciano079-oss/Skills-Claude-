@@ -1,0 +1,15 @@
+{
+ "id": "c1795eaf-a9fb-420a-a5e3-19de7d27dbee",
+ "name": "resolving-type-errors",
+ "namespace": "@djankies/claude-configs/resolving-type-errors",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/resolving-type-errors",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/resolving-type-errors/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

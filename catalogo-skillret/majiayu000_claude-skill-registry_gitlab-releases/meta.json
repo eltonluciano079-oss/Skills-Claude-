@@ -1,0 +1,15 @@
+{
+ "id": "e7b6cd31-4925-4746-9e16-91dbb34eff43",
+ "name": "gitlab-releases",
+ "namespace": "@majiayu000/claude-skill-registry/gitlab-releases",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gitlab-releases",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gitlab-releases/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

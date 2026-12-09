@@ -1,0 +1,15 @@
+{
+ "id": "85acdf1c-ca58-4cca-869c-e14e1f9fea7e",
+ "name": "hotfix",
+ "namespace": "@WellApp-ai/Well/hotfix",
+ "author": "WellApp-ai",
+ "license": "mit",
+ "repo": "WellApp-ai/Well",
+ "source_url": "https://github.com/WellApp-ai/Well/tree/main/cursor-rules/skills/hotfix",
+ "raw_url": "https://raw.githubusercontent.com/WellApp-ai/Well/main/cursor-rules/skills/hotfix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

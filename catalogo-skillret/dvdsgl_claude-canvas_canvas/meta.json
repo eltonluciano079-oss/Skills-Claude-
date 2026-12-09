@@ -1,0 +1,15 @@
+{
+ "id": "58720653-164f-488f-a378-504a899079cc",
+ "name": "canvas",
+ "namespace": "@dvdsgl/claude-canvas/canvas",
+ "author": "dvdsgl",
+ "license": "mit",
+ "repo": "dvdsgl/claude-canvas",
+ "source_url": "https://github.com/dvdsgl/claude-canvas/tree/main/canvas/skills/canvas",
+ "raw_url": "https://raw.githubusercontent.com/dvdsgl/claude-canvas/main/canvas/skills/canvas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

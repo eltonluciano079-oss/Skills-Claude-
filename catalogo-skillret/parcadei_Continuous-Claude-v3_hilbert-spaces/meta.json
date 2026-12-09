@@ -1,0 +1,15 @@
+{
+ "id": "f3adbf1e-d6b4-43f7-8f1f-6b3e5f577afa",
+ "name": "hilbert-spaces",
+ "namespace": "@parcadei/Continuous-Claude-v3/hilbert-spaces",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/functional-analysis/hilbert-spaces",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/functional-analysis/hilbert-spaces/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

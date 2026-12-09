@@ -1,0 +1,15 @@
+{
+ "id": "50d3aa08-146c-4d39-a367-68491e11dbfe",
+ "name": "subagent-driven-development",
+ "namespace": "@synqing/Lightwave-Ledstrip/subagent-driven-development",
+ "author": "synqing",
+ "license": "apache-2.0",
+ "repo": "synqing/Lightwave-Ledstrip",
+ "source_url": "https://github.com/synqing/Lightwave-Ledstrip/tree/main/.claude/skills/subagent-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/synqing/Lightwave-Ledstrip/main/.claude/skills/subagent-driven-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

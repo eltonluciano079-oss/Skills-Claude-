@@ -1,0 +1,15 @@
+{
+ "id": "9da9a618-55a8-4124-837e-c97ff3e661df",
+ "name": "development-workflow",
+ "namespace": "@athola/claude-night-market/development-workflow",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/abstract/docs/examples/modular-skills/complete-skills/development-workflow",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/abstract/docs/examples/modular-skills/complete-skills/development-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

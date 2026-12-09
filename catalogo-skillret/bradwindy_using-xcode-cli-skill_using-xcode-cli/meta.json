@@ -1,0 +1,15 @@
+{
+ "id": "aaa242ef-ee29-4d09-afee-43c0bef80b0e",
+ "name": "using-xcode-cli",
+ "namespace": "@bradwindy/using-xcode-cli-skill/using-xcode-cli",
+ "author": "bradwindy",
+ "license": "mit",
+ "repo": "bradwindy/using-xcode-cli-skill",
+ "source_url": "https://github.com/bradwindy/using-xcode-cli-skill/tree/main/skills/using-xcode-cli",
+ "raw_url": "https://raw.githubusercontent.com/bradwindy/using-xcode-cli-skill/main/skills/using-xcode-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5c3bc99f-97b6-4d19-85dd-577e8d30b352",
+ "name": "customer-insights",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/customer-insights",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/customer-insights",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/customer-insights/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

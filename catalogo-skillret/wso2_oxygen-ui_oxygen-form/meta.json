@@ -1,0 +1,15 @@
+{
+ "id": "ee5d5453-a7ab-4761-8506-8927d14cffb2",
+ "name": "oxygen-form",
+ "namespace": "@wso2/oxygen-ui/oxygen-form",
+ "author": "wso2",
+ "license": "apache-2.0",
+ "repo": "wso2/oxygen-ui",
+ "source_url": "https://github.com/wso2/oxygen-ui/tree/main/packages/oxygen-ui/.claude/skills/oxygen-form",
+ "raw_url": "https://raw.githubusercontent.com/wso2/oxygen-ui/main/packages/oxygen-ui/.claude/skills/oxygen-form/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

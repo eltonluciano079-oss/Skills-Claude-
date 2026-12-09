@@ -1,0 +1,15 @@
+{
+ "id": "984b6fcf-570d-46cd-9c2a-4ec966cdf043",
+ "name": "scholar-evaluation",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/scholar-evaluation",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/scholar-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/scholar-evaluation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

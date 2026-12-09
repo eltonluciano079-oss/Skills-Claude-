@@ -1,0 +1,15 @@
+{
+ "id": "e3d95622-8b5c-4dc5-b9c4-1a40980f762f",
+ "name": "grey-haven-code-quality-analysis",
+ "namespace": "@greyhaven-ai/claude-code-config/code-quality-analysis",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/core/skills/code-quality-analysis",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/core/skills/code-quality-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

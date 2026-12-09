@@ -1,0 +1,15 @@
+{
+ "id": "d89ef7c8-844c-4b8e-b08e-63aefda33cb1",
+ "name": "ui-theme",
+ "namespace": "@Higashi-Kota/drawing-explorer/ui-theme",
+ "author": "Higashi-Kota",
+ "license": "mit",
+ "repo": "Higashi-Kota/drawing-explorer",
+ "source_url": "https://github.com/Higashi-Kota/drawing-explorer/tree/main/.claude/skills/ui-theme",
+ "raw_url": "https://raw.githubusercontent.com/Higashi-Kota/drawing-explorer/main/.claude/skills/ui-theme/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

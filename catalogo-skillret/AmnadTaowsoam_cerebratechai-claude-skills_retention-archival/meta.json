@@ -1,0 +1,15 @@
+{
+ "id": "e6811517-73ba-475e-b18b-d0f5cc637ca1",
+ "name": "Retention and Archival",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/retention-archival",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/70-data-platform-governance/retention-archival",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/70-data-platform-governance/retention-archival/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "database"
+}

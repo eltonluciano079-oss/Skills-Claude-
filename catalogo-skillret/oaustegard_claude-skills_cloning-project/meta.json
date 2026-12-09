@@ -1,0 +1,15 @@
+{
+ "id": "3e5624f7-94da-470c-b6db-7856f26fc3cc",
+ "name": "cloning-project",
+ "namespace": "@oaustegard/claude-skills/cloning-project",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/cloning-project",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/cloning-project/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

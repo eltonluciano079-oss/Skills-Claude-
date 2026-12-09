@@ -1,0 +1,15 @@
+{
+ "id": "d5eecd7d-17c8-41c9-a3fe-cc36a4b50b91",
+ "name": "building-logseq-plugins",
+ "namespace": "@C0ntr0lledCha0s/claude-code-plugin-automations/building-logseq-plugins",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/claude-code-plugin-automations",
+ "source_url": "https://github.com/C0ntr0lledCha0s/claude-code-plugin-automations/tree/main/logseq-expert/skills/building-logseq-plugins",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/claude-code-plugin-automations/main/logseq-expert/skills/building-logseq-plugins/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

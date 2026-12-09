@@ -1,0 +1,15 @@
+{
+ "id": "513f5048-b045-4250-af88-3481230a8ec5",
+ "name": "log-analytics",
+ "namespace": "@My3VM/CladeSkillDemo/log-analytics",
+ "author": "My3VM",
+ "license": "mit",
+ "repo": "My3VM/CladeSkillDemo",
+ "source_url": "https://github.com/My3VM/CladeSkillDemo/tree/main/.claude/skills/log-analytics",
+ "raw_url": "https://raw.githubusercontent.com/My3VM/CladeSkillDemo/main/.claude/skills/log-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

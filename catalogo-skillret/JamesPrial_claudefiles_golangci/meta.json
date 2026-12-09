@@ -1,0 +1,15 @@
+{
+ "id": "dbef7a0a-c528-4e8d-9a50-46fc3fded414",
+ "name": "golangci-lint",
+ "namespace": "@JamesPrial/claudefiles/golangci",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/linting/golangci",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/linting/golangci/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

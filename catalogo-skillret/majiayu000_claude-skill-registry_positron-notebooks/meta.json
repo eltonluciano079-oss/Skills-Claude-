@@ -1,0 +1,15 @@
+{
+ "id": "c511bae6-3127-4162-bbb8-45f5e5b9bc1b",
+ "name": "positron-notebooks",
+ "namespace": "@majiayu000/claude-skill-registry/positron-notebooks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/positron-notebooks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/positron-notebooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

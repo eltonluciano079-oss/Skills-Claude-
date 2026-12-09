@@ -1,0 +1,15 @@
+{
+ "id": "f9775244-8498-410a-a707-725c456dfdb3",
+ "name": "mermaid-skill",
+ "namespace": "@SteelMorgan/cursor-anthropic-skills/MERMAID_SKILL.md",
+ "author": "SteelMorgan",
+ "license": "mit",
+ "repo": "SteelMorgan/cursor-anthropic-skills",
+ "source_url": "https://github.com/SteelMorgan/cursor-anthropic-skills/tree/main/custom-skills/MERMAID_SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/SteelMorgan/cursor-anthropic-skills/main/custom-skills/MERMAID_SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

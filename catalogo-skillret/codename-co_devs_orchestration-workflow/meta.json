@@ -1,0 +1,15 @@
+{
+ "id": "780fa118-a786-4be1-aedb-ac0b9e0e5e17",
+ "name": "orchestration-workflow",
+ "namespace": "@codename-co/devs/orchestration-workflow",
+ "author": "codename-co",
+ "license": "mit",
+ "repo": "codename-co/devs",
+ "source_url": "https://github.com/codename-co/devs/tree/main/.github/skills/orchestration-workflow",
+ "raw_url": "https://raw.githubusercontent.com/codename-co/devs/main/.github/skills/orchestration-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

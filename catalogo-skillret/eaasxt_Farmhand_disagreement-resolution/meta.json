@@ -1,0 +1,15 @@
+{
+ "id": "1fcfaca4-3d14-4f91-bdb2-49baa5614dcb",
+ "name": "disagreement-resolution",
+ "namespace": "@eaasxt/Farmhand/disagreement-resolution",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/disagreement-resolution",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/disagreement-resolution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "398c8f58-03c1-4a9a-9842-c3ac721bcdec",
+ "name": "biopython",
+ "namespace": "@lifangda/claude-plugins/biopython",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/bioinformatics/biopython",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/bioinformatics/biopython/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

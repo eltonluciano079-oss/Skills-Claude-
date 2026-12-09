@@ -1,0 +1,15 @@
+{
+ "id": "d4110a18-617f-4785-b601-815efeea0bf9",
+ "name": "gcp-bq-data-loading",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/gcp-bq-data-loading",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/gcp-bq-data-loading",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/gcp-bq-data-loading/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

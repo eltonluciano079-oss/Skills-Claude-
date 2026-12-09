@@ -1,0 +1,15 @@
+{
+ "id": "674176d8-b125-46df-ba16-5da8416f3416",
+ "name": "mod-actions",
+ "namespace": "@civitai/civitai/mod-actions",
+ "author": "civitai",
+ "license": "apache-2.0",
+ "repo": "civitai/civitai",
+ "source_url": "https://github.com/civitai/civitai/tree/main/.claude/skills/mod-actions",
+ "raw_url": "https://raw.githubusercontent.com/civitai/civitai/main/.claude/skills/mod-actions/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "296534fe-2aa9-4be0-a7d1-3c7b3c0be4de",
+ "name": "commit",
+ "namespace": "@stared/vibe-commit/commit",
+ "author": "stared",
+ "license": "mit",
+ "repo": "stared/vibe-commit",
+ "source_url": "https://github.com/stared/vibe-commit/tree/main/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/stared/vibe-commit/main/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

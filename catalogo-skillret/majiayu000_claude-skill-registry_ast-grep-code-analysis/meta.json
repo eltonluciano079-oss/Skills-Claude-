@@ -1,0 +1,15 @@
+{
+ "id": "8b004705-c5fe-4850-93e1-fe4e65648d9e",
+ "name": "ast-grep-code-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/ast-grep-code-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ast-grep-code-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ast-grep-code-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

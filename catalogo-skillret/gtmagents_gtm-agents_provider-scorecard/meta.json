@@ -1,0 +1,15 @@
+{
+ "id": "3924c1cb-f8fc-41c9-92eb-2f925c2793ca",
+ "name": "provider-scorecard",
+ "namespace": "@gtmagents/gtm-agents/provider-scorecard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/data-signal-enrichment/skills/provider-scorecard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/data-signal-enrichment/skills/provider-scorecard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

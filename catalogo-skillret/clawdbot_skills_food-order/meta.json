@@ -1,0 +1,15 @@
+{
+ "id": "45f1acfb-d029-4c54-b3d5-f96001d42d59",
+ "name": "food-order",
+ "namespace": "@clawdbot/skills/food-order",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/steipete/food-order",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/steipete/food-order/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

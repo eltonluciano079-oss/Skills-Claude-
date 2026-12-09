@@ -1,0 +1,15 @@
+{
+ "id": "c9d29a78-ee46-4c2f-b4d7-41348035d9e6",
+ "name": "agent-browser-loop",
+ "namespace": "@jasonsilberman/agent-browser-loop/agent-browser-loop",
+ "author": "jasonsilberman",
+ "license": "mit",
+ "repo": "jasonsilberman/agent-browser-loop",
+ "source_url": "https://github.com/jasonsilberman/agent-browser-loop/tree/main/.claude/skills/agent-browser-loop",
+ "raw_url": "https://raw.githubusercontent.com/jasonsilberman/agent-browser-loop/main/.claude/skills/agent-browser-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

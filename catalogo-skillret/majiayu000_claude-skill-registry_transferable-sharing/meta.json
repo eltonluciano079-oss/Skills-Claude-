@@ -1,0 +1,15 @@
+{
+ "id": "0ac42629-5b4d-4aa6-add8-2d41f1c7a16b",
+ "name": "transferable-sharing",
+ "namespace": "@majiayu000/claude-skill-registry/transferable-sharing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/transferable-sharing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/transferable-sharing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

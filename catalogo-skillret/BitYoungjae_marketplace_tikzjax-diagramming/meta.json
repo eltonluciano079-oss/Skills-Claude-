@@ -1,0 +1,15 @@
+{
+ "id": "ff060f56-dbb6-4d93-91c3-27ce1946bc05",
+ "name": "tikzjax-diagramming",
+ "namespace": "@BitYoungjae/marketplace/tikzjax-diagramming",
+ "author": "BitYoungjae",
+ "license": "mit",
+ "repo": "BitYoungjae/marketplace",
+ "source_url": "https://github.com/BitYoungjae/marketplace/tree/main/plugins/obsidian-blocks/skills/tikzjax-diagramming",
+ "raw_url": "https://raw.githubusercontent.com/BitYoungjae/marketplace/main/plugins/obsidian-blocks/skills/tikzjax-diagramming/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "21f9fbac-6c98-467c-810f-6e1790acb229",
+ "name": "jira:status",
+ "namespace": "@Lobbi-Docs/claude/jira-status",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/jira-status",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/jira-status/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

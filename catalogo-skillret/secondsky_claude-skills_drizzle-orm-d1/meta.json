@@ -1,0 +1,15 @@
+{
+ "id": "e2dae33b-5fee-49ae-9b40-b6c1f8b87047",
+ "name": "drizzle-orm-d1",
+ "namespace": "@secondsky/claude-skills/drizzle-orm-d1",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/drizzle-orm-d1/skills/drizzle-orm-d1",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/drizzle-orm-d1/skills/drizzle-orm-d1/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

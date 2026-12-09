@@ -1,0 +1,15 @@
+{
+ "id": "cf8f4fc4-171a-4ba9-bd74-d62e7e440a19",
+ "name": "debug-detective",
+ "namespace": "@j0KZ/mcp-agents/debug-detective",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/debug-detective",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/debug-detective/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

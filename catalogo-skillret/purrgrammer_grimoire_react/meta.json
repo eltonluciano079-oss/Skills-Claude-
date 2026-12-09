@@ -1,0 +1,15 @@
+{
+ "id": "116aa44e-a064-4c68-9915-4285d4f78206",
+ "name": "react",
+ "namespace": "@purrgrammer/grimoire/react",
+ "author": "purrgrammer",
+ "license": "mit",
+ "repo": "purrgrammer/grimoire",
+ "source_url": "https://github.com/purrgrammer/grimoire/tree/main/.claude/skills/react",
+ "raw_url": "https://raw.githubusercontent.com/purrgrammer/grimoire/main/.claude/skills/react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

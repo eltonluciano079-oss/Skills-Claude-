@@ -1,0 +1,15 @@
+{
+ "id": "c38dd782-ba3f-4cf0-b42b-01a66198c825",
+ "name": "moai-platform-clerk",
+ "namespace": "@yarang/fastapi-error-code/moai-platform-clerk",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-platform-clerk",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-platform-clerk/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

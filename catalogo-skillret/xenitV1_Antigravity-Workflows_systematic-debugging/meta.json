@@ -1,0 +1,15 @@
+{
+ "id": "7061d69a-ceca-4bd9-b0bd-f62bf0d5053d",
+ "name": "systematic-debugging",
+ "namespace": "@xenitV1/Antigravity-Workflows/systematic-debugging",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/systematic-debugging",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/systematic-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

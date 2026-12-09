@@ -1,0 +1,15 @@
+{
+ "id": "1a2bfc85-6bed-4e92-a1c6-8aca29824069",
+ "name": "create-example",
+ "namespace": "@ROBOTIS-GIT/zenoh_ros2_sdk/create-example",
+ "author": "ROBOTIS-GIT",
+ "license": "apache-2.0",
+ "repo": "ROBOTIS-GIT/zenoh_ros2_sdk",
+ "source_url": "https://github.com/ROBOTIS-GIT/zenoh_ros2_sdk/tree/main/.claude/skills/create-example",
+ "raw_url": "https://raw.githubusercontent.com/ROBOTIS-GIT/zenoh_ros2_sdk/main/.claude/skills/create-example/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

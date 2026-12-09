@@ -1,0 +1,15 @@
+{
+ "id": "ec846e4f-a351-48ba-9909-ec994e67e4cc",
+ "name": "gemini",
+ "namespace": "@osoleve/the-fold/gemini",
+ "author": "osoleve",
+ "license": "apache-2.0",
+ "repo": "osoleve/the-fold",
+ "source_url": "https://github.com/osoleve/the-fold/tree/main/.claude/skills/gemini",
+ "raw_url": "https://raw.githubusercontent.com/osoleve/the-fold/main/.claude/skills/gemini/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

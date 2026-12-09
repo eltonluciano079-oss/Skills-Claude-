@@ -1,0 +1,15 @@
+{
+ "id": "b384a611-30fe-4f14-b86a-64440ecd0e27",
+ "name": "documentation-guidelines",
+ "namespace": "@thienanblog/awesome-ai-agent-skills/documentation-guidelines",
+ "author": "thienanblog",
+ "license": "apache-2.0",
+ "repo": "thienanblog/awesome-ai-agent-skills",
+ "source_url": "https://github.com/thienanblog/awesome-ai-agent-skills/tree/main/skills/documentation-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/thienanblog/awesome-ai-agent-skills/main/skills/documentation-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

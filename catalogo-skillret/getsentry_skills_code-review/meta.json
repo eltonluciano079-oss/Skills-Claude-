@@ -1,0 +1,15 @@
+{
+ "id": "94768cab-961f-4adf-b664-0f43de3a4417",
+ "name": "code-review",
+ "namespace": "@getsentry/skills/code-review",
+ "author": "getsentry",
+ "license": "apache-2.0",
+ "repo": "getsentry/skills",
+ "source_url": "https://github.com/getsentry/skills/tree/main/plugins/sentry-skills/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/skills/main/plugins/sentry-skills/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

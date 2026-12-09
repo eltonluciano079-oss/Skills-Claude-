@@ -1,0 +1,15 @@
+{
+ "id": "e7646b14-35aa-4359-b8b4-6e8e37d4c894",
+ "name": "docker-infra",
+ "namespace": "@majiayu000/claude-skill-registry/docker-infra",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/docker-infra",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/docker-infra/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

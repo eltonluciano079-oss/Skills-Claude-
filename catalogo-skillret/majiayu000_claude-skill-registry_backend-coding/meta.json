@@ -1,0 +1,15 @@
+{
+ "id": "7793c521-cc37-4408-84de-9bd8c535f065",
+ "name": "backend-coding",
+ "namespace": "@majiayu000/claude-skill-registry/backend-coding",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/backend-coding",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/backend-coding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

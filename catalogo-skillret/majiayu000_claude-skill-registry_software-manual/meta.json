@@ -1,0 +1,15 @@
+{
+ "id": "783d9521-ced3-4380-aef5-2907b14104f1",
+ "name": "software-manual",
+ "namespace": "@majiayu000/claude-skill-registry/software-manual",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/software-manual",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/software-manual/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

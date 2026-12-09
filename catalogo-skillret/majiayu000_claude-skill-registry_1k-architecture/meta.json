@@ -1,0 +1,15 @@
+{
+ "id": "e3f0c01a-c116-4332-bb0a-c90f559337f6",
+ "name": "1k-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/1k-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/1k-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/1k-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fd5d08c1-47b4-426e-91f6-6d2a6b00f872",
+ "name": "pull-request-skill",
+ "namespace": "@marcioaltoe/claude-craftkit/pull-request-skill",
+ "author": "marcioaltoe",
+ "license": "mit",
+ "repo": "marcioaltoe/claude-craftkit",
+ "source_url": "https://github.com/marcioaltoe/claude-craftkit/tree/main/plugins/reviewer/skills/pull-request-skill",
+ "raw_url": "https://raw.githubusercontent.com/marcioaltoe/claude-craftkit/main/plugins/reviewer/skills/pull-request-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3592bff5-ed21-409f-ba8a-2e50262128c2",
+ "name": "flow",
+ "namespace": "@lis186/SourceAtlas/flow",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/commands/flow",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/commands/flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

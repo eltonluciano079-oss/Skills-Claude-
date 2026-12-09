@@ -1,0 +1,15 @@
+{
+ "id": "ae7c8e7a-1986-4431-8be1-a02ab5708fb4",
+ "name": "discover-networking",
+ "namespace": "@rand/cc-polymath/discover-networking",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-networking",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-networking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "385b90c0-367b-4868-a295-7bc0f09cfb1f",
+ "name": "keyvault-csi-driver",
+ "namespace": "@julianobarbosa/claude-code-skills/keyvault-csi-driver-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/keyvault-csi-driver-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/keyvault-csi-driver-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

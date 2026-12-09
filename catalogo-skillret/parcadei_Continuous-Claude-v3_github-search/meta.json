@@ -1,0 +1,15 @@
+{
+ "id": "32b825f3-29b7-4f68-984c-534a4ac78376",
+ "name": "github-search",
+ "namespace": "@parcadei/Continuous-Claude-v3/github-search",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/github-search",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/github-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

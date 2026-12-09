@@ -1,0 +1,15 @@
+{
+ "id": "6eb89a49-bca6-4cd8-93d0-db1af54f63e4",
+ "name": "platform-optimization",
+ "namespace": "@mike-coulbourn/claude-vibes/platform-optimization",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/platform-optimization",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/platform-optimization/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

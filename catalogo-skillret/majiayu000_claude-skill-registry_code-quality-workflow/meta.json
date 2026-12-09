@@ -1,0 +1,15 @@
+{
+ "id": "70060226-b21b-4e1d-802e-0df663cc20ec",
+ "name": "code-quality-workflow",
+ "namespace": "@majiayu000/claude-skill-registry/code-quality-workflow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/code-quality-workflow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/code-quality-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

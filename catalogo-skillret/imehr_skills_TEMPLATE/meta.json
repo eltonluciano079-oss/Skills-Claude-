@@ -1,0 +1,15 @@
+{
+ "id": "3c20992b-838a-4de2-8e49-a72d473dd412",
+ "name": "your-skill-name",
+ "namespace": "@imehr/skills/TEMPLATE",
+ "author": "imehr",
+ "license": "mit",
+ "repo": "imehr/skills",
+ "source_url": "https://github.com/imehr/skills/tree/main/skills/TEMPLATE",
+ "raw_url": "https://raw.githubusercontent.com/imehr/skills/main/skills/TEMPLATE/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8f8e9780-adfd-4222-8074-705ed004a8da",
+ "name": "session-search",
+ "namespace": "@terraphim/opencode-skills/session-search",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/session-search",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/session-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

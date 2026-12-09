@@ -1,0 +1,15 @@
+{
+ "id": "d8570efd-534b-4aa4-9df9-6d89e0aca91f",
+ "name": "create-changeset",
+ "namespace": "@openameba/spindle/create-changeset",
+ "author": "openameba",
+ "license": "mit",
+ "repo": "openameba/spindle",
+ "source_url": "https://github.com/openameba/spindle/tree/main/.claude/skills/create-changeset",
+ "raw_url": "https://raw.githubusercontent.com/openameba/spindle/main/.claude/skills/create-changeset/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

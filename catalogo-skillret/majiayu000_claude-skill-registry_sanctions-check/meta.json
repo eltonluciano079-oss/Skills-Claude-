@@ -1,0 +1,15 @@
+{
+ "id": "a24a8250-b4a1-4be5-88c4-b922b2da42e8",
+ "name": "sanctions-check",
+ "namespace": "@majiayu000/claude-skill-registry/sanctions-check",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sanctions-check",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sanctions-check/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

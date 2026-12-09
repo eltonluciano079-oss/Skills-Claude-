@@ -1,0 +1,15 @@
+{
+ "id": "389d9d58-06b7-4821-9ab6-9d137bea981d",
+ "name": "ww-visualize",
+ "namespace": "@astoreyai/claude-skills/ww-visualize",
+ "author": "astoreyai",
+ "license": "mit",
+ "repo": "astoreyai/claude-skills",
+ "source_url": "https://github.com/astoreyai/claude-skills/tree/master/skills/memory/world-weaver/skills/ww-visualize",
+ "raw_url": "https://raw.githubusercontent.com/astoreyai/claude-skills/master/skills/memory/world-weaver/skills/ww-visualize/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

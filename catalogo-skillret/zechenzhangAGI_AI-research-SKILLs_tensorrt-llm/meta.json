@@ -1,0 +1,15 @@
+{
+ "id": "1a292562-c8be-447e-b01b-3c79c4fe6652",
+ "name": "tensorrt-llm",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/tensorrt-llm",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/12-inference-serving/tensorrt-llm",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/12-inference-serving/tensorrt-llm/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

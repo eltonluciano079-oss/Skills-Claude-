@@ -1,0 +1,15 @@
+{
+ "id": "a373c9d0-ac1d-4468-995e-45a925932069",
+ "name": "tviz",
+ "namespace": "@david-crespo/dotfiles/tviz",
+ "author": "david-crespo",
+ "license": "mit",
+ "repo": "david-crespo/dotfiles",
+ "source_url": "https://github.com/david-crespo/dotfiles/tree/main/claude/skills/tviz",
+ "raw_url": "https://raw.githubusercontent.com/david-crespo/dotfiles/main/claude/skills/tviz/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

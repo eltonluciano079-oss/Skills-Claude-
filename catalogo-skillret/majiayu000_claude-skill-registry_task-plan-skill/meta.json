@@ -1,0 +1,15 @@
+{
+ "id": "d88f0f06-7ad5-484e-86da-143bc0273584",
+ "name": "task-plan-skill",
+ "namespace": "@majiayu000/claude-skill-registry/task-plan-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/task-plan-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/task-plan-skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

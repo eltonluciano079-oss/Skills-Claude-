@@ -1,0 +1,15 @@
+{
+ "id": "ccf90189-24b8-49d1-ad93-561456218ff5",
+ "name": "deepwiki-mcp",
+ "namespace": "@plurigrid/asi/deepwiki-mcp",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/deepwiki-mcp",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/deepwiki-mcp/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

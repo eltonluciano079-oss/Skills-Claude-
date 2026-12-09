@@ -1,0 +1,15 @@
+{
+ "id": "23ac7e2b-8cab-4ffd-abab-82a782dea77f",
+ "name": "call-highlights",
+ "namespace": "@gtmagents/gtm-agents/call-highlights",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-coaching/skills/call-highlights",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-coaching/skills/call-highlights/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

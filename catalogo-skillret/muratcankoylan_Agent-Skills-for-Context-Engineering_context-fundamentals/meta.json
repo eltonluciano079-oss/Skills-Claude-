@@ -1,0 +1,15 @@
+{
+ "id": "49669b85-2e6a-41c4-8ff3-7adba378d613",
+ "name": "context-fundamentals",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/context-fundamentals",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/context-fundamentals/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "89d1f270-6522-4f3e-b78d-63921efc5228",
+ "name": "test-endpoints",
+ "namespace": "@majiayu000/claude-skill-registry/test-endpoints",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/test-endpoints",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/test-endpoints/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

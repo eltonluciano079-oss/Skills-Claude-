@@ -1,0 +1,15 @@
+{
+ "id": "35e67b06-678c-4644-9c68-f15c061efe65",
+ "name": "engineering-planning",
+ "namespace": "@ships/eden/engineering-planning",
+ "author": "ships",
+ "license": "mit",
+ "repo": "ships/eden",
+ "source_url": "https://github.com/ships/eden/tree/main/assets/claude/skills/engineering-planning",
+ "raw_url": "https://raw.githubusercontent.com/ships/eden/main/assets/claude/skills/engineering-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e8ec0866-dcf7-4e51-b2ce-17989ff81a43",
+ "name": "axiom-database-migration",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-database-migration",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-database-migration",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-database-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

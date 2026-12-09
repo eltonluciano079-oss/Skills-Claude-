@@ -1,0 +1,15 @@
+{
+ "id": "bee32470-89a3-4c28-834b-6eba6baf603e",
+ "name": "esphome-devices",
+ "namespace": "@tonylofgren/aurora-smart-home/esphome",
+ "author": "tonylofgren",
+ "license": "mit",
+ "repo": "tonylofgren/aurora-smart-home",
+ "source_url": "https://github.com/tonylofgren/aurora-smart-home/tree/main/esphome",
+ "raw_url": "https://raw.githubusercontent.com/tonylofgren/aurora-smart-home/main/esphome/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

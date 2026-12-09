@@ -1,0 +1,15 @@
+{
+ "id": "424f3290-e94b-43cc-b570-bf720d6a9400",
+ "name": "swift-networking",
+ "namespace": "@johnrogers/claude-swift-engineering/swift-networking",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/swift-networking",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/swift-networking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

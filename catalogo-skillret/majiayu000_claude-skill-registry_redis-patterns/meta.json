@@ -1,0 +1,15 @@
+{
+ "id": "4283ce40-4407-425f-becb-8c60709ee3fe",
+ "name": "redis-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/redis-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/redis-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/redis-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

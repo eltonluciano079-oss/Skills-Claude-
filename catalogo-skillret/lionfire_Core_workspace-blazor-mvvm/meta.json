@@ -1,0 +1,15 @@
+{
+ "id": "78f9778a-3bb5-429c-8a04-5fb2bfa2e3dd",
+ "name": "workspace-blazor-mvvm",
+ "namespace": "@lionfire/Core/workspace-blazor-mvvm",
+ "author": "lionfire",
+ "license": "mit",
+ "repo": "lionfire/Core",
+ "source_url": "https://github.com/lionfire/Core/tree/master/claude-skills/workspace-blazor-mvvm",
+ "raw_url": "https://raw.githubusercontent.com/lionfire/Core/master/claude-skills/workspace-blazor-mvvm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

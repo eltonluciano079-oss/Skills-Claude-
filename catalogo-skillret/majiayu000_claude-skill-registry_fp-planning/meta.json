@@ -1,0 +1,15 @@
+{
+ "id": "d9b3ca6d-10a2-4964-a492-9967cc005b8f",
+ "name": "FP Planning",
+ "namespace": "@majiayu000/claude-skill-registry/fp-planning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/fp-planning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/fp-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

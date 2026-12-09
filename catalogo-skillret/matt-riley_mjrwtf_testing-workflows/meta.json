@@ -1,0 +1,15 @@
+{
+ "id": "36a35721-bf53-46aa-9437-6921e2d4eb99",
+ "name": "testing-workflows",
+ "namespace": "@matt-riley/mjrwtf/testing-workflows",
+ "author": "matt-riley",
+ "license": "mit",
+ "repo": "matt-riley/mjrwtf",
+ "source_url": "https://github.com/matt-riley/mjrwtf/tree/main/.github/skills/testing-workflows",
+ "raw_url": "https://raw.githubusercontent.com/matt-riley/mjrwtf/main/.github/skills/testing-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

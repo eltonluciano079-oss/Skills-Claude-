@@ -1,0 +1,15 @@
+{
+ "id": "4d0fb670-8c1f-4e97-bb24-bbb4da39a2d7",
+ "name": "release-workflow",
+ "namespace": "@openshift/release-tests/release-workflow",
+ "author": "openshift",
+ "license": "apache-2.0",
+ "repo": "openshift/release-tests",
+ "source_url": "https://github.com/openshift/release-tests/tree/master/.claude/skills/release-workflow",
+ "raw_url": "https://raw.githubusercontent.com/openshift/release-tests/master/.claude/skills/release-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2933cf48-d415-4bc5-ba5c-813b2eefd99b",
+ "name": "chart-implementation",
+ "namespace": "@sgcarstrends/sgcarstrends/chart-implementation",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/chart-implementation",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/chart-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

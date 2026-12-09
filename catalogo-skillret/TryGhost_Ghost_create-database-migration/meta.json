@@ -1,0 +1,15 @@
+{
+ "id": "3b372402-9277-4de9-97fb-05b0d122afce",
+ "name": "Create database migration",
+ "namespace": "@TryGhost/Ghost/create-database-migration",
+ "author": "TryGhost",
+ "license": "mit",
+ "repo": "TryGhost/Ghost",
+ "source_url": "https://github.com/TryGhost/Ghost/tree/main/.claude/skills/create-database-migration",
+ "raw_url": "https://raw.githubusercontent.com/TryGhost/Ghost/main/.claude/skills/create-database-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "554f3e4c-87a3-43eb-9667-540bb0ef1b41",
+ "name": "implementing-figma-designs",
+ "namespace": "@majiayu000/claude-skill-registry/implementing-figma-designs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/implementing-figma-designs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/implementing-figma-designs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

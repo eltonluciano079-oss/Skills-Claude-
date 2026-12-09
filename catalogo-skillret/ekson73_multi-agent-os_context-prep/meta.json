@@ -1,0 +1,15 @@
+{
+ "id": "f10c87b2-89e8-4cbb-a8e0-acd255c15fe3",
+ "name": "context-prep",
+ "namespace": "@ekson73/multi-agent-os/context-prep",
+ "author": "ekson73",
+ "license": "mit",
+ "repo": "ekson73/multi-agent-os",
+ "source_url": "https://github.com/ekson73/multi-agent-os/tree/main/skills/context-prep",
+ "raw_url": "https://raw.githubusercontent.com/ekson73/multi-agent-os/main/skills/context-prep/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

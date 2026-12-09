@@ -1,0 +1,15 @@
+{
+ "id": "7553d487-08cb-48bb-b70f-d515536f840c",
+ "name": "post-processing",
+ "namespace": "@HeshamFS/materials-simulation-skills/post-processing",
+ "author": "HeshamFS",
+ "license": "apache-2.0",
+ "repo": "HeshamFS/materials-simulation-skills",
+ "source_url": "https://github.com/HeshamFS/materials-simulation-skills/tree/main/skills/simulation-workflow/post-processing",
+ "raw_url": "https://raw.githubusercontent.com/HeshamFS/materials-simulation-skills/main/skills/simulation-workflow/post-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

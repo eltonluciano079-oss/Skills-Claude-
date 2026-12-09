@@ -1,0 +1,15 @@
+{
+ "id": "2667e7af-af60-4fef-8610-b2157489f721",
+ "name": "how-to-guide-writer",
+ "namespace": "@nitromike502/meckert-claude-code-marketplace/how-to-guide-writer",
+ "author": "nitromike502",
+ "license": "mit",
+ "repo": "nitromike502/meckert-claude-code-marketplace",
+ "source_url": "https://github.com/nitromike502/meckert-claude-code-marketplace/tree/main/plugins/docs-management/skills/how-to-guide-writer",
+ "raw_url": "https://raw.githubusercontent.com/nitromike502/meckert-claude-code-marketplace/main/plugins/docs-management/skills/how-to-guide-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

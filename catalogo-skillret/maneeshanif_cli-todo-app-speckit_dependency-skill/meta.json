@@ -1,0 +1,15 @@
+{
+ "id": "3dbc7123-1a16-4b6c-a973-4255499cc3cf",
+ "name": "dependency-skill",
+ "namespace": "@maneeshanif/cli-todo-app-speckit/dependency-skill",
+ "author": "maneeshanif",
+ "license": "mit",
+ "repo": "maneeshanif/cli-todo-app-speckit",
+ "source_url": "https://github.com/maneeshanif/cli-todo-app-speckit/tree/main/.claude/skills/dependency-skill",
+ "raw_url": "https://raw.githubusercontent.com/maneeshanif/cli-todo-app-speckit/main/.claude/skills/dependency-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

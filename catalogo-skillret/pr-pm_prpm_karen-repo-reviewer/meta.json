@@ -1,0 +1,15 @@
+{
+ "id": "38454a1d-af6c-49bb-a9f7-ce74950a0e18",
+ "name": "karen-repo-reviewer",
+ "namespace": "@pr-pm/prpm/karen-repo-reviewer",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/karen-repo-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/karen-repo-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

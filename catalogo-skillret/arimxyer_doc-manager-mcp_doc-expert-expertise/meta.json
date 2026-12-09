@@ -1,0 +1,15 @@
+{
+ "id": "55859054-1217-4862-aa53-12f9df0e6926",
+ "name": "doc-expert-expertise",
+ "namespace": "@arimxyer/doc-manager-mcp/doc-expert-expertise",
+ "author": "arimxyer",
+ "license": "mit",
+ "repo": "arimxyer/doc-manager-mcp",
+ "source_url": "https://github.com/arimxyer/doc-manager-mcp/tree/main/plugin/skills/doc-expert-expertise",
+ "raw_url": "https://raw.githubusercontent.com/arimxyer/doc-manager-mcp/main/plugin/skills/doc-expert-expertise/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

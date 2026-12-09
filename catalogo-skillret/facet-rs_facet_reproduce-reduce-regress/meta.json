@@ -1,0 +1,15 @@
+{
+ "id": "d78f00ae-dd2c-4cf5-99d2-699271775f99",
+ "name": "reproduce-reduce-regress",
+ "namespace": "@facet-rs/facet/reproduce-reduce-regress",
+ "author": "facet-rs",
+ "license": "apache-2.0",
+ "repo": "facet-rs/facet",
+ "source_url": "https://github.com/facet-rs/facet/tree/main/.claude/skills/reproduce-reduce-regress",
+ "raw_url": "https://raw.githubusercontent.com/facet-rs/facet/main/.claude/skills/reproduce-reduce-regress/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

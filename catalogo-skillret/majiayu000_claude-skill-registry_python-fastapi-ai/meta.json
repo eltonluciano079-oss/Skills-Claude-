@@ -1,0 +1,15 @@
+{
+ "id": "e55a897e-0ae6-469d-af98-627d13223401",
+ "name": "python-fastapi-ai",
+ "namespace": "@majiayu000/claude-skill-registry/python-fastapi-ai",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/python-fastapi-ai",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/python-fastapi-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

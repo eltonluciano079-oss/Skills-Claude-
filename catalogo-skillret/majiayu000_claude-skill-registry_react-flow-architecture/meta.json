@@ -1,0 +1,15 @@
+{
+ "id": "21d251ce-55fe-495a-8720-a41d388e2e64",
+ "name": "react-flow-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/react-flow-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/react-flow-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/react-flow-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

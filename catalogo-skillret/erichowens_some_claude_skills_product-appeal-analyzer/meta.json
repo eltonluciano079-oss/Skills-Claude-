@@ -1,0 +1,15 @@
+{
+ "id": "92168bc1-410d-42f2-9754-2fa90753c88a",
+ "name": "product-appeal-analyzer",
+ "namespace": "@erichowens/some_claude_skills/product-appeal-analyzer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/product-appeal-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/product-appeal-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

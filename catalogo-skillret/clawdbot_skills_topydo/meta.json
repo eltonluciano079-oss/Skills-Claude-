@@ -1,0 +1,15 @@
+{
+ "id": "ada96feb-4d64-4508-8fb5-cae0befe2045",
+ "name": "topydo",
+ "namespace": "@clawdbot/skills/topydo",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/bastos/topydo",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/bastos/topydo/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5fecf558-8644-422a-9bb3-6e1c2d900f74",
+ "name": "notion",
+ "namespace": "@OpenHands/skills/notion",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/notion",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/notion/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

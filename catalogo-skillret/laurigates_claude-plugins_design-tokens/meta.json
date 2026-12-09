@@ -1,0 +1,15 @@
+{
+ "id": "982a6058-4ee7-4b6e-af51-4eaa8c075e97",
+ "name": "design-tokens",
+ "namespace": "@laurigates/claude-plugins/design-tokens",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/accessibility-plugin/skills/design-tokens",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/accessibility-plugin/skills/design-tokens/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

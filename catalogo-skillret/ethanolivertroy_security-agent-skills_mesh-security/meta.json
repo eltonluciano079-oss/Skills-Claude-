@@ -1,0 +1,15 @@
+{
+ "id": "f61736b4-8d3b-47e1-baa8-fa72748402c9",
+ "name": "mesh-security",
+ "namespace": "@ethanolivertroy/security-agent-skills/mesh-security",
+ "author": "ethanolivertroy",
+ "license": "mit",
+ "repo": "ethanolivertroy/security-agent-skills",
+ "source_url": "https://github.com/ethanolivertroy/security-agent-skills/tree/main/skills/mesh-security",
+ "raw_url": "https://raw.githubusercontent.com/ethanolivertroy/security-agent-skills/main/skills/mesh-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7083674e-1a94-45ae-ba5b-e96ffe72ec0e",
+ "name": "spec-synthesis",
+ "namespace": "@amattas/agentic-coding/spec-synthesis",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/spec-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/spec-synthesis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

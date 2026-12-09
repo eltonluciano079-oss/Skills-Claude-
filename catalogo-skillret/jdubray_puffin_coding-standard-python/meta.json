@@ -1,0 +1,15 @@
+{
+ "id": "e8e33ab8-eea9-4060-baee-ea7c2560b62d",
+ "name": "coding-standard-python",
+ "namespace": "@jdubray/puffin/coding-standard-python",
+ "author": "jdubray",
+ "license": "mit",
+ "repo": "jdubray/puffin",
+ "source_url": "https://github.com/jdubray/puffin/tree/main/.claude/skills/coding-standard-python",
+ "raw_url": "https://raw.githubusercontent.com/jdubray/puffin/main/.claude/skills/coding-standard-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

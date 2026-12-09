@@ -1,0 +1,15 @@
+{
+ "id": "32f99939-a235-40cc-9fda-25db0f63bf5d",
+ "name": "lifesciences-crispr",
+ "namespace": "@donbr/lifesciences-research/lifesciences-crispr",
+ "author": "donbr",
+ "license": "mit",
+ "repo": "donbr/lifesciences-research",
+ "source_url": "https://github.com/donbr/lifesciences-research/tree/main/.claude/skills/lifesciences-crispr",
+ "raw_url": "https://raw.githubusercontent.com/donbr/lifesciences-research/main/.claude/skills/lifesciences-crispr/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

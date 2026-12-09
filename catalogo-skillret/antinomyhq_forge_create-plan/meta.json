@@ -1,0 +1,15 @@
+{
+ "id": "d441f7d7-7b9a-4c49-91a1-18b8cdd870f5",
+ "name": "create-plan",
+ "namespace": "@antinomyhq/forge/create-plan",
+ "author": "antinomyhq",
+ "license": "apache-2.0",
+ "repo": "antinomyhq/forge",
+ "source_url": "https://github.com/antinomyhq/forge/tree/main/.forge/skills/create-plan",
+ "raw_url": "https://raw.githubusercontent.com/antinomyhq/forge/main/.forge/skills/create-plan/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

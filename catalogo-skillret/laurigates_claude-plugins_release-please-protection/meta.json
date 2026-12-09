@@ -1,0 +1,15 @@
+{
+ "id": "f78426f5-dd77-42d7-acd1-d4a4137edd80",
+ "name": "release-please-protection",
+ "namespace": "@laurigates/claude-plugins/release-please-protection",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/git-plugin/skills/release-please-protection",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/git-plugin/skills/release-please-protection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

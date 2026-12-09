@@ -1,0 +1,15 @@
+{
+ "id": "ffafe30c-e00e-4390-adc4-c535f426e65b",
+ "name": "toolfs-filesystem",
+ "namespace": "@IceWhaleTech/toolfs/filesystem",
+ "author": "IceWhaleTech",
+ "license": "mit",
+ "repo": "IceWhaleTech/toolfs",
+ "source_url": "https://github.com/IceWhaleTech/toolfs/tree/main/skills/filesystem",
+ "raw_url": "https://raw.githubusercontent.com/IceWhaleTech/toolfs/main/skills/filesystem/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

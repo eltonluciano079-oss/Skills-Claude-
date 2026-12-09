@@ -1,0 +1,15 @@
+{
+ "id": "5c139127-4473-42ca-a59d-ee8abd3c927b",
+ "name": "G2 Legend Expert",
+ "namespace": "@antvis/G2/g2-legend-expert",
+ "author": "antvis",
+ "license": "mit",
+ "repo": "antvis/G2",
+ "source_url": "https://github.com/antvis/G2/tree/v5/.claude/skills/g2-legend-expert",
+ "raw_url": "https://raw.githubusercontent.com/antvis/G2/v5/.claude/skills/g2-legend-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

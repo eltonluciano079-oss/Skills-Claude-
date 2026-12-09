@@ -1,0 +1,15 @@
+{
+ "id": "bef8147f-2a46-45e9-9b9f-4124aedae00c",
+ "name": "langfuse-extraction",
+ "namespace": "@Danik911/thesis_project/langfuse-extraction",
+ "author": "Danik911",
+ "license": "apache-2.0",
+ "repo": "Danik911/thesis_project",
+ "source_url": "https://github.com/Danik911/thesis_project/tree/main/.claude/skills/langfuse-extraction",
+ "raw_url": "https://raw.githubusercontent.com/Danik911/thesis_project/main/.claude/skills/langfuse-extraction/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

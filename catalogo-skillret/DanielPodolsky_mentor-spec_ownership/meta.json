@@ -1,0 +1,15 @@
+{
+ "id": "8115cd09-8d1d-4588-9de3-4a6acd6eb866",
+ "name": "Ownership Gate",
+ "namespace": "@DanielPodolsky/mentor-spec/ownership",
+ "author": "DanielPodolsky",
+ "license": "mit",
+ "repo": "DanielPodolsky/mentor-spec",
+ "source_url": "https://github.com/DanielPodolsky/mentor-spec/tree/main/.claude/skills/gates/ownership",
+ "raw_url": "https://raw.githubusercontent.com/DanielPodolsky/mentor-spec/main/.claude/skills/gates/ownership/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

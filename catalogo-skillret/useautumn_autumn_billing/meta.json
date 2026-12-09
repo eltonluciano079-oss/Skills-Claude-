@@ -1,0 +1,15 @@
+{
+ "id": "a4fc02cd-c6f8-4408-9f5b-571507d0a98d",
+ "name": "billing",
+ "namespace": "@useautumn/autumn/billing",
+ "author": "useautumn",
+ "license": "apache-2.0",
+ "repo": "useautumn/autumn",
+ "source_url": "https://github.com/useautumn/autumn/tree/dev/.claude/skills/billing",
+ "raw_url": "https://raw.githubusercontent.com/useautumn/autumn/dev/.claude/skills/billing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

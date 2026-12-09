@@ -1,0 +1,15 @@
+{
+ "id": "78b55164-c085-4eef-b4c1-342095bf2f6e",
+ "name": "database-optimization",
+ "namespace": "@doanchienthangdev/omgkit/database-optimization",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/databases/database-optimization",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/databases/database-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

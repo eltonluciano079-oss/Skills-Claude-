@@ -1,0 +1,15 @@
+{
+ "id": "60cb121c-ec4d-4dca-97eb-aa60440cbfe4",
+ "name": "tailwindcss-typography",
+ "namespace": "@fusengine/agents/tailwindcss-typography",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-typography",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-typography/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

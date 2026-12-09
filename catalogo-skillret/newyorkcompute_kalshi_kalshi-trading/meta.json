@@ -1,0 +1,15 @@
+{
+ "id": "52f4eb3e-f15c-4f4f-b077-156495187548",
+ "name": "kalshi-trading",
+ "namespace": "@newyorkcompute/kalshi/kalshi-trading",
+ "author": "newyorkcompute",
+ "license": "mit",
+ "repo": "newyorkcompute/kalshi",
+ "source_url": "https://github.com/newyorkcompute/kalshi/tree/main/skills/kalshi-trading",
+ "raw_url": "https://raw.githubusercontent.com/newyorkcompute/kalshi/main/skills/kalshi-trading/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

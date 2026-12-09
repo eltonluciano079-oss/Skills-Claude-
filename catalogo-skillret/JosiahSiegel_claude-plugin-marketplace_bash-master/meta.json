@@ -1,0 +1,15 @@
+{
+ "id": "7332d1c7-5390-4096-9fb5-e682d3d058bd",
+ "name": "bash-master",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/bash-master",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/bash-master/skills/bash-master",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/bash-master/skills/bash-master/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

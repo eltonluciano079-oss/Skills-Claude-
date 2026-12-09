@@ -1,0 +1,15 @@
+{
+ "id": "e9c8a4a7-f965-4504-854a-ba4951bc5be0",
+ "name": "virus-monitor",
+ "namespace": "@clawdbot/skills/virus-monitor",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pasogott/virus-monitor",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pasogott/virus-monitor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

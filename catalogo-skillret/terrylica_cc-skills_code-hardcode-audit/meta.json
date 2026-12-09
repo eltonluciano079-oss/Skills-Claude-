@@ -1,0 +1,15 @@
+{
+ "id": "6bb3796e-b707-43e2-a8cd-ba5570459979",
+ "name": "code-hardcode-audit",
+ "namespace": "@terrylica/cc-skills/code-hardcode-audit",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/itp/skills/code-hardcode-audit",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/itp/skills/code-hardcode-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

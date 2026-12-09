@@ -1,0 +1,15 @@
+{
+ "id": "30b0e95f-2a55-403c-af7c-76241a59a582",
+ "name": "swift-package-demo",
+ "namespace": "@ivan-magda/claude-superpowers/swift-package-demo",
+ "author": "ivan-magda",
+ "license": "mit",
+ "repo": "ivan-magda/claude-superpowers",
+ "source_url": "https://github.com/ivan-magda/claude-superpowers/tree/main/plugins/swift/skills/swift-package-demo",
+ "raw_url": "https://raw.githubusercontent.com/ivan-magda/claude-superpowers/main/plugins/swift/skills/swift-package-demo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2d6a3f70-b658-4cf2-9052-f9f902503e56",
+ "name": "roadmap-planning",
+ "namespace": "@orbtyapp/orbty-eazy/roadmap-planning",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/roadmap-planning",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/roadmap-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

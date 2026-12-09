@@ -1,0 +1,15 @@
+{
+ "id": "609818ef-d31f-4e9c-8521-fc7ff0a05af9",
+ "name": "standards-us-state-mapper",
+ "namespace": "@majiayu000/claude-skill-registry/standards-us-state-mapper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/standards-us-state-mapper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/standards-us-state-mapper/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

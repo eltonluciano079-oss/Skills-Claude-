@@ -1,0 +1,15 @@
+{
+ "id": "1a86b6a4-aa34-4f31-8d9d-29c328e7fe94",
+ "name": "competitor-analyzer",
+ "namespace": "@az9713/ai-marketing/competitor-analyzer",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/ai-marketing",
+ "source_url": "https://github.com/az9713/ai-marketing/tree/main/.claude/plugins/ai-marketer/skills/competitor-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/az9713/ai-marketing/main/.claude/plugins/ai-marketer/skills/competitor-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

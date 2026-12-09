@@ -1,0 +1,15 @@
+{
+ "id": "9a2d402e-b49f-4ee8-8880-653b4466ce46",
+ "name": "Processing Documents",
+ "namespace": "@doanchienthangdev/omgkit/document-processing",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/tools/document-processing",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/tools/document-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

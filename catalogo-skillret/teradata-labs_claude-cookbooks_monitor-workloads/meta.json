@@ -1,0 +1,15 @@
+{
+ "id": "cdd92f0e-181b-470e-9e04-a07addf922c5",
+ "name": "monitor-workloads",
+ "namespace": "@teradata-labs/claude-cookbooks/monitor-workloads",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/operations/workloadmanagement/monitoring/monitor-workloads",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/operations/workloadmanagement/monitoring/monitor-workloads/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

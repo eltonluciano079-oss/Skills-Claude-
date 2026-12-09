@@ -1,0 +1,15 @@
+{
+ "id": "59c722cc-a154-4971-b455-cee21adfd1b4",
+ "name": "game-development",
+ "namespace": "@travisjneuman/.claude/game-development",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/game-development",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/game-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

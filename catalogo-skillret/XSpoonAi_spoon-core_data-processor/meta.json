@@ -1,0 +1,15 @@
+{
+ "id": "02bc0cf0-b325-4a20-9544-0987bdba082e",
+ "name": "data-processor",
+ "namespace": "@XSpoonAi/spoon-core/data-processor",
+ "author": "XSpoonAi",
+ "license": "apache-2.0",
+ "repo": "XSpoonAi/spoon-core",
+ "source_url": "https://github.com/XSpoonAi/spoon-core/tree/main/examples/skills/data-processor",
+ "raw_url": "https://raw.githubusercontent.com/XSpoonAi/spoon-core/main/examples/skills/data-processor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

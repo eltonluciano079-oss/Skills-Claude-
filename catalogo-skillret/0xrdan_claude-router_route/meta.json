@@ -1,0 +1,15 @@
+{
+ "id": "e297bb7d-abb5-4a29-b50f-127e63d72101",
+ "name": "route",
+ "namespace": "@0xrdan/claude-router/route",
+ "author": "0xrdan",
+ "license": "mit",
+ "repo": "0xrdan/claude-router",
+ "source_url": "https://github.com/0xrdan/claude-router/tree/main/skills/route",
+ "raw_url": "https://raw.githubusercontent.com/0xrdan/claude-router/main/skills/route/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

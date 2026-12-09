@@ -1,0 +1,15 @@
+{
+ "id": "dcf56661-3dcd-43e1-b6bd-e10c14c3b9f7",
+ "name": "initialize-project",
+ "namespace": "@eternnoir/claude-tool/initialize-project",
+ "author": "eternnoir",
+ "license": "mit",
+ "repo": "eternnoir/claude-tool",
+ "source_url": "https://github.com/eternnoir/claude-tool/tree/main/projectmaster/skills/initialize-project",
+ "raw_url": "https://raw.githubusercontent.com/eternnoir/claude-tool/main/projectmaster/skills/initialize-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

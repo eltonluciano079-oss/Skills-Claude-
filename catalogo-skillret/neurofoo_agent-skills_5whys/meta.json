@@ -1,0 +1,15 @@
+{
+ "id": "166c2471-50a2-44ab-99a8-0a1f94bc5469",
+ "name": "5whys",
+ "namespace": "@neurofoo/agent-skills/5whys",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/5whys",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/5whys/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

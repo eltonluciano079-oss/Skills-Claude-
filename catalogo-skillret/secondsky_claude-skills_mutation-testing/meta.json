@@ -1,0 +1,15 @@
+{
+ "id": "2ecdfade-3772-4cb2-8851-8c6c826231fd",
+ "name": "mutation-testing",
+ "namespace": "@secondsky/claude-skills/mutation-testing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/mutation-testing/skills/mutation-testing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/mutation-testing/skills/mutation-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c5f43e1d-4128-4645-aac4-f045d93a93ca",
+ "name": "user-story-generator",
+ "namespace": "@matteocervelli/llms/user-story-generator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/user-story-system/.claude/skills/user-story-generator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/user-story-system/.claude/skills/user-story-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

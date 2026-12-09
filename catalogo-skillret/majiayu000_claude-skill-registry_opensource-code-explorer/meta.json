@@ -1,0 +1,15 @@
+{
+ "id": "f24a1753-dc50-4dae-9765-f906e752d617",
+ "name": "opensource-code-explorer",
+ "namespace": "@majiayu000/claude-skill-registry/opensource-code-explorer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/opensource-code-explorer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/opensource-code-explorer/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

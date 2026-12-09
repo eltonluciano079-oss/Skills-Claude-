@@ -1,0 +1,15 @@
+{
+ "id": "2e4379e5-27af-48aa-a7d8-2103e1ba2fae",
+ "name": "DB migrations and schema changes",
+ "namespace": "@letta-ai/letta/db-migrations-schema-changes",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta",
+ "source_url": "https://github.com/letta-ai/letta/tree/main/.skills/db-migrations-schema-changes",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta/main/.skills/db-migrations-schema-changes/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

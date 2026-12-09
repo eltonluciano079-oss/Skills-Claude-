@@ -1,0 +1,15 @@
+{
+ "id": "ccf12b43-ac1f-4c41-8789-411ddb0a9a33",
+ "name": "exa-code-context",
+ "namespace": "@mahidalhan/claude-hacks/exa-code-context",
+ "author": "mahidalhan",
+ "license": "mit",
+ "repo": "mahidalhan/claude-hacks",
+ "source_url": "https://github.com/mahidalhan/claude-hacks/tree/master/skills/exa-code-context/skills/exa-code-context",
+ "raw_url": "https://raw.githubusercontent.com/mahidalhan/claude-hacks/master/skills/exa-code-context/skills/exa-code-context/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

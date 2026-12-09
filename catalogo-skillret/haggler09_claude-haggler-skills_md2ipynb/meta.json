@@ -1,0 +1,15 @@
+{
+ "id": "9631efab-8c71-4e6d-a9af-8d9c4f60254d",
+ "name": "md2ipynb",
+ "namespace": "@haggler09/claude-haggler-skills/md2ipynb",
+ "author": "haggler09",
+ "license": "mit",
+ "repo": "haggler09/claude-haggler-skills",
+ "source_url": "https://github.com/haggler09/claude-haggler-skills/tree/master/skills/md2ipynb",
+ "raw_url": "https://raw.githubusercontent.com/haggler09/claude-haggler-skills/master/skills/md2ipynb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

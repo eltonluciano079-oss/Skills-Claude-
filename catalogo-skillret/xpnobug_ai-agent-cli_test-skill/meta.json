@@ -1,0 +1,15 @@
+{
+ "id": "4dde4e35-25e0-4e82-8527-2e72c7765343",
+ "name": "test-skill",
+ "namespace": "@xpnobug/ai-agent-cli/test-skill",
+ "author": "xpnobug",
+ "license": "mit",
+ "repo": "xpnobug/ai-agent-cli",
+ "source_url": "https://github.com/xpnobug/ai-agent-cli/tree/master/.ai-agent/skills/test-skill",
+ "raw_url": "https://raw.githubusercontent.com/xpnobug/ai-agent-cli/master/.ai-agent/skills/test-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "efe12419-e8a5-4fa2-b22e-25f9fbe96498",
+ "name": "linear-workflow-manager",
+ "namespace": "@synapz-org/linear-workflow-manager/SKILL.md",
+ "author": "synapz-org",
+ "license": "mit",
+ "repo": "synapz-org/linear-workflow-manager",
+ "source_url": "https://github.com/synapz-org/linear-workflow-manager/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/synapz-org/linear-workflow-manager/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

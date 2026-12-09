@@ -1,0 +1,15 @@
+{
+ "id": "d35d3a79-ab0f-44d1-a292-db8a7bfb7f67",
+ "name": "always-init",
+ "namespace": "@danielmiessler/PAIPlugin/always-init",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/PAIPlugin",
+ "source_url": "https://github.com/danielmiessler/PAIPlugin/tree/main/skills/always-init",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/PAIPlugin/main/skills/always-init/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

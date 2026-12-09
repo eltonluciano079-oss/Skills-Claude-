@@ -1,0 +1,15 @@
+{
+ "id": "3f68edcc-3308-4c44-b802-dc4dd6f4464b",
+ "name": "code-quality",
+ "namespace": "@fusengine/agents/code-quality",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/ai-pilot/skills/code-quality",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/ai-pilot/skills/code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

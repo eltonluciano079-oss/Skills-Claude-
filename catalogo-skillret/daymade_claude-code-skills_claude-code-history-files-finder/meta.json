@@ -1,0 +1,15 @@
+{
+ "id": "b6176d9e-ae45-4f5f-b11a-3b3df523cd96",
+ "name": "claude-code-history-files-finder",
+ "namespace": "@daymade/claude-code-skills/claude-code-history-files-finder",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/claude-code-history-files-finder",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/claude-code-history-files-finder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

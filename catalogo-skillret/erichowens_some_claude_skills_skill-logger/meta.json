@@ -1,0 +1,15 @@
+{
+ "id": "5c430f63-3ac1-4d74-a3fb-1d5811c40373",
+ "name": "skill-logger",
+ "namespace": "@erichowens/some_claude_skills/skill-logger",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/skill-logger",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/skill-logger/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "37a88144-8bc7-460b-8f74-f3d67fd54f66",
+ "name": "uloop-run-tests",
+ "namespace": "@hatayama/uLoopMCP/uloop-run-tests",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-run-tests",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-run-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

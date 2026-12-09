@@ -1,0 +1,15 @@
+{
+ "id": "88fd701e-07ea-49a5-b428-edfab72b8592",
+ "name": "frontend-design-system",
+ "namespace": "@d-oit/do-novelist-ai/frontend-design-system",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/do-novelist-ai",
+ "source_url": "https://github.com/d-oit/do-novelist-ai/tree/main/.claude/skills/frontend-design-system",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/do-novelist-ai/main/.claude/skills/frontend-design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1cb8a429-f9bf-42ee-890a-494832b6f8e5",
+ "name": "SLA, SLO, and SLIs",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/sla-slo-slis",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/47-performance-engineering/sla-slo-slis",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/47-performance-engineering/sla-slo-slis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

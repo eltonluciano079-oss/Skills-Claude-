@@ -1,0 +1,15 @@
+{
+ "id": "2babc321-d186-4d27-922e-3e7aefa555af",
+ "name": "prisma-migration-assistant",
+ "namespace": "@patricio0312rev/skillset/prisma-migration-assistant",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/db-management/prisma-migration-assistant",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/db-management/prisma-migration-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

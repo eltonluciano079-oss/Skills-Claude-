@@ -1,0 +1,15 @@
+{
+ "id": "66da1251-a864-4282-a93b-3ce564436992",
+ "name": "implement-spec",
+ "namespace": "@majiayu000/claude-skill-registry/implement-spec",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/implement-spec",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/implement-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

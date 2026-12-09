@@ -1,0 +1,15 @@
+{
+ "id": "5ede8830-7237-44da-ba63-9ce757858c5f",
+ "name": "validating-plans",
+ "namespace": "@jmagar/claude-box/validating-plans",
+ "author": "jmagar",
+ "license": "mit",
+ "repo": "jmagar/claude-box",
+ "source_url": "https://github.com/jmagar/claude-box/tree/main/skills/validating-plans",
+ "raw_url": "https://raw.githubusercontent.com/jmagar/claude-box/main/skills/validating-plans/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

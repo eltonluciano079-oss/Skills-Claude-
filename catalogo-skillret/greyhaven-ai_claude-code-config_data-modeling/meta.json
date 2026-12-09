@@ -1,0 +1,15 @@
+{
+ "id": "487e949e-26ba-43b6-a931-317958c8595d",
+ "name": "grey-haven-data-modeling",
+ "namespace": "@greyhaven-ai/claude-code-config/data-modeling",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/data-quality/skills/data-modeling",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/data-quality/skills/data-modeling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

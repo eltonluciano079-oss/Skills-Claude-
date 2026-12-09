@@ -1,0 +1,15 @@
+{
+ "id": "3daf8ff1-26b5-41f7-89b9-93337d6a4cfc",
+ "name": "exa-search",
+ "namespace": "@eaasxt/Farmhand/exa-search",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/exa-search",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/exa-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

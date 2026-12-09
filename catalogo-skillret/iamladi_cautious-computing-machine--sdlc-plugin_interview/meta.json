@@ -1,0 +1,15 @@
+{
+ "id": "8611f7fe-030b-4cd8-ab9e-ea2d720c2c85",
+ "name": "interview",
+ "namespace": "@iamladi/cautious-computing-machine--sdlc-plugin/interview",
+ "author": "iamladi",
+ "license": "mit",
+ "repo": "iamladi/cautious-computing-machine--sdlc-plugin",
+ "source_url": "https://github.com/iamladi/cautious-computing-machine--sdlc-plugin/tree/main/skills/interview",
+ "raw_url": "https://raw.githubusercontent.com/iamladi/cautious-computing-machine--sdlc-plugin/main/skills/interview/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "704a5b14-9bce-4875-906d-e2dbba3ff3eb",
+ "name": "neon-drizzle",
+ "namespace": "@neondatabase/ai-rules/neon-drizzle",
+ "author": "neondatabase",
+ "license": "mit",
+ "repo": "neondatabase/ai-rules",
+ "source_url": "https://github.com/neondatabase/ai-rules/tree/main/neon-plugin/skills/neon-drizzle",
+ "raw_url": "https://raw.githubusercontent.com/neondatabase/ai-rules/main/neon-plugin/skills/neon-drizzle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

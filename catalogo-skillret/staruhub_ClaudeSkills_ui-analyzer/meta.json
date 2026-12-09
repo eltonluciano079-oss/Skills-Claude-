@@ -1,0 +1,15 @@
+{
+ "id": "58b5e0db-983b-4ac6-98e5-1883c87360aa",
+ "name": "ui-analyzer",
+ "namespace": "@staruhub/ClaudeSkills/ui-analyzer",
+ "author": "staruhub",
+ "license": "mit",
+ "repo": "staruhub/ClaudeSkills",
+ "source_url": "https://github.com/staruhub/ClaudeSkills/tree/main/skills/ui-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/staruhub/ClaudeSkills/main/skills/ui-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

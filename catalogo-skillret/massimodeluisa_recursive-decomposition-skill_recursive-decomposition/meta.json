@@ -1,0 +1,15 @@
+{
+ "id": "a4773981-5f4c-4961-9c89-f6a608e7febf",
+ "name": "Recursive Decomposition",
+ "namespace": "@massimodeluisa/recursive-decomposition-skill/recursive-decomposition",
+ "author": "massimodeluisa",
+ "license": "mit",
+ "repo": "massimodeluisa/recursive-decomposition-skill",
+ "source_url": "https://github.com/massimodeluisa/recursive-decomposition-skill/tree/main/plugins/recursive-decomposition/skills/recursive-decomposition",
+ "raw_url": "https://raw.githubusercontent.com/massimodeluisa/recursive-decomposition-skill/main/plugins/recursive-decomposition/skills/recursive-decomposition/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

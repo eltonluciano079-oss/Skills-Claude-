@@ -1,0 +1,15 @@
+{
+ "id": "308fb546-0f4c-43b8-af3a-0b76a8d2c5b8",
+ "name": "config-validator",
+ "namespace": "@majiayu000/claude-skill-registry/config-validator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/config-validator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/config-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

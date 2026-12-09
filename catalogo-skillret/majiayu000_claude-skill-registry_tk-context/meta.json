@@ -1,0 +1,15 @@
+{
+ "id": "7acd58b6-b2a2-465f-b7b0-3a3870aab353",
+ "name": "tk-context",
+ "namespace": "@majiayu000/claude-skill-registry/tk-context",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/tk-context",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/tk-context/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

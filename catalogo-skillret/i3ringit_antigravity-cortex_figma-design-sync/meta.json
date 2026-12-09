@@ -1,0 +1,15 @@
+{
+ "id": "a71a79a1-2b0e-4822-b6f5-fbfdf9c4da4a",
+ "name": "figma-design-sync",
+ "namespace": "@i3ringit/antigravity-cortex/figma-design-sync",
+ "author": "i3ringit",
+ "license": "mit",
+ "repo": "i3ringit/antigravity-cortex",
+ "source_url": "https://github.com/i3ringit/antigravity-cortex/tree/main/.agent/skills/figma-design-sync",
+ "raw_url": "https://raw.githubusercontent.com/i3ringit/antigravity-cortex/main/.agent/skills/figma-design-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

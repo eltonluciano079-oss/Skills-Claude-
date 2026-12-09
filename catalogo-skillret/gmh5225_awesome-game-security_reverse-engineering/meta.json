@@ -1,0 +1,15 @@
+{
+ "id": "26b4af4b-d513-41c1-a141-ac7a87019acb",
+ "name": "reverse-engineering-tools",
+ "namespace": "@gmh5225/awesome-game-security/reverse-engineering",
+ "author": "gmh5225",
+ "license": "mit",
+ "repo": "gmh5225/awesome-game-security",
+ "source_url": "https://github.com/gmh5225/awesome-game-security/tree/main/.claude/skills/reverse-engineering",
+ "raw_url": "https://raw.githubusercontent.com/gmh5225/awesome-game-security/main/.claude/skills/reverse-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

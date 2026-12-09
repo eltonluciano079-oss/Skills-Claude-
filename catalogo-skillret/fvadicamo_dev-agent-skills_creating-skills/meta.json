@@ -1,0 +1,15 @@
+{
+ "id": "f4332dd4-9336-4a89-9163-d193c0a33fce",
+ "name": "creating-skills",
+ "namespace": "@fvadicamo/dev-agent-skills/creating-skills",
+ "author": "fvadicamo",
+ "license": "mit",
+ "repo": "fvadicamo/dev-agent-skills",
+ "source_url": "https://github.com/fvadicamo/dev-agent-skills/tree/main/skills/creating-skills",
+ "raw_url": "https://raw.githubusercontent.com/fvadicamo/dev-agent-skills/main/skills/creating-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d4a401aa-2882-493a-adac-1a41725ee7e2",
+ "name": "vibeflow-issue-template",
+ "namespace": "@mizkun/vibeflow/vibeflow-issue-template",
+ "author": "mizkun",
+ "license": "mit",
+ "repo": "mizkun/vibeflow",
+ "source_url": "https://github.com/mizkun/vibeflow/tree/main/examples/.claude/skills/vibeflow-issue-template",
+ "raw_url": "https://raw.githubusercontent.com/mizkun/vibeflow/main/examples/.claude/skills/vibeflow-issue-template/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7e8437c9-16ce-4dc7-ab91-5d4c90eb0d9a",
+ "name": "youtube-title",
+ "namespace": "@majiayu000/claude-skill-registry/youtube-title",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/youtube-title",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/youtube-title/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

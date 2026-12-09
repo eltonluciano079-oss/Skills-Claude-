@@ -1,0 +1,15 @@
+{
+ "id": "041af0bc-fb6b-482a-9529-e16c91b010e5",
+ "name": "vibes",
+ "namespace": "@popmechanic/vibes-cli/vibes",
+ "author": "popmechanic",
+ "license": "mit",
+ "repo": "popmechanic/vibes-cli",
+ "source_url": "https://github.com/popmechanic/vibes-cli/tree/main/skills/vibes",
+ "raw_url": "https://raw.githubusercontent.com/popmechanic/vibes-cli/main/skills/vibes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

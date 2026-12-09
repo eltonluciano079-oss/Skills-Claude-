@@ -1,0 +1,15 @@
+{
+ "id": "020dc0a5-6c7e-4424-9873-a4cf1f790add",
+ "name": "prd-v08-release-planning",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v08-release-planning",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v08-release-planning",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v08-release-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

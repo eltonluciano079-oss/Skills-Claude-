@@ -1,0 +1,15 @@
+{
+ "id": "dfa947f9-cc3b-481c-88f5-a80ed48fc6ef",
+ "name": "agentic-workflow",
+ "namespace": "@parcadei/Continuous-Claude-v3/agentic-workflow",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/agentic-workflow",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/agentic-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

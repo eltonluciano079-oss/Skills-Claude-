@@ -1,0 +1,15 @@
+{
+ "id": "df32f95d-a0e5-447c-ba0f-2e0a78aefaef",
+ "name": "hammer-test-suite-generator",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-test-suite-generator",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-test-suite-generator",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-test-suite-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

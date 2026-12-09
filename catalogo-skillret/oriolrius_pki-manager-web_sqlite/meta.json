@@ -1,0 +1,15 @@
+{
+ "id": "5bab9819-6d6d-40cc-8731-e633ffe95511",
+ "name": "SQLite",
+ "namespace": "@oriolrius/pki-manager-web/sqlite",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/sqlite",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/sqlite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

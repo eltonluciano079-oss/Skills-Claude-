@@ -1,0 +1,15 @@
+{
+ "id": "6e85d6d6-17cc-474d-bdcc-106ff66eca2b",
+ "name": "cleanup",
+ "namespace": "@joshuacook/motoko/cleanup",
+ "author": "joshuacook",
+ "license": "mit",
+ "repo": "joshuacook/motoko",
+ "source_url": "https://github.com/joshuacook/motoko/tree/main/.claude/skills/cleanup",
+ "raw_url": "https://raw.githubusercontent.com/joshuacook/motoko/main/.claude/skills/cleanup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

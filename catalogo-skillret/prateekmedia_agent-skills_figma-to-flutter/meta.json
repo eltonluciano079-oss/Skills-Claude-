@@ -1,0 +1,15 @@
+{
+ "id": "e50f998b-f2f3-4a55-b121-bbddc10c9304",
+ "name": "figma-to-flutter",
+ "namespace": "@prateekmedia/agent-skills/figma-to-flutter",
+ "author": "prateekmedia",
+ "license": "apache-2.0",
+ "repo": "prateekmedia/agent-skills",
+ "source_url": "https://github.com/prateekmedia/agent-skills/tree/main/figma-to-flutter",
+ "raw_url": "https://raw.githubusercontent.com/prateekmedia/agent-skills/main/figma-to-flutter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

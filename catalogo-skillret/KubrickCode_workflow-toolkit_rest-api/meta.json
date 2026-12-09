@@ -1,0 +1,15 @@
+{
+ "id": "ea135620-cb52-4ccc-861d-952e4f4f83f0",
+ "name": "rest-api",
+ "namespace": "@KubrickCode/workflow-toolkit/rest-api",
+ "author": "KubrickCode",
+ "license": "mit",
+ "repo": "KubrickCode/workflow-toolkit",
+ "source_url": "https://github.com/KubrickCode/workflow-toolkit/tree/main/.claude/skills/rest-api",
+ "raw_url": "https://raw.githubusercontent.com/KubrickCode/workflow-toolkit/main/.claude/skills/rest-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

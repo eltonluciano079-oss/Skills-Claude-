@@ -1,0 +1,15 @@
+{
+ "id": "2e387fbf-79c2-41ab-bfa5-a01c8cd27062",
+ "name": "tipalti-integration-specialist",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/tipalti-integration-specialist",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/ballee/tipalti-integration-specialist",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/ballee/tipalti-integration-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dcddb996-e69e-401b-9d97-0786720c460c",
+ "name": "product-copy-assistant",
+ "namespace": "@portabletext/editor/product-copy-assistant",
+ "author": "portabletext",
+ "license": "mit",
+ "repo": "portabletext/editor",
+ "source_url": "https://github.com/portabletext/editor/tree/main/.claude/skills/product-copy-assistant",
+ "raw_url": "https://raw.githubusercontent.com/portabletext/editor/main/.claude/skills/product-copy-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

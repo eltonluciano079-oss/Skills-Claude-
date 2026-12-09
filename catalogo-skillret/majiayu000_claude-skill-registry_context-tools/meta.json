@@ -1,0 +1,15 @@
+{
+ "id": "b7949314-e028-4364-b296-66b63f38a55f",
+ "name": "context-tools",
+ "namespace": "@majiayu000/claude-skill-registry/context-tools",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/context-tools",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/context-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

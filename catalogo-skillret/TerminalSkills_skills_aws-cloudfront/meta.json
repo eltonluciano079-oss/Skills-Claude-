@@ -1,0 +1,15 @@
+{
+ "id": "caa040c7-d352-412e-8fd3-717d29adb361",
+ "name": "aws-cloudfront",
+ "namespace": "@TerminalSkills/skills/aws-cloudfront",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/aws-cloudfront",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/aws-cloudfront/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

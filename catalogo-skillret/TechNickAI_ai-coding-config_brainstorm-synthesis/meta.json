@@ -1,0 +1,15 @@
+{
+ "id": "3bb73bde-fe91-4901-b81d-5da450e852cc",
+ "name": "brainstorm-synthesis",
+ "namespace": "@TechNickAI/ai-coding-config/brainstorm-synthesis",
+ "author": "TechNickAI",
+ "license": "mit",
+ "repo": "TechNickAI/ai-coding-config",
+ "source_url": "https://github.com/TechNickAI/ai-coding-config/tree/main/plugins/core/skills/brainstorm-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/TechNickAI/ai-coding-config/main/plugins/core/skills/brainstorm-synthesis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

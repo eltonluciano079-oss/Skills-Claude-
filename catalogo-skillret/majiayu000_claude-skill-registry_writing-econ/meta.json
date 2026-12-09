@@ -1,0 +1,15 @@
+{
+ "id": "3be51448-9e91-454e-825d-5c22b14f633f",
+ "name": "writing-econ",
+ "namespace": "@majiayu000/claude-skill-registry/writing-econ",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/writing-econ",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/writing-econ/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

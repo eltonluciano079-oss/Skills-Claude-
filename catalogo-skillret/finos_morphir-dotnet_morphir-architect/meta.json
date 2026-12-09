@@ -1,0 +1,15 @@
+{
+ "id": "0a1afbd9-ad0f-4f75-be90-21774605eb06",
+ "name": "morphir-architect",
+ "namespace": "@finos/morphir-dotnet/morphir-architect",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir-dotnet",
+ "source_url": "https://github.com/finos/morphir-dotnet/tree/main/.claude/skills/morphir-architect",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir-dotnet/main/.claude/skills/morphir-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bf1dc53a-f76c-4770-a3c8-3fbd177e9254",
+ "name": "runner-group-management",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/runner-group-management",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/runner-group-management",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/runner-group-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

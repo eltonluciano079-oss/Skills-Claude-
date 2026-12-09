@@ -1,0 +1,15 @@
+{
+ "id": "c6d389e0-651d-4af5-9029-4c54f8f6e339",
+ "name": "create-cli",
+ "namespace": "@jMerta/codex-skills/create-cli",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/create-cli",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/create-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

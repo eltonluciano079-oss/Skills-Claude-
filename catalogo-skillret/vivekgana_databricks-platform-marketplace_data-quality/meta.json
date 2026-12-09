@@ -1,0 +1,15 @@
+{
+ "id": "fdbd5de0-1a1b-479c-a506-55b90ec4005e",
+ "name": "data-quality",
+ "namespace": "@vivekgana/databricks-platform-marketplace/data-quality",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-engineering/skills/data-quality",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-engineering/skills/data-quality/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

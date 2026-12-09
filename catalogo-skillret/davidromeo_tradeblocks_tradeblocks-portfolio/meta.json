@@ -1,0 +1,15 @@
+{
+ "id": "01b11f6d-3d49-4dbd-bab0-074af90558b8",
+ "name": "tradeblocks-portfolio",
+ "namespace": "@davidromeo/tradeblocks/tradeblocks-portfolio",
+ "author": "davidromeo",
+ "license": "mit",
+ "repo": "davidromeo/tradeblocks",
+ "source_url": "https://github.com/davidromeo/tradeblocks/tree/master/packages/agent-skills/tradeblocks-portfolio",
+ "raw_url": "https://raw.githubusercontent.com/davidromeo/tradeblocks/master/packages/agent-skills/tradeblocks-portfolio/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

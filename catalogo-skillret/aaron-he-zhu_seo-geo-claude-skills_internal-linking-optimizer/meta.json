@@ -1,0 +1,15 @@
+{
+ "id": "1cd58c72-d20d-4678-978e-2965ce52a9e1",
+ "name": "internal-linking-optimizer",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/internal-linking-optimizer",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/optimize/internal-linking-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/optimize/internal-linking-optimizer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

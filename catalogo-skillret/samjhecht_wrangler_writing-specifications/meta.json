@@ -1,0 +1,15 @@
+{
+ "id": "1d84b298-2403-40a9-b6b7-042727a96983",
+ "name": "writing-specifications",
+ "namespace": "@samjhecht/wrangler/writing-specifications",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/writing-specifications",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/writing-specifications/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c41b3ea6-e2a9-4738-8f44-55332f8f7c04",
+ "name": "formidable-forms",
+ "namespace": "@majiayu000/claude-skill-registry/formidable-forms",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/formidable-forms",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/formidable-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

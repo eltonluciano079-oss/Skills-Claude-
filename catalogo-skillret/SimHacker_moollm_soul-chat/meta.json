@@ -1,0 +1,15 @@
+{
+ "id": "33e6639f-fa46-4bf4-bf00-56b33b2bf8e0",
+ "name": "soul-chat",
+ "namespace": "@SimHacker/moollm/soul-chat",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/soul-chat",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/soul-chat/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

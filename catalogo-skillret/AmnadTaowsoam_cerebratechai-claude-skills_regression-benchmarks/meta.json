@@ -1,0 +1,15 @@
+{
+ "id": "8d261623-f6bc-49dc-83d0-aa4ae79196ff",
+ "name": "Regression Benchmarks",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/regression-benchmarks",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/52-ai-evaluation/regression-benchmarks",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/52-ai-evaluation/regression-benchmarks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "ai_agents"
+}

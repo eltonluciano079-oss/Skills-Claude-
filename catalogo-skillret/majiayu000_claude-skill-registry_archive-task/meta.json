@@ -1,0 +1,15 @@
+{
+ "id": "2e86500a-32ee-4024-89cb-2b7d971e5cce",
+ "name": "archive-task",
+ "namespace": "@majiayu000/claude-skill-registry/archive-task",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/archive-task",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/archive-task/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

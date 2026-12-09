@@ -1,0 +1,15 @@
+{
+ "id": "d38a2231-81cd-4dd4-a8bd-8814f1006139",
+ "name": "dokploy-cloudflare-integration",
+ "namespace": "@enuno/dokploy/dokploy-cloudflare-integration",
+ "author": "enuno",
+ "license": "apache-2.0",
+ "repo": "enuno/dokploy",
+ "source_url": "https://github.com/enuno/dokploy/tree/main/.claude/skills/dokploy-cloudflare-integration",
+ "raw_url": "https://raw.githubusercontent.com/enuno/dokploy/main/.claude/skills/dokploy-cloudflare-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

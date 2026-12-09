@@ -1,0 +1,15 @@
+{
+ "id": "42a8f1c4-c1ce-42d2-a3e5-6bc944656ac7",
+ "name": "subgroup-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/subgroup-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/subgroup-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/subgroup-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

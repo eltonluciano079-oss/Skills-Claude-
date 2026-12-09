@@ -1,0 +1,15 @@
+{
+ "id": "179d0636-6360-4cd8-b8f4-4781ab159298",
+ "name": "analytic-skills-guide",
+ "namespace": "@zhenxiay/StockIntelligence/analytics",
+ "author": "zhenxiay",
+ "license": "mit",
+ "repo": "zhenxiay/StockIntelligence",
+ "source_url": "https://github.com/zhenxiay/StockIntelligence/tree/main/.claude/skills/analytics",
+ "raw_url": "https://raw.githubusercontent.com/zhenxiay/StockIntelligence/main/.claude/skills/analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "afd2bf67-92b8-4b4a-b7a6-9de5de1bd55c",
+ "name": "backstage-style-web",
+ "namespace": "@kuse-ai/kuse-skills/backstage-style-web",
+ "author": "kuse-ai",
+ "license": "mit",
+ "repo": "kuse-ai/kuse-skills",
+ "source_url": "https://github.com/kuse-ai/kuse-skills/tree/main/backstage-style-web",
+ "raw_url": "https://raw.githubusercontent.com/kuse-ai/kuse-skills/main/backstage-style-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

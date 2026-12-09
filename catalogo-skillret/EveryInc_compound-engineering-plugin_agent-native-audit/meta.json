@@ -1,0 +1,15 @@
+{
+ "id": "b59898f2-f29c-426d-8263-691ed56444bb",
+ "name": "agent-native-audit",
+ "namespace": "@EveryInc/compound-engineering-plugin/agent-native-audit",
+ "author": "EveryInc",
+ "license": "mit",
+ "repo": "EveryInc/compound-engineering-plugin",
+ "source_url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/agent-native-audit",
+ "raw_url": "https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/main/plugins/compound-engineering/skills/agent-native-audit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

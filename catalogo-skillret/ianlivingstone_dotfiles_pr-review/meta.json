@@ -1,0 +1,15 @@
+{
+ "id": "9e37fd6f-f7fc-4f85-99ec-db1835e00dc5",
+ "name": "pr-review",
+ "namespace": "@ianlivingstone/dotfiles/pr-review",
+ "author": "ianlivingstone",
+ "license": "mit",
+ "repo": "ianlivingstone/dotfiles",
+ "source_url": "https://github.com/ianlivingstone/dotfiles/tree/main/claude-code/skills/pr-review",
+ "raw_url": "https://raw.githubusercontent.com/ianlivingstone/dotfiles/main/claude-code/skills/pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "552fc089-79a8-41ca-a9e5-aa3e737d0d7b",
+ "name": "component-development",
+ "namespace": "@ShipSecAI/studio/component-development",
+ "author": "ShipSecAI",
+ "license": "apache-2.0",
+ "repo": "ShipSecAI/studio",
+ "source_url": "https://github.com/ShipSecAI/studio/tree/main/.claude/skills/component-development",
+ "raw_url": "https://raw.githubusercontent.com/ShipSecAI/studio/main/.claude/skills/component-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

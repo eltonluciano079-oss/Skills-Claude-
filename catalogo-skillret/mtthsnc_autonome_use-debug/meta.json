@@ -1,0 +1,15 @@
+{
+ "id": "f6f2d493-6962-4d80-9bb4-b80a25f1dc07",
+ "name": "use-debug",
+ "namespace": "@mtthsnc/autonome/use-debug",
+ "author": "mtthsnc",
+ "license": "mit",
+ "repo": "mtthsnc/autonome",
+ "source_url": "https://github.com/mtthsnc/autonome/tree/main/skills/use-debug",
+ "raw_url": "https://raw.githubusercontent.com/mtthsnc/autonome/main/skills/use-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

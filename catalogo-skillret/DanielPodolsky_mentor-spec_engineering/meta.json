@@ -1,0 +1,15 @@
+{
+ "id": "b2fd7cf4-e667-4f1a-ac8f-53de3c876d2b",
+ "name": "Engineering Fundamentals",
+ "namespace": "@DanielPodolsky/mentor-spec/engineering",
+ "author": "DanielPodolsky",
+ "license": "mit",
+ "repo": "DanielPodolsky/mentor-spec",
+ "source_url": "https://github.com/DanielPodolsky/mentor-spec/tree/main/.claude/skills/fundamentals/engineering",
+ "raw_url": "https://raw.githubusercontent.com/DanielPodolsky/mentor-spec/main/.claude/skills/fundamentals/engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

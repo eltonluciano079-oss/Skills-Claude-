@@ -1,0 +1,15 @@
+{
+ "id": "28951ad7-1e38-4142-8b58-2ebc85d9395f",
+ "name": "Demo Script Writer",
+ "namespace": "@majiayu000/claude-skill-registry/demo-script-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/demo-script-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/demo-script-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

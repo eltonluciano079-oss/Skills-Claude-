@@ -1,0 +1,15 @@
+{
+ "id": "444299cc-b14b-4140-aed1-7e1a2ee9342a",
+ "name": "discover-build-systems",
+ "namespace": "@majiayu000/claude-skill-registry/discover-build-systems",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/discover-build-systems",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/discover-build-systems/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

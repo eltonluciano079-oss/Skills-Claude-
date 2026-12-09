@@ -1,0 +1,15 @@
+{
+ "id": "5f4e069b-8324-4286-aeed-45fe8fb13973",
+ "name": "semantic-code-hunter",
+ "namespace": "@majiayu000/claude-skill-registry/semantic-code-hunter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/semantic-code-hunter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/semantic-code-hunter/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

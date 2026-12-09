@@ -1,0 +1,15 @@
+{
+ "id": "209fdd9f-b633-4e10-b127-5bd4d8c9ff75",
+ "name": "vitest",
+ "namespace": "@el-feo/ai-context/vitest",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/js-ts/skills/vitest",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/js-ts/skills/vitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

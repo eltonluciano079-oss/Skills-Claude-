@@ -1,0 +1,15 @@
+{
+ "id": "22078005-3ac7-4071-a9c5-f5c3fd8d4846",
+ "name": "binding-characterization",
+ "namespace": "@adaptyvbio/protein-design-skills/binding-characterization",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/binding-characterization",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/binding-characterization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fc42b742-2b6a-4408-9481-7ccb45015047",
+ "name": "adf-json-example",
+ "namespace": "@MacHu-GWU/atlas_doc_parser-project/adf-json-example",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/atlas_doc_parser-project",
+ "source_url": "https://github.com/MacHu-GWU/atlas_doc_parser-project/tree/main/.claude/skills/adf-json-example",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/atlas_doc_parser-project/main/.claude/skills/adf-json-example/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f83f3504-2924-4d66-a3c1-e54a2d05b06e",
+ "name": "authoring-analysis",
+ "namespace": "@adobe/helix-website/authoring-analysis",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/authoring-analysis",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/authoring-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

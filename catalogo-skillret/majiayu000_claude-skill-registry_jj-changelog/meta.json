@@ -1,0 +1,15 @@
+{
+ "id": "acbaf12a-7304-40c8-aae0-fc7738e54800",
+ "name": "jj-changelog",
+ "namespace": "@majiayu000/claude-skill-registry/jj-changelog",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/jj-changelog",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/jj-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

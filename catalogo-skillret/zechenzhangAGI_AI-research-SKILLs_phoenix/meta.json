@@ -1,0 +1,15 @@
+{
+ "id": "dacaa806-73de-4899-bc82-f7bf30ef325e",
+ "name": "phoenix-observability",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/phoenix",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/17-observability/phoenix",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/17-observability/phoenix/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

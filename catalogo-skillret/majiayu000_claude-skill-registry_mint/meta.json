@@ -1,0 +1,15 @@
+{
+ "id": "e0d4e9f1-4d04-4809-ad3e-b48a68dc9123",
+ "name": "mint",
+ "namespace": "@majiayu000/claude-skill-registry/mint",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/mint",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/mint/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

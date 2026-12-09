@@ -1,0 +1,15 @@
+{
+ "id": "4a90eb49-78eb-4152-8a6e-b14cb8cc375a",
+ "name": "goth-providers",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/goth-providers",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/goth-oauth/skills/goth-providers",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/goth-oauth/skills/goth-providers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

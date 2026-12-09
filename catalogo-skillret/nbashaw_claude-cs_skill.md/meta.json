@@ -1,0 +1,15 @@
+{
+ "id": "45ac0cab-8bbd-4da4-b84a-c0feb102d422",
+ "name": "customer-support-builder",
+ "namespace": "@nbashaw/claude-cs/skill.md",
+ "author": "nbashaw",
+ "license": "mit",
+ "repo": "nbashaw/claude-cs",
+ "source_url": "https://github.com/nbashaw/claude-cs/tree/main/.claude/skills/customer-support-builder/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/nbashaw/claude-cs/main/.claude/skills/customer-support-builder/skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

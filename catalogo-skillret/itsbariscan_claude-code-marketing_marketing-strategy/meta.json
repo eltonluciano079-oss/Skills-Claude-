@@ -1,0 +1,15 @@
+{
+ "id": "030c3395-2f92-41cd-8843-5ae326c92510",
+ "name": "marketing-strategy",
+ "namespace": "@itsbariscan/claude-code-marketing/marketing-strategy",
+ "author": "itsbariscan",
+ "license": "mit",
+ "repo": "itsbariscan/claude-code-marketing",
+ "source_url": "https://github.com/itsbariscan/claude-code-marketing/tree/main/skills/marketing-strategy",
+ "raw_url": "https://raw.githubusercontent.com/itsbariscan/claude-code-marketing/main/skills/marketing-strategy/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

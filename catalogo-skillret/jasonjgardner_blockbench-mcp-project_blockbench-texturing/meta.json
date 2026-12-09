@@ -1,0 +1,15 @@
+{
+ "id": "d1762560-99a2-42c0-9c7f-8566f9babe81",
+ "name": "blockbench-texturing",
+ "namespace": "@jasonjgardner/blockbench-mcp-project/blockbench-texturing",
+ "author": "jasonjgardner",
+ "license": "apache-2.0",
+ "repo": "jasonjgardner/blockbench-mcp-project",
+ "source_url": "https://github.com/jasonjgardner/blockbench-mcp-project/tree/main/skills/blockbench-texturing",
+ "raw_url": "https://raw.githubusercontent.com/jasonjgardner/blockbench-mcp-project/main/skills/blockbench-texturing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

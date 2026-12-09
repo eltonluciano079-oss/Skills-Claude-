@@ -1,0 +1,15 @@
+{
+ "id": "be86b288-8991-4dca-b34c-0c02f7b53a17",
+ "name": "performance-auditing",
+ "namespace": "@majiayu000/claude-skill-registry/performance-auditing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/performance-auditing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/performance-auditing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

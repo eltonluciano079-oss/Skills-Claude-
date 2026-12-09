@@ -1,0 +1,15 @@
+{
+ "id": "df2b09c9-fc6f-44cb-a119-f7117f10bea4",
+ "name": "pattern-enforcement",
+ "namespace": "@jagreehal/jagreehal-claude-skills/pattern-enforcement",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/pattern-enforcement",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/pattern-enforcement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

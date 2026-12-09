@@ -1,0 +1,15 @@
+{
+ "id": "e97b30a7-8488-44fb-8c95-6d93a72218f8",
+ "name": "git-pr",
+ "namespace": "@mikinovation/dotfiles/git-pr",
+ "author": "mikinovation",
+ "license": "mit",
+ "repo": "mikinovation/dotfiles",
+ "source_url": "https://github.com/mikinovation/dotfiles/tree/main/config/claude/skills/git-pr",
+ "raw_url": "https://raw.githubusercontent.com/mikinovation/dotfiles/main/config/claude/skills/git-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

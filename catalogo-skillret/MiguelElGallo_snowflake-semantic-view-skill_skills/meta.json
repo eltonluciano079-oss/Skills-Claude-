@@ -1,0 +1,15 @@
+{
+ "id": "965a0e57-0d79-4607-875a-0e0f7ea8f539",
+ "name": "snowflake-semantic-views",
+ "namespace": "@MiguelElGallo/snowflake-semantic-view-skill/skills",
+ "author": "MiguelElGallo",
+ "license": "mit",
+ "repo": "MiguelElGallo/snowflake-semantic-view-skill",
+ "source_url": "https://github.com/MiguelElGallo/snowflake-semantic-view-skill/tree/main/.codex/skills",
+ "raw_url": "https://raw.githubusercontent.com/MiguelElGallo/snowflake-semantic-view-skill/main/.codex/skills/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

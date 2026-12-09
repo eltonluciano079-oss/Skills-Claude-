@@ -1,0 +1,15 @@
+{
+ "id": "addfd803-7c17-4645-a6a2-2c686d3578c4",
+ "name": "code-reviewer",
+ "namespace": "@9tykeshav/mern-ninja-cc/code-reviewer",
+ "author": "9tykeshav",
+ "license": "mit",
+ "repo": "9tykeshav/mern-ninja-cc",
+ "source_url": "https://github.com/9tykeshav/mern-ninja-cc/tree/main/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/9tykeshav/mern-ninja-cc/main/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

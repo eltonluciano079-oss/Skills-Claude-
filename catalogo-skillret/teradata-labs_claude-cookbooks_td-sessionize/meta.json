@@ -1,0 +1,15 @@
+{
+ "id": "1f1d9283-76bf-439d-b757-833522e5edc7",
+ "name": "td-sessionize",
+ "namespace": "@teradata-labs/claude-cookbooks/td-sessionize",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-sessionize",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-sessionize/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

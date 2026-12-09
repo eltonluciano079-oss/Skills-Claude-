@@ -1,0 +1,15 @@
+{
+ "id": "bcc28a24-093e-454b-8075-f71cd799b87e",
+ "name": "debugger",
+ "namespace": "@rmyndharis/antigravity-skills/debugger",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/debugger",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

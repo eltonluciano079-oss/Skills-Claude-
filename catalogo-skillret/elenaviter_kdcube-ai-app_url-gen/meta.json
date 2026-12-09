@@ -1,0 +1,15 @@
+{
+ "id": "55d138e5-6067-40ef-bee9-79ee32fb6154",
+ "name": "url-gen",
+ "namespace": "@elenaviter/kdcube-ai-app/url-gen",
+ "author": "elenaviter",
+ "license": "mit",
+ "repo": "elenaviter/kdcube-ai-app",
+ "source_url": "https://github.com/elenaviter/kdcube-ai-app/tree/main/app/ai-app/services/kdcube-ai-app/kdcube_ai_app/apps/chat/sdk/skills/skills/public/url-gen",
+ "raw_url": "https://raw.githubusercontent.com/elenaviter/kdcube-ai-app/main/app/ai-app/services/kdcube-ai-app/kdcube_ai_app/apps/chat/sdk/skills/skills/public/url-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

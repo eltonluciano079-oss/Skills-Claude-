@@ -1,0 +1,15 @@
+{
+ "id": "2f821b09-3503-4aa0-ad7c-03eb0b7ecb60",
+ "name": "Neon Database Manager",
+ "namespace": "@Verridian-ai/life-os-Pulse-banner-generator/neon_manager",
+ "author": "Verridian-ai",
+ "license": "apache-2.0",
+ "repo": "Verridian-ai/life-os-Pulse-banner-generator",
+ "source_url": "https://github.com/Verridian-ai/life-os-Pulse-banner-generator/tree/main/.claude/skills/neon_manager",
+ "raw_url": "https://raw.githubusercontent.com/Verridian-ai/life-os-Pulse-banner-generator/main/.claude/skills/neon_manager/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

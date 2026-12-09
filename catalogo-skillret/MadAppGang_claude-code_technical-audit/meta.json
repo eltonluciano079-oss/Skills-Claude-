@@ -1,0 +1,15 @@
+{
+ "id": "d50411f8-2a0e-419a-9c3b-070447336c95",
+ "name": "technical-audit",
+ "namespace": "@MadAppGang/claude-code/technical-audit",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/seo/skills/technical-audit",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/seo/skills/technical-audit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

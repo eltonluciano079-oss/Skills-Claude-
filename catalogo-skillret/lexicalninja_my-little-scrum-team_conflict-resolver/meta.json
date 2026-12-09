@@ -1,0 +1,15 @@
+{
+ "id": "373d0730-d510-4a51-b5cd-1c4ba98ac368",
+ "name": "conflict-resolver",
+ "namespace": "@lexicalninja/my-little-scrum-team/conflict-resolver",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/conflict-resolver",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/conflict-resolver/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

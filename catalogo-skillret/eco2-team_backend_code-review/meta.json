@@ -1,0 +1,15 @@
+{
+ "id": "b59453d2-6738-40ff-8c45-70517e4bacdf",
+ "name": "code-review",
+ "namespace": "@eco2-team/backend/code-review",
+ "author": "eco2-team",
+ "license": "mit",
+ "repo": "eco2-team/backend",
+ "source_url": "https://github.com/eco2-team/backend/tree/develop/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/eco2-team/backend/develop/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

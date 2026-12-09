@@ -1,0 +1,15 @@
+{
+ "id": "ab634b04-6b12-40a5-adb0-61fc464b356e",
+ "name": "vertical-slice-planning",
+ "namespace": "@majiayu000/claude-skill-registry/vertical-slice-planning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/vertical-slice-planning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/vertical-slice-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

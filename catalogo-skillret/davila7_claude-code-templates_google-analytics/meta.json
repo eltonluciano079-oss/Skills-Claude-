@@ -1,0 +1,15 @@
+{
+ "id": "cb1b0fab-1ab6-445b-a522-d5f9cd1fc188",
+ "name": "google-analytics",
+ "namespace": "@davila7/claude-code-templates/google-analytics",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/analytics/google-analytics",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/analytics/google-analytics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

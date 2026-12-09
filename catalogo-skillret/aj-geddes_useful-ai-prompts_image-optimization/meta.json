@@ -1,0 +1,15 @@
+{
+ "id": "d79fa8c7-dfd9-4c4e-a169-2088a2206cc7",
+ "name": "image-optimization",
+ "namespace": "@aj-geddes/useful-ai-prompts/image-optimization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/image-optimization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/image-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6d15c326-2765-45f0-bc5e-80272ddd8721",
+ "name": "quality-dashboard",
+ "namespace": "@mehdic/bazinga/quality-dashboard",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/quality-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/quality-dashboard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

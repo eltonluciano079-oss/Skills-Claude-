@@ -1,0 +1,15 @@
+{
+ "id": "f4ab0e4c-2150-4183-ac0a-570157b09f0e",
+ "name": "agent-config-validator",
+ "namespace": "@rwxproject/agent-framework/agent-config-validator",
+ "author": "rwxproject",
+ "license": "mit",
+ "repo": "rwxproject/agent-framework",
+ "source_url": "https://github.com/rwxproject/agent-framework/tree/main/.claude/skills/agent-config-validator",
+ "raw_url": "https://raw.githubusercontent.com/rwxproject/agent-framework/main/.claude/skills/agent-config-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

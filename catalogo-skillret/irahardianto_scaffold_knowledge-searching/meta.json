@@ -1,0 +1,15 @@
+{
+ "id": "f28aa9af-fa0a-497e-b5cd-c8645ba2bc2b",
+ "name": "knowledge-searching",
+ "namespace": "@irahardianto/scaffold/knowledge-searching",
+ "author": "irahardianto",
+ "license": "mit",
+ "repo": "irahardianto/scaffold",
+ "source_url": "https://github.com/irahardianto/scaffold/tree/main/.gemini/skills/knowledge-searching",
+ "raw_url": "https://raw.githubusercontent.com/irahardianto/scaffold/main/.gemini/skills/knowledge-searching/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

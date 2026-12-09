@@ -1,0 +1,15 @@
+{
+ "id": "19c95cbd-a47e-469d-b920-82da66928660",
+ "name": "testing-expert-2026",
+ "namespace": "@Ghostspeak/GhostSpeak/testing",
+ "author": "Ghostspeak",
+ "license": "mit",
+ "repo": "Ghostspeak/GhostSpeak",
+ "source_url": "https://github.com/Ghostspeak/GhostSpeak/tree/pivot/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/Ghostspeak/GhostSpeak/pivot/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

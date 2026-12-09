@@ -1,0 +1,15 @@
+{
+ "id": "c267b015-e297-457f-871b-954bb3e2b2bc",
+ "name": "AEM Block Development",
+ "namespace": "@majiayu000/claude-skill-registry/aem-block-development",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/aem-block-development",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/aem-block-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

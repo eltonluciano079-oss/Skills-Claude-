@@ -1,0 +1,15 @@
+{
+ "id": "6694eaba-f5b9-4734-8179-ee0c2cbc34bd",
+ "name": "scum-resource",
+ "namespace": "@plurigrid/asi/scum-resource",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/scum-resource",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/scum-resource/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "353fc132-e691-458e-a666-790945df545f",
+ "name": "xlsx",
+ "namespace": "@bobmatnyc/claude-mpm-skills/xlsx",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/data/xlsx",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/data/xlsx/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

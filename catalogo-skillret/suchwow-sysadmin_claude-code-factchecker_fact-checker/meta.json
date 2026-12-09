@@ -1,0 +1,15 @@
+{
+ "id": "4ac13fad-e350-4a31-9a16-1d227084b1eb",
+ "name": "fact-checker",
+ "namespace": "@suchwow-sysadmin/claude-code-factchecker/fact-checker",
+ "author": "suchwow-sysadmin",
+ "license": "mit",
+ "repo": "suchwow-sysadmin/claude-code-factchecker",
+ "source_url": "https://github.com/suchwow-sysadmin/claude-code-factchecker/tree/main/.claude/skills/fact-checker",
+ "raw_url": "https://raw.githubusercontent.com/suchwow-sysadmin/claude-code-factchecker/main/.claude/skills/fact-checker/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

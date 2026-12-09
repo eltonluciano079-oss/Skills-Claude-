@@ -1,0 +1,15 @@
+{
+ "id": "a29ca8db-ad54-483b-94f7-a0eec25fd74e",
+ "name": "git-commit",
+ "namespace": "@ThinkInAIXYZ/deepchat/git-commit",
+ "author": "ThinkInAIXYZ",
+ "license": "apache-2.0",
+ "repo": "ThinkInAIXYZ/deepchat",
+ "source_url": "https://github.com/ThinkInAIXYZ/deepchat/tree/dev/resources/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/ThinkInAIXYZ/deepchat/dev/resources/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

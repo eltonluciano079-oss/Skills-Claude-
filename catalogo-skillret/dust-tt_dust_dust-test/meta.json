@@ -1,0 +1,15 @@
+{
+ "id": "a3cb0897-f496-4368-9de8-22abdc83beae",
+ "name": "dust-test",
+ "namespace": "@dust-tt/dust/dust-test",
+ "author": "dust-tt",
+ "license": "mit",
+ "repo": "dust-tt/dust",
+ "source_url": "https://github.com/dust-tt/dust/tree/main/.claude/skills/dust-test",
+ "raw_url": "https://raw.githubusercontent.com/dust-tt/dust/main/.claude/skills/dust-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

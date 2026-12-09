@@ -1,0 +1,15 @@
+{
+ "id": "6fe9ec4f-7cde-4d2b-b96e-1000bae37a89",
+ "name": "code-review-reception",
+ "namespace": "@jagreehal/jagreehal-claude-skills/code-review-reception",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/code-review-reception",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/code-review-reception/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

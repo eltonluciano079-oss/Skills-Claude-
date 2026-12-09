@@ -1,0 +1,15 @@
+{
+ "id": "e66c690d-aac6-4785-962b-075df4f1897d",
+ "name": "production-playbook",
+ "namespace": "@gtmagents/gtm-agents/production-playbook",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/design-creative/skills/production-playbook",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/design-creative/skills/production-playbook/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

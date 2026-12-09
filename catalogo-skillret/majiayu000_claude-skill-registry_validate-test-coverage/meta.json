@@ -1,0 +1,15 @@
+{
+ "id": "86658166-e811-4560-8881-15a343b2b3af",
+ "name": "validate-test-coverage",
+ "namespace": "@majiayu000/claude-skill-registry/validate-test-coverage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/validate-test-coverage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/validate-test-coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

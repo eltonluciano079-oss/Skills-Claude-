@@ -1,0 +1,15 @@
+{
+ "id": "2839329d-7c83-4daf-a57a-f0aeaf75c6b4",
+ "name": "testing",
+ "namespace": "@inocan-group/inferred-types/testing",
+ "author": "inocan-group",
+ "license": "mit",
+ "repo": "inocan-group/inferred-types",
+ "source_url": "https://github.com/inocan-group/inferred-types/tree/main/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/inocan-group/inferred-types/main/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

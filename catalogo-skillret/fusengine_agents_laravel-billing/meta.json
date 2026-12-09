@@ -1,0 +1,15 @@
+{
+ "id": "a5c3481b-98f5-41a2-8726-eea1070d1274",
+ "name": "laravel-billing",
+ "namespace": "@fusengine/agents/laravel-billing",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/laravel-expert/skills/laravel-billing",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/laravel-expert/skills/laravel-billing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

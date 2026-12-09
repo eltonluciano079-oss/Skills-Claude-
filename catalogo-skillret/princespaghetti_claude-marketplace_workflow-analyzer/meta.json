@@ -1,0 +1,15 @@
+{
+ "id": "7d732dcd-630e-4df8-ae5c-6d82fd3a83da",
+ "name": "workflow-analyzer",
+ "namespace": "@princespaghetti/claude-marketplace/workflow-analyzer",
+ "author": "princespaghetti",
+ "license": "mit",
+ "repo": "princespaghetti/claude-marketplace",
+ "source_url": "https://github.com/princespaghetti/claude-marketplace/tree/main/learnfrompast/skills/workflow-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/princespaghetti/claude-marketplace/main/learnfrompast/skills/workflow-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

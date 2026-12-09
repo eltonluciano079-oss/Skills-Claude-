@@ -1,0 +1,15 @@
+{
+ "id": "fff64e1f-5e0b-4d6c-b3ed-72e55154d0fb",
+ "name": "code-review",
+ "namespace": "@salavender/antigravity-compound-engineering-plugin/code-review",
+ "author": "salavender",
+ "license": "mit",
+ "repo": "salavender/antigravity-compound-engineering-plugin",
+ "source_url": "https://github.com/salavender/antigravity-compound-engineering-plugin/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/salavender/antigravity-compound-engineering-plugin/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

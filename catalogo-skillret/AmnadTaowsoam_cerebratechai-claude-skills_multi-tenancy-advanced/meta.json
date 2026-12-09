@@ -1,0 +1,15 @@
+{
+ "id": "8c48ef92-b286-40d8-9d69-4ed55f78a179",
+ "name": "Multi-Tenancy Advanced Patterns",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/multi-tenancy-advanced",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/17-domain-specific/multi-tenancy-advanced",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/17-domain-specific/multi-tenancy-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

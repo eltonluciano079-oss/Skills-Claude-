@@ -1,0 +1,15 @@
+{
+ "id": "a3e02f4e-6a76-46fa-8445-1783f8524981",
+ "name": "bmad-security-review",
+ "namespace": "@bacoco/BMad-Skills/bmad-security-review",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-security-review",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

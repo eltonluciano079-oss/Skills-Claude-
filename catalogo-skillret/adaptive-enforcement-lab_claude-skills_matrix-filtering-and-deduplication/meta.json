@@ -1,0 +1,15 @@
+{
+ "id": "2b0e2636-d0ca-437e-a887-8cf66bce58c6",
+ "name": "matrix-filtering-and-deduplication",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/matrix-filtering-and-deduplication",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/matrix-filtering-and-deduplication",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/matrix-filtering-and-deduplication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a8e3a557-decb-45d0-9a43-6e207bb5bc4a",
+ "name": "workflow-pattern-analyzer",
+ "namespace": "@hirefrank/hirefrank-marketplace/workflow-pattern-analyzer",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/claude-skills-analyzer/skills/workflow-pattern-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/claude-skills-analyzer/skills/workflow-pattern-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "27ed86b8-4cd0-4250-92b9-4e1b69032ffb",
+ "name": "nwb_validation",
+ "namespace": "@Python-AI-Solutions/agentic-neurodata-conversion/nwb_validation",
+ "author": "Python-AI-Solutions",
+ "license": "mit",
+ "repo": "Python-AI-Solutions/agentic-neurodata-conversion",
+ "source_url": "https://github.com/Python-AI-Solutions/agentic-neurodata-conversion/tree/main/skill_documentation/nwb_validation",
+ "raw_url": "https://raw.githubusercontent.com/Python-AI-Solutions/agentic-neurodata-conversion/main/skill_documentation/nwb_validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

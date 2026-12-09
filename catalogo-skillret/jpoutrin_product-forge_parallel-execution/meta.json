@@ -1,0 +1,15 @@
+{
+ "id": "d5d50628-1d29-4a9b-b2f4-ededfc494fca",
+ "name": "parallel-execution",
+ "namespace": "@jpoutrin/product-forge/parallel-execution",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/parallel-execution",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/parallel-execution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

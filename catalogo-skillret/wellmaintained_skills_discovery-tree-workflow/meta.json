@@ -1,0 +1,15 @@
+{
+ "id": "745f6686-5089-423a-9e4a-ea3f0d22d4be",
+ "name": "discovery-tree-workflow",
+ "namespace": "@wellmaintained/skills/discovery-tree-workflow",
+ "author": "wellmaintained",
+ "license": "mit",
+ "repo": "wellmaintained/skills",
+ "source_url": "https://github.com/wellmaintained/skills/tree/main/.claude/skills/discovery-tree-workflow",
+ "raw_url": "https://raw.githubusercontent.com/wellmaintained/skills/main/.claude/skills/discovery-tree-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

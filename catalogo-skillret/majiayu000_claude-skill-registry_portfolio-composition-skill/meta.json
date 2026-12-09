@@ -1,0 +1,15 @@
+{
+ "id": "c79ad3bf-2c4b-40f9-be35-3ec5d27e88c9",
+ "name": "Portfolio Composition Skill",
+ "namespace": "@majiayu000/claude-skill-registry/portfolio-composition-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/portfolio-composition-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/portfolio-composition-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

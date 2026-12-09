@@ -1,0 +1,15 @@
+{
+ "id": "ee4e6d78-d13f-43c9-a2a1-433652beb9ec",
+ "name": "pr-reviewer",
+ "namespace": "@jmagly/ai-writing-guide/pr-reviewer",
+ "author": "jmagly",
+ "license": "mit",
+ "repo": "jmagly/ai-writing-guide",
+ "source_url": "https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/frameworks/sdlc-complete/extensions/github/skills/pr-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/jmagly/ai-writing-guide/main/agentic/code/frameworks/sdlc-complete/extensions/github/skills/pr-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

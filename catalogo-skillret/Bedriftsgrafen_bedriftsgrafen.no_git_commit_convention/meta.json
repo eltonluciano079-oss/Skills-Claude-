@@ -1,0 +1,15 @@
+{
+ "id": "44d9a815-c5e2-4f44-8669-2688b19e955a",
+ "name": "Git Commit Convention",
+ "namespace": "@Bedriftsgrafen/bedriftsgrafen.no/git_commit_convention",
+ "author": "Bedriftsgrafen",
+ "license": "mit",
+ "repo": "Bedriftsgrafen/bedriftsgrafen.no",
+ "source_url": "https://github.com/Bedriftsgrafen/bedriftsgrafen.no/tree/main/.agent/skills/git_commit_convention",
+ "raw_url": "https://raw.githubusercontent.com/Bedriftsgrafen/bedriftsgrafen.no/main/.agent/skills/git_commit_convention/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

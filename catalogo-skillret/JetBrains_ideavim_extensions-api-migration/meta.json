@@ -1,0 +1,15 @@
+{
+ "id": "19ecdf2c-0936-4243-a070-a3088ce16598",
+ "name": "extensions-api-migration",
+ "namespace": "@JetBrains/ideavim/extensions-api-migration",
+ "author": "JetBrains",
+ "license": "mit",
+ "repo": "JetBrains/ideavim",
+ "source_url": "https://github.com/JetBrains/ideavim/tree/master/.claude/skills/extensions-api-migration",
+ "raw_url": "https://raw.githubusercontent.com/JetBrains/ideavim/master/.claude/skills/extensions-api-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

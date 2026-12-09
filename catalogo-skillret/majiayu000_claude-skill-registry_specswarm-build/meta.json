@@ -1,0 +1,15 @@
+{
+ "id": "7ceb871f-8562-4da2-8b0d-0ed659f36730",
+ "name": "specswarm-build",
+ "namespace": "@majiayu000/claude-skill-registry/specswarm-build",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/specswarm-build",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/specswarm-build/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

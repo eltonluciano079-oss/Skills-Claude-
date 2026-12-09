@@ -1,0 +1,15 @@
+{
+ "id": "ad3fa82b-ff01-4a3b-ab10-1655530ec003",
+ "name": "playwright-py-skill",
+ "namespace": "@akaihola/playwright-py-skill/playwright-py-skill",
+ "author": "akaihola",
+ "license": "mit",
+ "repo": "akaihola/playwright-py-skill",
+ "source_url": "https://github.com/akaihola/playwright-py-skill/tree/main/skills/playwright-py-skill",
+ "raw_url": "https://raw.githubusercontent.com/akaihola/playwright-py-skill/main/skills/playwright-py-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

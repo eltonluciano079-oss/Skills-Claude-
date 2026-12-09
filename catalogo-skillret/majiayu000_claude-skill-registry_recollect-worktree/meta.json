@@ -1,0 +1,15 @@
+{
+ "id": "511c34d8-576f-4571-8bbf-c7b2b8ad09c3",
+ "name": "recollect-worktree",
+ "namespace": "@majiayu000/claude-skill-registry/recollect-worktree",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/recollect-worktree",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/recollect-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

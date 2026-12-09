@@ -1,0 +1,15 @@
+{
+ "id": "968db7a0-84e4-4509-864b-05b0a234d73a",
+ "name": "zeroserve-script-create",
+ "namespace": "@losfair/zeroserve/zeroserve-script-create",
+ "author": "losfair",
+ "license": "mit",
+ "repo": "losfair/zeroserve",
+ "source_url": "https://github.com/losfair/zeroserve/tree/main/.codex/skills/zeroserve-script-create",
+ "raw_url": "https://raw.githubusercontent.com/losfair/zeroserve/main/.codex/skills/zeroserve-script-create/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

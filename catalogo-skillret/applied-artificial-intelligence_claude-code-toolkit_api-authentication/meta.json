@@ -1,0 +1,15 @@
+{
+ "id": "9c78b421-98a8-4405-a7bf-baa8a8646f5e",
+ "name": "api-authentication",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/api-authentication",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/skills/general-dev/api-authentication",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/skills/general-dev/api-authentication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

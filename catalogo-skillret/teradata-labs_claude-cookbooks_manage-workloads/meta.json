@@ -1,0 +1,15 @@
+{
+ "id": "faec80e7-842a-456a-9fbe-eeaa257e13b6",
+ "name": "manage-workloads",
+ "namespace": "@teradata-labs/claude-cookbooks/manage-workloads",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/operations/workloadmanagement/control/manage-workloads",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/operations/workloadmanagement/control/manage-workloads/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

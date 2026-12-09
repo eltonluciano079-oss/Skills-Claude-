@@ -1,0 +1,15 @@
+{
+ "id": "bbaeb629-8630-4b9f-9ad4-2a6de482146e",
+ "name": "schema-exploration",
+ "namespace": "@langchain-ai/deepagents/schema-exploration",
+ "author": "langchain-ai",
+ "license": "mit",
+ "repo": "langchain-ai/deepagents",
+ "source_url": "https://github.com/langchain-ai/deepagents/tree/master/examples/text-to-sql-agent/skills/schema-exploration",
+ "raw_url": "https://raw.githubusercontent.com/langchain-ai/deepagents/master/examples/text-to-sql-agent/skills/schema-exploration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

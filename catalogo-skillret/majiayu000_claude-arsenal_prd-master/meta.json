@@ -1,0 +1,15 @@
+{
+ "id": "ae412d9f-0e3f-4be4-a1a1-02de4fdb2b6e",
+ "name": "prd-master",
+ "namespace": "@majiayu000/claude-arsenal/prd-master",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/prd-master",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/prd-master/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

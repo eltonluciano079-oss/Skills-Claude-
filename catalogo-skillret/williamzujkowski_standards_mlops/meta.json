@@ -1,0 +1,15 @@
+{
+ "id": "43f5f542-4a4b-4529-b162-568939142f7c",
+ "name": "mlops",
+ "namespace": "@williamzujkowski/standards/mlops",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/ml-ai/mlops",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/ml-ai/mlops/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

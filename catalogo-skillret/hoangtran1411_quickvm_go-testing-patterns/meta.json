@@ -1,0 +1,15 @@
+{
+ "id": "64c1e89e-66d8-4fbd-af05-d6c871bde135",
+ "name": "Go Testing Patterns",
+ "namespace": "@hoangtran1411/quickvm/go-testing-patterns",
+ "author": "hoangtran1411",
+ "license": "mit",
+ "repo": "hoangtran1411/quickvm",
+ "source_url": "https://github.com/hoangtran1411/quickvm/tree/main/.agent/skills/go-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/hoangtran1411/quickvm/main/.agent/skills/go-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "developer_tools"
+}

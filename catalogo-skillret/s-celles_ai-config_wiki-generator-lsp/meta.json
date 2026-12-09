@@ -1,0 +1,15 @@
+{
+ "id": "c335f775-5f55-4463-8303-f622ed91d8e5",
+ "name": "wiki-generator-lsp",
+ "namespace": "@s-celles/ai-config/wiki-generator-lsp",
+ "author": "s-celles",
+ "license": "mit",
+ "repo": "s-celles/ai-config",
+ "source_url": "https://github.com/s-celles/ai-config/tree/main/ai/skills/wiki-generator-lsp",
+ "raw_url": "https://raw.githubusercontent.com/s-celles/ai-config/main/ai/skills/wiki-generator-lsp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

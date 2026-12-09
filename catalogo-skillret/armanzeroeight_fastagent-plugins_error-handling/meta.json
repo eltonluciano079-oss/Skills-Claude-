@@ -1,0 +1,15 @@
+{
+ "id": "a22a4eff-8517-4a3c-b814-9c90e7258df2",
+ "name": "error-handling",
+ "namespace": "@armanzeroeight/fastagent-plugins/error-handling",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/go-toolkit/skills/error-handling",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/go-toolkit/skills/error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

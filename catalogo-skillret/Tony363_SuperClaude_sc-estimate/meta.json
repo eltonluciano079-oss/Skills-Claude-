@@ -1,0 +1,15 @@
+{
+ "id": "2a8f5135-f534-4ff6-b8de-56230d5ed6cf",
+ "name": "sc-estimate",
+ "namespace": "@Tony363/SuperClaude/sc-estimate",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/sc-estimate",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/sc-estimate/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

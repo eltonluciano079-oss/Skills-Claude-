@@ -1,0 +1,15 @@
+{
+ "id": "070c6b5d-296e-40d3-a57e-c06dfdaa53c0",
+ "name": "plan-manager",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/plan-manager",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/skills/plan-manager",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/skills/plan-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

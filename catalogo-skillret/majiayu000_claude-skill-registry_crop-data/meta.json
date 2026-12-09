@@ -1,0 +1,15 @@
+{
+ "id": "82865e56-da22-4648-a58c-db0b4b531766",
+ "name": "crop-data",
+ "namespace": "@majiayu000/claude-skill-registry/crop-data",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/crop-data",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/crop-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "web_frontend"
+}

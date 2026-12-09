@@ -1,0 +1,15 @@
+{
+ "id": "9ad98645-ff13-4353-bf03-546f30616820",
+ "name": "rust-development",
+ "namespace": "@laurigates/claude-plugins/rust-development",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/rust-plugin/skills/rust-development",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/rust-plugin/skills/rust-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

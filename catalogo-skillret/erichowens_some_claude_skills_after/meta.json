@@ -1,0 +1,15 @@
+{
+ "id": "a7f82dc3-2dd1-4ae8-b679-bf91d1afa43b",
+ "name": "skill-coach",
+ "namespace": "@erichowens/some_claude_skills/after",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/website/static/data/artifacts/single-skill/skill-coach/001-self-improvement/after",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/website/static/data/artifacts/single-skill/skill-coach/001-self-improvement/after/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "231fb353-b469-4cf0-b8b1-70dab64d3de5",
+ "name": "datasheet-interpreter",
+ "namespace": "@wedsamuel1230/arduino-skills/datasheet-interpreter",
+ "author": "wedsamuel1230",
+ "license": "mit",
+ "repo": "wedsamuel1230/arduino-skills",
+ "source_url": "https://github.com/wedsamuel1230/arduino-skills/tree/main/skills/datasheet-interpreter",
+ "raw_url": "https://raw.githubusercontent.com/wedsamuel1230/arduino-skills/main/skills/datasheet-interpreter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

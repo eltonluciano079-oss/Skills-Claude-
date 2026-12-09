@@ -1,0 +1,15 @@
+{
+ "id": "13b54596-2f8c-470b-9185-16f05ff6e0b2",
+ "name": "log-work",
+ "namespace": "@pchalasani/claude-code-tools/log-work",
+ "author": "pchalasani",
+ "license": "mit",
+ "repo": "pchalasani/claude-code-tools",
+ "source_url": "https://github.com/pchalasani/claude-code-tools/tree/main/plugins/workflow/skills/log-work",
+ "raw_url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/plugins/workflow/skills/log-work/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

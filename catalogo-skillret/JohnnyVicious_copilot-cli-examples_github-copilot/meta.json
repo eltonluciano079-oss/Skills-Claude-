@@ -1,0 +1,15 @@
+{
+ "id": "d337c7d4-9c1d-4200-ad5b-234579ccb74d",
+ "name": "github-copilot",
+ "namespace": "@JohnnyVicious/copilot-cli-examples/github-copilot",
+ "author": "JohnnyVicious",
+ "license": "apache-2.0",
+ "repo": "JohnnyVicious/copilot-cli-examples",
+ "source_url": "https://github.com/JohnnyVicious/copilot-cli-examples/tree/main/.claude/skills/github-copilot",
+ "raw_url": "https://raw.githubusercontent.com/JohnnyVicious/copilot-cli-examples/main/.claude/skills/github-copilot/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

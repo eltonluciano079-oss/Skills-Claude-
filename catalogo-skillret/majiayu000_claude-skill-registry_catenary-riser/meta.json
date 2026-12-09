@@ -1,0 +1,15 @@
+{
+ "id": "d565fe06-ff2c-45a4-a645-77adf62b4b4f",
+ "name": "catenary-riser",
+ "namespace": "@majiayu000/claude-skill-registry/catenary-riser",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/catenary-riser",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/catenary-riser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

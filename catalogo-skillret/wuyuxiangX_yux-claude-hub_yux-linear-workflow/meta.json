@@ -1,0 +1,15 @@
+{
+ "id": "e0bc1eee-6aef-43af-9e6b-75a17fe9a95a",
+ "name": "yux-linear-workflow",
+ "namespace": "@wuyuxiangX/yux-claude-hub/yux-linear-workflow",
+ "author": "wuyuxiangX",
+ "license": "mit",
+ "repo": "wuyuxiangX/yux-claude-hub",
+ "source_url": "https://github.com/wuyuxiangX/yux-claude-hub/tree/main/plugins/yux-linear-workflow/skills/yux-linear-workflow",
+ "raw_url": "https://raw.githubusercontent.com/wuyuxiangX/yux-claude-hub/main/plugins/yux-linear-workflow/skills/yux-linear-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

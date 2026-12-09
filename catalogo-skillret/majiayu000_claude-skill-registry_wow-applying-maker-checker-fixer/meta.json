@@ -1,0 +1,15 @@
+{
+ "id": "4b799b8b-82f7-4749-b65a-f12d994f35f0",
+ "name": "wow-applying-maker-checker-fixer",
+ "namespace": "@majiayu000/claude-skill-registry/wow-applying-maker-checker-fixer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/wow-applying-maker-checker-fixer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/wow-applying-maker-checker-fixer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

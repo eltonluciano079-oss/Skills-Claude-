@@ -1,0 +1,15 @@
+{
+ "id": "a39d0536-2a09-45b3-b8ce-071640420f76",
+ "name": "flow-next-export-context",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-export-context",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-export-context",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-export-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

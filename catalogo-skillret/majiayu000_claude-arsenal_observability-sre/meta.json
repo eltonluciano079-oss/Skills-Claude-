@@ -1,0 +1,15 @@
+{
+ "id": "a5e1ee29-e348-4d51-b5fc-c04ecad2d2a0",
+ "name": "observability-sre",
+ "namespace": "@majiayu000/claude-arsenal/observability-sre",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/observability-sre",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/observability-sre/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

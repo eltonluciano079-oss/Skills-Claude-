@@ -1,0 +1,15 @@
+{
+ "id": "70b26476-9589-4d6f-8f51-fbcc890263ee",
+ "name": "payment-gateway-integration",
+ "namespace": "@secondsky/claude-skills/payment-gateway-integration",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/payment-gateway-integration/skills/payment-gateway-integration",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/payment-gateway-integration/skills/payment-gateway-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

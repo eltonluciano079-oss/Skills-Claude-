@@ -1,0 +1,15 @@
+{
+ "id": "2cd49f5a-202c-48b4-a265-8ca6d0ac082b",
+ "name": "gsc-assistant",
+ "namespace": "@dragosroua/claude-content-skills/gsc-assistant",
+ "author": "dragosroua",
+ "license": "mit",
+ "repo": "dragosroua/claude-content-skills",
+ "source_url": "https://github.com/dragosroua/claude-content-skills/tree/main/skills/gsc-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dragosroua/claude-content-skills/main/skills/gsc-assistant/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

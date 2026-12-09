@@ -1,0 +1,15 @@
+{
+ "id": "be215e58-c524-4ae4-8640-ba7d946b0a33",
+ "name": "ai-development-guide",
+ "namespace": "@shinpr/claude-code-workflows/ai-development-guide",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/ai-development-guide",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/ai-development-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

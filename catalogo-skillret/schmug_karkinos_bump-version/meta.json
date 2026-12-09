@@ -1,0 +1,15 @@
+{
+ "id": "90a7c891-450d-4874-930e-b9a4916dae35",
+ "name": "bump-version",
+ "namespace": "@schmug/karkinos/bump-version",
+ "author": "schmug",
+ "license": "mit",
+ "repo": "schmug/karkinos",
+ "source_url": "https://github.com/schmug/karkinos/tree/main/karkinos-plugin/skills/bump-version",
+ "raw_url": "https://raw.githubusercontent.com/schmug/karkinos/main/karkinos-plugin/skills/bump-version/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

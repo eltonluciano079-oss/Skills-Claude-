@@ -1,0 +1,15 @@
+{
+ "id": "cc57d901-091c-4878-88e2-4d4e10594b88",
+ "name": "symfony:daily-workflow",
+ "namespace": "@MakFly/superpowers-symfony/daily-workflow",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/daily-workflow",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/daily-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

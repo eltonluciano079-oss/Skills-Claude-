@@ -1,0 +1,15 @@
+{
+ "id": "cec955cc-37b5-4b73-ba1c-e7a2e74f29b4",
+ "name": "transaction-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/transaction-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/transaction-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/transaction-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

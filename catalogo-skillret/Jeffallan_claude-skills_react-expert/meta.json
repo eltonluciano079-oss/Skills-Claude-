@@ -1,0 +1,15 @@
+{
+ "id": "f86a9f6b-71a7-4906-9d3a-2d75b6fc6481",
+ "name": "react-expert",
+ "namespace": "@Jeffallan/claude-skills/react-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/react-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/react-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

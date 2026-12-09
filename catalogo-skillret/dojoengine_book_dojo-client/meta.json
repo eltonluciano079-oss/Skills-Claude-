@@ -1,0 +1,15 @@
+{
+ "id": "4941c0c9-327c-4186-92cd-b264b93f2741",
+ "name": "dojo-client",
+ "namespace": "@dojoengine/book/dojo-client",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/book",
+ "source_url": "https://github.com/dojoengine/book/tree/main/skills/dojo-client",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/book/main/skills/dojo-client/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

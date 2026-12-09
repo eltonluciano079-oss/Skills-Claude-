@@ -1,0 +1,15 @@
+{
+ "id": "bc5eb40a-cfa2-4351-a19a-d9beae7aeecf",
+ "name": "web-performance-optimization",
+ "namespace": "@aj-geddes/useful-ai-prompts/web-performance-optimization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/web-performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/web-performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

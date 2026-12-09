@@ -1,0 +1,15 @@
+{
+ "id": "3783c2f9-6e3d-4f75-bd90-b812f37b7eed",
+ "name": "changelog-generator",
+ "namespace": "@Lordjiggy/claude-code-marketplace/changelog-generator",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/automation/changelog-generator",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/automation/changelog-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

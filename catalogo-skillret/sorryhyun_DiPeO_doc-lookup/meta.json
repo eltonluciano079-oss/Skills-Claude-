@@ -1,0 +1,15 @@
+{
+ "id": "3d638093-bf14-4720-a1bd-119711a3ee66",
+ "name": "doc-lookup",
+ "namespace": "@sorryhyun/DiPeO/doc-lookup",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/doc-lookup",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/doc-lookup/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

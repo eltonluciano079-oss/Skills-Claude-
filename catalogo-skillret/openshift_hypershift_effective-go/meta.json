@@ -1,0 +1,15 @@
+{
+ "id": "0d6478c5-d0f6-419b-8e00-fc6cec8c5f9f",
+ "name": "Effective Go",
+ "namespace": "@openshift/hypershift/effective-go",
+ "author": "openshift",
+ "license": "apache-2.0",
+ "repo": "openshift/hypershift",
+ "source_url": "https://github.com/openshift/hypershift/tree/main/.claude/skills/effective-go",
+ "raw_url": "https://raw.githubusercontent.com/openshift/hypershift/main/.claude/skills/effective-go/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9e1d45da-42d6-4081-b3fa-74831498b052",
+ "name": "tailwindcss-spacing",
+ "namespace": "@fusengine/agents/tailwindcss-spacing",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-spacing",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-spacing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fc5d2090-bf49-4dab-9472-02772900f230",
+ "name": "github-workflow",
+ "namespace": "@shwilliamson/automatasaurus/github-workflow",
+ "author": "shwilliamson",
+ "license": "mit",
+ "repo": "shwilliamson/automatasaurus",
+ "source_url": "https://github.com/shwilliamson/automatasaurus/tree/main/template/skills/github-workflow",
+ "raw_url": "https://raw.githubusercontent.com/shwilliamson/automatasaurus/main/template/skills/github-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

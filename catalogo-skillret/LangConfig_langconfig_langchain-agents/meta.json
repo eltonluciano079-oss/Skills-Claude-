@@ -1,0 +1,15 @@
+{
+ "id": "bbb6127c-fba8-4058-9ed7-30aef3ade14a",
+ "name": "langchain-agents",
+ "namespace": "@LangConfig/langconfig/langchain-agents",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/langchain-agents",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/langchain-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

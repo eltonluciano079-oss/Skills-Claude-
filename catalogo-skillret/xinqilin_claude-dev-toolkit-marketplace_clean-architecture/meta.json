@@ -1,0 +1,15 @@
+{
+ "id": "3465fd8b-4ba3-4fc0-b280-27c15a5c0d1c",
+ "name": "clean-architecture",
+ "namespace": "@xinqilin/claude-dev-toolkit-marketplace/clean-architecture",
+ "author": "xinqilin",
+ "license": "mit",
+ "repo": "xinqilin/claude-dev-toolkit-marketplace",
+ "source_url": "https://github.com/xinqilin/claude-dev-toolkit-marketplace/tree/master/plugins/bill-java-skills/skills/clean-architecture",
+ "raw_url": "https://raw.githubusercontent.com/xinqilin/claude-dev-toolkit-marketplace/master/plugins/bill-java-skills/skills/clean-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

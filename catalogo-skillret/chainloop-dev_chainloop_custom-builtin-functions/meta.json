@@ -1,0 +1,15 @@
+{
+ "id": "f946e5cf-b5c5-400f-b0fa-24d75d2c21a5",
+ "name": "custom-builtin-functions",
+ "namespace": "@chainloop-dev/chainloop/custom-builtin-functions",
+ "author": "chainloop-dev",
+ "license": "apache-2.0",
+ "repo": "chainloop-dev/chainloop",
+ "source_url": "https://github.com/chainloop-dev/chainloop/tree/main/.claude/skills/custom-builtin-functions",
+ "raw_url": "https://raw.githubusercontent.com/chainloop-dev/chainloop/main/.claude/skills/custom-builtin-functions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

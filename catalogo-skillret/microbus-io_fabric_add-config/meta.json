@@ -1,0 +1,15 @@
+{
+ "id": "a5d1b93b-eed6-4dd8-87eb-9b182f95692f",
+ "name": "Adding a Configuration Property",
+ "namespace": "@microbus-io/fabric/add-config",
+ "author": "microbus-io",
+ "license": "apache-2.0",
+ "repo": "microbus-io/fabric",
+ "source_url": "https://github.com/microbus-io/fabric/tree/main/.claude/skills/microbus/add-config",
+ "raw_url": "https://raw.githubusercontent.com/microbus-io/fabric/main/.claude/skills/microbus/add-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

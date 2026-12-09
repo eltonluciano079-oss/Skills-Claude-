@@ -1,0 +1,15 @@
+{
+ "id": "7080083a-cf00-4ff1-a9b9-7a78da70196d",
+ "name": "project-spawn",
+ "namespace": "@buddyh/claude-code-skills/project-spawn",
+ "author": "buddyh",
+ "license": "mit",
+ "repo": "buddyh/claude-code-skills",
+ "source_url": "https://github.com/buddyh/claude-code-skills/tree/main/project-spawn",
+ "raw_url": "https://raw.githubusercontent.com/buddyh/claude-code-skills/main/project-spawn/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

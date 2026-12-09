@@ -1,0 +1,15 @@
+{
+ "id": "536a4b74-c8b8-475a-ae0d-894caa12cc20",
+ "name": "release-patterns",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/release-patterns",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/release-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/release-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

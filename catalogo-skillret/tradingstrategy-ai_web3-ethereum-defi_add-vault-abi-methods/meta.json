@@ -1,0 +1,15 @@
+{
+ "id": "29cb9e9b-730c-4e27-bb72-0867c350ee88",
+ "name": "add-vault-abi-methods",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/add-vault-abi-methods",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/add-vault-abi-methods",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/add-vault-abi-methods/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

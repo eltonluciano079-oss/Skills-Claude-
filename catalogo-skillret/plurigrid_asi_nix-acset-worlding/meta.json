@@ -1,0 +1,15 @@
+{
+ "id": "63397157-0b50-4a16-b446-5b96f7a3f665",
+ "name": "nix-acset-worlding",
+ "namespace": "@plurigrid/asi/nix-acset-worlding",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/nix-acset-worlding",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/nix-acset-worlding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

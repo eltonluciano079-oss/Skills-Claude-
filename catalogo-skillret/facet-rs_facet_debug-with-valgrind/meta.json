@@ -1,0 +1,15 @@
+{
+ "id": "b091c148-93b2-405c-a01e-544f981c1434",
+ "name": "debug-with-valgrind",
+ "namespace": "@facet-rs/facet/debug-with-valgrind",
+ "author": "facet-rs",
+ "license": "apache-2.0",
+ "repo": "facet-rs/facet",
+ "source_url": "https://github.com/facet-rs/facet/tree/main/.claude/skills/debug-with-valgrind",
+ "raw_url": "https://raw.githubusercontent.com/facet-rs/facet/main/.claude/skills/debug-with-valgrind/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

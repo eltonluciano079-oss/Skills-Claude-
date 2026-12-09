@@ -1,0 +1,15 @@
+{
+ "id": "60027a71-eafb-4cdd-9a4a-8190d21b7d6d",
+ "name": "add-unit-tests",
+ "namespace": "@thoreinstein/opencode-config/add-unit-tests",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/add-unit-tests",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/add-unit-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

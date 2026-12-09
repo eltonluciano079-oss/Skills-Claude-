@@ -1,0 +1,15 @@
+{
+ "id": "4ff940a8-191e-46d7-b1f1-303007169db8",
+ "name": "node-api-endpoint",
+ "namespace": "@AdemKao/ai-cowork/api-endpoint",
+ "author": "AdemKao",
+ "license": "mit",
+ "repo": "AdemKao/ai-cowork",
+ "source_url": "https://github.com/AdemKao/ai-cowork/tree/main/.ai/stacks/node-express/skills/api-endpoint",
+ "raw_url": "https://raw.githubusercontent.com/AdemKao/ai-cowork/main/.ai/stacks/node-express/skills/api-endpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

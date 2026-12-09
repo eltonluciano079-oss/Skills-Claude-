@@ -1,0 +1,15 @@
+{
+ "id": "226ae6ee-007d-4210-9ae4-bb6889f8be67",
+ "name": "axiom-ui-recording",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ui-recording",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ui-recording",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ui-recording/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "mobile"
+}

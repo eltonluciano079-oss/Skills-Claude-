@@ -1,0 +1,15 @@
+{
+ "id": "8591b918-f47f-4600-9eee-6b8fbd5c862d",
+ "name": "jenkins-pipeline",
+ "namespace": "@aj-geddes/useful-ai-prompts/jenkins-pipeline",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/jenkins-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/jenkins-pipeline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

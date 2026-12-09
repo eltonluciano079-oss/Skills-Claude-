@@ -1,0 +1,15 @@
+{
+ "id": "07827568-ea86-485a-92a9-ee92c9fbadb4",
+ "name": "fix-pr-automation",
+ "namespace": "@salieri/resume/fix-pr-automation",
+ "author": "salieri",
+ "license": "mit",
+ "repo": "salieri/resume",
+ "source_url": "https://github.com/salieri/resume/tree/main/skills/fix-pr-automation",
+ "raw_url": "https://raw.githubusercontent.com/salieri/resume/main/skills/fix-pr-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

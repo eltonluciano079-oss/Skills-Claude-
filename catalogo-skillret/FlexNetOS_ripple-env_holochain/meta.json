@@ -1,0 +1,15 @@
+{
+ "id": "e2cc6908-6f9c-424d-9946-477ace512c3f",
+ "name": "Holochain Development",
+ "namespace": "@FlexNetOS/ripple-env/holochain",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/holochain",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/holochain/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

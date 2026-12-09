@@ -1,0 +1,15 @@
+{
+ "id": "e909cdc3-7d7d-492b-92c2-35858b86e95e",
+ "name": "quote-bible",
+ "namespace": "@authenticwalk/mybibletoolbox-code/quote-bible",
+ "author": "authenticwalk",
+ "license": "mit",
+ "repo": "authenticwalk/mybibletoolbox-code",
+ "source_url": "https://github.com/authenticwalk/mybibletoolbox-code/tree/main/.claude/skills/quote-bible",
+ "raw_url": "https://raw.githubusercontent.com/authenticwalk/mybibletoolbox-code/main/.claude/skills/quote-bible/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "944b6db2-4f6a-4984-afbe-c31645e2a923",
+ "name": "coding-guidelines-gen",
+ "namespace": "@jMerta/codex-skills/coding-guidelines-gen",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/coding-guidelines-gen",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/coding-guidelines-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

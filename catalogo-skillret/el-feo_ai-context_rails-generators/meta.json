@@ -1,0 +1,15 @@
+{
+ "id": "8fa1ceac-c5b5-4d44-9b2b-e55f67b7e05a",
+ "name": "rails-generators",
+ "namespace": "@el-feo/ai-context/rails-generators",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/ruby-rails/skills/rails-generators",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/ruby-rails/skills/rails-generators/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

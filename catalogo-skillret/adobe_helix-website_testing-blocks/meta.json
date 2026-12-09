@@ -1,0 +1,15 @@
+{
+ "id": "0de74064-0af6-4940-9260-ab92d81a1c52",
+ "name": "Testing Blocks",
+ "namespace": "@adobe/helix-website/testing-blocks",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/testing-blocks",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/testing-blocks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

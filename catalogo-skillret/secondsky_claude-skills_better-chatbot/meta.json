@@ -1,0 +1,15 @@
+{
+ "id": "38b2bd49-ded1-4352-8801-7509f28d5e8d",
+ "name": "better-chatbot",
+ "namespace": "@secondsky/claude-skills/better-chatbot",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/better-chatbot/skills/better-chatbot",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/better-chatbot/skills/better-chatbot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

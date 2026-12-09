@@ -1,0 +1,15 @@
+{
+ "id": "66c08889-88ea-4b44-98a4-2a5be6a1c7d3",
+ "name": "Global Version Control",
+ "namespace": "@chad3814/davisfamilychallenge.com/global-version-control",
+ "author": "chad3814",
+ "license": "mit",
+ "repo": "chad3814/davisfamilychallenge.com",
+ "source_url": "https://github.com/chad3814/davisfamilychallenge.com/tree/main/.claude/skills/global-version-control",
+ "raw_url": "https://raw.githubusercontent.com/chad3814/davisfamilychallenge.com/main/.claude/skills/global-version-control/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

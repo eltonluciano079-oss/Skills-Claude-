@@ -1,0 +1,15 @@
+{
+ "id": "1294b06d-8f59-414f-aa77-31d21b129bb2",
+ "name": "go-navigator-read",
+ "namespace": "@zfullio/mcp-go-navigator/go-navigator-read",
+ "author": "zfullio",
+ "license": "mit",
+ "repo": "zfullio/mcp-go-navigator",
+ "source_url": "https://github.com/zfullio/mcp-go-navigator/tree/master/skills/go-navigator-read",
+ "raw_url": "https://raw.githubusercontent.com/zfullio/mcp-go-navigator/master/skills/go-navigator-read/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

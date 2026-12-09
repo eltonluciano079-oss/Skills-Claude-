@@ -1,0 +1,15 @@
+{
+ "id": "5bf12f56-bb78-48b7-803f-c15354e2dd68",
+ "name": "git-analyzer",
+ "namespace": "@meetrais/claude-agent-skills/git-analyzer",
+ "author": "meetrais",
+ "license": "apache-2.0",
+ "repo": "meetrais/claude-agent-skills",
+ "source_url": "https://github.com/meetrais/claude-agent-skills/tree/main/custom_skills/skills/git-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/meetrais/claude-agent-skills/main/custom_skills/skills/git-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

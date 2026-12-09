@@ -1,0 +1,15 @@
+{
+ "id": "5712a088-f716-4ca1-9495-8ac74291f401",
+ "name": "Architecture Review",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/architecture-review",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/59-architecture-decision/architecture-review",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/59-architecture-decision/architecture-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

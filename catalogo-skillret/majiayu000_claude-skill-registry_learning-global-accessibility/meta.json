@@ -1,0 +1,15 @@
+{
+ "id": "db9121af-40df-4def-be5a-f1c600d86a86",
+ "name": "learning-global-accessibility",
+ "namespace": "@majiayu000/claude-skill-registry/learning-global-accessibility",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/learning-global-accessibility",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/learning-global-accessibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

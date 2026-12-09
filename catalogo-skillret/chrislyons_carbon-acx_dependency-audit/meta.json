@@ -1,0 +1,15 @@
+{
+ "id": "3c405114-c4cf-4cc6-b7f3-428a3aa6a9b4",
+ "name": "dependency.audit",
+ "namespace": "@chrislyons/carbon-acx/dependency-audit",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/shared/dependency-audit",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/shared/dependency-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

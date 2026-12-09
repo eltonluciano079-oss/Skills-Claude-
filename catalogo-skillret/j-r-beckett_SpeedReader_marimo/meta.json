@@ -1,0 +1,15 @@
+{
+ "id": "0e3f551c-9bd6-4e68-8de1-ee9bd388ae40",
+ "name": "marimo",
+ "namespace": "@j-r-beckett/SpeedReader/marimo",
+ "author": "j-r-beckett",
+ "license": "apache-2.0",
+ "repo": "j-r-beckett/SpeedReader",
+ "source_url": "https://github.com/j-r-beckett/SpeedReader/tree/main/.claude/skills/marimo",
+ "raw_url": "https://raw.githubusercontent.com/j-r-beckett/SpeedReader/main/.claude/skills/marimo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

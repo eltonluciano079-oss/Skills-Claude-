@@ -1,0 +1,15 @@
+{
+ "id": "ee31e6d7-7cbc-4151-9dd9-d3e1727e6917",
+ "name": "veloxts",
+ "namespace": "@veloxts/velox-ts-framework/veloxts",
+ "author": "veloxts",
+ "license": "mit",
+ "repo": "veloxts/velox-ts-framework",
+ "source_url": "https://github.com/veloxts/velox-ts-framework/tree/main/packages/create/src/templates/source/root/.claude/skills/veloxts",
+ "raw_url": "https://raw.githubusercontent.com/veloxts/velox-ts-framework/main/packages/create/src/templates/source/root/.claude/skills/veloxts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

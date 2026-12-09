@@ -1,0 +1,15 @@
+{
+ "id": "ac6a3428-a91e-4b94-ae2d-5b98e550c901",
+ "name": "elixir-anti-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/elixir-anti-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/elixir-anti-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/elixir-anti-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

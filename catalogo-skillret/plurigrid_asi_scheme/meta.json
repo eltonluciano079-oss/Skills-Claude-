@@ -1,0 +1,15 @@
+{
+ "id": "7c604d0a-6e6b-4866-a6bb-89634c463efd",
+ "name": "scheme",
+ "namespace": "@plurigrid/asi/scheme",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/scheme",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/scheme/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

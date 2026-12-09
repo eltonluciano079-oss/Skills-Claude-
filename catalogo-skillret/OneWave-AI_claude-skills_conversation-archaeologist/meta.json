@@ -1,0 +1,15 @@
+{
+ "id": "9c090418-7cb8-4fe4-9fc0-162ffe854527",
+ "name": "conversation-archaeologist",
+ "namespace": "@OneWave-AI/claude-skills/conversation-archaeologist",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/conversation-archaeologist",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/conversation-archaeologist/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

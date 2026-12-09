@@ -1,0 +1,15 @@
+{
+ "id": "1e99fe79-2769-4960-9e0b-995d07aad7c8",
+ "name": "uimatch-text-diff",
+ "namespace": "@kosaki08/uimatch/uimatch-text-diff",
+ "author": "kosaki08",
+ "license": "mit",
+ "repo": "kosaki08/uimatch",
+ "source_url": "https://github.com/kosaki08/uimatch/tree/main/experiments/skills/uimatch-text-diff",
+ "raw_url": "https://raw.githubusercontent.com/kosaki08/uimatch/main/experiments/skills/uimatch-text-diff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

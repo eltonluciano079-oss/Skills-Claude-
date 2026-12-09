@@ -1,0 +1,15 @@
+{
+ "id": "5d0eea38-5def-407a-a479-de0f2942fa50",
+ "name": "git.commit.smart",
+ "namespace": "@chrislyons/carbon-acx/git-commit-smart",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/shared/git-commit-smart",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/shared/git-commit-smart/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

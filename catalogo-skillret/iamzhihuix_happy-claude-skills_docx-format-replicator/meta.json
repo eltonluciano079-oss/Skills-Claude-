@@ -1,0 +1,15 @@
+{
+ "id": "3894dac6-ce0c-4dd5-9e7b-454d6a4a41eb",
+ "name": "docx-format-replicator",
+ "namespace": "@iamzhihuix/happy-claude-skills/docx-format-replicator",
+ "author": "iamzhihuix",
+ "license": "mit",
+ "repo": "iamzhihuix/happy-claude-skills",
+ "source_url": "https://github.com/iamzhihuix/happy-claude-skills/tree/main/skills/docx-format-replicator",
+ "raw_url": "https://raw.githubusercontent.com/iamzhihuix/happy-claude-skills/main/skills/docx-format-replicator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "document",
+ "domain": "business_ops"
+}

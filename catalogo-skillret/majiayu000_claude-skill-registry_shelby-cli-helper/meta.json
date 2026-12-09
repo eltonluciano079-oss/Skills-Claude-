@@ -1,0 +1,15 @@
+{
+ "id": "563d64b5-c40e-4081-b6d2-4bc1c488f20d",
+ "name": "shelby-cli-helper",
+ "namespace": "@majiayu000/claude-skill-registry/shelby-cli-helper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/shelby-cli-helper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/shelby-cli-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

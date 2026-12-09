@@ -1,0 +1,15 @@
+{
+ "id": "40830dfc-1c94-4c9f-9dca-db5f2831c0d7",
+ "name": "langsmith-testing",
+ "namespace": "@homecity/langchain-forum/langsmith-testing-SKILL.md",
+ "author": "homecity",
+ "license": "mit",
+ "repo": "homecity/langchain-forum",
+ "source_url": "https://github.com/homecity/langchain-forum/tree/main/skills/testing/langsmith-testing-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/homecity/langchain-forum/main/skills/testing/langsmith-testing-SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

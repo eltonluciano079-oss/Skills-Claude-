@@ -1,0 +1,15 @@
+{
+ "id": "79cdc8a3-8339-48b2-b14c-d00aecd10861",
+ "name": "line-endings",
+ "namespace": "@melodic-software/claude-code-plugins/line-endings",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/git/skills/line-endings",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/git/skills/line-endings/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

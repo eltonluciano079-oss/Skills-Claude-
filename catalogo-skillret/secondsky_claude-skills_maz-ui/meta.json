@@ -1,0 +1,15 @@
+{
+ "id": "d0fe3039-0fbe-4182-9b1f-2c855972e2a6",
+ "name": "maz-ui",
+ "namespace": "@secondsky/claude-skills/maz-ui",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/maz-ui/skills/maz-ui",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/maz-ui/skills/maz-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

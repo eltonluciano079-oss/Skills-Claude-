@@ -1,0 +1,15 @@
+{
+ "id": "f01ed680-b18a-45b9-8c9d-f0d71d34edf8",
+ "name": "project-context-discovery",
+ "namespace": "@majiayu000/claude-skill-registry/project-context-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/project-context-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/project-context-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "eff47e84-a7fa-481b-b2d5-6ebc68747c66",
+ "name": "jira-cli",
+ "namespace": "@mgiovani/cc-arsenal/jira-cli",
+ "author": "mgiovani",
+ "license": "mit",
+ "repo": "mgiovani/cc-arsenal",
+ "source_url": "https://github.com/mgiovani/cc-arsenal/tree/main/skills/jira-cli",
+ "raw_url": "https://raw.githubusercontent.com/mgiovani/cc-arsenal/main/skills/jira-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

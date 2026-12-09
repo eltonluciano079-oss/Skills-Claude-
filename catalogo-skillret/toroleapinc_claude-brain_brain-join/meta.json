@@ -1,0 +1,15 @@
+{
+ "id": "f3525b7c-68e8-46db-b4cc-ded02c5b9022",
+ "name": "brain-join",
+ "namespace": "@toroleapinc/claude-brain/brain-join",
+ "author": "toroleapinc",
+ "license": "mit",
+ "repo": "toroleapinc/claude-brain",
+ "source_url": "https://github.com/toroleapinc/claude-brain/tree/main/skills/brain-join",
+ "raw_url": "https://raw.githubusercontent.com/toroleapinc/claude-brain/main/skills/brain-join/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

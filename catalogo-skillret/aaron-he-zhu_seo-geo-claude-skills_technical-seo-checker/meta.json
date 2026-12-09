@@ -1,0 +1,15 @@
+{
+ "id": "07580336-44ef-4770-92eb-5de0efa5d8e8",
+ "name": "technical-seo-checker",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/technical-seo-checker",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/optimize/technical-seo-checker",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/optimize/technical-seo-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

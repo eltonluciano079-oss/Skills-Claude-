@@ -1,0 +1,15 @@
+{
+ "id": "98befb0b-a0e4-4d35-a0e6-d971fa3b7e87",
+ "name": "ripgrep",
+ "namespace": "@xdg/xdg-claude/ripgrep",
+ "author": "xdg",
+ "license": "apache-2.0",
+ "repo": "xdg/xdg-claude",
+ "source_url": "https://github.com/xdg/xdg-claude/tree/main/context-efficient-tools/skills/ripgrep",
+ "raw_url": "https://raw.githubusercontent.com/xdg/xdg-claude/main/context-efficient-tools/skills/ripgrep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

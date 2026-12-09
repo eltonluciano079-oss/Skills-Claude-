@@ -1,0 +1,15 @@
+{
+ "id": "bc07d1aa-797f-4dca-a1b8-af703b999754",
+ "name": "android-release",
+ "namespace": "@decentpaste/decentpaste/android-release",
+ "author": "decentpaste",
+ "license": "apache-2.0",
+ "repo": "decentpaste/decentpaste",
+ "source_url": "https://github.com/decentpaste/decentpaste/tree/dev/.claude/skills/android-release",
+ "raw_url": "https://raw.githubusercontent.com/decentpaste/decentpaste/dev/.claude/skills/android-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

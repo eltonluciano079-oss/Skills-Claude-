@@ -1,0 +1,15 @@
+{
+ "id": "507736a8-9818-4e3d-a5b0-d8f519efdbd5",
+ "name": "frappe-state-machine-helper",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-state-machine-helper",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-state-machine-helper",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-state-machine-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

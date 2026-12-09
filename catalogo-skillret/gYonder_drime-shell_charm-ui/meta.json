@@ -1,0 +1,15 @@
+{
+ "id": "29a9de3d-90bd-4e3b-8c7d-7ec7f2643126",
+ "name": "charm-ui",
+ "namespace": "@gYonder/drime-shell/charm-ui",
+ "author": "gYonder",
+ "license": "mit",
+ "repo": "gYonder/drime-shell",
+ "source_url": "https://github.com/gYonder/drime-shell/tree/main/.github/skills/charm-ui",
+ "raw_url": "https://raw.githubusercontent.com/gYonder/drime-shell/main/.github/skills/charm-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

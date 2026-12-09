@@ -1,0 +1,15 @@
+{
+ "id": "a82589fe-f6d8-4cf1-9660-91eeaa4a350e",
+ "name": "propositional-logic",
+ "namespace": "@parcadei/Continuous-Claude-v3/propositional-logic",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/mathematical-logic/propositional-logic",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/mathematical-logic/propositional-logic/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

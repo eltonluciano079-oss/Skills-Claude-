@@ -1,0 +1,15 @@
+{
+ "id": "cc8346b0-2b50-4871-93dc-db3b5a4a30f9",
+ "name": "context-recovery",
+ "namespace": "@omgpointless/aspy/context-recovery",
+ "author": "omgpointless",
+ "license": "mit",
+ "repo": "omgpointless/aspy",
+ "source_url": "https://github.com/omgpointless/aspy/tree/main/skills/context-recovery",
+ "raw_url": "https://raw.githubusercontent.com/omgpointless/aspy/main/skills/context-recovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

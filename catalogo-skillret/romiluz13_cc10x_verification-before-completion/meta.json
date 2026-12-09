@@ -1,0 +1,15 @@
+{
+ "id": "26effbca-cb82-4420-9f22-514f2800f1c1",
+ "name": "verification-before-completion",
+ "namespace": "@romiluz13/cc10x/verification-before-completion",
+ "author": "romiluz13",
+ "license": "mit",
+ "repo": "romiluz13/cc10x",
+ "source_url": "https://github.com/romiluz13/cc10x/tree/main/plugins/cc10x/skills/verification-before-completion",
+ "raw_url": "https://raw.githubusercontent.com/romiluz13/cc10x/main/plugins/cc10x/skills/verification-before-completion/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "735e64a0-f2ef-4c74-a5a3-f4b9f92e5a6d",
+ "name": "oracle",
+ "namespace": "@andreasasprou/oracle-skill/oracle",
+ "author": "andreasasprou",
+ "license": "mit",
+ "repo": "andreasasprou/oracle-skill",
+ "source_url": "https://github.com/andreasasprou/oracle-skill/tree/main/skills/oracle",
+ "raw_url": "https://raw.githubusercontent.com/andreasasprou/oracle-skill/main/skills/oracle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5a3ee344-91df-46cf-9872-40736ac06561",
+ "name": "fact-checking-self-assessment",
+ "namespace": "@Zazzles2908/Mini-Agent_ACP/fact-checking-self-assessment",
+ "author": "Zazzles2908",
+ "license": "mit",
+ "repo": "Zazzles2908/Mini-Agent_ACP",
+ "source_url": "https://github.com/Zazzles2908/Mini-Agent_ACP/tree/main/mini_agent/skills/fact-checking-self-assessment",
+ "raw_url": "https://raw.githubusercontent.com/Zazzles2908/Mini-Agent_ACP/main/mini_agent/skills/fact-checking-self-assessment/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

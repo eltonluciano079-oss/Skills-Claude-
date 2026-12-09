@@ -1,0 +1,15 @@
+{
+ "id": "0a03539b-fe49-431a-9be4-49541ebbab52",
+ "name": "parakeet-mlx",
+ "namespace": "@clawdbot/skills/parakeet-mlx",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/kylehowells/parakeet-mlx",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/kylehowells/parakeet-mlx/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

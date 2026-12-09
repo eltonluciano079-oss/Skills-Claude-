@@ -1,0 +1,15 @@
+{
+ "id": "d54e7ce3-254b-416b-b3d8-d3e1260a5a46",
+ "name": "security-auditor",
+ "namespace": "@zenobi-us/dotfiles/security-auditor",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/quality-security/security-auditor",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/quality-security/security-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

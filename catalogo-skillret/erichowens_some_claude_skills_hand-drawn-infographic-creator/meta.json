@@ -1,0 +1,15 @@
+{
+ "id": "bd98aa3d-2b99-4745-9df0-7555768b05ec",
+ "name": "hand-drawn-infographic-creator",
+ "namespace": "@erichowens/some_claude_skills/hand-drawn-infographic-creator",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/hand-drawn-infographic-creator",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/hand-drawn-infographic-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

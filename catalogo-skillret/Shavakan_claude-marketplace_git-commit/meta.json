@@ -1,0 +1,15 @@
+{
+ "id": "ed3e9d2d-1c9c-4cd8-99b7-02acaa70619b",
+ "name": "git-commit",
+ "namespace": "@Shavakan/claude-marketplace/git-commit",
+ "author": "Shavakan",
+ "license": "mit",
+ "repo": "Shavakan/claude-marketplace",
+ "source_url": "https://github.com/Shavakan/claude-marketplace/tree/main/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/Shavakan/claude-marketplace/main/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

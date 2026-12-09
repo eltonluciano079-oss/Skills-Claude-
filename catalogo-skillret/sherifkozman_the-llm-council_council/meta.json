@@ -1,0 +1,15 @@
+{
+ "id": "28e6fcb2-65d7-42fd-ac81-54711a3560ac",
+ "name": "council",
+ "namespace": "@sherifkozman/the-llm-council/council",
+ "author": "sherifkozman",
+ "license": "mit",
+ "repo": "sherifkozman/the-llm-council",
+ "source_url": "https://github.com/sherifkozman/the-llm-council/tree/main/skills/council",
+ "raw_url": "https://raw.githubusercontent.com/sherifkozman/the-llm-council/main/skills/council/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

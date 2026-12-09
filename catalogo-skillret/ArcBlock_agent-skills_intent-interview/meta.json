@@ -1,0 +1,15 @@
+{
+ "id": "d33731ab-89f8-437a-8ddc-34ed5d6c2d15",
+ "name": "intent-interview",
+ "namespace": "@ArcBlock/agent-skills/intent-interview",
+ "author": "ArcBlock",
+ "license": "mit",
+ "repo": "ArcBlock/agent-skills",
+ "source_url": "https://github.com/ArcBlock/agent-skills/tree/main/plugins/devflow/skills/intent-interview",
+ "raw_url": "https://raw.githubusercontent.com/ArcBlock/agent-skills/main/plugins/devflow/skills/intent-interview/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ec64f59b-38be-4e2c-b142-cf3ba5b37848",
+ "name": "detect-release-scope",
+ "namespace": "@jayteealao/agent-skills/detect-release-scope",
+ "author": "jayteealao",
+ "license": "mit",
+ "repo": "jayteealao/agent-skills",
+ "source_url": "https://github.com/jayteealao/agent-skills/tree/master/plugins/release-automation/skills/detect-release-scope",
+ "raw_url": "https://raw.githubusercontent.com/jayteealao/agent-skills/master/plugins/release-automation/skills/detect-release-scope/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

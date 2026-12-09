@@ -1,0 +1,15 @@
+{
+ "id": "76916a20-d40f-410f-8080-18caa694daf3",
+ "name": "memory-sync",
+ "namespace": "@TransitionMatrix/godot-dap-mcp-server/memory-sync",
+ "author": "TransitionMatrix",
+ "license": "mit",
+ "repo": "TransitionMatrix/godot-dap-mcp-server",
+ "source_url": "https://github.com/TransitionMatrix/godot-dap-mcp-server/tree/main/.claude/skills/memory-sync",
+ "raw_url": "https://raw.githubusercontent.com/TransitionMatrix/godot-dap-mcp-server/main/.claude/skills/memory-sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

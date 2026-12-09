@@ -1,0 +1,15 @@
+{
+ "id": "efc500e9-acea-45ba-9ce0-15bb93ac1370",
+ "name": "code-analyzer",
+ "namespace": "@petbrains/mvp-builder/code-analyzer",
+ "author": "petbrains",
+ "license": "mit",
+ "repo": "petbrains/mvp-builder",
+ "source_url": "https://github.com/petbrains/mvp-builder/tree/main/.claude/skills/code-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/petbrains/mvp-builder/main/.claude/skills/code-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

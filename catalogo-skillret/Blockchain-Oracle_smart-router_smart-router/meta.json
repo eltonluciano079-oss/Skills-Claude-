@@ -1,0 +1,15 @@
+{
+ "id": "8af4f534-1415-4b13-9159-7e8e60a5d89a",
+ "name": "smart-router",
+ "namespace": "@Blockchain-Oracle/smart-router/smart-router",
+ "author": "Blockchain-Oracle",
+ "license": "mit",
+ "repo": "Blockchain-Oracle/smart-router",
+ "source_url": "https://github.com/Blockchain-Oracle/smart-router/tree/master/skills/smart-router",
+ "raw_url": "https://raw.githubusercontent.com/Blockchain-Oracle/smart-router/master/skills/smart-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

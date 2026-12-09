@@ -1,0 +1,15 @@
+{
+ "id": "190a5496-f5d7-4a6b-ae18-dce256aa6abd",
+ "name": "scene-analysis",
+ "namespace": "@bybren-llc/wtfb-projects-template/scene-analysis",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.gemini/skills/scene-analysis",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.gemini/skills/scene-analysis/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "product_design"
+}

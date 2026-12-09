@@ -1,0 +1,15 @@
+{
+ "id": "0b437447-caa4-40bb-9f60-6f07b7764ee7",
+ "name": "integrating-formspree-forms",
+ "namespace": "@bryonjacob/aug/integrating-formspree-forms",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-web/skills/integrating-formspree-forms",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-web/skills/integrating-formspree-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

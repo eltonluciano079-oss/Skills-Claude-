@@ -1,0 +1,15 @@
+{
+ "id": "c6dfd59d-caf2-4d27-94fe-6515af8c0b31",
+ "name": "pikacss-dev",
+ "namespace": "@majiayu000/claude-skill-registry/pikacss-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/pikacss-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/pikacss-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "87c941b6-7168-489b-bc56-4fce5666b185",
+ "name": "convening-experts",
+ "namespace": "@oaustegard/claude-skills/convening-experts",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/convening-experts",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/convening-experts/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

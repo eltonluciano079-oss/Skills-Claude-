@@ -1,0 +1,15 @@
+{
+ "id": "371e1a02-a33e-41ba-a286-6bb4b4cc9ec3",
+ "name": "standards-enforcer",
+ "namespace": "@christianearle01/claude-config-template/standards-enforcer",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/standards-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/standards-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

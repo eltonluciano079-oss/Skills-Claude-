@@ -1,0 +1,15 @@
+{
+ "id": "3c896d07-539c-418d-be0e-524abaf74515",
+ "name": "signal-scoring",
+ "namespace": "@gtmagents/gtm-agents/signal-scoring",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/intent-signal-orchestration/skills/signal-scoring",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/intent-signal-orchestration/skills/signal-scoring/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

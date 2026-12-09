@@ -1,0 +1,15 @@
+{
+ "id": "563d3a66-7e87-437d-8858-6955ab37e7d6",
+ "name": "sitronix",
+ "namespace": "@Cantara/lib-electronic-components/sitronix",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/sitronix",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/sitronix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

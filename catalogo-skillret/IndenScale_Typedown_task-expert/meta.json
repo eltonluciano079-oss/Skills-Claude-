@@ -1,0 +1,15 @@
+{
+ "id": "eadba691-8c67-4941-9551-52835ad16d04",
+ "name": "task-expert",
+ "namespace": "@IndenScale/Typedown/task-expert",
+ "author": "IndenScale",
+ "license": "mit",
+ "repo": "IndenScale/Typedown",
+ "source_url": "https://github.com/IndenScale/Typedown/tree/main/skills/task-expert",
+ "raw_url": "https://raw.githubusercontent.com/IndenScale/Typedown/main/skills/task-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

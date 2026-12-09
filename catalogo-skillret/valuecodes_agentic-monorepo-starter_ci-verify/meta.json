@@ -1,0 +1,15 @@
+{
+ "id": "4af849ad-f368-4103-a97d-0fd820a00082",
+ "name": "ci-verify",
+ "namespace": "@valuecodes/agentic-monorepo-starter/ci-verify",
+ "author": "valuecodes",
+ "license": "mit",
+ "repo": "valuecodes/agentic-monorepo-starter",
+ "source_url": "https://github.com/valuecodes/agentic-monorepo-starter/tree/main/tooling/agents/src/skills/ci-verify",
+ "raw_url": "https://raw.githubusercontent.com/valuecodes/agentic-monorepo-starter/main/tooling/agents/src/skills/ci-verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

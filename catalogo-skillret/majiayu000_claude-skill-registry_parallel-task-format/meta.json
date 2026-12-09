@@ -1,0 +1,15 @@
+{
+ "id": "37a3596f-f8aa-4919-af39-1427efb9eb41",
+ "name": "parallel-task-format",
+ "namespace": "@majiayu000/claude-skill-registry/parallel-task-format",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/parallel-task-format",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/parallel-task-format/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

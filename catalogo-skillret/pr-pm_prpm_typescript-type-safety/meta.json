@@ -1,0 +1,15 @@
+{
+ "id": "caf453c5-526c-4d29-89eb-a9b3ec0dc1a9",
+ "name": "typescript-type-safety",
+ "namespace": "@pr-pm/prpm/typescript-type-safety",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/typescript-type-safety",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/typescript-type-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

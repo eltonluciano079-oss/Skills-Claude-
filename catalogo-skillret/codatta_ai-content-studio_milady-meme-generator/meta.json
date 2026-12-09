@@ -1,0 +1,15 @@
+{
+ "id": "4fa49fed-b604-4d84-96c4-66a3670740e6",
+ "name": "milady-meme-generator",
+ "namespace": "@codatta/ai-content-studio/milady-meme-generator",
+ "author": "codatta",
+ "license": "mit",
+ "repo": "codatta/ai-content-studio",
+ "source_url": "https://github.com/codatta/ai-content-studio/tree/main/skills/milady-meme-generator",
+ "raw_url": "https://raw.githubusercontent.com/codatta/ai-content-studio/main/skills/milady-meme-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

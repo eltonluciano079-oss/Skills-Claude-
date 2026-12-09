@@ -1,0 +1,15 @@
+{
+ "id": "b802b986-1f29-461e-ac7a-314b4379e8bb",
+ "name": "schema-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/schema-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/schema-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/schema-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b985fe99-3c77-490c-963b-254d5ec21e9b",
+ "name": "AI Workflow Orchestrator",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/ai-workflow-orchestrator",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/.claude-custom/skills/ai-workflow-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/.claude-custom/skills/ai-workflow-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9c2b2188-c269-44d8-99f6-d8cccf6eba27",
+ "name": "organize-modules",
+ "namespace": "@r3bl-org/r3bl-open-core/organize-modules",
+ "author": "r3bl-org",
+ "license": "apache-2.0",
+ "repo": "r3bl-org/r3bl-open-core",
+ "source_url": "https://github.com/r3bl-org/r3bl-open-core/tree/main/.claude/skills/organize-modules",
+ "raw_url": "https://raw.githubusercontent.com/r3bl-org/r3bl-open-core/main/.claude/skills/organize-modules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "83067c94-e804-4658-b097-9e1ab1760f47",
+ "name": "generating-ovn-topology",
+ "namespace": "@openshift-eng/ai-helpers/generating-ovn-topology",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/openshift/skills/generating-ovn-topology",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/openshift/skills/generating-ovn-topology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

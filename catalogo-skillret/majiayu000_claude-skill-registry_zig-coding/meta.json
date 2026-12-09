@@ -1,0 +1,15 @@
+{
+ "id": "6def1ded-cd69-4e9c-9587-bbc2c94ad1bf",
+ "name": "zig-coding",
+ "namespace": "@majiayu000/claude-skill-registry/zig-coding",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/zig-coding",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/zig-coding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

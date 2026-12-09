@@ -1,0 +1,15 @@
+{
+ "id": "14b2898d-478b-48fd-8d5b-9a35b66d335d",
+ "name": "code-review",
+ "namespace": "@ThinkInAIXYZ/deepchat/code-review",
+ "author": "ThinkInAIXYZ",
+ "license": "apache-2.0",
+ "repo": "ThinkInAIXYZ/deepchat",
+ "source_url": "https://github.com/ThinkInAIXYZ/deepchat/tree/dev/resources/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/ThinkInAIXYZ/deepchat/dev/resources/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

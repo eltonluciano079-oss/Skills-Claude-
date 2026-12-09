@@ -1,0 +1,15 @@
+{
+ "id": "919ae330-1983-45aa-b4dc-183b7096b230",
+ "name": "content-gap-analysis",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/content-gap-analysis",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/research/content-gap-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/research/content-gap-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

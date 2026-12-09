@@ -1,0 +1,15 @@
+{
+ "id": "4039fbe4-87c1-4411-97c2-da9fd6d20f1e",
+ "name": "hook-methodology",
+ "namespace": "@DV0x/creative-ad-agent/hook-methodology",
+ "author": "DV0x",
+ "license": "mit",
+ "repo": "DV0x/creative-ad-agent",
+ "source_url": "https://github.com/DV0x/creative-ad-agent/tree/master/creative-agent-cf/agent/.claude/skills/hook-methodology",
+ "raw_url": "https://raw.githubusercontent.com/DV0x/creative-ad-agent/master/creative-agent-cf/agent/.claude/skills/hook-methodology/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

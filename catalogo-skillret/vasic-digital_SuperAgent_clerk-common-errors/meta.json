@@ -1,0 +1,15 @@
+{
+ "id": "4a22988c-80fb-4706-b5d0-0dabeeed44a9",
+ "name": "clerk-common-errors",
+ "namespace": "@vasic-digital/SuperAgent/clerk-common-errors",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/saas-packs/clerk-pack/clerk-common-errors",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/saas-packs/clerk-pack/clerk-common-errors/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

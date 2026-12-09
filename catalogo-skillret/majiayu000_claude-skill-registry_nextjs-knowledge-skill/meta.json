@@ -1,0 +1,15 @@
+{
+ "id": "63b41409-b200-4b16-a300-ef1405e6d2d2",
+ "name": "nextjs-knowledge-skill",
+ "namespace": "@majiayu000/claude-skill-registry/nextjs-knowledge-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/nextjs-knowledge-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/nextjs-knowledge-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "web_frontend"
+}

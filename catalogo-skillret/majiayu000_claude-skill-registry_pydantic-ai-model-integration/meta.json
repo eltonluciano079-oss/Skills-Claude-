@@ -1,0 +1,15 @@
+{
+ "id": "8a33275e-b49c-4d5d-a5a5-295d1d9965d7",
+ "name": "pydantic-ai-model-integration",
+ "namespace": "@majiayu000/claude-skill-registry/pydantic-ai-model-integration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/pydantic-ai-model-integration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/pydantic-ai-model-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

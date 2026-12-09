@@ -1,0 +1,15 @@
+{
+ "id": "c71a3c7f-64bb-4857-817c-d0579354280f",
+ "name": "generate-spec",
+ "namespace": "@AhamSammich/auto-code/generate-spec",
+ "author": "AhamSammich",
+ "license": "mit",
+ "repo": "AhamSammich/auto-code",
+ "source_url": "https://github.com/AhamSammich/auto-code/tree/main/skill/generate-spec",
+ "raw_url": "https://raw.githubusercontent.com/AhamSammich/auto-code/main/skill/generate-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

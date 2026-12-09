@@ -1,0 +1,15 @@
+{
+ "id": "b847b6d9-4f6c-412b-bfd7-b8f7a3d93fb7",
+ "name": "dashboard-playbook",
+ "namespace": "@gtmagents/gtm-agents/dashboard-playbook",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/business-intelligence/skills/dashboard-playbook",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/business-intelligence/skills/dashboard-playbook/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

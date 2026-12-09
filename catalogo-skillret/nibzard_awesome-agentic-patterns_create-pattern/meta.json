@@ -1,0 +1,15 @@
+{
+ "id": "6dcd1ea6-406c-49ad-b2d4-c1595d63fbc0",
+ "name": "create-pattern",
+ "namespace": "@nibzard/awesome-agentic-patterns/create-pattern",
+ "author": "nibzard",
+ "license": "apache-2.0",
+ "repo": "nibzard/awesome-agentic-patterns",
+ "source_url": "https://github.com/nibzard/awesome-agentic-patterns/tree/main/.claude/skills/create-pattern",
+ "raw_url": "https://raw.githubusercontent.com/nibzard/awesome-agentic-patterns/main/.claude/skills/create-pattern/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

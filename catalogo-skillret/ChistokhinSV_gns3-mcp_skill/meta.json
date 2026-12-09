@@ -1,0 +1,15 @@
+{
+ "id": "ee927f5e-9e99-4ba0-9f03-384c60ba11f9",
+ "name": "gns3-lab-automation",
+ "namespace": "@ChistokhinSV/gns3-mcp/skill",
+ "author": "ChistokhinSV",
+ "license": "mit",
+ "repo": "ChistokhinSV/gns3-mcp",
+ "source_url": "https://github.com/ChistokhinSV/gns3-mcp/tree/master/skill",
+ "raw_url": "https://raw.githubusercontent.com/ChistokhinSV/gns3-mcp/master/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

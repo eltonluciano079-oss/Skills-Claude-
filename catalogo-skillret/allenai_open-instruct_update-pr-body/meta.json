@@ -1,0 +1,15 @@
+{
+ "id": "4f6eb20d-2b7d-4427-a6ea-4a411471f462",
+ "name": "update-pr-body",
+ "namespace": "@allenai/open-instruct/update-pr-body",
+ "author": "allenai",
+ "license": "apache-2.0",
+ "repo": "allenai/open-instruct",
+ "source_url": "https://github.com/allenai/open-instruct/tree/main/.claude/skills/update-pr-body",
+ "raw_url": "https://raw.githubusercontent.com/allenai/open-instruct/main/.claude/skills/update-pr-body/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

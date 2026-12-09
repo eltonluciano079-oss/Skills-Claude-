@@ -1,0 +1,15 @@
+{
+ "id": "b73f7fd9-380e-4589-9eb7-08bae80e4f75",
+ "name": "user-journeys",
+ "namespace": "@alinaqi/claude-bootstrap/user-journeys",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/user-journeys",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/user-journeys/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

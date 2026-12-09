@@ -1,0 +1,15 @@
+{
+ "id": "23ca08d8-6599-468f-8634-12bc82c9a1fd",
+ "name": "GeoParquet",
+ "namespace": "@geoparquet/geoparquet-io/Skill.md",
+ "author": "geoparquet",
+ "license": "apache-2.0",
+ "repo": "geoparquet/geoparquet-io",
+ "source_url": "https://github.com/geoparquet/geoparquet-io/tree/main/skills/geoparquet/Skill.md",
+ "raw_url": "https://raw.githubusercontent.com/geoparquet/geoparquet-io/main/skills/geoparquet/Skill.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

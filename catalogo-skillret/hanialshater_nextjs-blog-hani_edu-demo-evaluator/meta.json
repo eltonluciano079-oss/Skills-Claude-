@@ -1,0 +1,15 @@
+{
+ "id": "8d39b4d6-579e-4ba5-9a3c-90b903203577",
+ "name": "edu-demo-evaluator",
+ "namespace": "@hanialshater/nextjs-blog-hani/edu-demo-evaluator",
+ "author": "hanialshater",
+ "license": "mit",
+ "repo": "hanialshater/nextjs-blog-hani",
+ "source_url": "https://github.com/hanialshater/nextjs-blog-hani/tree/main/skills/edu-demo-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/hanialshater/nextjs-blog-hani/main/skills/edu-demo-evaluator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

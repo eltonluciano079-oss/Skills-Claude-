@@ -1,0 +1,15 @@
+{
+ "id": "198d9758-fc03-484f-a035-442a68e07e28",
+ "name": "tdd",
+ "namespace": "@javatarz/credit-card-lending/tdd",
+ "author": "javatarz",
+ "license": "mit",
+ "repo": "javatarz/credit-card-lending",
+ "source_url": "https://github.com/javatarz/credit-card-lending/tree/main/.claude/skills/tdd",
+ "raw_url": "https://raw.githubusercontent.com/javatarz/credit-card-lending/main/.claude/skills/tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

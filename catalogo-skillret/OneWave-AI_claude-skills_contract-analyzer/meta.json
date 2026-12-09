@@ -1,0 +1,15 @@
+{
+ "id": "63e45055-c9e0-4399-8ec2-c2ebf4549be3",
+ "name": "contract-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/contract-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/contract-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/contract-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

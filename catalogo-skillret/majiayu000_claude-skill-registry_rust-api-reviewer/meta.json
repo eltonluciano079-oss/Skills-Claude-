@@ -1,0 +1,15 @@
+{
+ "id": "7528785f-c9c0-4dc1-a10a-fc1d914e6e9e",
+ "name": "rust-api-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/rust-api-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rust-api-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rust-api-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

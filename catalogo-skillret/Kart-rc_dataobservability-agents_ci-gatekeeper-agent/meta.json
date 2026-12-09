@@ -1,0 +1,15 @@
+{
+ "id": "59756097-c96f-42e9-a824-aa3f3514cff2",
+ "name": "ci-gatekeeper-agent",
+ "namespace": "@Kart-rc/dataobservability-agents/ci-gatekeeper-agent",
+ "author": "Kart-rc",
+ "license": "mit",
+ "repo": "Kart-rc/dataobservability-agents",
+ "source_url": "https://github.com/Kart-rc/dataobservability-agents/tree/main/docs/autopilot-agent-expert/skills/ci-gatekeeper-agent",
+ "raw_url": "https://raw.githubusercontent.com/Kart-rc/dataobservability-agents/main/docs/autopilot-agent-expert/skills/ci-gatekeeper-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

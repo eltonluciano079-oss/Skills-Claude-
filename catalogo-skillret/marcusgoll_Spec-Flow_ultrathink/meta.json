@@ -1,0 +1,15 @@
+{
+ "id": "dd3c292c-aa2b-4361-b36a-15e18cf83c8b",
+ "name": "ultrathink",
+ "namespace": "@marcusgoll/Spec-Flow/ultrathink",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/ultrathink",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/ultrathink/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

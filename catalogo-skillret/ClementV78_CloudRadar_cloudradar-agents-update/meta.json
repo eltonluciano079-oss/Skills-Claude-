@@ -1,0 +1,15 @@
+{
+ "id": "cfbdeb65-d547-485f-b56d-6e8a2e4639ee",
+ "name": "cloudradar-agents-update",
+ "namespace": "@ClementV78/CloudRadar/cloudradar-agents-update",
+ "author": "ClementV78",
+ "license": "mit",
+ "repo": "ClementV78/CloudRadar",
+ "source_url": "https://github.com/ClementV78/CloudRadar/tree/main/skills/cloudradar-agents-update",
+ "raw_url": "https://raw.githubusercontent.com/ClementV78/CloudRadar/main/skills/cloudradar-agents-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

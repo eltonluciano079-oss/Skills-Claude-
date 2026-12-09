@@ -1,0 +1,15 @@
+{
+ "id": "e61a8d7f-dc40-44e9-8a8d-6da4f2e90518",
+ "name": "risk-prioritization-framework-for-engineers",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/risk-prioritization-framework-for-engineers",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/risk-prioritization-framework-for-engineers",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/risk-prioritization-framework-for-engineers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

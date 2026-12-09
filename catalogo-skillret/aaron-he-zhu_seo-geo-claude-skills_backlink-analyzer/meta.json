@@ -1,0 +1,15 @@
+{
+ "id": "c5b5d6ed-8375-4325-b462-4b735ea0d513",
+ "name": "backlink-analyzer",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/backlink-analyzer",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/monitor/backlink-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/monitor/backlink-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

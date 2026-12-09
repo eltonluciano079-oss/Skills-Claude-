@@ -1,0 +1,15 @@
+{
+ "id": "e4315d97-72cf-45b7-8a3b-f59aead1c910",
+ "name": "storing-credentials",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/storing-credentials",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/storing-credentials",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/storing-credentials/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "789261ba-8a91-4f98-85bc-1cac0698f381",
+ "name": "nextjs-data-table-page",
+ "namespace": "@adelabdelgawad/fullstack-agents/data-table",
+ "author": "adelabdelgawad",
+ "license": "mit",
+ "repo": "adelabdelgawad/fullstack-agents",
+ "source_url": "https://github.com/adelabdelgawad/fullstack-agents/tree/main/plugins/fullstack-agents/skills/data-table",
+ "raw_url": "https://raw.githubusercontent.com/adelabdelgawad/fullstack-agents/main/plugins/fullstack-agents/skills/data-table/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

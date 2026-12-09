@@ -1,0 +1,15 @@
+{
+ "id": "83529098-cd6c-48ae-9ee7-ee4bca0561ce",
+ "name": "data-journalism",
+ "namespace": "@jamditis/claude-skills-journalism/data-journalism",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/data-journalism",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/data-journalism/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

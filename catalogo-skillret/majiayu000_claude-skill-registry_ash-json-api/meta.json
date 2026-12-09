@@ -1,0 +1,15 @@
+{
+ "id": "a2ba0630-507b-44f0-ae22-4c18e0762db2",
+ "name": "ash-json-api",
+ "namespace": "@majiayu000/claude-skill-registry/ash-json-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/ash-json-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/ash-json-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a33e32a8-be30-408a-806e-68f51b534f21",
+ "name": "investment-critic",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/investment-critic",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/investment-critic",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/investment-critic/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

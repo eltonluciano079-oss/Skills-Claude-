@@ -1,0 +1,15 @@
+{
+ "id": "670dc11e-50cd-4b40-bc91-dc3dac757ad9",
+ "name": "philosopher-analyst",
+ "namespace": "@rysweet/AzureHayMaker/philosopher-analyst",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/philosopher-analyst",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/philosopher-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

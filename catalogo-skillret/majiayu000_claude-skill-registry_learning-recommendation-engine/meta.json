@@ -1,0 +1,15 @@
+{
+ "id": "ef2f3537-e508-432e-9905-9be9a2c60b5c",
+ "name": "learning-recommendation-engine",
+ "namespace": "@majiayu000/claude-skill-registry/learning-recommendation-engine",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/learning-recommendation-engine",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/learning-recommendation-engine/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

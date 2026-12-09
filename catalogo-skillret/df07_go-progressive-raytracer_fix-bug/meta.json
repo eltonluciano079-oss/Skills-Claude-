@@ -1,0 +1,15 @@
+{
+ "id": "092eb349-42da-47ab-aad5-a562d74b5b72",
+ "name": "fix-bug",
+ "namespace": "@df07/go-progressive-raytracer/fix-bug",
+ "author": "df07",
+ "license": "mit",
+ "repo": "df07/go-progressive-raytracer",
+ "source_url": "https://github.com/df07/go-progressive-raytracer/tree/main/.claude/skills/fix-bug",
+ "raw_url": "https://raw.githubusercontent.com/df07/go-progressive-raytracer/main/.claude/skills/fix-bug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

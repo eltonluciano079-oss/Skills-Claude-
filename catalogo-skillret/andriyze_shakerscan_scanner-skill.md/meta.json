@@ -1,0 +1,15 @@
+{
+ "id": "437e6f5c-a191-49c6-88ca-6cc19020a773",
+ "name": "ShakerScan",
+ "namespace": "@andriyze/shakerscan/scanner-skill.md",
+ "author": "andriyze",
+ "license": "apache-2.0",
+ "repo": "andriyze/shakerscan",
+ "source_url": "https://github.com/andriyze/shakerscan/tree/main/skills/scanner-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/andriyze/shakerscan/main/skills/scanner-skill.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

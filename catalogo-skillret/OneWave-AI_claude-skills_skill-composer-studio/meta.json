@@ -1,0 +1,15 @@
+{
+ "id": "b14c7a8c-8a39-4f94-8071-56e2622a0c69",
+ "name": "skill-composer-studio",
+ "namespace": "@OneWave-AI/claude-skills/skill-composer-studio",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/skill-composer-studio",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/skill-composer-studio/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

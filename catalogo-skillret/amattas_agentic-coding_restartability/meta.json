@@ -1,0 +1,15 @@
+{
+ "id": "c3067389-c58c-4a37-8c8a-39d6d50563ed",
+ "name": "restartability",
+ "namespace": "@amattas/agentic-coding/restartability",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/restartability",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/restartability/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

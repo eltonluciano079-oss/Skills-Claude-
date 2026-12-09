@@ -1,0 +1,15 @@
+{
+ "id": "c0d57926-b357-4029-ae6d-617257736aad",
+ "name": "change-type",
+ "namespace": "@nozomi-koborinai/koborin-ai/change-type",
+ "author": "nozomi-koborinai",
+ "license": "mit",
+ "repo": "nozomi-koborinai/koborin-ai",
+ "source_url": "https://github.com/nozomi-koborinai/koborin-ai/tree/main/.claude/skills/change-type",
+ "raw_url": "https://raw.githubusercontent.com/nozomi-koborinai/koborin-ai/main/.claude/skills/change-type/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

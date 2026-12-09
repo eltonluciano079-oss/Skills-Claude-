@@ -1,0 +1,15 @@
+{
+ "id": "dfd72b00-a2df-4689-8d46-780ad7b76a66",
+ "name": "storybook-story-writing",
+ "namespace": "@majiayu000/claude-skill-registry/storybook-story-writing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/storybook-story-writing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/storybook-story-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

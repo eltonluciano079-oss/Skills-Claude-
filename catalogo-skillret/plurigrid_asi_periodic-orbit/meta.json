@@ -1,0 +1,15 @@
+{
+ "id": "51a933d7-fa90-4c0b-8552-ac0bfd4baec6",
+ "name": "periodic-orbit",
+ "namespace": "@plurigrid/asi/periodic-orbit",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/periodic-orbit",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/periodic-orbit/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

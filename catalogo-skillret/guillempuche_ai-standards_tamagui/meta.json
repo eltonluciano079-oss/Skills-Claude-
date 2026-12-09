@@ -1,0 +1,15 @@
+{
+ "id": "8fe20959-5e98-43d2-9429-68e4243a462a",
+ "name": "tamagui",
+ "namespace": "@guillempuche/ai-standards/tamagui",
+ "author": "guillempuche",
+ "license": "mit",
+ "repo": "guillempuche/ai-standards",
+ "source_url": "https://github.com/guillempuche/ai-standards/tree/main/skills/tamagui",
+ "raw_url": "https://raw.githubusercontent.com/guillempuche/ai-standards/main/skills/tamagui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a115f225-38ec-4428-bfd7-2de4a37b5a1b",
+ "name": "analyzing-domain-model",
+ "namespace": "@cliftonc/unwind/analyzing-domain-model",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/unwind",
+ "source_url": "https://github.com/cliftonc/unwind/tree/main/skills/analyzing-domain-model",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/unwind/main/skills/analyzing-domain-model/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

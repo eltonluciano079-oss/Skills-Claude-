@@ -1,0 +1,15 @@
+{
+ "id": "afde06e4-ced7-479c-9926-7a87cbb11d86",
+ "name": "reminders",
+ "namespace": "@cardmagic/reminders/reminders",
+ "author": "cardmagic",
+ "license": "mit",
+ "repo": "cardmagic/reminders",
+ "source_url": "https://github.com/cardmagic/reminders/tree/main/skills/reminders",
+ "raw_url": "https://raw.githubusercontent.com/cardmagic/reminders/main/skills/reminders/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1e038439-91fe-4fd8-9d8d-847c11a991df",
+ "name": "accessibility-tester",
+ "namespace": "@zenobi-us/dotfiles/accessibility-tester",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/quality-security/accessibility-tester",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/quality-security/accessibility-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

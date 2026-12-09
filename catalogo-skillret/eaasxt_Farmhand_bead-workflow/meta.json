@@ -1,0 +1,15 @@
+{
+ "id": "a0b81d84-61f9-4dd7-8987-86db91d8ba08",
+ "name": "bead-workflow",
+ "namespace": "@eaasxt/Farmhand/bead-workflow",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/bead-workflow",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/bead-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

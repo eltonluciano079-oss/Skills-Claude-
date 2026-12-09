@@ -1,0 +1,15 @@
+{
+ "id": "17c79dc7-140a-4ce5-8677-1c56e4a16ef9",
+ "name": "Jira Pull Request Extractor",
+ "namespace": "@openshift-eng/ai-helpers/extract-prs",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/extract-prs",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/extract-prs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

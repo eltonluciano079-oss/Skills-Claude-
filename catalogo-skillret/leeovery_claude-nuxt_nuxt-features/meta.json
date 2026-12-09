@@ -1,0 +1,15 @@
+{
+ "id": "3c176026-cda1-438d-85ab-108f5de56435",
+ "name": "nuxt-features",
+ "namespace": "@leeovery/claude-nuxt/nuxt-features",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-nuxt",
+ "source_url": "https://github.com/leeovery/claude-nuxt/tree/main/skills/nuxt-features",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-nuxt/main/skills/nuxt-features/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

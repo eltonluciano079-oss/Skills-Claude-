@@ -1,0 +1,15 @@
+{
+ "id": "cf735e76-8fb0-418a-b63e-7e320e7f070c",
+ "name": "dev-environment-bootstrapper",
+ "namespace": "@patricio0312rev/skillset/dev-environment-bootstrapper",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/foundation/dev-environment-bootstrapper",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/foundation/dev-environment-bootstrapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

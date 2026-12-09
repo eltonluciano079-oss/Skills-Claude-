@@ -1,0 +1,15 @@
+{
+ "id": "e6dfe065-ebc9-4507-82fd-ff2c841263cf",
+ "name": "vue-jsx-best-practices",
+ "namespace": "@vuejs-ai/skills/vue-jsx-best-practices",
+ "author": "vuejs-ai",
+ "license": "mit",
+ "repo": "vuejs-ai/skills",
+ "source_url": "https://github.com/vuejs-ai/skills/tree/main/skills/vue-jsx-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/vuejs-ai/skills/main/skills/vue-jsx-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

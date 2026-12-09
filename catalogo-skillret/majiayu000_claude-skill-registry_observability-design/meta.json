@@ -1,0 +1,15 @@
+{
+ "id": "b5d4a638-2b6b-424a-a109-fdb90c6b7350",
+ "name": "observability-design",
+ "namespace": "@majiayu000/claude-skill-registry/observability-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/observability-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/observability-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

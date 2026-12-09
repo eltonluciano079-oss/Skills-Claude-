@@ -1,0 +1,15 @@
+{
+ "id": "ce10c528-7019-4dbc-84cb-4b3c86f65b3c",
+ "name": "dependency-tracker",
+ "namespace": "@majiayu000/claude-skill-registry/dependency-tracker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/dependency-tracker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/dependency-tracker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "13953061-46fc-4a2c-845c-38e3a42104ed",
+ "name": "kql-query-authoring",
+ "namespace": "@SCStelz/security-investigator/kql-query-authoring",
+ "author": "SCStelz",
+ "license": "mit",
+ "repo": "SCStelz/security-investigator",
+ "source_url": "https://github.com/SCStelz/security-investigator/tree/main/.github/skills/kql-query-authoring",
+ "raw_url": "https://raw.githubusercontent.com/SCStelz/security-investigator/main/.github/skills/kql-query-authoring/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

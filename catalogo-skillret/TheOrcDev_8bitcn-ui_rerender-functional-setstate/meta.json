@@ -1,0 +1,15 @@
+{
+ "id": "1bdc3e10-9469-4958-8396-a153609726d8",
+ "name": "rerender-functional-setstate",
+ "namespace": "@TheOrcDev/8bitcn-ui/rerender-functional-setstate",
+ "author": "TheOrcDev",
+ "license": "mit",
+ "repo": "TheOrcDev/8bitcn-ui",
+ "source_url": "https://github.com/TheOrcDev/8bitcn-ui/tree/main/.claude/skills/rerender-functional-setstate",
+ "raw_url": "https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/.claude/skills/rerender-functional-setstate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

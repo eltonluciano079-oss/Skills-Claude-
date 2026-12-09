@@ -1,0 +1,15 @@
+{
+ "id": "e2715561-425c-405a-bc51-b845b5642249",
+ "name": "rust-performance-analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/rust-performance-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/rust-performance-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/rust-performance-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

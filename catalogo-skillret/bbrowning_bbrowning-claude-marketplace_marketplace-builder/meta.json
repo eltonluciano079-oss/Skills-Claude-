@@ -1,0 +1,15 @@
+{
+ "id": "9bbcac34-8485-4944-a308-fa5dda1cf022",
+ "name": "Creating and Managing Plugin Marketplaces",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/marketplace-builder",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/marketplace-builder",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/marketplace-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

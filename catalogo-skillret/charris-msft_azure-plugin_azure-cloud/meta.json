@@ -1,0 +1,15 @@
+{
+ "id": "a527823c-461b-4b89-8c5c-fab80015ebab",
+ "name": "azure-cloud",
+ "namespace": "@charris-msft/azure-plugin/azure-cloud",
+ "author": "charris-msft",
+ "license": "mit",
+ "repo": "charris-msft/azure-plugin",
+ "source_url": "https://github.com/charris-msft/azure-plugin/tree/main/skills/azure-cloud",
+ "raw_url": "https://raw.githubusercontent.com/charris-msft/azure-plugin/main/skills/azure-cloud/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

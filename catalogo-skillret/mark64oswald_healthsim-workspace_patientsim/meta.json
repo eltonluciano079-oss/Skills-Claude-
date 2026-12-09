@@ -1,0 +1,15 @@
+{
+ "id": "ea43216f-f3a0-442c-b5eb-99ab76a60f68",
+ "name": "healthsim-patientsim",
+ "namespace": "@mark64oswald/healthsim-workspace/patientsim",
+ "author": "mark64oswald",
+ "license": "apache-2.0",
+ "repo": "mark64oswald/healthsim-workspace",
+ "source_url": "https://github.com/mark64oswald/healthsim-workspace/tree/main/skills/patientsim",
+ "raw_url": "https://raw.githubusercontent.com/mark64oswald/healthsim-workspace/main/skills/patientsim/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

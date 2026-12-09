@@ -1,0 +1,15 @@
+{
+ "id": "d3422fac-6749-471f-bc9f-2af9263629d2",
+ "name": "gemini-checkpoint-management",
+ "namespace": "@melodic-software/claude-code-plugins/gemini-checkpoint-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/gemini-checkpoint-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/gemini-checkpoint-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

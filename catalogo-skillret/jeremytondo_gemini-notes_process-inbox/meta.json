@@ -1,0 +1,15 @@
+{
+ "id": "ca6bb8cc-2c40-4c70-8567-7d364e48820b",
+ "name": "process-inbox",
+ "namespace": "@jeremytondo/gemini-notes/process-inbox",
+ "author": "jeremytondo",
+ "license": "mit",
+ "repo": "jeremytondo/gemini-notes",
+ "source_url": "https://github.com/jeremytondo/gemini-notes/tree/main/skills/process-inbox",
+ "raw_url": "https://raw.githubusercontent.com/jeremytondo/gemini-notes/main/skills/process-inbox/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

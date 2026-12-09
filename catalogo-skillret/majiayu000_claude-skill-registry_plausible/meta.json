@@ -1,0 +1,15 @@
+{
+ "id": "bb70288f-f7a7-4723-9020-8e4f349a6547",
+ "name": "plausible",
+ "namespace": "@majiayu000/claude-skill-registry/plausible",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/plausible",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/plausible/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

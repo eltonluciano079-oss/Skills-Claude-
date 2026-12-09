@@ -1,0 +1,15 @@
+{
+ "id": "28f51c54-2497-41c2-90e4-8dbbb44c29d3",
+ "name": "kaizen",
+ "namespace": "@Integrum-Global/kailash-vibe-cc-setup/04-kaizen",
+ "author": "Integrum-Global",
+ "license": "apache-2.0",
+ "repo": "Integrum-Global/kailash-vibe-cc-setup",
+ "source_url": "https://github.com/Integrum-Global/kailash-vibe-cc-setup/tree/main/.claude/skills/04-kaizen",
+ "raw_url": "https://raw.githubusercontent.com/Integrum-Global/kailash-vibe-cc-setup/main/.claude/skills/04-kaizen/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

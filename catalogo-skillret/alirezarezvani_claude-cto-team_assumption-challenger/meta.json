@@ -1,0 +1,15 @@
+{
+ "id": "4f8b0485-ed66-4c3c-ac69-267120dc37a6",
+ "name": "assumption-challenger",
+ "namespace": "@alirezarezvani/claude-cto-team/assumption-challenger",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/assumption-challenger",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/assumption-challenger/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

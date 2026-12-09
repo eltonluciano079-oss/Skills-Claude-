@@ -1,0 +1,15 @@
+{
+ "id": "f1e9fb14-88be-4e3a-b1c8-296f89e1eb14",
+ "name": "refactor-squatters",
+ "namespace": "@JordanGunn/skills/squatters",
+ "author": "JordanGunn",
+ "license": "mit",
+ "repo": "JordanGunn/skills",
+ "source_url": "https://github.com/JordanGunn/skills/tree/master/skills/refactor/squatters",
+ "raw_url": "https://raw.githubusercontent.com/JordanGunn/skills/master/skills/refactor/squatters/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

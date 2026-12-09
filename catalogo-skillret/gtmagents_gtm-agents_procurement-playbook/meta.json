@@ -1,0 +1,15 @@
+{
+ "id": "5b0e47b5-788e-4e68-bff2-88e64c49d7c1",
+ "name": "procurement-playbook",
+ "namespace": "@gtmagents/gtm-agents/procurement-playbook",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/enterprise-sales/skills/procurement-playbook",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/enterprise-sales/skills/procurement-playbook/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

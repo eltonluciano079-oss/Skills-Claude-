@@ -1,0 +1,15 @@
+{
+ "id": "039e920b-2743-4fd7-9a95-f05f59dbae06",
+ "name": "Enhance Meeting Minutes",
+ "namespace": "@jmandel/enhance-meeting-minutes.skill/SKILL.md",
+ "author": "jmandel",
+ "license": "mit",
+ "repo": "jmandel/enhance-meeting-minutes.skill",
+ "source_url": "https://github.com/jmandel/enhance-meeting-minutes.skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/jmandel/enhance-meeting-minutes.skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a852c7f3-a762-494b-94b9-36e2d0dc4ec4",
+ "name": "image-generator",
+ "namespace": "@avivsinai/telclaude/image-generator",
+ "author": "avivsinai",
+ "license": "mit",
+ "repo": "avivsinai/telclaude",
+ "source_url": "https://github.com/avivsinai/telclaude/tree/main/.claude/skills/image-generator",
+ "raw_url": "https://raw.githubusercontent.com/avivsinai/telclaude/main/.claude/skills/image-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

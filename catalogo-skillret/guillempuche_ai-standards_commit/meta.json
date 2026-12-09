@@ -1,0 +1,15 @@
+{
+ "id": "5bf4610a-266a-433e-8485-d227157cdbdd",
+ "name": "commit",
+ "namespace": "@guillempuche/ai-standards/commit",
+ "author": "guillempuche",
+ "license": "mit",
+ "repo": "guillempuche/ai-standards",
+ "source_url": "https://github.com/guillempuche/ai-standards/tree/main/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/guillempuche/ai-standards/main/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

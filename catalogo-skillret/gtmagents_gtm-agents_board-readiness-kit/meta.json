@@ -1,0 +1,15 @@
+{
+ "id": "2bf3dee8-f87d-43f5-94fa-6105f4914fb2",
+ "name": "board-readiness-kit",
+ "namespace": "@gtmagents/gtm-agents/board-readiness-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/b2b-saas/skills/board-readiness-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/b2b-saas/skills/board-readiness-kit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

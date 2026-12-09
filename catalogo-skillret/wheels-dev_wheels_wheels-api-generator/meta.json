@@ -1,0 +1,15 @@
+{
+ "id": "723ef5d7-1b37-4127-845e-d10dbba1c9bc",
+ "name": "Wheels API Generator",
+ "namespace": "@wheels-dev/wheels/wheels-api-generator",
+ "author": "wheels-dev",
+ "license": "apache-2.0",
+ "repo": "wheels-dev/wheels",
+ "source_url": "https://github.com/wheels-dev/wheels/tree/develop/examples/tweet/.claude/skills/wheels-api-generator",
+ "raw_url": "https://raw.githubusercontent.com/wheels-dev/wheels/develop/examples/tweet/.claude/skills/wheels-api-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

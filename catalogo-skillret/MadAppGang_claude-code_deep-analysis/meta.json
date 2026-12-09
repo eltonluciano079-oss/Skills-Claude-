@@ -1,0 +1,15 @@
+{
+ "id": "54b884f1-c5f9-4db4-9535-eca2cfa72877",
+ "name": "deep-analysis",
+ "namespace": "@MadAppGang/claude-code/deep-analysis",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/code-analysis/skills/deep-analysis",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/code-analysis/skills/deep-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

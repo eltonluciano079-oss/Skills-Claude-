@@ -1,0 +1,15 @@
+{
+ "id": "fba38fbb-83fe-4e1a-9e2d-f55f02665e77",
+ "name": "kyverno-policy-templates",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/kyverno-policy-templates",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/kyverno-policy-templates",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/kyverno-policy-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

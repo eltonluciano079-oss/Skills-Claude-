@@ -1,0 +1,15 @@
+{
+ "id": "70ad9f00-b5da-4690-9041-0d396efb8dc2",
+ "name": "investment-daily-report",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/investment-daily-report",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/investment-daily-report",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/investment-daily-report/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

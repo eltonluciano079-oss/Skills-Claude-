@@ -1,0 +1,15 @@
+{
+ "id": "98442f3f-50cf-48e5-97a0-98f63440454c",
+ "name": "catsharp-sonification",
+ "namespace": "@plurigrid/asi/catsharp-sonification",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/catsharp-sonification",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/catsharp-sonification/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

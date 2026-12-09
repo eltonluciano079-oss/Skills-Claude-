@@ -1,0 +1,15 @@
+{
+ "id": "3a73d7bc-ffb4-49e8-8e09-e1b1047b90c0",
+ "name": "commit-helper",
+ "namespace": "@ShunsukeHayashi/Miyabi/commit-helper",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/.claude/skills/commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/.claude/skills/commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

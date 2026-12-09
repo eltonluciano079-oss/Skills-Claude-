@@ -1,0 +1,15 @@
+{
+ "id": "780e5419-2dc8-44b2-9f07-33837270888c",
+ "name": "OpenSSL",
+ "namespace": "@oriolrius/pki-manager-web/openssl",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/openssl",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/openssl/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

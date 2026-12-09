@@ -1,0 +1,15 @@
+{
+ "id": "0ee906b2-3870-41db-9444-ab9b5f5e90bd",
+ "name": "smart-docs",
+ "namespace": "@sopaco/deepwiki-rs/smart-docs",
+ "author": "sopaco",
+ "license": "mit",
+ "repo": "sopaco/deepwiki-rs",
+ "source_url": "https://github.com/sopaco/deepwiki-rs/tree/main/skills/smart-docs",
+ "raw_url": "https://raw.githubusercontent.com/sopaco/deepwiki-rs/main/skills/smart-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0f6e5834-1ab4-4d57-8254-f284f4d998f0",
+ "name": "text-rich-content",
+ "namespace": "@majiayu000/claude-skill-registry/text-rich-content",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/text-rich-content",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/text-rich-content/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

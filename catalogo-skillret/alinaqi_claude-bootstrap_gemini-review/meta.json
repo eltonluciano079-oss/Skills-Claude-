@@ -1,0 +1,15 @@
+{
+ "id": "c4093283-9e7e-4e67-86fb-40b59a2eb2fd",
+ "name": "gemini-review",
+ "namespace": "@alinaqi/claude-bootstrap/gemini-review",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/gemini-review",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/gemini-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

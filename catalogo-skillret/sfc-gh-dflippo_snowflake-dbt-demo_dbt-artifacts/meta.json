@@ -1,0 +1,15 @@
+{
+ "id": "a9287c68-92d2-4f1a-a976-0093cbd949ad",
+ "name": "dbt-artifacts",
+ "namespace": "@sfc-gh-dflippo/snowflake-dbt-demo/dbt-artifacts",
+ "author": "sfc-gh-dflippo",
+ "license": "apache-2.0",
+ "repo": "sfc-gh-dflippo/snowflake-dbt-demo",
+ "source_url": "https://github.com/sfc-gh-dflippo/snowflake-dbt-demo/tree/main/.claude/skills/dbt-artifacts",
+ "raw_url": "https://raw.githubusercontent.com/sfc-gh-dflippo/snowflake-dbt-demo/main/.claude/skills/dbt-artifacts/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

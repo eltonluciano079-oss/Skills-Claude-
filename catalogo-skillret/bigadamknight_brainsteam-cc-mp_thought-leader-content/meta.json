@@ -1,0 +1,15 @@
+{
+ "id": "343ea27f-efa9-448e-abf1-b744d1a35b58",
+ "name": "thought-leader-content",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/thought-leader-content",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/thought-leader-content",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/thought-leader-content/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

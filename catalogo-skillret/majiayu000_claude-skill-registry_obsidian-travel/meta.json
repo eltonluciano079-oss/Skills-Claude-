@@ -1,0 +1,15 @@
+{
+ "id": "d8659929-0a31-4904-8b20-fea64ab8e891",
+ "name": "obsidian-travel",
+ "namespace": "@majiayu000/claude-skill-registry/obsidian-travel",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/obsidian-travel",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/obsidian-travel/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

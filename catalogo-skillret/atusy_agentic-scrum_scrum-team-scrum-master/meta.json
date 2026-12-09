@@ -1,0 +1,15 @@
+{
+ "id": "072491f7-9113-42d5-b6ac-1ba873a58fe2",
+ "name": "scrum-team-scrum-master",
+ "namespace": "@atusy/agentic-scrum/scrum-team-scrum-master",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/agentic-scrum",
+ "source_url": "https://github.com/atusy/agentic-scrum/tree/main/claude-plugins/agentic-scrum/skills/scrum-team-scrum-master",
+ "raw_url": "https://raw.githubusercontent.com/atusy/agentic-scrum/main/claude-plugins/agentic-scrum/skills/scrum-team-scrum-master/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

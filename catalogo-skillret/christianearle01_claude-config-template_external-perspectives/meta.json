@@ -1,0 +1,15 @@
+{
+ "id": "10d8d46c-04d4-44eb-a8d5-781aa7af8e68",
+ "name": "external-perspectives",
+ "namespace": "@christianearle01/claude-config-template/external-perspectives",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/external-perspectives",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/external-perspectives/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

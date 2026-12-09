@@ -1,0 +1,15 @@
+{
+ "id": "3ba4fd25-6249-4957-9f4c-e87e809bef9e",
+ "name": "bubble-tea",
+ "namespace": "@fwojciec/diffstory/bubble-tea",
+ "author": "fwojciec",
+ "license": "mit",
+ "repo": "fwojciec/diffstory",
+ "source_url": "https://github.com/fwojciec/diffstory/tree/main/.claude/skills/bubble-tea",
+ "raw_url": "https://raw.githubusercontent.com/fwojciec/diffstory/main/.claude/skills/bubble-tea/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

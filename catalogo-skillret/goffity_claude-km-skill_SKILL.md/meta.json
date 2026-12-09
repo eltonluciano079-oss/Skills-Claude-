@@ -1,0 +1,15 @@
+{
+ "id": "ab2b342e-9177-444f-ae26-fa19362013fb",
+ "name": "knowledge-management",
+ "namespace": "@goffity/claude-km-skill/SKILL.md",
+ "author": "goffity",
+ "license": "mit",
+ "repo": "goffity/claude-km-skill",
+ "source_url": "https://github.com/goffity/claude-km-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/goffity/claude-km-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

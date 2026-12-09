@@ -1,0 +1,15 @@
+{
+ "id": "5a9f57f3-8426-4475-b85b-0def5645e36a",
+ "name": "frontend-standards",
+ "namespace": "@ms2sato/agent-console/frontend-standards",
+ "author": "ms2sato",
+ "license": "mit",
+ "repo": "ms2sato/agent-console",
+ "source_url": "https://github.com/ms2sato/agent-console/tree/main/.claude/skills/frontend-standards",
+ "raw_url": "https://raw.githubusercontent.com/ms2sato/agent-console/main/.claude/skills/frontend-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

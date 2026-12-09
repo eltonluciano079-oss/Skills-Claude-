@@ -1,0 +1,15 @@
+{
+ "id": "fb3e6c16-9b08-4885-940d-6236bea443aa",
+ "name": "core-workflow",
+ "namespace": "@travisjneuman/.claude/core-workflow",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/core-workflow",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/core-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

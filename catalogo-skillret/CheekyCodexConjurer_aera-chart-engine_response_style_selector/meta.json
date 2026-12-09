@@ -1,0 +1,15 @@
+{
+ "id": "be3d588f-0599-4a69-a2f9-8d74cdae92dc",
+ "name": "response_style_selector",
+ "namespace": "@CheekyCodexConjurer/aera-chart-engine/response_style_selector",
+ "author": "CheekyCodexConjurer",
+ "license": "mit",
+ "repo": "CheekyCodexConjurer/aera-chart-engine",
+ "source_url": "https://github.com/CheekyCodexConjurer/aera-chart-engine/tree/main/.codex/skills/response_style_selector",
+ "raw_url": "https://raw.githubusercontent.com/CheekyCodexConjurer/aera-chart-engine/main/.codex/skills/response_style_selector/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

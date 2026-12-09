@@ -1,0 +1,15 @@
+{
+ "id": "892eb800-7782-4466-b206-64f280ff2963",
+ "name": "background-job-processing",
+ "namespace": "@aj-geddes/useful-ai-prompts/background-job-processing",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/background-job-processing",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/background-job-processing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "73848d21-c8b7-4fed-9dce-e0bd508b0e82",
+ "name": "agent-accessibility-tester",
+ "namespace": "@majiayu000/claude-skill-registry/agent-accessibility-tester",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/agent-accessibility-tester",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/agent-accessibility-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

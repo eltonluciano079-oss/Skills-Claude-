@@ -1,0 +1,15 @@
+{
+ "id": "80f2701f-4a9b-486e-b71d-4bd3dae2b041",
+ "name": "pm-git-file-tracking",
+ "namespace": "@majiayu000/claude-skill-registry/pm-git-file-tracking",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pm-git-file-tracking",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pm-git-file-tracking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

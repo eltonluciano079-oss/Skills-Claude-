@@ -1,0 +1,15 @@
+{
+ "id": "9e33a6c8-0c1c-4f8e-8362-d90647d42ba9",
+ "name": "openerz",
+ "namespace": "@clawdbot/skills/erz-entsorgung-recycling-zurich",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mbjoern/erz-entsorgung-recycling-zurich",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mbjoern/erz-entsorgung-recycling-zurich/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

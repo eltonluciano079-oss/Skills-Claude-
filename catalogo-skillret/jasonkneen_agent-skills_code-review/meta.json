@@ -1,0 +1,15 @@
+{
+ "id": "5bf72da3-d9b2-479c-9d5f-2b413da3d299",
+ "name": "code-review",
+ "namespace": "@jasonkneen/agent-skills/code-review",
+ "author": "jasonkneen",
+ "license": "mit",
+ "repo": "jasonkneen/agent-skills",
+ "source_url": "https://github.com/jasonkneen/agent-skills/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/jasonkneen/agent-skills/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

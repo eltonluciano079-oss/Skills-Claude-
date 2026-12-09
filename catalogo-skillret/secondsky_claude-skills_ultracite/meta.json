@@ -1,0 +1,15 @@
+{
+ "id": "358b3d09-7b28-47f1-8e00-9d6106a2fcf0",
+ "name": "ultracite",
+ "namespace": "@secondsky/claude-skills/ultracite",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/ultracite/skills/ultracite",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/ultracite/skills/ultracite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

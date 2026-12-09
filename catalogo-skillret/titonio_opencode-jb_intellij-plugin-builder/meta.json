@@ -1,0 +1,15 @@
+{
+ "id": "9773cc18-b51b-402a-91ed-0a4e50b15d8c",
+ "name": "intellij-plugin-builder",
+ "namespace": "@titonio/opencode-jb/intellij-plugin-builder",
+ "author": "titonio",
+ "license": "mit",
+ "repo": "titonio/opencode-jb",
+ "source_url": "https://github.com/titonio/opencode-jb/tree/main/.opencode/skill/intellij-plugin-builder",
+ "raw_url": "https://raw.githubusercontent.com/titonio/opencode-jb/main/.opencode/skill/intellij-plugin-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

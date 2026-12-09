@@ -1,0 +1,15 @@
+{
+ "id": "be26fb6d-649d-4945-bfbd-bf33d5a27f20",
+ "name": "markdown-tasks",
+ "namespace": "@motlin/claude-code-plugins/tasks",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/markdown-tasks/skills/tasks",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/markdown-tasks/skills/tasks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

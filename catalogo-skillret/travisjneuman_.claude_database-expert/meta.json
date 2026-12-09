@@ -1,0 +1,15 @@
+{
+ "id": "8078dff8-b078-42fa-a863-a2a8e9ec8cb3",
+ "name": "database-expert",
+ "namespace": "@travisjneuman/.claude/database-expert",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/database-expert",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/database-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

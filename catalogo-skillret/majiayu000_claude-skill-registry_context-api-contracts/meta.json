@@ -1,0 +1,15 @@
+{
+ "id": "a5dad43c-2262-4ea9-80ac-1c252a9e293a",
+ "name": "context-api-contracts",
+ "namespace": "@majiayu000/claude-skill-registry/context-api-contracts",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/context-api-contracts",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/context-api-contracts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

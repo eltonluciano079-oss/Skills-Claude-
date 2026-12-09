@@ -1,0 +1,15 @@
+{
+ "id": "1346df2b-2295-48bf-a95e-574e4754ccb9",
+ "name": "git-worktree-setup",
+ "namespace": "@dwfennell/claude-skills/git-worktree-setup",
+ "author": "dwfennell",
+ "license": "mit",
+ "repo": "dwfennell/claude-skills",
+ "source_url": "https://github.com/dwfennell/claude-skills/tree/main/git-worktree-setup",
+ "raw_url": "https://raw.githubusercontent.com/dwfennell/claude-skills/main/git-worktree-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

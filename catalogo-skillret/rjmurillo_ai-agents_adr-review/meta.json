@@ -1,0 +1,15 @@
+{
+ "id": "91131c77-bacd-4aeb-9a1a-250e0014f26a",
+ "name": "adr-review",
+ "namespace": "@rjmurillo/ai-agents/adr-review",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/adr-review",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/adr-review/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

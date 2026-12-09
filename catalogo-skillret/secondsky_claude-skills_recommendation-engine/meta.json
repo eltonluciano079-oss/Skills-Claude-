@@ -1,0 +1,15 @@
+{
+ "id": "e440aa45-ca55-47df-b2dc-2678b6939b4c",
+ "name": "recommendation-engine",
+ "namespace": "@secondsky/claude-skills/recommendation-engine",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/recommendation-engine/skills/recommendation-engine",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/recommendation-engine/skills/recommendation-engine/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

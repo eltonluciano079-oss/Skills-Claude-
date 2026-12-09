@@ -1,0 +1,15 @@
+{
+ "id": "50e0ac7b-9101-455b-8db5-840af44c21f8",
+ "name": "grief-companion",
+ "namespace": "@erichowens/some_claude_skills/grief-companion",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/grief-companion",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/grief-companion/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

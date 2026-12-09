@@ -1,0 +1,15 @@
+{
+ "id": "42916aeb-36c1-4620-ac01-4b4b6ac134d7",
+ "name": "council-consultation",
+ "namespace": "@princespaghetti/claude-marketplace/council-consultation",
+ "author": "princespaghetti",
+ "license": "mit",
+ "repo": "princespaghetti/claude-marketplace",
+ "source_url": "https://github.com/princespaghetti/claude-marketplace/tree/main/learnfrompast/skills/council-consultation",
+ "raw_url": "https://raw.githubusercontent.com/princespaghetti/claude-marketplace/main/learnfrompast/skills/council-consultation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

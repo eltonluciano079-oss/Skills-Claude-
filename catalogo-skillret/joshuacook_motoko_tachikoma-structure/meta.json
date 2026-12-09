@@ -1,0 +1,15 @@
+{
+ "id": "a68e536b-b121-4cd7-ba0c-12e9aef99e2d",
+ "name": "tachikoma-structure",
+ "namespace": "@joshuacook/motoko/tachikoma-structure",
+ "author": "joshuacook",
+ "license": "mit",
+ "repo": "joshuacook/motoko",
+ "source_url": "https://github.com/joshuacook/motoko/tree/main/.claude/skills/tachikoma-structure",
+ "raw_url": "https://raw.githubusercontent.com/joshuacook/motoko/main/.claude/skills/tachikoma-structure/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

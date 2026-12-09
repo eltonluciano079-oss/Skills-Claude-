@@ -1,0 +1,15 @@
+{
+ "id": "7fe937e6-e169-4997-bb75-4c57b122bffd",
+ "name": "agent-organizer",
+ "namespace": "@majiayu000/claude-skill-registry/agent-organizer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/agent-organizer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/agent-organizer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

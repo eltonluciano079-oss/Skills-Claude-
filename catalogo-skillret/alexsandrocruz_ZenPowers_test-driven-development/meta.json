@@ -1,0 +1,15 @@
+{
+ "id": "e20c49a9-0c20-4dc1-9920-022529403ae4",
+ "name": "test-driven-development",
+ "namespace": "@alexsandrocruz/ZenPowers/test-driven-development",
+ "author": "alexsandrocruz",
+ "license": "mit",
+ "repo": "alexsandrocruz/ZenPowers",
+ "source_url": "https://github.com/alexsandrocruz/ZenPowers/tree/main/skills/test-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/alexsandrocruz/ZenPowers/main/skills/test-driven-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

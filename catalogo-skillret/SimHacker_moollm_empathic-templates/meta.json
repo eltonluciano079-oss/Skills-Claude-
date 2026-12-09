@@ -1,0 +1,15 @@
+{
+ "id": "55296469-866f-43f9-9751-f69b0c346624",
+ "name": "empathic-templates",
+ "namespace": "@SimHacker/moollm/empathic-templates",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/empathic-templates",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/empathic-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

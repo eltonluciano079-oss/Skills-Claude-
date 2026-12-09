@@ -1,0 +1,15 @@
+{
+ "id": "fa7ec06f-50db-42f6-8c80-9ed54e3a0bb0",
+ "name": "borkdude",
+ "namespace": "@plurigrid/asi/borkdude",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/borkdude",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/borkdude/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "baf92dd2-2206-44eb-b83e-55f4899536dc",
+ "name": "hammer-memory-profiler",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-memory-profiler",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-memory-profiler",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-memory-profiler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

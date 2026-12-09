@@ -1,0 +1,15 @@
+{
+ "id": "e67f2c0f-06ae-4799-88a0-fa03d88cd7a7",
+ "name": "moe-training",
+ "namespace": "@davila7/claude-code-templates/emerging-techniques-moe-training",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/emerging-techniques-moe-training",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/emerging-techniques-moe-training/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

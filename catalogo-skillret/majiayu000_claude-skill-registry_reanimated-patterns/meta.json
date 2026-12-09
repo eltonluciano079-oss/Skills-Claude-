@@ -1,0 +1,15 @@
+{
+ "id": "099fd88c-d45c-4aec-acd1-ca09fd3293e4",
+ "name": "reanimated-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/reanimated-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/reanimated-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/reanimated-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

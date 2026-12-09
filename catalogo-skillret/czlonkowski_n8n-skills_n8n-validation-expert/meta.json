@@ -1,0 +1,15 @@
+{
+ "id": "47b76a7c-65d8-4072-9000-ead4db7a5883",
+ "name": "n8n-validation-expert",
+ "namespace": "@czlonkowski/n8n-skills/n8n-validation-expert",
+ "author": "czlonkowski",
+ "license": "mit",
+ "repo": "czlonkowski/n8n-skills",
+ "source_url": "https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert",
+ "raw_url": "https://raw.githubusercontent.com/czlonkowski/n8n-skills/main/skills/n8n-validation-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

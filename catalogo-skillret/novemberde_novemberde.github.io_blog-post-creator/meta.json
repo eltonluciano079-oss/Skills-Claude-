@@ -1,0 +1,15 @@
+{
+ "id": "69fd32a1-4a2c-4cfd-b033-2e4191a35abe",
+ "name": "blog-post-creator",
+ "namespace": "@novemberde/novemberde.github.io/blog-post-creator",
+ "author": "novemberde",
+ "license": "mit",
+ "repo": "novemberde/novemberde.github.io",
+ "source_url": "https://github.com/novemberde/novemberde.github.io/tree/hugo/.claude/skills/blog-post-creator",
+ "raw_url": "https://raw.githubusercontent.com/novemberde/novemberde.github.io/hugo/.claude/skills/blog-post-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

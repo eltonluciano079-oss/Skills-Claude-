@@ -1,0 +1,15 @@
+{
+ "id": "a17a692a-62c6-4e29-9e43-b84aa850a94f",
+ "name": "rlm",
+ "namespace": "@XiaoConstantine/rlm-go/rlm",
+ "author": "XiaoConstantine",
+ "license": "mit",
+ "repo": "XiaoConstantine/rlm-go",
+ "source_url": "https://github.com/XiaoConstantine/rlm-go/tree/main/plugins/rlm/skills/rlm",
+ "raw_url": "https://raw.githubusercontent.com/XiaoConstantine/rlm-go/main/plugins/rlm/skills/rlm/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

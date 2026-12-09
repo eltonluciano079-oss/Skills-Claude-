@@ -1,0 +1,15 @@
+{
+ "id": "ad4de55e-018a-48c7-ae97-640f8bdfe65b",
+ "name": "github",
+ "namespace": "@rjmurillo/ai-agents/github",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

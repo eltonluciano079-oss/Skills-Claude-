@@ -1,0 +1,15 @@
+{
+ "id": "85a93ee6-a99c-4845-8f43-91e3274f9cd8",
+ "name": "publish-review",
+ "namespace": "@kvet/queuert/publish-review",
+ "author": "kvet",
+ "license": "mit",
+ "repo": "kvet/queuert",
+ "source_url": "https://github.com/kvet/queuert/tree/main/.claude/skills/publish-review",
+ "raw_url": "https://raw.githubusercontent.com/kvet/queuert/main/.claude/skills/publish-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

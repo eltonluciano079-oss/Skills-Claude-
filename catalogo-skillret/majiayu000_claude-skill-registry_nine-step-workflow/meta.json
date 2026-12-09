@@ -1,0 +1,15 @@
+{
+ "id": "74c021ee-a2a0-48ab-bfeb-d3fa5566d1f7",
+ "name": "nine-step-workflow",
+ "namespace": "@majiayu000/claude-skill-registry/nine-step-workflow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/nine-step-workflow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/nine-step-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

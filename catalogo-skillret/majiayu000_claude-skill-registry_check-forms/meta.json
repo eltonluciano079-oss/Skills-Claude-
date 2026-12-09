@@ -1,0 +1,15 @@
+{
+ "id": "b5fbf9ae-77cd-4fde-b84e-5163954a12be",
+ "name": "check-forms",
+ "namespace": "@majiayu000/claude-skill-registry/check-forms",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/check-forms",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/check-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

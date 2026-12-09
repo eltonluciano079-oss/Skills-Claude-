@@ -1,0 +1,15 @@
+{
+ "id": "dea138c4-1707-4081-8a14-ffc3b1e273f2",
+ "name": "llm-call-tracing",
+ "namespace": "@nexus-labs-automation/agent-observability/llm-call-tracing",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/llm-call-tracing",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/llm-call-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

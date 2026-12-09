@@ -1,0 +1,15 @@
+{
+ "id": "c5a73c78-76ed-429e-8bea-cd97d01323a7",
+ "name": "jira:commit",
+ "namespace": "@Lobbi-Docs/claude/jira-commit",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/jira-commit",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/jira-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bdf65ccc-ab2f-4bda-a35a-2481f72cf29d",
+ "name": "security-compliance",
+ "namespace": "@RicherTunes/Lidarr.Plugin.Common/security-compliance",
+ "author": "RicherTunes",
+ "license": "mit",
+ "repo": "RicherTunes/Lidarr.Plugin.Common",
+ "source_url": "https://github.com/RicherTunes/Lidarr.Plugin.Common/tree/main/.claude/skills/security-compliance",
+ "raw_url": "https://raw.githubusercontent.com/RicherTunes/Lidarr.Plugin.Common/main/.claude/skills/security-compliance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

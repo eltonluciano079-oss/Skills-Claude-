@@ -1,0 +1,15 @@
+{
+ "id": "c758bd53-dd63-4ca3-836c-78db34cc6903",
+ "name": "messages",
+ "namespace": "@githubnext/gh-aw/messages",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/messages",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/messages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

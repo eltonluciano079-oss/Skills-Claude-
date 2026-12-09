@@ -1,0 +1,15 @@
+{
+ "id": "274e4e66-db55-4cb8-872d-39ca7b141652",
+ "name": "hooks-development",
+ "namespace": "@terrylica/cc-skills/hooks-development",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/itp-hooks/skills/hooks-development",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/itp-hooks/skills/hooks-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

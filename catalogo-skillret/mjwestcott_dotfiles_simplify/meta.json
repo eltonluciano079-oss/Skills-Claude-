@@ -1,0 +1,15 @@
+{
+ "id": "2fa399e7-fe69-486f-8036-9b1cd0af053e",
+ "name": "simplify",
+ "namespace": "@mjwestcott/dotfiles/simplify",
+ "author": "mjwestcott",
+ "license": "mit",
+ "repo": "mjwestcott/dotfiles",
+ "source_url": "https://github.com/mjwestcott/dotfiles/tree/master/claude/skills/simplify",
+ "raw_url": "https://raw.githubusercontent.com/mjwestcott/dotfiles/master/claude/skills/simplify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

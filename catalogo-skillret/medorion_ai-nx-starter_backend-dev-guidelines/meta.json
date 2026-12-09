@@ -1,0 +1,15 @@
+{
+ "id": "a2d07763-111c-49e1-98ac-ba706887e5a6",
+ "name": "backend-dev-guidelines",
+ "namespace": "@medorion/ai-nx-starter/backend-dev-guidelines",
+ "author": "medorion",
+ "license": "mit",
+ "repo": "medorion/ai-nx-starter",
+ "source_url": "https://github.com/medorion/ai-nx-starter/tree/main/.claude/skills/backend-dev-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/medorion/ai-nx-starter/main/.claude/skills/backend-dev-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

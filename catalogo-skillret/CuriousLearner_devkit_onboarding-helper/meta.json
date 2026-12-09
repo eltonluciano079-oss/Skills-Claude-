@@ -1,0 +1,15 @@
+{
+ "id": "e7455ec6-94e5-412a-a1e9-e737822de3b6",
+ "name": "onboarding-helper",
+ "namespace": "@CuriousLearner/devkit/onboarding-helper",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/onboarding-helper",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/onboarding-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

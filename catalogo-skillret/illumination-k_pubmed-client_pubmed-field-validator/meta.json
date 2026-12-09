@@ -1,0 +1,15 @@
+{
+ "id": "37305a88-aaad-4b71-ad3e-060d365a39b9",
+ "name": "pubmed-field-validator",
+ "namespace": "@illumination-k/pubmed-client/pubmed-field-validator",
+ "author": "illumination-k",
+ "license": "mit",
+ "repo": "illumination-k/pubmed-client",
+ "source_url": "https://github.com/illumination-k/pubmed-client/tree/main/.claude/skills/pubmed-field-validator",
+ "raw_url": "https://raw.githubusercontent.com/illumination-k/pubmed-client/main/.claude/skills/pubmed-field-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

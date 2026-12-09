@@ -1,0 +1,15 @@
+{
+ "id": "584d483b-f84c-4ca1-8532-308644f23eed",
+ "name": "Evaluating Paper Relevance",
+ "namespace": "@kthorn/research-superpower/evaluating-paper-relevance",
+ "author": "kthorn",
+ "license": "mit",
+ "repo": "kthorn/research-superpower",
+ "source_url": "https://github.com/kthorn/research-superpower/tree/main/skills/research/evaluating-paper-relevance",
+ "raw_url": "https://raw.githubusercontent.com/kthorn/research-superpower/main/skills/research/evaluating-paper-relevance/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

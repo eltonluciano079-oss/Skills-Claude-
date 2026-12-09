@@ -1,0 +1,15 @@
+{
+ "id": "c6dea727-9ae1-4e62-8214-eeba63a597f0",
+ "name": "content-publisher",
+ "namespace": "@dasalazarr/andes/content-publisher",
+ "author": "dasalazarr",
+ "license": "mit",
+ "repo": "dasalazarr/andes",
+ "source_url": "https://github.com/dasalazarr/andes/tree/main/skills/content-publisher",
+ "raw_url": "https://raw.githubusercontent.com/dasalazarr/andes/main/skills/content-publisher/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "deploy",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0bca2e7c-6478-47fb-80fe-5bc57b4bbf07",
+ "name": "front-end-skill",
+ "namespace": "@0xgeorgemathew/splithub/front-end-skill",
+ "author": "0xgeorgemathew",
+ "license": "mit",
+ "repo": "0xgeorgemathew/splithub",
+ "source_url": "https://github.com/0xgeorgemathew/splithub/tree/main/.claude/skills/front-end-skill",
+ "raw_url": "https://raw.githubusercontent.com/0xgeorgemathew/splithub/main/.claude/skills/front-end-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

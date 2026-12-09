@@ -1,0 +1,15 @@
+{
+ "id": "ae8e5e49-1f79-4406-9920-55c266e28062",
+ "name": "coord-frontend",
+ "namespace": "@majiayu000/claude-skill-registry/coord-frontend",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/coord-frontend",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/coord-frontend/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

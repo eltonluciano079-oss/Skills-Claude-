@@ -1,0 +1,15 @@
+{
+ "id": "9aa0fbf5-fb1a-404e-aa14-d6db04c5354f",
+ "name": "Composition Data Modeling",
+ "namespace": "@majiayu000/claude-skill-registry/composition-data-modeling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/composition-data-modeling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/composition-data-modeling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

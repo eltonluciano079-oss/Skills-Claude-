@@ -1,0 +1,15 @@
+{
+ "id": "4164e891-fce6-4b3a-9ee4-5b9dd217b157",
+ "name": "Five Whys Root Cause Analysis",
+ "namespace": "@tommymorgan/claude-plugins/five-whys-methodology",
+ "author": "tommymorgan",
+ "license": "mit",
+ "repo": "tommymorgan/claude-plugins",
+ "source_url": "https://github.com/tommymorgan/claude-plugins/tree/main/tommymorgan/debugging/skills/five-whys-methodology",
+ "raw_url": "https://raw.githubusercontent.com/tommymorgan/claude-plugins/main/tommymorgan/debugging/skills/five-whys-methodology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7f276364-d8c3-43e7-b72e-d7fd0cee8c3b",
+ "name": "systematic-debugging",
+ "namespace": "@majiayu000/claude-arsenal/systematic-debugging.SKILL.md",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/systematic-debugging.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/systematic-debugging.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

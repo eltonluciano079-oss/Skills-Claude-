@@ -1,0 +1,15 @@
+{
+ "id": "2e0f87e0-58d8-432f-9825-51a867629b24",
+ "name": "atlassian-usage",
+ "namespace": "@dhughes/claude-marketplace/atlassian-usage",
+ "author": "dhughes",
+ "license": "mit",
+ "repo": "dhughes/claude-marketplace",
+ "source_url": "https://github.com/dhughes/claude-marketplace/tree/main/plugins/atlassian-cli/skills/atlassian-usage",
+ "raw_url": "https://raw.githubusercontent.com/dhughes/claude-marketplace/main/plugins/atlassian-cli/skills/atlassian-usage/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

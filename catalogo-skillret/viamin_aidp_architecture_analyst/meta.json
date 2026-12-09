@@ -1,0 +1,15 @@
+{
+ "id": "0e71cb6d-d3a6-4604-9905-a478932ad05f",
+ "name": "Architecture Analyst",
+ "namespace": "@viamin/aidp/architecture_analyst",
+ "author": "viamin",
+ "license": "mit",
+ "repo": "viamin/aidp",
+ "source_url": "https://github.com/viamin/aidp/tree/main/templates/skills/architecture_analyst",
+ "raw_url": "https://raw.githubusercontent.com/viamin/aidp/main/templates/skills/architecture_analyst/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b91eb55c-8059-4920-8cf2-b78103651949",
+ "name": "css-development",
+ "namespace": "@majiayu000/claude-skill-registry/css-development",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/css-development",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/css-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

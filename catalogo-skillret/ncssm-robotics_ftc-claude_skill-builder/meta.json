@@ -1,0 +1,15 @@
+{
+ "id": "dbdf3639-5e94-4e65-b473-94e336df459c",
+ "name": "skill-builder",
+ "namespace": "@ncssm-robotics/ftc-claude/skill-builder",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/.claude/skills/skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/.claude/skills/skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

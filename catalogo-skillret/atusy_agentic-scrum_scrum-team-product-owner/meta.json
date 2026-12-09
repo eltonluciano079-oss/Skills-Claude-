@@ -1,0 +1,15 @@
+{
+ "id": "bbbc6623-e8b1-4071-954d-e6e95d0847ff",
+ "name": "scrum-team-product-owner",
+ "namespace": "@atusy/agentic-scrum/scrum-team-product-owner",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/agentic-scrum",
+ "source_url": "https://github.com/atusy/agentic-scrum/tree/main/claude-plugins/agentic-scrum/skills/scrum-team-product-owner",
+ "raw_url": "https://raw.githubusercontent.com/atusy/agentic-scrum/main/claude-plugins/agentic-scrum/skills/scrum-team-product-owner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0af3bba4-7ea2-48b0-b7e5-8ad885b8c7f4",
+ "name": "feal-linear-cryptanalysis",
+ "namespace": "@majiayu000/claude-skill-registry/feal-linear-cryptanalysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/feal-linear-cryptanalysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/feal-linear-cryptanalysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

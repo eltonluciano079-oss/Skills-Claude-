@@ -1,0 +1,15 @@
+{
+ "id": "1286f771-82f8-41b0-ab2e-ca612e4343c1",
+ "name": "release-check",
+ "namespace": "@coji/durably/release-check",
+ "author": "coji",
+ "license": "mit",
+ "repo": "coji/durably",
+ "source_url": "https://github.com/coji/durably/tree/main/.claude/skills/release-check",
+ "raw_url": "https://raw.githubusercontent.com/coji/durably/main/.claude/skills/release-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "67979be6-1cc3-4f89-84ab-be7933246157",
+ "name": "core-development",
+ "namespace": "@7nohe/figram/core-development",
+ "author": "7nohe",
+ "license": "mit",
+ "repo": "7nohe/figram",
+ "source_url": "https://github.com/7nohe/figram/tree/main/.claude/skills/core-development",
+ "raw_url": "https://raw.githubusercontent.com/7nohe/figram/main/.claude/skills/core-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

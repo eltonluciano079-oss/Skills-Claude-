@@ -1,0 +1,15 @@
+{
+ "id": "a3130f08-1d31-4ea3-893f-bed0e8b90650",
+ "name": "eptr2-api-discovery",
+ "namespace": "@Tideseed/eptr2/eptr2-api-discovery",
+ "author": "Tideseed",
+ "license": "apache-2.0",
+ "repo": "Tideseed/eptr2",
+ "source_url": "https://github.com/Tideseed/eptr2/tree/main/.claude/skills/eptr2-api-discovery",
+ "raw_url": "https://raw.githubusercontent.com/Tideseed/eptr2/main/.claude/skills/eptr2-api-discovery/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7e8797b8-f50c-4809-af45-ef0729a06e0f",
+ "name": "build-fix",
+ "namespace": "@cmwen/min-android-app-template/build-fix",
+ "author": "cmwen",
+ "license": "mit",
+ "repo": "cmwen/min-android-app-template",
+ "source_url": "https://github.com/cmwen/min-android-app-template/tree/main/.github/skills/build-fix",
+ "raw_url": "https://raw.githubusercontent.com/cmwen/min-android-app-template/main/.github/skills/build-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

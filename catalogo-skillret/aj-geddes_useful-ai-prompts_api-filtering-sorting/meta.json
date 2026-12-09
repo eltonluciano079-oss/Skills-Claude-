@@ -1,0 +1,15 @@
+{
+ "id": "715686ba-1e5f-4923-acbf-86c62dddd7c8",
+ "name": "api-filtering-sorting",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-filtering-sorting",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-filtering-sorting",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-filtering-sorting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2f5fb3fc-3e9f-4962-88fc-1912204823a7",
+ "name": "cass-search",
+ "namespace": "@eaasxt/Farmhand/cass-search",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/cass-search",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/cass-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

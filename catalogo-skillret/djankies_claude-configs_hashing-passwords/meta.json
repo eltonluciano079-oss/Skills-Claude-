@@ -1,0 +1,15 @@
+{
+ "id": "09eae4d0-a7d3-4bb4-89dc-5e90c18d2dc5",
+ "name": "hashing-passwords",
+ "namespace": "@djankies/claude-configs/hashing-passwords",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/hashing-passwords",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/hashing-passwords/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

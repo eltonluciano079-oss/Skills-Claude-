@@ -1,0 +1,15 @@
+{
+ "id": "d989122d-d223-4b04-8efa-5eea6a306845",
+ "name": "accessibility-auditing",
+ "namespace": "@majiayu000/claude-skill-registry/accessibility-auditing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/accessibility-auditing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/accessibility-auditing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

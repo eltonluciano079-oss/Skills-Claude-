@@ -1,0 +1,15 @@
+{
+ "id": "582e12a7-d004-4bdd-9c0b-9d8c7e40f310",
+ "name": "axiom-ios-graphics",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-graphics",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-graphics",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-graphics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

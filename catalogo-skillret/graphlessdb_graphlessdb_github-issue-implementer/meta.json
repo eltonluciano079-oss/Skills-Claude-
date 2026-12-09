@@ -1,0 +1,15 @@
+{
+ "id": "1674c794-f6b3-48dc-82fa-57565f539e7c",
+ "name": "github-issue-implementer",
+ "namespace": "@graphlessdb/graphlessdb/github-issue-implementer",
+ "author": "graphlessdb",
+ "license": "mit",
+ "repo": "graphlessdb/graphlessdb",
+ "source_url": "https://github.com/graphlessdb/graphlessdb/tree/main/.claude/skills/github-issue-implementer",
+ "raw_url": "https://raw.githubusercontent.com/graphlessdb/graphlessdb/main/.claude/skills/github-issue-implementer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

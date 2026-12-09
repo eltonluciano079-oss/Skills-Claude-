@@ -1,0 +1,15 @@
+{
+ "id": "d7533c49-d3ab-4468-a0b1-6cac531a296d",
+ "name": "pli-migration-analyzer",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/pli-migration-analyzer",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/pli-migration-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/pli-migration-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

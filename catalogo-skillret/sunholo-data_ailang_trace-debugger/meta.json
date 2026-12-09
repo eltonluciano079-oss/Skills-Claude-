@@ -1,0 +1,15 @@
+{
+ "id": "410d62fc-7dab-4ae7-b62e-e0f308a33ef1",
+ "name": "Trace Debugger",
+ "namespace": "@sunholo-data/ailang/trace-debugger",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/trace-debugger",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/trace-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

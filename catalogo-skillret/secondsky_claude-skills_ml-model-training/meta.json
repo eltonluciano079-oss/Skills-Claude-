@@ -1,0 +1,15 @@
+{
+ "id": "3a46d491-c6b7-4d72-bee8-a408c60865a1",
+ "name": "ml-model-training",
+ "namespace": "@secondsky/claude-skills/ml-model-training",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/ml-model-training/skills/ml-model-training",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/ml-model-training/skills/ml-model-training/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

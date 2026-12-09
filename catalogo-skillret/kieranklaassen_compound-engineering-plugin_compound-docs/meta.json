@@ -1,0 +1,15 @@
+{
+ "id": "94c9e7a5-5f2b-4c70-aaf0-5bcb9a07d969",
+ "name": "compound-docs",
+ "namespace": "@kieranklaassen/compound-engineering-plugin/compound-docs",
+ "author": "kieranklaassen",
+ "license": "mit",
+ "repo": "kieranklaassen/compound-engineering-plugin",
+ "source_url": "https://github.com/kieranklaassen/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/compound-docs",
+ "raw_url": "https://raw.githubusercontent.com/kieranklaassen/compound-engineering-plugin/main/plugins/compound-engineering/skills/compound-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

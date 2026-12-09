@@ -1,0 +1,15 @@
+{
+ "id": "d3749a3d-d6dd-4c41-baae-20acdfb7214a",
+ "name": "shareplay-developer",
+ "namespace": "@tomkrikorian/visionOSAgents/shareplay-developer",
+ "author": "tomkrikorian",
+ "license": "mit",
+ "repo": "tomkrikorian/visionOSAgents",
+ "source_url": "https://github.com/tomkrikorian/visionOSAgents/tree/main/skills/shareplay-developer",
+ "raw_url": "https://raw.githubusercontent.com/tomkrikorian/visionOSAgents/main/skills/shareplay-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

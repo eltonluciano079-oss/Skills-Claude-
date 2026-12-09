@@ -1,0 +1,15 @@
+{
+ "id": "2bd90de4-75c9-426b-aa6f-6171e1995676",
+ "name": "comment",
+ "namespace": "@methuz/methuz-claude-marketplace/comment",
+ "author": "methuz",
+ "license": "mit",
+ "repo": "methuz/methuz-claude-marketplace",
+ "source_url": "https://github.com/methuz/methuz-claude-marketplace/tree/main/plugins/clickup-workflow/skills/comment",
+ "raw_url": "https://raw.githubusercontent.com/methuz/methuz-claude-marketplace/main/plugins/clickup-workflow/skills/comment/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

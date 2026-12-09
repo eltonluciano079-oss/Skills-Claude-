@@ -1,0 +1,15 @@
+{
+ "id": "28ad11ca-21f6-4d66-9f44-025571ce4670",
+ "name": "scientific-slides",
+ "namespace": "@K-Dense-AI/claude-scientific-writer/scientific-slides",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-writer",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-writer/tree/main/scientific_writer/.claude/skills/scientific-slides",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-writer/main/scientific_writer/.claude/skills/scientific-slides/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

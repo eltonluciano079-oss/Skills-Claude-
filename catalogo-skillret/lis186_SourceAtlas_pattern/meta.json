@@ -1,0 +1,15 @@
+{
+ "id": "7b0f668c-dbaa-447c-ab25-d3cd0cf2070d",
+ "name": "pattern",
+ "namespace": "@lis186/SourceAtlas/pattern",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/commands/pattern",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/commands/pattern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

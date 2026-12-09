@@ -1,0 +1,15 @@
+{
+ "id": "a76fe23f-de98-4557-bd9b-f162d1f77fb3",
+ "name": "axiom-objc-block-retain-cycles",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-objc-block-retain-cycles",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-objc-block-retain-cycles",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-objc-block-retain-cycles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

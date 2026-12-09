@@ -1,0 +1,15 @@
+{
+ "id": "34c7108c-c521-4f7b-a3e3-14d0ac82ebef",
+ "name": "gemini-visual",
+ "namespace": "@ckorhonen/claude-skills/gemini-visual",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/gemini-visual",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/gemini-visual/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

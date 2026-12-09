@@ -1,0 +1,15 @@
+{
+ "id": "0aabb3d6-0454-4e5f-9fdc-33c572621698",
+ "name": "git-worktree-manager",
+ "namespace": "@gar-ai/mallorn/git-worktree-manager",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/git-worktree-manager",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/git-worktree-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

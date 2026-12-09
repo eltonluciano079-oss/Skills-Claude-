@@ -1,0 +1,15 @@
+{
+ "id": "d3e6f505-dd24-4298-9531-12e63cabfeb2",
+ "name": "spring-boot-application",
+ "namespace": "@aj-geddes/useful-ai-prompts/spring-boot-application",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/spring-boot-application",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/spring-boot-application/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

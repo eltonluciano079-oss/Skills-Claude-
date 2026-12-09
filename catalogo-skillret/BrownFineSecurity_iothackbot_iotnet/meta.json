@@ -1,0 +1,15 @@
+{
+ "id": "8d2222b0-b7a0-45b8-83fc-31dee600f576",
+ "name": "iotnet",
+ "namespace": "@BrownFineSecurity/iothackbot/iotnet",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/iotnet",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/iotnet/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f744b854-fc9d-4d7e-b453-90162eb5083a",
+ "name": "report-bug",
+ "namespace": "@newpush/coach/report-bug",
+ "author": "newpush",
+ "license": "apache-2.0",
+ "repo": "newpush/coach",
+ "source_url": "https://github.com/newpush/coach/tree/master/.claude/skills/report-bug",
+ "raw_url": "https://raw.githubusercontent.com/newpush/coach/master/.claude/skills/report-bug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

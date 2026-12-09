@@ -1,0 +1,15 @@
+{
+ "id": "015a54f8-c466-4b62-96d6-2ab50e659fa8",
+ "name": "shadcn-ui",
+ "namespace": "@google-labs-code/stitch-skills/shadcn-ui",
+ "author": "google-labs-code",
+ "license": "apache-2.0",
+ "repo": "google-labs-code/stitch-skills",
+ "source_url": "https://github.com/google-labs-code/stitch-skills/tree/main/skills/shadcn-ui",
+ "raw_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/skills/shadcn-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

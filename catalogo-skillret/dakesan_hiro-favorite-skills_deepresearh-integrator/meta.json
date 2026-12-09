@@ -1,0 +1,15 @@
+{
+ "id": "6906b44a-29f5-42aa-bd66-1c76f3accdd9",
+ "name": "deepresearch-integrator",
+ "namespace": "@dakesan/hiro-favorite-skills/deepresearh-integrator",
+ "author": "dakesan",
+ "license": "apache-2.0",
+ "repo": "dakesan/hiro-favorite-skills",
+ "source_url": "https://github.com/dakesan/hiro-favorite-skills/tree/main/skills/deepresearh-integrator",
+ "raw_url": "https://raw.githubusercontent.com/dakesan/hiro-favorite-skills/main/skills/deepresearh-integrator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

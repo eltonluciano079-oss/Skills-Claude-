@@ -1,0 +1,15 @@
+{
+ "id": "3fa7c2ac-78c9-40f7-bea9-2d77dcc9bff4",
+ "name": "grant-application-setup",
+ "namespace": "@majiayu000/claude-skill-registry/grant-application-setup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/grant-application-setup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/grant-application-setup/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

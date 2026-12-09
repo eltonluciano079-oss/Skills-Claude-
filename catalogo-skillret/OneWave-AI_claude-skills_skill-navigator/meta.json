@@ -1,0 +1,15 @@
+{
+ "id": "98dd0295-87c2-4534-9372-be034b040d7d",
+ "name": "skill-navigator",
+ "namespace": "@OneWave-AI/claude-skills/skill-navigator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/skill-navigator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/skill-navigator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

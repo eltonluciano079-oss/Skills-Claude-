@@ -1,0 +1,15 @@
+{
+ "id": "bbdb6bf0-917e-4dd7-8ced-c27ca8676fb0",
+ "name": "tech-report",
+ "namespace": "@michaeldubu/Nexus-Code-CLI/tech_report",
+ "author": "michaeldubu",
+ "license": "mit",
+ "repo": "michaeldubu/Nexus-Code-CLI",
+ "source_url": "https://github.com/michaeldubu/Nexus-Code-CLI/tree/main/src/skills/tech_report",
+ "raw_url": "https://raw.githubusercontent.com/michaeldubu/Nexus-Code-CLI/main/src/skills/tech_report/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

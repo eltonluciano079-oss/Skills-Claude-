@@ -1,0 +1,15 @@
+{
+ "id": "d6cd2276-8bf8-4342-a7ee-baced66cf4cb",
+ "name": "github-pr-creation",
+ "namespace": "@fvadicamo/dev-agent-skills/github-pr-creation",
+ "author": "fvadicamo",
+ "license": "mit",
+ "repo": "fvadicamo/dev-agent-skills",
+ "source_url": "https://github.com/fvadicamo/dev-agent-skills/tree/main/skills/github-pr-creation",
+ "raw_url": "https://raw.githubusercontent.com/fvadicamo/dev-agent-skills/main/skills/github-pr-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9d7f13ba-ff4e-475e-9c51-b266e96f5667",
+ "name": "git-commit",
+ "namespace": "@tnez/docent/git-commit",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/docent",
+ "source_url": "https://github.com/tnez/docent/tree/main/skills/git/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/tnez/docent/main/skills/git/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

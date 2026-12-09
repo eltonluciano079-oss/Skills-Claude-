@@ -1,0 +1,15 @@
+{
+ "id": "6c539de4-7324-4dad-9678-f1f6e7af6e5a",
+ "name": "skill-aws-bedrock-cost-tool",
+ "namespace": "@dnvriend/aws-bedrock-cost-tool/aws-bedrock-cost-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/aws-bedrock-cost-tool",
+ "source_url": "https://github.com/dnvriend/aws-bedrock-cost-tool/tree/main/plugins/aws-bedrock-cost-tool/skills/aws-bedrock-cost-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/aws-bedrock-cost-tool/main/plugins/aws-bedrock-cost-tool/skills/aws-bedrock-cost-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

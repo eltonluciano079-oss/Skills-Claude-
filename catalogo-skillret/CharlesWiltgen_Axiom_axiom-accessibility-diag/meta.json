@@ -1,0 +1,15 @@
+{
+ "id": "d7134424-0769-4642-bf2d-788db8e0bf2f",
+ "name": "axiom-accessibility-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-accessibility-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-accessibility-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-accessibility-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

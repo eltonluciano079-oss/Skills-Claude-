@@ -1,0 +1,15 @@
+{
+ "id": "ba27624c-8b88-4424-aa5a-25ef443a9fb4",
+ "name": "claude-context-manager",
+ "namespace": "@majiayu000/claude-skill-registry/claude-context-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/claude-context-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/claude-context-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

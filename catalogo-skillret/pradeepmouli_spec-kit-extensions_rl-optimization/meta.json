@@ -1,0 +1,15 @@
+{
+ "id": "9dd887d9-6903-451c-87ab-689052c81bdd",
+ "name": "rl-optimization",
+ "namespace": "@pradeepmouli/spec-kit-extensions/rl-optimization",
+ "author": "pradeepmouli",
+ "license": "mit",
+ "repo": "pradeepmouli/spec-kit-extensions",
+ "source_url": "https://github.com/pradeepmouli/spec-kit-extensions/tree/main/.claude/skills/rl-optimization",
+ "raw_url": "https://raw.githubusercontent.com/pradeepmouli/spec-kit-extensions/main/.claude/skills/rl-optimization/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

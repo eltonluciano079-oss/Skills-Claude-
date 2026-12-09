@@ -1,0 +1,15 @@
+{
+ "id": "2ae7c258-cf4c-4e9d-9e07-a3187ad496b1",
+ "name": "Implement Custom D3 Question",
+ "namespace": "@majiayu000/claude-skill-registry/implement-custom-d3-question",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/implement-custom-d3-question",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/implement-custom-d3-question/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

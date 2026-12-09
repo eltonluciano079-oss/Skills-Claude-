@@ -1,0 +1,15 @@
+{
+ "id": "e7d18110-0d87-44d9-9bb5-5ab5fe0af00a",
+ "name": "multiplayer-building",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/multiplayer-building",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/multiplayer-building",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/multiplayer-building/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

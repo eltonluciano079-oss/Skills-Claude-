@@ -1,0 +1,15 @@
+{
+ "id": "6c94ccc6-58f4-44d3-9aa6-9dab014f2e39",
+ "name": "linear-sop",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/linear-sop",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.gemini/skills/linear-sop",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.gemini/skills/linear-sop/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

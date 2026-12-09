@@ -1,0 +1,15 @@
+{
+ "id": "1164f3f2-93ea-488c-af84-2974f80b4077",
+ "name": "spec-vibe",
+ "namespace": "@jagreehal/baldrick/spec-vibe",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/baldrick",
+ "source_url": "https://github.com/jagreehal/baldrick/tree/main/skills/spec-vibe",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/baldrick/main/skills/spec-vibe/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "19506a56-0c59-4d02-8448-9823753e4f63",
+ "name": "cell-free-expression",
+ "namespace": "@adaptyvbio/protein-design-skills/cell-free-expression",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/cell-free-expression",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/cell-free-expression/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

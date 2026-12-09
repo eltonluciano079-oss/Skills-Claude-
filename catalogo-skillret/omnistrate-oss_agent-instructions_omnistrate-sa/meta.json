@@ -1,0 +1,15 @@
+{
+ "id": "cd7586a6-51b4-45e3-9e59-40b9055a54c1",
+ "name": "Omnistrate Solutions Architect",
+ "namespace": "@omnistrate-oss/agent-instructions/omnistrate-sa",
+ "author": "omnistrate-oss",
+ "license": "mit",
+ "repo": "omnistrate-oss/agent-instructions",
+ "source_url": "https://github.com/omnistrate-oss/agent-instructions/tree/main/skills/omnistrate-sa",
+ "raw_url": "https://raw.githubusercontent.com/omnistrate-oss/agent-instructions/main/skills/omnistrate-sa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "660a7530-f043-4e69-8812-3fbac0905a92",
+ "name": "mermaid-visualizer",
+ "namespace": "@axtonliu/axton-obsidian-visual-skills/mermaid-visualizer",
+ "author": "axtonliu",
+ "license": "mit",
+ "repo": "axtonliu/axton-obsidian-visual-skills",
+ "source_url": "https://github.com/axtonliu/axton-obsidian-visual-skills/tree/main/mermaid-visualizer",
+ "raw_url": "https://raw.githubusercontent.com/axtonliu/axton-obsidian-visual-skills/main/mermaid-visualizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

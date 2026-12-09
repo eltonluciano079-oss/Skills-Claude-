@@ -1,0 +1,15 @@
+{
+ "id": "504557ac-2ab8-448f-8ab7-89bbfefbfa98",
+ "name": "laravel-services",
+ "namespace": "@leeovery/claude-laravel/laravel-services",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-services",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-services/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

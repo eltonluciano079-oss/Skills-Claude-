@@ -1,0 +1,15 @@
+{
+ "id": "cb0c9a65-0cde-4b5d-a034-696bbc1ef701",
+ "name": "freshdesk-api",
+ "namespace": "@ckorhonen/claude-skills/freshdesk-api",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/freshdesk-api",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/freshdesk-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

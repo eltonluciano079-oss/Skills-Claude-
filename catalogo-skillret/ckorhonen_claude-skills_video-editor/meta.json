@@ -1,0 +1,15 @@
+{
+ "id": "e6607935-d048-4050-93f1-88ec59e49ebf",
+ "name": "video-editor",
+ "namespace": "@ckorhonen/claude-skills/video-editor",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/video-editor",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/video-editor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

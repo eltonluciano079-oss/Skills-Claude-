@@ -1,0 +1,15 @@
+{
+ "id": "fc18d5cf-5763-4061-a2b4-a5baadc7757f",
+ "name": "bewirtungsbeleg",
+ "namespace": "@skorfmann/company-skills/bewirtungsbeleg",
+ "author": "skorfmann",
+ "license": "mit",
+ "repo": "skorfmann/company-skills",
+ "source_url": "https://github.com/skorfmann/company-skills/tree/main/skills/bewirtungsbeleg",
+ "raw_url": "https://raw.githubusercontent.com/skorfmann/company-skills/main/skills/bewirtungsbeleg/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a4fe17ab-5b27-4c37-8e04-8f1b7f404816",
+ "name": "coding-conventions",
+ "namespace": "@majiayu000/claude-skill-registry/coding-conventions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/coding-conventions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/coding-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

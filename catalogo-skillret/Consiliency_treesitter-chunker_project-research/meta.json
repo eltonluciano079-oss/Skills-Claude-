@@ -1,0 +1,15 @@
+{
+ "id": "c6245c97-4f41-4b4b-98bf-026a803b1992",
+ "name": "{project}-research",
+ "namespace": "@Consiliency/treesitter-chunker/project-research",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/stack-analyzer/templates/project-research",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/stack-analyzer/templates/project-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

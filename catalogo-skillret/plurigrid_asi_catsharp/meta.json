@@ -1,0 +1,15 @@
+{
+ "id": "fe2c9688-254e-4659-a511-18cc9c694417",
+ "name": "catsharp",
+ "namespace": "@plurigrid/asi/catsharp",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/catsharp",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/catsharp/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

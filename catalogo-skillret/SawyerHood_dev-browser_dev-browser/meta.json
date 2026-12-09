@@ -1,0 +1,15 @@
+{
+ "id": "fc8dbb6e-ea31-4465-94f3-2e476aec0696",
+ "name": "dev-browser",
+ "namespace": "@SawyerHood/dev-browser/dev-browser",
+ "author": "SawyerHood",
+ "license": "mit",
+ "repo": "SawyerHood/dev-browser",
+ "source_url": "https://github.com/SawyerHood/dev-browser/tree/main/skills/dev-browser",
+ "raw_url": "https://raw.githubusercontent.com/SawyerHood/dev-browser/main/skills/dev-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "testing_qa"
+}

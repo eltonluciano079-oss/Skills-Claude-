@@ -1,0 +1,15 @@
+{
+ "id": "dcdbcc2f-24aa-4af0-8795-8516c8fb3556",
+ "name": "add-icon",
+ "namespace": "@arto-app/Arto/add-icon",
+ "author": "arto-app",
+ "license": "mit",
+ "repo": "arto-app/Arto",
+ "source_url": "https://github.com/arto-app/Arto/tree/main/.claude/skills/add-icon",
+ "raw_url": "https://raw.githubusercontent.com/arto-app/Arto/main/.claude/skills/add-icon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

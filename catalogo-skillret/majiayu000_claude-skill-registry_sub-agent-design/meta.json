@@ -1,0 +1,15 @@
+{
+ "id": "6dc2f855-1fb5-498b-8a1a-0378532f5bd8",
+ "name": "sub-agent-design",
+ "namespace": "@majiayu000/claude-skill-registry/sub-agent-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/sub-agent-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/sub-agent-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

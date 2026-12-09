@@ -1,0 +1,15 @@
+{
+ "id": "7c8552bf-7f12-445a-b2b5-c446368fe1e3",
+ "name": "community-ops",
+ "namespace": "@gtmagents/gtm-agents/community-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/community-orchestration/skills/community-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/community-orchestration/skills/community-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

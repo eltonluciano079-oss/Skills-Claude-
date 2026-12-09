@@ -1,0 +1,15 @@
+{
+ "id": "34c10f92-701c-4b9b-8262-cabb41599197",
+ "name": "similarity-led",
+ "namespace": "@Cantara/lib-electronic-components/similarity-led",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/similarity-led",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/similarity-led/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

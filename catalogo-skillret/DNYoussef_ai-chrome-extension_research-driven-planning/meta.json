@@ -1,0 +1,15 @@
+{
+ "id": "6aab8413-4f57-443c-a985-dc6555ac3779",
+ "name": "research-driven-planning",
+ "namespace": "@DNYoussef/ai-chrome-extension/research-driven-planning",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/research-driven-planning",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/research-driven-planning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

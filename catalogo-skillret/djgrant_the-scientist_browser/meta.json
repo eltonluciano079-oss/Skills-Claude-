@@ -1,0 +1,15 @@
+{
+ "id": "ed7ee256-8632-43ab-9a8d-ccd9e4d9e218",
+ "name": "browser",
+ "namespace": "@djgrant/the-scientist/browser",
+ "author": "djgrant",
+ "license": "mit",
+ "repo": "djgrant/the-scientist",
+ "source_url": "https://github.com/djgrant/the-scientist/tree/main/skill/browser",
+ "raw_url": "https://raw.githubusercontent.com/djgrant/the-scientist/main/skill/browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

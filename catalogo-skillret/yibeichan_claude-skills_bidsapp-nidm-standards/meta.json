@@ -1,0 +1,15 @@
+{
+ "id": "3cce5c97-c64e-4b85-bef2-3dee71eab0d1",
+ "name": "bidsapp-nidm-standards",
+ "namespace": "@yibeichan/claude-skills/bidsapp-nidm-standards",
+ "author": "yibeichan",
+ "license": "mit",
+ "repo": "yibeichan/claude-skills",
+ "source_url": "https://github.com/yibeichan/claude-skills/tree/main/skills/bidsapp-nidm-standards",
+ "raw_url": "https://raw.githubusercontent.com/yibeichan/claude-skills/main/skills/bidsapp-nidm-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

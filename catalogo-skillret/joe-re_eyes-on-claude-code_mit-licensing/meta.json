@@ -1,0 +1,15 @@
+{
+ "id": "4f8b62fb-b870-4e6e-8267-749d7b6f5481",
+ "name": "mit-licensing",
+ "namespace": "@joe-re/eyes-on-claude-code/mit-licensing",
+ "author": "joe-re",
+ "license": "mit",
+ "repo": "joe-re/eyes-on-claude-code",
+ "source_url": "https://github.com/joe-re/eyes-on-claude-code/tree/main/.claude/skills/mit-licensing",
+ "raw_url": "https://raw.githubusercontent.com/joe-re/eyes-on-claude-code/main/.claude/skills/mit-licensing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d1b596eb-f1f2-48b2-854d-aed238193cd2",
+ "name": "tab-indented-skill",
+ "namespace": "@recca0120/skills-refactor/Skill_E",
+ "author": "recca0120",
+ "license": "mit",
+ "repo": "recca0120/skills-refactor",
+ "source_url": "https://github.com/recca0120/skills-refactor/tree/main/examples/sample-skills/Skill_E",
+ "raw_url": "https://raw.githubusercontent.com/recca0120/skills-refactor/main/examples/sample-skills/Skill_E/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

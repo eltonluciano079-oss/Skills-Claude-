@@ -1,0 +1,15 @@
+{
+ "id": "5dc42690-358b-4d8c-8f41-de6cd79fd50c",
+ "name": "postgres",
+ "namespace": "@sanjay3290/ai-skills/postgres",
+ "author": "sanjay3290",
+ "license": "apache-2.0",
+ "repo": "sanjay3290/ai-skills",
+ "source_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres",
+ "raw_url": "https://raw.githubusercontent.com/sanjay3290/ai-skills/main/skills/postgres/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "32420d0e-c27d-4ae4-ac8f-4c189099ec52",
+ "name": "documentation-generation",
+ "namespace": "@j0KZ/mcp-agents/documentation-generation",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/documentation-generation",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/documentation-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

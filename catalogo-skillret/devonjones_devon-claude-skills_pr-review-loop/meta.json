@@ -1,0 +1,15 @@
+{
+ "id": "8c1efa3a-1e66-462c-85c4-c6c62e7d64fd",
+ "name": "pr-review-loop",
+ "namespace": "@devonjones/devon-claude-skills/pr-review-loop",
+ "author": "devonjones",
+ "license": "mit",
+ "repo": "devonjones/devon-claude-skills",
+ "source_url": "https://github.com/devonjones/devon-claude-skills/tree/main/plugins/pr-review-loop/skills/pr-review-loop",
+ "raw_url": "https://raw.githubusercontent.com/devonjones/devon-claude-skills/main/plugins/pr-review-loop/skills/pr-review-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

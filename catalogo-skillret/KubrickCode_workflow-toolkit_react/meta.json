@@ -1,0 +1,15 @@
+{
+ "id": "0a184ea2-177a-46ad-9d5b-f292ab1ddf44",
+ "name": "react",
+ "namespace": "@KubrickCode/workflow-toolkit/react",
+ "author": "KubrickCode",
+ "license": "mit",
+ "repo": "KubrickCode/workflow-toolkit",
+ "source_url": "https://github.com/KubrickCode/workflow-toolkit/tree/main/.claude/skills/react",
+ "raw_url": "https://raw.githubusercontent.com/KubrickCode/workflow-toolkit/main/.claude/skills/react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

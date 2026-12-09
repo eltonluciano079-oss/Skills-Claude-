@@ -1,0 +1,15 @@
+{
+ "id": "90574ead-d8aa-46c3-85da-454b09cff71e",
+ "name": "query-builder",
+ "namespace": "@clidey/whodb/query-builder",
+ "author": "clidey",
+ "license": "apache-2.0",
+ "repo": "clidey/whodb",
+ "source_url": "https://github.com/clidey/whodb/tree/main/cli/external-plugin/whodb/skills/query-builder",
+ "raw_url": "https://raw.githubusercontent.com/clidey/whodb/main/cli/external-plugin/whodb/skills/query-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

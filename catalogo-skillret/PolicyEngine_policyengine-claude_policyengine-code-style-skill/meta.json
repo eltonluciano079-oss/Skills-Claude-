@@ -1,0 +1,15 @@
+{
+ "id": "459414c4-8a3a-4b2e-9fd7-9fcaa7cb39db",
+ "name": "policyengine-code-style",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-code-style-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/technical-patterns/policyengine-code-style-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/technical-patterns/policyengine-code-style-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

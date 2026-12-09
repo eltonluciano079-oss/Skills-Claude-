@@ -1,0 +1,15 @@
+{
+ "id": "53361733-2b96-4ac1-a556-5820f2044730",
+ "name": "git-workflow",
+ "namespace": "@eco2-team/backend/git-workflow",
+ "author": "eco2-team",
+ "license": "mit",
+ "repo": "eco2-team/backend",
+ "source_url": "https://github.com/eco2-team/backend/tree/develop/.claude/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/eco2-team/backend/develop/.claude/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

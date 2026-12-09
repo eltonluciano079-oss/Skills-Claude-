@@ -1,0 +1,15 @@
+{
+ "id": "b0228940-5036-487e-8058-a45fb7c0d928",
+ "name": "seed-data-generator",
+ "namespace": "@CuriousLearner/devkit/seed-data-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/seed-data-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/seed-data-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "database"
+}

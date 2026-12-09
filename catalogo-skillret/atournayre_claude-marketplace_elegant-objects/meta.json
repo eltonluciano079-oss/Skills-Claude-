@@ -1,0 +1,15 @@
+{
+ "id": "5c99336a-4fa1-40dd-976c-f328e4e104dc",
+ "name": "elegant-objects",
+ "namespace": "@atournayre/claude-marketplace/elegant-objects",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/qa/skills/elegant-objects",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/qa/skills/elegant-objects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

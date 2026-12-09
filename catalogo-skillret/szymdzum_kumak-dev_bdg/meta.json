@@ -1,0 +1,15 @@
+{
+ "id": "800babf0-94f1-41f8-aea5-4083e63ddce1",
+ "name": "bdg-browser-debug",
+ "namespace": "@szymdzum/kumak-dev/bdg",
+ "author": "szymdzum",
+ "license": "mit",
+ "repo": "szymdzum/kumak-dev",
+ "source_url": "https://github.com/szymdzum/kumak-dev/tree/main/.claude/skills/bdg",
+ "raw_url": "https://raw.githubusercontent.com/szymdzum/kumak-dev/main/.claude/skills/bdg/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

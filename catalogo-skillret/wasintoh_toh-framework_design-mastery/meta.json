@@ -1,0 +1,15 @@
+{
+ "id": "98be7a52-b97f-4223-ab87-f813e02574ee",
+ "name": "design-mastery",
+ "namespace": "@wasintoh/toh-framework/design-mastery",
+ "author": "wasintoh",
+ "license": "mit",
+ "repo": "wasintoh/toh-framework",
+ "source_url": "https://github.com/wasintoh/toh-framework/tree/main/src/skills/design-mastery",
+ "raw_url": "https://raw.githubusercontent.com/wasintoh/toh-framework/main/src/skills/design-mastery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

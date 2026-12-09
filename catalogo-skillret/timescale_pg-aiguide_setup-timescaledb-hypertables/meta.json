@@ -1,0 +1,15 @@
+{
+ "id": "668efec9-60de-46c1-a790-aed6edc9c3a8",
+ "name": "setup-timescaledb-hypertables",
+ "namespace": "@timescale/pg-aiguide/setup-timescaledb-hypertables",
+ "author": "timescale",
+ "license": "apache-2.0",
+ "repo": "timescale/pg-aiguide",
+ "source_url": "https://github.com/timescale/pg-aiguide/tree/main/skills/setup-timescaledb-hypertables",
+ "raw_url": "https://raw.githubusercontent.com/timescale/pg-aiguide/main/skills/setup-timescaledb-hypertables/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

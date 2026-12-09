@@ -1,0 +1,15 @@
+{
+ "id": "b5cc715e-2056-41bf-a94d-afea289cb1fb",
+ "name": "build-tui-view",
+ "namespace": "@hatchet-dev/hatchet/build-tui-view",
+ "author": "hatchet-dev",
+ "license": "mit",
+ "repo": "hatchet-dev/hatchet",
+ "source_url": "https://github.com/hatchet-dev/hatchet/tree/main/.claude/skills/build-tui-view",
+ "raw_url": "https://raw.githubusercontent.com/hatchet-dev/hatchet/main/.claude/skills/build-tui-view/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ee4ece7f-ccaa-4041-b17e-f1d69ff40f32",
+ "name": "firebase",
+ "namespace": "@alinaqi/claude-bootstrap/firebase",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/firebase",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/firebase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

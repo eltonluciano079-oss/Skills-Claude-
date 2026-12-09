@@ -1,0 +1,15 @@
+{
+ "id": "56e29181-f242-42b6-bb35-022c7af2d326",
+ "name": "codebase-context",
+ "namespace": "@jsegov/shipspec-claude-code-plugin/codebase-context",
+ "author": "jsegov",
+ "license": "mit",
+ "repo": "jsegov/shipspec-claude-code-plugin",
+ "source_url": "https://github.com/jsegov/shipspec-claude-code-plugin/tree/main/skills/codebase-context",
+ "raw_url": "https://raw.githubusercontent.com/jsegov/shipspec-claude-code-plugin/main/skills/codebase-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

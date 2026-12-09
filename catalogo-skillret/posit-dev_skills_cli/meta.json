@@ -1,0 +1,15 @@
+{
+ "id": "fee4a4f3-128d-4509-94a7-acf12dfac3d8",
+ "name": "cli",
+ "namespace": "@posit-dev/skills/cli",
+ "author": "posit-dev",
+ "license": "mit",
+ "repo": "posit-dev/skills",
+ "source_url": "https://github.com/posit-dev/skills/tree/main/r-lib/cli",
+ "raw_url": "https://raw.githubusercontent.com/posit-dev/skills/main/r-lib/cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

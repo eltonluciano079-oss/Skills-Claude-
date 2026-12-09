@@ -1,0 +1,15 @@
+{
+ "id": "c7578fac-5499-47e9-9dbc-32322442546a",
+ "name": "verify-inference-example",
+ "namespace": "@kungfuai/CVlization/verify-inference-example",
+ "author": "kungfuai",
+ "license": "mit",
+ "repo": "kungfuai/CVlization",
+ "source_url": "https://github.com/kungfuai/CVlization/tree/main/.claude/skills/verify-inference-example",
+ "raw_url": "https://raw.githubusercontent.com/kungfuai/CVlization/main/.claude/skills/verify-inference-example/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

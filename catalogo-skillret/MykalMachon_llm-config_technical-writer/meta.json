@@ -1,0 +1,15 @@
+{
+ "id": "02244499-8f83-4e1c-957a-be196bc907b8",
+ "name": "technical-writer",
+ "namespace": "@MykalMachon/llm-config/technical-writer",
+ "author": "MykalMachon",
+ "license": "mit",
+ "repo": "MykalMachon/llm-config",
+ "source_url": "https://github.com/MykalMachon/llm-config/tree/main/skills/technical-writer",
+ "raw_url": "https://raw.githubusercontent.com/MykalMachon/llm-config/main/skills/technical-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

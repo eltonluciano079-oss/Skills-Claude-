@@ -1,0 +1,15 @@
+{
+ "id": "9be06088-ca01-4593-b2dc-139294e105a0",
+ "name": "security-scan-trivy",
+ "namespace": "@Wikid82/Charon/security-scan-trivy.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/security-scan-trivy.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/security-scan-trivy.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1baca674-1cf7-4ee8-8404-d9330bf8f9b1",
+ "name": "performance-analysis",
+ "namespace": "@rsmdt/the-startup/performance-analysis",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/quality/performance-analysis",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/quality/performance-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

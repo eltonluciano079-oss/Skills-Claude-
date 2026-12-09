@@ -1,0 +1,15 @@
+{
+ "id": "8bd4451a-57f9-4ae7-8080-71d00e96ecbc",
+ "name": "gh-cli",
+ "namespace": "@plurigrid/asi/gh-cli",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/gh-cli",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/gh-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e4937ed2-58fa-49b0-ae40-5288bb7b2c29",
+ "name": "secret-scanner",
+ "namespace": "@alirezarezvani/claude-code-tresor/secret-scanner",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-tresor",
+ "source_url": "https://github.com/alirezarezvani/claude-code-tresor/tree/main/skills/security/secret-scanner",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-tresor/main/skills/security/secret-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0259803c-0155-474f-ae3d-87646fd73348",
+ "name": "idalib-analysis",
+ "namespace": "@williballenthin/idawilli/idalib-analysis",
+ "author": "williballenthin",
+ "license": "apache-2.0",
+ "repo": "williballenthin/idawilli",
+ "source_url": "https://github.com/williballenthin/idawilli/tree/master/.claude/skills/idalib-analysis",
+ "raw_url": "https://raw.githubusercontent.com/williballenthin/idawilli/master/.claude/skills/idalib-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

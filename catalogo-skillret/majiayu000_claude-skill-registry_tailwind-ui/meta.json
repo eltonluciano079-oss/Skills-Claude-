@@ -1,0 +1,15 @@
+{
+ "id": "ce630f83-bb7b-4259-bc4e-dc569c826bf3",
+ "name": "tailwind-ui",
+ "namespace": "@majiayu000/claude-skill-registry/tailwind-ui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/tailwind-ui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/tailwind-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

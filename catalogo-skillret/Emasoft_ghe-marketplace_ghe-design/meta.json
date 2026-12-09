@@ -1,0 +1,15 @@
+{
+ "id": "a90a12c9-3c7f-481e-a811-fc9154f838a8",
+ "name": "ghe-design",
+ "namespace": "@Emasoft/ghe-marketplace/ghe-design",
+ "author": "Emasoft",
+ "license": "mit",
+ "repo": "Emasoft/ghe-marketplace",
+ "source_url": "https://github.com/Emasoft/ghe-marketplace/tree/main/plugins/ghe/skills/ghe-design",
+ "raw_url": "https://raw.githubusercontent.com/Emasoft/ghe-marketplace/main/plugins/ghe/skills/ghe-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

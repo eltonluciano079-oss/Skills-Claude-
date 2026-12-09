@@ -1,0 +1,15 @@
+{
+ "id": "4eb6db7b-41f8-49e0-9245-2e8d3caf420a",
+ "name": "vitest-testing-patterns",
+ "namespace": "@erichowens/some_claude_skills/vitest-testing-patterns",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/vitest-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/vitest-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

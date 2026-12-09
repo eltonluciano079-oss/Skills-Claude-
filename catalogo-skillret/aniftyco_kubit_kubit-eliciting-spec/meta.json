@@ -1,0 +1,15 @@
+{
+ "id": "c213e3d9-f78c-40f0-8bbb-f0180e2e89ba",
+ "name": "kubit-eliciting-spec",
+ "namespace": "@aniftyco/kubit/kubit-eliciting-spec",
+ "author": "aniftyco",
+ "license": "mit",
+ "repo": "aniftyco/kubit",
+ "source_url": "https://github.com/aniftyco/kubit/tree/master/.claude/skills/kubit-eliciting-spec",
+ "raw_url": "https://raw.githubusercontent.com/aniftyco/kubit/master/.claude/skills/kubit-eliciting-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

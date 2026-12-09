@@ -1,0 +1,15 @@
+{
+ "id": "5a08a188-61f2-4697-8ba9-8c891605b58e",
+ "name": "rebuild-dist-for-pr",
+ "namespace": "@princespaghetti/setup-conftest/rebuild-dist-for-pr",
+ "author": "princespaghetti",
+ "license": "mit",
+ "repo": "princespaghetti/setup-conftest",
+ "source_url": "https://github.com/princespaghetti/setup-conftest/tree/main/.claude/skills/rebuild-dist-for-pr",
+ "raw_url": "https://raw.githubusercontent.com/princespaghetti/setup-conftest/main/.claude/skills/rebuild-dist-for-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

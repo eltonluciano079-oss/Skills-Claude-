@@ -1,0 +1,15 @@
+{
+ "id": "e4dfc610-b5da-45cd-b21a-e481dee35d9b",
+ "name": "antipattern-detector",
+ "namespace": "@alirezarezvani/claude-cto-team/antipattern-detector",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/antipattern-detector",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/antipattern-detector/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

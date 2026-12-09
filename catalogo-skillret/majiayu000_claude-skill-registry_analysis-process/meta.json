@@ -1,0 +1,15 @@
+{
+ "id": "e654b206-9c78-480f-bb0a-841fba29d89e",
+ "name": "analysis-process",
+ "namespace": "@majiayu000/claude-skill-registry/analysis-process",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/analysis-process",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/analysis-process/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

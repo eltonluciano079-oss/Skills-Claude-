@@ -1,0 +1,15 @@
+{
+ "id": "e19f4464-adbc-4ef8-b596-a331b90e53b3",
+ "name": "Builder",
+ "namespace": "@co-cddo/innovation-sandbox-on-aws-deployer/builder",
+ "author": "co-cddo",
+ "license": "mit",
+ "repo": "co-cddo/innovation-sandbox-on-aws-deployer",
+ "source_url": "https://github.com/co-cddo/innovation-sandbox-on-aws-deployer/tree/main/.claude/skills/bmad/bmb/builder",
+ "raw_url": "https://raw.githubusercontent.com/co-cddo/innovation-sandbox-on-aws-deployer/main/.claude/skills/bmad/bmb/builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

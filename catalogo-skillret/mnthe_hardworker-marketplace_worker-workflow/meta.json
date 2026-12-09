@@ -1,0 +1,15 @@
+{
+ "id": "11707dfd-4700-4e1d-94a6-ba13991d144c",
+ "name": "worker-workflow",
+ "namespace": "@mnthe/hardworker-marketplace/worker-workflow",
+ "author": "mnthe",
+ "license": "mit",
+ "repo": "mnthe/hardworker-marketplace",
+ "source_url": "https://github.com/mnthe/hardworker-marketplace/tree/main/plugins/teamwork/skills/worker-workflow",
+ "raw_url": "https://raw.githubusercontent.com/mnthe/hardworker-marketplace/main/plugins/teamwork/skills/worker-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

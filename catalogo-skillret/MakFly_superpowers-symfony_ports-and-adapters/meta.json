@@ -1,0 +1,15 @@
+{
+ "id": "82f8189b-cf59-4c9c-8260-b65b761e8889",
+ "name": "symfony:ports-and-adapters",
+ "namespace": "@MakFly/superpowers-symfony/ports-and-adapters",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/ports-and-adapters",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/ports-and-adapters/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

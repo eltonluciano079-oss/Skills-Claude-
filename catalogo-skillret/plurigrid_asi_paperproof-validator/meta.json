@@ -1,0 +1,15 @@
+{
+ "id": "1cc88318-4b90-47fc-a8f6-cb6120c575f9",
+ "name": "paperproof-validator",
+ "namespace": "@plurigrid/asi/paperproof-validator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/paperproof-validator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/paperproof-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

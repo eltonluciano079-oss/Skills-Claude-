@@ -1,0 +1,15 @@
+{
+ "id": "3ace47ae-5f24-4636-ad44-729636df4879",
+ "name": "agents-md-assistant",
+ "namespace": "@dmitriiweb/extract-emails/agents-md-assistant",
+ "author": "dmitriiweb",
+ "license": "mit",
+ "repo": "dmitriiweb/extract-emails",
+ "source_url": "https://github.com/dmitriiweb/extract-emails/tree/main/.codex/skills/agents-md-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dmitriiweb/extract-emails/main/.codex/skills/agents-md-assistant/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

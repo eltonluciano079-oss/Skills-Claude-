@@ -1,0 +1,15 @@
+{
+ "id": "ba832ec5-6c96-4dfe-a28e-104987b0386b",
+ "name": "markdown-documentation",
+ "namespace": "@aj-geddes/useful-ai-prompts/markdown-documentation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/markdown-documentation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/markdown-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

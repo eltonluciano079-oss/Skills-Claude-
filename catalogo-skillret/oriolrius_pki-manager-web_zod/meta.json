@@ -1,0 +1,15 @@
+{
+ "id": "c8cbc79d-03ab-48e3-8ad3-d447f5d670df",
+ "name": "Zod",
+ "namespace": "@oriolrius/pki-manager-web/zod",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/zod",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/zod/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b6396654-a958-4b2a-abf4-1970ad447210",
+ "name": "skill-evaluator",
+ "namespace": "@tnez/dot-agents/skill-evaluator",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/dot-agents",
+ "source_url": "https://github.com/tnez/dot-agents/tree/main/skills/meta/skill-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/tnez/dot-agents/main/skills/meta/skill-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b80f7cf6-3e0e-4146-b707-b8a2dc90f5cf",
+ "name": "capture-triage",
+ "namespace": "@nicepkg/ai-workflow/capture-triage",
+ "author": "nicepkg",
+ "license": "mit",
+ "repo": "nicepkg/ai-workflow",
+ "source_url": "https://github.com/nicepkg/ai-workflow/tree/main/workflows/video-creator-workflow/.claude/skills/capture-triage",
+ "raw_url": "https://raw.githubusercontent.com/nicepkg/ai-workflow/main/workflows/video-creator-workflow/.claude/skills/capture-triage/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

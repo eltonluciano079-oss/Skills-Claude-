@@ -1,0 +1,15 @@
+{
+ "id": "17592bcc-5360-48d9-acbc-97f44ee1144c",
+ "name": "fix",
+ "namespace": "@thoreinstein/opencode-config/fix",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/fix",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

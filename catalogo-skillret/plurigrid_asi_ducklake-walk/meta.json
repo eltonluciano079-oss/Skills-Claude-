@@ -1,0 +1,15 @@
+{
+ "id": "5b249b93-f100-46ca-be7e-4d1cff312b6f",
+ "name": "ducklake-walk",
+ "namespace": "@plurigrid/asi/ducklake-walk",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ducklake-walk",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ducklake-walk/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

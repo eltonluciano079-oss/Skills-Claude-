@@ -1,0 +1,15 @@
+{
+ "id": "75bbd895-bf72-409c-a8a3-5390671173fc",
+ "name": "screensaver-development",
+ "namespace": "@DevPossible/LCDPossible/screensaver-development",
+ "author": "DevPossible",
+ "license": "mit",
+ "repo": "DevPossible/LCDPossible",
+ "source_url": "https://github.com/DevPossible/LCDPossible/tree/main/.claude/skills/screensaver-development",
+ "raw_url": "https://raw.githubusercontent.com/DevPossible/LCDPossible/main/.claude/skills/screensaver-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

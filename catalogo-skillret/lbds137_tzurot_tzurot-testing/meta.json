@@ -1,0 +1,15 @@
+{
+ "id": "336d279e-f9e3-4b3f-9271-9b29adf83988",
+ "name": "tzurot-testing",
+ "namespace": "@lbds137/tzurot/tzurot-testing",
+ "author": "lbds137",
+ "license": "mit",
+ "repo": "lbds137/tzurot",
+ "source_url": "https://github.com/lbds137/tzurot/tree/main/.claude/skills/tzurot-testing",
+ "raw_url": "https://raw.githubusercontent.com/lbds137/tzurot/main/.claude/skills/tzurot-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

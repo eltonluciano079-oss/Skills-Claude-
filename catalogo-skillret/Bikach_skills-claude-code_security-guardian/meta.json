@@ -1,0 +1,15 @@
+{
+ "id": "65f96a19-19c4-4b55-b622-bcd629db7661",
+ "name": "security-guardian",
+ "namespace": "@Bikach/skills-claude-code/security-guardian",
+ "author": "Bikach",
+ "license": "mit",
+ "repo": "Bikach/skills-claude-code",
+ "source_url": "https://github.com/Bikach/skills-claude-code/tree/main/security-guardian",
+ "raw_url": "https://raw.githubusercontent.com/Bikach/skills-claude-code/main/security-guardian/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

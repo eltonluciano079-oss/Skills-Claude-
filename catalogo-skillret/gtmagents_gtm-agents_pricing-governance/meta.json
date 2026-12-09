@@ -1,0 +1,15 @@
+{
+ "id": "34a1d190-366d-4759-9528-dc70da0e0142",
+ "name": "pricing-governance",
+ "namespace": "@gtmagents/gtm-agents/pricing-governance",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/pricing-strategy/skills/pricing-governance",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/pricing-strategy/skills/pricing-governance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

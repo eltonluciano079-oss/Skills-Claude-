@@ -1,0 +1,15 @@
+{
+ "id": "5f2c1abb-3db7-4fd6-9c0e-b51d7f24ae2d",
+ "name": "sudocode",
+ "namespace": "@sudocode-ai/sudocode/sudocode",
+ "author": "sudocode-ai",
+ "license": "apache-2.0",
+ "repo": "sudocode-ai/sudocode",
+ "source_url": "https://github.com/sudocode-ai/sudocode/tree/main/skills/sudocode",
+ "raw_url": "https://raw.githubusercontent.com/sudocode-ai/sudocode/main/skills/sudocode/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

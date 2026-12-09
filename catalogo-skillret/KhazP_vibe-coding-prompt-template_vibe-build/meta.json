@@ -1,0 +1,15 @@
+{
+ "id": "f0e1beb8-5120-43b1-81b3-d0f4692b466b",
+ "name": "vibe-build",
+ "namespace": "@KhazP/vibe-coding-prompt-template/vibe-build",
+ "author": "KhazP",
+ "license": "mit",
+ "repo": "KhazP/vibe-coding-prompt-template",
+ "source_url": "https://github.com/KhazP/vibe-coding-prompt-template/tree/main/.claude/skills/vibe-build",
+ "raw_url": "https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/.claude/skills/vibe-build/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

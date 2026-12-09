@@ -1,0 +1,15 @@
+{
+ "id": "9b3834e4-1854-431c-a70b-4de761a6da22",
+ "name": "pdf-extractor",
+ "namespace": "@liushuang393/serverlessAIAgents/pdf-extractor",
+ "author": "liushuang393",
+ "license": "mit",
+ "repo": "liushuang393/serverlessAIAgents",
+ "source_url": "https://github.com/liushuang393/serverlessAIAgents/tree/main/.agentflow/skills/pdf-extractor",
+ "raw_url": "https://raw.githubusercontent.com/liushuang393/serverlessAIAgents/main/.agentflow/skills/pdf-extractor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

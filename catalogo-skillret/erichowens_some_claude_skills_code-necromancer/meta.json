@@ -1,0 +1,15 @@
+{
+ "id": "604ff3c3-643a-4592-9550-624499a9ab39",
+ "name": "code-necromancer",
+ "namespace": "@erichowens/some_claude_skills/code-necromancer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/code-necromancer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/code-necromancer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

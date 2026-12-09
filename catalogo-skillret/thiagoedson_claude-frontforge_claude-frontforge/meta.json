@@ -1,0 +1,15 @@
+{
+ "id": "5ce2b915-84ef-4d84-89ca-4b539e21b466",
+ "name": "claude-frontforge",
+ "namespace": "@thiagoedson/claude-frontforge/claude-frontforge",
+ "author": "thiagoedson",
+ "license": "mit",
+ "repo": "thiagoedson/claude-frontforge",
+ "source_url": "https://github.com/thiagoedson/claude-frontforge/tree/main/.claude/skills/claude-frontforge",
+ "raw_url": "https://raw.githubusercontent.com/thiagoedson/claude-frontforge/main/.claude/skills/claude-frontforge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

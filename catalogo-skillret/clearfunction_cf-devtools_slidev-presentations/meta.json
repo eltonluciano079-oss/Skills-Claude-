@@ -1,0 +1,15 @@
+{
+ "id": "d838feb2-bf56-43bd-ae8a-39d3e7699dc3",
+ "name": "slidev-presentations",
+ "namespace": "@clearfunction/cf-devtools/slidev-presentations",
+ "author": "clearfunction",
+ "license": "apache-2.0",
+ "repo": "clearfunction/cf-devtools",
+ "source_url": "https://github.com/clearfunction/cf-devtools/tree/main/skills/slidev-presentations",
+ "raw_url": "https://raw.githubusercontent.com/clearfunction/cf-devtools/main/skills/slidev-presentations/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

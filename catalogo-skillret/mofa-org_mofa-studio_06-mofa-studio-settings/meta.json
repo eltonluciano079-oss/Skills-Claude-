@@ -1,0 +1,15 @@
+{
+ "id": "c0c0bf1d-bc0e-4efd-a0ae-f0f12b2e9bdd",
+ "name": "06-mofa-studio-settings",
+ "namespace": "@mofa-org/mofa-studio/06-mofa-studio-settings",
+ "author": "mofa-org",
+ "license": "apache-2.0",
+ "repo": "mofa-org/mofa-studio",
+ "source_url": "https://github.com/mofa-org/mofa-studio/tree/main/skills/06-mofa-studio-settings",
+ "raw_url": "https://raw.githubusercontent.com/mofa-org/mofa-studio/main/skills/06-mofa-studio-settings/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

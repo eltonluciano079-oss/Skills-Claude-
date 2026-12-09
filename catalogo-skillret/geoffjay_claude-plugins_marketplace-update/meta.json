@@ -1,0 +1,15 @@
+{
+ "id": "64786262-5cd5-498b-8b1d-fcfde7fa418a",
+ "name": "marketplace-update",
+ "namespace": "@geoffjay/claude-plugins/marketplace-update",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/claude-plugin/skills/marketplace-update",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/claude-plugin/skills/marketplace-update/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

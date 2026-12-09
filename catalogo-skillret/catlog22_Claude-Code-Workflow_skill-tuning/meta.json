@@ -1,0 +1,15 @@
+{
+ "id": "4d6357fd-8a5a-45b1-9d70-4eed92da7a02",
+ "name": "skill-tuning",
+ "namespace": "@catlog22/Claude-Code-Workflow/skill-tuning",
+ "author": "catlog22",
+ "license": "mit",
+ "repo": "catlog22/Claude-Code-Workflow",
+ "source_url": "https://github.com/catlog22/Claude-Code-Workflow/tree/main/.claude/skills/skill-tuning",
+ "raw_url": "https://raw.githubusercontent.com/catlog22/Claude-Code-Workflow/main/.claude/skills/skill-tuning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "debug",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

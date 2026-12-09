@@ -1,0 +1,15 @@
+{
+ "id": "b5576b67-bbc8-4ccd-8bf4-b304ef876263",
+ "name": "knowledge-manager",
+ "namespace": "@krishagel/geoffrey/knowledge-manager",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/knowledge-manager",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/knowledge-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

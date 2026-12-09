@@ -1,0 +1,15 @@
+{
+ "id": "70a7cf81-292a-4e18-9ef2-b40fceb6327d",
+ "name": "swot-analyst",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/swot-analyst",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/swot-analyst",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/swot-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

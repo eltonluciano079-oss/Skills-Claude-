@@ -1,0 +1,15 @@
+{
+ "id": "95d18fc2-612a-4b20-aa70-afb38f1eccab",
+ "name": "Development Guidelines",
+ "namespace": "@bash0C7/picotorokko/development-guidelines",
+ "author": "bash0C7",
+ "license": "mit",
+ "repo": "bash0C7/picotorokko",
+ "source_url": "https://github.com/bash0C7/picotorokko/tree/main/.claude/skills/development-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/bash0C7/picotorokko/main/.claude/skills/development-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

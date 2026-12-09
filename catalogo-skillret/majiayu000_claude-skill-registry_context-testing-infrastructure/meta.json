@@ -1,0 +1,15 @@
+{
+ "id": "8e48adc0-8f41-450f-aa44-c6c2672646c9",
+ "name": "context-testing-infrastructure",
+ "namespace": "@majiayu000/claude-skill-registry/context-testing-infrastructure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/context-testing-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/context-testing-infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

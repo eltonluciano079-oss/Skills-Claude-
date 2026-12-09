@@ -1,0 +1,15 @@
+{
+ "id": "6c937336-1583-4043-87eb-366aa884b6a5",
+ "name": "devops",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/devops",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/devops",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

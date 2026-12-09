@@ -1,0 +1,15 @@
+{
+ "id": "32c6d925-b534-4ebf-81ca-b1897eb93f93",
+ "name": "google-search-console",
+ "namespace": "@jakenuts/agent-skills/google-search-console",
+ "author": "jakenuts",
+ "license": "mit",
+ "repo": "jakenuts/agent-skills",
+ "source_url": "https://github.com/jakenuts/agent-skills/tree/main/skills/google-search-console",
+ "raw_url": "https://raw.githubusercontent.com/jakenuts/agent-skills/main/skills/google-search-console/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

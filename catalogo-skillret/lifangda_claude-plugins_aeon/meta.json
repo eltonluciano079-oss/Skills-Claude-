@@ -1,0 +1,15 @@
+{
+ "id": "43e93735-e120-46e5-9873-c6f24bf18198",
+ "name": "aeon",
+ "namespace": "@lifangda/claude-plugins/aeon",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/machine-learning/aeon",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/machine-learning/aeon/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

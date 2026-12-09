@@ -1,0 +1,15 @@
+{
+ "id": "6b4fbd67-6940-4dcf-b1d2-e8b0a9aba20b",
+ "name": "hula-skill",
+ "namespace": "@HuLaSpark/HuLa/hula-skill",
+ "author": "HuLaSpark",
+ "license": "apache-2.0",
+ "repo": "HuLaSpark/HuLa",
+ "source_url": "https://github.com/HuLaSpark/HuLa/tree/master/skills/hula-skill",
+ "raw_url": "https://raw.githubusercontent.com/HuLaSpark/HuLa/master/skills/hula-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

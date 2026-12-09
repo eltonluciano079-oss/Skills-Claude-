@@ -1,0 +1,15 @@
+{
+ "id": "acfcc08a-565a-4b87-975c-fbfb823da32e",
+ "name": "creating-spec",
+ "namespace": "@majiayu000/claude-skill-registry/creating-spec",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/creating-spec",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/creating-spec/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

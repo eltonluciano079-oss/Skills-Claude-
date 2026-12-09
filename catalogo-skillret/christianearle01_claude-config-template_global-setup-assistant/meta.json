@@ -1,0 +1,15 @@
+{
+ "id": "265b5646-0495-41fe-b137-d68ed8ab424e",
+ "name": "global-setup-assistant",
+ "namespace": "@christianearle01/claude-config-template/global-setup-assistant",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/global-setup-assistant",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/global-setup-assistant/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

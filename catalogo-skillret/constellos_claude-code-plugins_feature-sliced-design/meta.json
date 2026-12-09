@@ -1,0 +1,15 @@
+{
+ "id": "9f3fe940-469a-4dcf-9159-e7af73a72281",
+ "name": "Feature-Sliced Design",
+ "namespace": "@constellos/claude-code-plugins/feature-sliced-design",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/project-context/skills/feature-sliced-design",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/project-context/skills/feature-sliced-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

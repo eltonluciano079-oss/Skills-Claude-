@@ -1,0 +1,15 @@
+{
+ "id": "29019e3b-d08e-4f13-b723-d9c2bc2a3063",
+ "name": "analyzing-projects",
+ "namespace": "@CloudAI-X/opencode-workflow/analyzing-projects",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/opencode-workflow",
+ "source_url": "https://github.com/CloudAI-X/opencode-workflow/tree/main/skills/analyzing-projects",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/opencode-workflow/main/skills/analyzing-projects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

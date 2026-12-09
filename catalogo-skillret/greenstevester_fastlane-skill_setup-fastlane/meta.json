@@ -1,0 +1,15 @@
+{
+ "id": "14b75fb7-1ba5-40b7-bf28-b7e2f20ba853",
+ "name": "setup-fastlane",
+ "namespace": "@greenstevester/fastlane-skill/setup-fastlane",
+ "author": "greenstevester",
+ "license": "mit",
+ "repo": "greenstevester/fastlane-skill",
+ "source_url": "https://github.com/greenstevester/fastlane-skill/tree/main/skills/setup-fastlane",
+ "raw_url": "https://raw.githubusercontent.com/greenstevester/fastlane-skill/main/skills/setup-fastlane/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

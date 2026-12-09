@@ -1,0 +1,15 @@
+{
+ "id": "28317469-6a6f-4937-bbbb-86a3a471379e",
+ "name": "config-validator",
+ "namespace": "@krakend/claude-code-plugin/config-validator",
+ "author": "krakend",
+ "license": "apache-2.0",
+ "repo": "krakend/claude-code-plugin",
+ "source_url": "https://github.com/krakend/claude-code-plugin/tree/main/skills/config-validator",
+ "raw_url": "https://raw.githubusercontent.com/krakend/claude-code-plugin/main/skills/config-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

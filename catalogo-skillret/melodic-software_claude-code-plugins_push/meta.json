@@ -1,0 +1,15 @@
+{
+ "id": "fa5b7572-8f42-4964-82be-2b033ac3da11",
+ "name": "push",
+ "namespace": "@melodic-software/claude-code-plugins/push",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/git/skills/push",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/git/skills/push/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

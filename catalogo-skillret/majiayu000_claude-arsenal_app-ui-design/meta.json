@@ -1,0 +1,15 @@
+{
+ "id": "ac94ca6c-3268-40b9-801e-4c40f9131edc",
+ "name": "app-ui-design",
+ "namespace": "@majiayu000/claude-arsenal/app-ui-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/app-ui-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/app-ui-design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

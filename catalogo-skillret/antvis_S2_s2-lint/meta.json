@@ -1,0 +1,15 @@
+{
+ "id": "1910bba8-6e17-4927-931e-9c78971e9dcd",
+ "name": "s2-lint",
+ "namespace": "@antvis/S2/s2-lint",
+ "author": "antvis",
+ "license": "mit",
+ "repo": "antvis/S2",
+ "source_url": "https://github.com/antvis/S2/tree/next/.agent/skills/s2-lint",
+ "raw_url": "https://raw.githubusercontent.com/antvis/S2/next/.agent/skills/s2-lint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

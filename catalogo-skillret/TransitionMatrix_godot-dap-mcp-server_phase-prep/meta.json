@@ -1,0 +1,15 @@
+{
+ "id": "711ab768-20d0-4267-babc-bd8e90a23b1c",
+ "name": "phase-prep",
+ "namespace": "@TransitionMatrix/godot-dap-mcp-server/phase-prep",
+ "author": "TransitionMatrix",
+ "license": "mit",
+ "repo": "TransitionMatrix/godot-dap-mcp-server",
+ "source_url": "https://github.com/TransitionMatrix/godot-dap-mcp-server/tree/main/.claude/skills/phase-prep",
+ "raw_url": "https://raw.githubusercontent.com/TransitionMatrix/godot-dap-mcp-server/main/.claude/skills/phase-prep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

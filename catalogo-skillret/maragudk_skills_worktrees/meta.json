@@ -1,0 +1,15 @@
+{
+ "id": "20c7874d-25fa-4118-9b60-24d46aeb0cb8",
+ "name": "worktrees",
+ "namespace": "@maragudk/skills/worktrees",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/worktrees",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "553de178-cdac-4adf-89b3-2749c1df5594",
+ "name": "code-review",
+ "namespace": "@letta-ai/letta-code-action/code-review",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta-code-action",
+ "source_url": "https://github.com/letta-ai/letta-code-action/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta-code-action/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

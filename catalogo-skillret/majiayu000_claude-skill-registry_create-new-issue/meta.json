@@ -1,0 +1,15 @@
+{
+ "id": "67c335d1-d417-45d3-81ea-119cf950e6a6",
+ "name": "create-new-issue",
+ "namespace": "@majiayu000/claude-skill-registry/create-new-issue",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/create-new-issue",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/create-new-issue/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

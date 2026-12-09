@@ -1,0 +1,15 @@
+{
+ "id": "c6918a99-3154-4ed9-aace-94c2fe7a5757",
+ "name": "API Testing Patterns",
+ "namespace": "@tommymorgan/claude-plugins/api-testing-patterns",
+ "author": "tommymorgan",
+ "license": "mit",
+ "repo": "tommymorgan/claude-plugins",
+ "source_url": "https://github.com/tommymorgan/claude-plugins/tree/main/tommymorgan/testing/skills/api-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/tommymorgan/claude-plugins/main/tommymorgan/testing/skills/api-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

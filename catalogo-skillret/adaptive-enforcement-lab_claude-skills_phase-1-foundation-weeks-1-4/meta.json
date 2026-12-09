@@ -1,0 +1,15 @@
+{
+ "id": "3fb0a176-211d-419c-81e1-7631dd2bab9d",
+ "name": "phase-1-foundation-weeks-1-4",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/phase-1-foundation-weeks-1-4",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/phase-1-foundation-weeks-1-4",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/phase-1-foundation-weeks-1-4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

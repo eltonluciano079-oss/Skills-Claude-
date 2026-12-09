@@ -1,0 +1,15 @@
+{
+ "id": "e4b5d8d9-ace2-42fa-85f1-1b22e4595cff",
+ "name": "account-tiering",
+ "namespace": "@gtmagents/gtm-agents/account-tiering",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/abm-orchestration/skills/account-tiering",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/abm-orchestration/skills/account-tiering/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

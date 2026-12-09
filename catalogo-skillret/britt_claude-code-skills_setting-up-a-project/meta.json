@@ -1,0 +1,15 @@
+{
+ "id": "8f2d9ec0-1805-457d-878a-71e152e39750",
+ "name": "setting-up-a-project",
+ "namespace": "@britt/claude-code-skills/setting-up-a-project",
+ "author": "britt",
+ "license": "mit",
+ "repo": "britt/claude-code-skills",
+ "source_url": "https://github.com/britt/claude-code-skills/tree/main/skills/setting-up-a-project",
+ "raw_url": "https://raw.githubusercontent.com/britt/claude-code-skills/main/skills/setting-up-a-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

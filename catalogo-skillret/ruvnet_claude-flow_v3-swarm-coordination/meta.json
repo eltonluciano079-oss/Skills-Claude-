@@ -1,0 +1,15 @@
+{
+ "id": "8cd9a1f5-e191-4b99-a9ef-5978cbd02313",
+ "name": "V3 Swarm Coordination",
+ "namespace": "@ruvnet/claude-flow/v3-swarm-coordination",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/mcp/.claude/skills/v3-swarm-coordination",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/mcp/.claude/skills/v3-swarm-coordination/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

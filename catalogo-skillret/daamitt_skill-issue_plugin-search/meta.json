@@ -1,0 +1,15 @@
+{
+ "id": "bd21be7d-2d25-42ef-b9b2-16aae7ddb78b",
+ "name": "plugin-search",
+ "namespace": "@daamitt/skill-issue/plugin-search",
+ "author": "daamitt",
+ "license": "mit",
+ "repo": "daamitt/skill-issue",
+ "source_url": "https://github.com/daamitt/skill-issue/tree/main/skills/plugin-search",
+ "raw_url": "https://raw.githubusercontent.com/daamitt/skill-issue/main/skills/plugin-search/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

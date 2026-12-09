@@ -1,0 +1,15 @@
+{
+ "id": "06e892fd-9551-4b94-9bbf-2c8d2e1776e8",
+ "name": "mflux-dev-env",
+ "namespace": "@filipstrand/mflux/mflux-dev-env",
+ "author": "filipstrand",
+ "license": "mit",
+ "repo": "filipstrand/mflux",
+ "source_url": "https://github.com/filipstrand/mflux/tree/main/.cursor/skills/mflux-dev-env",
+ "raw_url": "https://raw.githubusercontent.com/filipstrand/mflux/main/.cursor/skills/mflux-dev-env/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

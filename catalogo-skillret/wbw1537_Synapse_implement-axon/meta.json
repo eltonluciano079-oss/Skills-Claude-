@@ -1,0 +1,15 @@
+{
+ "id": "0d3c05c5-7754-42d5-9cfe-d6560a2d1c05",
+ "name": "implement-axon",
+ "namespace": "@wbw1537/Synapse/implement-axon",
+ "author": "wbw1537",
+ "license": "apache-2.0",
+ "repo": "wbw1537/Synapse",
+ "source_url": "https://github.com/wbw1537/Synapse/tree/main/skill/implement-axon",
+ "raw_url": "https://raw.githubusercontent.com/wbw1537/Synapse/main/skill/implement-axon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

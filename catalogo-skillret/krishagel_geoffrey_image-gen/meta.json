@@ -1,0 +1,15 @@
+{
+ "id": "cd007709-8899-4cbb-b546-0f1ab40daae3",
+ "name": "image-gen",
+ "namespace": "@krishagel/geoffrey/image-gen",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/image-gen",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/image-gen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

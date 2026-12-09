@@ -1,0 +1,15 @@
+{
+ "id": "dd9bed4b-a240-493c-9de6-1210224a0f78",
+ "name": "alps",
+ "namespace": "@alps-asd/app-state-diagram/alps",
+ "author": "alps-asd",
+ "license": "mit",
+ "repo": "alps-asd/app-state-diagram",
+ "source_url": "https://github.com/alps-asd/app-state-diagram/tree/2.x/docs/skills/alps",
+ "raw_url": "https://raw.githubusercontent.com/alps-asd/app-state-diagram/2.x/docs/skills/alps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

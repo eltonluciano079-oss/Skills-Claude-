@@ -1,0 +1,15 @@
+{
+ "id": "b7aabf81-ac10-40be-b71a-36acb8751a43",
+ "name": "integration-test-crowdsec-decisions",
+ "namespace": "@Wikid82/Charon/integration-test-crowdsec-decisions.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/integration-test-crowdsec-decisions.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/integration-test-crowdsec-decisions.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "security"
+}

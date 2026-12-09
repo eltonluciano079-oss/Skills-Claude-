@@ -1,0 +1,15 @@
+{
+ "id": "c29ceaa4-7df4-433d-aac8-f8e4cfa4a32e",
+ "name": "roadmap-generator",
+ "namespace": "@alirezarezvani/claude-cto-team/roadmap-generator",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/roadmap-generator",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/roadmap-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

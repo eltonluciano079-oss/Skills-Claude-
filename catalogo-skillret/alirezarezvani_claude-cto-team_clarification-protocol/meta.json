@@ -1,0 +1,15 @@
+{
+ "id": "4c2158ac-0c4e-4918-88aa-e4276d846397",
+ "name": "clarification-protocol",
+ "namespace": "@alirezarezvani/claude-cto-team/clarification-protocol",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/clarification-protocol",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/clarification-protocol/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

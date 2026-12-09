@@ -1,0 +1,15 @@
+{
+ "id": "4e547ffd-8cea-43f1-b23f-b91cefddf230",
+ "name": "controls-extractor",
+ "namespace": "@euCann/OSCAL-GRC-SKILLS/controls-extractor",
+ "author": "euCann",
+ "license": "mit",
+ "repo": "euCann/OSCAL-GRC-SKILLS",
+ "source_url": "https://github.com/euCann/OSCAL-GRC-SKILLS/tree/main/skills/controls-extractor",
+ "raw_url": "https://raw.githubusercontent.com/euCann/OSCAL-GRC-SKILLS/main/skills/controls-extractor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

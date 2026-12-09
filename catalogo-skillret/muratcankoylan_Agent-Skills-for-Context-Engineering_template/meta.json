@@ -1,0 +1,15 @@
+{
+ "id": "fe381eca-e1ca-4f0f-85f7-6bb7bc9ccaa3",
+ "name": "skill-template",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/template",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/template",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/template/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

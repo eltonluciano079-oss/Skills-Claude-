@@ -1,0 +1,15 @@
+{
+ "id": "841868b3-8ebc-4f63-880d-ff0eff59c76f",
+ "name": "find-and-fix-bugs",
+ "namespace": "@graysurf/codex-kit/find-and-fix-bugs",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/automation/find-and-fix-bugs",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/automation/find-and-fix-bugs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

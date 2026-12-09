@@ -1,0 +1,15 @@
+{
+ "id": "c2949f39-e968-441b-9c00-36b7e5f7df9c",
+ "name": "ux-form-design",
+ "namespace": "@matthewharwood/fantasy-phonics/ux-form-design",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/ux-form-design",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/ux-form-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

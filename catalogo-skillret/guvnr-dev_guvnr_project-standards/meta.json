@@ -1,0 +1,15 @@
+{
+ "id": "5f161ff4-d050-43d0-ba88-aa19d774121a",
+ "name": "project-standards",
+ "namespace": "@guvnr-dev/guvnr/project-standards",
+ "author": "guvnr-dev",
+ "license": "mit",
+ "repo": "guvnr-dev/guvnr",
+ "source_url": "https://github.com/guvnr-dev/guvnr/tree/main/templates/skills/project-standards",
+ "raw_url": "https://raw.githubusercontent.com/guvnr-dev/guvnr/main/templates/skills/project-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

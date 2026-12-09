@@ -1,0 +1,15 @@
+{
+ "id": "c5a1e1d3-90ae-4904-9c96-20019e4edaed",
+ "name": "angular-migration",
+ "namespace": "@wshobson/agents/angular-migration",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/framework-migration/skills/angular-migration",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/framework-migration/skills/angular-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

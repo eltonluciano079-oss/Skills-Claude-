@@ -1,0 +1,15 @@
+{
+ "id": "f31c8f2c-aa56-4bb4-af2e-642ef3d24373",
+ "name": "training-hub",
+ "namespace": "@RobbieJ/training-hub-skills/SKILL.md",
+ "author": "RobbieJ",
+ "license": "apache-2.0",
+ "repo": "RobbieJ/training-hub-skills",
+ "source_url": "https://github.com/RobbieJ/training-hub-skills/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/RobbieJ/training-hub-skills/main/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d0aec017-3dfe-4e38-b648-787c6f57fb0c",
+ "name": "what-to-test",
+ "namespace": "@mattpocock/ai-hero-cli/what-to-test",
+ "author": "mattpocock",
+ "license": "mit",
+ "repo": "mattpocock/ai-hero-cli",
+ "source_url": "https://github.com/mattpocock/ai-hero-cli/tree/main/.claude/skills/what-to-test",
+ "raw_url": "https://raw.githubusercontent.com/mattpocock/ai-hero-cli/main/.claude/skills/what-to-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "developer_tools"
+}

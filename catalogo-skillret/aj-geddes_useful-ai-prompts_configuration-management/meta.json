@@ -1,0 +1,15 @@
+{
+ "id": "1d780a43-8bae-4ef5-aeef-bfdcb658ed65",
+ "name": "configuration-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/configuration-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/configuration-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/configuration-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

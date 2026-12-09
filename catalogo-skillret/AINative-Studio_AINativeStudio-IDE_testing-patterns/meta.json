@@ -1,0 +1,15 @@
+{
+ "id": "0ec447a5-668e-429a-9fb5-6590a56bdc91",
+ "name": "testing-patterns",
+ "namespace": "@AINative-Studio/AINativeStudio-IDE/testing-patterns",
+ "author": "AINative-Studio",
+ "license": "mit",
+ "repo": "AINative-Studio/AINativeStudio-IDE",
+ "source_url": "https://github.com/AINative-Studio/AINativeStudio-IDE/tree/main/skills/testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/AINative-Studio/AINativeStudio-IDE/main/skills/testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a3303eea-288b-49d0-b7e3-2863e5ce8694",
+ "name": "run-experiment",
+ "namespace": "@niznik-dev/cruijff_kit/run-experiment",
+ "author": "niznik-dev",
+ "license": "mit",
+ "repo": "niznik-dev/cruijff_kit",
+ "source_url": "https://github.com/niznik-dev/cruijff_kit/tree/main/.claude/skills/run-experiment",
+ "raw_url": "https://raw.githubusercontent.com/niznik-dev/cruijff_kit/main/.claude/skills/run-experiment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

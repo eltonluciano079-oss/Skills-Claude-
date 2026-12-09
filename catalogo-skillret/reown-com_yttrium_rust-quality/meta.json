@@ -1,0 +1,15 @@
+{
+ "id": "1cd831aa-bf3c-456d-907a-40c0bf009aae",
+ "name": "rust-quality",
+ "namespace": "@reown-com/yttrium/rust-quality",
+ "author": "reown-com",
+ "license": "apache-2.0",
+ "repo": "reown-com/yttrium",
+ "source_url": "https://github.com/reown-com/yttrium/tree/main/.claude/skills/rust-quality",
+ "raw_url": "https://raw.githubusercontent.com/reown-com/yttrium/main/.claude/skills/rust-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

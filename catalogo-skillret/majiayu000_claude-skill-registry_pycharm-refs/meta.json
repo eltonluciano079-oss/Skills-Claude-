@@ -1,0 +1,15 @@
+{
+ "id": "2c638925-acf8-4250-9389-3a25b9487140",
+ "name": "pycharm-refs",
+ "namespace": "@majiayu000/claude-skill-registry/pycharm-refs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pycharm-refs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pycharm-refs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

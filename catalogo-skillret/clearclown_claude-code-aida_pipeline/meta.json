@@ -1,0 +1,15 @@
+{
+ "id": "f743fca7-438f-4adf-8fc9-27d3dd59a6e4",
+ "name": "pipeline",
+ "namespace": "@clearclown/claude-code-aida/pipeline",
+ "author": "clearclown",
+ "license": "mit",
+ "repo": "clearclown/claude-code-aida",
+ "source_url": "https://github.com/clearclown/claude-code-aida/tree/main/skills/pipeline",
+ "raw_url": "https://raw.githubusercontent.com/clearclown/claude-code-aida/main/skills/pipeline/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

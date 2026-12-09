@@ -1,0 +1,15 @@
+{
+ "id": "e1490d95-c688-4592-acc8-252edd8c25b3",
+ "name": "test-reporting-analytics",
+ "namespace": "@proffesor-for-testing/agentic-qe/test-reporting-analytics",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/test-reporting-analytics",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/test-reporting-analytics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4a52a4b9-1b07-47dd-b57a-1a1441697051",
+ "name": "versioning",
+ "namespace": "@ncssm-robotics/ftc-claude/versioning",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/.claude/skills/versioning",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/.claude/skills/versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

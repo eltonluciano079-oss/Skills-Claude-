@@ -1,0 +1,15 @@
+{
+ "id": "9a53de34-957f-4435-9682-7066ebfbb880",
+ "name": "timezone",
+ "namespace": "@zacjones93/sweet-angel-bakery/timezone",
+ "author": "zacjones93",
+ "license": "mit",
+ "repo": "zacjones93/sweet-angel-bakery",
+ "source_url": "https://github.com/zacjones93/sweet-angel-bakery/tree/main/.claude/skills/timezone",
+ "raw_url": "https://raw.githubusercontent.com/zacjones93/sweet-angel-bakery/main/.claude/skills/timezone/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7f94a2f4-c33b-4082-b9bf-a1af80002067",
+ "name": "side-channels",
+ "namespace": "@amattas/agentic-coding/side-channels",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/side-channels",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/side-channels/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

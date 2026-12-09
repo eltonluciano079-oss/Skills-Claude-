@@ -1,0 +1,15 @@
+{
+ "id": "24db5c4f-aa19-44ba-a87f-5a3c5c349a47",
+ "name": "gemini-delegation",
+ "namespace": "@athola/claude-night-market/gemini-delegation",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/conjure/skills/gemini-delegation",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/conjure/skills/gemini-delegation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

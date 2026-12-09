@@ -1,0 +1,15 @@
+{
+ "id": "01d8bbbe-80cf-4ba5-9e9c-01d66abaef05",
+ "name": "Supabase Developer",
+ "namespace": "@daffy0208/ai-dev-standards/supabase-developer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/supabase-developer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/supabase-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

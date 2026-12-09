@@ -1,0 +1,15 @@
+{
+ "id": "837d4121-cbad-421b-9aa6-14a30e0d2c4c",
+ "name": "visual-modes",
+ "namespace": "@NickCrew/claude-cortex/visual-modes",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/visual-modes",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/visual-modes/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7cb11791-97cc-4fc5-aec0-4387d027c2ec",
+ "name": "clinical-proof-library",
+ "namespace": "@gtmagents/gtm-agents/clinical-proof-library",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/healthcare-marketing/skills/clinical-proof-library",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/healthcare-marketing/skills/clinical-proof-library/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

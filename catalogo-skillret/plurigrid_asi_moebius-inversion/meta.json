@@ -1,0 +1,15 @@
+{
+ "id": "168664e7-dd26-4d64-9424-657aed646205",
+ "name": "moebius-inversion",
+ "namespace": "@plurigrid/asi/moebius-inversion",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/moebius-inversion",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/moebius-inversion/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

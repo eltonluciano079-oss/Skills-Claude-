@@ -1,0 +1,15 @@
+{
+ "id": "280dd4d2-9f57-49a1-b74d-77d5732aac26",
+ "name": "pydantic-ai-tool-system",
+ "namespace": "@majiayu000/claude-skill-registry/pydantic-ai-tool-system",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pydantic-ai-tool-system",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pydantic-ai-tool-system/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

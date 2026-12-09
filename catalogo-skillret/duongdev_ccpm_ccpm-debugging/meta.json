@@ -1,0 +1,15 @@
+{
+ "id": "11fa2deb-b6a0-4e1f-9a1f-f452f60b4609",
+ "name": "ccpm-debugging",
+ "namespace": "@duongdev/ccpm/ccpm-debugging",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/ccpm-debugging",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/ccpm-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

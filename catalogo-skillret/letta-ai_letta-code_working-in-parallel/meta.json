@@ -1,0 +1,15 @@
+{
+ "id": "f841f947-b973-49c7-bc70-6c0daf25d73c",
+ "name": "working-in-parallel",
+ "namespace": "@letta-ai/letta-code/working-in-parallel",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta-code",
+ "source_url": "https://github.com/letta-ai/letta-code/tree/main/src/skills/builtin/working-in-parallel",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta-code/main/src/skills/builtin/working-in-parallel/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

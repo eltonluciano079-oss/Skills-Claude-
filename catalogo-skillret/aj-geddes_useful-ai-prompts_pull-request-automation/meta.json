@@ -1,0 +1,15 @@
+{
+ "id": "e4b8f2a2-8282-4823-9ebf-67776bddecb7",
+ "name": "pull-request-automation",
+ "namespace": "@aj-geddes/useful-ai-prompts/pull-request-automation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/pull-request-automation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/pull-request-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

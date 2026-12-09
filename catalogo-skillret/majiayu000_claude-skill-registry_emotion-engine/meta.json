@@ -1,0 +1,15 @@
+{
+ "id": "070c4644-f385-42ff-8878-5fae151b9b5a",
+ "name": "emotion-engine",
+ "namespace": "@majiayu000/claude-skill-registry/emotion-engine",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/emotion-engine",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/emotion-engine/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

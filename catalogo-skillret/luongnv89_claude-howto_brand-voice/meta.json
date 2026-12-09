@@ -1,0 +1,15 @@
+{
+ "id": "e55a5914-21ee-421d-bc64-a6009c4462c4",
+ "name": "brand-voice-consistency",
+ "namespace": "@luongnv89/claude-howto/brand-voice",
+ "author": "luongnv89",
+ "license": "mit",
+ "repo": "luongnv89/claude-howto",
+ "source_url": "https://github.com/luongnv89/claude-howto/tree/main/03-skills/brand-voice",
+ "raw_url": "https://raw.githubusercontent.com/luongnv89/claude-howto/main/03-skills/brand-voice/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

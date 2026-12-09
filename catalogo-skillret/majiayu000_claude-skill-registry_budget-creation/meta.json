@@ -1,0 +1,15 @@
+{
+ "id": "63cf1e68-ed4f-41b6-acc2-484e342d6af2",
+ "name": "budget-creation",
+ "namespace": "@majiayu000/claude-skill-registry/budget-creation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/budget-creation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/budget-creation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

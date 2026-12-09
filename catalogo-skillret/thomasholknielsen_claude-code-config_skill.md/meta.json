@@ -1,0 +1,15 @@
+{
+ "id": "b2dca656-afea-455d-bbea-83ec8c5036ab",
+ "name": "skill-name",
+ "namespace": "@thomasholknielsen/claude-code-config/skill.md",
+ "author": "thomasholknielsen",
+ "license": "mit",
+ "repo": "thomasholknielsen/claude-code-config",
+ "source_url": "https://github.com/thomasholknielsen/claude-code-config/tree/master/templates/skills/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/thomasholknielsen/claude-code-config/master/templates/skills/skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

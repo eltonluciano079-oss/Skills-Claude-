@@ -1,0 +1,15 @@
+{
+ "id": "befbe48d-992d-439c-9481-f84bab5e3de5",
+ "name": "Wheels Plugin Generator",
+ "namespace": "@majiayu000/claude-skill-registry/wheels-plugin-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/wheels-plugin-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/wheels-plugin-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "108d8a30-01e2-4da9-9399-16113fa36520",
+ "name": "foundry-testing",
+ "namespace": "@towns-protocol/towns/foundry-testing",
+ "author": "towns-protocol",
+ "license": "mit",
+ "repo": "towns-protocol/towns",
+ "source_url": "https://github.com/towns-protocol/towns/tree/main/.claude/skills/foundry-testing",
+ "raw_url": "https://raw.githubusercontent.com/towns-protocol/towns/main/.claude/skills/foundry-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "053d3e0e-b6db-4a1d-8b83-4e8d3f3ab100",
+ "name": "axiom-metal-migration-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-metal-migration-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-metal-migration-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-metal-migration-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

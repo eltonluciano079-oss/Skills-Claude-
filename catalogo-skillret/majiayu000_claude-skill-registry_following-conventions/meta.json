@@ -1,0 +1,15 @@
+{
+ "id": "822e4d0d-1e82-4590-ad67-3921cc9bd61d",
+ "name": "following-conventions",
+ "namespace": "@majiayu000/claude-skill-registry/following-conventions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/following-conventions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/following-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

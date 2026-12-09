@@ -1,0 +1,15 @@
+{
+ "id": "12a77399-7141-444f-b85a-34a50015e00f",
+ "name": "instagram",
+ "namespace": "@nicepkg/ai-workflow/instagram",
+ "author": "nicepkg",
+ "license": "mit",
+ "repo": "nicepkg/ai-workflow",
+ "source_url": "https://github.com/nicepkg/ai-workflow/tree/main/workflows/video-creator-workflow/.claude/skills/instagram",
+ "raw_url": "https://raw.githubusercontent.com/nicepkg/ai-workflow/main/workflows/video-creator-workflow/.claude/skills/instagram/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

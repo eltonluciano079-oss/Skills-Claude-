@@ -1,0 +1,15 @@
+{
+ "id": "25b06e08-40f6-482f-98f5-37f2b1fac03d",
+ "name": "phpstan-runner",
+ "namespace": "@LongTermSupport/php-qa-ci/phpstan-runner",
+ "author": "LongTermSupport",
+ "license": "mit",
+ "repo": "LongTermSupport/php-qa-ci",
+ "source_url": "https://github.com/LongTermSupport/php-qa-ci/tree/php8.4/.claude/skills/phpstan-runner",
+ "raw_url": "https://raw.githubusercontent.com/LongTermSupport/php-qa-ci/php8.4/.claude/skills/phpstan-runner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

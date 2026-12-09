@@ -1,0 +1,15 @@
+{
+ "id": "532b20c5-ae36-4545-b949-d88e732603ce",
+ "name": "docs-cleaner",
+ "namespace": "@daymade/claude-code-skills/docs-cleaner",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/docs-cleaner",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/docs-cleaner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "refactor",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

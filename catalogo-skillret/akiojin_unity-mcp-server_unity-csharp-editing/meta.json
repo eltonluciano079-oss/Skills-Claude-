@@ -1,0 +1,15 @@
+{
+ "id": "60115fe3-5a7a-4a90-b044-8f689512b45d",
+ "name": "unity-csharp-editing",
+ "namespace": "@akiojin/unity-mcp-server/unity-csharp-editing",
+ "author": "akiojin",
+ "license": "mit",
+ "repo": "akiojin/unity-mcp-server",
+ "source_url": "https://github.com/akiojin/unity-mcp-server/tree/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-csharp-editing",
+ "raw_url": "https://raw.githubusercontent.com/akiojin/unity-mcp-server/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-csharp-editing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

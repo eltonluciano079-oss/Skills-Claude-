@@ -1,0 +1,15 @@
+{
+ "id": "0ed56252-5c0d-4a64-b5ab-26404d468fa9",
+ "name": "landing-page-copywriter",
+ "namespace": "@OneWave-AI/claude-skills/landing-page-copywriter",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/landing-page-copywriter",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/landing-page-copywriter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

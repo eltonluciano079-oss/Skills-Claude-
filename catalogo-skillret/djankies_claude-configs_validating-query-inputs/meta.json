@@ -1,0 +1,15 @@
+{
+ "id": "5a8dc215-e4ad-4aa8-b0a8-55cfb71b13f9",
+ "name": "validating-query-inputs",
+ "namespace": "@djankies/claude-configs/validating-query-inputs",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/validating-query-inputs",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/validating-query-inputs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

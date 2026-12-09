@@ -1,0 +1,15 @@
+{
+ "id": "0baa70a4-e284-48b1-9bf5-db8821d96e65",
+ "name": "wish-ssh-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/wish-ssh-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/wish-ssh-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/wish-ssh-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d8f35b71-018f-4d7c-b004-e623ee212ef1",
+ "name": "ruby",
+ "namespace": "@el-feo/ai-context/ruby",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/ruby-rails/skills/ruby",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/ruby-rails/skills/ruby/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

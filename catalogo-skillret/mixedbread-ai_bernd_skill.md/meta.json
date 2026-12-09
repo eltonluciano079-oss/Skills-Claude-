@@ -1,0 +1,15 @@
+{
+ "id": "cd9cc292-ef3c-4c92-a6ef-b2ba5cf4a9a4",
+ "name": "research",
+ "namespace": "@mixedbread-ai/bernd/skill.md",
+ "author": "mixedbread-ai",
+ "license": "apache-2.0",
+ "repo": "mixedbread-ai/bernd",
+ "source_url": "https://github.com/mixedbread-ai/bernd/tree/main/skills/research/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/mixedbread-ai/bernd/main/skills/research/skill.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

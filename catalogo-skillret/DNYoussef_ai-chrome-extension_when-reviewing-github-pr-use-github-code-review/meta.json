@@ -1,0 +1,15 @@
+{
+ "id": "c11d96fd-4eb7-4c54-9f5a-15e4dc6ab475",
+ "name": "when-reviewing-github-pr-use-github-code-review",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-reviewing-github-pr-use-github-code-review",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/github-integration/when-reviewing-github-pr-use-github-code-review",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/github-integration/when-reviewing-github-pr-use-github-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

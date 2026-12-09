@@ -1,0 +1,15 @@
+{
+ "id": "213d19c6-c618-47c8-a475-d7f393f23d37",
+ "name": "backend-latency-profiler-helper",
+ "namespace": "@patricio0312rev/skillset/backend-latency-profiler-helper",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/performance/backend-latency-profiler-helper",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/performance/backend-latency-profiler-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

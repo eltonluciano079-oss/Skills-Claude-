@@ -1,0 +1,15 @@
+{
+ "id": "7153b0a4-89de-41d5-9d0d-15aa3bad864e",
+ "name": "plan-and-design-page",
+ "namespace": "@majiayu000/claude-skill-registry/plan-and-design-page",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/plan-and-design-page",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/plan-and-design-page/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

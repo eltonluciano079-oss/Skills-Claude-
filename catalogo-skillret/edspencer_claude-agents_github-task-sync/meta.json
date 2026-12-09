@@ -1,0 +1,15 @@
+{
+ "id": "edc4ea36-d203-419c-afbf-b5970269a28b",
+ "name": "github-task-sync",
+ "namespace": "@edspencer/claude-agents/github-task-sync",
+ "author": "edspencer",
+ "license": "mit",
+ "repo": "edspencer/claude-agents",
+ "source_url": "https://github.com/edspencer/claude-agents/tree/main/plugins/product-team/skills/github-task-sync",
+ "raw_url": "https://raw.githubusercontent.com/edspencer/claude-agents/main/plugins/product-team/skills/github-task-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

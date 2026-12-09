@@ -1,0 +1,15 @@
+{
+ "id": "75f808c6-f3f3-4546-95c9-bc9f3be7211b",
+ "name": "sysml-modeling",
+ "namespace": "@melodic-software/claude-code-plugins/sysml-modeling",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/formal-specification/skills/sysml-modeling",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/formal-specification/skills/sysml-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "systems"
+}

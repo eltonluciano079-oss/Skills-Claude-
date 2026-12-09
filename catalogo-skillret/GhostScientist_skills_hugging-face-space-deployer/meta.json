@@ -1,0 +1,15 @@
+{
+ "id": "db7bdcce-9b03-4a7f-a63e-172e9bcffc0f",
+ "name": "hugging-face-space-deployer",
+ "namespace": "@GhostScientist/skills/hugging-face-space-deployer",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/skills/hugging-face-space-deployer",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/skills/hugging-face-space-deployer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

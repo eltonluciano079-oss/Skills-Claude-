@@ -1,0 +1,15 @@
+{
+ "id": "764286e0-8944-4aff-837e-2b502f60db91",
+ "name": "sync-from-vibe-workflow",
+ "namespace": "@doodledood/codex-workflow/sync-from-vibe-workflow",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/.claude/skills/sync-from-vibe-workflow",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/.claude/skills/sync-from-vibe-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

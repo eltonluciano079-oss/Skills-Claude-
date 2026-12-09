@@ -1,0 +1,15 @@
+{
+ "id": "8715cc5a-0de5-4caf-8785-a83cc0a63ed3",
+ "name": "terraform",
+ "namespace": "@Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/terraform",
+ "author": "Rene-Kuhm",
+ "license": "mit",
+ "repo": "Rene-Kuhm/opencode-ohmyopencode-claude-configuracion",
+ "source_url": "https://github.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/tree/main/skills/terraform",
+ "raw_url": "https://raw.githubusercontent.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/main/skills/terraform/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

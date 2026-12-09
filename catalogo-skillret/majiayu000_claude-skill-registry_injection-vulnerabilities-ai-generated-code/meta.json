@@ -1,0 +1,15 @@
+{
+ "id": "c659013f-e659-4d53-a24b-fdd524283083",
+ "name": "injection-vulnerabilities-ai-generated-code",
+ "namespace": "@majiayu000/claude-skill-registry/injection-vulnerabilities-ai-generated-code",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/injection-vulnerabilities-ai-generated-code",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/injection-vulnerabilities-ai-generated-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

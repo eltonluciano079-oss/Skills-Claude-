@@ -1,0 +1,15 @@
+{
+ "id": "343819ac-cc6e-41de-ac87-77bb878a1189",
+ "name": "forecast-modeling",
+ "namespace": "@gtmagents/gtm-agents/forecast-modeling",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/revenue-forecasting-pipeline/skills/forecast-modeling",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/revenue-forecasting-pipeline/skills/forecast-modeling/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

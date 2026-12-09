@@ -1,0 +1,15 @@
+{
+ "id": "3a5163f9-f485-477e-9139-82120a5d91b3",
+ "name": "orchestrate",
+ "namespace": "@djgrant/the-scientist/orchestrate",
+ "author": "djgrant",
+ "license": "mit",
+ "repo": "djgrant/the-scientist",
+ "source_url": "https://github.com/djgrant/the-scientist/tree/main/skill/orchestrate",
+ "raw_url": "https://raw.githubusercontent.com/djgrant/the-scientist/main/skill/orchestrate/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

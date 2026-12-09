@@ -1,0 +1,15 @@
+{
+ "id": "f1eb53ac-7fc0-47b8-8901-65aa2ee176ae",
+ "name": "python-project-setup",
+ "namespace": "@tasanakorn/cc-marketplace/python-project-setup",
+ "author": "tasanakorn",
+ "license": "mit",
+ "repo": "tasanakorn/cc-marketplace",
+ "source_url": "https://github.com/tasanakorn/cc-marketplace/tree/main/plugins/python-dev/skills/python-project-setup",
+ "raw_url": "https://raw.githubusercontent.com/tasanakorn/cc-marketplace/main/plugins/python-dev/skills/python-project-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

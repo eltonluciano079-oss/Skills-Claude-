@@ -1,0 +1,15 @@
+{
+ "id": "f38348ef-13c4-4a2e-9267-0e32c323a103",
+ "name": "langchain-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/langchain-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/langchain-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/langchain-patterns/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

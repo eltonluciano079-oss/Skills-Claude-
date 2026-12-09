@@ -1,0 +1,15 @@
+{
+ "id": "0d2c5c29-705a-43c2-b5df-303c9c3940be",
+ "name": "mlx",
+ "namespace": "@itsmostafa/llm-engineering-skills/mlx",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/llm-engineering-skills",
+ "source_url": "https://github.com/itsmostafa/llm-engineering-skills/tree/main/skills/mlx",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/llm-engineering-skills/main/skills/mlx/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

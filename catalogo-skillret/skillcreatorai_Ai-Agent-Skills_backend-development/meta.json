@@ -1,0 +1,15 @@
+{
+ "id": "75302564-4f76-4b94-bc96-264b64fe2068",
+ "name": "backend-development",
+ "namespace": "@skillcreatorai/Ai-Agent-Skills/backend-development",
+ "author": "skillcreatorai",
+ "license": "mit",
+ "repo": "skillcreatorai/Ai-Agent-Skills",
+ "source_url": "https://github.com/skillcreatorai/Ai-Agent-Skills/tree/main/skills/backend-development",
+ "raw_url": "https://raw.githubusercontent.com/skillcreatorai/Ai-Agent-Skills/main/skills/backend-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

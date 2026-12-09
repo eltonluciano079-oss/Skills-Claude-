@@ -1,0 +1,15 @@
+{
+ "id": "fcb16e58-1554-4898-9c0a-f9ab5996ac90",
+ "name": "enact/docs/guide",
+ "namespace": "@while-basic/enact-template/guide",
+ "author": "while-basic",
+ "license": "apache-2.0",
+ "repo": "while-basic/enact-template",
+ "source_url": "https://github.com/while-basic/enact-template/tree/main/examples/guide",
+ "raw_url": "https://raw.githubusercontent.com/while-basic/enact-template/main/examples/guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

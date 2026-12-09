@@ -1,0 +1,15 @@
+{
+ "id": "2c67b680-dc62-4b2c-9ca0-6b6e76463d05",
+ "name": "java-architect",
+ "namespace": "@Jeffallan/claude-skills/java-architect",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/java-architect",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/java-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

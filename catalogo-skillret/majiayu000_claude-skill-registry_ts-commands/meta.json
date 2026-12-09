@@ -1,0 +1,15 @@
+{
+ "id": "49259220-3074-4d93-8f30-cc5358ca7b5c",
+ "name": "ts-commands",
+ "namespace": "@majiayu000/claude-skill-registry/ts-commands",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ts-commands",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ts-commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

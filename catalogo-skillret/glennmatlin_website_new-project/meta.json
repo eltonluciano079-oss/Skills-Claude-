@@ -1,0 +1,15 @@
+{
+ "id": "813ef0c2-c285-40a9-942a-9a83423529f9",
+ "name": "new-project",
+ "namespace": "@glennmatlin/website/new-project",
+ "author": "glennmatlin",
+ "license": "mit",
+ "repo": "glennmatlin/website",
+ "source_url": "https://github.com/glennmatlin/website/tree/main/.claude/skills/new-project",
+ "raw_url": "https://raw.githubusercontent.com/glennmatlin/website/main/.claude/skills/new-project/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

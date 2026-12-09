@@ -1,0 +1,15 @@
+{
+ "id": "75709d6a-235d-42e5-84bf-3e64f96b9cba",
+ "name": "doc-iplan",
+ "namespace": "@majiayu000/claude-skill-registry/doc-iplan",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/doc-iplan",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/doc-iplan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

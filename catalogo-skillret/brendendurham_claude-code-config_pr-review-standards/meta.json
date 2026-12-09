@@ -1,0 +1,15 @@
+{
+ "id": "3b41519d-1ad6-4162-985a-03f0db84a8dd",
+ "name": "pr-review-standards",
+ "namespace": "@brendendurham/claude-code-config/pr-review-standards",
+ "author": "brendendurham",
+ "license": "mit",
+ "repo": "brendendurham/claude-code-config",
+ "source_url": "https://github.com/brendendurham/claude-code-config/tree/main/skills/pr-review-standards",
+ "raw_url": "https://raw.githubusercontent.com/brendendurham/claude-code-config/main/skills/pr-review-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

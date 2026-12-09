@@ -1,0 +1,15 @@
+{
+ "id": "fb53cc08-1cdd-47d2-ba4e-80bf6d9a58ad",
+ "name": "encode-repo-serena",
+ "namespace": "@rjmurillo/ai-agents/encode-repo-serena",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/encode-repo-serena",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/encode-repo-serena/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

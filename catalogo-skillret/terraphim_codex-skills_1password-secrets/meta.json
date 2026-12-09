@@ -1,0 +1,15 @@
+{
+ "id": "db220cb3-8dfa-4454-9c3a-0e33cc25f067",
+ "name": "1password-secrets",
+ "namespace": "@terraphim/codex-skills/1password-secrets",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/codex-skills",
+ "source_url": "https://github.com/terraphim/codex-skills/tree/main/skills/1password-secrets",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/codex-skills/main/skills/1password-secrets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ddecd28e-3a01-4a4c-8b76-d8493888ebd2",
+ "name": "passport",
+ "namespace": "@majiayu000/claude-skill-registry/passport",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/passport",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/passport/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

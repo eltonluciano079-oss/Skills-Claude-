@@ -1,0 +1,15 @@
+{
+ "id": "8ffccfca-af39-4e0a-b81b-bdb974e843eb",
+ "name": "phoenixcontact",
+ "namespace": "@Cantara/lib-electronic-components/phoenixcontact",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/phoenixcontact",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/phoenixcontact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

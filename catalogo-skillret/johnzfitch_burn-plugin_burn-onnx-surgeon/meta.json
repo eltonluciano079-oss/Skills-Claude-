@@ -1,0 +1,15 @@
+{
+ "id": "cc4b119f-d0b4-4b02-ab36-14d9db56b0f7",
+ "name": "burn-onnx-surgeon",
+ "namespace": "@johnzfitch/burn-plugin/burn-onnx-surgeon",
+ "author": "johnzfitch",
+ "license": "mit",
+ "repo": "johnzfitch/burn-plugin",
+ "source_url": "https://github.com/johnzfitch/burn-plugin/tree/master/skills/burn-onnx-surgeon",
+ "raw_url": "https://raw.githubusercontent.com/johnzfitch/burn-plugin/master/skills/burn-onnx-surgeon/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0e5c7406-7aa0-47ea-8d61-4a5e03f38db3",
+ "name": "SKILL-NAME-HERE",
+ "namespace": "@tnez/dot-agents/basic-skill.md",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/dot-agents",
+ "source_url": "https://github.com/tnez/dot-agents/tree/main/skills/meta/skill-creator/templates/basic-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/tnez/dot-agents/main/skills/meta/skill-creator/templates/basic-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

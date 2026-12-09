@@ -1,0 +1,15 @@
+{
+ "id": "b901d4d2-8817-4e97-9941-675b3b3557dd",
+ "name": "llm-governance",
+ "namespace": "@majiayu000/claude-skill-registry/llm-governance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/llm-governance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/llm-governance/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

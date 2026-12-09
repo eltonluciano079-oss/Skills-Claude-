@@ -1,0 +1,15 @@
+{
+ "id": "659f9565-6a04-4cfb-95e8-182d0c8115c8",
+ "name": "lint-service",
+ "namespace": "@gar-ai/mallorn/lint-service",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/lint-service",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/lint-service/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

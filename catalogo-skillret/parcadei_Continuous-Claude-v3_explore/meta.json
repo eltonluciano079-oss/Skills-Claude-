@@ -1,0 +1,15 @@
+{
+ "id": "aa67765b-459b-41d7-a7bf-b3ef8c804b8b",
+ "name": "explore",
+ "namespace": "@parcadei/Continuous-Claude-v3/explore",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/explore",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/explore/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

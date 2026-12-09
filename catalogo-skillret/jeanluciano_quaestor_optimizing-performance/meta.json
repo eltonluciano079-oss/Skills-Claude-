@@ -1,0 +1,15 @@
+{
+ "id": "f6145723-90d0-4986-ba39-ab5fedfae84d",
+ "name": "Optimizing Performance",
+ "namespace": "@jeanluciano/quaestor/optimizing-performance",
+ "author": "jeanluciano",
+ "license": "mit",
+ "repo": "jeanluciano/quaestor",
+ "source_url": "https://github.com/jeanluciano/quaestor/tree/main/src/quaestor/skills/optimizing-performance",
+ "raw_url": "https://raw.githubusercontent.com/jeanluciano/quaestor/main/src/quaestor/skills/optimizing-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

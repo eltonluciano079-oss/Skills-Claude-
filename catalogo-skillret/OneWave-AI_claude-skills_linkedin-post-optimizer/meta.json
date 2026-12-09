@@ -1,0 +1,15 @@
+{
+ "id": "a47d12da-1a59-43a4-aded-469feb39ff4e",
+ "name": "linkedin-post-optimizer",
+ "namespace": "@OneWave-AI/claude-skills/linkedin-post-optimizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/linkedin-post-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/linkedin-post-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

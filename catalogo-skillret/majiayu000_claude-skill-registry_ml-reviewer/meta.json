@@ -1,0 +1,15 @@
+{
+ "id": "70136876-a1e0-4ba6-85a4-ec74a3afe175",
+ "name": "ml-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/ml-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ml-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ml-reviewer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

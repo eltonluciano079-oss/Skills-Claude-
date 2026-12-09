@@ -1,0 +1,15 @@
+{
+ "id": "1b314b90-3c53-4d05-9dbd-32e865a758b0",
+ "name": "aws-lambda",
+ "namespace": "@TerminalSkills/skills/aws-lambda",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/aws-lambda",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/aws-lambda/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

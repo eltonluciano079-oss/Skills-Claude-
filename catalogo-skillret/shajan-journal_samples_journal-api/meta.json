@@ -1,0 +1,15 @@
+{
+ "id": "f74c4fcc-b8ae-44cc-997e-1e7866f248fd",
+ "name": "journal-api",
+ "namespace": "@shajan-journal/samples/journal-api",
+ "author": "shajan-journal",
+ "license": "apache-2.0",
+ "repo": "shajan-journal/samples",
+ "source_url": "https://github.com/shajan-journal/samples/tree/main/vercel/api-server/.claude/skills/journal-api",
+ "raw_url": "https://raw.githubusercontent.com/shajan-journal/samples/main/vercel/api-server/.claude/skills/journal-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

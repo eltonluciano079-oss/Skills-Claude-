@@ -1,0 +1,15 @@
+{
+ "id": "2e62f3e8-fbd3-496f-805a-8582b9e3560b",
+ "name": "foundation-models",
+ "namespace": "@johnrogers/claude-swift-engineering/foundation-models",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/foundation-models",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/foundation-models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

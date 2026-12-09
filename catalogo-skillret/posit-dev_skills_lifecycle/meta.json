@@ -1,0 +1,15 @@
+{
+ "id": "86db464a-2fa5-4cad-ad00-dc9670da8a6c",
+ "name": "lifecycle",
+ "namespace": "@posit-dev/skills/lifecycle",
+ "author": "posit-dev",
+ "license": "mit",
+ "repo": "posit-dev/skills",
+ "source_url": "https://github.com/posit-dev/skills/tree/main/r-lib/lifecycle",
+ "raw_url": "https://raw.githubusercontent.com/posit-dev/skills/main/r-lib/lifecycle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

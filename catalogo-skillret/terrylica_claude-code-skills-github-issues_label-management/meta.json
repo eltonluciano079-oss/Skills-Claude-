@@ -1,0 +1,15 @@
+{
+ "id": "fabee438-8f74-48de-af0c-d38b3db36f6d",
+ "name": "label-management",
+ "namespace": "@terrylica/claude-code-skills-github-issues/label-management",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/claude-code-skills-github-issues",
+ "source_url": "https://github.com/terrylica/claude-code-skills-github-issues/tree/main/skills/github-issues/label-management",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/claude-code-skills-github-issues/main/skills/github-issues/label-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

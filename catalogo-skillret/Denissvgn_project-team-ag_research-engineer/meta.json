@@ -1,0 +1,15 @@
+{
+ "id": "b1014655-c298-4362-9d1d-02f72f58ec4a",
+ "name": "research-engineer",
+ "namespace": "@Denissvgn/project-team-ag/research-engineer",
+ "author": "Denissvgn",
+ "license": "mit",
+ "repo": "Denissvgn/project-team-ag",
+ "source_url": "https://github.com/Denissvgn/project-team-ag/tree/main/.agent/skills/research-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Denissvgn/project-team-ag/main/.agent/skills/research-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

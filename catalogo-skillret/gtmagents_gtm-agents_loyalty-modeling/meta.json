@@ -1,0 +1,15 @@
+{
+ "id": "66876697-384d-4789-ab24-e09b1dd89033",
+ "name": "loyalty-modeling",
+ "namespace": "@gtmagents/gtm-agents/loyalty-modeling",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/loyalty-lifecycle-orchestration/skills/loyalty-modeling",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/loyalty-lifecycle-orchestration/skills/loyalty-modeling/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

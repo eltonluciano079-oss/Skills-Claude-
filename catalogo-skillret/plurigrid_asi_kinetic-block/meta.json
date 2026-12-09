@@ -1,0 +1,15 @@
+{
+ "id": "7e1fa8ad-605d-4d3a-9086-b28a70e659fc",
+ "name": "kinetic-block",
+ "namespace": "@plurigrid/asi/kinetic-block",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/kinetic-block",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/kinetic-block/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

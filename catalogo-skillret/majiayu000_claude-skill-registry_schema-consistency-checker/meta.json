@@ -1,0 +1,15 @@
+{
+ "id": "7016443a-7e05-4a9c-98d1-71abe15c5b34",
+ "name": "schema-consistency-checker",
+ "namespace": "@majiayu000/claude-skill-registry/schema-consistency-checker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/schema-consistency-checker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/schema-consistency-checker/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

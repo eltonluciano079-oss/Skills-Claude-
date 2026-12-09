@@ -1,0 +1,15 @@
+{
+ "id": "5f228401-df25-469f-8b6e-e3b0289c819d",
+ "name": "generate-mixed-media",
+ "namespace": "@feed-mob/feedmob-adpilot-mcp/generate-mixed-media",
+ "author": "feed-mob",
+ "license": "mit",
+ "repo": "feed-mob/feedmob-adpilot-mcp",
+ "source_url": "https://github.com/feed-mob/feedmob-adpilot-mcp/tree/master/src/plugins/generate-mixed-media/skills/generate-mixed-media",
+ "raw_url": "https://raw.githubusercontent.com/feed-mob/feedmob-adpilot-mcp/master/src/plugins/generate-mixed-media/skills/generate-mixed-media/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

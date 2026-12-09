@@ -1,0 +1,15 @@
+{
+ "id": "7ad37ebe-74be-4609-9eae-4e503b9df53f",
+ "name": "Severity Levels",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/severity-levels",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/41-incident-management/severity-levels",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/41-incident-management/severity-levels/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2f511a26-5bfd-473a-b937-3f269ec740b3",
+ "name": "file-todos",
+ "namespace": "@kieranklaassen/compound-engineering-plugin/file-todos",
+ "author": "kieranklaassen",
+ "license": "mit",
+ "repo": "kieranklaassen/compound-engineering-plugin",
+ "source_url": "https://github.com/kieranklaassen/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/file-todos",
+ "raw_url": "https://raw.githubusercontent.com/kieranklaassen/compound-engineering-plugin/main/plugins/compound-engineering/skills/file-todos/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

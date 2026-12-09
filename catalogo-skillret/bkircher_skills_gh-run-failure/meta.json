@@ -1,0 +1,15 @@
+{
+ "id": "30c04eb8-b74a-4cc9-bcb8-ced2341b4bc5",
+ "name": "gh-run-failure",
+ "namespace": "@bkircher/skills/gh-run-failure",
+ "author": "bkircher",
+ "license": "mit",
+ "repo": "bkircher/skills",
+ "source_url": "https://github.com/bkircher/skills/tree/main/gh-run-failure",
+ "raw_url": "https://raw.githubusercontent.com/bkircher/skills/main/gh-run-failure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

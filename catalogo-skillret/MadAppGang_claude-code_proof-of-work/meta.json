@@ -1,0 +1,15 @@
+{
+ "id": "26aafb86-e6bf-4ce5-8870-1fb583b34d22",
+ "name": "proof-of-work",
+ "namespace": "@MadAppGang/claude-code/proof-of-work",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/autopilot/skills/proof-of-work",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/autopilot/skills/proof-of-work/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

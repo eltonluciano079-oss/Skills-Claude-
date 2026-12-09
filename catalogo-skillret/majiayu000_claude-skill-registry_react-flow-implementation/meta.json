@@ -1,0 +1,15 @@
+{
+ "id": "e0542160-dc06-4103-a02a-cbeea65a885d",
+ "name": "react-flow-implementation",
+ "namespace": "@majiayu000/claude-skill-registry/react-flow-implementation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/react-flow-implementation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/react-flow-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

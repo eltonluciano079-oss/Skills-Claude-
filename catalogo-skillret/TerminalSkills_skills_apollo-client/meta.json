@@ -1,0 +1,15 @@
+{
+ "id": "1bc3328a-5980-42c4-aef9-22b61f45e455",
+ "name": "apollo-client",
+ "namespace": "@TerminalSkills/skills/apollo-client",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/apollo-client",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/apollo-client/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

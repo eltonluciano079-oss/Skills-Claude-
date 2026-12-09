@@ -1,0 +1,15 @@
+{
+ "id": "d6012b68-c022-40e8-8568-e5b00f998971",
+ "name": "vite-build-tool",
+ "namespace": "@bobmatnyc/claude-mpm-skills/vite",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/build/vite",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/build/vite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "web_frontend"
+}

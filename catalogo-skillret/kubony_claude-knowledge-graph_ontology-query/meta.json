@@ -1,0 +1,15 @@
+{
+ "id": "672427c5-cbf5-4f95-8c84-2c6b9ccbafb8",
+ "name": "ontology-query",
+ "namespace": "@kubony/claude-knowledge-graph/ontology-query",
+ "author": "kubony",
+ "license": "mit",
+ "repo": "kubony/claude-knowledge-graph",
+ "source_url": "https://github.com/kubony/claude-knowledge-graph/tree/main/.claude/skills/ontology-query",
+ "raw_url": "https://raw.githubusercontent.com/kubony/claude-knowledge-graph/main/.claude/skills/ontology-query/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

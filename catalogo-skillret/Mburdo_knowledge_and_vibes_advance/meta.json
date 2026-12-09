@@ -1,0 +1,15 @@
+{
+ "id": "bd9dc0e1-bb33-445c-a302-28a5ffab27b8",
+ "name": "advance",
+ "namespace": "@Mburdo/knowledge_and_vibes/advance",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/advance",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/advance/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

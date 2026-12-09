@@ -1,0 +1,15 @@
+{
+ "id": "f103f394-7880-443f-bd17-52c254b319a4",
+ "name": "your-skill-name",
+ "namespace": "@GhostScientist/skills/template",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/template",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/template/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

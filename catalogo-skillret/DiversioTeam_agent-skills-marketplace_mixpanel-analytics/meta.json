@@ -1,0 +1,15 @@
+{
+ "id": "2d5ce53f-438e-4b1c-8134-5a2d520ff92f",
+ "name": "mixpanel-analytics",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/mixpanel-analytics",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/mixpanel-analytics/skills/mixpanel-analytics",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/mixpanel-analytics/skills/mixpanel-analytics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

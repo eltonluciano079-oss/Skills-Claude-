@@ -1,0 +1,15 @@
+{
+ "id": "a963fcdf-e390-442b-8a57-a96034c862cc",
+ "name": "code-reviewer",
+ "namespace": "@Jeffallan/claude-skills/code-reviewer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d5881d37-a5fb-4752-8041-9518fbc2565a",
+ "name": "write-documentation",
+ "namespace": "@r3bl-org/r3bl-open-core/write-documentation",
+ "author": "r3bl-org",
+ "license": "apache-2.0",
+ "repo": "r3bl-org/r3bl-open-core",
+ "source_url": "https://github.com/r3bl-org/r3bl-open-core/tree/main/.claude/skills/write-documentation",
+ "raw_url": "https://raw.githubusercontent.com/r3bl-org/r3bl-open-core/main/.claude/skills/write-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

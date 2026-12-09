@@ -1,0 +1,15 @@
+{
+ "id": "0a194ff7-6b49-4153-9b20-3e36c9ebfca5",
+ "name": "api-changelog-versioning",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-changelog-versioning",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-changelog-versioning",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-changelog-versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

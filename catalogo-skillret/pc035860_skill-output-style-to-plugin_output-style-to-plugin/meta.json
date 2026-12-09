@@ -1,0 +1,15 @@
+{
+ "id": "c92a06fc-4eab-4efa-a008-0ba0e5a840a0",
+ "name": "output-style-to-plugin",
+ "namespace": "@pc035860/skill-output-style-to-plugin/output-style-to-plugin",
+ "author": "pc035860",
+ "license": "mit",
+ "repo": "pc035860/skill-output-style-to-plugin",
+ "source_url": "https://github.com/pc035860/skill-output-style-to-plugin/tree/main/output-style-to-plugin",
+ "raw_url": "https://raw.githubusercontent.com/pc035860/skill-output-style-to-plugin/main/output-style-to-plugin/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

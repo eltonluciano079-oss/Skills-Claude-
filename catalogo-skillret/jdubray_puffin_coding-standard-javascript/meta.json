@@ -1,0 +1,15 @@
+{
+ "id": "4c38351f-d5c1-4894-9e77-fc04c5415c2f",
+ "name": "coding-standard-javascript",
+ "namespace": "@jdubray/puffin/coding-standard-javascript",
+ "author": "jdubray",
+ "license": "mit",
+ "repo": "jdubray/puffin",
+ "source_url": "https://github.com/jdubray/puffin/tree/main/.claude/skills/coding-standard-javascript",
+ "raw_url": "https://raw.githubusercontent.com/jdubray/puffin/main/.claude/skills/coding-standard-javascript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

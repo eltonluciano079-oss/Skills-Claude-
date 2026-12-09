@@ -1,0 +1,15 @@
+{
+ "id": "a89fd8cb-0d43-49a6-8482-0c7149440e13",
+ "name": "fathom",
+ "namespace": "@clawdbot/skills/fathom",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/stopmoclay/fathom",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/stopmoclay/fathom/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

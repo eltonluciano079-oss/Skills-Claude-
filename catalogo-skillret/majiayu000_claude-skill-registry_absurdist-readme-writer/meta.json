@@ -1,0 +1,15 @@
+{
+ "id": "9094ebd6-3905-45bc-a4b6-6bac2a2375e8",
+ "name": "absurdist-readme-writer",
+ "namespace": "@majiayu000/claude-skill-registry/absurdist-readme-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/absurdist-readme-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/absurdist-readme-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

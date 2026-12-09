@@ -1,0 +1,15 @@
+{
+ "id": "5c4f4633-491b-4690-9785-84de6e2e1b4a",
+ "name": "cognitive-lensing",
+ "namespace": "@majiayu000/claude-skill-registry/cognitive-lensing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/cognitive-lensing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/cognitive-lensing/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

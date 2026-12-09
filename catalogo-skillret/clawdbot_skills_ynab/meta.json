@@ -1,0 +1,15 @@
+{
+ "id": "7d480f8e-9cda-4306-aef4-de496ebde9cf",
+ "name": "ynab",
+ "namespace": "@clawdbot/skills/ynab",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/obviyus/ynab",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/obviyus/ynab/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

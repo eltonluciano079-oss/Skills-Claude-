@@ -1,0 +1,15 @@
+{
+ "id": "7eec8f04-ecce-4520-8354-39adc97fc18e",
+ "name": "Global Atomic Design",
+ "namespace": "@jaypaulb/CanvusAPI-LLMDemo/global-atomic-design",
+ "author": "jaypaulb",
+ "license": "mit",
+ "repo": "jaypaulb/CanvusAPI-LLMDemo",
+ "source_url": "https://github.com/jaypaulb/CanvusAPI-LLMDemo/tree/main/.claude/skills/global-atomic-design",
+ "raw_url": "https://raw.githubusercontent.com/jaypaulb/CanvusAPI-LLMDemo/main/.claude/skills/global-atomic-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

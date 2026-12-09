@@ -1,0 +1,15 @@
+{
+ "id": "3c0f8bbf-d82b-4501-afe7-4af1c9f2e7c8",
+ "name": "ios-development",
+ "namespace": "@travisjneuman/.claude/ios-development",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/ios-development",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/ios-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

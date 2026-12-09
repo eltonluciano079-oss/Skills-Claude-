@@ -1,0 +1,15 @@
+{
+ "id": "ee4123d7-4a48-4265-b89c-3cd81e156146",
+ "name": "interface-design",
+ "namespace": "@Dammyjay93/interface-design/interface-design",
+ "author": "Dammyjay93",
+ "license": "mit",
+ "repo": "Dammyjay93/interface-design",
+ "source_url": "https://github.com/Dammyjay93/interface-design/tree/main/.claude/skills/interface-design",
+ "raw_url": "https://raw.githubusercontent.com/Dammyjay93/interface-design/main/.claude/skills/interface-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

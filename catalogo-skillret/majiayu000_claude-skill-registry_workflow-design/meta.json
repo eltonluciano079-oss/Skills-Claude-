@@ -1,0 +1,15 @@
+{
+ "id": "0c11b8f9-0062-46f8-bfc1-8f2c2a49edbc",
+ "name": "workflow-design",
+ "namespace": "@majiayu000/claude-skill-registry/workflow-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/workflow-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/workflow-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

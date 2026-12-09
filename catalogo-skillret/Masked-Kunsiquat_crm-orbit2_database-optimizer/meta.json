@@ -1,0 +1,15 @@
+{
+ "id": "ee17a0bd-e52f-45ab-84b7-999bde9b518f",
+ "name": "database-optimizer",
+ "namespace": "@Masked-Kunsiquat/crm-orbit2/database-optimizer",
+ "author": "Masked-Kunsiquat",
+ "license": "mit",
+ "repo": "Masked-Kunsiquat/crm-orbit2",
+ "source_url": "https://github.com/Masked-Kunsiquat/crm-orbit2/tree/master/.codex/skills/database-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/Masked-Kunsiquat/crm-orbit2/master/.codex/skills/database-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

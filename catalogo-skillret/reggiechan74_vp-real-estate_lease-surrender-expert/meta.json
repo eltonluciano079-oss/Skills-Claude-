@@ -1,0 +1,15 @@
+{
+ "id": "f285abe5-bf6d-41ce-99e0-81ab7a8321c6",
+ "name": "lease-surrender-expert",
+ "namespace": "@reggiechan74/vp-real-estate/lease-surrender-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/lease-surrender-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/lease-surrender-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

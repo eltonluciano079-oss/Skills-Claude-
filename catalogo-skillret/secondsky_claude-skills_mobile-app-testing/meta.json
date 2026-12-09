@@ -1,0 +1,15 @@
+{
+ "id": "5c13798e-e9c8-451c-baab-79e2860d64f9",
+ "name": "mobile-app-testing",
+ "namespace": "@secondsky/claude-skills/mobile-app-testing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/mobile-app-testing/skills/mobile-app-testing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/mobile-app-testing/skills/mobile-app-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "mobile"
+}

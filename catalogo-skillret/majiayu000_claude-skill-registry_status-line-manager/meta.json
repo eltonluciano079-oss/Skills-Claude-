@@ -1,0 +1,15 @@
+{
+ "id": "9038c45f-3f37-4d4f-bcae-43e271c3d45a",
+ "name": "status-line-manager",
+ "namespace": "@majiayu000/claude-skill-registry/status-line-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/status-line-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/status-line-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ab830651-2256-4800-bf4a-b3d2cc2e5d89",
+ "name": "refactoring",
+ "namespace": "@bryonjacob/aug/refactoring",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-dev/skills/refactoring",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-dev/skills/refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

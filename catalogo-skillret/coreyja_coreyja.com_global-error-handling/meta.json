@@ -1,0 +1,15 @@
+{
+ "id": "7a8f12c8-9825-4798-8cb8-1834f056b6ff",
+ "name": "Global Error Handling",
+ "namespace": "@coreyja/coreyja.com/global-error-handling",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/global-error-handling",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/global-error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

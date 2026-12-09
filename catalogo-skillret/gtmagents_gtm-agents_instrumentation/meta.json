@@ -1,0 +1,15 @@
+{
+ "id": "2e1fa9e5-06ba-45a9-b843-0659091448dd",
+ "name": "instrumentation",
+ "namespace": "@gtmagents/gtm-agents/instrumentation",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/analytics-pipeline-orchestration/skills/instrumentation",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/analytics-pipeline-orchestration/skills/instrumentation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

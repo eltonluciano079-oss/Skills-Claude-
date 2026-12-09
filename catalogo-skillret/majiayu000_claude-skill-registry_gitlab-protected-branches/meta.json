@@ -1,0 +1,15 @@
+{
+ "id": "6578f01b-1c20-46a4-a641-8dcf436718ef",
+ "name": "gitlab-protected-branches",
+ "namespace": "@majiayu000/claude-skill-registry/gitlab-protected-branches",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gitlab-protected-branches",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gitlab-protected-branches/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

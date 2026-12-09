@@ -1,0 +1,15 @@
+{
+ "id": "8ce725f8-9a5a-4de7-ad42-f91d919d5cf8",
+ "name": "multi-manus-planning",
+ "namespace": "@kmichels/multi-manus-planning/multi-manus-planning",
+ "author": "kmichels",
+ "license": "mit",
+ "repo": "kmichels/multi-manus-planning",
+ "source_url": "https://github.com/kmichels/multi-manus-planning/tree/master/skills/multi-manus-planning",
+ "raw_url": "https://raw.githubusercontent.com/kmichels/multi-manus-planning/master/skills/multi-manus-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

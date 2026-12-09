@@ -1,0 +1,15 @@
+{
+ "id": "c6dd2241-7ce8-4587-8e93-39945f81f962",
+ "name": "databases",
+ "namespace": "@jackspace/ClaudeSkillz/databases_mrgoonie",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/databases_mrgoonie",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/databases_mrgoonie/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

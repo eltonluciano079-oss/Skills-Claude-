@@ -1,0 +1,15 @@
+{
+ "id": "eed00c43-39cf-4b8d-a26f-0a1bc300f89d",
+ "name": "Pattern Demo Generator",
+ "namespace": "@imsaif/aiex/demo-gen",
+ "author": "imsaif",
+ "license": "mit",
+ "repo": "imsaif/aiex",
+ "source_url": "https://github.com/imsaif/aiex/tree/master/.claude/skills/demo-gen",
+ "raw_url": "https://raw.githubusercontent.com/imsaif/aiex/master/.claude/skills/demo-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

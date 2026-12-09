@@ -1,0 +1,15 @@
+{
+ "id": "90fee892-0874-4091-9bd5-092230aee515",
+ "name": "writers-room",
+ "namespace": "@bybren-llc/wtfb-projects-template/writers-room",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.claude/skills/writers-room",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.claude/skills/writers-room/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

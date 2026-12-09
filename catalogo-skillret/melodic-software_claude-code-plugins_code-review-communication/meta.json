@@ -1,0 +1,15 @@
+{
+ "id": "3b7fc443-8cf6-4b88-9127-e2d715e1f9fe",
+ "name": "code-review-communication",
+ "namespace": "@melodic-software/claude-code-plugins/code-review-communication",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/code-review-communication",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/code-review-communication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "94f73c27-3dea-42fb-b90e-32ab2763d1de",
+ "name": "skill-refactoring",
+ "namespace": "@buddyh/claude-code-skills/skill.md",
+ "author": "buddyh",
+ "license": "mit",
+ "repo": "buddyh/claude-code-skills",
+ "source_url": "https://github.com/buddyh/claude-code-skills/tree/main/skill-refactoring/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/buddyh/claude-code-skills/main/skill-refactoring/skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

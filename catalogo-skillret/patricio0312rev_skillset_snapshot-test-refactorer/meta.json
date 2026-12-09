@@ -1,0 +1,15 @@
+{
+ "id": "274adce4-a6b6-4258-a442-377098786cb6",
+ "name": "snapshot-test-refactorer",
+ "namespace": "@patricio0312rev/skillset/snapshot-test-refactorer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/testing/snapshot-test-refactorer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/testing/snapshot-test-refactorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

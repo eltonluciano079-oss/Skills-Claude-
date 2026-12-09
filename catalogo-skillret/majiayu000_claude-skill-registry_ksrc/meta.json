@@ -1,0 +1,15 @@
+{
+ "id": "39e7cf51-4718-46cb-88ca-c113ae4bef82",
+ "name": "ksrc",
+ "namespace": "@majiayu000/claude-skill-registry/ksrc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/ksrc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/ksrc/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

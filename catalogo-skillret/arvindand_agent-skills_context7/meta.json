@@ -1,0 +1,15 @@
+{
+ "id": "0dfa2c0f-1199-4596-979f-94bb8d9f5fa3",
+ "name": "context7",
+ "namespace": "@arvindand/agent-skills/context7",
+ "author": "arvindand",
+ "license": "mit",
+ "repo": "arvindand/agent-skills",
+ "source_url": "https://github.com/arvindand/agent-skills/tree/main/skills/context7",
+ "raw_url": "https://raw.githubusercontent.com/arvindand/agent-skills/main/skills/context7/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

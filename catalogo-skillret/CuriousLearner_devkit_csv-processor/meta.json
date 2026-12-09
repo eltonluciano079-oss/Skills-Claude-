@@ -1,0 +1,15 @@
+{
+ "id": "80214f94-6afd-408c-9a55-eaa5e4dc13c6",
+ "name": "csv-processor",
+ "namespace": "@CuriousLearner/devkit/csv-processor",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/csv-processor",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/csv-processor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

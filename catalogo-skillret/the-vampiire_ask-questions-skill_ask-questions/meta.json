@@ -1,0 +1,15 @@
+{
+ "id": "2b17f24f-846b-415d-bf4e-40c0d9e3d733",
+ "name": "ask-questions",
+ "namespace": "@the-vampiire/ask-questions-skill/ask-questions",
+ "author": "the-vampiire",
+ "license": "mit",
+ "repo": "the-vampiire/ask-questions-skill",
+ "source_url": "https://github.com/the-vampiire/ask-questions-skill/tree/master/ask-questions",
+ "raw_url": "https://raw.githubusercontent.com/the-vampiire/ask-questions-skill/master/ask-questions/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

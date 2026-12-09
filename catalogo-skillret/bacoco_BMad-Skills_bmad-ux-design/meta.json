@@ -1,0 +1,15 @@
+{
+ "id": "042473c2-f5e9-4f3f-bf60-80366914a6d8",
+ "name": "bmad-ux-design",
+ "namespace": "@bacoco/BMad-Skills/bmad-ux-design",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-ux-design",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-ux-design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "93e526ae-25bd-4e72-9478-e16778100ae8",
+ "name": "mcd-cn",
+ "namespace": "@ryanchen01/mcd-cn/mcd-cn-1.0.0",
+ "author": "ryanchen01",
+ "license": "mit",
+ "repo": "ryanchen01/mcd-cn",
+ "source_url": "https://github.com/ryanchen01/mcd-cn/tree/master/docs/clawdbot-skill/mcd-cn-1.0.0",
+ "raw_url": "https://raw.githubusercontent.com/ryanchen01/mcd-cn/master/docs/clawdbot-skill/mcd-cn-1.0.0/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

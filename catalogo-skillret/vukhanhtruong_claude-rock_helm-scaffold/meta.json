@@ -1,0 +1,15 @@
+{
+ "id": "f399366c-6ce0-42fc-be49-7320308e5293",
+ "name": "helm-scaffold",
+ "namespace": "@vukhanhtruong/claude-rock/helm-scaffold",
+ "author": "vukhanhtruong",
+ "license": "mit",
+ "repo": "vukhanhtruong/claude-rock",
+ "source_url": "https://github.com/vukhanhtruong/claude-rock/tree/main/plugins/devops/skills/helm-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/vukhanhtruong/claude-rock/main/plugins/devops/skills/helm-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

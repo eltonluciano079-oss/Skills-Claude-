@@ -1,0 +1,15 @@
+{
+ "id": "fce353ba-2b99-415b-9465-148b09991261",
+ "name": "pr-patrol",
+ "namespace": "@SmartOzzehir/smart-plugins/pr-patrol",
+ "author": "SmartOzzehir",
+ "license": "mit",
+ "repo": "SmartOzzehir/smart-plugins",
+ "source_url": "https://github.com/SmartOzzehir/smart-plugins/tree/main/pr-patrol/skills/pr-patrol",
+ "raw_url": "https://raw.githubusercontent.com/SmartOzzehir/smart-plugins/main/pr-patrol/skills/pr-patrol/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "876d5fa5-ba92-407f-846c-27896fee5338",
+ "name": "alps2openapi",
+ "namespace": "@alps-asd/app-state-diagram/openapi",
+ "author": "alps-asd",
+ "license": "mit",
+ "repo": "alps-asd/app-state-diagram",
+ "source_url": "https://github.com/alps-asd/app-state-diagram/tree/2.x/docs/skills/openapi",
+ "raw_url": "https://raw.githubusercontent.com/alps-asd/app-state-diagram/2.x/docs/skills/openapi/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

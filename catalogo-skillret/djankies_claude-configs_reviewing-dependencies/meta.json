@@ -1,0 +1,15 @@
+{
+ "id": "99845fff-09ff-43a9-8ee8-c6f4d3506ff4",
+ "name": "reviewing-dependencies",
+ "namespace": "@djankies/claude-configs/reviewing-dependencies",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/review/skills/reviewing-dependencies",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/review/skills/reviewing-dependencies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

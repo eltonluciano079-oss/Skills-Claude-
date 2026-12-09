@@ -1,0 +1,15 @@
+{
+ "id": "2c6af6a2-57a9-4592-9c79-1bb922cee67e",
+ "name": "web-test-wallet-connect",
+ "namespace": "@automata-network/agent-skills/web-test-wallet-connect",
+ "author": "automata-network",
+ "license": "mit",
+ "repo": "automata-network/agent-skills",
+ "source_url": "https://github.com/automata-network/agent-skills/tree/main/web-test-wallet-connect",
+ "raw_url": "https://raw.githubusercontent.com/automata-network/agent-skills/main/web-test-wallet-connect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

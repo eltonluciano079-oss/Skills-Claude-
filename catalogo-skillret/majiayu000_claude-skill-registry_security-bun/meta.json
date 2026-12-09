@@ -1,0 +1,15 @@
+{
+ "id": "94d4da97-04f5-4217-b1c7-d127040af939",
+ "name": "security-bun",
+ "namespace": "@majiayu000/claude-skill-registry/security-bun",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/security-bun",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/security-bun/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

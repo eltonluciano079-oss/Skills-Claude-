@@ -1,0 +1,15 @@
+{
+ "id": "c89452be-fed1-43b9-a1fd-87fd4a4ff5cb",
+ "name": "team-composition-analysis",
+ "namespace": "@rmyndharis/antigravity-skills/team-composition-analysis",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/team-composition-analysis",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/team-composition-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

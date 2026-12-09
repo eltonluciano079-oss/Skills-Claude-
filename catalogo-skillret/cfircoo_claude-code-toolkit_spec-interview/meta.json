@@ -1,0 +1,15 @@
+{
+ "id": "b65652e0-9c10-4d7e-a5bf-71ab9cc90611",
+ "name": "spec-interview",
+ "namespace": "@cfircoo/claude-code-toolkit/spec-interview",
+ "author": "cfircoo",
+ "license": "mit",
+ "repo": "cfircoo/claude-code-toolkit",
+ "source_url": "https://github.com/cfircoo/claude-code-toolkit/tree/main/skills/spec-interview",
+ "raw_url": "https://raw.githubusercontent.com/cfircoo/claude-code-toolkit/main/skills/spec-interview/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

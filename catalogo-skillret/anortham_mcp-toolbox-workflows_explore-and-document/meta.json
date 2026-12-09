@@ -1,0 +1,15 @@
+{
+ "id": "75f9aaf5-832b-4541-83a6-82c6ec5cbca0",
+ "name": "explore-and-document",
+ "namespace": "@anortham/mcp-toolbox-workflows/explore-and-document",
+ "author": "anortham",
+ "license": "mit",
+ "repo": "anortham/mcp-toolbox-workflows",
+ "source_url": "https://github.com/anortham/mcp-toolbox-workflows/tree/main/skills/explore-and-document",
+ "raw_url": "https://raw.githubusercontent.com/anortham/mcp-toolbox-workflows/main/skills/explore-and-document/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

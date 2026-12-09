@@ -1,0 +1,15 @@
+{
+ "id": "6c9a264b-d6d4-4f0f-8c8e-1beb530e22ca",
+ "name": "story-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/story-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/story-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/story-analysis/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

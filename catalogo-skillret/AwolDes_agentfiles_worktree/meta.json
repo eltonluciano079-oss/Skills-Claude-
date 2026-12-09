@@ -1,0 +1,15 @@
+{
+ "id": "13b96afc-bee0-414b-80f0-04b6ab4e6ec7",
+ "name": "worktree",
+ "namespace": "@AwolDes/agentfiles/worktree",
+ "author": "AwolDes",
+ "license": "mit",
+ "repo": "AwolDes/agentfiles",
+ "source_url": "https://github.com/AwolDes/agentfiles/tree/main/.claude/skills/worktree",
+ "raw_url": "https://raw.githubusercontent.com/AwolDes/agentfiles/main/.claude/skills/worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

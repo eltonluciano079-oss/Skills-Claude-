@@ -1,0 +1,15 @@
+{
+ "id": "e19781bd-6884-4e0a-ba26-a4940cfea088",
+ "name": "verify",
+ "namespace": "@Mburdo/knowledge_and_vibes/verify",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/verify",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/verify/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

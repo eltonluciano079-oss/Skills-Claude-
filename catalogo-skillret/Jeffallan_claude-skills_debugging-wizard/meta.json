@@ -1,0 +1,15 @@
+{
+ "id": "4425991d-4520-4093-845a-4cf73b3f00e5",
+ "name": "debugging-wizard",
+ "namespace": "@Jeffallan/claude-skills/debugging-wizard",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/debugging-wizard",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/debugging-wizard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

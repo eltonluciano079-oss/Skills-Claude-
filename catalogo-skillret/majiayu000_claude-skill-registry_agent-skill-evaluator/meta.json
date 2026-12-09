@@ -1,0 +1,15 @@
+{
+ "id": "d238f751-a96a-4df6-91ef-e4b7ba423930",
+ "name": "agent-skill-evaluator",
+ "namespace": "@majiayu000/claude-skill-registry/agent-skill-evaluator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/agent-skill-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/agent-skill-evaluator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "security"
+}

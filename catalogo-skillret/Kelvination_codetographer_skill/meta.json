@@ -1,0 +1,15 @@
+{
+ "id": "da6baa0b-3c17-4e30-a1de-b262ba810b99",
+ "name": "codetographer",
+ "namespace": "@Kelvination/codetographer/skill",
+ "author": "Kelvination",
+ "license": "apache-2.0",
+ "repo": "Kelvination/codetographer",
+ "source_url": "https://github.com/Kelvination/codetographer/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/Kelvination/codetographer/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

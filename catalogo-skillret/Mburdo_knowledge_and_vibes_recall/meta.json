@@ -1,0 +1,15 @@
+{
+ "id": "87d77253-2b2b-460b-8f59-4f4b97a84b1b",
+ "name": "recall",
+ "namespace": "@Mburdo/knowledge_and_vibes/recall",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/recall",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/recall/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

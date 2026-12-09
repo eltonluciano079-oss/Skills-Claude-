@@ -1,0 +1,15 @@
+{
+ "id": "e93414f5-195e-448d-8370-551a7930dd65",
+ "name": "justfile-style",
+ "namespace": "@motlin/claude-code-plugins/justfile-style",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/justfile/skills/justfile-style",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/justfile/skills/justfile-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "05e581b4-c965-45dd-9356-d9f87387897e",
+ "name": "technical-writer",
+ "namespace": "@OneWave-AI/claude-skills/technical-writer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/technical-writer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/technical-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

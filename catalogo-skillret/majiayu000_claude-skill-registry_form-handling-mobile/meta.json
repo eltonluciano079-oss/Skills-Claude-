@@ -1,0 +1,15 @@
+{
+ "id": "a3981e00-0285-45dc-af82-4e53130d9828",
+ "name": "form-handling-mobile",
+ "namespace": "@majiayu000/claude-skill-registry/form-handling-mobile",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/form-handling-mobile",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/form-handling-mobile/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

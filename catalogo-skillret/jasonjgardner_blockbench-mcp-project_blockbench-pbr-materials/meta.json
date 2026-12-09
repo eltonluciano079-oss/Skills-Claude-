@@ -1,0 +1,15 @@
+{
+ "id": "f65a8629-aa62-4daf-b566-49fac73e0d29",
+ "name": "blockbench-pbr-materials",
+ "namespace": "@jasonjgardner/blockbench-mcp-project/blockbench-pbr-materials",
+ "author": "jasonjgardner",
+ "license": "apache-2.0",
+ "repo": "jasonjgardner/blockbench-mcp-project",
+ "source_url": "https://github.com/jasonjgardner/blockbench-mcp-project/tree/main/skills/blockbench-pbr-materials",
+ "raw_url": "https://raw.githubusercontent.com/jasonjgardner/blockbench-mcp-project/main/skills/blockbench-pbr-materials/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

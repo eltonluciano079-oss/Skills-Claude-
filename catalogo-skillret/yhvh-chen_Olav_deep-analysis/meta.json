@@ -1,0 +1,15 @@
+{
+ "id": "ef8a411c-8eb9-4282-bbfe-0089079face0",
+ "name": "Deep Analysis",
+ "namespace": "@yhvh-chen/Olav/deep-analysis",
+ "author": "yhvh-chen",
+ "license": "mit",
+ "repo": "yhvh-chen/Olav",
+ "source_url": "https://github.com/yhvh-chen/Olav/tree/main/.olav/skills/deep-analysis",
+ "raw_url": "https://raw.githubusercontent.com/yhvh-chen/Olav/main/.olav/skills/deep-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

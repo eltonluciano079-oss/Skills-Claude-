@@ -1,0 +1,15 @@
+{
+ "id": "7ab8400a-e623-4f84-a853-edc12ea0a9bd",
+ "name": "prompt-versioning",
+ "namespace": "@nexus-labs-automation/agent-observability/prompt-versioning",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/prompt-versioning",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/prompt-versioning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

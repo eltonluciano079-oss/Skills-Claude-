@@ -1,0 +1,15 @@
+{
+ "id": "3a4b2ed8-6e4a-4af8-998e-aa87b912fc4a",
+ "name": "rust-tokio-essentials",
+ "namespace": "@gar-ai/mallorn/rust-async-tokio-essentials",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-async-tokio-essentials",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-async-tokio-essentials/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

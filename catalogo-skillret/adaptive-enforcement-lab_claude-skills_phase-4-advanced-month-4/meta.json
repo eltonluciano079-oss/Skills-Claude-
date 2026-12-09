@@ -1,0 +1,15 @@
+{
+ "id": "6935de4c-ab61-4028-bc66-1fd6f91da8e8",
+ "name": "phase-4-advanced-month-4",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/phase-4-advanced-month-4",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/phase-4-advanced-month-4",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/phase-4-advanced-month-4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

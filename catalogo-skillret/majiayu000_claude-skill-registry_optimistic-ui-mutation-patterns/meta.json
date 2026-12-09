@@ -1,0 +1,15 @@
+{
+ "id": "1031892a-11d5-440b-ac7a-818f0bba2b15",
+ "name": "optimistic-ui-mutation-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/optimistic-ui-mutation-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/optimistic-ui-mutation-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/optimistic-ui-mutation-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

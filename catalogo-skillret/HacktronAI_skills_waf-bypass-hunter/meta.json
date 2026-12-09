@@ -1,0 +1,15 @@
+{
+ "id": "578bb048-341f-4a26-9394-217890ecc8c4",
+ "name": "waf-bypass-hunter",
+ "namespace": "@HacktronAI/skills/waf-bypass-hunter",
+ "author": "HacktronAI",
+ "license": "mit",
+ "repo": "HacktronAI/skills",
+ "source_url": "https://github.com/HacktronAI/skills/tree/main/waf-bypass-hunter",
+ "raw_url": "https://raw.githubusercontent.com/HacktronAI/skills/main/waf-bypass-hunter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

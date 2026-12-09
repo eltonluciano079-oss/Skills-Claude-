@@ -1,0 +1,15 @@
+{
+ "id": "12a3786a-b3aa-4e75-bed4-c8fcbaade334",
+ "name": "defectdojo",
+ "namespace": "@julianobarbosa/claude-code-skills/defectdojo-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/defectdojo-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/defectdojo-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

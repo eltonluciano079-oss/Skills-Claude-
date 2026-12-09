@@ -1,0 +1,15 @@
+{
+ "id": "23e8965d-e7a1-4952-9137-c9e07f7b3182",
+ "name": "vibe-validate",
+ "namespace": "@jdutton/vibe-validate/skill",
+ "author": "jdutton",
+ "license": "mit",
+ "repo": "jdutton/vibe-validate",
+ "source_url": "https://github.com/jdutton/vibe-validate/tree/main/docs/skill",
+ "raw_url": "https://raw.githubusercontent.com/jdutton/vibe-validate/main/docs/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4448928f-2398-42e5-8216-6d2a426a63e7",
+ "name": "mcp-troubleshooting",
+ "namespace": "@j0KZ/mcp-agents/mcp-troubleshooting",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/mcp-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/mcp-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

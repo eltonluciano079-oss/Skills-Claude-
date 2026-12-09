@@ -1,0 +1,15 @@
+{
+ "id": "5d021e42-1f7f-4669-835b-4b7111752002",
+ "name": "dominacion-lenguaje-pictografico",
+ "namespace": "@imaginabit/Agente-Domain-Storytelling/dominacion-lenguaje-pictografico",
+ "author": "imaginabit",
+ "license": "mit",
+ "repo": "imaginabit/Agente-Domain-Storytelling",
+ "source_url": "https://github.com/imaginabit/Agente-Domain-Storytelling/tree/main/skills/dominacion-lenguaje-pictografico",
+ "raw_url": "https://raw.githubusercontent.com/imaginabit/Agente-Domain-Storytelling/main/skills/dominacion-lenguaje-pictografico/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

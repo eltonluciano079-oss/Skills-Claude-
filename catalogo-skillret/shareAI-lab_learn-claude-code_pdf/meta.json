@@ -1,0 +1,15 @@
+{
+ "id": "ae183c25-bc29-44a5-8f49-18fc51e4c6cc",
+ "name": "pdf",
+ "namespace": "@shareAI-lab/learn-claude-code/pdf",
+ "author": "shareAI-lab",
+ "license": "mit",
+ "repo": "shareAI-lab/learn-claude-code",
+ "source_url": "https://github.com/shareAI-lab/learn-claude-code/tree/main/skills/pdf",
+ "raw_url": "https://raw.githubusercontent.com/shareAI-lab/learn-claude-code/main/skills/pdf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

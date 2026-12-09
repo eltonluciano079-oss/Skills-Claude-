@@ -1,0 +1,15 @@
+{
+ "id": "798f5e3f-b70e-4a0f-ad54-588118fb9d19",
+ "name": "saving-codeacts",
+ "namespace": "@gradion-ai/freeact/saving-codeacts",
+ "author": "gradion-ai",
+ "license": "apache-2.0",
+ "repo": "gradion-ai/freeact",
+ "source_url": "https://github.com/gradion-ai/freeact/tree/main/freeact/agent/config/templates/skills/saving-codeacts",
+ "raw_url": "https://raw.githubusercontent.com/gradion-ai/freeact/main/freeact/agent/config/templates/skills/saving-codeacts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

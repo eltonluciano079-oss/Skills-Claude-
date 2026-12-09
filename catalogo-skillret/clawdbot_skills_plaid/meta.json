@@ -1,0 +1,15 @@
+{
+ "id": "c91b3d4b-2fd6-4d03-8c0a-b3f8e4b2bcad",
+ "name": "plaid",
+ "namespace": "@clawdbot/skills/plaid",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jverdi/plaid",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jverdi/plaid/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2033cb93-ff06-4b38-b88b-a1cc2614ed41",
+ "name": "add-verb",
+ "namespace": "@frizzle-chan/mudd/add-verb",
+ "author": "frizzle-chan",
+ "license": "mit",
+ "repo": "frizzle-chan/mudd",
+ "source_url": "https://github.com/frizzle-chan/mudd/tree/master/.claude/skills/add-verb",
+ "raw_url": "https://raw.githubusercontent.com/frizzle-chan/mudd/master/.claude/skills/add-verb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

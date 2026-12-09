@@ -1,0 +1,15 @@
+{
+ "id": "0aa3e157-3270-42c1-91dd-58a927ca0564",
+ "name": "ai-video-production-master",
+ "namespace": "@erichowens/some_claude_skills/ai-video-production-master",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/ai-video-production-master",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/ai-video-production-master/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

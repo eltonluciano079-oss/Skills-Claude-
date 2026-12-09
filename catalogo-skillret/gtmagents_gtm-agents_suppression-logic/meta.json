@@ -1,0 +1,15 @@
+{
+ "id": "c284db53-d0df-49fe-87d3-2889ad7f9573",
+ "name": "suppression-logic",
+ "namespace": "@gtmagents/gtm-agents/suppression-logic",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/intent-signal-orchestration/skills/suppression-logic",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/intent-signal-orchestration/skills/suppression-logic/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

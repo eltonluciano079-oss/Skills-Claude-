@@ -1,0 +1,15 @@
+{
+ "id": "89b73284-b43a-4ae3-b960-e792db730818",
+ "name": "k8s-debug",
+ "namespace": "@eveld/claude/k8s-debug",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/k8s-debug",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/k8s-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

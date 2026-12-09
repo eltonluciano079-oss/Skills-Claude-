@@ -1,0 +1,15 @@
+{
+ "id": "b40b453a-53b9-4d01-9a67-3d08a69dca8d",
+ "name": "atomic-commits",
+ "namespace": "@Zate/cc-plugins/atomic-commits",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/atomic-commits",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/atomic-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a9fe910b-cf44-461b-8b19-5aefa9040e7c",
+ "name": "postmortem",
+ "namespace": "@thoreinstein/opencode-config/postmortem",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/postmortem",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/postmortem/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

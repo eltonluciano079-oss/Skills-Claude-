@@ -1,0 +1,15 @@
+{
+ "id": "b539e520-82ab-4445-8366-686f5cb611ff",
+ "name": "kubit-validating-design",
+ "namespace": "@aniftyco/kubit/kubit-validating-design",
+ "author": "aniftyco",
+ "license": "mit",
+ "repo": "aniftyco/kubit",
+ "source_url": "https://github.com/aniftyco/kubit/tree/master/.claude/skills/kubit-validating-design",
+ "raw_url": "https://raw.githubusercontent.com/aniftyco/kubit/master/.claude/skills/kubit-validating-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

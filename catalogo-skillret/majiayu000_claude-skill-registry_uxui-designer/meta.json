@@ -1,0 +1,15 @@
+{
+ "id": "1a628f80-0158-47b4-bde4-635ad8efe6f1",
+ "name": "uxui-designer",
+ "namespace": "@majiayu000/claude-skill-registry/uxui-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/uxui-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/uxui-designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

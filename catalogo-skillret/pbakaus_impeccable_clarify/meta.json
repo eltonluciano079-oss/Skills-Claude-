@@ -1,0 +1,15 @@
+{
+ "id": "d5d5ad79-c7e5-4faa-b71d-4ee5fb58f5af",
+ "name": "clarify",
+ "namespace": "@pbakaus/impeccable/clarify",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.agents/skills/clarify",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/clarify/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "refactor",
+ "primary_object": "content",
+ "domain": "product_design"
+}

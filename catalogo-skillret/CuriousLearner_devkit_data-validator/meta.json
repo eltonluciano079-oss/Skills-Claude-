@@ -1,0 +1,15 @@
+{
+ "id": "31dbf77e-b0fc-4d7b-98c4-e6e7b14a0146",
+ "name": "data-validator",
+ "namespace": "@CuriousLearner/devkit/data-validator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/data-validator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/data-validator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f39a2c9-8293-477e-9d08-d8d781b8c22d",
+ "name": "meta-tags-optimizer",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/meta-tags-optimizer",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/build/meta-tags-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/build/meta-tags-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

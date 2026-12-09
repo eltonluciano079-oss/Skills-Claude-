@@ -1,0 +1,15 @@
+{
+ "id": "67d2dfa4-6209-4f01-8b0d-b91b51fdcf68",
+ "name": "using-wrangler",
+ "namespace": "@majiayu000/claude-skill-registry/using-wrangler",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/using-wrangler",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/using-wrangler/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

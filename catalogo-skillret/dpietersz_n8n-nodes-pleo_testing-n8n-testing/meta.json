@@ -1,0 +1,15 @@
+{
+ "id": "89818b37-b725-42a9-a50e-332fab7eb6a3",
+ "name": "Testing N8n Testing",
+ "namespace": "@dpietersz/n8n-nodes-pleo/testing-n8n-testing",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/testing-n8n-testing",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/testing-n8n-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

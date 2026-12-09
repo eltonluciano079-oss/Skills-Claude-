@@ -1,0 +1,15 @@
+{
+ "id": "eda7525b-6571-494f-a5e1-e2d4fd697b89",
+ "name": "notebooklm",
+ "namespace": "@leegonzales/AISkills/notebooklm",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/NotebookLMSkill/notebooklm",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/NotebookLMSkill/notebooklm/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

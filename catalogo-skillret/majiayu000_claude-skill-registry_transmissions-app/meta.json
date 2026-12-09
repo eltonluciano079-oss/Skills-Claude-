@@ -1,0 +1,15 @@
+{
+ "id": "e401998f-4856-40a1-8bde-d523014722bb",
+ "name": "transmissions-app",
+ "namespace": "@majiayu000/claude-skill-registry/transmissions-app",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/transmissions-app",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/transmissions-app/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

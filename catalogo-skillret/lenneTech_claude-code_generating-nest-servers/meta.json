@@ -1,0 +1,15 @@
+{
+ "id": "6570119d-c3ab-4233-9522-a589abc86f4f",
+ "name": "generating-nest-servers",
+ "namespace": "@lenneTech/claude-code/generating-nest-servers",
+ "author": "lenneTech",
+ "license": "mit",
+ "repo": "lenneTech/claude-code",
+ "source_url": "https://github.com/lenneTech/claude-code/tree/main/plugins/lt-dev/skills/generating-nest-servers",
+ "raw_url": "https://raw.githubusercontent.com/lenneTech/claude-code/main/plugins/lt-dev/skills/generating-nest-servers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

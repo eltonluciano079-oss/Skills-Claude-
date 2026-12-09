@@ -1,0 +1,15 @@
+{
+ "id": "b755c1e2-13bd-4f32-aaf2-2338337f16bb",
+ "name": "laravel-jobs",
+ "namespace": "@leeovery/claude-laravel/laravel-jobs",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-jobs",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-jobs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

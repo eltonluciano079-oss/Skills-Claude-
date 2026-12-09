@@ -1,0 +1,15 @@
+{
+ "id": "63540641-7eec-4180-abae-8677a1f87024",
+ "name": "hypothesis-testing",
+ "namespace": "@laurigates/claude-plugins/hypothesis-testing",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/testing-plugin/skills/hypothesis-testing",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/testing-plugin/skills/hypothesis-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

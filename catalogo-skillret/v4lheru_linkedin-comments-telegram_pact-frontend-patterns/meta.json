@@ -1,0 +1,15 @@
+{
+ "id": "434f8293-522d-4278-bd48-bf94294daef5",
+ "name": "pact-frontend-patterns",
+ "namespace": "@v4lheru/linkedin-comments-telegram/pact-frontend-patterns",
+ "author": "v4lheru",
+ "license": "mit",
+ "repo": "v4lheru/linkedin-comments-telegram",
+ "source_url": "https://github.com/v4lheru/linkedin-comments-telegram/tree/main/.claude/skills/pact-frontend-patterns",
+ "raw_url": "https://raw.githubusercontent.com/v4lheru/linkedin-comments-telegram/main/.claude/skills/pact-frontend-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

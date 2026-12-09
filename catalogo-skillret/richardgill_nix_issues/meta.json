@@ -1,0 +1,15 @@
+{
+ "id": "ff994d0d-a44f-4bc4-b1e4-8f7483b033d6",
+ "name": "issues",
+ "namespace": "@richardgill/nix/issues",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/nix",
+ "source_url": "https://github.com/richardgill/nix/tree/main/built/ai-agents/claude/skills/issues",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/nix/main/built/ai-agents/claude/skills/issues/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

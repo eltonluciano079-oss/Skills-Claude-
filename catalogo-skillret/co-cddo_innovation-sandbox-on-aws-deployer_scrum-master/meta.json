@@ -1,0 +1,15 @@
+{
+ "id": "7323b995-8ede-4dd5-82e0-127890af62ba",
+ "name": "Scrum Master",
+ "namespace": "@co-cddo/innovation-sandbox-on-aws-deployer/scrum-master",
+ "author": "co-cddo",
+ "license": "mit",
+ "repo": "co-cddo/innovation-sandbox-on-aws-deployer",
+ "source_url": "https://github.com/co-cddo/innovation-sandbox-on-aws-deployer/tree/main/.claude/skills/bmad/bmm/scrum-master",
+ "raw_url": "https://raw.githubusercontent.com/co-cddo/innovation-sandbox-on-aws-deployer/main/.claude/skills/bmad/bmm/scrum-master/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

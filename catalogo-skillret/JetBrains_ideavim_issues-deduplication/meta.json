@@ -1,0 +1,15 @@
+{
+ "id": "05a670d5-95c8-4092-ac53-e73ea2713090",
+ "name": "issues-deduplication",
+ "namespace": "@JetBrains/ideavim/issues-deduplication",
+ "author": "JetBrains",
+ "license": "mit",
+ "repo": "JetBrains/ideavim",
+ "source_url": "https://github.com/JetBrains/ideavim/tree/master/.claude/skills/issues-deduplication",
+ "raw_url": "https://raw.githubusercontent.com/JetBrains/ideavim/master/.claude/skills/issues-deduplication/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

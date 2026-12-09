@@ -1,0 +1,15 @@
+{
+ "id": "418d72fd-90e0-4b08-93d1-6c7978061570",
+ "name": "learning-market-research",
+ "namespace": "@majiayu000/claude-skill-registry/learning-market-research",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/learning-market-research",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/learning-market-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

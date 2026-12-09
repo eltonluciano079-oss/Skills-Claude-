@@ -1,0 +1,15 @@
+{
+ "id": "ff18289c-92ca-4305-a565-f015e193bb4d",
+ "name": "td-change-point",
+ "namespace": "@teradata-labs/claude-cookbooks/td-change-point",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-change-point",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-change-point/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

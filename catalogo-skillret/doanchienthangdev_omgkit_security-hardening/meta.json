@@ -1,0 +1,15 @@
+{
+ "id": "af73f361-9acd-4476-9771-394a55dd6e93",
+ "name": "security-hardening",
+ "namespace": "@doanchienthangdev/omgkit/security-hardening",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/security/security-hardening",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/security/security-hardening/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

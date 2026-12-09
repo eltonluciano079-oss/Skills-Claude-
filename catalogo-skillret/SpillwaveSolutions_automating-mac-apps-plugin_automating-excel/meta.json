@@ -1,0 +1,15 @@
+{
+ "id": "8771f272-8120-4595-bcbd-b2c9aef0e6bd",
+ "name": "automating-excel",
+ "namespace": "@SpillwaveSolutions/automating-mac-apps-plugin/automating-excel",
+ "author": "SpillwaveSolutions",
+ "license": "mit",
+ "repo": "SpillwaveSolutions/automating-mac-apps-plugin",
+ "source_url": "https://github.com/SpillwaveSolutions/automating-mac-apps-plugin/tree/main/plugins/automating-mac-apps-plugin/skills/automating-excel",
+ "raw_url": "https://raw.githubusercontent.com/SpillwaveSolutions/automating-mac-apps-plugin/main/plugins/automating-mac-apps-plugin/skills/automating-excel/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

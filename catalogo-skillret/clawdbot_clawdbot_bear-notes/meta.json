@@ -1,0 +1,15 @@
+{
+ "id": "3ffde29e-ca46-407f-9990-b8c575a3b073",
+ "name": "bear-notes",
+ "namespace": "@clawdbot/clawdbot/bear-notes",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/bear-notes",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/bear-notes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

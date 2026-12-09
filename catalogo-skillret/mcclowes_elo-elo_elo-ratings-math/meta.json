@@ -1,0 +1,15 @@
+{
+ "id": "631dfcf9-fb8a-4439-ade2-bbc35c3b32a1",
+ "name": "elo-ratings-math",
+ "namespace": "@mcclowes/elo-elo/elo-ratings-math",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/elo-elo",
+ "source_url": "https://github.com/mcclowes/elo-elo/tree/main/.claude/skills/elo-ratings-math",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/elo-elo/main/.claude/skills/elo-ratings-math/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

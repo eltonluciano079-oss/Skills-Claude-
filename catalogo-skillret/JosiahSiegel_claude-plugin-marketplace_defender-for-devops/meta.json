@@ -1,0 +1,15 @@
+{
+ "id": "4975525a-e4ad-4ea3-a240-0bb0ba0e3536",
+ "name": "defender-for-devops",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/defender-for-devops",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/ado-master/skills/defender-for-devops",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/ado-master/skills/defender-for-devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

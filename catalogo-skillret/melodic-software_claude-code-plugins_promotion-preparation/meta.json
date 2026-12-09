@@ -1,0 +1,15 @@
+{
+ "id": "430808cc-f34e-4ada-bc73-16dfd8436ddb",
+ "name": "promotion-preparation",
+ "namespace": "@melodic-software/claude-code-plugins/promotion-preparation",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/promotion-preparation",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/promotion-preparation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

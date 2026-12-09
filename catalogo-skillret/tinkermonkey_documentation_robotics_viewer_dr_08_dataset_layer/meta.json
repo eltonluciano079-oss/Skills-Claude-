@@ -1,0 +1,15 @@
+{
+ "id": "02dd6d97-0700-4657-9788-df96eadd310a",
+ "name": "LAYER_08_DATASTORE",
+ "namespace": "@tinkermonkey/documentation_robotics_viewer/dr_08_dataset_layer",
+ "author": "tinkermonkey",
+ "license": "mit",
+ "repo": "tinkermonkey/documentation_robotics_viewer",
+ "source_url": "https://github.com/tinkermonkey/documentation_robotics_viewer/tree/main/.claude/skills/dr_08_dataset_layer",
+ "raw_url": "https://raw.githubusercontent.com/tinkermonkey/documentation_robotics_viewer/main/.claude/skills/dr_08_dataset_layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

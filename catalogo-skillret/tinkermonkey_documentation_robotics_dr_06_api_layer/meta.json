@@ -1,0 +1,15 @@
+{
+ "id": "17e123ff-8e51-4fa3-ab0c-fd23f32f6bdb",
+ "name": "LAYER_06_API",
+ "namespace": "@tinkermonkey/documentation_robotics/dr_06_api_layer",
+ "author": "tinkermonkey",
+ "license": "mit",
+ "repo": "tinkermonkey/documentation_robotics",
+ "source_url": "https://github.com/tinkermonkey/documentation_robotics/tree/main/.github/skills/dr_06_api_layer",
+ "raw_url": "https://raw.githubusercontent.com/tinkermonkey/documentation_robotics/main/.github/skills/dr_06_api_layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

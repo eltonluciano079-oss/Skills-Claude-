@@ -1,0 +1,15 @@
+{
+ "id": "5f49750f-6cb4-4e2a-9c20-b4dc8e0e537a",
+ "name": "decision-trees",
+ "namespace": "@gtmagents/gtm-agents/decision-trees",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/personalization-engine/skills/decision-trees",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/personalization-engine/skills/decision-trees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

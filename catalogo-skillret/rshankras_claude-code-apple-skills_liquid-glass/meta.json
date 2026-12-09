@@ -1,0 +1,15 @@
+{
+ "id": "29c7c88b-e080-4918-8f55-d66e744c714e",
+ "name": "liquid-glass",
+ "namespace": "@rshankras/claude-code-apple-skills/liquid-glass",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/design/liquid-glass",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/design/liquid-glass/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

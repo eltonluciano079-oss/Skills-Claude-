@@ -1,0 +1,15 @@
+{
+ "id": "4137fa10-ad79-4cad-b4b4-1679dbe1fb18",
+ "name": "naturalistic-motion",
+ "namespace": "@majiayu000/claude-skill-registry/naturalistic-motion",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/naturalistic-motion",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/naturalistic-motion/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

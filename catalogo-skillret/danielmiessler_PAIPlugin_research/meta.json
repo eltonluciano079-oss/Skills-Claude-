@@ -1,0 +1,15 @@
+{
+ "id": "b5701304-2367-43df-8104-792a4b892c84",
+ "name": "research",
+ "namespace": "@danielmiessler/PAIPlugin/research",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/PAIPlugin",
+ "source_url": "https://github.com/danielmiessler/PAIPlugin/tree/main/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/PAIPlugin/main/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

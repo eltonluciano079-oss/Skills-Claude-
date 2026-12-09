@@ -1,0 +1,15 @@
+{
+ "id": "2b3defee-2bb5-4704-91b8-f1d669c46520",
+ "name": "skill-test",
+ "namespace": "@receipting/claude-agent-sdk-cloudflare/skill-test",
+ "author": "receipting",
+ "license": "mit",
+ "repo": "receipting/claude-agent-sdk-cloudflare",
+ "source_url": "https://github.com/receipting/claude-agent-sdk-cloudflare/tree/main/.claude/skills/skill-test",
+ "raw_url": "https://raw.githubusercontent.com/receipting/claude-agent-sdk-cloudflare/main/.claude/skills/skill-test/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

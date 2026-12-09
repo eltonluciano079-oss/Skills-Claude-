@@ -1,0 +1,15 @@
+{
+ "id": "a8136bb0-b12c-4e4d-adbe-1b2b6cc0b2d6",
+ "name": "local-places",
+ "namespace": "@clawdbot/skills/local-places",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/steipete/local-places",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/steipete/local-places/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

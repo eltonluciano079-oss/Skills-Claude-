@@ -1,0 +1,15 @@
+{
+ "id": "b9437831-7dd9-4eb4-8c9d-32e68e690959",
+ "name": "analyze-test-coverage",
+ "namespace": "@thoreinstein/opencode-config/analyze-test-coverage",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/analyze-test-coverage",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/analyze-test-coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

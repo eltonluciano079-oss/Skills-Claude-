@@ -1,0 +1,15 @@
+{
+ "id": "9a99db11-1e71-4952-982d-86848dc2a315",
+ "name": "stock-picker",
+ "namespace": "@ZhiruiFeng/LocalAgentCrew/stock-picker",
+ "author": "ZhiruiFeng",
+ "license": "mit",
+ "repo": "ZhiruiFeng/LocalAgentCrew",
+ "source_url": "https://github.com/ZhiruiFeng/LocalAgentCrew/tree/main/.claude/skills/stock-picker",
+ "raw_url": "https://raw.githubusercontent.com/ZhiruiFeng/LocalAgentCrew/main/.claude/skills/stock-picker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

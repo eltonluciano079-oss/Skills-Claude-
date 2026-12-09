@@ -1,0 +1,15 @@
+{
+ "id": "6e42210b-44a8-4ee2-9298-1780d2a94443",
+ "name": "claude-settings-audit",
+ "namespace": "@getsentry/skills/claude-settings-audit",
+ "author": "getsentry",
+ "license": "apache-2.0",
+ "repo": "getsentry/skills",
+ "source_url": "https://github.com/getsentry/skills/tree/main/plugins/sentry-skills/skills/claude-settings-audit",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/skills/main/plugins/sentry-skills/skills/claude-settings-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

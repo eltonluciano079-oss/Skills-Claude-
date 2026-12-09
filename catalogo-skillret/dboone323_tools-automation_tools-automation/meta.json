@@ -1,0 +1,15 @@
+{
+ "id": "76dc24b6-87d3-464b-ae4b-b4a8a48f8c0f",
+ "name": "tools-automation",
+ "namespace": "@dboone323/tools-automation/tools-automation",
+ "author": "dboone323",
+ "license": "mit",
+ "repo": "dboone323/tools-automation",
+ "source_url": "https://github.com/dboone323/tools-automation/tree/main/.gemini/skills/tools-automation",
+ "raw_url": "https://raw.githubusercontent.com/dboone323/tools-automation/main/.gemini/skills/tools-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

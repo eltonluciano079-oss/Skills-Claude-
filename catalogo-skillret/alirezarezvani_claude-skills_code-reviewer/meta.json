@@ -1,0 +1,15 @@
+{
+ "id": "4f83d78f-51ed-4ad7-987f-b4324829d62d",
+ "name": "code-reviewer",
+ "namespace": "@alirezarezvani/claude-skills/code-reviewer",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering-team/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

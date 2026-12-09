@@ -1,0 +1,15 @@
+{
+ "id": "c207b1c2-2f40-4ebd-b7a1-9d009a5c4b41",
+ "name": "Bun Test Coverage",
+ "namespace": "@secondsky/claude-skills/bun-test-coverage",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-test-coverage",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-test-coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

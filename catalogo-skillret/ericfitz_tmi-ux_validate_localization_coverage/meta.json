@@ -1,0 +1,15 @@
+{
+ "id": "4803b2ba-e0ec-4a9a-a399-a5f67c58a941",
+ "name": "validate_localization_coverage",
+ "namespace": "@ericfitz/tmi-ux/validate_localization_coverage",
+ "author": "ericfitz",
+ "license": "apache-2.0",
+ "repo": "ericfitz/tmi-ux",
+ "source_url": "https://github.com/ericfitz/tmi-ux/tree/main/.claude/skills/validate_localization_coverage",
+ "raw_url": "https://raw.githubusercontent.com/ericfitz/tmi-ux/main/.claude/skills/validate_localization_coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

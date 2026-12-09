@@ -1,0 +1,15 @@
+{
+ "id": "4da5b848-ca97-43af-915d-34402de94a60",
+ "name": "signal-intel",
+ "namespace": "@gtmagents/gtm-agents/signal-intel",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/abm-orchestration/skills/signal-intel",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/abm-orchestration/skills/signal-intel/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

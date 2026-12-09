@@ -1,0 +1,15 @@
+{
+ "id": "66e4f501-0b62-4123-adf2-690ca9c36a8f",
+ "name": "tui-designer",
+ "namespace": "@ckorhonen/claude-skills/tui-designer",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/tui-designer",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/tui-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

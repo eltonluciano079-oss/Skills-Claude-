@@ -1,0 +1,15 @@
+{
+ "id": "7072ceca-8d23-4e7a-892e-169b547cb0d7",
+ "name": "knowledge-management",
+ "namespace": "@jr2804/mcp-config-converter/knowledge_management",
+ "author": "jr2804",
+ "license": "mit",
+ "repo": "jr2804/mcp-config-converter",
+ "source_url": "https://github.com/jr2804/mcp-config-converter/tree/main/.claude/skills/tool_usage/knowledge_management",
+ "raw_url": "https://raw.githubusercontent.com/jr2804/mcp-config-converter/main/.claude/skills/tool_usage/knowledge_management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

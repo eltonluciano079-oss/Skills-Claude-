@@ -1,0 +1,15 @@
+{
+ "id": "fc472ca1-a48a-4d13-9c4e-2e7d3b8262ee",
+ "name": "router-first-architecture",
+ "namespace": "@parcadei/Continuous-Claude-v3/router-first-architecture",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/archive/router-first-architecture",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/archive/router-first-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

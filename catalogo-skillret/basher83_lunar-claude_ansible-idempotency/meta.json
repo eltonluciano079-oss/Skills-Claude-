@@ -1,0 +1,15 @@
+{
+ "id": "2fd8cef2-069d-4180-ad54-50b818768bf5",
+ "name": "ansible-idempotency",
+ "namespace": "@basher83/lunar-claude/ansible-idempotency",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/infrastructure/ansible-workflows/skills/ansible-idempotency",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/infrastructure/ansible-workflows/skills/ansible-idempotency/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

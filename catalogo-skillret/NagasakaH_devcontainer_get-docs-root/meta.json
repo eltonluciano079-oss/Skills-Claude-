@@ -1,0 +1,15 @@
+{
+ "id": "343869b5-40e3-4960-82bb-e7df2dbd3697",
+ "name": "get-docs-root",
+ "namespace": "@NagasakaH/devcontainer/get-docs-root",
+ "author": "NagasakaH",
+ "license": "apache-2.0",
+ "repo": "NagasakaH/devcontainer",
+ "source_url": "https://github.com/NagasakaH/devcontainer/tree/main/skills/get-docs-root",
+ "raw_url": "https://raw.githubusercontent.com/NagasakaH/devcontainer/main/skills/get-docs-root/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

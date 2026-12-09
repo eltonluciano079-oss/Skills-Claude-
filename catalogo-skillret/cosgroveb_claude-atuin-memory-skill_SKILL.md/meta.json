@@ -1,0 +1,15 @@
+{
+ "id": "fe40caea-c335-4476-a6a8-64ff88661204",
+ "name": "atuin-memory",
+ "namespace": "@cosgroveb/claude-atuin-memory-skill/SKILL.md",
+ "author": "cosgroveb",
+ "license": "mit",
+ "repo": "cosgroveb/claude-atuin-memory-skill",
+ "source_url": "https://github.com/cosgroveb/claude-atuin-memory-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/cosgroveb/claude-atuin-memory-skill/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

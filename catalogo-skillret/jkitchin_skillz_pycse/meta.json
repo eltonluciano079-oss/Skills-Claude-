@@ -1,0 +1,15 @@
+{
+ "id": "fcb89600-a502-4ea1-8336-1655344edf11",
+ "name": "pycse",
+ "namespace": "@jkitchin/skillz/pycse",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/python/pycse",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/python/pycse/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

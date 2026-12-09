@@ -1,0 +1,15 @@
+{
+ "id": "84c85838-d480-4b31-b456-fd5a94fd6c81",
+ "name": "theme-consistency",
+ "namespace": "@marcusgoll/Spec-Flow/theme-consistency",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/theme-consistency",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/theme-consistency/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

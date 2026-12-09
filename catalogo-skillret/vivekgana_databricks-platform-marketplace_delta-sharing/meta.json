@@ -1,0 +1,15 @@
+{
+ "id": "5d38f53c-3cba-4c1a-9804-b243f7d12f9c",
+ "name": "delta-sharing",
+ "namespace": "@vivekgana/databricks-platform-marketplace/delta-sharing",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-engineering/skills/delta-sharing",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-engineering/skills/delta-sharing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

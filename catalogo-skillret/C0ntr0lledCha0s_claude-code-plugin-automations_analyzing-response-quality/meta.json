@@ -1,0 +1,15 @@
+{
+ "id": "61f54d68-4d48-4f35-b3f7-7a79881e54b0",
+ "name": "analyzing-response-quality",
+ "namespace": "@C0ntr0lledCha0s/claude-code-plugin-automations/analyzing-response-quality",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/claude-code-plugin-automations",
+ "source_url": "https://github.com/C0ntr0lledCha0s/claude-code-plugin-automations/tree/main/self-improvement/skills/analyzing-response-quality",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/claude-code-plugin-automations/main/self-improvement/skills/analyzing-response-quality/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

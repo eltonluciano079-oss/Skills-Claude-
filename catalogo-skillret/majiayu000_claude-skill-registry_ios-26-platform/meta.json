@@ -1,0 +1,15 @@
+{
+ "id": "1ede649a-a9ff-448d-822b-0df19d521d1c",
+ "name": "ios-26-platform",
+ "namespace": "@majiayu000/claude-skill-registry/ios-26-platform",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/ios-26-platform",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/ios-26-platform/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

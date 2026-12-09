@@ -1,0 +1,15 @@
+{
+ "id": "fa34c244-f0b6-4a19-8d2c-6260639d018b",
+ "name": "advanced-example",
+ "namespace": "@srprasanna/mcp-skill-hub/advanced-example",
+ "author": "srprasanna",
+ "license": "mit",
+ "repo": "srprasanna/mcp-skill-hub",
+ "source_url": "https://github.com/srprasanna/mcp-skill-hub/tree/main/examples/skills/advanced-example",
+ "raw_url": "https://raw.githubusercontent.com/srprasanna/mcp-skill-hub/main/examples/skills/advanced-example/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

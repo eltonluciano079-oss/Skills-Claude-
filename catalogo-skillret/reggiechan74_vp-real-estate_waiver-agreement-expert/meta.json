@@ -1,0 +1,15 @@
+{
+ "id": "0ecbc358-e579-414d-a702-2287d8b9c8cb",
+ "name": "waiver-agreement-expert",
+ "namespace": "@reggiechan74/vp-real-estate/waiver-agreement-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/waiver-agreement-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/waiver-agreement-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

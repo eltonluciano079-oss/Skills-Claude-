@@ -1,0 +1,15 @@
+{
+ "id": "1b569f83-72d4-4072-aab0-7b3976963147",
+ "name": "markdown-video",
+ "namespace": "@jykim/claude-obsidian-skills/markdown-video",
+ "author": "jykim",
+ "license": "mit",
+ "repo": "jykim/claude-obsidian-skills",
+ "source_url": "https://github.com/jykim/claude-obsidian-skills/tree/main/markdown-video",
+ "raw_url": "https://raw.githubusercontent.com/jykim/claude-obsidian-skills/main/markdown-video/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

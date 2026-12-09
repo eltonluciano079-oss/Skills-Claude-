@@ -1,0 +1,15 @@
+{
+ "id": "b9b8540d-c83b-4a0b-93f8-7be0278c2453",
+ "name": "changelog",
+ "namespace": "@JetBrains/ideavim/changelog",
+ "author": "JetBrains",
+ "license": "mit",
+ "repo": "JetBrains/ideavim",
+ "source_url": "https://github.com/JetBrains/ideavim/tree/master/.claude/skills/changelog",
+ "raw_url": "https://raw.githubusercontent.com/JetBrains/ideavim/master/.claude/skills/changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

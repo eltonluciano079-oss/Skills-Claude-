@@ -1,0 +1,15 @@
+{
+ "id": "0aab384e-2638-440b-8d31-7dc1d4bee696",
+ "name": "browser-tools",
+ "namespace": "@lttr/claude-marketplace/browser-tools",
+ "author": "lttr",
+ "license": "mit",
+ "repo": "lttr/claude-marketplace",
+ "source_url": "https://github.com/lttr/claude-marketplace/tree/master/plugins/browser-tools/skills/browser-tools",
+ "raw_url": "https://raw.githubusercontent.com/lttr/claude-marketplace/master/plugins/browser-tools/skills/browser-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

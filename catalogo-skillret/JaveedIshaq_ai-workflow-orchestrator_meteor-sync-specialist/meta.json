@@ -1,0 +1,15 @@
+{
+ "id": "645287ba-e96f-442e-8503-b02d473a850f",
+ "name": "meteor-sync-specialist",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/meteor-sync-specialist",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/ballee/meteor-sync-specialist",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/ballee/meteor-sync-specialist/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

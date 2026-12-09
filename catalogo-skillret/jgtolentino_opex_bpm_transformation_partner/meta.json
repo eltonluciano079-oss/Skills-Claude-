@@ -1,0 +1,15 @@
+{
+ "id": "958049f5-9323-4982-b365-0d8b67be648c",
+ "name": "BPM Transformation Partner",
+ "namespace": "@jgtolentino/opex/bpm_transformation_partner",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/.claude/skills/bpm_transformation_partner",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/.claude/skills/bpm_transformation_partner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

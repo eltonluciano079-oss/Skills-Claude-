@@ -1,0 +1,15 @@
+{
+ "id": "f12d14b3-7f67-466c-b404-79a349eaa4e3",
+ "name": "datetime",
+ "namespace": "@DeevsDeevs/agent-system/datetime",
+ "author": "DeevsDeevs",
+ "license": "apache-2.0",
+ "repo": "DeevsDeevs/agent-system",
+ "source_url": "https://github.com/DeevsDeevs/agent-system/tree/main/datetime",
+ "raw_url": "https://raw.githubusercontent.com/DeevsDeevs/agent-system/main/datetime/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

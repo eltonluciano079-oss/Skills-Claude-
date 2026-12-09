@@ -1,0 +1,15 @@
+{
+ "id": "aff9f7fb-3773-4b5d-8a2c-c9ab4f8c84b3",
+ "name": "generic-fullstack-code-reviewer",
+ "namespace": "@travisjneuman/.claude/generic-fullstack-code-reviewer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-fullstack-code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-fullstack-code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

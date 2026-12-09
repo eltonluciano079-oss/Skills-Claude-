@@ -1,0 +1,15 @@
+{
+ "id": "d8ccd56e-33ae-4782-a1c5-35fcb564d367",
+ "name": "td-spectral-density",
+ "namespace": "@teradata-labs/claude-cookbooks/td-spectral-density",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-spectral-density",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-spectral-density/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

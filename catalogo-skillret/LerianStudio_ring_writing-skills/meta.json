@@ -1,0 +1,15 @@
+{
+ "id": "22468b8d-2c42-4272-a6c7-9ae9900b6311",
+ "name": "ring:writing-skills",
+ "namespace": "@LerianStudio/ring/writing-skills",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/writing-skills",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/writing-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

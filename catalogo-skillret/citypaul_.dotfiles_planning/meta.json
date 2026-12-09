@@ -1,0 +1,15 @@
+{
+ "id": "6ab7ed1e-77eb-4b70-a60d-75f8c2cfa4a4",
+ "name": "planning",
+ "namespace": "@citypaul/.dotfiles/planning",
+ "author": "citypaul",
+ "license": "mit",
+ "repo": "citypaul/.dotfiles",
+ "source_url": "https://github.com/citypaul/.dotfiles/tree/main/claude/.claude/skills/planning",
+ "raw_url": "https://raw.githubusercontent.com/citypaul/.dotfiles/main/claude/.claude/skills/planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

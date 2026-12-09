@@ -1,0 +1,15 @@
+{
+ "id": "cd0ef2d3-103d-4a25-b65b-3df36a581c86",
+ "name": "System Configuration Analysis",
+ "namespace": "@openshift-eng/ai-helpers/system-config-analysis",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/sosreport/skills/system-config-analysis",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/sosreport/skills/system-config-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

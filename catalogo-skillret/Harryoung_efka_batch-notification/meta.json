@@ -1,0 +1,15 @@
+{
+ "id": "37904598-4a88-474f-9373-1d181df324dd",
+ "name": "batch-notification",
+ "namespace": "@Harryoung/efka/batch-notification",
+ "author": "Harryoung",
+ "license": "apache-2.0",
+ "repo": "Harryoung/efka",
+ "source_url": "https://github.com/Harryoung/efka/tree/main/skills/batch-notification",
+ "raw_url": "https://raw.githubusercontent.com/Harryoung/efka/main/skills/batch-notification/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

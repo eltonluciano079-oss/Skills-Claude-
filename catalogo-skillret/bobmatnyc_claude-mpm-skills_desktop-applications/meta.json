@@ -1,0 +1,15 @@
+{
+ "id": "126d85ac-bd84-4625-9539-ba11d1eed19e",
+ "name": "rust-desktop-applications",
+ "namespace": "@bobmatnyc/claude-mpm-skills/desktop-applications",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/rust/desktop-applications",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/rust/desktop-applications/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c66ad615-f8b8-4959-a58d-878e3938763a",
+ "name": "component-usage-analysis",
+ "namespace": "@schalkneethling/webdev-agent-skills/component-usage-analysis",
+ "author": "schalkneethling",
+ "license": "mit",
+ "repo": "schalkneethling/webdev-agent-skills",
+ "source_url": "https://github.com/schalkneethling/webdev-agent-skills/tree/main/component-usage-analysis",
+ "raw_url": "https://raw.githubusercontent.com/schalkneethling/webdev-agent-skills/main/component-usage-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0c6e7fa8-b05f-4c98-81af-65b991bc5af7",
+ "name": "housing-copywriter",
+ "namespace": "@MisterClean/claude-plugins/housing-copywriter",
+ "author": "MisterClean",
+ "license": "mit",
+ "repo": "MisterClean/claude-plugins",
+ "source_url": "https://github.com/MisterClean/claude-plugins/tree/main/skills/housing-copywriter",
+ "raw_url": "https://raw.githubusercontent.com/MisterClean/claude-plugins/main/skills/housing-copywriter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

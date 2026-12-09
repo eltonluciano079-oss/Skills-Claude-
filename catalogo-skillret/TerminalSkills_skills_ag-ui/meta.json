@@ -1,0 +1,15 @@
+{
+ "id": "6574fd96-cdb1-4b2f-9a60-563f5bd08c22",
+ "name": "ag-ui",
+ "namespace": "@TerminalSkills/skills/ag-ui",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ag-ui",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ag-ui/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

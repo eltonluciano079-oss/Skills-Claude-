@@ -1,0 +1,15 @@
+{
+ "id": "5b99da95-4f07-4d08-94e9-a9fc7a1b22c6",
+ "name": "Subagent-Driven Literature Review",
+ "namespace": "@kthorn/research-superpower/subagent-driven-review",
+ "author": "kthorn",
+ "license": "mit",
+ "repo": "kthorn/research-superpower",
+ "source_url": "https://github.com/kthorn/research-superpower/tree/main/skills/research/subagent-driven-review",
+ "raw_url": "https://raw.githubusercontent.com/kthorn/research-superpower/main/skills/research/subagent-driven-review/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

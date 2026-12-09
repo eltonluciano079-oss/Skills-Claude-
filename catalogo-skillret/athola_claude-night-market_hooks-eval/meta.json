@@ -1,0 +1,15 @@
+{
+ "id": "2c051dac-ab25-495b-b65b-cce830ea0d64",
+ "name": "hooks-eval",
+ "namespace": "@athola/claude-night-market/hooks-eval",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/abstract/skills/hooks-eval",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/abstract/skills/hooks-eval/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

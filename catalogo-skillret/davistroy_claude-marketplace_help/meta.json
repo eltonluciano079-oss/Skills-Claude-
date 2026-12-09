@@ -1,0 +1,15 @@
+{
+ "id": "9515ddd4-a1f7-4d45-a168-22e8543c528e",
+ "name": "help",
+ "namespace": "@davistroy/claude-marketplace/help",
+ "author": "davistroy",
+ "license": "mit",
+ "repo": "davistroy/claude-marketplace",
+ "source_url": "https://github.com/davistroy/claude-marketplace/tree/main/plugins/personal-plugin/skills/help",
+ "raw_url": "https://raw.githubusercontent.com/davistroy/claude-marketplace/main/plugins/personal-plugin/skills/help/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

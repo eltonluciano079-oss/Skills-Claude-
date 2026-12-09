@@ -1,0 +1,15 @@
+{
+ "id": "4c802af3-4b53-4977-b095-028e9e46a53f",
+ "name": "anchor-suggester",
+ "namespace": "@julep-ai/memory-store-plugin/anchor-suggester",
+ "author": "julep-ai",
+ "license": "mit",
+ "repo": "julep-ai/memory-store-plugin",
+ "source_url": "https://github.com/julep-ai/memory-store-plugin/tree/main/skills/anchor-suggester",
+ "raw_url": "https://raw.githubusercontent.com/julep-ai/memory-store-plugin/main/skills/anchor-suggester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

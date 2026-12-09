@@ -1,0 +1,15 @@
+{
+ "id": "dfe7ef2f-a651-4026-a82b-7bea796276b3",
+ "name": "security-scan-go-vuln",
+ "namespace": "@Wikid82/Charon/security-scan-go-vuln.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/security-scan-go-vuln.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/security-scan-go-vuln.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

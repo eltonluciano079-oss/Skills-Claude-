@@ -1,0 +1,15 @@
+{
+ "id": "1e8c2e9f-80f6-49c5-bf43-c448bb2fc20c",
+ "name": "regulatory-templates-gate2",
+ "namespace": "@LerianStudio/ring/regulatory-templates-gate2",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/finops-team/skills/regulatory-templates-gate2",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/finops-team/skills/regulatory-templates-gate2/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "test",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

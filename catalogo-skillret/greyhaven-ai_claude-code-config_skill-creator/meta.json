@@ -1,0 +1,15 @@
+{
+ "id": "46b1388a-7043-454d-83a3-1f6859b572e2",
+ "name": "grey-haven-skill-creator",
+ "namespace": "@greyhaven-ai/claude-code-config/skill-creator",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/core/skills/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/core/skills/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e7e65b1b-d97d-4098-a359-888b1c70695b",
+ "name": "requirements-elicitation",
+ "namespace": "@rsmdt/the-startup/requirements-elicitation",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/cross-cutting/requirements-elicitation",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/cross-cutting/requirements-elicitation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

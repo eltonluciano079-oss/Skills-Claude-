@@ -1,0 +1,15 @@
+{
+ "id": "2cb6fb18-e625-4939-94d9-99f9340cfa14",
+ "name": "ffmpeg-color-grading-chromakey",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/ffmpeg-color-grading-chromakey",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/ffmpeg-master/skills/ffmpeg-color-grading-chromakey",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/ffmpeg-master/skills/ffmpeg-color-grading-chromakey/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

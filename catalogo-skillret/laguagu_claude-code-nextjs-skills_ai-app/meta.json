@@ -1,0 +1,15 @@
+{
+ "id": "67beb3bc-7fc3-437c-a8c8-bcdbd4f1eb35",
+ "name": "ai-app",
+ "namespace": "@laguagu/claude-code-nextjs-skills/ai-app",
+ "author": "laguagu",
+ "license": "mit",
+ "repo": "laguagu/claude-code-nextjs-skills",
+ "source_url": "https://github.com/laguagu/claude-code-nextjs-skills/tree/main/skills/ai-app",
+ "raw_url": "https://raw.githubusercontent.com/laguagu/claude-code-nextjs-skills/main/skills/ai-app/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

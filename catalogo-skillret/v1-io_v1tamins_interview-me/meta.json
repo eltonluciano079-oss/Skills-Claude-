@@ -1,0 +1,15 @@
+{
+ "id": "462254fb-609d-4904-ae07-785d2e3ac734",
+ "name": "interview-me",
+ "namespace": "@v1-io/v1tamins/interview-me",
+ "author": "v1-io",
+ "license": "mit",
+ "repo": "v1-io/v1tamins",
+ "source_url": "https://github.com/v1-io/v1tamins/tree/main/claude/skills/interview-me",
+ "raw_url": "https://raw.githubusercontent.com/v1-io/v1tamins/main/claude/skills/interview-me/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

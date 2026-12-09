@@ -1,0 +1,15 @@
+{
+ "id": "1ce9bcab-5ed3-4d38-b8b8-bcadb2435835",
+ "name": "character-interview",
+ "namespace": "@bybren-llc/wtfb-projects-template/character-interview",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-projects-template",
+ "source_url": "https://github.com/bybren-llc/wtfb-projects-template/tree/main/.gemini/skills/character-interview",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-projects-template/main/.gemini/skills/character-interview/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

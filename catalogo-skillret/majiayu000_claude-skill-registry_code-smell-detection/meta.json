@@ -1,0 +1,15 @@
+{
+ "id": "4f3048aa-39a0-43c6-b54f-1d874a0c6455",
+ "name": "code-smell-detection",
+ "namespace": "@majiayu000/claude-skill-registry/code-smell-detection",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/code-smell-detection",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/code-smell-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

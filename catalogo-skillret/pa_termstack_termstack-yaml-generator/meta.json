@@ -1,0 +1,15 @@
+{
+ "id": "c90e0302-9643-40b5-9eb4-94699e747c6c",
+ "name": "termstack-yaml-generator",
+ "namespace": "@pa/termstack/termstack-yaml-generator",
+ "author": "pa",
+ "license": "mit",
+ "repo": "pa/termstack",
+ "source_url": "https://github.com/pa/termstack/tree/main/.claude/skills/termstack-yaml-generator",
+ "raw_url": "https://raw.githubusercontent.com/pa/termstack/main/.claude/skills/termstack-yaml-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

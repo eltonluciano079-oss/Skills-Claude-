@@ -1,0 +1,15 @@
+{
+ "id": "d39d5615-783f-4132-b8e5-bfb906a1d7d4",
+ "name": "tool-usage",
+ "namespace": "@amattas/agentic-coding/tool-usage",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/tool-usage",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/tool-usage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "security"
+}

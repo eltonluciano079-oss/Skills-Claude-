@@ -1,0 +1,15 @@
+{
+ "id": "78097dfc-5542-4a37-858c-614064c4c962",
+ "name": "consulting-design",
+ "namespace": "@julianobarbosa/claude-code-skills/consulting-design-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/consulting-design-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/consulting-design-skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

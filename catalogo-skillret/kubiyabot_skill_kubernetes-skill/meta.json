@@ -1,0 +1,15 @@
+{
+ "id": "b13d0da7-5bc1-469b-ac12-273cd2b0e5c0",
+ "name": "kubernetes",
+ "namespace": "@kubiyabot/skill/kubernetes-skill",
+ "author": "kubiyabot",
+ "license": "apache-2.0",
+ "repo": "kubiyabot/skill",
+ "source_url": "https://github.com/kubiyabot/skill/tree/main/examples/native-skills/kubernetes-skill",
+ "raw_url": "https://raw.githubusercontent.com/kubiyabot/skill/main/examples/native-skills/kubernetes-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

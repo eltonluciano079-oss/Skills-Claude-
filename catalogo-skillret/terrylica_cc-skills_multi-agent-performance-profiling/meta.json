@@ -1,0 +1,15 @@
+{
+ "id": "c767b10d-a634-4c4c-b031-6f6c798fee0c",
+ "name": "multi-agent-performance-profiling",
+ "namespace": "@terrylica/cc-skills/multi-agent-performance-profiling",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/quality-tools/skills/multi-agent-performance-profiling",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/quality-tools/skills/multi-agent-performance-profiling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

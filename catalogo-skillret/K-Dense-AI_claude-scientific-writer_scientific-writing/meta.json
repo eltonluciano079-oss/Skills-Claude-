@@ -1,0 +1,15 @@
+{
+ "id": "2ca9a5c0-b72c-4aa9-8af2-4333eca0c45e",
+ "name": "scientific-writing",
+ "namespace": "@K-Dense-AI/claude-scientific-writer/scientific-writing",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-writer",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-writer/tree/main/skills/scientific-writing",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-writer/main/skills/scientific-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

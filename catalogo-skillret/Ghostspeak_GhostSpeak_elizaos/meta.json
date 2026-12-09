@@ -1,0 +1,15 @@
+{
+ "id": "5e0bd2f7-8cbc-45d5-809b-0cbfb170ddd7",
+ "name": "elizaos-expert-2026",
+ "namespace": "@Ghostspeak/GhostSpeak/elizaos",
+ "author": "Ghostspeak",
+ "license": "mit",
+ "repo": "Ghostspeak/GhostSpeak",
+ "source_url": "https://github.com/Ghostspeak/GhostSpeak/tree/pivot/.claude/skills/elizaos",
+ "raw_url": "https://raw.githubusercontent.com/Ghostspeak/GhostSpeak/pivot/.claude/skills/elizaos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

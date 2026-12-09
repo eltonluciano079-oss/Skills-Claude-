@@ -1,0 +1,15 @@
+{
+ "id": "5b8d3c58-58b5-4c48-bd64-deeaf4d8b587",
+ "name": "lintmesh",
+ "namespace": "@hexsprite/lintmesh/lintmesh",
+ "author": "hexsprite",
+ "license": "mit",
+ "repo": "hexsprite/lintmesh",
+ "source_url": "https://github.com/hexsprite/lintmesh/tree/master/skills/lintmesh",
+ "raw_url": "https://raw.githubusercontent.com/hexsprite/lintmesh/master/skills/lintmesh/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

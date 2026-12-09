@@ -1,0 +1,15 @@
+{
+ "id": "9542cbaa-b4d2-4bf3-87fe-c10440aa3da1",
+ "name": "portfolio",
+ "namespace": "@marketcalls/openalgo-claude-plugin/portfolio",
+ "author": "marketcalls",
+ "license": "mit",
+ "repo": "marketcalls/openalgo-claude-plugin",
+ "source_url": "https://github.com/marketcalls/openalgo-claude-plugin/tree/main/plugins/openalgo-python/skills/portfolio",
+ "raw_url": "https://raw.githubusercontent.com/marketcalls/openalgo-claude-plugin/main/plugins/openalgo-python/skills/portfolio/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

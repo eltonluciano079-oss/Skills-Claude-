@@ -1,0 +1,15 @@
+{
+ "id": "936ab0c3-60d8-4580-9063-64fddcee317f",
+ "name": "technical-design-patterns",
+ "namespace": "@thapaliyabikendra/ai-artifacts/technical-design-patterns",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/technical-design-patterns",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/technical-design-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

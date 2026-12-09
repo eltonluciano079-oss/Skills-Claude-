@@ -1,0 +1,15 @@
+{
+ "id": "7fd396a3-0d11-465c-ba6a-a1e40216cd18",
+ "name": "categories-functors",
+ "namespace": "@parcadei/Continuous-Claude-v3/categories-functors",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/category-theory/categories-functors",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/category-theory/categories-functors/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

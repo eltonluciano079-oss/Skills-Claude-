@@ -1,0 +1,15 @@
+{
+ "id": "525d5129-75c8-4b2a-8930-2f7a597330a5",
+ "name": "python-observability-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/python-observability-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/python-observability-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/python-observability-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

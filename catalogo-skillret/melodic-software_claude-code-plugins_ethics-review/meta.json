@@ -1,0 +1,15 @@
+{
+ "id": "e64a2e49-9f3c-4725-b2f7-59a5f100e28a",
+ "name": "ethics-review",
+ "namespace": "@melodic-software/claude-code-plugins/ethics-review",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/compliance-planning/skills/ethics-review",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/compliance-planning/skills/ethics-review/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

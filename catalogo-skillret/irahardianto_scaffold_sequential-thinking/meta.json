@@ -1,0 +1,15 @@
+{
+ "id": "efc60c92-63b6-446c-9156-8ac941a0b98b",
+ "name": "sequential-thinking",
+ "namespace": "@irahardianto/scaffold/sequential-thinking",
+ "author": "irahardianto",
+ "license": "mit",
+ "repo": "irahardianto/scaffold",
+ "source_url": "https://github.com/irahardianto/scaffold/tree/main/.gemini/skills/sequential-thinking",
+ "raw_url": "https://raw.githubusercontent.com/irahardianto/scaffold/main/.gemini/skills/sequential-thinking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

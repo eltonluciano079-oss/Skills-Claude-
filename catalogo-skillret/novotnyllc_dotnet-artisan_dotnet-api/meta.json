@@ -1,0 +1,15 @@
+{
+ "id": "055aab01-1c22-4b43-b587-ca11952c4c5c",
+ "name": "dotnet-api",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-api",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/skills/dotnet-api",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/skills/dotnet-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

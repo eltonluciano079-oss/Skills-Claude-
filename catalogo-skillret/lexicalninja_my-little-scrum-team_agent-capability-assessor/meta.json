@@ -1,0 +1,15 @@
+{
+ "id": "87578a8f-c0fc-4327-9743-6a904b7de79c",
+ "name": "agent-capability-assessor",
+ "namespace": "@lexicalninja/my-little-scrum-team/agent-capability-assessor",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/agent-capability-assessor",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/agent-capability-assessor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

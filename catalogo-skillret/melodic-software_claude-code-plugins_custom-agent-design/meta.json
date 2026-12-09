@@ -1,0 +1,15 @@
+{
+ "id": "61afc40b-d4dd-47ef-970f-cf0c70bdf717",
+ "name": "custom-agent-design",
+ "namespace": "@melodic-software/claude-code-plugins/custom-agent-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/custom-agent-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/custom-agent-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

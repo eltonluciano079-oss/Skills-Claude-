@@ -1,0 +1,15 @@
+{
+ "id": "96653cad-ab05-45b2-bd62-34f66c9b577e",
+ "name": "move-content",
+ "namespace": "@eternnoir/claude-tool/move-content",
+ "author": "eternnoir",
+ "license": "mit",
+ "repo": "eternnoir/claude-tool",
+ "source_url": "https://github.com/eternnoir/claude-tool/tree/main/akashicrecords/skills/move-content",
+ "raw_url": "https://raw.githubusercontent.com/eternnoir/claude-tool/main/akashicrecords/skills/move-content/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

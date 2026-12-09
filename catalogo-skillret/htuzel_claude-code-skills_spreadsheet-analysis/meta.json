@@ -1,0 +1,15 @@
+{
+ "id": "a1d39257-d437-4641-b304-84674603d957",
+ "name": "Analyzing Spreadsheets",
+ "namespace": "@htuzel/claude-code-skills/spreadsheet-analysis",
+ "author": "htuzel",
+ "license": "mit",
+ "repo": "htuzel/claude-code-skills",
+ "source_url": "https://github.com/htuzel/claude-code-skills/tree/main/skills/spreadsheet-analysis",
+ "raw_url": "https://raw.githubusercontent.com/htuzel/claude-code-skills/main/skills/spreadsheet-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

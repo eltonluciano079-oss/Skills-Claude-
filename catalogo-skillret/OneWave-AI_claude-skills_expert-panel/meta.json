@@ -1,0 +1,15 @@
+{
+ "id": "a0785441-b491-49ab-ba07-44b099db3e55",
+ "name": "expert-panel",
+ "namespace": "@OneWave-AI/claude-skills/expert-panel",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/expert-panel",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/expert-panel/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

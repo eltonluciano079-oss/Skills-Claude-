@@ -1,0 +1,15 @@
+{
+ "id": "f6aae903-a91c-499c-a3d4-1944e8a6e6a5",
+ "name": "locque-authoring",
+ "namespace": "@jaggederest/locque/locque-authoring",
+ "author": "jaggederest",
+ "license": "mit",
+ "repo": "jaggederest/locque",
+ "source_url": "https://github.com/jaggederest/locque/tree/main/skills/locque-authoring",
+ "raw_url": "https://raw.githubusercontent.com/jaggederest/locque/main/skills/locque-authoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

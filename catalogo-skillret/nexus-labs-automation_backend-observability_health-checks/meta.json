@@ -1,0 +1,15 @@
+{
+ "id": "9dfa7b55-6755-41ad-b9ff-9184ef86417e",
+ "name": "health-checks",
+ "namespace": "@nexus-labs-automation/backend-observability/health-checks",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/backend-observability",
+ "source_url": "https://github.com/nexus-labs-automation/backend-observability/tree/main/skills/health-checks",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/backend-observability/main/skills/health-checks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

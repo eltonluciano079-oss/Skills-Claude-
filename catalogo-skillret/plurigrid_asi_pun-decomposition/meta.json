@@ -1,0 +1,15 @@
+{
+ "id": "f752d76b-7e88-4327-bc37-fd1a4b93dde4",
+ "name": "pun-decomposition",
+ "namespace": "@plurigrid/asi/pun-decomposition",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pun-decomposition",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pun-decomposition/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

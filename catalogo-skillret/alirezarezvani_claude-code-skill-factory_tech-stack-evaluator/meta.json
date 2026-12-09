@@ -1,0 +1,15 @@
+{
+ "id": "8bb171a1-efdc-4db8-ae83-93c6b4975bf0",
+ "name": "tech-stack-evaluator",
+ "namespace": "@alirezarezvani/claude-code-skill-factory/tech-stack-evaluator",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-skill-factory",
+ "source_url": "https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills/tech-stack-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-skill-factory/dev/generated-skills/tech-stack-evaluator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

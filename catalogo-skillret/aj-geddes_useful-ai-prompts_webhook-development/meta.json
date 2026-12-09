@@ -1,0 +1,15 @@
+{
+ "id": "26b3accc-8dac-4ae5-9c1e-3c7ae5e98d58",
+ "name": "webhook-development",
+ "namespace": "@aj-geddes/useful-ai-prompts/webhook-development",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/webhook-development",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/webhook-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4308345e-0992-497e-ad82-e600d854fe62",
+ "name": "dual-controller-sync",
+ "namespace": "@laurigates/mcu-tinkering-lab/dual-controller-sync",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/mcu-tinkering-lab",
+ "source_url": "https://github.com/laurigates/mcu-tinkering-lab/tree/main/.claude/skills/dual-controller-sync",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/mcu-tinkering-lab/main/.claude/skills/dual-controller-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

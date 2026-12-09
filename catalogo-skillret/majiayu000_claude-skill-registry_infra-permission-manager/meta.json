@@ -1,0 +1,15 @@
+{
+ "id": "a17de490-58a9-45fe-817e-0b2d541301ff",
+ "name": "infra-permission-manager",
+ "namespace": "@majiayu000/claude-skill-registry/infra-permission-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/infra-permission-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/infra-permission-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

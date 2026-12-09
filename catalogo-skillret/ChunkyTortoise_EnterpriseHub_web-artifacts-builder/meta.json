@@ -1,0 +1,15 @@
+{
+ "id": "38668410-a4e8-4bd3-84e6-7c64f8d976ff",
+ "name": "Web Artifacts Builder",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/web-artifacts-builder",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/design/web-artifacts-builder",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/design/web-artifacts-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

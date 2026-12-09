@@ -1,0 +1,15 @@
+{
+ "id": "1117bf32-c1d3-4cde-a8ae-94c8054f6494",
+ "name": "better-notion",
+ "namespace": "@clawdbot/skills/better-notion",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/tyler6204/better-notion",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/tyler6204/better-notion/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

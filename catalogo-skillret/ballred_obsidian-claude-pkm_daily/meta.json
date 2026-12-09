@@ -1,0 +1,15 @@
+{
+ "id": "03da690e-6e48-4a6b-a93c-2e282ec522ab",
+ "name": "daily",
+ "namespace": "@ballred/obsidian-claude-pkm/daily",
+ "author": "ballred",
+ "license": "mit",
+ "repo": "ballred/obsidian-claude-pkm",
+ "source_url": "https://github.com/ballred/obsidian-claude-pkm/tree/main/vault-template/.claude/skills/daily",
+ "raw_url": "https://raw.githubusercontent.com/ballred/obsidian-claude-pkm/main/vault-template/.claude/skills/daily/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

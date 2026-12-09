@@ -1,0 +1,15 @@
+{
+ "id": "39fba84e-6f7b-4c9f-9415-ad507788342e",
+ "name": "symfony:doctrine-fetch-modes",
+ "namespace": "@MakFly/superpowers-symfony/doctrine-fetch-modes",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/doctrine-fetch-modes",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/doctrine-fetch-modes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

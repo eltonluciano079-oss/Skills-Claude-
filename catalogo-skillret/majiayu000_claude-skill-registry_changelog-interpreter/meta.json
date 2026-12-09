@@ -1,0 +1,15 @@
+{
+ "id": "76d6b998-bc8b-40a5-a725-b287352e9bb0",
+ "name": "changelog-interpreter",
+ "namespace": "@majiayu000/claude-skill-registry/changelog-interpreter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/changelog-interpreter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/changelog-interpreter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

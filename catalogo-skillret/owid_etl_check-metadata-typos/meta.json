@@ -1,0 +1,15 @@
+{
+ "id": "6ffd4631-81f4-44f1-95e7-a46de34bc5e7",
+ "name": "check-metadata-typos",
+ "namespace": "@owid/etl/check-metadata-typos",
+ "author": "owid",
+ "license": "mit",
+ "repo": "owid/etl",
+ "source_url": "https://github.com/owid/etl/tree/master/.claude/skills/check-metadata-typos",
+ "raw_url": "https://raw.githubusercontent.com/owid/etl/master/.claude/skills/check-metadata-typos/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

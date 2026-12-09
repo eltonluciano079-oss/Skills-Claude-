@@ -1,0 +1,15 @@
+{
+ "id": "1f25fb23-e6af-404e-8702-6f69f74791b5",
+ "name": "agents-md",
+ "namespace": "@jMerta/codex-skills/agents-md",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/agents-md",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/agents-md/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

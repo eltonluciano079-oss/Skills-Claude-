@@ -1,0 +1,15 @@
+{
+ "id": "347cd948-661d-4dbd-bf3a-b68508cd2548",
+ "name": "client-discovery",
+ "namespace": "@majiayu000/claude-skill-registry/client-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/client-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/client-discovery/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

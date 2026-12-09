@@ -1,0 +1,15 @@
+{
+ "id": "07de8fcf-3152-41c5-88b3-88269dc514a2",
+ "name": "performance-analysis",
+ "namespace": "@ruvnet/ruvector/performance-analysis",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/ruvector",
+ "source_url": "https://github.com/ruvnet/ruvector/tree/main/.claude/skills/performance-analysis",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/ruvector/main/.claude/skills/performance-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff5f829c-6f57-46db-8a92-52aee8f7bbc7",
+ "name": "research",
+ "namespace": "@SherifEldeeb/agentskills/research",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/baseline/research",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/baseline/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

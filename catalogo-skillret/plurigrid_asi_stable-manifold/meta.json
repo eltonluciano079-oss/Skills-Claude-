@@ -1,0 +1,15 @@
+{
+ "id": "59fc6fd2-6dc0-470c-a1ae-4a7cb7ce6539",
+ "name": "stable-manifold",
+ "namespace": "@plurigrid/asi/stable-manifold",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/stable-manifold",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/stable-manifold/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

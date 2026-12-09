@@ -1,0 +1,15 @@
+{
+ "id": "a5d47c13-8e6f-43da-aa2b-79be82491475",
+ "name": "devflow-file-standards",
+ "namespace": "@majiayu000/claude-skill-registry/devflow-file-standards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/devflow-file-standards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/devflow-file-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

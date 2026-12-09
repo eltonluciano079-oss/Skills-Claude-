@@ -1,0 +1,15 @@
+{
+ "id": "f396e045-2bef-4b6a-9f22-77168c41665e",
+ "name": "FastAPI Modern Web Development",
+ "namespace": "@bobmatnyc/mcp-skillset/fastapi-web-development",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/mcp-skillset",
+ "source_url": "https://github.com/bobmatnyc/mcp-skillset/tree/main/docs/skill-templates/fastapi-web-development",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/mcp-skillset/main/docs/skill-templates/fastapi-web-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ad07414c-07e7-4249-ad6b-8c08b575eeb4",
+ "name": "search-enhancer",
+ "namespace": "@CuriousLearner/devkit/search-enhancer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/search-enhancer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/search-enhancer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

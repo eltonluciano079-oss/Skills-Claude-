@@ -1,0 +1,15 @@
+{
+ "id": "f571fb81-ec7b-4ab8-86a2-cfdbfa20ef3d",
+ "name": "curate-delta",
+ "namespace": "@jmanhype/claude-code-plugin-marketplace/curate-delta",
+ "author": "jmanhype",
+ "license": "mit",
+ "repo": "jmanhype/claude-code-plugin-marketplace",
+ "source_url": "https://github.com/jmanhype/claude-code-plugin-marketplace/tree/main/plugins/ace-context-engineering/skills/curate-delta",
+ "raw_url": "https://raw.githubusercontent.com/jmanhype/claude-code-plugin-marketplace/main/plugins/ace-context-engineering/skills/curate-delta/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

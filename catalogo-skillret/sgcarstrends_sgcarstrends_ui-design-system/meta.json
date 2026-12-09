@@ -1,0 +1,15 @@
+{
+ "id": "2226530c-51b8-4005-94b8-0f1c077b53d7",
+ "name": "ui-design-system",
+ "namespace": "@sgcarstrends/sgcarstrends/ui-design-system",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/apps/web/.claude/skills/ui-design-system",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/apps/web/.claude/skills/ui-design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

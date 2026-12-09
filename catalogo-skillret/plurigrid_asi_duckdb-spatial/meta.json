@@ -1,0 +1,15 @@
+{
+ "id": "10c50922-ab4a-4af6-9c9b-e12c8a8a1222",
+ "name": "duckdb-spatial",
+ "namespace": "@plurigrid/asi/duckdb-spatial",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/duckdb-spatial",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/duckdb-spatial/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "database"
+}

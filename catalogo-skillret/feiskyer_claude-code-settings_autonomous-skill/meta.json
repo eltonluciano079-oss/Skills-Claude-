@@ -1,0 +1,15 @@
+{
+ "id": "e3fb7d81-2ada-4f95-ae60-7c717c00d9cb",
+ "name": "autonomous-skill",
+ "namespace": "@feiskyer/claude-code-settings/autonomous-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/claude-code-settings",
+ "source_url": "https://github.com/feiskyer/claude-code-settings/tree/main/plugins/autonomous-skill/skills/autonomous-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/claude-code-settings/main/plugins/autonomous-skill/skills/autonomous-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

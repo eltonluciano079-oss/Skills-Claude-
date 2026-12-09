@@ -1,0 +1,15 @@
+{
+ "id": "702c96a9-c08f-4450-bb3d-4ea6677d70c5",
+ "name": "conventional-commit",
+ "namespace": "@Cinzya/quartz/conventional-commit",
+ "author": "Cinzya",
+ "license": "mit",
+ "repo": "Cinzya/quartz",
+ "source_url": "https://github.com/Cinzya/quartz/tree/v4/.claude/skills/conventional-commit",
+ "raw_url": "https://raw.githubusercontent.com/Cinzya/quartz/v4/.claude/skills/conventional-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

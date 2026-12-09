@@ -1,0 +1,15 @@
+{
+ "id": "ad38f386-a022-47b3-8e21-afa41ca35085",
+ "name": "preview-import",
+ "namespace": "@adobe/helix-website/preview-import",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/preview-import",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/preview-import/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

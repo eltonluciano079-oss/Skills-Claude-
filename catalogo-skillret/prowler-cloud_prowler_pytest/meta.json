@@ -1,0 +1,15 @@
+{
+ "id": "ed9fa054-8357-4a08-959c-a51a0a430823",
+ "name": "pytest",
+ "namespace": "@prowler-cloud/prowler/pytest",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/pytest",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/pytest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

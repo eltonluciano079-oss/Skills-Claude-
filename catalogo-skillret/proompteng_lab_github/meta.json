@@ -1,0 +1,15 @@
+{
+ "id": "3e55a4f0-f285-43e0-9043-d79e7e34e525",
+ "name": "github",
+ "namespace": "@proompteng/lab/github",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

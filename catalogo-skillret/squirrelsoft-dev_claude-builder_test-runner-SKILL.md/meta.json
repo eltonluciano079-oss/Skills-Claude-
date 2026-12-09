@@ -1,0 +1,15 @@
+{
+ "id": "dfcd3002-407e-49e5-85e8-f5c1eda59467",
+ "name": "test-runner",
+ "namespace": "@squirrelsoft-dev/claude-builder/test-runner-SKILL.md",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/templates/skills/test-runner-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/templates/skills/test-runner-SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

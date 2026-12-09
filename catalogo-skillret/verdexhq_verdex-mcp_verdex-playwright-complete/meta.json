@@ -1,0 +1,15 @@
+{
+ "id": "2a274416-05f0-4086-8906-8496eaaba409",
+ "name": "verdex-playwright-complete",
+ "namespace": "@verdexhq/verdex-mcp/verdex-playwright-complete",
+ "author": "verdexhq",
+ "license": "apache-2.0",
+ "repo": "verdexhq/verdex-mcp",
+ "source_url": "https://github.com/verdexhq/verdex-mcp/tree/main/.claude/skills/verdex-playwright-complete",
+ "raw_url": "https://raw.githubusercontent.com/verdexhq/verdex-mcp/main/.claude/skills/verdex-playwright-complete/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

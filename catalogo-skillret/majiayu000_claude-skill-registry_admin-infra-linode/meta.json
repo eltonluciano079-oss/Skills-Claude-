@@ -1,0 +1,15 @@
+{
+ "id": "1d6db0dd-b46e-4e6f-8127-f78a43c1ece4",
+ "name": "admin-infra-linode",
+ "namespace": "@majiayu000/claude-skill-registry/admin-infra-linode",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/admin-infra-linode",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/admin-infra-linode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

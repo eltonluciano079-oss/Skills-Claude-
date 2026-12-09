@@ -1,0 +1,15 @@
+{
+ "id": "9b7e42e3-1fac-461e-9e3d-e5a30431b7eb",
+ "name": "meeting-notes-to-action-items",
+ "namespace": "@majiayu000/claude-skill-registry/meeting-notes-to-action-items",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/meeting-notes-to-action-items",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/meeting-notes-to-action-items/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

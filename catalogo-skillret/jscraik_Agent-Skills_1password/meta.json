@@ -1,0 +1,15 @@
+{
+ "id": "57803f6a-fa4c-49d8-8e5e-436553c971c0",
+ "name": "1password",
+ "namespace": "@jscraik/Agent-Skills/1password",
+ "author": "jscraik",
+ "license": "apache-2.0",
+ "repo": "jscraik/Agent-Skills",
+ "source_url": "https://github.com/jscraik/Agent-Skills/tree/main/utilities/1password",
+ "raw_url": "https://raw.githubusercontent.com/jscraik/Agent-Skills/main/utilities/1password/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

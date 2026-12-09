@@ -1,0 +1,15 @@
+{
+ "id": "e9e10646-a090-4dd1-96c3-e38062c8c2ef",
+ "name": "research",
+ "namespace": "@jsegov/shipspec-claude-code-plugin/research",
+ "author": "jsegov",
+ "license": "mit",
+ "repo": "jsegov/shipspec-claude-code-plugin",
+ "source_url": "https://github.com/jsegov/shipspec-claude-code-plugin/tree/main/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/jsegov/shipspec-claude-code-plugin/main/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

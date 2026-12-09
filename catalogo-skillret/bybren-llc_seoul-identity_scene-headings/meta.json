@@ -1,0 +1,15 @@
+{
+ "id": "6fc4e3be-50b0-4919-87ff-81da522fc314",
+ "name": "scene-headings",
+ "namespace": "@bybren-llc/seoul-identity/scene-headings",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/seoul-identity",
+ "source_url": "https://github.com/bybren-llc/seoul-identity/tree/main/.claude/skills/scene-headings",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/seoul-identity/main/.claude/skills/scene-headings/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

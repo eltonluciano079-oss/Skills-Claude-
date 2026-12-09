@@ -1,0 +1,15 @@
+{
+ "id": "9a3ce249-5b48-41ab-8531-2af691f93411",
+ "name": "discover-ml",
+ "namespace": "@rand/cc-polymath/discover-ml",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-ml",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-ml/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

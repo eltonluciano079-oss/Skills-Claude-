@@ -1,0 +1,15 @@
+{
+ "id": "51e64f9a-2429-4f7e-9e2c-8fa65faaee45",
+ "name": "agent-definition-creation",
+ "namespace": "@andisab/swe-marketplace/agent-definition-creation",
+ "author": "andisab",
+ "license": "mit",
+ "repo": "andisab/swe-marketplace",
+ "source_url": "https://github.com/andisab/swe-marketplace/tree/main/plugins/context-engineering/skills/agent-definition-creation",
+ "raw_url": "https://raw.githubusercontent.com/andisab/swe-marketplace/main/plugins/context-engineering/skills/agent-definition-creation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5f848856-d40e-4581-92db-3d3c3aec15ce",
+ "name": "sketch-security-guardrails",
+ "namespace": "@joelklabo/markdowntown-cli/sketch-security-guardrails",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/sketch-security-guardrails",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/sketch-security-guardrails/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

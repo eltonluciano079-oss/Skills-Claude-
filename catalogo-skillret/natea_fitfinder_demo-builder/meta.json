@@ -1,0 +1,15 @@
+{
+ "id": "27db7546-7439-4719-9ae1-dcb884379158",
+ "name": "demo-builder",
+ "namespace": "@natea/fitfinder/demo-builder",
+ "author": "natea",
+ "license": "mit",
+ "repo": "natea/fitfinder",
+ "source_url": "https://github.com/natea/fitfinder/tree/main/.claude/skills/demo-builder",
+ "raw_url": "https://raw.githubusercontent.com/natea/fitfinder/main/.claude/skills/demo-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

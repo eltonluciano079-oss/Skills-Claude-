@@ -1,0 +1,15 @@
+{
+ "id": "8090fba5-8f58-4530-a842-b5fb1ef75c0f",
+ "name": "marketing-ai-search-optimization",
+ "namespace": "@majiayu000/claude-skill-registry/marketing-ai-search-optimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/marketing-ai-search-optimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/marketing-ai-search-optimization/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

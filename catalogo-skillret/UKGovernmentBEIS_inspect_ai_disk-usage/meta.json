@@ -1,0 +1,15 @@
+{
+ "id": "71b98845-1a10-40d2-bd5d-3fd949f1fdfd",
+ "name": "disk-usage",
+ "namespace": "@UKGovernmentBEIS/inspect_ai/disk-usage",
+ "author": "UKGovernmentBEIS",
+ "license": "mit",
+ "repo": "UKGovernmentBEIS/inspect_ai",
+ "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai/tree/main/examples/skills/skills/disk-usage",
+ "raw_url": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_ai/main/examples/skills/skills/disk-usage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

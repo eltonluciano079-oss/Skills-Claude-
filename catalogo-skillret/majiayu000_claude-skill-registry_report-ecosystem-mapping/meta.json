@@ -1,0 +1,15 @@
+{
+ "id": "82345056-2038-492f-a94d-7b70b9e2de4b",
+ "name": "report-ecosystem-mapping",
+ "namespace": "@majiayu000/claude-skill-registry/report-ecosystem-mapping",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/report-ecosystem-mapping",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/report-ecosystem-mapping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

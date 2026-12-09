@@ -1,0 +1,15 @@
+{
+ "id": "5b0396aa-916d-4aa2-bd1e-385c5208c6f9",
+ "name": "skill-builder",
+ "namespace": "@timescale/tiger-skills-mcp-server/skill-builder",
+ "author": "timescale",
+ "license": "apache-2.0",
+ "repo": "timescale/tiger-skills-mcp-server",
+ "source_url": "https://github.com/timescale/tiger-skills-mcp-server/tree/main/skills/skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/timescale/tiger-skills-mcp-server/main/skills/skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

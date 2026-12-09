@@ -1,0 +1,15 @@
+{
+ "id": "938e5074-ea9d-4458-8b4a-c3e571b4e6c0",
+ "name": "python",
+ "namespace": "@mauromedda/agent-toolkit/python",
+ "author": "mauromedda",
+ "license": "mit",
+ "repo": "mauromedda/agent-toolkit",
+ "source_url": "https://github.com/mauromedda/agent-toolkit/tree/main/skills/python",
+ "raw_url": "https://raw.githubusercontent.com/mauromedda/agent-toolkit/main/skills/python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

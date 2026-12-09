@@ -1,0 +1,15 @@
+{
+ "id": "2b53c0e8-7cb2-47df-ac67-875d2f9226b1",
+ "name": "scode-graphite",
+ "namespace": "@scode/scode-graphite-skill/SKILL.md",
+ "author": "scode",
+ "license": "mit",
+ "repo": "scode/scode-graphite-skill",
+ "source_url": "https://github.com/scode/scode-graphite-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/scode/scode-graphite-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

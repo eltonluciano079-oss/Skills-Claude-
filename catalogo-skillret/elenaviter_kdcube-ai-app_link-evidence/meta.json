@@ -1,0 +1,15 @@
+{
+ "id": "bdf09f28-05a7-4ebb-a273-c71b126cc8d2",
+ "name": "link-evidence",
+ "namespace": "@elenaviter/kdcube-ai-app/link-evidence",
+ "author": "elenaviter",
+ "license": "mit",
+ "repo": "elenaviter/kdcube-ai-app",
+ "source_url": "https://github.com/elenaviter/kdcube-ai-app/tree/main/app/ai-app/services/kdcube-ai-app/kdcube_ai_app/apps/chat/sdk/skills/skills/internal/link-evidence",
+ "raw_url": "https://raw.githubusercontent.com/elenaviter/kdcube-ai-app/main/app/ai-app/services/kdcube-ai-app/kdcube_ai_app/apps/chat/sdk/skills/skills/internal/link-evidence/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

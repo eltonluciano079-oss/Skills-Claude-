@@ -1,0 +1,15 @@
+{
+ "id": "d8626ab9-4e1e-4cbf-8ec3-e9e4b7bb6614",
+ "name": "database-analyzer",
+ "namespace": "@netresearch/composer-agent-skill-plugin/database-analyzer-skill",
+ "author": "netresearch",
+ "license": "mit",
+ "repo": "netresearch/composer-agent-skill-plugin",
+ "source_url": "https://github.com/netresearch/composer-agent-skill-plugin/tree/main/examples/database-analyzer-skill",
+ "raw_url": "https://raw.githubusercontent.com/netresearch/composer-agent-skill-plugin/main/examples/database-analyzer-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

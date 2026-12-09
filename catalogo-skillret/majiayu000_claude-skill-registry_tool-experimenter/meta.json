@@ -1,0 +1,15 @@
+{
+ "id": "ba2f2346-0ab0-4537-b652-246124dd14ab",
+ "name": "tool-experimenter",
+ "namespace": "@majiayu000/claude-skill-registry/tool-experimenter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/tool-experimenter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/tool-experimenter/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

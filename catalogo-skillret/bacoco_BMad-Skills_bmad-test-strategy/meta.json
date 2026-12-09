@@ -1,0 +1,15 @@
+{
+ "id": "72bf6aeb-0fbb-4ec9-bbea-49dfc52034ea",
+ "name": "bmad-test-strategy",
+ "namespace": "@bacoco/BMad-Skills/bmad-test-strategy",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-test-strategy",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-test-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4115afc3-9d48-4b48-b8cf-5d1c24a6ca02",
+ "name": "designing-syntax",
+ "namespace": "@mbruhler/claude-orchestration/designing-syntax",
+ "author": "mbruhler",
+ "license": "mit",
+ "repo": "mbruhler/claude-orchestration",
+ "source_url": "https://github.com/mbruhler/claude-orchestration/tree/main/skills/designing-syntax",
+ "raw_url": "https://raw.githubusercontent.com/mbruhler/claude-orchestration/main/skills/designing-syntax/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

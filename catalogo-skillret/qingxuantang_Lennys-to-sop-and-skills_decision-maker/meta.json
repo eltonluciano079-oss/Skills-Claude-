@@ -1,0 +1,15 @@
+{
+ "id": "af4106d2-e673-404f-b8f0-d0027df850e7",
+ "name": "decision-maker",
+ "namespace": "@qingxuantang/Lennys-to-sop-and-skills/decision-maker",
+ "author": "qingxuantang",
+ "license": "mit",
+ "repo": "qingxuantang/Lennys-to-sop-and-skills",
+ "source_url": "https://github.com/qingxuantang/Lennys-to-sop-and-skills/tree/master/skills/decision-maker",
+ "raw_url": "https://raw.githubusercontent.com/qingxuantang/Lennys-to-sop-and-skills/master/skills/decision-maker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

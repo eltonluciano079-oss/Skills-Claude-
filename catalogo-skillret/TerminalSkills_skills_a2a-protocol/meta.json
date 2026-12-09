@@ -1,0 +1,15 @@
+{
+ "id": "42515353-6bc9-4133-aa8c-40569238aad3",
+ "name": "a2a-protocol",
+ "namespace": "@TerminalSkills/skills/a2a-protocol",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/a2a-protocol",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/a2a-protocol/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

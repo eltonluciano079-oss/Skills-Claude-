@@ -1,0 +1,15 @@
+{
+ "id": "0eed09e9-20ba-41b8-840f-80e63fe2a32b",
+ "name": "code-review",
+ "namespace": "@jarosser06/drift/code-review",
+ "author": "jarosser06",
+ "license": "mit",
+ "repo": "jarosser06/drift",
+ "source_url": "https://github.com/jarosser06/drift/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/jarosser06/drift/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

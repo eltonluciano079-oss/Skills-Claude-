@@ -1,0 +1,15 @@
+{
+ "id": "c4d6c782-ed41-45c4-ac3b-59773a283aa3",
+ "name": "ea-learning",
+ "namespace": "@melodic-software/claude-code-plugins/ea-learning",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/enterprise-architecture/skills/ea-learning",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/enterprise-architecture/skills/ea-learning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

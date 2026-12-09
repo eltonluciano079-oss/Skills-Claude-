@@ -1,0 +1,15 @@
+{
+ "id": "b9c91c11-14a7-4086-be74-02f3202f0127",
+ "name": "context-recovery",
+ "namespace": "@chrismbryant/claude-journal-mcp/context-recovery",
+ "author": "chrismbryant",
+ "license": "mit",
+ "repo": "chrismbryant/claude-journal-mcp",
+ "source_url": "https://github.com/chrismbryant/claude-journal-mcp/tree/main/skills/context-recovery",
+ "raw_url": "https://raw.githubusercontent.com/chrismbryant/claude-journal-mcp/main/skills/context-recovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

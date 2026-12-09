@@ -1,0 +1,15 @@
+{
+ "id": "844c60af-675d-4233-8a56-4cb7682ed525",
+ "name": "vertex-infra-expert",
+ "namespace": "@vasic-digital/SuperAgent/vertex-infra-expert",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/devops/jeremy-vertex-terraform/vertex-infra-expert",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/devops/jeremy-vertex-terraform/vertex-infra-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

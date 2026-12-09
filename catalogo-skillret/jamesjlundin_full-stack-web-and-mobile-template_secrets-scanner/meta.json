@@ -1,0 +1,15 @@
+{
+ "id": "b3e7a099-7c2a-4dc2-8982-90a79afed1fc",
+ "name": "secrets-scanner",
+ "namespace": "@jamesjlundin/full-stack-web-and-mobile-template/secrets-scanner",
+ "author": "jamesjlundin",
+ "license": "mit",
+ "repo": "jamesjlundin/full-stack-web-and-mobile-template",
+ "source_url": "https://github.com/jamesjlundin/full-stack-web-and-mobile-template/tree/main/.claude/skills/secrets-scanner",
+ "raw_url": "https://raw.githubusercontent.com/jamesjlundin/full-stack-web-and-mobile-template/main/.claude/skills/secrets-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

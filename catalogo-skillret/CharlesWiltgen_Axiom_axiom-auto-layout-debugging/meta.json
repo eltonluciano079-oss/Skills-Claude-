@@ -1,0 +1,15 @@
+{
+ "id": "c76b867d-f290-4469-8ddf-4e90b51ac74e",
+ "name": "axiom-auto-layout-debugging",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-auto-layout-debugging",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-auto-layout-debugging",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-auto-layout-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

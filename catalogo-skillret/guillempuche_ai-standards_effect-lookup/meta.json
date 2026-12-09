@@ -1,0 +1,15 @@
+{
+ "id": "20e7611b-1579-4409-b5e6-dbaf3cc99197",
+ "name": "effect-lookup",
+ "namespace": "@guillempuche/ai-standards/effect-lookup",
+ "author": "guillempuche",
+ "license": "mit",
+ "repo": "guillempuche/ai-standards",
+ "source_url": "https://github.com/guillempuche/ai-standards/tree/main/skills/effect-lookup",
+ "raw_url": "https://raw.githubusercontent.com/guillempuche/ai-standards/main/skills/effect-lookup/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

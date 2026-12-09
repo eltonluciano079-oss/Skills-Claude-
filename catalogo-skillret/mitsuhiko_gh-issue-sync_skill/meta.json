@@ -1,0 +1,15 @@
+{
+ "id": "628cfcea-5730-41ca-91ee-019bf303abd8",
+ "name": "gh-issue-sync",
+ "namespace": "@mitsuhiko/gh-issue-sync/skill",
+ "author": "mitsuhiko",
+ "license": "apache-2.0",
+ "repo": "mitsuhiko/gh-issue-sync",
+ "source_url": "https://github.com/mitsuhiko/gh-issue-sync/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/mitsuhiko/gh-issue-sync/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

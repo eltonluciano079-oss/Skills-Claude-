@@ -1,0 +1,15 @@
+{
+ "id": "e7a057d3-00f5-4c56-a383-7f4b99554ba0",
+ "name": "tdd",
+ "namespace": "@jkitchin/skillz/tdd",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/development/tdd",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/development/tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

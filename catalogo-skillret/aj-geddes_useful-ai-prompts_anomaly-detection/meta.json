@@ -1,0 +1,15 @@
+{
+ "id": "0e4eb1ec-5434-49c9-b496-c132d4796532",
+ "name": "Anomaly Detection",
+ "namespace": "@aj-geddes/useful-ai-prompts/anomaly-detection",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/anomaly-detection",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/anomaly-detection/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

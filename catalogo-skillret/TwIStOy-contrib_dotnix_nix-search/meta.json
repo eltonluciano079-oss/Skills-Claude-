@@ -1,0 +1,15 @@
+{
+ "id": "aa14a152-6c7f-4a62-842a-dc6740393123",
+ "name": "nix-search",
+ "namespace": "@TwIStOy-contrib/dotnix/nix-search",
+ "author": "TwIStOy-contrib",
+ "license": "mit",
+ "repo": "TwIStOy-contrib/dotnix",
+ "source_url": "https://github.com/TwIStOy-contrib/dotnix/tree/master/modules/shared/dotnix/development/ai-tools/skills/nix-search",
+ "raw_url": "https://raw.githubusercontent.com/TwIStOy-contrib/dotnix/master/modules/shared/dotnix/development/ai-tools/skills/nix-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c7945c83-2e2f-4a76-ae81-c55e66dfa444",
+ "name": "render-info",
+ "namespace": "@AndreHogberg/summit-ui/render-info",
+ "author": "AndreHogberg",
+ "license": "mit",
+ "repo": "AndreHogberg/summit-ui",
+ "source_url": "https://github.com/AndreHogberg/summit-ui/tree/main/.claude/skills/render-info",
+ "raw_url": "https://raw.githubusercontent.com/AndreHogberg/summit-ui/main/.claude/skills/render-info/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

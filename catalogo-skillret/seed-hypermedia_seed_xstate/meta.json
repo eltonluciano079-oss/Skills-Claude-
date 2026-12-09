@@ -1,0 +1,15 @@
+{
+ "id": "0ab8c2bc-ce64-4dab-b4c6-eef6ead571ef",
+ "name": "xstate",
+ "namespace": "@seed-hypermedia/seed/xstate",
+ "author": "seed-hypermedia",
+ "license": "apache-2.0",
+ "repo": "seed-hypermedia/seed",
+ "source_url": "https://github.com/seed-hypermedia/seed/tree/main/.claude/skills/xstate",
+ "raw_url": "https://raw.githubusercontent.com/seed-hypermedia/seed/main/.claude/skills/xstate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

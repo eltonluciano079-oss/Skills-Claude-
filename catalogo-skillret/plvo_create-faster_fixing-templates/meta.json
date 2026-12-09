@@ -1,0 +1,15 @@
+{
+ "id": "4be9bb4e-6959-4ad4-b0eb-94b1eb2312fd",
+ "name": "fixing-templates",
+ "namespace": "@plvo/create-faster/fixing-templates",
+ "author": "plvo",
+ "license": "mit",
+ "repo": "plvo/create-faster",
+ "source_url": "https://github.com/plvo/create-faster/tree/main/.claude/skills/fixing-templates",
+ "raw_url": "https://raw.githubusercontent.com/plvo/create-faster/main/.claude/skills/fixing-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

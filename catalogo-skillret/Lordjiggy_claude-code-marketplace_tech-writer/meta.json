@@ -1,0 +1,15 @@
+{
+ "id": "5319d489-9c8c-48fe-8d92-b6209ea44766",
+ "name": "tech-writer",
+ "namespace": "@Lordjiggy/claude-code-marketplace/tech-writer",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/documentation/tech-writer",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/documentation/tech-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

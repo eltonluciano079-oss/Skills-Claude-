@@ -1,0 +1,15 @@
+{
+ "id": "199beece-21de-4998-9b74-e6016db61a74",
+ "name": "Release Checklist Gate",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/release-checklist-gate",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/68-quality-gates-ci-policies/release-checklist-gate",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/68-quality-gates-ci-policies/release-checklist-gate/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

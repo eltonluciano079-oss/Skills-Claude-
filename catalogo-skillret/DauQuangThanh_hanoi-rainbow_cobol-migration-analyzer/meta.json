@@ -1,0 +1,15 @@
+{
+ "id": "caa7ad43-e7a3-48da-a84c-07de8f5212ef",
+ "name": "cobol-migration-analyzer",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/cobol-migration-analyzer",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/cobol-migration-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/cobol-migration-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

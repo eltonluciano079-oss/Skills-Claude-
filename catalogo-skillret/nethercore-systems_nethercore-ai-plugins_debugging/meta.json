@@ -1,0 +1,15 @@
+{
+ "id": "2e8da9f0-bbde-4503-9f47-043e481d82f3",
+ "name": "Nethercore Debugging",
+ "namespace": "@nethercore-systems/nethercore-ai-plugins/debugging",
+ "author": "nethercore-systems",
+ "license": "apache-2.0",
+ "repo": "nethercore-systems/nethercore-ai-plugins",
+ "source_url": "https://github.com/nethercore-systems/nethercore-ai-plugins/tree/main/nethercore/skills/debugging",
+ "raw_url": "https://raw.githubusercontent.com/nethercore-systems/nethercore-ai-plugins/main/nethercore/skills/debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

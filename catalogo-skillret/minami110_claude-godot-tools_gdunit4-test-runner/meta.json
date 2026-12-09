@@ -1,0 +1,15 @@
+{
+ "id": "80b1258c-6ea9-4f11-9d67-a3c36d1eddf3",
+ "name": "gdunit4-test-runner",
+ "namespace": "@minami110/claude-godot-tools/gdunit4-test-runner",
+ "author": "minami110",
+ "license": "mit",
+ "repo": "minami110/claude-godot-tools",
+ "source_url": "https://github.com/minami110/claude-godot-tools/tree/main/gdunit4-toolkit/skills/gdunit4-test-runner",
+ "raw_url": "https://raw.githubusercontent.com/minami110/claude-godot-tools/main/gdunit4-toolkit/skills/gdunit4-test-runner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

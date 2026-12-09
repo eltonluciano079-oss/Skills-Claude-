@@ -1,0 +1,15 @@
+{
+ "id": "eb748828-749d-46ff-9cd6-1d5882df7730",
+ "name": "cursor-agent",
+ "namespace": "@clawdbot/skills/cursor-agent",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/swiftlysingh/cursor-agent",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/swiftlysingh/cursor-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5e903071-58a1-4cdd-8ce7-c11be7f84660",
+ "name": "prompt-improver",
+ "namespace": "@severity1/claude-code-prompt-improver/prompt-improver",
+ "author": "severity1",
+ "license": "mit",
+ "repo": "severity1/claude-code-prompt-improver",
+ "source_url": "https://github.com/severity1/claude-code-prompt-improver/tree/main/skills/prompt-improver",
+ "raw_url": "https://raw.githubusercontent.com/severity1/claude-code-prompt-improver/main/skills/prompt-improver/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

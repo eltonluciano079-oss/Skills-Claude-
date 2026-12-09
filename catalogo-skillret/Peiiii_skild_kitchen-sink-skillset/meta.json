@@ -1,0 +1,15 @@
+{
+ "id": "9d7d9f4e-b4f8-4020-8f5c-e2d949928ad5",
+ "name": "kitchen-sink-skillset",
+ "namespace": "@Peiiii/skild/kitchen-sink-skillset",
+ "author": "Peiiii",
+ "license": "mit",
+ "repo": "Peiiii/skild",
+ "source_url": "https://github.com/Peiiii/skild/tree/main/examples/kitchen-sink-skillset",
+ "raw_url": "https://raw.githubusercontent.com/Peiiii/skild/main/examples/kitchen-sink-skillset/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

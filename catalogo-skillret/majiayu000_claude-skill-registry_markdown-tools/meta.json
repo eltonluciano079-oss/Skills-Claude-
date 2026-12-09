@@ -1,0 +1,15 @@
+{
+ "id": "030b63af-c5ad-4503-b032-7ad220689896",
+ "name": "markdown-tools",
+ "namespace": "@majiayu000/claude-skill-registry/markdown-tools",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/markdown-tools",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/markdown-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

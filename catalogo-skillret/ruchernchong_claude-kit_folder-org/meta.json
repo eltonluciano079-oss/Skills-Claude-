@@ -1,0 +1,15 @@
+{
+ "id": "6adb27f3-a354-46b8-8c2f-c27ef7c6d1e7",
+ "name": "folder-org",
+ "namespace": "@ruchernchong/claude-kit/folder-org",
+ "author": "ruchernchong",
+ "license": "mit",
+ "repo": "ruchernchong/claude-kit",
+ "source_url": "https://github.com/ruchernchong/claude-kit/tree/main/skills/folder-org",
+ "raw_url": "https://raw.githubusercontent.com/ruchernchong/claude-kit/main/skills/folder-org/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

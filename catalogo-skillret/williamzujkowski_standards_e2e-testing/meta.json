@@ -1,0 +1,15 @@
+{
+ "id": "86d165c7-84e9-424e-a990-0f89754cd0dc",
+ "name": "e2e-testing-standards",
+ "namespace": "@williamzujkowski/standards/e2e-testing",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/testing/e2e-testing",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/testing/e2e-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

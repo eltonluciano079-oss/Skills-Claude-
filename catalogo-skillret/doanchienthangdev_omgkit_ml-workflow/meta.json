@@ -1,0 +1,15 @@
+{
+ "id": "2852f32e-8a9e-42f2-bb9d-d91e9891acbb",
+ "name": "ml-workflow",
+ "namespace": "@doanchienthangdev/omgkit/ml-workflow",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/ml-workflow",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/ml-workflow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

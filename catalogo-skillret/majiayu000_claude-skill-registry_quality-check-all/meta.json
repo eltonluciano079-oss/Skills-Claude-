@@ -1,0 +1,15 @@
+{
+ "id": "dcba67b8-671c-41da-bbf9-a0e5b8f70bdf",
+ "name": "quality-check-all",
+ "namespace": "@majiayu000/claude-skill-registry/quality-check-all",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/quality-check-all",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/quality-check-all/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "273c628b-ff40-4a45-b136-b04e166b8513",
+ "name": "sqlite-vec",
+ "namespace": "@majiayu000/claude-skill-registry/sqlite-vec",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sqlite-vec",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sqlite-vec/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

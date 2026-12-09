@@ -1,0 +1,15 @@
+{
+ "id": "8ce7c8fc-fd07-450e-8ad3-f19b268f67eb",
+ "name": "smart-session-start",
+ "namespace": "@anortham/mcp-toolbox-workflows/smart-session-start",
+ "author": "anortham",
+ "license": "mit",
+ "repo": "anortham/mcp-toolbox-workflows",
+ "source_url": "https://github.com/anortham/mcp-toolbox-workflows/tree/main/skills/smart-session-start",
+ "raw_url": "https://raw.githubusercontent.com/anortham/mcp-toolbox-workflows/main/skills/smart-session-start/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "251290d6-c7ac-4d69-8e20-31f7e52e4380",
+ "name": "rest-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/rest-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/rest-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/rest-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

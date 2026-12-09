@@ -1,0 +1,15 @@
+{
+ "id": "2efc5721-ed91-4f61-9cba-0a6f801737d1",
+ "name": "superpowers-debug",
+ "namespace": "@anthonylee991/gemini-superpowers-antigravity/superpowers-debug",
+ "author": "anthonylee991",
+ "license": "mit",
+ "repo": "anthonylee991/gemini-superpowers-antigravity",
+ "source_url": "https://github.com/anthonylee991/gemini-superpowers-antigravity/tree/main/.agent/skills/superpowers-debug",
+ "raw_url": "https://raw.githubusercontent.com/anthonylee991/gemini-superpowers-antigravity/main/.agent/skills/superpowers-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "415a9308-8086-42d8-ae02-3d8a5aa28b3c",
+ "name": "doc-audit",
+ "namespace": "@jarosser06/drift/doc-audit",
+ "author": "jarosser06",
+ "license": "mit",
+ "repo": "jarosser06/drift",
+ "source_url": "https://github.com/jarosser06/drift/tree/main/.claude/skills/doc-audit",
+ "raw_url": "https://raw.githubusercontent.com/jarosser06/drift/main/.claude/skills/doc-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

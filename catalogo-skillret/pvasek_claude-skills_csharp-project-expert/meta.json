@@ -1,0 +1,15 @@
+{
+ "id": "46cb89b4-a348-4b56-8b79-254b8e352f00",
+ "name": "csharp-project-expert",
+ "namespace": "@pvasek/claude-skills/csharp-project-expert",
+ "author": "pvasek",
+ "license": "mit",
+ "repo": "pvasek/claude-skills",
+ "source_url": "https://github.com/pvasek/claude-skills/tree/main/skills/csharp-project-expert",
+ "raw_url": "https://raw.githubusercontent.com/pvasek/claude-skills/main/skills/csharp-project-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

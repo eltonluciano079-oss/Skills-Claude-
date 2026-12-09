@@ -1,0 +1,15 @@
+{
+ "id": "a713870f-4dad-43e5-bde9-98b8a60ec53e",
+ "name": "smart-grep-extended",
+ "namespace": "@ak-eyther/model-project/smart-grep",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/skills/smart-grep",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/skills/smart-grep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

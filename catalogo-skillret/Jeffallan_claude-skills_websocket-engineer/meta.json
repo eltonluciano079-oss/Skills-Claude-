@@ -1,0 +1,15 @@
+{
+ "id": "17d0ee86-f7ac-4cd7-8732-e4e946a3a824",
+ "name": "websocket-engineer",
+ "namespace": "@Jeffallan/claude-skills/websocket-engineer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/websocket-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/websocket-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

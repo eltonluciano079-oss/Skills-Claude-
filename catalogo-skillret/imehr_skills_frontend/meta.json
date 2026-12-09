@@ -1,0 +1,15 @@
+{
+ "id": "acaad7e0-6d85-4aa2-a6fa-cec97e718aae",
+ "name": "frontend",
+ "namespace": "@imehr/skills/frontend",
+ "author": "imehr",
+ "license": "mit",
+ "repo": "imehr/skills",
+ "source_url": "https://github.com/imehr/skills/tree/main/skills/development/frontend",
+ "raw_url": "https://raw.githubusercontent.com/imehr/skills/main/skills/development/frontend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

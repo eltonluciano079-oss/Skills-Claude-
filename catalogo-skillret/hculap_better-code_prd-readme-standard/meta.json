@@ -1,0 +1,15 @@
+{
+ "id": "9e357846-92c4-4e96-8c42-fc172d19d2fd",
+ "name": "PRD-README v1 Standard",
+ "namespace": "@hculap/better-code/prd-readme-standard",
+ "author": "hculap",
+ "license": "mit",
+ "repo": "hculap/better-code",
+ "source_url": "https://github.com/hculap/better-code/tree/main/plugins/readme-writer/skills/prd-readme-standard",
+ "raw_url": "https://raw.githubusercontent.com/hculap/better-code/main/plugins/readme-writer/skills/prd-readme-standard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

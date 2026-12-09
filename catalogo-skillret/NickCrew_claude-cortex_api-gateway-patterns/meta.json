@@ -1,0 +1,15 @@
+{
+ "id": "0cb5f006-bfb2-4182-8bcf-87cacd185325",
+ "name": "api-gateway-patterns",
+ "namespace": "@NickCrew/claude-cortex/api-gateway-patterns",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/api-gateway-patterns",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/api-gateway-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

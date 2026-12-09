@@ -1,0 +1,15 @@
+{
+ "id": "e0c1658c-25b1-4878-9585-0cf111c72722",
+ "name": "tailwindcss",
+ "namespace": "@azlekov/dodi-smart-claude-code/tailwindcss",
+ "author": "azlekov",
+ "license": "mit",
+ "repo": "azlekov/dodi-smart-claude-code",
+ "source_url": "https://github.com/azlekov/dodi-smart-claude-code/tree/main/skills/tailwindcss",
+ "raw_url": "https://raw.githubusercontent.com/azlekov/dodi-smart-claude-code/main/skills/tailwindcss/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

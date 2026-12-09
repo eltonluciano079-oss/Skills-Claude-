@@ -1,0 +1,15 @@
+{
+ "id": "a6bc1b66-7570-46f3-908e-55ba832291b8",
+ "name": "chrome-devtools-mcp",
+ "namespace": "@Michael0520/milo-claudekit/chrome-devtools-mcp",
+ "author": "Michael0520",
+ "license": "mit",
+ "repo": "Michael0520/milo-claudekit",
+ "source_url": "https://github.com/Michael0520/milo-claudekit/tree/main/plugins/chrome-devtools-mcp/skills/chrome-devtools-mcp",
+ "raw_url": "https://raw.githubusercontent.com/Michael0520/milo-claudekit/main/plugins/chrome-devtools-mcp/skills/chrome-devtools-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

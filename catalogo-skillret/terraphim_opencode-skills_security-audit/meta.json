@@ -1,0 +1,15 @@
+{
+ "id": "4561e10a-b5e4-42ce-9d47-cf8bba46f7a5",
+ "name": "security-audit",
+ "namespace": "@terraphim/opencode-skills/security-audit",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/security-audit",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/security-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a7a157d2-d72b-4d25-943c-0a6cac34059d",
+ "name": "property-based-testing",
+ "namespace": "@laurigates/claude-plugins/property-based-testing",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/testing-plugin/skills/property-based-testing",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/testing-plugin/skills/property-based-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

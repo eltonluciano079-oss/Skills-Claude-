@@ -1,0 +1,15 @@
+{
+ "id": "d668347b-4f28-4a87-a9f1-9b0cc870463b",
+ "name": "ui-contract",
+ "namespace": "@majiayu000/claude-skill-registry/ui-contract",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ui-contract",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ui-contract/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

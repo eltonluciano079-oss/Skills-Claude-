@@ -1,0 +1,15 @@
+{
+ "id": "e191fce9-7c01-4855-af61-5ac02f2a820b",
+ "name": "postmortem-writing",
+ "namespace": "@wshobson/agents/postmortem-writing",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/incident-response/skills/postmortem-writing",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/incident-response/skills/postmortem-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

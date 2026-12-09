@@ -1,0 +1,15 @@
+{
+ "id": "d2a4bc68-4b74-4b0b-938e-3319e79516c4",
+ "name": "changelog-manager",
+ "namespace": "@armanzeroeight/fastagent-plugins/changelog-manager",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/documentation-toolkit/skills/changelog-manager",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/documentation-toolkit/skills/changelog-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

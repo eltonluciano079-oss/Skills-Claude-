@@ -1,0 +1,15 @@
+{
+ "id": "79b32746-85db-45ab-bcd2-8cc788e907c4",
+ "name": "queue-job-processor",
+ "namespace": "@patricio0312rev/skills/queue-job-processor",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/backend/queue-job-processor",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/backend/queue-job-processor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

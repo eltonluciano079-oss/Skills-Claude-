@@ -1,0 +1,15 @@
+{
+ "id": "5c0c2d6e-23d3-4e81-bb80-d6c1d1f90e23",
+ "name": "duende-docs",
+ "namespace": "@melodic-software/claude-code-plugins/duende-docs",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/duende-ecosystem/skills/duende-docs",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/duende-ecosystem/skills/duende-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

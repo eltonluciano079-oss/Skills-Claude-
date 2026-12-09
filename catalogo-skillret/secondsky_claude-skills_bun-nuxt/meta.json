@@ -1,0 +1,15 @@
+{
+ "id": "0afa9bc4-5c2b-404d-8b2f-c0fc47ce0e10",
+ "name": "Bun Nuxt",
+ "namespace": "@secondsky/claude-skills/bun-nuxt",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-nuxt",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-nuxt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

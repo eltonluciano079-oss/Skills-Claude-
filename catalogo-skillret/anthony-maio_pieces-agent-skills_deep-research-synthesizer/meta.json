@@ -1,0 +1,15 @@
+{
+ "id": "04e0631e-7f0f-4775-8920-f99a29e2c3b2",
+ "name": "deep-research-synthesizer",
+ "namespace": "@anthony-maio/pieces-agent-skills/deep-research-synthesizer",
+ "author": "anthony-maio",
+ "license": "mit",
+ "repo": "anthony-maio/pieces-agent-skills",
+ "source_url": "https://github.com/anthony-maio/pieces-agent-skills/tree/master/deep-research-synthesizer",
+ "raw_url": "https://raw.githubusercontent.com/anthony-maio/pieces-agent-skills/master/deep-research-synthesizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3c7020f7-a800-4f64-b29a-9b4e0c3f5ee8",
+ "name": "GCP HCP Jira Conventions",
+ "namespace": "@openshift-eng/ai-helpers/gcp-hcp",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/gcp-hcp",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/gcp-hcp/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

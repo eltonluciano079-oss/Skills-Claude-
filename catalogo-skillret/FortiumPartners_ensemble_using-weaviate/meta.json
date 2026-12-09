@@ -1,0 +1,15 @@
+{
+ "id": "ed8200d8-3b08-493b-a2e8-9091e2ae9e2f",
+ "name": "using-weaviate",
+ "namespace": "@FortiumPartners/ensemble/using-weaviate",
+ "author": "FortiumPartners",
+ "license": "mit",
+ "repo": "FortiumPartners/ensemble",
+ "source_url": "https://github.com/FortiumPartners/ensemble/tree/main/packages/ai/skills/using-weaviate",
+ "raw_url": "https://raw.githubusercontent.com/FortiumPartners/ensemble/main/packages/ai/skills/using-weaviate/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

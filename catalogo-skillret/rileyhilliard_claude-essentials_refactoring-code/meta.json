@@ -1,0 +1,15 @@
+{
+ "id": "af9a9b51-85b1-4a40-94a0-30bec158c5df",
+ "name": "refactoring-code",
+ "namespace": "@rileyhilliard/claude-essentials/refactoring-code",
+ "author": "rileyhilliard",
+ "license": "mit",
+ "repo": "rileyhilliard/claude-essentials",
+ "source_url": "https://github.com/rileyhilliard/claude-essentials/tree/main/plugins/ce/skills/refactoring-code",
+ "raw_url": "https://raw.githubusercontent.com/rileyhilliard/claude-essentials/main/plugins/ce/skills/refactoring-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

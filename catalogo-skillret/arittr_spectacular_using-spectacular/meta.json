@@ -1,0 +1,15 @@
+{
+ "id": "d65abfa6-bb1b-447f-b4ea-b5c04afe68ea",
+ "name": "using-spectacular",
+ "namespace": "@arittr/spectacular/using-spectacular",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/using-spectacular",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/using-spectacular/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

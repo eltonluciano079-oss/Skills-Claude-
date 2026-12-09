@@ -1,0 +1,15 @@
+{
+ "id": "e5117837-c470-4274-b6b5-be9f953a017b",
+ "name": "app-entry-creator",
+ "namespace": "@navidrome/website/app-entry-creator",
+ "author": "navidrome",
+ "license": "apache-2.0",
+ "repo": "navidrome/website",
+ "source_url": "https://github.com/navidrome/website/tree/master/.github/skills/app-entry-creator",
+ "raw_url": "https://raw.githubusercontent.com/navidrome/website/master/.github/skills/app-entry-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

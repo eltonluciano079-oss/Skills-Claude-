@@ -1,0 +1,15 @@
+{
+ "id": "50d990e3-a8d3-405a-9357-15e87a9ae597",
+ "name": "cloudflare-email-routing",
+ "namespace": "@secondsky/claude-skills/cloudflare-email-routing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-email-routing/skills/cloudflare-email-routing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-email-routing/skills/cloudflare-email-routing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

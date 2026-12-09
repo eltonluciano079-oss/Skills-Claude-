@@ -1,0 +1,15 @@
+{
+ "id": "a0b4e1c4-dc1f-4ffa-a2fb-c505f695115f",
+ "name": "splynx-mysql",
+ "namespace": "@majiayu000/claude-skill-registry/splynx-mysql",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/splynx-mysql",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/splynx-mysql/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

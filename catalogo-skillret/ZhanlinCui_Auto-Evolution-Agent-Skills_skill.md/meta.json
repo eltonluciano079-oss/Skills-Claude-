@@ -1,0 +1,15 @@
+{
+ "id": "5d19a049-ef67-4945-a41c-8f80304170c1",
+ "name": "[skill-name]",
+ "namespace": "@ZhanlinCui/Auto-Evolution-Agent-Skills/skill.md",
+ "author": "ZhanlinCui",
+ "license": "mit",
+ "repo": "ZhanlinCui/Auto-Evolution-Agent-Skills",
+ "source_url": "https://github.com/ZhanlinCui/Auto-Evolution-Agent-Skills/tree/main/skills/evolution/templates/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ZhanlinCui/Auto-Evolution-Agent-Skills/main/skills/evolution/templates/skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

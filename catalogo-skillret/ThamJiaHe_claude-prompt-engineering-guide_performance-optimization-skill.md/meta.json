@@ -1,0 +1,15 @@
+{
+ "id": "9f9ad490-60d9-4995-878f-3205885140c5",
+ "name": "Performance Optimization",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/performance-optimization-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/performance-optimization-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/performance-optimization-skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

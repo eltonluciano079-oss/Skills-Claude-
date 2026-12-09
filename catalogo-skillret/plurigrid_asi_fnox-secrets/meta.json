@@ -1,0 +1,15 @@
+{
+ "id": "4cb58dff-dd2b-4f49-aa34-9b0c15095338",
+ "name": "fnox-secrets",
+ "namespace": "@plurigrid/asi/fnox-secrets",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/fnox-secrets",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/fnox-secrets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

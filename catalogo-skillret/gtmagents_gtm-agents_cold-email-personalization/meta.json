@@ -1,0 +1,15 @@
+{
+ "id": "4cb65ef9-496a-489e-b655-f528a4e1ad2a",
+ "name": "cold-email-personalization",
+ "namespace": "@gtmagents/gtm-agents/cold-email-personalization",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/copywriting/skills/cold-email-personalization",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/copywriting/skills/cold-email-personalization/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

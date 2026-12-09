@@ -1,0 +1,15 @@
+{
+ "id": "a866a88c-d825-4ceb-81af-dcb2c3412a79",
+ "name": "business-analytics-reporter",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/business-analytics-reporter",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/business-analytics-reporter",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/business-analytics-reporter/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

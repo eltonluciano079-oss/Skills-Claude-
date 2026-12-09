@@ -1,0 +1,15 @@
+{
+ "id": "1a3260f4-db77-45d7-a0ea-148611f16267",
+ "name": "npm-deploy",
+ "namespace": "@majiayu000/claude-skill-registry/npm-deploy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/npm-deploy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/npm-deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

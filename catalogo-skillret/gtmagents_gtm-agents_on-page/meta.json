@@ -1,0 +1,15 @@
+{
+ "id": "0562b418-55ba-4bf2-b8ba-f67140f39417",
+ "name": "on-page",
+ "namespace": "@gtmagents/gtm-agents/on-page",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/seo/skills/on-page",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/seo/skills/on-page/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

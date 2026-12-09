@@ -1,0 +1,15 @@
+{
+ "id": "0a99b08d-401b-4205-9b30-9da10d0f33f0",
+ "name": "react-testing",
+ "namespace": "@citypaul/.dotfiles/react-testing",
+ "author": "citypaul",
+ "license": "mit",
+ "repo": "citypaul/.dotfiles",
+ "source_url": "https://github.com/citypaul/.dotfiles/tree/main/claude/.claude/skills/react-testing",
+ "raw_url": "https://raw.githubusercontent.com/citypaul/.dotfiles/main/claude/.claude/skills/react-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

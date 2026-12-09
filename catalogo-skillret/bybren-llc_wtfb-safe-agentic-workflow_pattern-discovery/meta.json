@@ -1,0 +1,15 @@
+{
+ "id": "e5a076bf-0909-4603-9840-8b61055c7e42",
+ "name": "pattern-discovery",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/pattern-discovery",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/pattern-discovery",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/pattern-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ae9304e-c0a7-46e8-be88-72b63c67610a",
+ "name": "phoenix-generator",
+ "namespace": "@mkreyman/bmad-elixir/phoenix-generator",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/phoenix-generator",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/phoenix-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

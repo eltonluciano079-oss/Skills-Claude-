@@ -1,0 +1,15 @@
+{
+ "id": "c8d8ad6e-fc91-4b2e-bafb-4f35ea3f6934",
+ "name": "kirby-project-tour",
+ "namespace": "@bnomei/kirby-mcp/kirby-project-tour",
+ "author": "bnomei",
+ "license": "mit",
+ "repo": "bnomei/kirby-mcp",
+ "source_url": "https://github.com/bnomei/kirby-mcp/tree/main/skills/kirby-project-tour",
+ "raw_url": "https://raw.githubusercontent.com/bnomei/kirby-mcp/main/skills/kirby-project-tour/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

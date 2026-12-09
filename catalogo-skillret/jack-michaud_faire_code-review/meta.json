@@ -1,0 +1,15 @@
+{
+ "id": "17c4b988-aa50-47dc-b79b-853b189a76a7",
+ "name": "Code Review Orchestrator",
+ "namespace": "@jack-michaud/faire/code-review",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/jack-software/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/jack-software/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

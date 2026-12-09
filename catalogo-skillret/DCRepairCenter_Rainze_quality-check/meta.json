@@ -1,0 +1,15 @@
+{
+ "id": "e67d6504-e5fc-42e2-a764-4a700d05a976",
+ "name": "quality-check",
+ "namespace": "@DCRepairCenter/Rainze/quality-check",
+ "author": "DCRepairCenter",
+ "license": "mit",
+ "repo": "DCRepairCenter/Rainze",
+ "source_url": "https://github.com/DCRepairCenter/Rainze/tree/main/.claude/skills/quality-check",
+ "raw_url": "https://raw.githubusercontent.com/DCRepairCenter/Rainze/main/.claude/skills/quality-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

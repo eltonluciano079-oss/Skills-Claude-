@@ -1,0 +1,15 @@
+{
+ "id": "7e8731be-60a1-48df-9a19-d426d3333d5f",
+ "name": "flutter-format",
+ "namespace": "@LucasXu0/claude-code-plugin/flutter-format",
+ "author": "LucasXu0",
+ "license": "mit",
+ "repo": "LucasXu0/claude-code-plugin",
+ "source_url": "https://github.com/LucasXu0/claude-code-plugin/tree/main/plugins/flutter-tools/skills/flutter-format",
+ "raw_url": "https://raw.githubusercontent.com/LucasXu0/claude-code-plugin/main/plugins/flutter-tools/skills/flutter-format/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f8377a7-0752-46ea-a3c8-14c743c5e64d",
+ "name": "scrum-master",
+ "namespace": "@majiayu000/claude-skill-registry/scrum-master",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/scrum-master",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/scrum-master/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

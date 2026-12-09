@@ -1,0 +1,15 @@
+{
+ "id": "0e5dfa17-d795-478e-a2f9-eccaab3c9b11",
+ "name": "prime",
+ "namespace": "@Mburdo/knowledge_and_vibes/prime",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/prime",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/prime/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

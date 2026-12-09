@@ -1,0 +1,15 @@
+{
+ "id": "a774f27e-b238-435c-89d4-82cb4742f085",
+ "name": "Global Tech Stack",
+ "namespace": "@coreyja/coreyja.com/global-tech-stack",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/global-tech-stack",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/global-tech-stack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

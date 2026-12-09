@@ -1,0 +1,15 @@
+{
+ "id": "1bc076a0-ccb3-49b0-ba51-35dcea5f46e5",
+ "name": "toon-format",
+ "namespace": "@Consiliency/treesitter-chunker/toon-format",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/toon-format",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/toon-format/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

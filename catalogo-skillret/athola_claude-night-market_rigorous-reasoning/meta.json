@@ -1,0 +1,15 @@
+{
+ "id": "8e20f1c5-e812-4ea2-bd28-57b0559008b1",
+ "name": "rigorous-reasoning",
+ "namespace": "@athola/claude-night-market/rigorous-reasoning",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/imbue/skills/rigorous-reasoning",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/imbue/skills/rigorous-reasoning/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

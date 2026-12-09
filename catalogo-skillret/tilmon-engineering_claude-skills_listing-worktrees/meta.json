@@ -1,0 +1,15 @@
+{
+ "id": "c4f24da2-06d3-4517-850e-60c0b5d91056",
+ "name": "listing-worktrees",
+ "namespace": "@tilmon-engineering/claude-skills/listing-worktrees",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/listing-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/listing-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

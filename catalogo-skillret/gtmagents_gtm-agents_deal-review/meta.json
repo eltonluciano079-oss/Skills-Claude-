@@ -1,0 +1,15 @@
+{
+ "id": "1547c957-18c5-43ef-972f-123c21087ab7",
+ "name": "deal-review",
+ "namespace": "@gtmagents/gtm-agents/deal-review",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-pipeline/skills/deal-review",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-pipeline/skills/deal-review/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

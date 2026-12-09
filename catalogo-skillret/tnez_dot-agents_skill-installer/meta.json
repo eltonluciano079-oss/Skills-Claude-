@@ -1,0 +1,15 @@
+{
+ "id": "d4bdaf83-bd02-4482-a83d-b370c71c9dc0",
+ "name": "skill-installer",
+ "namespace": "@tnez/dot-agents/skill-installer",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/dot-agents",
+ "source_url": "https://github.com/tnez/dot-agents/tree/main/skills/meta/skill-installer",
+ "raw_url": "https://raw.githubusercontent.com/tnez/dot-agents/main/skills/meta/skill-installer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3c9e38af-5184-4b7f-b45e-949a0b1863ba",
+ "name": "tensorflow-neural-networks",
+ "namespace": "@majiayu000/claude-skill-registry/tensorflow-neural-networks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tensorflow-neural-networks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tensorflow-neural-networks/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

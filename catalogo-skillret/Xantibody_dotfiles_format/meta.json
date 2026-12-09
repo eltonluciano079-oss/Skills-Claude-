@@ -1,0 +1,15 @@
+{
+ "id": "6d7a2133-8afb-4958-9b41-d3e8502082a5",
+ "name": "format",
+ "namespace": "@Xantibody/dotfiles/format",
+ "author": "Xantibody",
+ "license": "mit",
+ "repo": "Xantibody/dotfiles",
+ "source_url": "https://github.com/Xantibody/dotfiles/tree/main/configs/claude/skills/format",
+ "raw_url": "https://raw.githubusercontent.com/Xantibody/dotfiles/main/configs/claude/skills/format/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

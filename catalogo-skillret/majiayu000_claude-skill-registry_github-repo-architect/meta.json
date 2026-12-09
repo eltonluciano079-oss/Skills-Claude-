@@ -1,0 +1,15 @@
+{
+ "id": "235d53a6-b7d9-43f0-9586-e7984727f916",
+ "name": "github-repo-architect",
+ "namespace": "@majiayu000/claude-skill-registry/github-repo-architect",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/github-repo-architect",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/github-repo-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

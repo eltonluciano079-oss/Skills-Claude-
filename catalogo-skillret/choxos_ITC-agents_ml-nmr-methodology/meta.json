@@ -1,0 +1,15 @@
+{
+ "id": "8c644dbc-40b1-4262-bc91-1bbc9d2e9858",
+ "name": "ml-nmr-methodology",
+ "namespace": "@choxos/ITC-agents/ml-nmr-methodology",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ITC-agents",
+ "source_url": "https://github.com/choxos/ITC-agents/tree/main/plugins/itc-modelling/skills/ml-nmr-methodology",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ITC-agents/main/plugins/itc-modelling/skills/ml-nmr-methodology/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

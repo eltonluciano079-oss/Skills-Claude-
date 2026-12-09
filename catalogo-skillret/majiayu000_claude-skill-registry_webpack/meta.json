@@ -1,0 +1,15 @@
+{
+ "id": "ac4773be-951d-4e22-a8bc-9f12fb850762",
+ "name": "webpack",
+ "namespace": "@majiayu000/claude-skill-registry/webpack",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/webpack",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/webpack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "web_frontend"
+}

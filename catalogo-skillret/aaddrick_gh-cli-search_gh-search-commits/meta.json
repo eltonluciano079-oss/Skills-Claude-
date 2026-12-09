@@ -1,0 +1,15 @@
+{
+ "id": "ff2858e2-6d19-4073-82f8-7c9d37685f2e",
+ "name": "gh-search-commits",
+ "namespace": "@aaddrick/gh-cli-search/gh-search-commits",
+ "author": "aaddrick",
+ "license": "mit",
+ "repo": "aaddrick/gh-cli-search",
+ "source_url": "https://github.com/aaddrick/gh-cli-search/tree/main/skills/gh-search-commits",
+ "raw_url": "https://raw.githubusercontent.com/aaddrick/gh-cli-search/main/skills/gh-search-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

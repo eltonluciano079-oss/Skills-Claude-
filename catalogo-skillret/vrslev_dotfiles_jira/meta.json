@@ -1,0 +1,15 @@
+{
+ "id": "5c31fe99-2f10-4e29-9e6a-82ee6b36c3ce",
+ "name": "jira",
+ "namespace": "@vrslev/dotfiles/jira",
+ "author": "vrslev",
+ "license": "mit",
+ "repo": "vrslev/dotfiles",
+ "source_url": "https://github.com/vrslev/dotfiles/tree/main/home/.pi/agent/skills/jira",
+ "raw_url": "https://raw.githubusercontent.com/vrslev/dotfiles/main/home/.pi/agent/skills/jira/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

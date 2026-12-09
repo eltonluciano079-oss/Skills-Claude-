@@ -1,0 +1,15 @@
+{
+ "id": "e44d4e4f-57d7-446b-a996-453df7d3e9b9",
+ "name": "gh-cli-ops",
+ "namespace": "@joelklabo/markdowntown-cli/gh-cli-ops",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/gh-cli-ops",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/gh-cli-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d653dbb4-0d91-474b-998c-c411e51c37cf",
+ "name": "gh-code-review",
+ "namespace": "@bkircher/skills/gh-code-review",
+ "author": "bkircher",
+ "license": "mit",
+ "repo": "bkircher/skills",
+ "source_url": "https://github.com/bkircher/skills/tree/main/gh-code-review",
+ "raw_url": "https://raw.githubusercontent.com/bkircher/skills/main/gh-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

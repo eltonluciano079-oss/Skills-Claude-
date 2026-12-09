@@ -1,0 +1,15 @@
+{
+ "id": "d93b92dc-ba94-4083-a5bf-31ef3c171e7b",
+ "name": "git-conventions",
+ "namespace": "@geoffjay/claude-plugins/git-conventions",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/utilities/git/skills/git-conventions",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/utilities/git/skills/git-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

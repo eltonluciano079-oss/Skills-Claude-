@@ -1,0 +1,15 @@
+{
+ "id": "2ca5013e-4c43-4095-9f0d-92b8a9f9a10d",
+ "name": "worktree-workflow",
+ "namespace": "@gaurangrshah/gsc-plugins/skill.md",
+ "author": "gaurangrshah",
+ "license": "mit",
+ "repo": "gaurangrshah/gsc-plugins",
+ "source_url": "https://github.com/gaurangrshah/gsc-plugins/tree/main/plugins/webgen/skills/worktree-workflow/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/gaurangrshah/gsc-plugins/main/plugins/webgen/skills/worktree-workflow/skill.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

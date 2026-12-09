@@ -1,0 +1,15 @@
+{
+ "id": "603b63e4-8ce0-422f-8ab5-7f064af3adf8",
+ "name": "competitive-ads-extractor",
+ "namespace": "@j0KZ/mcp-agents/competitive-ads-extractor",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/competitive-ads-extractor",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/competitive-ads-extractor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

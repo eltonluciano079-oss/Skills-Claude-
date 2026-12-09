@@ -1,0 +1,15 @@
+{
+ "id": "9a4cee33-0300-4931-b5b0-5d119766cf77",
+ "name": "diagnose-backup-issues",
+ "namespace": "@majiayu000/claude-skill-registry/diagnose-backup-issues",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/diagnose-backup-issues",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/diagnose-backup-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

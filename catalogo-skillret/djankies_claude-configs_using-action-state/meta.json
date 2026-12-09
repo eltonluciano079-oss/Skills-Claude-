@@ -1,0 +1,15 @@
+{
+ "id": "3636201b-1e8b-4c55-a014-b3994436a2d0",
+ "name": "using-action-state",
+ "namespace": "@djankies/claude-configs/using-action-state",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/using-action-state",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/using-action-state/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

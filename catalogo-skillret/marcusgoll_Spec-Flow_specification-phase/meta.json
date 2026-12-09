@@ -1,0 +1,15 @@
+{
+ "id": "2355a203-9bd9-4513-87b3-c9350b98f253",
+ "name": "specification-phase",
+ "namespace": "@marcusgoll/Spec-Flow/specification-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/specification-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/specification-phase/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

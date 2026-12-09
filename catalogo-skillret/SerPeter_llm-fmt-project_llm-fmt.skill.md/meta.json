@@ -1,0 +1,15 @@
+{
+ "id": "d05197cb-a395-432a-88b2-24c1e88043f9",
+ "name": "llm-fmt",
+ "namespace": "@SerPeter/llm-fmt-project/llm-fmt.skill.md",
+ "author": "SerPeter",
+ "license": "mit",
+ "repo": "SerPeter/llm-fmt-project",
+ "source_url": "https://github.com/SerPeter/llm-fmt-project/tree/main/llm-fmt.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/SerPeter/llm-fmt-project/main/llm-fmt.skill.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "refactor",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

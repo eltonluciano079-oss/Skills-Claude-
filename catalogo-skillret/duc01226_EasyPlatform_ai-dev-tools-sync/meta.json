@@ -1,0 +1,15 @@
+{
+ "id": "b8d413b5-5a4c-40fb-996e-7104d8c67cae",
+ "name": "ai-dev-tools-sync",
+ "namespace": "@duc01226/EasyPlatform/ai-dev-tools-sync",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/ai-dev-tools-sync",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/ai-dev-tools-sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

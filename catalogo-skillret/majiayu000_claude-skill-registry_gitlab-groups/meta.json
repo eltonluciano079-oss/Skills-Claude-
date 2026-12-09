@@ -1,0 +1,15 @@
+{
+ "id": "081e53bc-f7a0-420c-a6b3-aafd2992d94a",
+ "name": "gitlab-groups",
+ "namespace": "@majiayu000/claude-skill-registry/gitlab-groups",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gitlab-groups",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gitlab-groups/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e91bc72b-7df5-49d7-9a53-41e8d4d1f44d",
+ "name": "gameplay-browser",
+ "namespace": "@discountedcookie/10x-mapmaster/gameplay-browser",
+ "author": "discountedcookie",
+ "license": "mit",
+ "repo": "discountedcookie/10x-mapmaster",
+ "source_url": "https://github.com/discountedcookie/10x-mapmaster/tree/main/.opencode/skills/gameplay-browser",
+ "raw_url": "https://raw.githubusercontent.com/discountedcookie/10x-mapmaster/main/.opencode/skills/gameplay-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

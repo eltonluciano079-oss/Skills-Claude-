@@ -1,0 +1,15 @@
+{
+ "id": "f4865c37-62bf-4927-90d9-f2724e7bd6c7",
+ "name": "axum",
+ "namespace": "@TerminalSkills/skills/axum",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/axum",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/axum/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

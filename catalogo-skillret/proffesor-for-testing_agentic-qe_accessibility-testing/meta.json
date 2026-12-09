@@ -1,0 +1,15 @@
+{
+ "id": "b32e0ae1-1541-485f-b4a5-7dc5c95f2b5a",
+ "name": "accessibility-testing",
+ "namespace": "@proffesor-for-testing/agentic-qe/accessibility-testing",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/accessibility-testing",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/accessibility-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8c93c2c2-498a-4805-949e-d4b85a284260",
+ "name": "database-sharding",
+ "namespace": "@secondsky/claude-skills/database-sharding",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/database-sharding/skills/database-sharding",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/database-sharding/skills/database-sharding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

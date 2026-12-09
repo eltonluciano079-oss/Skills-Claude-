@@ -1,0 +1,15 @@
+{
+ "id": "990c67eb-dcf4-4a45-886f-4e3dd150d515",
+ "name": "moai-workflow-spec",
+ "namespace": "@yarang/fastapi-error-code/moai-workflow-spec",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-workflow-spec",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-workflow-spec/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

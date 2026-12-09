@@ -1,0 +1,15 @@
+{
+ "id": "2694639f-f4f1-4c26-aed3-2801cfe1e75c",
+ "name": "separate-monolithic-python",
+ "namespace": "@sorryhyun/DiPeO/separate-monolithic-python",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/separate-monolithic-python",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/separate-monolithic-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

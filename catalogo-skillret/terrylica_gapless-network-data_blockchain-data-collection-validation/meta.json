@@ -1,0 +1,15 @@
+{
+ "id": "60400a63-b67e-4b1a-81bb-227b0fb60528",
+ "name": "blockchain-data-collection-validation",
+ "namespace": "@terrylica/gapless-network-data/blockchain-data-collection-validation",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/gapless-network-data",
+ "source_url": "https://github.com/terrylica/gapless-network-data/tree/main/.claude/skills/blockchain-data-collection-validation",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/gapless-network-data/main/.claude/skills/blockchain-data-collection-validation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

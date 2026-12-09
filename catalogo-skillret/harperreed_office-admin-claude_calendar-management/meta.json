@@ -1,0 +1,15 @@
+{
+ "id": "f4f6ed8f-19bf-4067-931a-5548fee8f79b",
+ "name": "office:calendar-management",
+ "namespace": "@harperreed/office-admin-claude/calendar-management",
+ "author": "harperreed",
+ "license": "mit",
+ "repo": "harperreed/office-admin-claude",
+ "source_url": "https://github.com/harperreed/office-admin-claude/tree/main/skills/calendar-management",
+ "raw_url": "https://raw.githubusercontent.com/harperreed/office-admin-claude/main/skills/calendar-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

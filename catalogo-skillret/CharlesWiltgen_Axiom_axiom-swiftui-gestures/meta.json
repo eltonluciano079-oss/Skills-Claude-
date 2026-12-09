@@ -1,0 +1,15 @@
+{
+ "id": "a8b00daa-aab1-45ae-9dc3-7e625b9e00cb",
+ "name": "axiom-swiftui-gestures",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swiftui-gestures",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-gestures",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-gestures/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

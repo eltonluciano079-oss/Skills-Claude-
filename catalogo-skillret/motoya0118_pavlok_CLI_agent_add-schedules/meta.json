@@ -1,0 +1,15 @@
+{
+ "id": "57c3dad6-4670-42a1-9453-1172f4c7525f",
+ "name": "add-schedules",
+ "namespace": "@motoya0118/pavlok_CLI_agent/add-schedules",
+ "author": "motoya0118",
+ "license": "apache-2.0",
+ "repo": "motoya0118/pavlok_CLI_agent",
+ "source_url": "https://github.com/motoya0118/pavlok_CLI_agent/tree/main/.codex/skills/add-schedules",
+ "raw_url": "https://raw.githubusercontent.com/motoya0118/pavlok_CLI_agent/main/.codex/skills/add-schedules/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

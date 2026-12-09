@@ -1,0 +1,15 @@
+{
+ "id": "694c4a56-addf-418b-82db-a334b2707bd3",
+ "name": "simulate-uat",
+ "namespace": "@majiayu000/claude-skill-registry/simulate-uat",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/simulate-uat",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/simulate-uat/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

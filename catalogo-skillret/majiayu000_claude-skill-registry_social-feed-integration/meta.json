@@ -1,0 +1,15 @@
+{
+ "id": "b87236b0-9d6f-4234-a86c-5be1a187acdf",
+ "name": "social-feed-integration",
+ "namespace": "@majiayu000/claude-skill-registry/social-feed-integration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/social-feed-integration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/social-feed-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

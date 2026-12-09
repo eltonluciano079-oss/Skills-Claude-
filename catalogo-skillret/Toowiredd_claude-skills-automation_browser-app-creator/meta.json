@@ -1,0 +1,15 @@
+{
+ "id": "0d0e207b-5506-46fb-b3cc-bfe44932fcc9",
+ "name": "browser-app-creator",
+ "namespace": "@Toowiredd/claude-skills-automation/browser-app-creator",
+ "author": "Toowiredd",
+ "license": "mit",
+ "repo": "Toowiredd/claude-skills-automation",
+ "source_url": "https://github.com/Toowiredd/claude-skills-automation/tree/master/skills/browser-app-creator",
+ "raw_url": "https://raw.githubusercontent.com/Toowiredd/claude-skills-automation/master/skills/browser-app-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

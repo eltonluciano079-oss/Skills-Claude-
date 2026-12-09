@@ -1,0 +1,15 @@
+{
+ "id": "429b0d4f-8ed0-4327-90ba-8d44d5dc8d5b",
+ "name": "code-examples",
+ "namespace": "@krmcbride/claude-plugins/code-examples",
+ "author": "krmcbride",
+ "license": "mit",
+ "repo": "krmcbride/claude-plugins",
+ "source_url": "https://github.com/krmcbride/claude-plugins/tree/master/essentials/skills/code-examples",
+ "raw_url": "https://raw.githubusercontent.com/krmcbride/claude-plugins/master/essentials/skills/code-examples/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

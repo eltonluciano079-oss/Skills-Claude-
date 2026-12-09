@@ -1,0 +1,15 @@
+{
+ "id": "b8049ccc-c2f6-478c-a6df-2ca196e379c4",
+ "name": "concert-discovery",
+ "namespace": "@esthor/claude-skills/concert-discovery",
+ "author": "esthor",
+ "license": "mit",
+ "repo": "esthor/claude-skills",
+ "source_url": "https://github.com/esthor/claude-skills/tree/main/skills/life/concert-discovery/concert-discovery",
+ "raw_url": "https://raw.githubusercontent.com/esthor/claude-skills/main/skills/life/concert-discovery/concert-discovery/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

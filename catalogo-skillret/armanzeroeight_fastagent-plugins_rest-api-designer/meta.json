@@ -1,0 +1,15 @@
+{
+ "id": "cb910b16-cd3a-4ae5-a558-b520ff87e87f",
+ "name": "rest-api-designer",
+ "namespace": "@armanzeroeight/fastagent-plugins/rest-api-designer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/api-toolkit/skills/rest-api-designer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/api-toolkit/skills/rest-api-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

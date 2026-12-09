@@ -1,0 +1,15 @@
+{
+ "id": "641d24aa-bd4d-4071-adf0-0b593945877a",
+ "name": "sgmicro",
+ "namespace": "@Cantara/lib-electronic-components/sgmicro",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/sgmicro",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/sgmicro/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

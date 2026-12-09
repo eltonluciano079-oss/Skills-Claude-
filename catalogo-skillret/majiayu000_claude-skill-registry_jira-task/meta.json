@@ -1,0 +1,15 @@
+{
+ "id": "62e0b282-651a-4a95-a442-44ee35fbdd09",
+ "name": "jira-task",
+ "namespace": "@majiayu000/claude-skill-registry/jira-task",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/jira-task",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/jira-task/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fa23193b-6318-4592-ad10-0d52c520380d",
+ "name": "lsp-implementation",
+ "namespace": "@mcclowes/lea/lsp-implementation",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/lea",
+ "source_url": "https://github.com/mcclowes/lea/tree/main/.claude/skills/lsp-implementation",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/lea/main/.claude/skills/lsp-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

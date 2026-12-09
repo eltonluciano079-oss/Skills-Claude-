@@ -1,0 +1,15 @@
+{
+ "id": "02bbe5e2-1d37-4b82-9e25-bdb457d5f0cb",
+ "name": "pptx",
+ "namespace": "@SherifEldeeb/agentskills/pptx",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/baseline/pptx",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/baseline/pptx/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

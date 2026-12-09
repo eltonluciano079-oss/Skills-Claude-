@@ -1,0 +1,15 @@
+{
+ "id": "ec03edae-ab10-4459-8049-5ffac64faf8e",
+ "name": "Design System Compliance",
+ "namespace": "@spartDev/My-Prompt-Manager/design-system",
+ "author": "spartDev",
+ "license": "mit",
+ "repo": "spartDev/My-Prompt-Manager",
+ "source_url": "https://github.com/spartDev/My-Prompt-Manager/tree/main/.claude/skills/design-system",
+ "raw_url": "https://raw.githubusercontent.com/spartDev/My-Prompt-Manager/main/.claude/skills/design-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

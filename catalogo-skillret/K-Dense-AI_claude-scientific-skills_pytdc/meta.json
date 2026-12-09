@@ -1,0 +1,15 @@
+{
+ "id": "f520eb27-91c8-4d7b-bdd2-b43c513e0dea",
+ "name": "pytdc",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/pytdc",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pytdc",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/pytdc/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

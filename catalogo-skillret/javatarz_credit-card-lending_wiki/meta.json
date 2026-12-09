@@ -1,0 +1,15 @@
+{
+ "id": "19da822d-c124-4e76-832b-88176842a2fa",
+ "name": "wiki",
+ "namespace": "@javatarz/credit-card-lending/wiki",
+ "author": "javatarz",
+ "license": "mit",
+ "repo": "javatarz/credit-card-lending",
+ "source_url": "https://github.com/javatarz/credit-card-lending/tree/main/.claude/skills/wiki",
+ "raw_url": "https://raw.githubusercontent.com/javatarz/credit-card-lending/main/.claude/skills/wiki/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

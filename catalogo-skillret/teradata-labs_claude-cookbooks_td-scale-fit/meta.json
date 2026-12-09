@@ -1,0 +1,15 @@
+{
+ "id": "0d42e01d-32b6-4dc0-83b2-52f364fef069",
+ "name": "td-scale-fit",
+ "namespace": "@teradata-labs/claude-cookbooks/td-scale-fit",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-scale-fit",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-scale-fit/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

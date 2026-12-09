@@ -1,0 +1,15 @@
+{
+ "id": "da9dcef0-23a2-46a2-a469-9947c6c7b570",
+ "name": "Video Processor",
+ "namespace": "@iamzhihuix/happy-claude-skills/video-processor",
+ "author": "iamzhihuix",
+ "license": "mit",
+ "repo": "iamzhihuix/happy-claude-skills",
+ "source_url": "https://github.com/iamzhihuix/happy-claude-skills/tree/main/skills/video-processor",
+ "raw_url": "https://raw.githubusercontent.com/iamzhihuix/happy-claude-skills/main/skills/video-processor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

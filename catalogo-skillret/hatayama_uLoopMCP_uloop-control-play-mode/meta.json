@@ -1,0 +1,15 @@
+{
+ "id": "b10f5916-270a-4a72-9fe4-b95f1c2d0db4",
+ "name": "uloop-control-play-mode",
+ "namespace": "@hatayama/uLoopMCP/uloop-control-play-mode",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-control-play-mode",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-control-play-mode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

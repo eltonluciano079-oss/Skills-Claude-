@@ -1,0 +1,15 @@
+{
+ "id": "dadeadec-e216-4339-b5f2-470b3bebae63",
+ "name": "babylonjs",
+ "namespace": "@TerminalSkills/skills/babylonjs",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/babylonjs",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/babylonjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

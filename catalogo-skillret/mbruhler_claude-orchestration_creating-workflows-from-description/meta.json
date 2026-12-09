@@ -1,0 +1,15 @@
+{
+ "id": "0912f351-c589-480b-a08a-6857c5eb4d38",
+ "name": "creating-workflows-from-description",
+ "namespace": "@mbruhler/claude-orchestration/creating-workflows-from-description",
+ "author": "mbruhler",
+ "license": "mit",
+ "repo": "mbruhler/claude-orchestration",
+ "source_url": "https://github.com/mbruhler/claude-orchestration/tree/main/skills/creating-workflows-from-description",
+ "raw_url": "https://raw.githubusercontent.com/mbruhler/claude-orchestration/main/skills/creating-workflows-from-description/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0a2402ef-d53c-4353-a8b9-7dc1aecfae8e",
+ "name": "git-hooks-setup",
+ "namespace": "@aj-geddes/useful-ai-prompts/git-hooks-setup",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/git-hooks-setup",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/git-hooks-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

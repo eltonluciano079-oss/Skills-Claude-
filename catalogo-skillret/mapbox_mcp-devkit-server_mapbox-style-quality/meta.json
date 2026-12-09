@@ -1,0 +1,15 @@
+{
+ "id": "28b67e55-d54d-4f70-8f2c-d2257952120c",
+ "name": "mapbox-style-quality",
+ "namespace": "@mapbox/mcp-devkit-server/mapbox-style-quality",
+ "author": "mapbox",
+ "license": "mit",
+ "repo": "mapbox/mcp-devkit-server",
+ "source_url": "https://github.com/mapbox/mcp-devkit-server/tree/main/skills/mapbox-style-quality",
+ "raw_url": "https://raw.githubusercontent.com/mapbox/mcp-devkit-server/main/skills/mapbox-style-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

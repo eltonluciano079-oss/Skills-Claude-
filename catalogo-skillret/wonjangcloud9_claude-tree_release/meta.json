@@ -1,0 +1,15 @@
+{
+ "id": "95c5417d-8425-4e9e-9b07-48142d90cacb",
+ "name": "release",
+ "namespace": "@wonjangcloud9/claude-tree/release",
+ "author": "wonjangcloud9",
+ "license": "mit",
+ "repo": "wonjangcloud9/claude-tree",
+ "source_url": "https://github.com/wonjangcloud9/claude-tree/tree/develop/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/wonjangcloud9/claude-tree/develop/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

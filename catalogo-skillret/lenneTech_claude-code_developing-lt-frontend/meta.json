@@ -1,0 +1,15 @@
+{
+ "id": "d9c4f5be-ea3c-4db8-be15-a194b1c89899",
+ "name": "developing-lt-frontend",
+ "namespace": "@lenneTech/claude-code/developing-lt-frontend",
+ "author": "lenneTech",
+ "license": "mit",
+ "repo": "lenneTech/claude-code",
+ "source_url": "https://github.com/lenneTech/claude-code/tree/main/plugins/lt-dev/skills/developing-lt-frontend",
+ "raw_url": "https://raw.githubusercontent.com/lenneTech/claude-code/main/plugins/lt-dev/skills/developing-lt-frontend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3ff50454-fee4-4e5e-b9ee-29162e32e211",
+ "name": "Funnel Analysis",
+ "namespace": "@aj-geddes/useful-ai-prompts/funnel-analysis",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/funnel-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/funnel-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

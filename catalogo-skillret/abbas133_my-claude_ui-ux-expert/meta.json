@@ -1,0 +1,15 @@
+{
+ "id": "7f142f3e-5886-4f03-bf34-c22d226cbe29",
+ "name": "ui-ux-expert",
+ "namespace": "@abbas133/my-claude/ui-ux-expert",
+ "author": "abbas133",
+ "license": "apache-2.0",
+ "repo": "abbas133/my-claude",
+ "source_url": "https://github.com/abbas133/my-claude/tree/main/eisaal-app/.claude/skills/ui-ux-expert",
+ "raw_url": "https://raw.githubusercontent.com/abbas133/my-claude/main/eisaal-app/.claude/skills/ui-ux-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

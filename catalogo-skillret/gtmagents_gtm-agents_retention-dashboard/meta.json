@@ -1,0 +1,15 @@
+{
+ "id": "168502fa-4db6-4a38-af57-5eb1fedaf6d3",
+ "name": "retention-dashboard",
+ "namespace": "@gtmagents/gtm-agents/retention-dashboard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-analytics/skills/retention-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-analytics/skills/retention-dashboard/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

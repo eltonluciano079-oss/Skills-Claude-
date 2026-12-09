@@ -1,0 +1,15 @@
+{
+ "id": "3be27684-9409-4b5a-91fa-e1e7481e3f4c",
+ "name": "generating-changelog",
+ "namespace": "@marcos-abreu/connect_kit/generating-changelog",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/generating-changelog",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/generating-changelog/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

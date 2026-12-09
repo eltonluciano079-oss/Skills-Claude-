@@ -1,0 +1,15 @@
+{
+ "id": "cffe2ab5-bd1b-4d03-9da2-41d1bed06981",
+ "name": "wp-performance-review",
+ "namespace": "@elvismdev/claude-wordpress-skills/wp-performance-review",
+ "author": "elvismdev",
+ "license": "mit",
+ "repo": "elvismdev/claude-wordpress-skills",
+ "source_url": "https://github.com/elvismdev/claude-wordpress-skills/tree/master/skills/wp-performance-review",
+ "raw_url": "https://raw.githubusercontent.com/elvismdev/claude-wordpress-skills/master/skills/wp-performance-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

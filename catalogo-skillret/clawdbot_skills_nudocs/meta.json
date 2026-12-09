@@ -1,0 +1,15 @@
+{
+ "id": "f1a67ff8-fc67-4af6-b44c-9ff315a63390",
+ "name": "nudocs",
+ "namespace": "@clawdbot/skills/nudocs",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jdrhyne/nudocs",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jdrhyne/nudocs/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

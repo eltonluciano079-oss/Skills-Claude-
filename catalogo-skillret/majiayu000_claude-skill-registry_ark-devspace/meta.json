@@ -1,0 +1,15 @@
+{
+ "id": "6f898379-49d0-46fb-bb6f-b8c6e3f59bb0",
+ "name": "Ark DevSpace",
+ "namespace": "@majiayu000/claude-skill-registry/ark-devspace",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ark-devspace",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ark-devspace/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "abdbe013-e43a-4a4b-a3ee-86a5b1840526",
+ "name": "react-native-web-styling",
+ "namespace": "@majiayu000/claude-skill-registry/react-native-web-styling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/react-native-web-styling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/react-native-web-styling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ce6e2460-164a-4974-b2fd-5055cbf61868",
+ "name": "megfile",
+ "namespace": "@megvii-research/megfile/skill",
+ "author": "megvii-research",
+ "license": "apache-2.0",
+ "repo": "megvii-research/megfile",
+ "source_url": "https://github.com/megvii-research/megfile/tree/main/scripts/skill",
+ "raw_url": "https://raw.githubusercontent.com/megvii-research/megfile/main/scripts/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

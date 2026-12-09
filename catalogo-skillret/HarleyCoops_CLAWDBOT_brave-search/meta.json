@@ -1,0 +1,15 @@
+{
+ "id": "e765bada-2933-4a8f-a4fa-2304a8866c98",
+ "name": "brave-search",
+ "namespace": "@HarleyCoops/CLAWDBOT/brave-search",
+ "author": "HarleyCoops",
+ "license": "mit",
+ "repo": "HarleyCoops/CLAWDBOT",
+ "source_url": "https://github.com/HarleyCoops/CLAWDBOT/tree/main/skills/brave-search",
+ "raw_url": "https://raw.githubusercontent.com/HarleyCoops/CLAWDBOT/main/skills/brave-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

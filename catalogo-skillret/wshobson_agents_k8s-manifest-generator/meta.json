@@ -1,0 +1,15 @@
+{
+ "id": "2b090520-d23f-41c2-a745-f1bf28c6cfe7",
+ "name": "k8s-manifest-generator",
+ "namespace": "@wshobson/agents/k8s-manifest-generator",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/kubernetes-operations/skills/k8s-manifest-generator",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fddd730c-946a-416c-8b38-570b9642c769",
+ "name": "relentless",
+ "namespace": "@ArvorCo/Relentless/relentless",
+ "author": "ArvorCo",
+ "license": "mit",
+ "repo": "ArvorCo/Relentless",
+ "source_url": "https://github.com/ArvorCo/Relentless/tree/main/.claude/skills/relentless",
+ "raw_url": "https://raw.githubusercontent.com/ArvorCo/Relentless/main/.claude/skills/relentless/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

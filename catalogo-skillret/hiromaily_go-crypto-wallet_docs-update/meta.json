@@ -1,0 +1,15 @@
+{
+ "id": "00329bb7-8d1c-4d80-9dcb-d020ad62d09d",
+ "name": "docs-update",
+ "namespace": "@hiromaily/go-crypto-wallet/docs-update",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/docs-update",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/docs-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

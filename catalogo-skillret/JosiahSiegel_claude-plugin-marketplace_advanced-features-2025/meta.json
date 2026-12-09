@@ -1,0 +1,15 @@
+{
+ "id": "a1b528bd-17b5-4c27-95ff-8fa2a4469ba0",
+ "name": "advanced-features-2025",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/advanced-features-2025",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/plugin-master/skills/advanced-features-2025",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/plugin-master/skills/advanced-features-2025/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

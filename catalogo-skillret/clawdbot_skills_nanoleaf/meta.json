@@ -1,0 +1,15 @@
+{
+ "id": "fc6eeddc-0bb1-43db-917d-a31ba5a0de13",
+ "name": "nanoleaf",
+ "namespace": "@clawdbot/skills/nanoleaf",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/rstierli/nanoleaf",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/rstierli/nanoleaf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5af746c2-c286-42f9-af5b-a9f2c7f643b9",
+ "name": "Create Step Guide Skill",
+ "namespace": "@shsrams/kiro-cli-bootstrap/create-step-guide",
+ "author": "shsrams",
+ "license": "apache-2.0",
+ "repo": "shsrams/kiro-cli-bootstrap",
+ "source_url": "https://github.com/shsrams/kiro-cli-bootstrap/tree/main/skills/create-step-guide",
+ "raw_url": "https://raw.githubusercontent.com/shsrams/kiro-cli-bootstrap/main/skills/create-step-guide/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

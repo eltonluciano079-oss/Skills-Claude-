@@ -1,0 +1,15 @@
+{
+ "id": "db91d2a9-867e-4fd0-87b8-36c782ad7e22",
+ "name": "variance-analysis",
+ "namespace": "@gtmagents/gtm-agents/variance-analysis",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/revenue-forecasting-pipeline/skills/variance-analysis",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/revenue-forecasting-pipeline/skills/variance-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e9022fbe-b0a2-4c35-8389-3f6b21e729cf",
+ "name": "testing-strategy",
+ "namespace": "@orient-bot/orient/testing-strategy",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/testing-strategy",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/testing-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

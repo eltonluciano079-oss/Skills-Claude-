@@ -1,0 +1,15 @@
+{
+ "id": "a51f142c-e830-472f-a100-ee0e5378dd5f",
+ "name": "git-hooks",
+ "namespace": "@orient-bot/orient/git-hooks",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/git-hooks",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/git-hooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

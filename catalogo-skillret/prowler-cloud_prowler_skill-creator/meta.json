@@ -1,0 +1,15 @@
+{
+ "id": "ac911167-f837-47f4-a028-682aa98dd2a2",
+ "name": "skill-creator",
+ "namespace": "@prowler-cloud/prowler/skill-creator",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

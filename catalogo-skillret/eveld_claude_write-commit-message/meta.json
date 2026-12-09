@@ -1,0 +1,15 @@
+{
+ "id": "d026496c-f1a2-425b-aa98-4bd4805c8c24",
+ "name": "write-commit-message",
+ "namespace": "@eveld/claude/write-commit-message",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/write-commit-message",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/write-commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

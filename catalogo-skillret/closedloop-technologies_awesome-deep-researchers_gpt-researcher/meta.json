@@ -1,0 +1,15 @@
+{
+ "id": "c130273a-7b90-4ec2-a2bf-1532e4409627",
+ "name": "gpt-researcher",
+ "namespace": "@closedloop-technologies/awesome-deep-researchers/gpt-researcher",
+ "author": "closedloop-technologies",
+ "license": "mit",
+ "repo": "closedloop-technologies/awesome-deep-researchers",
+ "source_url": "https://github.com/closedloop-technologies/awesome-deep-researchers/tree/main/.claude/skills/gpt-researcher",
+ "raw_url": "https://raw.githubusercontent.com/closedloop-technologies/awesome-deep-researchers/main/.claude/skills/gpt-researcher/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

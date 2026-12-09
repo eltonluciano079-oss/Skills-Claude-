@@ -1,0 +1,15 @@
+{
+ "id": "c1c294d6-b293-4643-8c5b-cc08d77d79d8",
+ "name": "Industry Expert",
+ "namespace": "@majiayu000/claude-skill-registry/industry-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/industry-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/industry-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

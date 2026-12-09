@@ -1,0 +1,15 @@
+{
+ "id": "be480e06-4ab9-4216-8ff6-e9296951cfd5",
+ "name": "frontend-accessibility",
+ "namespace": "@aj-geddes/useful-ai-prompts/frontend-accessibility",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/frontend-accessibility",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/frontend-accessibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

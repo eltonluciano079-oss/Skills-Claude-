@@ -1,0 +1,15 @@
+{
+ "id": "ead148a0-2414-4e36-9103-b882b66c6758",
+ "name": "{{project_name}}",
+ "namespace": "@danielmeppiel/apm/hello-world",
+ "author": "danielmeppiel",
+ "license": "mit",
+ "repo": "danielmeppiel/apm",
+ "source_url": "https://github.com/danielmeppiel/apm/tree/main/templates/hello-world",
+ "raw_url": "https://raw.githubusercontent.com/danielmeppiel/apm/main/templates/hello-world/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

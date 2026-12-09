@@ -1,0 +1,15 @@
+{
+ "id": "7aa4bf93-fdb8-49ba-9dc1-2bf6a32493d7",
+ "name": "pitchfork",
+ "namespace": "@plurigrid/asi/pitchfork",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pitchfork",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pitchfork/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

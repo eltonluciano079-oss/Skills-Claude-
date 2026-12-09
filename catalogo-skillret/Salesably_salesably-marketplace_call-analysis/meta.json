@@ -1,0 +1,15 @@
+{
+ "id": "c7ac7a42-042b-4850-9741-ad36889938ee",
+ "name": "call-analysis",
+ "namespace": "@Salesably/salesably-marketplace/call-analysis",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/sales-skills/skills/call-analysis",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/sales-skills/skills/call-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

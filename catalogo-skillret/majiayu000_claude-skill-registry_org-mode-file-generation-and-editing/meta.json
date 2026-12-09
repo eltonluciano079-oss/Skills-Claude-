@@ -1,0 +1,15 @@
+{
+ "id": "da75710e-cb01-4fd4-9ac2-ca2db7428131",
+ "name": "Org-Mode File Generation and Editing",
+ "namespace": "@majiayu000/claude-skill-registry/org-mode-file-generation-and-editing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/org-mode-file-generation-and-editing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/org-mode-file-generation-and-editing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

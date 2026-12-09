@@ -1,0 +1,15 @@
+{
+ "id": "473f9951-1ff9-4dc1-8c31-87e6e2380667",
+ "name": "axe-ios-simulator",
+ "namespace": "@0xBigBoss/claude-code/axe-ios-simulator",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/axe-ios-simulator",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/axe-ios-simulator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "mobile"
+}

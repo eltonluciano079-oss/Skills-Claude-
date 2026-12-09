@@ -1,0 +1,15 @@
+{
+ "id": "82eb881f-d83e-46f5-8c02-6ee825125f05",
+ "name": "List Regressions",
+ "namespace": "@majiayu000/claude-skill-registry/list-regressions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/list-regressions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/list-regressions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

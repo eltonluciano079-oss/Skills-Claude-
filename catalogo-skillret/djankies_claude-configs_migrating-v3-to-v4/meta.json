@@ -1,0 +1,15 @@
+{
+ "id": "64b775bb-c879-4402-b229-623830472e22",
+ "name": "migrating-v3-to-v4",
+ "namespace": "@djankies/claude-configs/migrating-v3-to-v4",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/zod-4/skills/migrating-v3-to-v4",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/zod-4/skills/migrating-v3-to-v4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

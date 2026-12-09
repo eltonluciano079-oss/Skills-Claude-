@@ -1,0 +1,15 @@
+{
+ "id": "fce06f14-41de-4606-bcd4-cb41180b006c",
+ "name": "signal-party",
+ "namespace": "@majiayu000/claude-skill-registry/signal-party",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/signal-party",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/signal-party/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

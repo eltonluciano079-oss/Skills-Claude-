@@ -1,0 +1,15 @@
+{
+ "id": "450388cf-84a9-4fc3-8c0a-00217c9c3176",
+ "name": "voice-interface-builder",
+ "namespace": "@daffy0208/ai-dev-standards/voice-interface-builder",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/voice-interface-builder",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/voice-interface-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

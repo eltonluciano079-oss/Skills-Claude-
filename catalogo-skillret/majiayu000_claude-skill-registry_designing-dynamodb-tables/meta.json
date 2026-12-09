@@ -1,0 +1,15 @@
+{
+ "id": "1daead83-3490-4224-ac4d-51de0e302c1d",
+ "name": "designing-dynamodb-tables",
+ "namespace": "@majiayu000/claude-skill-registry/designing-dynamodb-tables",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/designing-dynamodb-tables",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/designing-dynamodb-tables/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

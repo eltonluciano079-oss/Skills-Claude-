@@ -1,0 +1,15 @@
+{
+ "id": "f9445370-9005-4a9c-bdd9-87291c1153f2",
+ "name": "cpu-profiling",
+ "namespace": "@aj-geddes/useful-ai-prompts/cpu-profiling",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/cpu-profiling",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/cpu-profiling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

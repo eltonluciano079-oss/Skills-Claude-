@@ -1,0 +1,15 @@
+{
+ "id": "7fcd8e1b-57ee-46bb-9ae4-bf69e3d0d2b3",
+ "name": "resonance-performance",
+ "namespace": "@manusco/resonance/resonance-performance",
+ "author": "manusco",
+ "license": "mit",
+ "repo": "manusco/resonance",
+ "source_url": "https://github.com/manusco/resonance/tree/main/.agent/skills/resonance-performance",
+ "raw_url": "https://raw.githubusercontent.com/manusco/resonance/main/.agent/skills/resonance-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

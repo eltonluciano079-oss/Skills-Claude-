@@ -1,0 +1,15 @@
+{
+ "id": "6c1aefb4-5147-4d84-a908-93bb82fd648d",
+ "name": "html-to-pdf",
+ "namespace": "@yonggao/claude-plugins/html-to-pdf",
+ "author": "yonggao",
+ "license": "mit",
+ "repo": "yonggao/claude-plugins",
+ "source_url": "https://github.com/yonggao/claude-plugins/tree/main/skills/html-to-pdf",
+ "raw_url": "https://raw.githubusercontent.com/yonggao/claude-plugins/main/skills/html-to-pdf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

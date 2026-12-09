@@ -1,0 +1,15 @@
+{
+ "id": "38ec8904-f6b2-4982-ac4f-4c48c1c69efa",
+ "name": "cache-docs",
+ "namespace": "@MQFacultyOfArts/PromptGrimoireTool/cache-docs",
+ "author": "MQFacultyOfArts",
+ "license": "mit",
+ "repo": "MQFacultyOfArts/PromptGrimoireTool",
+ "source_url": "https://github.com/MQFacultyOfArts/PromptGrimoireTool/tree/main/.claude/skills/cache-docs",
+ "raw_url": "https://raw.githubusercontent.com/MQFacultyOfArts/PromptGrimoireTool/main/.claude/skills/cache-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

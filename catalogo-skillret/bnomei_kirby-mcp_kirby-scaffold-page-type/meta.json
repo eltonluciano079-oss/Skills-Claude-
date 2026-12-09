@@ -1,0 +1,15 @@
+{
+ "id": "08e3f2f2-0011-4753-8a5b-f18aae18f4c0",
+ "name": "kirby-scaffold-page-type",
+ "namespace": "@bnomei/kirby-mcp/kirby-scaffold-page-type",
+ "author": "bnomei",
+ "license": "mit",
+ "repo": "bnomei/kirby-mcp",
+ "source_url": "https://github.com/bnomei/kirby-mcp/tree/main/skills/kirby-scaffold-page-type",
+ "raw_url": "https://raw.githubusercontent.com/bnomei/kirby-mcp/main/skills/kirby-scaffold-page-type/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

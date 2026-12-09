@@ -1,0 +1,15 @@
+{
+ "id": "3e6e92ab-470f-4de1-93c3-1252282e7051",
+ "name": "seo-audit",
+ "namespace": "@stancld/templify/seo-audit",
+ "author": "stancld",
+ "license": "mit",
+ "repo": "stancld/templify",
+ "source_url": "https://github.com/stancld/templify/tree/master/.agents/skills/seo-audit",
+ "raw_url": "https://raw.githubusercontent.com/stancld/templify/master/.agents/skills/seo-audit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

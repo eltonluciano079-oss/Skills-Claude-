@@ -1,0 +1,15 @@
+{
+ "id": "4a7dcd52-079e-4e26-90ba-29476314feae",
+ "name": "merging-feature-branches-to-main",
+ "namespace": "@majiayu000/claude-skill-registry/merging-feature-branches-to-main",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/merging-feature-branches-to-main",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/merging-feature-branches-to-main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

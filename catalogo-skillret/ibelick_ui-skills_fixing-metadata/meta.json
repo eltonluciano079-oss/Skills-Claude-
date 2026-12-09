@@ -1,0 +1,15 @@
+{
+ "id": "af9bee17-1a0c-4626-87f3-5dd4fda99073",
+ "name": "fixing-metadata",
+ "namespace": "@ibelick/ui-skills/fixing-metadata",
+ "author": "ibelick",
+ "license": "mit",
+ "repo": "ibelick/ui-skills",
+ "source_url": "https://github.com/ibelick/ui-skills/tree/main/skills/fixing-metadata",
+ "raw_url": "https://raw.githubusercontent.com/ibelick/ui-skills/main/skills/fixing-metadata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

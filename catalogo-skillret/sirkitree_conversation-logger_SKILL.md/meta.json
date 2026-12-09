@@ -1,0 +1,15 @@
+{
+ "id": "c6f041aa-750f-4923-ba37-dde75e7ee552",
+ "name": "conversation-logger",
+ "namespace": "@sirkitree/conversation-logger/SKILL.md",
+ "author": "sirkitree",
+ "license": "mit",
+ "repo": "sirkitree/conversation-logger",
+ "source_url": "https://github.com/sirkitree/conversation-logger/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/sirkitree/conversation-logger/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

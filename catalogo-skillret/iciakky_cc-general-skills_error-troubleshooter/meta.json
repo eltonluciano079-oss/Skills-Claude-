@@ -1,0 +1,15 @@
+{
+ "id": "633d370a-8b97-4923-8736-034663253814",
+ "name": "error-troubleshooter",
+ "namespace": "@iciakky/cc-general-skills/error-troubleshooter",
+ "author": "iciakky",
+ "license": "mit",
+ "repo": "iciakky/cc-general-skills",
+ "source_url": "https://github.com/iciakky/cc-general-skills/tree/master/skills/error-troubleshooter",
+ "raw_url": "https://raw.githubusercontent.com/iciakky/cc-general-skills/master/skills/error-troubleshooter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4139a835-b919-453b-8d14-a88f857d5f3a",
+ "name": "report-writing",
+ "namespace": "@HyunjunJeon/Deepagent-research-context-engineering/report-writing",
+ "author": "HyunjunJeon",
+ "license": "mit",
+ "repo": "HyunjunJeon/Deepagent-research-context-engineering",
+ "source_url": "https://github.com/HyunjunJeon/Deepagent-research-context-engineering/tree/main/skills/report-writing",
+ "raw_url": "https://raw.githubusercontent.com/HyunjunJeon/Deepagent-research-context-engineering/main/skills/report-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

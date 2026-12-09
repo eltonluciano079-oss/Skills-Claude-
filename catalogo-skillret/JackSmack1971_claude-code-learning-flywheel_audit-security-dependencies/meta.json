@@ -1,0 +1,15 @@
+{
+ "id": "d63d01d4-39eb-4671-9fa8-6aac8dd20bc5",
+ "name": "audit-security-dependencies",
+ "namespace": "@JackSmack1971/claude-code-learning-flywheel/audit-security-dependencies",
+ "author": "JackSmack1971",
+ "license": "mit",
+ "repo": "JackSmack1971/claude-code-learning-flywheel",
+ "source_url": "https://github.com/JackSmack1971/claude-code-learning-flywheel/tree/claude/create-project-scaffold-wiVqZ/.claude/skills/audit-security-dependencies",
+ "raw_url": "https://raw.githubusercontent.com/JackSmack1971/claude-code-learning-flywheel/claude/create-project-scaffold-wiVqZ/.claude/skills/audit-security-dependencies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

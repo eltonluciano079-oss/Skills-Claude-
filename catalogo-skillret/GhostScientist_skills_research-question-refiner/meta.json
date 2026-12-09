@@ -1,0 +1,15 @@
+{
+ "id": "3a69eca5-52e5-418a-9183-d53c625056a4",
+ "name": "research-question-refiner",
+ "namespace": "@GhostScientist/skills/research-question-refiner",
+ "author": "GhostScientist",
+ "license": "apache-2.0",
+ "repo": "GhostScientist/skills",
+ "source_url": "https://github.com/GhostScientist/skills/tree/main/skills/research-question-refiner",
+ "raw_url": "https://raw.githubusercontent.com/GhostScientist/skills/main/skills/research-question-refiner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

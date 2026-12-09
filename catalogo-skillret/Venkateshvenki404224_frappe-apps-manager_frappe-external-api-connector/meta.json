@@ -1,0 +1,15 @@
+{
+ "id": "4372bece-f374-4f8f-8698-aea0c2d5b81d",
+ "name": "frappe-external-api-connector",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-external-api-connector",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-external-api-connector",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-external-api-connector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

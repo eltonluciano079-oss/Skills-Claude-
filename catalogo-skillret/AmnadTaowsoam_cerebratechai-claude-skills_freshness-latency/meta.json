@@ -1,0 +1,15 @@
+{
+ "id": "7d759bed-8064-4fd6-9964-d51b89583efb",
+ "name": "Data Freshness and Latency",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/freshness-latency",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/43-data-reliability/freshness-latency",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/43-data-reliability/freshness-latency/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

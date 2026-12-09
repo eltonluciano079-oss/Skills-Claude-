@@ -1,0 +1,15 @@
+{
+ "id": "e05c3ace-aea1-4255-b1b8-6a6a2f4e989f",
+ "name": "parties",
+ "namespace": "@majiayu000/claude-skill-registry/parties",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/parties",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/parties/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "69d5f060-709d-48af-9a98-c015b55e8b19",
+ "name": "create-questions",
+ "namespace": "@liquid-labs/question-and-answer/create-questions",
+ "author": "liquid-labs",
+ "license": "apache-2.0",
+ "repo": "liquid-labs/question-and-answer",
+ "source_url": "https://github.com/liquid-labs/question-and-answer/tree/main/ai-ready/create-questions",
+ "raw_url": "https://raw.githubusercontent.com/liquid-labs/question-and-answer/main/ai-ready/create-questions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

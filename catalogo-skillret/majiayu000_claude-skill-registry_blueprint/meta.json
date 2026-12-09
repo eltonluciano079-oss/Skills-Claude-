@@ -1,0 +1,15 @@
+{
+ "id": "9f56c1b8-b9bc-46fc-abc4-33ee9f04ca52",
+ "name": "blueprint",
+ "namespace": "@majiayu000/claude-skill-registry/blueprint",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/blueprint",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/blueprint/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

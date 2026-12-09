@@ -1,0 +1,15 @@
+{
+ "id": "25074ad2-2cae-4c82-8d17-da627e824e21",
+ "name": "beeper",
+ "namespace": "@clawdbot/skills/beeper",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/krausefx/beeper",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/krausefx/beeper/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

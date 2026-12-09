@@ -1,0 +1,15 @@
+{
+ "id": "2b1f96a7-a34b-4378-aaf0-fadf205f0dcf",
+ "name": "roborev:respond",
+ "namespace": "@wesm/roborev/roborev-respond",
+ "author": "wesm",
+ "license": "mit",
+ "repo": "wesm/roborev",
+ "source_url": "https://github.com/wesm/roborev/tree/main/internal/skills/codex/roborev-respond",
+ "raw_url": "https://raw.githubusercontent.com/wesm/roborev/main/internal/skills/codex/roborev-respond/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

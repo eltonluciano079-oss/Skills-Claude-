@@ -1,0 +1,15 @@
+{
+ "id": "1daac2c6-c8d3-4da1-a1e0-865a612a1172",
+ "name": "railstart-preset-builder",
+ "namespace": "@dpaluy/railstart/railstart-preset-builder",
+ "author": "dpaluy",
+ "license": "mit",
+ "repo": "dpaluy/railstart",
+ "source_url": "https://github.com/dpaluy/railstart/tree/master/docs/railstart-preset-builder",
+ "raw_url": "https://raw.githubusercontent.com/dpaluy/railstart/master/docs/railstart-preset-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

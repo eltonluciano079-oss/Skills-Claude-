@@ -1,0 +1,15 @@
+{
+ "id": "52d5e705-c124-49e2-9f44-ee775fce1cdc",
+ "name": "julien-dev-powershell-profile",
+ "namespace": "@majiayu000/claude-skill-registry/julien-dev-powershell-profile",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/julien-dev-powershell-profile",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/julien-dev-powershell-profile/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

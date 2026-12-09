@@ -1,0 +1,15 @@
+{
+ "id": "62353114-89e0-4c24-8f24-549973da1566",
+ "name": "clickhouse-cloud-service-setup",
+ "namespace": "@terrylica/gapless-crypto-clickhouse/clickhouse-cloud-service-setup",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/gapless-crypto-clickhouse",
+ "source_url": "https://github.com/terrylica/gapless-crypto-clickhouse/tree/main/skills/clickhouse-cloud-service-setup",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/gapless-crypto-clickhouse/main/skills/clickhouse-cloud-service-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "01de1770-9a0b-4dcf-ad76-2f30f26b055a",
+ "name": "reviewing-code",
+ "namespace": "@jlowin/fastmcp/code-review",
+ "author": "jlowin",
+ "license": "apache-2.0",
+ "repo": "jlowin/fastmcp",
+ "source_url": "https://github.com/jlowin/fastmcp/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/jlowin/fastmcp/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

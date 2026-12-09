@@ -1,0 +1,15 @@
+{
+ "id": "58179999-6738-4434-acfd-46a427b395fb",
+ "name": "xai-grok",
+ "namespace": "@closedloop-technologies/awesome-deep-researchers/xai-grok",
+ "author": "closedloop-technologies",
+ "license": "mit",
+ "repo": "closedloop-technologies/awesome-deep-researchers",
+ "source_url": "https://github.com/closedloop-technologies/awesome-deep-researchers/tree/main/.claude/skills/xai-grok",
+ "raw_url": "https://raw.githubusercontent.com/closedloop-technologies/awesome-deep-researchers/main/.claude/skills/xai-grok/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f793d055-cfcc-4ea5-8766-18d95e9205b5",
+ "name": "Org-roam Note Management",
+ "namespace": "@majiayu000/claude-skill-registry/org-roam-note-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/org-roam-note-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/org-roam-note-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

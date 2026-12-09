@@ -1,0 +1,15 @@
+{
+ "id": "722462e0-82d3-43b8-a2ac-f71cc9508490",
+ "name": "video-processor",
+ "namespace": "@plurigrid/asi/video-processor",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/video-processor",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/video-processor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

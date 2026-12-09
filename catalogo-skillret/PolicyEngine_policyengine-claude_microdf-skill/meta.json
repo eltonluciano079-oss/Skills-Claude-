@@ -1,0 +1,15 @@
+{
+ "id": "030ad27d-e756-4172-be2f-48c46e830d07",
+ "name": "microdf",
+ "namespace": "@PolicyEngine/policyengine-claude/microdf-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/data-science/microdf-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/data-science/microdf-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

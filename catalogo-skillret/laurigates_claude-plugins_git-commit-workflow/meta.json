@@ -1,0 +1,15 @@
+{
+ "id": "634601c2-7a3d-4f5c-8c2d-d42d6c03b90f",
+ "name": "git-commit-workflow",
+ "namespace": "@laurigates/claude-plugins/git-commit-workflow",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/git-plugin/skills/git-commit-workflow",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/git-plugin/skills/git-commit-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

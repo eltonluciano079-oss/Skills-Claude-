@@ -1,0 +1,15 @@
+{
+ "id": "6116a2e9-58b1-4376-be5f-41b8cefd96eb",
+ "name": "read-docs",
+ "namespace": "@df07/go-progressive-raytracer/read-docs",
+ "author": "df07",
+ "license": "mit",
+ "repo": "df07/go-progressive-raytracer",
+ "source_url": "https://github.com/df07/go-progressive-raytracer/tree/main/.claude/skills/read-docs",
+ "raw_url": "https://raw.githubusercontent.com/df07/go-progressive-raytracer/main/.claude/skills/read-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

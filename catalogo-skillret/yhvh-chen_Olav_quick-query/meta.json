@@ -1,0 +1,15 @@
+{
+ "id": "e09007b0-3a79-4c7c-97c6-e585c686b263",
+ "name": "Quick Query",
+ "namespace": "@yhvh-chen/Olav/quick-query",
+ "author": "yhvh-chen",
+ "license": "mit",
+ "repo": "yhvh-chen/Olav",
+ "source_url": "https://github.com/yhvh-chen/Olav/tree/main/.olav/skills/quick-query",
+ "raw_url": "https://raw.githubusercontent.com/yhvh-chen/Olav/main/.olav/skills/quick-query/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

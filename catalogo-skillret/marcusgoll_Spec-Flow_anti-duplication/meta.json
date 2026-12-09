@@ -1,0 +1,15 @@
+{
+ "id": "9aa5f71a-1c02-46bc-9621-7f9995dac287",
+ "name": "anti-duplication",
+ "namespace": "@marcusgoll/Spec-Flow/anti-duplication",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/anti-duplication",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/anti-duplication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

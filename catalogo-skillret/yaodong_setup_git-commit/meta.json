@@ -1,0 +1,15 @@
+{
+ "id": "2892bbb2-d932-40c0-b12f-7813c9acc9e9",
+ "name": "git-commit",
+ "namespace": "@yaodong/setup/git-commit",
+ "author": "yaodong",
+ "license": "mit",
+ "repo": "yaodong/setup",
+ "source_url": "https://github.com/yaodong/setup/tree/master/.claude/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/yaodong/setup/master/.claude/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

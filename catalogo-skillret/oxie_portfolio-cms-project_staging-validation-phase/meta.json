@@ -1,0 +1,15 @@
+{
+ "id": "9ed39135-cd3f-4aaa-accf-85ebc97f5873",
+ "name": "staging-validation-phase",
+ "namespace": "@oxie/portfolio-cms-project/staging-validation-phase",
+ "author": "oxie",
+ "license": "mit",
+ "repo": "oxie/portfolio-cms-project",
+ "source_url": "https://github.com/oxie/portfolio-cms-project/tree/main/.claude/skills/staging-validation-phase",
+ "raw_url": "https://raw.githubusercontent.com/oxie/portfolio-cms-project/main/.claude/skills/staging-validation-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

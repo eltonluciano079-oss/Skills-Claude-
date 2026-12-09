@@ -1,0 +1,15 @@
+{
+ "id": "6502acae-d0b2-42ac-b95d-77ad1307a29e",
+ "name": "lmstudio-orchestrator",
+ "namespace": "@wheattoast11/semantic-mesh/lmstudio-orchestrator",
+ "author": "wheattoast11",
+ "license": "mit",
+ "repo": "wheattoast11/semantic-mesh",
+ "source_url": "https://github.com/wheattoast11/semantic-mesh/tree/main/skills/community/lmstudio-orchestrator/lmstudio-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/wheattoast11/semantic-mesh/main/skills/community/lmstudio-orchestrator/lmstudio-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

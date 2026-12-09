@@ -1,0 +1,15 @@
+{
+ "id": "20e7c8f7-b277-4a6f-ad21-688d1b6ce9ab",
+ "name": "preset-manager",
+ "namespace": "@ironystock/agentic-obs/preset-manager",
+ "author": "ironystock",
+ "license": "mit",
+ "repo": "ironystock/agentic-obs",
+ "source_url": "https://github.com/ironystock/agentic-obs/tree/main/skills/preset-manager",
+ "raw_url": "https://raw.githubusercontent.com/ironystock/agentic-obs/main/skills/preset-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

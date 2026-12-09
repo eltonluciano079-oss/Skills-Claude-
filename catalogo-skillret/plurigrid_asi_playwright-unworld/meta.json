@@ -1,0 +1,15 @@
+{
+ "id": "71fca575-7800-46fa-8a0f-83d8ff05c364",
+ "name": "playwright-unworld",
+ "namespace": "@plurigrid/asi/playwright-unworld",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/playwright-unworld",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/playwright-unworld/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

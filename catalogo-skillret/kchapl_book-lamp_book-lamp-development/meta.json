@@ -1,0 +1,15 @@
+{
+ "id": "65c98010-ac41-4523-920f-0ea0ca83e2e3",
+ "name": "book-lamp-development",
+ "namespace": "@kchapl/book-lamp/book-lamp-development",
+ "author": "kchapl",
+ "license": "apache-2.0",
+ "repo": "kchapl/book-lamp",
+ "source_url": "https://github.com/kchapl/book-lamp/tree/main/.agent/skills/book-lamp-development",
+ "raw_url": "https://raw.githubusercontent.com/kchapl/book-lamp/main/.agent/skills/book-lamp-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

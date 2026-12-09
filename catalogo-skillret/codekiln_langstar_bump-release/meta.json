@@ -1,0 +1,15 @@
+{
+ "id": "a19e8772-5e77-4d4f-a465-ba6fba2a7657",
+ "name": "bump-release",
+ "namespace": "@codekiln/langstar/bump-release",
+ "author": "codekiln",
+ "license": "mit",
+ "repo": "codekiln/langstar",
+ "source_url": "https://github.com/codekiln/langstar/tree/main/.claude/skills/bump-release",
+ "raw_url": "https://raw.githubusercontent.com/codekiln/langstar/main/.claude/skills/bump-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

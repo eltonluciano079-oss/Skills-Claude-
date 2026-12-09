@@ -1,0 +1,15 @@
+{
+ "id": "7b2990e0-54b1-41a2-8d05-05fa70810e27",
+ "name": "distributed-events-advanced",
+ "namespace": "@thapaliyabikendra/ai-artifacts/distributed-events-advanced",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/distributed-events-advanced",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/distributed-events-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

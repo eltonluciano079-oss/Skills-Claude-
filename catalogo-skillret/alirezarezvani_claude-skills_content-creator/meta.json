@@ -1,0 +1,15 @@
+{
+ "id": "1a090265-c6b6-4600-a920-d0d68129f43d",
+ "name": "content-creator",
+ "namespace": "@alirezarezvani/claude-skills/content-creator",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/marketing-skill/content-creator",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/marketing-skill/content-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

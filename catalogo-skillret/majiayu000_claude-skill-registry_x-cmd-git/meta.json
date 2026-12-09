@@ -1,0 +1,15 @@
+{
+ "id": "10cd077d-e82d-44ae-9847-f4c980a7d2c8",
+ "name": "x-cmd-git",
+ "namespace": "@majiayu000/claude-skill-registry/x-cmd-git",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/x-cmd-git",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/x-cmd-git/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

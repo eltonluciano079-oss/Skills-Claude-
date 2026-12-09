@@ -1,0 +1,15 @@
+{
+ "id": "1b81aec5-3f73-485e-9ef8-e43482c004cf",
+ "name": "mcporter",
+ "namespace": "@nicobailon/conport-mcporter-skills/mcporter",
+ "author": "nicobailon",
+ "license": "mit",
+ "repo": "nicobailon/conport-mcporter-skills",
+ "source_url": "https://github.com/nicobailon/conport-mcporter-skills/tree/main/skills/mcporter",
+ "raw_url": "https://raw.githubusercontent.com/nicobailon/conport-mcporter-skills/main/skills/mcporter/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

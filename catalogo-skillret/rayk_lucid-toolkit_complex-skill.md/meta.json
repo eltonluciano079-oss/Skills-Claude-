@@ -1,0 +1,15 @@
+{
+ "id": "7f4864f9-a350-4f68-a834-8a0178a75cac",
+ "name": "SKILL-NAME-HERE",
+ "namespace": "@rayk/lucid-toolkit/complex-skill.md",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/.claude/skills/skill-builder/templates/complex-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/.claude/skills/skill-builder/templates/complex-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15c3d0f0-e96c-4b71-822a-1c3232e44a49",
+ "name": "discover-project-commands",
+ "namespace": "@eveld/claude/discover-project-commands",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/discover-project-commands",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/discover-project-commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

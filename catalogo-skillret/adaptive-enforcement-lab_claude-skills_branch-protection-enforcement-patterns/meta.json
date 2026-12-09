@@ -1,0 +1,15 @@
+{
+ "id": "60d4012f-e92d-467e-9eab-4286395dafb7",
+ "name": "branch-protection-enforcement-patterns",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/branch-protection-enforcement-patterns",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/branch-protection-enforcement-patterns",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/branch-protection-enforcement-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

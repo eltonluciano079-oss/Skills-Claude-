@@ -1,0 +1,15 @@
+{
+ "id": "40297734-be14-487a-a4b2-528ac65db966",
+ "name": "rewrite-yaml",
+ "namespace": "@majiayu000/claude-skill-registry/rewrite-yaml",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/rewrite-yaml",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/rewrite-yaml/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

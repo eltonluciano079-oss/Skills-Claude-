@@ -1,0 +1,15 @@
+{
+ "id": "5e6c168c-a752-4869-8970-56b2ab05e336",
+ "name": "test-suggester",
+ "namespace": "@devtunehq/vibetap-claude-plugin/test-suggester",
+ "author": "devtunehq",
+ "license": "mit",
+ "repo": "devtunehq/vibetap-claude-plugin",
+ "source_url": "https://github.com/devtunehq/vibetap-claude-plugin/tree/main/skills/test-suggester",
+ "raw_url": "https://raw.githubusercontent.com/devtunehq/vibetap-claude-plugin/main/skills/test-suggester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

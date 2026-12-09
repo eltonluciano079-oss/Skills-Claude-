@@ -1,0 +1,15 @@
+{
+ "id": "c7efec6d-0f7c-4886-a284-d666f259f3d0",
+ "name": "soc-operations",
+ "namespace": "@SherifEldeeb/agentskills/soc-operations",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/cybersecurity/soc-operations",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/cybersecurity/soc-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "orchestrate",
+ "primary_object": "security",
+ "domain": "security"
+}

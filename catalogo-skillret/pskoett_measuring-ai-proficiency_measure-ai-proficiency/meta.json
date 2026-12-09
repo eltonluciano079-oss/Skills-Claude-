@@ -1,0 +1,15 @@
+{
+ "id": "ac708de5-20f1-4170-b1e9-d39b2612c4ee",
+ "name": "measure-ai-proficiency",
+ "namespace": "@pskoett/measuring-ai-proficiency/measure-ai-proficiency",
+ "author": "pskoett",
+ "license": "mit",
+ "repo": "pskoett/measuring-ai-proficiency",
+ "source_url": "https://github.com/pskoett/measuring-ai-proficiency/tree/main/skill-template/measure-ai-proficiency",
+ "raw_url": "https://raw.githubusercontent.com/pskoett/measuring-ai-proficiency/main/skill-template/measure-ai-proficiency/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

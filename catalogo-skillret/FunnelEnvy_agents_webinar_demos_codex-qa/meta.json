@@ -1,0 +1,15 @@
+{
+ "id": "05c298fe-91a7-42ba-8bb5-c9e7285924e6",
+ "name": "codex-qa",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/codex-qa",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/codex-qa",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/codex-qa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3c7d43a5-8e41-42a8-bf27-d8f86a07457c",
+ "name": "bulk-remove-classname",
+ "namespace": "@yuichiroharai/classname-search/bulk-remove-classname",
+ "author": "yuichiroharai",
+ "license": "mit",
+ "repo": "yuichiroharai/classname-search",
+ "source_url": "https://github.com/yuichiroharai/classname-search/tree/main/skills/bulk-remove-classname",
+ "raw_url": "https://raw.githubusercontent.com/yuichiroharai/classname-search/main/skills/bulk-remove-classname/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

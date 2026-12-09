@@ -1,0 +1,15 @@
+{
+ "id": "ad26fbdf-c131-4930-9991-3006bf2818f3",
+ "name": "evolution-api",
+ "namespace": "@aeonbridge/ab-anthropic-claude-skills/evolution-api",
+ "author": "aeonbridge",
+ "license": "mit",
+ "repo": "aeonbridge/ab-anthropic-claude-skills",
+ "source_url": "https://github.com/aeonbridge/ab-anthropic-claude-skills/tree/main/output/evolution-api",
+ "raw_url": "https://raw.githubusercontent.com/aeonbridge/ab-anthropic-claude-skills/main/output/evolution-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

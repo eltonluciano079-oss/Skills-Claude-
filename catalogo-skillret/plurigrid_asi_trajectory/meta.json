@@ -1,0 +1,15 @@
+{
+ "id": "630cc0a2-00f7-4a36-8e0c-e342f3733978",
+ "name": "trajectory",
+ "namespace": "@plurigrid/asi/trajectory",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/trajectory",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/trajectory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

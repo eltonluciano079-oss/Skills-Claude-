@@ -1,0 +1,15 @@
+{
+ "id": "dfe75a93-1f32-4c6e-bc57-429efa600973",
+ "name": "api-tester",
+ "namespace": "@CuriousLearner/devkit/api-tester",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/api-tester",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/api-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

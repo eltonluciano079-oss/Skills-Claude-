@@ -1,0 +1,15 @@
+{
+ "id": "5c6776f8-bd73-4122-a910-dc972ce13ef4",
+ "name": "django-allauth",
+ "namespace": "@otoshek/Claude-Code-Toolkit/django-allauth",
+ "author": "otoshek",
+ "license": "apache-2.0",
+ "repo": "otoshek/Claude-Code-Toolkit",
+ "source_url": "https://github.com/otoshek/Claude-Code-Toolkit/tree/main/skills/django-allauth",
+ "raw_url": "https://raw.githubusercontent.com/otoshek/Claude-Code-Toolkit/main/skills/django-allauth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

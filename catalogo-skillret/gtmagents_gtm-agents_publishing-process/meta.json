@@ -1,0 +1,15 @@
+{
+ "id": "3120f6c1-0d45-4f77-8d28-414a1de686e5",
+ "name": "publishing-process",
+ "namespace": "@gtmagents/gtm-agents/publishing-process",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/seo-workflow-orchestration/skills/publishing-process",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/seo-workflow-orchestration/skills/publishing-process/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2928b6ec-1e3a-4525-807f-a94038ee818f",
+ "name": "test-data-management",
+ "namespace": "@proffesor-for-testing/agentic-qe/test-data-management",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/test-data-management",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/test-data-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

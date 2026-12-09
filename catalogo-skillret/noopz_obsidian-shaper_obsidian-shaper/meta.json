@@ -1,0 +1,15 @@
+{
+ "id": "57dfe6bb-7d12-4936-8f0d-5b076985d621",
+ "name": "obsidian-shaper",
+ "namespace": "@noopz/obsidian-shaper/obsidian-shaper",
+ "author": "noopz",
+ "license": "mit",
+ "repo": "noopz/obsidian-shaper",
+ "source_url": "https://github.com/noopz/obsidian-shaper/tree/main/skills/obsidian-shaper",
+ "raw_url": "https://raw.githubusercontent.com/noopz/obsidian-shaper/main/skills/obsidian-shaper/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

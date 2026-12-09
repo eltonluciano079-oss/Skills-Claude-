@@ -1,0 +1,15 @@
+{
+ "id": "9a19368c-a510-473b-b760-1e6792f7e3de",
+ "name": "nuxt-ui-v4",
+ "namespace": "@secondsky/claude-skills/nuxt-ui-v4",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/nuxt-ui-v4/skills/nuxt-ui-v4",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/nuxt-ui-v4/skills/nuxt-ui-v4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

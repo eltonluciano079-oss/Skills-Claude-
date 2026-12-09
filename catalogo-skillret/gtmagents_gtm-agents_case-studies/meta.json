@@ -1,0 +1,15 @@
+{
+ "id": "d79cb019-0323-47b0-9046-1cb5781c0e69",
+ "name": "case-studies",
+ "namespace": "@gtmagents/gtm-agents/case-studies",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/content-marketing/skills/case-studies",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/content-marketing/skills/case-studies/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

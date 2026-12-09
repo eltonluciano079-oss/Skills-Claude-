@@ -1,0 +1,15 @@
+{
+ "id": "0b9da715-e11a-4ec9-81ed-60439d471050",
+ "name": "lambda-calculus",
+ "namespace": "@plurigrid/asi/lambda-calculus",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/lambda-calculus",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/lambda-calculus/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

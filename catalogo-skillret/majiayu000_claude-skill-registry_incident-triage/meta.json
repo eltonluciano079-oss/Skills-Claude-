@@ -1,0 +1,15 @@
+{
+ "id": "caca78bc-5efe-446a-ace7-45c37fa742ab",
+ "name": "incident-triage",
+ "namespace": "@majiayu000/claude-skill-registry/incident-triage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/incident-triage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/incident-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

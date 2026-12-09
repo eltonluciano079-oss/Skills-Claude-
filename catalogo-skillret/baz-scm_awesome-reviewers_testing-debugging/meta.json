@@ -1,0 +1,15 @@
+{
+ "id": "21ac8ab9-f0e2-4bd6-9a66-a65afcc3e24a",
+ "name": "testing-debugging",
+ "namespace": "@baz-scm/awesome-reviewers/testing-debugging",
+ "author": "baz-scm",
+ "license": "apache-2.0",
+ "repo": "baz-scm/awesome-reviewers",
+ "source_url": "https://github.com/baz-scm/awesome-reviewers/tree/main/_skills/testing-debugging",
+ "raw_url": "https://raw.githubusercontent.com/baz-scm/awesome-reviewers/main/_skills/testing-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

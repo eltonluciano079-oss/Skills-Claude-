@@ -1,0 +1,15 @@
+{
+ "id": "49ae05c4-8a44-4366-8edb-60f9646cbe68",
+ "name": "frontend-design-fix-html",
+ "namespace": "@matteocervelli/llms/frontend-design-fix-html",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/frontend-design-system/skills/_archive/frontend-design-fix-html",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/frontend-design-system/skills/_archive/frontend-design-fix-html/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

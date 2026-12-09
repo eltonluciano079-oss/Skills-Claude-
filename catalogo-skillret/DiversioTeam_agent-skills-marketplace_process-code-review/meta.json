@@ -1,0 +1,15 @@
+{
+ "id": "73d704e4-e762-4a5b-8d26-27ea94780618",
+ "name": "process-code-review",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/process-code-review",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/process-code-review/skills/process-code-review",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/process-code-review/skills/process-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

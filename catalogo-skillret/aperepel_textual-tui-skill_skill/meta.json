@@ -1,0 +1,15 @@
+{
+ "id": "d63d216d-2256-49bd-a745-ef6ceaa47b74",
+ "name": "textual-tui",
+ "namespace": "@aperepel/textual-tui-skill/skill",
+ "author": "aperepel",
+ "license": "mit",
+ "repo": "aperepel/textual-tui-skill",
+ "source_url": "https://github.com/aperepel/textual-tui-skill/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/aperepel/textual-tui-skill/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

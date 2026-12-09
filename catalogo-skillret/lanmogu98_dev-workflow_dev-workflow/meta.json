@@ -1,0 +1,15 @@
+{
+ "id": "6ee00ae1-62c9-41c0-ba79-758eed265e39",
+ "name": "dev-workflow",
+ "namespace": "@lanmogu98/dev-workflow/dev-workflow",
+ "author": "lanmogu98",
+ "license": "apache-2.0",
+ "repo": "lanmogu98/dev-workflow",
+ "source_url": "https://github.com/lanmogu98/dev-workflow/tree/main/dev-workflow",
+ "raw_url": "https://raw.githubusercontent.com/lanmogu98/dev-workflow/main/dev-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2bab889d-d19d-413e-9030-24dd8d8239c2",
+ "name": "resonance-debugger",
+ "namespace": "@manusco/resonance/resonance-debugger",
+ "author": "manusco",
+ "license": "mit",
+ "repo": "manusco/resonance",
+ "source_url": "https://github.com/manusco/resonance/tree/main/.agent/skills/resonance-debugger",
+ "raw_url": "https://raw.githubusercontent.com/manusco/resonance/main/.agent/skills/resonance-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

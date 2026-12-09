@@ -1,0 +1,15 @@
+{
+ "id": "30774208-e12e-498e-b35d-4ce63def7924",
+ "name": "durable-objects-pattern-checker",
+ "namespace": "@hirefrank/hirefrank-marketplace/durable-objects-pattern-checker",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/durable-objects-pattern-checker",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/durable-objects-pattern-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

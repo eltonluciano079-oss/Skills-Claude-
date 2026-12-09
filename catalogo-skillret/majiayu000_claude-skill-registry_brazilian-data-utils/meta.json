@@ -1,0 +1,15 @@
+{
+ "id": "d070d15d-f3e8-485d-9dfb-29d1d723857c",
+ "name": "brazilian-data-utils",
+ "namespace": "@majiayu000/claude-skill-registry/brazilian-data-utils",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/brazilian-data-utils",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/brazilian-data-utils/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

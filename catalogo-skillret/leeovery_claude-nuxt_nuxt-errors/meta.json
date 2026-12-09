@@ -1,0 +1,15 @@
+{
+ "id": "5a115502-0005-40c0-8279-f1435d17a3af",
+ "name": "nuxt-errors",
+ "namespace": "@leeovery/claude-nuxt/nuxt-errors",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-nuxt",
+ "source_url": "https://github.com/leeovery/claude-nuxt/tree/main/skills/nuxt-errors",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-nuxt/main/skills/nuxt-errors/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

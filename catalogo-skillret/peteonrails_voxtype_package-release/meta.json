@@ -1,0 +1,15 @@
+{
+ "id": "ade37ab9-4c03-486c-8cb9-955b4e1b7e69",
+ "name": "package-release",
+ "namespace": "@peteonrails/voxtype/package-release",
+ "author": "peteonrails",
+ "license": "mit",
+ "repo": "peteonrails/voxtype",
+ "source_url": "https://github.com/peteonrails/voxtype/tree/main/.claude/skills/package-release",
+ "raw_url": "https://raw.githubusercontent.com/peteonrails/voxtype/main/.claude/skills/package-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

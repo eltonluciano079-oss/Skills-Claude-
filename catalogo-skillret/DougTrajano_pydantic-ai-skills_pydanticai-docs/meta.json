@@ -1,0 +1,15 @@
+{
+ "id": "ae64d485-51cf-45c0-a280-c91c13f4a711",
+ "name": "pydanticai-docs",
+ "namespace": "@DougTrajano/pydantic-ai-skills/pydanticai-docs",
+ "author": "DougTrajano",
+ "license": "mit",
+ "repo": "DougTrajano/pydantic-ai-skills",
+ "source_url": "https://github.com/DougTrajano/pydantic-ai-skills/tree/main/examples/skills/pydanticai-docs",
+ "raw_url": "https://raw.githubusercontent.com/DougTrajano/pydantic-ai-skills/main/examples/skills/pydanticai-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

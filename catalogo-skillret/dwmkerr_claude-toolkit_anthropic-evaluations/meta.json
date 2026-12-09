@@ -1,0 +1,15 @@
+{
+ "id": "df9c42ce-75a5-440e-8ba5-d438e49c1fa5",
+ "name": "anthropic-evaluations",
+ "namespace": "@dwmkerr/claude-toolkit/anthropic-evaluations",
+ "author": "dwmkerr",
+ "license": "mit",
+ "repo": "dwmkerr/claude-toolkit",
+ "source_url": "https://github.com/dwmkerr/claude-toolkit/tree/main/plugins/toolkit/skills/anthropic-evaluations",
+ "raw_url": "https://raw.githubusercontent.com/dwmkerr/claude-toolkit/main/plugins/toolkit/skills/anthropic-evaluations/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

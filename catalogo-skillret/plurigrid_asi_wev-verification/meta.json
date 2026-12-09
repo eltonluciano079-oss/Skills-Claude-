@@ -1,0 +1,15 @@
+{
+ "id": "1e1a8cc6-76e0-4e5b-967a-d84c02d8e020",
+ "name": "wev-verification",
+ "namespace": "@plurigrid/asi/wev-verification",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/wev-verification",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/wev-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5adb6087-3da1-4826-b29c-a7e14886df79",
+ "name": "ask-expert",
+ "namespace": "@propstreet/claude-powerpack/ask-expert",
+ "author": "propstreet",
+ "license": "mit",
+ "repo": "propstreet/claude-powerpack",
+ "source_url": "https://github.com/propstreet/claude-powerpack/tree/main/skills/ask-expert",
+ "raw_url": "https://raw.githubusercontent.com/propstreet/claude-powerpack/main/skills/ask-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

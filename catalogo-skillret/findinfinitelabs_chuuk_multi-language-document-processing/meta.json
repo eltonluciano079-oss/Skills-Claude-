@@ -1,0 +1,15 @@
+{
+ "id": "a8707bd1-7f33-42a9-9d05-c0139d08ff8a",
+ "name": "multi-language-document-processing",
+ "namespace": "@findinfinitelabs/chuuk/multi-language-document-processing",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/multi-language-document-processing",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/multi-language-document-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

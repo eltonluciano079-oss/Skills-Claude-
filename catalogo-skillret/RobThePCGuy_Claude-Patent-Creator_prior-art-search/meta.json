@@ -1,0 +1,15 @@
+{
+ "id": "17f9a056-d181-4bca-a715-4f132ae3618c",
+ "name": "prior-art-search",
+ "namespace": "@RobThePCGuy/Claude-Patent-Creator/prior-art-search",
+ "author": "RobThePCGuy",
+ "license": "mit",
+ "repo": "RobThePCGuy/Claude-Patent-Creator",
+ "source_url": "https://github.com/RobThePCGuy/Claude-Patent-Creator/tree/main/skills/prior-art-search",
+ "raw_url": "https://raw.githubusercontent.com/RobThePCGuy/Claude-Patent-Creator/main/skills/prior-art-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

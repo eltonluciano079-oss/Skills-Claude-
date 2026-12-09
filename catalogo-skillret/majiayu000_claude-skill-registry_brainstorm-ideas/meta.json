@@ -1,0 +1,15 @@
+{
+ "id": "fc1bb866-5f3f-459b-87a6-aab0bb071a76",
+ "name": "brainstorm-ideas",
+ "namespace": "@majiayu000/claude-skill-registry/brainstorm-ideas",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/brainstorm-ideas",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/brainstorm-ideas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "product_design"
+}

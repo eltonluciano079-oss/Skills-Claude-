@@ -1,0 +1,15 @@
+{
+ "id": "9b40dc86-a2b4-4e00-8185-b62a2bb3cbc8",
+ "name": "pylabrobot",
+ "namespace": "@lifangda/claude-plugins/pylabrobot",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/other-packages/pylabrobot",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/other-packages/pylabrobot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

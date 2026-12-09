@@ -1,0 +1,15 @@
+{
+ "id": "5757a27a-71a4-462b-9300-497eec5d5ebe",
+ "name": "coequalizers",
+ "namespace": "@plurigrid/asi/coequalizers",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/coequalizers",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/coequalizers/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

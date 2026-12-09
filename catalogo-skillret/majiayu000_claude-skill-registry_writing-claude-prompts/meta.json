@@ -1,0 +1,15 @@
+{
+ "id": "48d188c7-5e61-42f4-a900-021f411e6853",
+ "name": "writing-claude-prompts",
+ "namespace": "@majiayu000/claude-skill-registry/writing-claude-prompts",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/writing-claude-prompts",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/writing-claude-prompts/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a8d54e6e-a957-4c41-b2cd-4e0098da9e0e",
+ "name": "generating-architecture-diagrams",
+ "namespace": "@tachyon-beep/hamlet/generating-architecture-diagrams",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-archaeologist/skills/generating-architecture-diagrams",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-archaeologist/skills/generating-architecture-diagrams/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bdf13e2d-4052-46d9-a1dd-3a5d7d43d9d5",
+ "name": "e2e-test",
+ "namespace": "@DNYoussef/context-cascade/e2e-test",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/context-cascade",
+ "source_url": "https://github.com/DNYoussef/context-cascade/tree/main/skills/tooling/e2e-test",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/context-cascade/main/skills/tooling/e2e-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

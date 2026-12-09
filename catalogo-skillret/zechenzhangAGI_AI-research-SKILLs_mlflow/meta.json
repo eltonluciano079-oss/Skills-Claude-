@@ -1,0 +1,15 @@
+{
+ "id": "fc29e9ba-b33a-4a66-b508-040104fe2eff",
+ "name": "mlflow",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/mlflow",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/13-mlops/mlflow",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/13-mlops/mlflow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

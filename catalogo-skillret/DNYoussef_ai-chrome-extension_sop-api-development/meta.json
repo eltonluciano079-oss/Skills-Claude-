@@ -1,0 +1,15 @@
+{
+ "id": "2e2a7908-561c-47f1-b10c-bd0707d8a134",
+ "name": "sop-api-development",
+ "namespace": "@DNYoussef/ai-chrome-extension/sop-api-development",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/sop-api-development",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/sop-api-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

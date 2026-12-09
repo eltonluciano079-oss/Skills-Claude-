@@ -1,0 +1,15 @@
+{
+ "id": "47f06931-b4f3-47aa-ab5d-c463e60402c7",
+ "name": "startup-business-models",
+ "namespace": "@majiayu000/claude-skill-registry/startup-business-models",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/startup-business-models",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/startup-business-models/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

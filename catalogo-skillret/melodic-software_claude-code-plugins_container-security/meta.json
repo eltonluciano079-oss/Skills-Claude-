@@ -1,0 +1,15 @@
+{
+ "id": "ddd1d155-b753-4042-bfe6-c5b30b58ca5d",
+ "name": "container-security",
+ "namespace": "@melodic-software/claude-code-plugins/container-security",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/container-security",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/container-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

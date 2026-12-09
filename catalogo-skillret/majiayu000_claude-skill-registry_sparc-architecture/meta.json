@@ -1,0 +1,15 @@
+{
+ "id": "a0706ebd-6553-4f88-982f-8149c18bf53b",
+ "name": "sparc-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/sparc-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/sparc-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/sparc-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

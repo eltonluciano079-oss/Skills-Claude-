@@ -1,0 +1,15 @@
+{
+ "id": "3b243ada-d803-4daf-89ae-7e35294fbee3",
+ "name": "vue-debug-guides",
+ "namespace": "@vuejs-ai/skills/vue-debug-guides",
+ "author": "vuejs-ai",
+ "license": "mit",
+ "repo": "vuejs-ai/skills",
+ "source_url": "https://github.com/vuejs-ai/skills/tree/main/skills/vue-debug-guides",
+ "raw_url": "https://raw.githubusercontent.com/vuejs-ai/skills/main/skills/vue-debug-guides/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

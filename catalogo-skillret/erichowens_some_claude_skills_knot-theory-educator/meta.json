@@ -1,0 +1,15 @@
+{
+ "id": "dc05b33d-5ec7-41dc-a5bf-91226ad39242",
+ "name": "knot-theory-educator",
+ "namespace": "@erichowens/some_claude_skills/knot-theory-educator",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/knot-theory-educator",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/knot-theory-educator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

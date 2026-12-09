@@ -1,0 +1,15 @@
+{
+ "id": "7aea404a-bd17-4919-9708-fe0ff5bedf00",
+ "name": "gkeep",
+ "namespace": "@clawdbot/skills/gkeep",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/vacinc/gkeep",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/vacinc/gkeep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ef6831c6-7993-4746-ae96-de58dd341bc3",
+ "name": "similarity-logic",
+ "namespace": "@Cantara/lib-electronic-components/similarity-logic",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/similarity-logic",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/similarity-logic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "da491145-607e-46aa-bb9c-b94c10c27c43",
+ "name": "managing-dev-migrations",
+ "namespace": "@djankies/claude-configs/managing-dev-migrations",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/managing-dev-migrations",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/managing-dev-migrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

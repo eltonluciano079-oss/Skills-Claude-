@@ -1,0 +1,15 @@
+{
+ "id": "f132369b-f9ea-4965-a9a7-d3ca8ced7b2c",
+ "name": "openapi-spec-generation",
+ "namespace": "@ccf/claude-code-ccf-marketplace/openapi-spec-generation",
+ "author": "ccf",
+ "license": "mit",
+ "repo": "ccf/claude-code-ccf-marketplace",
+ "source_url": "https://github.com/ccf/claude-code-ccf-marketplace/tree/main/plugins/documentation/skills/openapi-spec-generation",
+ "raw_url": "https://raw.githubusercontent.com/ccf/claude-code-ccf-marketplace/main/plugins/documentation/skills/openapi-spec-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

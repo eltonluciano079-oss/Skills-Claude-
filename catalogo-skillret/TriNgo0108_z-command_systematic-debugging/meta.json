@@ -1,0 +1,15 @@
+{
+ "id": "35f97659-3228-478b-9810-7f3fe1568ab7",
+ "name": "systematic-debugging",
+ "namespace": "@TriNgo0108/z-command/systematic-debugging",
+ "author": "TriNgo0108",
+ "license": "mit",
+ "repo": "TriNgo0108/z-command",
+ "source_url": "https://github.com/TriNgo0108/z-command/tree/main/templates/skills/systematic-debugging",
+ "raw_url": "https://raw.githubusercontent.com/TriNgo0108/z-command/main/templates/skills/systematic-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

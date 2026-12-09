@@ -1,0 +1,15 @@
+{
+ "id": "72bb088e-73b1-495b-9999-55e4890ef5e2",
+ "name": "turborepo-workflow",
+ "namespace": "@lsst-sqre/squareone/turborepo-workflow",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/turborepo-workflow",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/turborepo-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

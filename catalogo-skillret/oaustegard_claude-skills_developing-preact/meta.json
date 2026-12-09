@@ -1,0 +1,15 @@
+{
+ "id": "775b1a40-0c50-4172-ae0d-051cc03c3f9d",
+ "name": "developing-preact",
+ "namespace": "@oaustegard/claude-skills/developing-preact",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/developing-preact",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/developing-preact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

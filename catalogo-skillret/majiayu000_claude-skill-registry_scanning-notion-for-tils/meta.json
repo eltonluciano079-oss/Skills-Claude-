@@ -1,0 +1,15 @@
+{
+ "id": "ee84937d-22aa-4588-a0d9-89f35be5af9f",
+ "name": "scanning-notion-for-tils",
+ "namespace": "@majiayu000/claude-skill-registry/scanning-notion-for-tils",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/scanning-notion-for-tils",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/scanning-notion-for-tils/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

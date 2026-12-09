@@ -1,0 +1,15 @@
+{
+ "id": "e4a6f446-ac5e-40fd-a3eb-5be1b8c30d41",
+ "name": "env-manager",
+ "namespace": "@CuriousLearner/devkit/env-manager",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/env-manager",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/env-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "00a35814-5947-4150-8bec-9090d421ff58",
+ "name": "dbcli-view",
+ "namespace": "@tteamtm/dbcli/dbcli-view",
+ "author": "tteamtm",
+ "license": "mit",
+ "repo": "tteamtm/dbcli",
+ "source_url": "https://github.com/tteamtm/dbcli/tree/main/skills/dbcli-view",
+ "raw_url": "https://raw.githubusercontent.com/tteamtm/dbcli/main/skills/dbcli-view/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bfe6c0e8-4d0d-4134-966c-67351629b9b2",
+ "name": "code-review",
+ "namespace": "@kdcokenny/opencode-workspace/code-review",
+ "author": "kdcokenny",
+ "license": "mit",
+ "repo": "kdcokenny/opencode-workspace",
+ "source_url": "https://github.com/kdcokenny/opencode-workspace/tree/main/src/skill/code-review",
+ "raw_url": "https://raw.githubusercontent.com/kdcokenny/opencode-workspace/main/src/skill/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

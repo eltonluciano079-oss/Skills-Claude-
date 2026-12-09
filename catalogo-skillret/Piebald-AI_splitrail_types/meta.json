@@ -1,0 +1,15 @@
+{
+ "id": "890e5363-4652-4248-9e62-e3f6c6667c48",
+ "name": "types",
+ "namespace": "@Piebald-AI/splitrail/types",
+ "author": "Piebald-AI",
+ "license": "mit",
+ "repo": "Piebald-AI/splitrail",
+ "source_url": "https://github.com/Piebald-AI/splitrail/tree/main/.claude/skills/types",
+ "raw_url": "https://raw.githubusercontent.com/Piebald-AI/splitrail/main/.claude/skills/types/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

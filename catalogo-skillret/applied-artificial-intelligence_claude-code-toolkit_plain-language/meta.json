@@ -1,0 +1,15 @@
+{
+ "id": "6265e8c2-4680-42a5-a08e-5ec449808ba4",
+ "name": "plain-language",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/plain-language",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/examples/writing/skills/plain-language",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/examples/writing/skills/plain-language/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

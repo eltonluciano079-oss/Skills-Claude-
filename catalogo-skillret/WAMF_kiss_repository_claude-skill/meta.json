@@ -1,0 +1,15 @@
+{
+ "id": "6aaf3325-916f-4655-a04c-75f9d7730a8d",
+ "name": "kiss-repository",
+ "namespace": "@WAMF/kiss_repository/claude-skill",
+ "author": "WAMF",
+ "license": "mit",
+ "repo": "WAMF/kiss_repository",
+ "source_url": "https://github.com/WAMF/kiss_repository/tree/main/docs/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/WAMF/kiss_repository/main/docs/claude-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

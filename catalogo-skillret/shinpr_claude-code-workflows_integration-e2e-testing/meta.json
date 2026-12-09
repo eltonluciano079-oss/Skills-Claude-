@@ -1,0 +1,15 @@
+{
+ "id": "f1ba4088-8a25-4692-932d-a266b36a9507",
+ "name": "integration-e2e-testing",
+ "namespace": "@shinpr/claude-code-workflows/integration-e2e-testing",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/integration-e2e-testing",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/integration-e2e-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

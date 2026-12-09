@@ -1,0 +1,15 @@
+{
+ "id": "967727a2-ff37-42c3-969f-d172b0a5350a",
+ "name": "delegation-core",
+ "namespace": "@athola/claude-night-market/delegation-core",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/conjure/skills/delegation-core",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/conjure/skills/delegation-core/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

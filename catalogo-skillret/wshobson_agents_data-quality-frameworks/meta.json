@@ -1,0 +1,15 @@
+{
+ "id": "99b38606-06ac-4de2-9b8c-eee23cf6a080",
+ "name": "data-quality-frameworks",
+ "namespace": "@wshobson/agents/data-quality-frameworks",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/data-engineering/skills/data-quality-frameworks",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/data-engineering/skills/data-quality-frameworks/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

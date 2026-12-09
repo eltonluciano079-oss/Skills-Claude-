@@ -1,0 +1,15 @@
+{
+ "id": "9bcb55d7-592e-4f1c-a458-25b25e5ac0d0",
+ "name": "RAG Evaluation",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/rag-evaluation",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/52-ai-evaluation/rag-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/52-ai-evaluation/rag-evaluation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

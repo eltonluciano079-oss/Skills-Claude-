@@ -1,0 +1,15 @@
+{
+ "id": "f483b8f6-a4f4-4c58-8915-fb32593f07cf",
+ "name": "adk-agent-builder",
+ "namespace": "@vasic-digital/SuperAgent/adk-agent-builder",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/jeremy-google-adk/skills/adk-agent-builder",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/jeremy-google-adk/skills/adk-agent-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

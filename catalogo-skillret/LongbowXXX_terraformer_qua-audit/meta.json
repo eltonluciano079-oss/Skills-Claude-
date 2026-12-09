@@ -1,0 +1,15 @@
+{
+ "id": "bd69e43f-ed5a-4561-b68f-f4a88598a9a8",
+ "name": "audit",
+ "namespace": "@LongbowXXX/terraformer/qua-audit",
+ "author": "LongbowXXX",
+ "license": "mit",
+ "repo": "LongbowXXX/terraformer",
+ "source_url": "https://github.com/LongbowXXX/terraformer/tree/main/.github/skills/qua-audit",
+ "raw_url": "https://raw.githubusercontent.com/LongbowXXX/terraformer/main/.github/skills/qua-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

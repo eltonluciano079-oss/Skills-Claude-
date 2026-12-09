@@ -1,0 +1,15 @@
+{
+ "id": "0bedc30f-2416-4b6d-ade8-856770b50d8f",
+ "name": "validating-adr-compliance",
+ "namespace": "@axiomhq/validating-adr-compliance/validating-adr-compliance",
+ "author": "axiomhq",
+ "license": "mit",
+ "repo": "axiomhq/validating-adr-compliance",
+ "source_url": "https://github.com/axiomhq/validating-adr-compliance/tree/main/.agents/skills/validating-adr-compliance",
+ "raw_url": "https://raw.githubusercontent.com/axiomhq/validating-adr-compliance/main/.agents/skills/validating-adr-compliance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

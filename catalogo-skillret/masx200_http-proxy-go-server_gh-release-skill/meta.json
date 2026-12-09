@@ -1,0 +1,15 @@
+{
+ "id": "398c9c29-9f8e-4cce-9798-31d07f786183",
+ "name": "github-release",
+ "namespace": "@masx200/http-proxy-go-server/gh-release-skill",
+ "author": "masx200",
+ "license": "mit",
+ "repo": "masx200/http-proxy-go-server",
+ "source_url": "https://github.com/masx200/http-proxy-go-server/tree/main/.claude/skills/gh-release-skill",
+ "raw_url": "https://raw.githubusercontent.com/masx200/http-proxy-go-server/main/.claude/skills/gh-release-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

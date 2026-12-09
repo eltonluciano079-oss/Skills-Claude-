@@ -1,0 +1,15 @@
+{
+ "id": "c54af157-fbe9-43a0-abaa-1f75689982ff",
+ "name": "docker",
+ "namespace": "@doanchienthangdev/omgkit/docker",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/devops/docker",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/devops/docker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

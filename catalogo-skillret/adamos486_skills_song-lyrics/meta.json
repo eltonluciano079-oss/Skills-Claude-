@@ -1,0 +1,15 @@
+{
+ "id": "b48c808c-93b3-4107-b812-a028609b52a6",
+ "name": "song-lyrics",
+ "namespace": "@adamos486/skills/song-lyrics",
+ "author": "adamos486",
+ "license": "mit",
+ "repo": "adamos486/skills",
+ "source_url": "https://github.com/adamos486/skills/tree/main/song-lyrics",
+ "raw_url": "https://raw.githubusercontent.com/adamos486/skills/main/song-lyrics/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

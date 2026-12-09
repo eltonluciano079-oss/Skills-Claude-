@@ -1,0 +1,15 @@
+{
+ "id": "7bf09f52-68fe-4808-9fcb-830899b1dc35",
+ "name": "Testing & Validation",
+ "namespace": "@Zuytan/rustrade/testing",
+ "author": "Zuytan",
+ "license": "mit",
+ "repo": "Zuytan/rustrade",
+ "source_url": "https://github.com/Zuytan/rustrade/tree/main/.agent/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/Zuytan/rustrade/main/.agent/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

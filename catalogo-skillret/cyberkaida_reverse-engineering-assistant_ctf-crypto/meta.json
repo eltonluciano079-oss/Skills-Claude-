@@ -1,0 +1,15 @@
+{
+ "id": "b56498e3-ac18-4a98-b19b-0f4169a8ab50",
+ "name": "ctf-crypto",
+ "namespace": "@cyberkaida/reverse-engineering-assistant/ctf-crypto",
+ "author": "cyberkaida",
+ "license": "apache-2.0",
+ "repo": "cyberkaida/reverse-engineering-assistant",
+ "source_url": "https://github.com/cyberkaida/reverse-engineering-assistant/tree/main/ReVa/skills/ctf-crypto",
+ "raw_url": "https://raw.githubusercontent.com/cyberkaida/reverse-engineering-assistant/main/ReVa/skills/ctf-crypto/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5c3d1064-7c78-4ffd-881f-945ea262e3ef",
+ "name": "gateway",
+ "namespace": "@XiaoMi/mone/gateway",
+ "author": "XiaoMi",
+ "license": "apache-2.0",
+ "repo": "XiaoMi/mone",
+ "source_url": "https://github.com/XiaoMi/mone/tree/master/jcommon/mcp/mcp-gateway/.claude/skills/gateway",
+ "raw_url": "https://raw.githubusercontent.com/XiaoMi/mone/master/jcommon/mcp/mcp-gateway/.claude/skills/gateway/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

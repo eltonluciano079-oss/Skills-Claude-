@@ -1,0 +1,15 @@
+{
+ "id": "88be41f1-7ec1-4779-8a99-3f11db60ddd7",
+ "name": "gtd-coach",
+ "namespace": "@iamzifei/gtd-coach-plugin/gtd-coach",
+ "author": "iamzifei",
+ "license": "mit",
+ "repo": "iamzifei/gtd-coach-plugin",
+ "source_url": "https://github.com/iamzifei/gtd-coach-plugin/tree/main/skills/gtd-coach",
+ "raw_url": "https://raw.githubusercontent.com/iamzifei/gtd-coach-plugin/main/skills/gtd-coach/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

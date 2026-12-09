@@ -1,0 +1,15 @@
+{
+ "id": "805f45d5-a684-498d-a4cc-38c8c3c215b6",
+ "name": "writing-release-notes",
+ "namespace": "@meirm/askGPT/writing-release-notes",
+ "author": "meirm",
+ "license": "mit",
+ "repo": "meirm/askGPT",
+ "source_url": "https://github.com/meirm/askGPT/tree/main/src/askGPT/data/builtin_skills/writing-release-notes",
+ "raw_url": "https://raw.githubusercontent.com/meirm/askGPT/main/src/askGPT/data/builtin_skills/writing-release-notes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

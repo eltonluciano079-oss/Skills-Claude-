@@ -1,0 +1,15 @@
+{
+ "id": "a4460b77-d256-4289-b53a-c03afb021d0c",
+ "name": "deployment-expert",
+ "namespace": "@ak-eyther/model-project/deployment-expert",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/skills/deployment-expert",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/skills/deployment-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

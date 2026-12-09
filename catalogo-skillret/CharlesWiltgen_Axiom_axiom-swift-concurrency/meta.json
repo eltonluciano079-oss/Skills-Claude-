@@ -1,0 +1,15 @@
+{
+ "id": "b1459043-1df5-4534-aef9-b1735c26750a",
+ "name": "axiom-swift-concurrency",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swift-concurrency",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swift-concurrency",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swift-concurrency/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

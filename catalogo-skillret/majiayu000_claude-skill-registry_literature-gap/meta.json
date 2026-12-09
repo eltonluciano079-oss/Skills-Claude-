@@ -1,0 +1,15 @@
+{
+ "id": "b7be7e42-a442-4f17-a0f9-e3cc7a18cba6",
+ "name": "literature-gap",
+ "namespace": "@majiayu000/claude-skill-registry/literature-gap",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/literature-gap",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/literature-gap/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,122 @@
+---
+name: branch-review
+description: "Use when reviewing code changes on a feature branch before merging, or when the user asks for a code review, PR review, or branch diff analysis. Compares against a base branch (default: master). Checks: pattern consistency, looped API calls that should use batch endpoints, unnecessary temporary variables, proper use of existing utilities, TypeScript type safety, backend access control patterns, and code factorization. References project-specific feature documentation for contextual review."
+---
+
+# Branch Code Review
+
+Review code changes on a feature branch, checking for:
+- Pattern consistency with existing codebase
+- Code duplication that should be factored out
+- Unnecessary temporary variables
+- Proper use of existing functions and utilities
+- Potential N+1 query patterns or looped API calls
+- Type safety issues (avoiding `as any` casts)
+- Error handling consistency
+
+## Usage
+
+```
+/branch-review [base-branch]
+```
+
+**Arguments:**
+- `base-branch` (optional): The branch to compare against. Defaults to `master`.
+
+## Review Process
+
+### Step 1: Gather Context
+
+```bash
+git diff [base-branch]...HEAD --stat
+git diff [base-branch]...HEAD
+```
+
+### Step 2: Read Changed Files
+
+For each significantly changed file, read the full file to understand context:
+- Use the `Read` tool to examine new/modified files
+- Look at surrounding code to understand existing patterns
+- Check imports and dependencies
+
+### Step 3: Load Feature Documentation
+
+Check `references/feature-documentation-index.md` to find relevant architecture docs for the feature area being changed. Read those docs before reviewing to understand expected patterns.
+
+### Step 4: Pattern Analysis
+
+Compare new code against existing patterns:
+
+1. **Store Modules**: Check `vuex-module-decorators` patterns
+2. **API Clients**: Verify error handling patterns
+3. **Vue Components**: Ensure structure consistency (props, computed, methods order)
+4. **Backend Models**: Check Girder plugin patterns (ProxiedModel, @autoDescribeRoute, etc.)
+
+Codebase-specific review guidelines are in `CLAUDE.md` - read them before reviewing.
+
+### Step 5: Provide Actionable Feedback
+
+For each issue:
+1. Quote the specific code location (`file:line`)
+2. Explain why it's an issue
+3. Provide a concrete suggestion or code example
+4. Note the severity (must fix vs. nice to have)
+
+## Issue Categories
+
+| Category | Description |
+|----------|-------------|
+| **Pattern Consistency** | Code that doesn't follow established patterns |
+| **Code Duplication** | Logic that should be extracted to shared utilities |
+| **Unnecessary Variables** | Temporary variables used only once |
+| **Missing Abstractions** | Opportunities to use existing utilities |
+| **Performance Issues** | N+1 queries, looped API calls, missing batch endpoints |
+| **Type Safety** | `as any` casts, missing types, unsafe assertions |
+| **Error Handling** | Inconsistent or duplicate error handling |
+
+## Example Output Format
+
+```markdown
+## Code Review: [branch-name]
+
+### Overall Assessment
+[Brief summary of code quality and main concerns]
+
+### Issues to Address
+
+#### 1. [Issue Title]
+**File:** `src/store/example.ts:42`
+**Severity:** High/Medium/Low
+
+**Current code:**
+\`\`\`typescript
+// problematic code
+\`\`\`
+
+**Suggestion:**
+\`\`\`typescript
+// improved code
+\`\`\`
+
+**Rationale:** [Why this change improves the code]
+
+---
+
+### Minor Observations
+- [Small improvements that aren't blocking]
+
+### Questions for Clarification
+- [Anything that needs discussion]
+
+### Summary Table
+| Category | Status |
+|----------|--------|
+| Pattern Consistency | pass/warn |
+| Code Duplication | pass/warn |
+| ...etc |
+```
+
+## References
+
+- Codebase-specific review guidelines: `CLAUDE.md`
+- Feature documentation index: `references/feature-documentation-index.md`

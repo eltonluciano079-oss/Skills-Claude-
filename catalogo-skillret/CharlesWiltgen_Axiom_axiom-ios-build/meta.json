@@ -1,0 +1,15 @@
+{
+ "id": "21c39e0e-3ffb-458b-ab41-a31a4a9db18f",
+ "name": "axiom-ios-build",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-build",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-build",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-build/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

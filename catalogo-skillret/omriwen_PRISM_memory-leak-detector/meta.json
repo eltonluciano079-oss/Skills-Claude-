@@ -1,0 +1,15 @@
+{
+ "id": "1f01d012-db67-41af-8e02-8edce3646a6d",
+ "name": "memory-leak-detector",
+ "namespace": "@omriwen/PRISM/memory-leak-detector",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/memory-leak-detector",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/memory-leak-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

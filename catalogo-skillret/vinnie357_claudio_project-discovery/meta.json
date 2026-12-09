@@ -1,0 +1,15 @@
+{
+ "id": "1f0cb51c-c4a2-404b-b01e-30fbd5279267",
+ "name": "project-discovery",
+ "namespace": "@vinnie357/claudio/project-discovery",
+ "author": "vinnie357",
+ "license": "mit",
+ "repo": "vinnie357/claudio",
+ "source_url": "https://github.com/vinnie357/claudio/tree/main/skills/project-discovery",
+ "raw_url": "https://raw.githubusercontent.com/vinnie357/claudio/main/skills/project-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

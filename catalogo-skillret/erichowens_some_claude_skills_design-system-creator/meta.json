@@ -1,0 +1,15 @@
+{
+ "id": "a43bd080-2244-4838-9325-bbfc2e42d041",
+ "name": "design-system-creator",
+ "namespace": "@erichowens/some_claude_skills/design-system-creator",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/design-system-creator",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/design-system-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

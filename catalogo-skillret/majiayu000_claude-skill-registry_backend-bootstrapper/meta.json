@@ -1,0 +1,15 @@
+{
+ "id": "8dae0164-de7a-4264-a7a2-999f62c35adf",
+ "name": "backend-bootstrapper",
+ "namespace": "@majiayu000/claude-skill-registry/backend-bootstrapper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/backend-bootstrapper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/backend-bootstrapper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

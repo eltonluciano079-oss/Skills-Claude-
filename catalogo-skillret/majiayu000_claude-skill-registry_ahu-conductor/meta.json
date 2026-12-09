@@ -1,0 +1,15 @@
+{
+ "id": "989b1d37-9ee0-49f4-b789-10713916e9c1",
+ "name": "ahu-conductor",
+ "namespace": "@majiayu000/claude-skill-registry/ahu-conductor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ahu-conductor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ahu-conductor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "550b76cf-a9cc-4080-9874-dbc157f93af4",
+ "name": "cross-reference-validation",
+ "namespace": "@majiayu000/claude-skill-registry/cross-reference-validation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/cross-reference-validation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/cross-reference-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

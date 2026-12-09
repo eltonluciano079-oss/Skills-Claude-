@@ -1,0 +1,15 @@
+{
+ "id": "05cc21c9-570b-4c13-b11b-8643e1489afd",
+ "name": "refactor-helper",
+ "namespace": "@ShunsukeHayashi/Miyabi/refactor-helper",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/.claude/skills/refactor-helper",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/.claude/skills/refactor-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

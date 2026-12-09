@@ -1,0 +1,15 @@
+{
+ "id": "947aed45-b609-44de-a0a5-afd5ae29d577",
+ "name": "commit-conventions",
+ "namespace": "@amattas/agentic-coding/commit-conventions",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/commit-conventions",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/commit-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

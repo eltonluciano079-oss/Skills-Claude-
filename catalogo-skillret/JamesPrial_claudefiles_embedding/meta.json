@@ -1,0 +1,15 @@
+{
+ "id": "700e0b34-decd-4747-be65-8d0f9acb2b1d",
+ "name": "interface-embedding",
+ "namespace": "@JamesPrial/claudefiles/embedding",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/interfaces/embedding",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/interfaces/embedding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

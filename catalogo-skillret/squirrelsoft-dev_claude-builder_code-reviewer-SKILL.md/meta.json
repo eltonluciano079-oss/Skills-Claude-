@@ -1,0 +1,15 @@
+{
+ "id": "eb1c08d5-1ce7-443b-9aaf-13d9baaa4dcc",
+ "name": "code-reviewer",
+ "namespace": "@squirrelsoft-dev/claude-builder/code-reviewer-SKILL.md",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/templates/skills/code-reviewer-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/templates/skills/code-reviewer-SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

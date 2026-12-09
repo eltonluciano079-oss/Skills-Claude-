@@ -1,0 +1,15 @@
+{
+ "id": "0dd7b6e2-6801-4200-81c4-2e734b36b5d6",
+ "name": "aboutme-index",
+ "namespace": "@stickystyle/claude-skills/aboutme-index",
+ "author": "stickystyle",
+ "license": "mit",
+ "repo": "stickystyle/claude-skills",
+ "source_url": "https://github.com/stickystyle/claude-skills/tree/main/skills/aboutme-index",
+ "raw_url": "https://raw.githubusercontent.com/stickystyle/claude-skills/main/skills/aboutme-index/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

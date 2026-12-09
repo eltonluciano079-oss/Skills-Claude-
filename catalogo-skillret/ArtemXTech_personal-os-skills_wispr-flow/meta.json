@@ -1,0 +1,15 @@
+{
+ "id": "6febc862-70bd-406f-8c7f-ac7bba8505e1",
+ "name": "wispr-flow",
+ "namespace": "@ArtemXTech/personal-os-skills/wispr-flow",
+ "author": "ArtemXTech",
+ "license": "mit",
+ "repo": "ArtemXTech/personal-os-skills",
+ "source_url": "https://github.com/ArtemXTech/personal-os-skills/tree/main/skills/wispr-flow",
+ "raw_url": "https://raw.githubusercontent.com/ArtemXTech/personal-os-skills/main/skills/wispr-flow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

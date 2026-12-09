@@ -1,0 +1,15 @@
+{
+ "id": "cb65907d-de39-4d7e-925d-8643bb1f4858",
+ "name": "Cosmian KMS",
+ "namespace": "@oriolrius/pki-manager-web/cosmian-kms",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/cosmian-kms",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/cosmian-kms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

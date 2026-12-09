@@ -1,0 +1,15 @@
+{
+ "id": "4b15622f-bee9-4c54-9401-a4ab604b5756",
+ "name": "ui-developer",
+ "namespace": "@keboola/ai-kit/build-component-ui",
+ "author": "keboola",
+ "license": "mit",
+ "repo": "keboola/ai-kit",
+ "source_url": "https://github.com/keboola/ai-kit/tree/main/plugins/component-developer/skills/build-component-ui",
+ "raw_url": "https://raw.githubusercontent.com/keboola/ai-kit/main/plugins/component-developer/skills/build-component-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

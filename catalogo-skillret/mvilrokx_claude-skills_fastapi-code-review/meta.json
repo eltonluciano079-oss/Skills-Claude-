@@ -1,0 +1,15 @@
+{
+ "id": "8c44515a-3a90-4bf1-9cef-3b7f0ccea9c3",
+ "name": "fastapi-code-review",
+ "namespace": "@mvilrokx/claude-skills/fastapi-code-review",
+ "author": "mvilrokx",
+ "license": "mit",
+ "repo": "mvilrokx/claude-skills",
+ "source_url": "https://github.com/mvilrokx/claude-skills/tree/main/fastapi-code-review",
+ "raw_url": "https://raw.githubusercontent.com/mvilrokx/claude-skills/main/fastapi-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "007515de-4b75-415c-a719-6e4cc4c48c59",
+ "name": "implementation-spec",
+ "namespace": "@rshankras/claude-code-apple-skills/implementation-spec",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/product/implementation-spec",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/product/implementation-spec/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

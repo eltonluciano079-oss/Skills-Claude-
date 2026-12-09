@@ -1,0 +1,15 @@
+{
+ "id": "b493e76f-6a1d-42e1-a512-5951313d3c12",
+ "name": "migration-assistant",
+ "namespace": "@majiayu000/claude-skill-registry/migration-assistant",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/migration-assistant",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/migration-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

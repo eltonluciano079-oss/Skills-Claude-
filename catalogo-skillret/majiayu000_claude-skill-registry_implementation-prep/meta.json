@@ -1,0 +1,15 @@
+{
+ "id": "e67032ad-930e-4c83-ad6b-78eb9df49eb8",
+ "name": "implementation-prep",
+ "namespace": "@majiayu000/claude-skill-registry/implementation-prep",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/implementation-prep",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/implementation-prep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

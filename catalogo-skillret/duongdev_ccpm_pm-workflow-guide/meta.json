@@ -1,0 +1,15 @@
+{
+ "id": "3592a0f7-577f-49ce-8b95-d1f8d4452dd7",
+ "name": "pm-workflow-guide",
+ "namespace": "@duongdev/ccpm/pm-workflow-guide",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/pm-workflow-guide",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/pm-workflow-guide/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

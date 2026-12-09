@@ -1,0 +1,15 @@
+{
+ "id": "9f264678-3cfb-46ee-82e1-172ec6cb6859",
+ "name": "webapp-testing",
+ "namespace": "@github/awesome-copilot/webapp-testing",
+ "author": "github",
+ "license": "mit",
+ "repo": "github/awesome-copilot",
+ "source_url": "https://github.com/github/awesome-copilot/tree/main/skills/webapp-testing",
+ "raw_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/webapp-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

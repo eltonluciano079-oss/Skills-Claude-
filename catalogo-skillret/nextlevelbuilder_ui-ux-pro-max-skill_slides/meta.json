@@ -1,0 +1,15 @@
+{
+ "id": "31a84d8d-0dbf-43f7-96ff-2f11bbe339e9",
+ "name": "ckm:slides",
+ "namespace": "@nextlevelbuilder/ui-ux-pro-max-skill/slides",
+ "author": "nextlevelbuilder",
+ "license": "mit",
+ "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/slides",
+ "raw_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/slides/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "df0640c4-c66e-47f0-a88f-5c5a2efefeeb",
+ "name": "claude-content-pack",
+ "namespace": "@Peiiii/skild/claude-content-pack",
+ "author": "Peiiii",
+ "license": "mit",
+ "repo": "Peiiii/skild",
+ "source_url": "https://github.com/Peiiii/skild/tree/main/skillsets/claude-content-pack",
+ "raw_url": "https://raw.githubusercontent.com/Peiiii/skild/main/skillsets/claude-content-pack/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

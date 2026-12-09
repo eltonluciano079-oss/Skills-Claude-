@@ -1,0 +1,15 @@
+{
+ "id": "e3c310c2-2f14-46b4-b61e-966c25c95b1c",
+ "name": "whitepapers",
+ "namespace": "@gtmagents/gtm-agents/whitepapers",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/content-marketing/skills/whitepapers",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/content-marketing/skills/whitepapers/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

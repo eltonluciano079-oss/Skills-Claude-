@@ -1,0 +1,15 @@
+{
+ "id": "aa90dbac-c4c5-4d0a-8c3a-046ef3492462",
+ "name": "carbon.report.gen",
+ "namespace": "@chrislyons/carbon-acx/carbon-report-gen",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/project/carbon-report-gen",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/project/carbon-report-gen/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "60b2787d-6a46-4bf8-b632-efb6fa642efa",
+ "name": "webflow-cli:designer-extension",
+ "namespace": "@webflow/webflow-skills/designer-extension-command",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-cli-skills/skills/designer-extension-command",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-cli-skills/skills/designer-extension-command/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

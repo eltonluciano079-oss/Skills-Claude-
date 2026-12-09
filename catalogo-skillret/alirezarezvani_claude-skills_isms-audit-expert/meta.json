@@ -1,0 +1,15 @@
+{
+ "id": "d17da172-352e-4ee0-8ffb-f36fcd9e9fa3",
+ "name": "isms-audit-expert",
+ "namespace": "@alirezarezvani/claude-skills/isms-audit-expert",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/isms-audit-expert",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/isms-audit-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

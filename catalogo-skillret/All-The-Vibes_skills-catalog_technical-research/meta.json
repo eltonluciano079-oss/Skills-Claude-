@@ -1,0 +1,15 @@
+{
+ "id": "6f75a197-7e97-4445-ab83-49ba0cc6bbe0",
+ "name": "technical-research",
+ "namespace": "@All-The-Vibes/skills-catalog/technical-research",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/research/technical-research",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/research/technical-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

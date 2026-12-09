@@ -1,0 +1,15 @@
+{
+ "id": "ace18050-d5f0-43ab-b396-577371a3e97f",
+ "name": "full-dev-cycle",
+ "namespace": "@ShunsukeHayashi/Miyabi/full-dev-cycle",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/packages/mcp-bundle/claude-plugins/miyabi-skills/skills/full-dev-cycle",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/packages/mcp-bundle/claude-plugins/miyabi-skills/skills/full-dev-cycle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

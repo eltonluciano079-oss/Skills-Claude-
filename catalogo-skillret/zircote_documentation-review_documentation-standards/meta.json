@@ -1,0 +1,15 @@
+{
+ "id": "4b1a5d34-9c27-4a14-8982-06816f9e7600",
+ "name": "Documentation Standards",
+ "namespace": "@zircote/documentation-review/documentation-standards",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/documentation-review",
+ "source_url": "https://github.com/zircote/documentation-review/tree/main/skills/documentation-standards",
+ "raw_url": "https://raw.githubusercontent.com/zircote/documentation-review/main/skills/documentation-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

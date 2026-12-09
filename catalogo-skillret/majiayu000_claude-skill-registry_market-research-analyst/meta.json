@@ -1,0 +1,15 @@
+{
+ "id": "a3f7e30f-a8b7-4d45-85b2-c1a4f997dabc",
+ "name": "Market Research Analyst",
+ "namespace": "@majiayu000/claude-skill-registry/market-research-analyst",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/market-research-analyst",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/market-research-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

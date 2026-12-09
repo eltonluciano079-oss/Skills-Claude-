@@ -1,0 +1,15 @@
+{
+ "id": "fbc2281c-78eb-4104-af56-48229eb5d234",
+ "name": "data-viz",
+ "namespace": "@JinFanZheng/kode-sdk-csharp/data-viz",
+ "author": "JinFanZheng",
+ "license": "mit",
+ "repo": "JinFanZheng/kode-sdk-csharp",
+ "source_url": "https://github.com/JinFanZheng/kode-sdk-csharp/tree/main/examples/Kode.Agent.WebApiAssistant/skills/data-viz",
+ "raw_url": "https://raw.githubusercontent.com/JinFanZheng/kode-sdk-csharp/main/examples/Kode.Agent.WebApiAssistant/skills/data-viz/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

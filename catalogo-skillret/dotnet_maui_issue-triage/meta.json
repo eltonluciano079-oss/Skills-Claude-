@@ -1,0 +1,15 @@
+{
+ "id": "81fb9caf-f8bd-4f52-b05b-175d49ad9c63",
+ "name": "issue-triage",
+ "namespace": "@dotnet/maui/issue-triage",
+ "author": "dotnet",
+ "license": "mit",
+ "repo": "dotnet/maui",
+ "source_url": "https://github.com/dotnet/maui/tree/main/.github/skills/issue-triage",
+ "raw_url": "https://raw.githubusercontent.com/dotnet/maui/main/.github/skills/issue-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

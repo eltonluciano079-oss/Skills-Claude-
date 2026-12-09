@@ -1,0 +1,15 @@
+{
+ "id": "4e6286ee-e8ed-43fd-a28b-7a81cbdd4d3b",
+ "name": "api-pagination",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-pagination",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-pagination",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-pagination/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff1a69e7-e54e-42a4-ac71-73d807b1d832",
+ "name": "xml-to-compose-migration",
+ "namespace": "@new-silvermoon/awesome-android-agent-skills/xml-to-compose-migration",
+ "author": "new-silvermoon",
+ "license": "apache-2.0",
+ "repo": "new-silvermoon/awesome-android-agent-skills",
+ "source_url": "https://github.com/new-silvermoon/awesome-android-agent-skills/tree/main/.github/skills/xml-to-compose-migration",
+ "raw_url": "https://raw.githubusercontent.com/new-silvermoon/awesome-android-agent-skills/main/.github/skills/xml-to-compose-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

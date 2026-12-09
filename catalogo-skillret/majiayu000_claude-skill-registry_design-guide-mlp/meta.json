@@ -1,0 +1,15 @@
+{
+ "id": "feab515e-06f7-48c2-9797-3cb92972e1c2",
+ "name": "design-guide-mlp",
+ "namespace": "@majiayu000/claude-skill-registry/design-guide-mlp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/design-guide-mlp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/design-guide-mlp/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

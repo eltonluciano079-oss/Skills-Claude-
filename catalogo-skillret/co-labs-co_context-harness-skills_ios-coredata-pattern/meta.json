@@ -1,0 +1,15 @@
+{
+ "id": "67b2e50b-8252-48b9-a8f3-3635c4c5059f",
+ "name": "ios-coredata-pattern",
+ "namespace": "@co-labs-co/context-harness-skills/ios-coredata-pattern",
+ "author": "co-labs-co",
+ "license": "mit",
+ "repo": "co-labs-co/context-harness-skills",
+ "source_url": "https://github.com/co-labs-co/context-harness-skills/tree/main/skill/ios-coredata-pattern",
+ "raw_url": "https://raw.githubusercontent.com/co-labs-co/context-harness-skills/main/skill/ios-coredata-pattern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

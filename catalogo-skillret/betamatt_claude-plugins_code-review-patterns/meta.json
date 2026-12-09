@@ -1,0 +1,15 @@
+{
+ "id": "d933071b-6d1c-45a3-9bc2-6fbc8ffb65e2",
+ "name": "Code Review Patterns",
+ "namespace": "@betamatt/claude-plugins/code-review-patterns",
+ "author": "betamatt",
+ "license": "mit",
+ "repo": "betamatt/claude-plugins",
+ "source_url": "https://github.com/betamatt/claude-plugins/tree/main/code-review/skills/code-review-patterns",
+ "raw_url": "https://raw.githubusercontent.com/betamatt/claude-plugins/main/code-review/skills/code-review-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

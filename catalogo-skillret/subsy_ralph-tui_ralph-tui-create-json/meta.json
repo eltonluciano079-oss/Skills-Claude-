@@ -1,0 +1,15 @@
+{
+ "id": "c7892f82-617b-4935-b4c8-e4bda1338262",
+ "name": "ralph-tui-create-json",
+ "namespace": "@subsy/ralph-tui/ralph-tui-create-json",
+ "author": "subsy",
+ "license": "mit",
+ "repo": "subsy/ralph-tui",
+ "source_url": "https://github.com/subsy/ralph-tui/tree/main/skills/ralph-tui-create-json",
+ "raw_url": "https://raw.githubusercontent.com/subsy/ralph-tui/main/skills/ralph-tui-create-json/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

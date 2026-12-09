@@ -1,0 +1,15 @@
+{
+ "id": "45e861f0-2036-4e1a-b022-780e5d8eb28c",
+ "name": "version-bump",
+ "namespace": "@NikiforovAll/claude-code-rules/version-bump",
+ "author": "NikiforovAll",
+ "license": "apache-2.0",
+ "repo": "NikiforovAll/claude-code-rules",
+ "source_url": "https://github.com/NikiforovAll/claude-code-rules/tree/main/.claude/skills/version-bump",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/claude-code-rules/main/.claude/skills/version-bump/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

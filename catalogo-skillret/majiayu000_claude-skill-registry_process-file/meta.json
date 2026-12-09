@@ -1,0 +1,15 @@
+{
+ "id": "995579b6-1079-4536-a7f4-924617a02f9a",
+ "name": "process-file",
+ "namespace": "@majiayu000/claude-skill-registry/process-file",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/process-file",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/process-file/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

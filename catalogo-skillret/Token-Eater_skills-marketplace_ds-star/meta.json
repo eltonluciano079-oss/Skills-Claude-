@@ -1,0 +1,15 @@
+{
+ "id": "7d577c93-4a8d-493d-8637-e2c451547727",
+ "name": "ds-star",
+ "namespace": "@Token-Eater/skills-marketplace/ds-star",
+ "author": "Token-Eater",
+ "license": "mit",
+ "repo": "Token-Eater/skills-marketplace",
+ "source_url": "https://github.com/Token-Eater/skills-marketplace/tree/main/skills/ds-star",
+ "raw_url": "https://raw.githubusercontent.com/Token-Eater/skills-marketplace/main/skills/ds-star/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

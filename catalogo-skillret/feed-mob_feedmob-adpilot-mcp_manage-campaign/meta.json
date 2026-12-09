@@ -1,0 +1,15 @@
+{
+ "id": "045d843b-c8b1-487a-a5d7-8c63c858b147",
+ "name": "manage-campaign",
+ "namespace": "@feed-mob/feedmob-adpilot-mcp/manage-campaign",
+ "author": "feed-mob",
+ "license": "mit",
+ "repo": "feed-mob/feedmob-adpilot-mcp",
+ "source_url": "https://github.com/feed-mob/feedmob-adpilot-mcp/tree/master/src/plugins/manage-campaign/skills/manage-campaign",
+ "raw_url": "https://raw.githubusercontent.com/feed-mob/feedmob-adpilot-mcp/master/src/plugins/manage-campaign/skills/manage-campaign/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

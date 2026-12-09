@@ -1,0 +1,15 @@
+{
+ "id": "2b1b6156-a862-4c6c-9c8d-b64ee8951b3e",
+ "name": "tdd-enforcer",
+ "namespace": "@majiayu000/claude-skill-registry/tdd-enforcer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/tdd-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/tdd-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

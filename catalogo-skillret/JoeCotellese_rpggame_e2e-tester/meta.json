@@ -1,0 +1,15 @@
+{
+ "id": "020484b9-94e5-4120-9fa5-a6a2c68d3a3d",
+ "name": "e2e-tester",
+ "namespace": "@JoeCotellese/rpggame/e2e-tester",
+ "author": "JoeCotellese",
+ "license": "mit",
+ "repo": "JoeCotellese/rpggame",
+ "source_url": "https://github.com/JoeCotellese/rpggame/tree/main/.claude/skills/e2e-tester",
+ "raw_url": "https://raw.githubusercontent.com/JoeCotellese/rpggame/main/.claude/skills/e2e-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

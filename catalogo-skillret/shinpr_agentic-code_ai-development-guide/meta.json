@@ -1,0 +1,15 @@
+{
+ "id": "87659717-f88f-4e87-9d76-f99885d9984d",
+ "name": "ai-development-guide",
+ "namespace": "@shinpr/agentic-code/ai-development-guide",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/agentic-code",
+ "source_url": "https://github.com/shinpr/agentic-code/tree/main/.agents/skills/ai-development-guide",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/agentic-code/main/.agents/skills/ai-development-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

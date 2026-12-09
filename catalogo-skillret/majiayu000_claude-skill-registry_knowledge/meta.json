@@ -1,0 +1,15 @@
+{
+ "id": "0f1f12bc-ade6-4dbf-98e5-a2688ccf876e",
+ "name": "knowledge",
+ "namespace": "@majiayu000/claude-skill-registry/knowledge",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/knowledge",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/knowledge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

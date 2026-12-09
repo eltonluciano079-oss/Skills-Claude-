@@ -1,0 +1,15 @@
+{
+ "id": "84fb8217-7b53-4139-892a-3a25b05b2782",
+ "name": "theme-evaluation",
+ "namespace": "@etewiah/property_web_builder/theme-evaluation",
+ "author": "etewiah",
+ "license": "mit",
+ "repo": "etewiah/property_web_builder",
+ "source_url": "https://github.com/etewiah/property_web_builder/tree/master/.claude/skills/theme-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/etewiah/property_web_builder/master/.claude/skills/theme-evaluation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c9fe5688-6572-4855-b839-55600fa002d7",
+ "name": "architect",
+ "namespace": "@mcart13/skills/architect",
+ "author": "mcart13",
+ "license": "mit",
+ "repo": "mcart13/skills",
+ "source_url": "https://github.com/mcart13/skills/tree/main/project-templates/codex-skills/architect",
+ "raw_url": "https://raw.githubusercontent.com/mcart13/skills/main/project-templates/codex-skills/architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

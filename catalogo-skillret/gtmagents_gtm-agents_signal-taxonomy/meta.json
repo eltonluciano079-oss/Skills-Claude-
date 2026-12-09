@@ -1,0 +1,15 @@
+{
+ "id": "0c38f7f8-5a06-41ce-b3a2-05090550751f",
+ "name": "signal-taxonomy",
+ "namespace": "@gtmagents/gtm-agents/signal-taxonomy",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/data-signal-enrichment/skills/signal-taxonomy",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/data-signal-enrichment/skills/signal-taxonomy/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

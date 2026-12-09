@@ -1,0 +1,15 @@
+{
+ "id": "4464fb49-fae8-481b-976e-2490e6d4aeb6",
+ "name": "gabb-code-navigation",
+ "namespace": "@gabb-software/gabb-cli/gabb",
+ "author": "gabb-software",
+ "license": "mit",
+ "repo": "gabb-software/gabb-cli",
+ "source_url": "https://github.com/gabb-software/gabb-cli/tree/main/.claude/skills/gabb",
+ "raw_url": "https://raw.githubusercontent.com/gabb-software/gabb-cli/main/.claude/skills/gabb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

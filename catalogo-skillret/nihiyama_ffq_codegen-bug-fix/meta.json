@@ -1,0 +1,15 @@
+{
+ "id": "7f16ff0f-ab1e-4909-af52-4c3e49b91ea5",
+ "name": "codegen-bug-fix",
+ "namespace": "@nihiyama/ffq/codegen-bug-fix",
+ "author": "nihiyama",
+ "license": "mit",
+ "repo": "nihiyama/ffq",
+ "source_url": "https://github.com/nihiyama/ffq/tree/main/.codex/skills/codegen-bug-fix",
+ "raw_url": "https://raw.githubusercontent.com/nihiyama/ffq/main/.codex/skills/codegen-bug-fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

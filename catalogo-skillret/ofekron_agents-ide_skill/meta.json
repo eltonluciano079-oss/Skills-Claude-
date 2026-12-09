@@ -1,0 +1,15 @@
+{
+ "id": "c4cc5f47-ef43-4475-8d45-31b4eb4486d8",
+ "name": "agents-ide-usage",
+ "namespace": "@ofekron/agents-ide/skill",
+ "author": "ofekron",
+ "license": "mit",
+ "repo": "ofekron/agents-ide",
+ "source_url": "https://github.com/ofekron/agents-ide/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/ofekron/agents-ide/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

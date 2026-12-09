@@ -1,0 +1,15 @@
+{
+ "id": "9ac1e15d-6d1b-4f6d-b036-6a6779ddf240",
+ "name": "docusaurus-glossary",
+ "namespace": "@mcclowes/docusaurus-plugin-glossary/docusaurus-glossary",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/docusaurus-plugin-glossary",
+ "source_url": "https://github.com/mcclowes/docusaurus-plugin-glossary/tree/main/.claude/skills/docusaurus-glossary",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/docusaurus-plugin-glossary/main/.claude/skills/docusaurus-glossary/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

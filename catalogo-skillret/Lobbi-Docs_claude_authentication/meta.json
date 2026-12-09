@@ -1,0 +1,15 @@
+{
+ "id": "19402adf-5241-4583-9b2d-cde89707982e",
+ "name": "authentication",
+ "namespace": "@Lobbi-Docs/claude/authentication",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/authentication",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/authentication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

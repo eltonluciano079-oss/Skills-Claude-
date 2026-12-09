@@ -1,0 +1,15 @@
+{
+ "id": "d260e8ba-d78c-4fed-91f6-6eaf7a18d0c7",
+ "name": "repository-auditor",
+ "namespace": "@majiayu000/claude-skill-registry/repository-auditor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/repository-auditor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/repository-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "security"
+}

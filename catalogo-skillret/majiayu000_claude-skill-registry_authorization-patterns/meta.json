@@ -1,0 +1,15 @@
+{
+ "id": "173d6adc-5470-4eed-be93-ec1f2f99d81a",
+ "name": "authorization-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/authorization-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/authorization-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/authorization-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

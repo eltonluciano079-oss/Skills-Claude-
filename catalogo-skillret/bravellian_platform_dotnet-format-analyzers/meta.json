@@ -1,0 +1,15 @@
+{
+ "id": "75adaaa3-a365-44cf-aba0-04444fd438d8",
+ "name": "dotnet-format-analyzers",
+ "namespace": "@bravellian/platform/dotnet-format-analyzers",
+ "author": "bravellian",
+ "license": "apache-2.0",
+ "repo": "bravellian/platform",
+ "source_url": "https://github.com/bravellian/platform/tree/main/.codex/skills/dotnet-format-analyzers",
+ "raw_url": "https://raw.githubusercontent.com/bravellian/platform/main/.codex/skills/dotnet-format-analyzers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9d238040-2ba7-4a71-91ea-e9291b81e172",
+ "name": "commitmsg",
+ "namespace": "@trufae/mai/commitmsg",
+ "author": "trufae",
+ "license": "mit",
+ "repo": "trufae/mai",
+ "source_url": "https://github.com/trufae/mai/tree/main/doc/skills/commitmsg",
+ "raw_url": "https://raw.githubusercontent.com/trufae/mai/main/doc/skills/commitmsg/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

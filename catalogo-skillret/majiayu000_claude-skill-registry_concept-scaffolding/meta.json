@@ -1,0 +1,15 @@
+{
+ "id": "1b63f3ca-1371-4da2-a2a2-8f9591b4f519",
+ "name": "concept-scaffolding",
+ "namespace": "@majiayu000/claude-skill-registry/concept-scaffolding",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/concept-scaffolding",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/concept-scaffolding/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

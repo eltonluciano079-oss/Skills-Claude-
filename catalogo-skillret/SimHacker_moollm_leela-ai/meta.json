@@ -1,0 +1,15 @@
+{
+ "id": "79c86090-8a6c-4f97-a481-ba8ee68ae1dd",
+ "name": "leela-ai",
+ "namespace": "@SimHacker/moollm/leela-ai",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/leela-ai",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/leela-ai/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

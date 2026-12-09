@@ -1,0 +1,15 @@
+{
+ "id": "476cf234-ee20-4d1d-9806-c5fad00829db",
+ "name": "check-meta",
+ "namespace": "@majiayu000/claude-skill-registry/check-meta",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/check-meta",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/check-meta/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

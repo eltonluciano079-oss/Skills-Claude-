@@ -1,0 +1,15 @@
+{
+ "id": "26708cfb-cfd5-45f1-befd-7729c3222666",
+ "name": "moai-workflow-testing",
+ "namespace": "@yarang/fastapi-error-code/moai-workflow-testing",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-workflow-testing",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-workflow-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

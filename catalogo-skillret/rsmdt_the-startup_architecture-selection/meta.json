@@ -1,0 +1,15 @@
+{
+ "id": "445a4cce-c416-4090-8830-9c3020f537cd",
+ "name": "architecture-selection",
+ "namespace": "@rsmdt/the-startup/architecture-selection",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/development/architecture-selection",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/development/architecture-selection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

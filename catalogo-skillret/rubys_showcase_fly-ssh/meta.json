@@ -1,0 +1,15 @@
+{
+ "id": "44b5738b-a4f4-46c2-92a1-3978297a4a30",
+ "name": "fly-ssh",
+ "namespace": "@rubys/showcase/fly-ssh",
+ "author": "rubys",
+ "license": "mit",
+ "repo": "rubys/showcase",
+ "source_url": "https://github.com/rubys/showcase/tree/main/.claude/skills/fly-ssh",
+ "raw_url": "https://raw.githubusercontent.com/rubys/showcase/main/.claude/skills/fly-ssh/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

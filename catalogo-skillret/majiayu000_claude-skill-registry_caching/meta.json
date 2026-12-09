@@ -1,0 +1,15 @@
+{
+ "id": "5b7cc084-c87d-41d1-a551-87ac72f8bcd4",
+ "name": "caching",
+ "namespace": "@majiayu000/claude-skill-registry/caching",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/caching",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/caching/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

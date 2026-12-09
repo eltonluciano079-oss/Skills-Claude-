@@ -1,0 +1,15 @@
+{
+ "id": "51f13ea0-0ee4-40a7-90a3-ab4f38dfcd4c",
+ "name": "page-import",
+ "namespace": "@adobe/helix-website/page-import",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/page-import",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/page-import/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

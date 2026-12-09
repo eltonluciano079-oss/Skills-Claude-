@@ -1,0 +1,15 @@
+{
+ "id": "c54ed217-5f3d-41dd-b501-c62655f71899",
+ "name": "error-recovery",
+ "namespace": "@costiash/CognivAgent/error-recovery",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/app/agent/resources/.claude/skills/error-recovery",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/app/agent/resources/.claude/skills/error-recovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

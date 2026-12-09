@@ -1,0 +1,15 @@
+{
+ "id": "7b6b67fd-43f9-459c-9bdd-6009f2b53c2e",
+ "name": "competitive-cartographer",
+ "namespace": "@erichowens/some_claude_skills/competitive-cartographer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/competitive-cartographer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/competitive-cartographer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

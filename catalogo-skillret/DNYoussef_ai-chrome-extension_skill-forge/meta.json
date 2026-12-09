@@ -1,0 +1,15 @@
+{
+ "id": "c7a70158-35bf-4f0e-83bb-68eed740cd0a",
+ "name": "skill-forge",
+ "namespace": "@DNYoussef/ai-chrome-extension/skill-forge",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/skill-forge",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/skill-forge/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

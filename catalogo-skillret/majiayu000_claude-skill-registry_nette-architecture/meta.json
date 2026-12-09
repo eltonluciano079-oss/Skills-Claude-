@@ -1,0 +1,15 @@
+{
+ "id": "b41d28c8-8367-4275-9e80-4b90bf2d4194",
+ "name": "nette-architecture",
+ "namespace": "@majiayu000/claude-skill-registry/nette-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/nette-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/nette-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

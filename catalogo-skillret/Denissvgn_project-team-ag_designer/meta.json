@@ -1,0 +1,15 @@
+{
+ "id": "15c4605c-221e-4fc1-95f6-3bd59401a976",
+ "name": "designer",
+ "namespace": "@Denissvgn/project-team-ag/designer",
+ "author": "Denissvgn",
+ "license": "mit",
+ "repo": "Denissvgn/project-team-ag",
+ "source_url": "https://github.com/Denissvgn/project-team-ag/tree/main/.agent/skills/designer",
+ "raw_url": "https://raw.githubusercontent.com/Denissvgn/project-team-ag/main/.agent/skills/designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

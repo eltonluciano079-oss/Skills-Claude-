@@ -1,0 +1,15 @@
+{
+ "id": "9e781097-2044-4bb0-b15d-26875054d637",
+ "name": "pltr-cli",
+ "namespace": "@anjor/pltr-cli/claude_skill",
+ "author": "anjor",
+ "license": "mit",
+ "repo": "anjor/pltr-cli",
+ "source_url": "https://github.com/anjor/pltr-cli/tree/main/claude_skill",
+ "raw_url": "https://raw.githubusercontent.com/anjor/pltr-cli/main/claude_skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

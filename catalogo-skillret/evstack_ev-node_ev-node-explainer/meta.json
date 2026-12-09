@@ -1,0 +1,15 @@
+{
+ "id": "acc060c4-be1c-4e6f-be31-a2e91e5c74ff",
+ "name": "ev-node-explainer",
+ "namespace": "@evstack/ev-node/ev-node-explainer",
+ "author": "evstack",
+ "license": "apache-2.0",
+ "repo": "evstack/ev-node",
+ "source_url": "https://github.com/evstack/ev-node/tree/main/.claude/skills/ev-node-explainer",
+ "raw_url": "https://raw.githubusercontent.com/evstack/ev-node/main/.claude/skills/ev-node-explainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

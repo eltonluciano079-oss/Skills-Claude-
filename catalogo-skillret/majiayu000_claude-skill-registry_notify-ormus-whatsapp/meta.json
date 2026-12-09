@@ -1,0 +1,15 @@
+{
+ "id": "f2966584-4fd7-4bb3-abdb-53b1aa2cc83d",
+ "name": "notify-ormus-whatsapp",
+ "namespace": "@majiayu000/claude-skill-registry/notify-ormus-whatsapp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/notify-ormus-whatsapp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/notify-ormus-whatsapp/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

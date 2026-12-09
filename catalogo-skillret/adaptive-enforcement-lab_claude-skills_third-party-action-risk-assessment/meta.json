@@ -1,0 +1,15 @@
+{
+ "id": "4bd94b14-4dd8-49dd-adec-c1418367403a",
+ "name": "third-party-action-risk-assessment",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/third-party-action-risk-assessment",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/third-party-action-risk-assessment",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/third-party-action-risk-assessment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "58ba633b-d973-46a2-800e-6a31545d3abf",
+ "name": "ralph-wiggum",
+ "namespace": "@v1truv1us/ai-eng-system/ralph-wiggum",
+ "author": "v1truv1us",
+ "license": "mit",
+ "repo": "v1truv1us/ai-eng-system",
+ "source_url": "https://github.com/v1truv1us/ai-eng-system/tree/main/.claude/skills/ralph-wiggum",
+ "raw_url": "https://raw.githubusercontent.com/v1truv1us/ai-eng-system/main/.claude/skills/ralph-wiggum/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "960e36af-9f9a-4859-9e8e-5eb71199a2c2",
+ "name": "launch-plays",
+ "namespace": "@gtmagents/gtm-agents/launch-plays",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/product-marketing/skills/launch-plays",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/product-marketing/skills/launch-plays/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

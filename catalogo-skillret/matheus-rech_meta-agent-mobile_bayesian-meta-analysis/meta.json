@@ -1,0 +1,15 @@
+{
+ "id": "318cd954-4026-428f-bf51-186998dee9e5",
+ "name": "bayesian-meta-analysis",
+ "namespace": "@matheus-rech/meta-agent-mobile/bayesian-meta-analysis",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent-mobile",
+ "source_url": "https://github.com/matheus-rech/meta-agent-mobile/tree/meta/agentskills/bayesian-meta-analysis",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent-mobile/meta/agentskills/bayesian-meta-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

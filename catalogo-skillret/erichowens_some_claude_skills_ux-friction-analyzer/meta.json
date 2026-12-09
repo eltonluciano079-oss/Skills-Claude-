@@ -1,0 +1,15 @@
+{
+ "id": "8c9e4a83-976e-4e98-b82c-dc2e62a20fb9",
+ "name": "ux-friction-analyzer",
+ "namespace": "@erichowens/some_claude_skills/ux-friction-analyzer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/ux-friction-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/ux-friction-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

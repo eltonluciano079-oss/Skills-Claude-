@@ -1,0 +1,15 @@
+{
+ "id": "77318d93-dc1b-4432-872b-02df1d70291b",
+ "name": "requirement-clarification",
+ "namespace": "@eser/aya.is/requirement-clarification",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/aya.is",
+ "source_url": "https://github.com/eser/aya.is/tree/main/.claude/skills/requirement-clarification",
+ "raw_url": "https://raw.githubusercontent.com/eser/aya.is/main/.claude/skills/requirement-clarification/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

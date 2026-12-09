@@ -1,0 +1,15 @@
+{
+ "id": "f5bdbcd7-5e91-4087-9f78-a69d8f04ca95",
+ "name": "escalation",
+ "namespace": "@gtmagents/gtm-agents/escalation",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/community-orchestration/skills/escalation",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/community-orchestration/skills/escalation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

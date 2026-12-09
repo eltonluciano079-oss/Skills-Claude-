@@ -1,0 +1,15 @@
+{
+ "id": "5baf58e4-4a22-4a31-9585-e712d12abae9",
+ "name": "nuxt-core",
+ "namespace": "@secondsky/claude-skills/nuxt-core",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/nuxt-v4/skills/nuxt-core",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/nuxt-v4/skills/nuxt-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

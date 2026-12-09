@@ -1,0 +1,15 @@
+{
+ "id": "2dd3056f-2425-4a16-b440-c1389ccabefc",
+ "name": "hybrid-search",
+ "namespace": "@juanre/llmemory/hybrid-search",
+ "author": "juanre",
+ "license": "mit",
+ "repo": "juanre/llmemory",
+ "source_url": "https://github.com/juanre/llmemory/tree/main/skills/hybrid-search",
+ "raw_url": "https://raw.githubusercontent.com/juanre/llmemory/main/skills/hybrid-search/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

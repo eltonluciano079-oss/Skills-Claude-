@@ -1,0 +1,15 @@
+{
+ "id": "161d16c3-6218-477d-b7db-2ebeefef36a4",
+ "name": "Write Plan Skill",
+ "namespace": "@shsrams/kiro-cli-bootstrap/write-plan",
+ "author": "shsrams",
+ "license": "apache-2.0",
+ "repo": "shsrams/kiro-cli-bootstrap",
+ "source_url": "https://github.com/shsrams/kiro-cli-bootstrap/tree/main/skills/write-plan",
+ "raw_url": "https://raw.githubusercontent.com/shsrams/kiro-cli-bootstrap/main/skills/write-plan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "25543895-c9fa-4712-a9bc-3c80f3927413",
+ "name": "python-patterns",
+ "namespace": "@Zate/cc-plugins/python-patterns",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/python-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/python-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

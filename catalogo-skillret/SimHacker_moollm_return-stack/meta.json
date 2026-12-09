@@ -1,0 +1,15 @@
+{
+ "id": "3f70b00d-6a23-416e-845a-42ce8569fe6d",
+ "name": "return-stack",
+ "namespace": "@SimHacker/moollm/return-stack",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/return-stack",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/return-stack/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

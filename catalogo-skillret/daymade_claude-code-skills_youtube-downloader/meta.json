@@ -1,0 +1,15 @@
+{
+ "id": "0153040f-9025-4f08-ae29-53ae31ccc49e",
+ "name": "youtube-downloader",
+ "namespace": "@daymade/claude-code-skills/youtube-downloader",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/youtube-downloader",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/youtube-downloader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

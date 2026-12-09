@@ -1,0 +1,15 @@
+{
+ "id": "639aac85-a954-4690-b78e-e4c605cc73c4",
+ "name": "Go Testing Best Practices",
+ "namespace": "@majiayu000/claude-skill-registry/go-testing-best-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/go-testing-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/go-testing-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

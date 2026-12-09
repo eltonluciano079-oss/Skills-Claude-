@@ -1,0 +1,15 @@
+{
+ "id": "63168f2f-dbfe-4f56-9f6a-00c06d1af438",
+ "name": "git.release.prep",
+ "namespace": "@chrislyons/carbon-acx/git-release-prep",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/shared/git-release-prep",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/shared/git-release-prep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

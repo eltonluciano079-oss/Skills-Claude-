@@ -1,0 +1,15 @@
+{
+ "id": "ac26f42e-24be-49b1-b8a9-21e770aab9a6",
+ "name": "security-reporter",
+ "namespace": "@jpoley/flowspec/security-reporter",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/src/flowspec_cli/templates/skills/security-reporter",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/src/flowspec_cli/templates/skills/security-reporter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "security"
+}

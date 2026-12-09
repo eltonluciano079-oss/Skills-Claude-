@@ -1,0 +1,15 @@
+{
+ "id": "9d7c3ab6-436f-4f55-bad3-68e934a5917b",
+ "name": "doc-sync",
+ "namespace": "@rjmurillo/ai-agents/doc-sync",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/doc-sync",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/doc-sync/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

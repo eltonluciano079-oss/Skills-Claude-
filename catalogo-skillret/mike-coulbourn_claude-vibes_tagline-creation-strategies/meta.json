@@ -1,0 +1,15 @@
+{
+ "id": "3eab4415-855a-4d7f-becc-881bb8e25954",
+ "name": "tagline-creation-strategies",
+ "namespace": "@mike-coulbourn/claude-vibes/tagline-creation-strategies",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/tagline-creation-strategies",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/tagline-creation-strategies/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

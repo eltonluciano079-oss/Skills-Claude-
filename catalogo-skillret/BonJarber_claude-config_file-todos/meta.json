@@ -1,0 +1,15 @@
+{
+ "id": "746b2f69-79da-4950-9ac3-bd6698b8b662",
+ "name": "file-todos",
+ "namespace": "@BonJarber/claude-config/file-todos",
+ "author": "BonJarber",
+ "license": "mit",
+ "repo": "BonJarber/claude-config",
+ "source_url": "https://github.com/BonJarber/claude-config/tree/main/skills/file-todos",
+ "raw_url": "https://raw.githubusercontent.com/BonJarber/claude-config/main/skills/file-todos/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

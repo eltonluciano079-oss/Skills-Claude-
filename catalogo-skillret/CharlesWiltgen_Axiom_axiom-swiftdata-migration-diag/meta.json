@@ -1,0 +1,15 @@
+{
+ "id": "16fcccbc-616b-44da-9c77-837d21dc02f7",
+ "name": "axiom-swiftdata-migration-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swiftdata-migration-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swiftdata-migration-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swiftdata-migration-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "mobile"
+}

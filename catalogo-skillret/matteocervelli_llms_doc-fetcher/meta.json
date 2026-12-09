@@ -1,0 +1,15 @@
+{
+ "id": "7dc6e4f2-774e-4d7d-a557-44237a0a00f5",
+ "name": "doc-fetcher",
+ "namespace": "@matteocervelli/llms/doc-fetcher",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/doc-fetcher",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/doc-fetcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

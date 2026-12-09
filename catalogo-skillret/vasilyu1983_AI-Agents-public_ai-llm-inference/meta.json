@@ -1,0 +1,15 @@
+{
+ "id": "38d88c97-ee40-4188-95bc-594e1c4fdd10",
+ "name": "ai-llm-inference",
+ "namespace": "@vasilyu1983/AI-Agents-public/ai-llm-inference",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/ai-llm-inference",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/ai-llm-inference/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

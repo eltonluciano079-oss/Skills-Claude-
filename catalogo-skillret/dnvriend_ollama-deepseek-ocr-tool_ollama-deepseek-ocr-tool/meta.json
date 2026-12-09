@@ -1,0 +1,15 @@
+{
+ "id": "37b7d9c3-99bb-49f8-b1c8-1c247c7300bb",
+ "name": "skill-ollama-deepseek-ocr-tool",
+ "namespace": "@dnvriend/ollama-deepseek-ocr-tool/ollama-deepseek-ocr-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/ollama-deepseek-ocr-tool",
+ "source_url": "https://github.com/dnvriend/ollama-deepseek-ocr-tool/tree/main/plugins/ollama-deepseek-ocr-tool/skills/ollama-deepseek-ocr-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/ollama-deepseek-ocr-tool/main/plugins/ollama-deepseek-ocr-tool/skills/ollama-deepseek-ocr-tool/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

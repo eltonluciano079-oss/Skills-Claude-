@@ -1,0 +1,15 @@
+{
+ "id": "82181ec6-b589-4fda-b3af-3d56d5893e65",
+ "name": "startup-wisdom",
+ "namespace": "@majiayu000/claude-skill-registry/startup-wisdom",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/startup-wisdom",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/startup-wisdom/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ffe27ccf-b95f-4a1b-b3f9-3ad97fe74a3f",
+ "name": "model-optimization",
+ "namespace": "@doanchienthangdev/omgkit/model-optimization",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/model-optimization",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/model-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

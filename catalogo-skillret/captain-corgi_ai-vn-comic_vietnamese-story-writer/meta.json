@@ -1,0 +1,15 @@
+{
+ "id": "10f916ab-b84a-4aae-9931-b432ee7e2983",
+ "name": "vietnamese-story-writer",
+ "namespace": "@captain-corgi/ai-vn-comic/vietnamese-story-writer",
+ "author": "captain-corgi",
+ "license": "mit",
+ "repo": "captain-corgi/ai-vn-comic",
+ "source_url": "https://github.com/captain-corgi/ai-vn-comic/tree/DevMaster/.factory/skills/vietnamese-story-writer",
+ "raw_url": "https://raw.githubusercontent.com/captain-corgi/ai-vn-comic/DevMaster/.factory/skills/vietnamese-story-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

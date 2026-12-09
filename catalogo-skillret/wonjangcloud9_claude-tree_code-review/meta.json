@@ -1,0 +1,15 @@
+{
+ "id": "4d2095dc-0ae4-4ac9-9867-a4ce30a3995b",
+ "name": "code-review",
+ "namespace": "@wonjangcloud9/claude-tree/code-review",
+ "author": "wonjangcloud9",
+ "license": "mit",
+ "repo": "wonjangcloud9/claude-tree",
+ "source_url": "https://github.com/wonjangcloud9/claude-tree/tree/develop/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/wonjangcloud9/claude-tree/develop/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

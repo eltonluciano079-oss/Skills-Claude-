@@ -1,0 +1,15 @@
+{
+ "id": "e7b0aa32-770f-49b1-a804-1ee9c222df08",
+ "name": "python-async-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/python-async-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/python-async-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/python-async-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

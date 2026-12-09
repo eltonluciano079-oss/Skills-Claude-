@@ -1,0 +1,15 @@
+{
+ "id": "6a420d46-12ca-46f0-9719-cb8b2d3a4d7b",
+ "name": "tamagui-best-practices",
+ "namespace": "@0xBigBoss/claude-code/tamagui-best-practices",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/tamagui-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/tamagui-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

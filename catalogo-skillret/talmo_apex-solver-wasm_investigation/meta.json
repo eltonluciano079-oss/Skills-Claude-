@@ -1,0 +1,15 @@
+{
+ "id": "1e8960ef-6066-4ffa-9f3e-a638553ee807",
+ "name": "investigation",
+ "namespace": "@talmo/apex-solver-wasm/investigation",
+ "author": "talmo",
+ "license": "mit",
+ "repo": "talmo/apex-solver-wasm",
+ "source_url": "https://github.com/talmo/apex-solver-wasm/tree/main/.claude/skills/investigation",
+ "raw_url": "https://raw.githubusercontent.com/talmo/apex-solver-wasm/main/.claude/skills/investigation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

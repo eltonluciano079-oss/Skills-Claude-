@@ -1,0 +1,15 @@
+{
+ "id": "19429ce6-e4e8-4fdf-9498-bf3c906f6c13",
+ "name": "cube-builder",
+ "namespace": "@PlayersCommittee/gemp-swccg-public/cube-builder",
+ "author": "PlayersCommittee",
+ "license": "mit",
+ "repo": "PlayersCommittee/gemp-swccg-public",
+ "source_url": "https://github.com/PlayersCommittee/gemp-swccg-public/tree/master/.claude/skills/cube-builder",
+ "raw_url": "https://raw.githubusercontent.com/PlayersCommittee/gemp-swccg-public/master/.claude/skills/cube-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2e9fccbd-c153-49a4-8eab-db35c981e7e1",
+ "name": "Fluxwing Component Creator",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-component-creator",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-component-creator",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-component-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

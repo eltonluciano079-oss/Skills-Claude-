@@ -1,0 +1,15 @@
+{
+ "id": "c9fabb43-7d32-4716-b279-c568169e77e6",
+ "name": "Security Code Review",
+ "namespace": "@kousen/claude-code-training/security-review-skill",
+ "author": "kousen",
+ "license": "mit",
+ "repo": "kousen/claude-code-training",
+ "source_url": "https://github.com/kousen/claude-code-training/tree/main/skills-and-plugins/security-review-skill",
+ "raw_url": "https://raw.githubusercontent.com/kousen/claude-code-training/main/skills-and-plugins/security-review-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

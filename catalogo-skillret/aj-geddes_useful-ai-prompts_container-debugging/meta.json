@@ -1,0 +1,15 @@
+{
+ "id": "4ace1176-0fc3-42fc-a620-9917390c77cb",
+ "name": "container-debugging",
+ "namespace": "@aj-geddes/useful-ai-prompts/container-debugging",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/container-debugging",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/container-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

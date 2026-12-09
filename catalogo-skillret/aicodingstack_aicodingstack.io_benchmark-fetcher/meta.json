@@ -1,0 +1,15 @@
+{
+ "id": "d50a23ca-a962-42f8-a5bd-bb6621ece1ae",
+ "name": "benchmark-fetcher",
+ "namespace": "@aicodingstack/aicodingstack.io/benchmark-fetcher",
+ "author": "aicodingstack",
+ "license": "apache-2.0",
+ "repo": "aicodingstack/aicodingstack.io",
+ "source_url": "https://github.com/aicodingstack/aicodingstack.io/tree/main/.claude/skills/benchmark-fetcher",
+ "raw_url": "https://raw.githubusercontent.com/aicodingstack/aicodingstack.io/main/.claude/skills/benchmark-fetcher/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

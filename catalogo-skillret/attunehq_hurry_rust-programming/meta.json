@@ -1,0 +1,15 @@
+{
+ "id": "649a53bc-c7a4-4a05-b476-282ee7e4a147",
+ "name": "rust-programming",
+ "namespace": "@attunehq/hurry/rust-programming",
+ "author": "attunehq",
+ "license": "apache-2.0",
+ "repo": "attunehq/hurry",
+ "source_url": "https://github.com/attunehq/hurry/tree/main/.claude/skills/rust-programming",
+ "raw_url": "https://raw.githubusercontent.com/attunehq/hurry/main/.claude/skills/rust-programming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

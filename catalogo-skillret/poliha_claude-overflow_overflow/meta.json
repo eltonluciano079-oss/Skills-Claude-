@@ -1,0 +1,15 @@
+{
+ "id": "23339de3-a4f7-4b05-8b61-008066eed668",
+ "name": "overflow",
+ "namespace": "@poliha/claude-overflow/overflow",
+ "author": "poliha",
+ "license": "mit",
+ "repo": "poliha/claude-overflow",
+ "source_url": "https://github.com/poliha/claude-overflow/tree/development/plugin/skills/overflow",
+ "raw_url": "https://raw.githubusercontent.com/poliha/claude-overflow/development/plugin/skills/overflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

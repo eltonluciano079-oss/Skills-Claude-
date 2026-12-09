@@ -1,0 +1,15 @@
+{
+ "id": "7a8838e4-c16d-46b3-bf1c-6b4fedf78297",
+ "name": "refui",
+ "namespace": "@SudoMaker/rEFui/refui",
+ "author": "SudoMaker",
+ "license": "apache-2.0",
+ "repo": "SudoMaker/rEFui",
+ "source_url": "https://github.com/SudoMaker/rEFui/tree/main/skills/refui",
+ "raw_url": "https://raw.githubusercontent.com/SudoMaker/rEFui/main/skills/refui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

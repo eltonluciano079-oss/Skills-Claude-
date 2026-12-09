@@ -1,0 +1,15 @@
+{
+ "id": "5ff1136a-810d-4ed9-884b-6ddba9cf5210",
+ "name": "Locating Plugin Source Code",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/plugin-source-locator",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/plugin-source-locator",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/plugin-source-locator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

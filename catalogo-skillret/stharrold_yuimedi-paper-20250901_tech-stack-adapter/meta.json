@@ -1,0 +1,15 @@
+{
+ "id": "e0619ae9-1271-401a-83f5-29448ebb0cdb",
+ "name": "tech-stack-adapter",
+ "namespace": "@stharrold/yuimedi-paper-20250901/tech-stack-adapter",
+ "author": "stharrold",
+ "license": "apache-2.0",
+ "repo": "stharrold/yuimedi-paper-20250901",
+ "source_url": "https://github.com/stharrold/yuimedi-paper-20250901/tree/main/.gemini/skills/tech-stack-adapter",
+ "raw_url": "https://raw.githubusercontent.com/stharrold/yuimedi-paper-20250901/main/.gemini/skills/tech-stack-adapter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

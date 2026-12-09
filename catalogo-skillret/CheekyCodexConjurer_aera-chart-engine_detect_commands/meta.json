@@ -1,0 +1,15 @@
+{
+ "id": "042ef19d-bdc2-492b-9787-71a2bcc7b9ca",
+ "name": "detect_commands",
+ "namespace": "@CheekyCodexConjurer/aera-chart-engine/detect_commands",
+ "author": "CheekyCodexConjurer",
+ "license": "mit",
+ "repo": "CheekyCodexConjurer/aera-chart-engine",
+ "source_url": "https://github.com/CheekyCodexConjurer/aera-chart-engine/tree/main/.codex/skills/detect_commands",
+ "raw_url": "https://raw.githubusercontent.com/CheekyCodexConjurer/aera-chart-engine/main/.codex/skills/detect_commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

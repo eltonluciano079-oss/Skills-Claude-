@@ -1,0 +1,15 @@
+{
+ "id": "b4b06f48-36ce-4a9f-905d-f84327749bbb",
+ "name": "project-development",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/project-development",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/project-development",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/project-development/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

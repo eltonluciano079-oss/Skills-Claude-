@@ -1,0 +1,15 @@
+{
+ "id": "306045dc-efd5-424e-aa60-9f5f62db63a5",
+ "name": "ring:dev-refactor",
+ "namespace": "@LerianStudio/ring/dev-refactor",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/dev-team/skills/dev-refactor",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/dev-team/skills/dev-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

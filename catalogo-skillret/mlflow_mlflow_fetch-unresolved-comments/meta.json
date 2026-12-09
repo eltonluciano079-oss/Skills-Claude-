@@ -1,0 +1,15 @@
+{
+ "id": "41fc63ff-14ef-4ef5-bbe9-4482a4508bed",
+ "name": "fetch-unresolved-comments",
+ "namespace": "@mlflow/mlflow/fetch-unresolved-comments",
+ "author": "mlflow",
+ "license": "apache-2.0",
+ "repo": "mlflow/mlflow",
+ "source_url": "https://github.com/mlflow/mlflow/tree/master/.claude/skills/fetch-unresolved-comments",
+ "raw_url": "https://raw.githubusercontent.com/mlflow/mlflow/master/.claude/skills/fetch-unresolved-comments/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

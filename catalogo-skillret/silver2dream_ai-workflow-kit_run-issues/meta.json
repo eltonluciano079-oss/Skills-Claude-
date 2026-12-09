@@ -1,0 +1,15 @@
+{
+ "id": "731894e1-9453-46f2-9698-2160d9bbc01f",
+ "name": "run-issues",
+ "namespace": "@silver2dream/ai-workflow-kit/run-issues",
+ "author": "silver2dream",
+ "license": "apache-2.0",
+ "repo": "silver2dream/ai-workflow-kit",
+ "source_url": "https://github.com/silver2dream/ai-workflow-kit/tree/main/.ai/skills/run-issues",
+ "raw_url": "https://raw.githubusercontent.com/silver2dream/ai-workflow-kit/main/.ai/skills/run-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

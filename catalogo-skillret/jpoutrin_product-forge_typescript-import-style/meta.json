@@ -1,0 +1,15 @@
+{
+ "id": "5957b9fc-b08c-4b14-a600-ff4d79de129e",
+ "name": "typescript-import-style",
+ "namespace": "@jpoutrin/product-forge/typescript-import-style",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/typescript-experts/skills/typescript-import-style",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/typescript-experts/skills/typescript-import-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

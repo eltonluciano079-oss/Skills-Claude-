@@ -1,0 +1,15 @@
+{
+ "id": "1a384fc6-0aec-4250-b093-ece239e975ed",
+ "name": "Next.js + FastAPI Full-Stack Expert",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/nextjs-fastapi-fullstack",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/.claude-custom/skills/nextjs-fastapi-fullstack",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/.claude-custom/skills/nextjs-fastapi-fullstack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

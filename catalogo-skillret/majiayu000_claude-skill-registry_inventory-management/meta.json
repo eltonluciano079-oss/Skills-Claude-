@@ -1,0 +1,15 @@
+{
+ "id": "e8ed87be-9626-46f2-8b20-124932b5e900",
+ "name": "inventory-management",
+ "namespace": "@majiayu000/claude-skill-registry/inventory-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/inventory-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/inventory-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "business_ops"
+}

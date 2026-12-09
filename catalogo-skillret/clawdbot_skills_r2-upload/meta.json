@@ -1,0 +1,15 @@
+{
+ "id": "e2af7b5f-e8d6-408d-b42c-c4ecb5c920bb",
+ "name": "Send Me My Files - R2 upload with short lived signed urls",
+ "namespace": "@clawdbot/skills/r2-upload",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/julianengel/r2-upload",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/julianengel/r2-upload/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

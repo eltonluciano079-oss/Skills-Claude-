@@ -1,0 +1,15 @@
+{
+ "id": "6399e726-5290-4384-9f17-69880696fd3f",
+ "name": "psql",
+ "namespace": "@dfujiwara/kindle_notes_reminder/psql",
+ "author": "dfujiwara",
+ "license": "mit",
+ "repo": "dfujiwara/kindle_notes_reminder",
+ "source_url": "https://github.com/dfujiwara/kindle_notes_reminder/tree/master/.claude/skills/psql",
+ "raw_url": "https://raw.githubusercontent.com/dfujiwara/kindle_notes_reminder/master/.claude/skills/psql/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

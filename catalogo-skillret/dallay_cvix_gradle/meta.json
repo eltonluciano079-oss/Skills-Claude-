@@ -1,0 +1,15 @@
+{
+ "id": "2db8642d-65a7-48d6-9432-7ba079dee6b5",
+ "name": "gradle",
+ "namespace": "@dallay/cvix/gradle",
+ "author": "dallay",
+ "license": "mit",
+ "repo": "dallay/cvix",
+ "source_url": "https://github.com/dallay/cvix/tree/main/.agents/skills/gradle",
+ "raw_url": "https://raw.githubusercontent.com/dallay/cvix/main/.agents/skills/gradle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

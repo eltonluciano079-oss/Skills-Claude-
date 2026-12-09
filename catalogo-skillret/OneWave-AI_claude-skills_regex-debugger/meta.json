@@ -1,0 +1,15 @@
+{
+ "id": "a7274825-78dd-432f-a297-4d786e0dd523",
+ "name": "regex-visual-debugger",
+ "namespace": "@OneWave-AI/claude-skills/regex-debugger",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/regex-debugger",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/regex-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9d6b211c-fac8-4843-a0a7-6e243050fe22",
+ "name": "technical-writer",
+ "namespace": "@erichowens/some_claude_skills/technical-writer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/technical-writer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/technical-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

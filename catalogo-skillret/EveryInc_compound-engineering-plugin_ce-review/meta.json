@@ -1,0 +1,15 @@
+{
+ "id": "e69956e6-120d-4f6e-b645-43a2b8611c55",
+ "name": "ce:review",
+ "namespace": "@EveryInc/compound-engineering-plugin/ce-review",
+ "author": "EveryInc",
+ "license": "mit",
+ "repo": "EveryInc/compound-engineering-plugin",
+ "source_url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/ce-review",
+ "raw_url": "https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/main/plugins/compound-engineering/skills/ce-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

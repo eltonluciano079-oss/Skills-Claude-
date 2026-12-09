@@ -1,0 +1,15 @@
+{
+ "id": "8159418c-55db-4ca8-9913-a2afba5e7091",
+ "name": "analyze-chat-export",
+ "namespace": "@majiayu000/claude-skill-registry/analyze-chat-export",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/analyze-chat-export",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/analyze-chat-export/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

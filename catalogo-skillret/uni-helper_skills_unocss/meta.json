@@ -1,0 +1,15 @@
+{
+ "id": "d9eb5015-d791-4229-a1aa-a593c2656cad",
+ "name": "unocss",
+ "namespace": "@uni-helper/skills/unocss",
+ "author": "uni-helper",
+ "license": "mit",
+ "repo": "uni-helper/skills",
+ "source_url": "https://github.com/uni-helper/skills/tree/main/skills/unocss",
+ "raw_url": "https://raw.githubusercontent.com/uni-helper/skills/main/skills/unocss/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

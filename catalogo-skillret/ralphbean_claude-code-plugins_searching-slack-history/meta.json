@@ -1,0 +1,15 @@
+{
+ "id": "a950eba4-6f1e-4a13-ba64-c28444aa793b",
+ "name": "searching-slack-history",
+ "namespace": "@ralphbean/claude-code-plugins/searching-slack-history",
+ "author": "ralphbean",
+ "license": "mit",
+ "repo": "ralphbean/claude-code-plugins",
+ "source_url": "https://github.com/ralphbean/claude-code-plugins/tree/main/plugins/searching-slack-history/skills/searching-slack-history",
+ "raw_url": "https://raw.githubusercontent.com/ralphbean/claude-code-plugins/main/plugins/searching-slack-history/skills/searching-slack-history/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

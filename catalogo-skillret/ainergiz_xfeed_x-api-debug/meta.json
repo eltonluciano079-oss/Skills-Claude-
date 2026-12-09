@@ -1,0 +1,15 @@
+{
+ "id": "298f14e9-61c5-47a7-a9a9-baab184405f9",
+ "name": "x-api-debug",
+ "namespace": "@ainergiz/xfeed/x-api-debug",
+ "author": "ainergiz",
+ "license": "mit",
+ "repo": "ainergiz/xfeed",
+ "source_url": "https://github.com/ainergiz/xfeed/tree/main/.claude/skills/x-api-debug",
+ "raw_url": "https://raw.githubusercontent.com/ainergiz/xfeed/main/.claude/skills/x-api-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

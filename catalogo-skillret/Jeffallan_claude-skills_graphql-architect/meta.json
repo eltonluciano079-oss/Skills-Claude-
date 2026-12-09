@@ -1,0 +1,15 @@
+{
+ "id": "69b5fcf5-53f2-4e10-8288-e8d6d093a855",
+ "name": "graphql-architect",
+ "namespace": "@Jeffallan/claude-skills/graphql-architect",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/graphql-architect",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/graphql-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

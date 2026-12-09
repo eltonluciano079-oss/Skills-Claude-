@@ -1,0 +1,15 @@
+{
+ "id": "527047d4-4c98-4c4e-8bdf-c821b4c5cdd1",
+ "name": "quick-screen",
+ "namespace": "@majiayu000/claude-skill-registry/quick-screen",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/quick-screen",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/quick-screen/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

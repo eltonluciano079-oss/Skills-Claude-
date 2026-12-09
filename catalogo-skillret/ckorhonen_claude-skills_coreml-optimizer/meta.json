@@ -1,0 +1,15 @@
+{
+ "id": "7e6d444e-cb0a-4ec9-a960-8a1b0431a0b8",
+ "name": "coreml-optimizer",
+ "namespace": "@ckorhonen/claude-skills/coreml-optimizer",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/coreml-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/coreml-optimizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

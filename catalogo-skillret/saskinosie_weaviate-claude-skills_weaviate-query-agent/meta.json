@@ -1,0 +1,15 @@
+{
+ "id": "2da7eac6-7697-4c09-a32a-9b17a2114d76",
+ "name": "weaviate-query-agent",
+ "namespace": "@saskinosie/weaviate-claude-skills/weaviate-query-agent",
+ "author": "saskinosie",
+ "license": "mit",
+ "repo": "saskinosie/weaviate-claude-skills",
+ "source_url": "https://github.com/saskinosie/weaviate-claude-skills/tree/main/weaviate-query-agent",
+ "raw_url": "https://raw.githubusercontent.com/saskinosie/weaviate-claude-skills/main/weaviate-query-agent/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

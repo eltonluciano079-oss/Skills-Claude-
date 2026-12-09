@@ -1,0 +1,15 @@
+{
+ "id": "d3b29047-5627-4522-9081-f36ae8c681dc",
+ "name": "Line Execution Checker",
+ "namespace": "@thomasdullien/ffmpeg-patch-analysis-claude/line-execution-checker",
+ "author": "thomasdullien",
+ "license": "apache-2.0",
+ "repo": "thomasdullien/ffmpeg-patch-analysis-claude",
+ "source_url": "https://github.com/thomasdullien/ffmpeg-patch-analysis-claude/tree/main/line-execution-checker",
+ "raw_url": "https://raw.githubusercontent.com/thomasdullien/ffmpeg-patch-analysis-claude/main/line-execution-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "855bf5d0-e4c6-4bb5-bc88-55e8f3fa4766",
+ "name": "codex-monitor",
+ "namespace": "@clawdbot/skills/codex-monitor",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/odrobnik/codex-monitor",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/odrobnik/codex-monitor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "decb6346-c12d-41fd-822d-ff07712a375e",
+ "name": "workers",
+ "namespace": "@schmug/karkinos/workers",
+ "author": "schmug",
+ "license": "mit",
+ "repo": "schmug/karkinos",
+ "source_url": "https://github.com/schmug/karkinos/tree/main/src/karkinos/data/skills/workers",
+ "raw_url": "https://raw.githubusercontent.com/schmug/karkinos/main/src/karkinos/data/skills/workers/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

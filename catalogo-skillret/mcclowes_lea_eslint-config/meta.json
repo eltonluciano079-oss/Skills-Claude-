@@ -1,0 +1,15 @@
+{
+ "id": "8bb5c1a7-9ef7-4de5-934f-910fea1aed25",
+ "name": "eslint-config",
+ "namespace": "@mcclowes/lea/eslint-config",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/lea",
+ "source_url": "https://github.com/mcclowes/lea/tree/main/.claude/skills/eslint-config",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/lea/main/.claude/skills/eslint-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

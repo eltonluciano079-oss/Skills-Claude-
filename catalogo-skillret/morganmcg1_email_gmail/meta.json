@@ -1,0 +1,15 @@
+{
+ "id": "dfdda588-e208-4d81-8ad3-3b87b57d7323",
+ "name": "gmail",
+ "namespace": "@morganmcg1/email/gmail",
+ "author": "morganmcg1",
+ "license": "apache-2.0",
+ "repo": "morganmcg1/email",
+ "source_url": "https://github.com/morganmcg1/email/tree/main/skills/gmail",
+ "raw_url": "https://raw.githubusercontent.com/morganmcg1/email/main/skills/gmail/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

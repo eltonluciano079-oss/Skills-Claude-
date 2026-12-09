@@ -1,0 +1,15 @@
+{
+ "id": "f946c061-c69b-4028-bf8e-9ca0c1f04620",
+ "name": "flashcard-generator",
+ "namespace": "@OneWave-AI/claude-skills/flashcard-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/flashcard-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/flashcard-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

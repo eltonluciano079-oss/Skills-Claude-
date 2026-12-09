@@ -1,0 +1,15 @@
+{
+ "id": "5c885088-b4eb-4028-bfe0-34b0c9efd11f",
+ "name": "fetching-prices",
+ "namespace": "@cv/pinance/fetching-prices",
+ "author": "cv",
+ "license": "mit",
+ "repo": "cv/pinance",
+ "source_url": "https://github.com/cv/pinance/tree/main/.pi/skills/fetching-prices",
+ "raw_url": "https://raw.githubusercontent.com/cv/pinance/main/.pi/skills/fetching-prices/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

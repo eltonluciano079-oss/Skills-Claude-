@@ -1,0 +1,15 @@
+{
+ "id": "98772ac0-7a56-413a-bc00-9799a868eb9f",
+ "name": "plan-explorer",
+ "namespace": "@ddobrin/gemini-plan-commands/plan-explorer",
+ "author": "ddobrin",
+ "license": "apache-2.0",
+ "repo": "ddobrin/gemini-plan-commands",
+ "source_url": "https://github.com/ddobrin/gemini-plan-commands/tree/main/skills/plan-explorer",
+ "raw_url": "https://raw.githubusercontent.com/ddobrin/gemini-plan-commands/main/skills/plan-explorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "73a8dda3-ea17-4c16-9ac1-a83c11f2d4e9",
+ "name": "swift-diagnostics",
+ "namespace": "@johnrogers/claude-swift-engineering/swift-diagnostics",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/swift-diagnostics",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/swift-diagnostics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ecf919a8-a99a-49d1-9991-fe9ecc68a037",
+ "name": "ears-prd",
+ "namespace": "@majiayu000/claude-skill-registry/ears-prd",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/ears-prd",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/ears-prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

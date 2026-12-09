@@ -1,0 +1,15 @@
+{
+ "id": "59f0e6b8-e8fc-4290-b1b1-41b47a13f496",
+ "name": "image",
+ "namespace": "@flight505/nano-banana/image",
+ "author": "flight505",
+ "license": "mit",
+ "repo": "flight505/nano-banana",
+ "source_url": "https://github.com/flight505/nano-banana/tree/main/skills/image",
+ "raw_url": "https://raw.githubusercontent.com/flight505/nano-banana/main/skills/image/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

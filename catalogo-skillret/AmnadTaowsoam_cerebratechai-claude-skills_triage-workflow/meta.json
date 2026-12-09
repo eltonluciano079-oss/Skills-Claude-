@@ -1,0 +1,15 @@
+{
+ "id": "c8cf2821-5874-40d0-b882-5aaa23992a68",
+ "name": "Triage Workflow",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/triage-workflow",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/41-incident-management/triage-workflow",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/41-incident-management/triage-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "devops_infra"
+}

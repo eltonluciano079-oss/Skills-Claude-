@@ -1,0 +1,15 @@
+{
+ "id": "55c3a463-873a-4963-a0d8-199f0bd00bc0",
+ "name": "pr-threshold",
+ "namespace": "@WellApp-ai/Well/pr-threshold",
+ "author": "WellApp-ai",
+ "license": "mit",
+ "repo": "WellApp-ai/Well",
+ "source_url": "https://github.com/WellApp-ai/Well/tree/main/cursor-rules/skills/pr-threshold",
+ "raw_url": "https://raw.githubusercontent.com/WellApp-ai/Well/main/cursor-rules/skills/pr-threshold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

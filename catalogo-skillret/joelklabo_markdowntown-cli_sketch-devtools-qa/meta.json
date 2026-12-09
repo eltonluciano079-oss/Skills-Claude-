@@ -1,0 +1,15 @@
+{
+ "id": "e4714ec6-fd4b-4e5c-a5fd-a9a139e1b06b",
+ "name": "sketch-devtools-qa",
+ "namespace": "@joelklabo/markdowntown-cli/sketch-devtools-qa",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/sketch-devtools-qa",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/sketch-devtools-qa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

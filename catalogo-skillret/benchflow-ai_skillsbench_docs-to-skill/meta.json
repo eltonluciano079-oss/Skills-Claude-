@@ -1,0 +1,15 @@
+{
+ "id": "5d9d30d9-a48f-4e42-81ea-087345fb626f",
+ "name": "auto-skill-generator",
+ "namespace": "@benchflow-ai/skillsbench/docs-to-skill",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/.claude/skills/docs-to-skill",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/.claude/skills/docs-to-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

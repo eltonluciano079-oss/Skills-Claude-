@@ -1,0 +1,15 @@
+{
+ "id": "48c22131-9a4b-458b-afcf-7d0cb59a9ced",
+ "name": "readme-generator",
+ "namespace": "@MCDxAI/minecraft-dev-mcp/readme-generator",
+ "author": "MCDxAI",
+ "license": "mit",
+ "repo": "MCDxAI/minecraft-dev-mcp",
+ "source_url": "https://github.com/MCDxAI/minecraft-dev-mcp/tree/main/.claude/skills/readme-generator",
+ "raw_url": "https://raw.githubusercontent.com/MCDxAI/minecraft-dev-mcp/main/.claude/skills/readme-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

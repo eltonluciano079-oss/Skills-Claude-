@@ -1,0 +1,15 @@
+{
+ "id": "f949ef7c-1ffc-46b5-8876-8359bb27ec29",
+ "name": "bookmark-processor",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/bookmark-processor",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/bookmark-processor",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/bookmark-processor/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

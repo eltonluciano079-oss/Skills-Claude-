@@ -1,0 +1,15 @@
+{
+ "id": "efb29bfd-ef0b-4081-bdf1-b1d55baaa028",
+ "name": "create-pr",
+ "namespace": "@davila7/claude-code-templates/create-pr",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/sentry/create-pr",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/sentry/create-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

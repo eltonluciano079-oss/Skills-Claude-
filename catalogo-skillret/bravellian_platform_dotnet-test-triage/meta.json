@@ -1,0 +1,15 @@
+{
+ "id": "272e0e3c-5e0c-4834-9596-bd7f3e87d3a6",
+ "name": "dotnet-test-triage",
+ "namespace": "@bravellian/platform/dotnet-test-triage",
+ "author": "bravellian",
+ "license": "apache-2.0",
+ "repo": "bravellian/platform",
+ "source_url": "https://github.com/bravellian/platform/tree/main/.codex/skills/dotnet-test-triage",
+ "raw_url": "https://raw.githubusercontent.com/bravellian/platform/main/.codex/skills/dotnet-test-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

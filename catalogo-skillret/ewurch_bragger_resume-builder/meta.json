@@ -1,0 +1,15 @@
+{
+ "id": "74f32c35-3387-42e9-b0de-13bdf3452c25",
+ "name": "resume-builder",
+ "namespace": "@ewurch/bragger/resume-builder",
+ "author": "ewurch",
+ "license": "mit",
+ "repo": "ewurch/bragger",
+ "source_url": "https://github.com/ewurch/bragger/tree/main/templates/skills/resume-builder",
+ "raw_url": "https://raw.githubusercontent.com/ewurch/bragger/main/templates/skills/resume-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

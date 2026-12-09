@@ -1,0 +1,15 @@
+{
+ "id": "bd45ea06-26ed-4440-87d4-6af157d54302",
+ "name": "Skill Validator",
+ "namespace": "@daffy0208/ai-dev-standards/skill-validator",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/skill-validator",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/skill-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d5c58034-bc8a-46d9-aaab-b6368891c449",
+ "name": "data-engineer",
+ "namespace": "@daffy0208/ai-dev-standards/data-engineer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/data-engineer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/data-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

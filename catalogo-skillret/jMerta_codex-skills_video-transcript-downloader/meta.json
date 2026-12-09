@@ -1,0 +1,15 @@
+{
+ "id": "69d4b61b-b208-46a8-ba21-883e4421c3a3",
+ "name": "video-transcript-downloader",
+ "namespace": "@jMerta/codex-skills/video-transcript-downloader",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/video-transcript-downloader",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/video-transcript-downloader/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

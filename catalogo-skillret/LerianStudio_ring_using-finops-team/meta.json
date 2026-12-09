@@ -1,0 +1,15 @@
+{
+ "id": "9bbec4ac-993a-4263-b1c6-f4a44cd1cf67",
+ "name": "ring:using-finops-team",
+ "namespace": "@LerianStudio/ring/using-finops-team",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/finops-team/skills/using-finops-team",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/finops-team/skills/using-finops-team/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

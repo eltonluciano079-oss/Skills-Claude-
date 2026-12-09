@@ -1,0 +1,15 @@
+{
+ "id": "21d24152-a1d2-4296-80a9-f99b457ed300",
+ "name": "implementation-approach",
+ "namespace": "@shinpr/claude-code-workflows/implementation-approach",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/implementation-approach",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/implementation-approach/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

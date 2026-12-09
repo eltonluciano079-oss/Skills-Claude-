@@ -1,0 +1,15 @@
+{
+ "id": "e5d15cff-17fb-46c2-bd5e-7ec4eb98a481",
+ "name": "video-toolkit",
+ "namespace": "@emdashcodes/claude-code-plugins/video-toolkit",
+ "author": "emdashcodes",
+ "license": "mit",
+ "repo": "emdashcodes/claude-code-plugins",
+ "source_url": "https://github.com/emdashcodes/claude-code-plugins/tree/trunk/plugins/video-toolkit/skills/video-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/emdashcodes/claude-code-plugins/trunk/plugins/video-toolkit/skills/video-toolkit/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

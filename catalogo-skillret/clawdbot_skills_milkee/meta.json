@@ -1,0 +1,15 @@
+{
+ "id": "afee7d00-cb61-4b7d-836a-1d95a28bfd43",
+ "name": "milkee",
+ "namespace": "@clawdbot/skills/milkee",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/xenofex7/milkee",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/xenofex7/milkee/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

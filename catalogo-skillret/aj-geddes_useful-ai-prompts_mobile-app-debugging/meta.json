@@ -1,0 +1,15 @@
+{
+ "id": "0968113e-275b-400e-801d-48739d7547c4",
+ "name": "mobile-app-debugging",
+ "namespace": "@aj-geddes/useful-ai-prompts/mobile-app-debugging",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/mobile-app-debugging",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/mobile-app-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

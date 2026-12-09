@@ -1,0 +1,15 @@
+{
+ "id": "6e0d34d0-5762-4cbb-b063-f9cf489f487c",
+ "name": "legal-compliance",
+ "namespace": "@travisjneuman/.claude/legal-compliance",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/legal-compliance",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/legal-compliance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

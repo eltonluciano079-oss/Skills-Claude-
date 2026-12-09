@@ -1,0 +1,15 @@
+{
+ "id": "342391c7-1fa8-4211-bd58-aa10898893ef",
+ "name": "invoice-ui-components",
+ "namespace": "@majiayu000/claude-skill-registry/invoice-ui-components",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/invoice-ui-components",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/invoice-ui-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

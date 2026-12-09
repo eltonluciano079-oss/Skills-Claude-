@@ -1,0 +1,15 @@
+{
+ "id": "5a32d1f0-3cfb-4cec-94dd-a373b7b7858e",
+ "name": "curriculum-planner",
+ "namespace": "@zenbase-ai/code-voyager/curriculum-planner",
+ "author": "zenbase-ai",
+ "license": "mit",
+ "repo": "zenbase-ai/code-voyager",
+ "source_url": "https://github.com/zenbase-ai/code-voyager/tree/main/.claude/skills/curriculum-planner",
+ "raw_url": "https://raw.githubusercontent.com/zenbase-ai/code-voyager/main/.claude/skills/curriculum-planner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

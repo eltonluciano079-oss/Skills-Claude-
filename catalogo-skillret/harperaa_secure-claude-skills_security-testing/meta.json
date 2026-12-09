@@ -1,0 +1,15 @@
+{
+ "id": "9c8e8382-8593-4a5b-8a94-c7a557b8ee40",
+ "name": "security-testing-verification",
+ "namespace": "@harperaa/secure-claude-skills/security-testing",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-testing",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "security"
+}

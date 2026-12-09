@@ -1,0 +1,15 @@
+{
+ "id": "43d17759-9de6-4cf9-ada0-72171baf4951",
+ "name": "agent-comms",
+ "namespace": "@buddyh/claude-code-skills/agent-comms",
+ "author": "buddyh",
+ "license": "mit",
+ "repo": "buddyh/claude-code-skills",
+ "source_url": "https://github.com/buddyh/claude-code-skills/tree/main/agent-comms",
+ "raw_url": "https://raw.githubusercontent.com/buddyh/claude-code-skills/main/agent-comms/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

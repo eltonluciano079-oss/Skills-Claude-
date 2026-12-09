@@ -1,0 +1,15 @@
+{
+ "id": "ab95b73c-91e0-40e2-b365-140db07c3f7e",
+ "name": "postgresql",
+ "namespace": "@rmyndharis/antigravity-skills/postgresql",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/postgresql",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/postgresql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

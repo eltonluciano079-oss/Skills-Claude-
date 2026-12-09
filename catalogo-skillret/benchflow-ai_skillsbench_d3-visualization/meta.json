@@ -1,0 +1,15 @@
+{
+ "id": "d727b6fa-8fac-48d8-88c9-b99050353b39",
+ "name": "d3js-visualization",
+ "namespace": "@benchflow-ai/skillsbench/d3-visualization",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/data-to-d3/environment/skills/d3-visualization",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/data-to-d3/environment/skills/d3-visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

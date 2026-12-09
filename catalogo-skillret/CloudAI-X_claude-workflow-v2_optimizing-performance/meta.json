@@ -1,0 +1,15 @@
+{
+ "id": "c7b1d415-4687-4b3b-a4b5-700ceb8986de",
+ "name": "optimizing-performance",
+ "namespace": "@CloudAI-X/claude-workflow-v2/optimizing-performance",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/optimizing-performance",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/optimizing-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

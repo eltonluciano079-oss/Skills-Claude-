@@ -1,0 +1,15 @@
+{
+ "id": "2d42a27f-1105-4799-b251-2bad16896840",
+ "name": "code-minimization",
+ "namespace": "@majiayu000/claude-skill-registry/code-minimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/code-minimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/code-minimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

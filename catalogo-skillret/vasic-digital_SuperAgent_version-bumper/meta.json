@@ -1,0 +1,15 @@
+{
+ "id": "a97a3483-1189-4ba7-9b1e-2b5f9708caf4",
+ "name": "version-bumper",
+ "namespace": "@vasic-digital/SuperAgent/version-bumper",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/examples/jeremy-plugin-tool/version-bumper",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/examples/jeremy-plugin-tool/version-bumper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

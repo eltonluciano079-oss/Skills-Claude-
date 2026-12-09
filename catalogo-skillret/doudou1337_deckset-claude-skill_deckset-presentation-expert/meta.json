@@ -1,0 +1,15 @@
+{
+ "id": "2e08c232-8fd8-46e0-a63b-83787ddd6df0",
+ "name": "deckset-presentation-expert",
+ "namespace": "@doudou1337/deckset-claude-skill/deckset-presentation-expert",
+ "author": "doudou1337",
+ "license": "mit",
+ "repo": "doudou1337/deckset-claude-skill",
+ "source_url": "https://github.com/doudou1337/deckset-claude-skill/tree/main/skills/deckset-presentation-expert",
+ "raw_url": "https://raw.githubusercontent.com/doudou1337/deckset-claude-skill/main/skills/deckset-presentation-expert/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

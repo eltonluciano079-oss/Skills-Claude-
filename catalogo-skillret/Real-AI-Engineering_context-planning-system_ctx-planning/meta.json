@@ -1,0 +1,15 @@
+{
+ "id": "7e3442ad-8696-484a-947e-26e92fa9aa70",
+ "name": "ctx-planning",
+ "namespace": "@Real-AI-Engineering/context-planning-system/ctx-planning",
+ "author": "Real-AI-Engineering",
+ "license": "mit",
+ "repo": "Real-AI-Engineering/context-planning-system",
+ "source_url": "https://github.com/Real-AI-Engineering/context-planning-system/tree/main/.claude/skills/ctx-planning",
+ "raw_url": "https://raw.githubusercontent.com/Real-AI-Engineering/context-planning-system/main/.claude/skills/ctx-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cba255e7-4c31-4b03-b82e-0954259ba991",
+ "name": "ruby-testing",
+ "namespace": "@majiayu000/claude-skill-registry/ruby-testing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/ruby-testing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/ruby-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

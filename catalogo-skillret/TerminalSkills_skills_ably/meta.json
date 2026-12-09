@@ -1,0 +1,15 @@
+{
+ "id": "1eb67820-e287-49c0-b8b2-a2b711888f37",
+ "name": "ably",
+ "namespace": "@TerminalSkills/skills/ably",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ably",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ably/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

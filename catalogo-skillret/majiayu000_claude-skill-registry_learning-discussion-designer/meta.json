@@ -1,0 +1,15 @@
+{
+ "id": "5b8fea98-9fab-497e-9bb9-b405496f0d3b",
+ "name": "learning-discussion-designer",
+ "namespace": "@majiayu000/claude-skill-registry/learning-discussion-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/learning-discussion-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/learning-discussion-designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

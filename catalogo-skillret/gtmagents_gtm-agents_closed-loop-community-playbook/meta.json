@@ -1,0 +1,15 @@
+{
+ "id": "b5ac056e-b010-483d-9172-05e6e8b18738",
+ "name": "closed-loop-community-playbook",
+ "namespace": "@gtmagents/gtm-agents/closed-loop-community-playbook",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/community-building/skills/closed-loop-community-playbook",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/community-building/skills/closed-loop-community-playbook/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

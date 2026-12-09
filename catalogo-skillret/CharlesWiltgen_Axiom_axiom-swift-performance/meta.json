@@ -1,0 +1,15 @@
+{
+ "id": "5dd0f73e-9c51-46dc-8eec-29a4627ec35a",
+ "name": "axiom-swift-performance",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swift-performance",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swift-performance",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swift-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "mobile"
+}

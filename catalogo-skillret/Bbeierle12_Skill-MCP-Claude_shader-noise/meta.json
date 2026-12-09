@@ -1,0 +1,15 @@
+{
+ "id": "907ad8ed-d00b-4493-aed9-eaf02427a83f",
+ "name": "shader-noise",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/shader-noise",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/shader-noise",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/shader-noise/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

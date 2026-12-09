@@ -1,0 +1,15 @@
+{
+ "id": "0f80de04-1174-4b84-a3e5-af6dabb334ff",
+ "name": "youtube-downloader",
+ "namespace": "@jackspace/ClaudeSkillz/youtube-downloader",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/youtube-downloader",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/youtube-downloader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

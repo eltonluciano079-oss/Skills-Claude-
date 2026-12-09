@@ -1,0 +1,15 @@
+{
+ "id": "080656b1-b5cf-4e67-987e-839a0a871e12",
+ "name": "pinpoint-testing",
+ "namespace": "@timothyfroehlich/PinPoint-SkillEval/pinpoint-testing",
+ "author": "timothyfroehlich",
+ "license": "apache-2.0",
+ "repo": "timothyfroehlich/PinPoint-SkillEval",
+ "source_url": "https://github.com/timothyfroehlich/PinPoint-SkillEval/tree/main/.claude/skills/pinpoint-testing",
+ "raw_url": "https://raw.githubusercontent.com/timothyfroehlich/PinPoint-SkillEval/main/.claude/skills/pinpoint-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

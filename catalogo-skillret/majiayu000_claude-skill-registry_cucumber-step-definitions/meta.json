@@ -1,0 +1,15 @@
+{
+ "id": "72708dd9-9a89-43b0-a71b-22e0ff3a988a",
+ "name": "cucumber-step-definitions",
+ "namespace": "@majiayu000/claude-skill-registry/cucumber-step-definitions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/cucumber-step-definitions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/cucumber-step-definitions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

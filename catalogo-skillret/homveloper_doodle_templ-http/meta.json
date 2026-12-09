@@ -1,0 +1,15 @@
+{
+ "id": "13d70268-64d7-4fa9-adbc-a00e5262abb4",
+ "name": "templ-http",
+ "namespace": "@homveloper/doodle/templ-http",
+ "author": "homveloper",
+ "license": "mit",
+ "repo": "homveloper/doodle",
+ "source_url": "https://github.com/homveloper/doodle/tree/main/.claude/skills/templ-skills/templ-http",
+ "raw_url": "https://raw.githubusercontent.com/homveloper/doodle/main/.claude/skills/templ-skills/templ-http/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

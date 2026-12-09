@@ -1,0 +1,15 @@
+{
+ "id": "96b6b8cc-e682-49a3-a22b-e7d5cd8f7876",
+ "name": "remote-mcp",
+ "namespace": "@mediar-ai/terminator/skill.md",
+ "author": "mediar-ai",
+ "license": "mit",
+ "repo": "mediar-ai/terminator",
+ "source_url": "https://github.com/mediar-ai/terminator/tree/main/.claude/skills/remote-mcp/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/mediar-ai/terminator/main/.claude/skills/remote-mcp/skill.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

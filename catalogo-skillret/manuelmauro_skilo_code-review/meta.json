@@ -1,0 +1,15 @@
+{
+ "id": "57e52f87-25f1-4020-ba88-081b6f9e4ca2",
+ "name": "code-review",
+ "namespace": "@manuelmauro/skilo/code-review",
+ "author": "manuelmauro",
+ "license": "apache-2.0",
+ "repo": "manuelmauro/skilo",
+ "source_url": "https://github.com/manuelmauro/skilo/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/manuelmauro/skilo/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

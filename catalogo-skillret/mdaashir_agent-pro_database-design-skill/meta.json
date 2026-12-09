@@ -1,0 +1,15 @@
+{
+ "id": "ef65d0e3-730c-4491-b915-27840f7176c7",
+ "name": "database-design",
+ "namespace": "@mdaashir/agent-pro/database-design-skill",
+ "author": "mdaashir",
+ "license": "mit",
+ "repo": "mdaashir/agent-pro",
+ "source_url": "https://github.com/mdaashir/agent-pro/tree/main/resources/skills-collection/database-design-skill",
+ "raw_url": "https://raw.githubusercontent.com/mdaashir/agent-pro/main/resources/skills-collection/database-design-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

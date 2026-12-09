@@ -1,0 +1,15 @@
+{
+ "id": "03f967b2-faef-497a-bc05-478ff7eaa71d",
+ "name": "get-started",
+ "namespace": "@keboola/ai-kit/get-started",
+ "author": "keboola",
+ "license": "mit",
+ "repo": "keboola/ai-kit",
+ "source_url": "https://github.com/keboola/ai-kit/tree/main/plugins/component-developer/skills/get-started",
+ "raw_url": "https://raw.githubusercontent.com/keboola/ai-kit/main/plugins/component-developer/skills/get-started/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

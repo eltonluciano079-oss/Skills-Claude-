@@ -1,0 +1,15 @@
+{
+ "id": "a283a4b9-6371-47a0-9ee3-ef79441750c5",
+ "name": "Container Security",
+ "namespace": "@majiayu000/claude-skill-registry/container-security",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/container-security",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/container-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

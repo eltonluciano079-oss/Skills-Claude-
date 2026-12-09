@@ -1,0 +1,15 @@
+{
+ "id": "ef75a84c-06fc-43f6-b3f0-ebe6b25ec832",
+ "name": "skoll",
+ "namespace": "@majiayu000/claude-skill-registry/skoll",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/skoll",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/skoll/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

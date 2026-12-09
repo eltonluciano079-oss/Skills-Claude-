@@ -1,0 +1,15 @@
+{
+ "id": "91dd1778-e802-4932-8cd2-dfc669ba8f46",
+ "name": "consensus",
+ "namespace": "@plurigrid/asi/consensus",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/consensus",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/consensus/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "166a37f9-9338-4ac4-94ed-8c5a3c77be05",
+ "name": "invariant-set",
+ "namespace": "@plurigrid/asi/invariant-set",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/invariant-set",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/invariant-set/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

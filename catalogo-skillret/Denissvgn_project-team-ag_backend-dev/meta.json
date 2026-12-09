@@ -1,0 +1,15 @@
+{
+ "id": "2c5bcd72-6cfc-4373-95e9-847a3cc05cb9",
+ "name": "backend-dev",
+ "namespace": "@Denissvgn/project-team-ag/backend-dev",
+ "author": "Denissvgn",
+ "license": "mit",
+ "repo": "Denissvgn/project-team-ag",
+ "source_url": "https://github.com/Denissvgn/project-team-ag/tree/main/.agent/skills/backend-dev",
+ "raw_url": "https://raw.githubusercontent.com/Denissvgn/project-team-ag/main/.agent/skills/backend-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

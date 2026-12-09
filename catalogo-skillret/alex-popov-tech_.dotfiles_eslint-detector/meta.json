@@ -1,0 +1,15 @@
+{
+ "id": "85a85e6e-7453-44f5-a7a9-cf8b91e1af2b",
+ "name": "eslint-detector",
+ "namespace": "@alex-popov-tech/.dotfiles/eslint-detector",
+ "author": "alex-popov-tech",
+ "license": "mit",
+ "repo": "alex-popov-tech/.dotfiles",
+ "source_url": "https://github.com/alex-popov-tech/.dotfiles/tree/master/claude/.claude/skills/eslint-detector",
+ "raw_url": "https://raw.githubusercontent.com/alex-popov-tech/.dotfiles/master/claude/.claude/skills/eslint-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

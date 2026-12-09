@@ -1,0 +1,15 @@
+{
+ "id": "e76b0346-a08a-43a8-91ce-b701270ccb47",
+ "name": "AI Inference & Model Serving",
+ "namespace": "@FlexNetOS/ripple-env/inference",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/inference",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/inference/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

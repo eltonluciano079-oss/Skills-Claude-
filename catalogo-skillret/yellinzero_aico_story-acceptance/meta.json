@@ -1,0 +1,15 @@
+{
+ "id": "30f32a0a-2992-423c-964a-224ddba287e5",
+ "name": "aico-pm-story-acceptance",
+ "namespace": "@yellinzero/aico/story-acceptance",
+ "author": "yellinzero",
+ "license": "apache-2.0",
+ "repo": "yellinzero/aico",
+ "source_url": "https://github.com/yellinzero/aico/tree/main/employees/pm/skills/story-acceptance",
+ "raw_url": "https://raw.githubusercontent.com/yellinzero/aico/main/employees/pm/skills/story-acceptance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

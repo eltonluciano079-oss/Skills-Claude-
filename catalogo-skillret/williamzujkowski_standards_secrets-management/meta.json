@@ -1,0 +1,15 @@
+{
+ "id": "c9f9db32-8b51-48bd-bf97-45461330b060",
+ "name": "secrets-management",
+ "namespace": "@williamzujkowski/standards/secrets-management",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/security/secrets-management",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/security/secrets-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

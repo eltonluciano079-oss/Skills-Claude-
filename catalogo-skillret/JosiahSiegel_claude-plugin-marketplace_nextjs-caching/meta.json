@@ -1,0 +1,15 @@
+{
+ "id": "5a8bc17e-39cf-4ffc-941a-78d7b9ae6323",
+ "name": "nextjs-caching",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/nextjs-caching",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/nextjs-master/skills/nextjs-caching",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/nextjs-master/skills/nextjs-caching/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

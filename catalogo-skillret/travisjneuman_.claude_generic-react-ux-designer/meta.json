@@ -1,0 +1,15 @@
+{
+ "id": "5339f0ce-f33c-4537-bcff-2ccb898bd032",
+ "name": "generic-react-ux-designer",
+ "namespace": "@travisjneuman/.claude/generic-react-ux-designer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-react-ux-designer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-react-ux-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

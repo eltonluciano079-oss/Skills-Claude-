@@ -1,0 +1,15 @@
+{
+ "id": "2541574b-ae42-4662-9d9f-202fd1678ba6",
+ "name": "Query Optimization",
+ "namespace": "@cyperx84/claude-code-plugin-examples/query-optimization",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/04-real-world/database-plugin/skills/query-optimization",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/04-real-world/database-plugin/skills/query-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

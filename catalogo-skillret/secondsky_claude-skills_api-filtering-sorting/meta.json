@@ -1,0 +1,15 @@
+{
+ "id": "632fe47f-c439-4faf-8e7e-060fbc40a4cd",
+ "name": "api-filtering-sorting",
+ "namespace": "@secondsky/claude-skills/api-filtering-sorting",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-filtering-sorting/skills/api-filtering-sorting",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-filtering-sorting/skills/api-filtering-sorting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

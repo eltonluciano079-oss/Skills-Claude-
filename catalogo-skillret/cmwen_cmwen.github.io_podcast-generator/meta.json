@@ -1,0 +1,15 @@
+{
+ "id": "dedaf781-92d9-4b32-889e-8d8fb71612c8",
+ "name": "podcast-generator",
+ "namespace": "@cmwen/cmwen.github.io/podcast-generator",
+ "author": "cmwen",
+ "license": "mit",
+ "repo": "cmwen/cmwen.github.io",
+ "source_url": "https://github.com/cmwen/cmwen.github.io/tree/main/.github/skills/podcast-generator",
+ "raw_url": "https://raw.githubusercontent.com/cmwen/cmwen.github.io/main/.github/skills/podcast-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

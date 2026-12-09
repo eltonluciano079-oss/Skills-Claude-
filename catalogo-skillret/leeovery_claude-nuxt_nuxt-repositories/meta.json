@@ -1,0 +1,15 @@
+{
+ "id": "6d212edf-01ee-4b75-9e47-03c312218820",
+ "name": "nuxt-repositories",
+ "namespace": "@leeovery/claude-nuxt/nuxt-repositories",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-nuxt",
+ "source_url": "https://github.com/leeovery/claude-nuxt/tree/main/skills/nuxt-repositories",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-nuxt/main/skills/nuxt-repositories/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

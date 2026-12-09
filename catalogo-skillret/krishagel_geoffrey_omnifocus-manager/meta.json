@@ -1,0 +1,15 @@
+{
+ "id": "6cfadaf1-d89e-437d-b7f8-dd295b7ad668",
+ "name": "omnifocus-manager",
+ "namespace": "@krishagel/geoffrey/omnifocus-manager",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/omnifocus-manager",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/omnifocus-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

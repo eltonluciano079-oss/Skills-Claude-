@@ -1,0 +1,15 @@
+{
+ "id": "a5089f83-243e-44a6-ab71-9319f60b2ba5",
+ "name": "integration-testing",
+ "namespace": "@williamzujkowski/standards/integration-testing",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/testing/integration-testing",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/testing/integration-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

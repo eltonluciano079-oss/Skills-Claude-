@@ -1,0 +1,15 @@
+{
+ "id": "91b9c3e7-cad0-4145-af22-4c7420f5d6be",
+ "name": "competenties",
+ "namespace": "@majiayu000/claude-skill-registry/competenties",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/competenties",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/competenties/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

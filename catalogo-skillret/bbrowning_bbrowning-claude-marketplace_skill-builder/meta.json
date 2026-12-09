@@ -1,0 +1,15 @@
+{
+ "id": "51ba61ed-38ac-4a7c-bceb-3f0bc626b7a2",
+ "name": "Creating and Editing Claude Skills",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/skill-builder",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

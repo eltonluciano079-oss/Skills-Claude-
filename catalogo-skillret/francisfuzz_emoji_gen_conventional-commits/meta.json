@@ -1,0 +1,15 @@
+{
+ "id": "3fb46ef8-f1c4-4370-8eab-971414917750",
+ "name": "conventional-commits",
+ "namespace": "@francisfuzz/emoji_gen/conventional-commits",
+ "author": "francisfuzz",
+ "license": "mit",
+ "repo": "francisfuzz/emoji_gen",
+ "source_url": "https://github.com/francisfuzz/emoji_gen/tree/main/.claude/skills/conventional-commits",
+ "raw_url": "https://raw.githubusercontent.com/francisfuzz/emoji_gen/main/.claude/skills/conventional-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

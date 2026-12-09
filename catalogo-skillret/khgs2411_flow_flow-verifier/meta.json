@@ -1,0 +1,15 @@
+{
+ "id": "2a910bed-c0e4-41f5-b4be-3f7fc893d36f",
+ "name": "flow-verifier",
+ "namespace": "@khgs2411/flow/flow-verifier",
+ "author": "khgs2411",
+ "license": "mit",
+ "repo": "khgs2411/flow",
+ "source_url": "https://github.com/khgs2411/flow/tree/master/framework/skills/flow-verifier",
+ "raw_url": "https://raw.githubusercontent.com/khgs2411/flow/master/framework/skills/flow-verifier/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

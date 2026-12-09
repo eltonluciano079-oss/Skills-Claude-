@@ -1,0 +1,15 @@
+{
+ "id": "2fe25d2b-6610-4b1f-b7bc-f9525c1533c7",
+ "name": "plan-auditor",
+ "namespace": "@ddobrin/gemini-plan-commands/plan-auditor",
+ "author": "ddobrin",
+ "license": "apache-2.0",
+ "repo": "ddobrin/gemini-plan-commands",
+ "source_url": "https://github.com/ddobrin/gemini-plan-commands/tree/main/skills/plan-auditor",
+ "raw_url": "https://raw.githubusercontent.com/ddobrin/gemini-plan-commands/main/skills/plan-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

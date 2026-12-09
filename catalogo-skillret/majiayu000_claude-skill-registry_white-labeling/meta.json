@@ -1,0 +1,15 @@
+{
+ "id": "53df384c-1e73-4ce0-9a1f-c23ac3bcb5c7",
+ "name": "white-labeling",
+ "namespace": "@majiayu000/claude-skill-registry/white-labeling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/white-labeling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/white-labeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

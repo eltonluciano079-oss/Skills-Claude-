@@ -1,0 +1,15 @@
+{
+ "id": "8fb5c738-323c-426e-a1d8-1028b6c5229d",
+ "name": "logic-vulnerabilities",
+ "namespace": "@amattas/agentic-coding/logic-vulnerabilities",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/logic-vulnerabilities",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/logic-vulnerabilities/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

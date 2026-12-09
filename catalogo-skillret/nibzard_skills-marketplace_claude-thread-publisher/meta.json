@@ -1,0 +1,15 @@
+{
+ "id": "0eb62f21-3dce-411c-a7ca-efc7a730ce88",
+ "name": "claude-thread-publisher",
+ "namespace": "@nibzard/skills-marketplace/claude-thread-publisher",
+ "author": "nibzard",
+ "license": "mit",
+ "repo": "nibzard/skills-marketplace",
+ "source_url": "https://github.com/nibzard/skills-marketplace/tree/main/skills/claude-thread-publisher/skills/claude-thread-publisher",
+ "raw_url": "https://raw.githubusercontent.com/nibzard/skills-marketplace/main/skills/claude-thread-publisher/skills/claude-thread-publisher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "deploy",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

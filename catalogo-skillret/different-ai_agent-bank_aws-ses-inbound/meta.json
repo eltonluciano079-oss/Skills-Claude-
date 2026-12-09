@@ -1,0 +1,15 @@
+{
+ "id": "a160001c-f1dd-484e-99ab-39a31a5882b1",
+ "name": "aws-ses-inbound",
+ "namespace": "@different-ai/agent-bank/aws-ses-inbound",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/aws-ses-inbound",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/aws-ses-inbound/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

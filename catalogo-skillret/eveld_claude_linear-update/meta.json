@@ -1,0 +1,15 @@
+{
+ "id": "5623b2e3-e824-4c0e-bf09-ce39d949960b",
+ "name": "linear-update",
+ "namespace": "@eveld/claude/linear-update",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/linear-update",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/linear-update/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6a5d7505-fdd6-4433-9795-6c6e4da6a183",
+ "name": "zenml-backport",
+ "namespace": "@zenml-io/zenml/skill.md",
+ "author": "zenml-io",
+ "license": "apache-2.0",
+ "repo": "zenml-io/zenml",
+ "source_url": "https://github.com/zenml-io/zenml/tree/main/.claude/skills/zenml-backport/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/zenml-io/zenml/main/.claude/skills/zenml-backport/skill.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

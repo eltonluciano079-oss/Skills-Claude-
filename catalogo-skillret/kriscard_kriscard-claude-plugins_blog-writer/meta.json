@@ -1,0 +1,15 @@
+{
+ "id": "afe4289e-a73b-47cc-bc7c-aca05c867a11",
+ "name": "blog-writer",
+ "namespace": "@kriscard/kriscard-claude-plugins/blog-writer",
+ "author": "kriscard",
+ "license": "mit",
+ "repo": "kriscard/kriscard-claude-plugins",
+ "source_url": "https://github.com/kriscard/kriscard-claude-plugins/tree/main/plugins/content/skills/blog-writer",
+ "raw_url": "https://raw.githubusercontent.com/kriscard/kriscard-claude-plugins/main/plugins/content/skills/blog-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

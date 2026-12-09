@@ -1,0 +1,15 @@
+{
+ "id": "3df9a437-82f3-4807-94f6-715477bf87e1",
+ "name": "neovim",
+ "namespace": "@julianobarbosa/claude-code-skills/neovim-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/neovim-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/neovim-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

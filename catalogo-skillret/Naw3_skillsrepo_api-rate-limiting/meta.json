@@ -1,0 +1,15 @@
+{
+ "id": "9f841e4d-579a-4618-8f87-dde63b36f3b8",
+ "name": "api-rate-limiting",
+ "namespace": "@Naw3/skillsrepo/api-rate-limiting",
+ "author": "Naw3",
+ "license": "mit",
+ "repo": "Naw3/skillsrepo",
+ "source_url": "https://github.com/Naw3/skillsrepo/tree/master/api-rate-limiting",
+ "raw_url": "https://raw.githubusercontent.com/Naw3/skillsrepo/master/api-rate-limiting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

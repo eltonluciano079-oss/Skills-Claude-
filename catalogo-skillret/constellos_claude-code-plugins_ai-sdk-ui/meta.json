@@ -1,0 +1,15 @@
+{
+ "id": "abd0856d-b2e9-42a5-bd08-cba872f9aff7",
+ "name": "AI SDK UI",
+ "namespace": "@constellos/claude-code-plugins/ai-sdk-ui",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ai-sdk-ui",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ai-sdk-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

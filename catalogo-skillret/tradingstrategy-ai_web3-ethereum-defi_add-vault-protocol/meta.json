@@ -1,0 +1,15 @@
+{
+ "id": "ebb6b2fd-2ce7-46e4-bc7a-41d3d31c8fe7",
+ "name": "add-vault-protocol",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/add-vault-protocol",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/add-vault-protocol",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/add-vault-protocol/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

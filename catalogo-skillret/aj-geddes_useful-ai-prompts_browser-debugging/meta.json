@@ -1,0 +1,15 @@
+{
+ "id": "7b4f1463-52ec-4e04-a3cd-1098e5eda284",
+ "name": "browser-debugging",
+ "namespace": "@aj-geddes/useful-ai-prompts/browser-debugging",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/browser-debugging",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/browser-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

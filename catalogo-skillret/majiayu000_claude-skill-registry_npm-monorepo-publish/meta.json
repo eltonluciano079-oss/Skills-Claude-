@@ -1,0 +1,15 @@
+{
+ "id": "b6c13b75-c18b-4921-a6bf-bf36194cbdc0",
+ "name": "npm-monorepo-publish",
+ "namespace": "@majiayu000/claude-skill-registry/npm-monorepo-publish",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/npm-monorepo-publish",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/npm-monorepo-publish/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

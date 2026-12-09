@@ -1,0 +1,15 @@
+{
+ "id": "dbe3067e-e6bf-4cca-ae0b-5e792621a000",
+ "name": "go-security-tooling",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/go-security-tooling",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/go-security-tooling",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/go-security-tooling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

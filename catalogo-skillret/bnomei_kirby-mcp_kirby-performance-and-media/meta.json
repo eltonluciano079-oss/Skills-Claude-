@@ -1,0 +1,15 @@
+{
+ "id": "445d0b19-1b62-40ca-8951-07f3c30834c1",
+ "name": "kirby-performance-and-media",
+ "namespace": "@bnomei/kirby-mcp/kirby-performance-and-media",
+ "author": "bnomei",
+ "license": "mit",
+ "repo": "bnomei/kirby-mcp",
+ "source_url": "https://github.com/bnomei/kirby-mcp/tree/main/skills/kirby-performance-and-media",
+ "raw_url": "https://raw.githubusercontent.com/bnomei/kirby-mcp/main/skills/kirby-performance-and-media/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

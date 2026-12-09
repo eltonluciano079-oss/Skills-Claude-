@@ -1,0 +1,15 @@
+{
+ "id": "ccdd770c-a8f4-47cf-8975-ec22612b44b2",
+ "name": "bsl-model-builder",
+ "namespace": "@boringdata/boring-semantic-layer/bsl-model-builder",
+ "author": "boringdata",
+ "license": "mit",
+ "repo": "boringdata/boring-semantic-layer",
+ "source_url": "https://github.com/boringdata/boring-semantic-layer/tree/main/docs/md/skills/claude-code/bsl-model-builder",
+ "raw_url": "https://raw.githubusercontent.com/boringdata/boring-semantic-layer/main/docs/md/skills/claude-code/bsl-model-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

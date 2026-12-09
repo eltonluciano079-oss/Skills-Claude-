@@ -1,0 +1,15 @@
+{
+ "id": "0ab255d2-6573-4989-9bd8-665806217fac",
+ "name": "castella-mcp",
+ "namespace": "@i2y/castella/castella-mcp",
+ "author": "i2y",
+ "license": "mit",
+ "repo": "i2y/castella",
+ "source_url": "https://github.com/i2y/castella/tree/main/skills/castella-mcp",
+ "raw_url": "https://raw.githubusercontent.com/i2y/castella/main/skills/castella-mcp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

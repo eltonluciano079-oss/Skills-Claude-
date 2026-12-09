@@ -1,0 +1,15 @@
+{
+ "id": "c6c190bd-4d06-41bf-a4a2-a5bcc733950e",
+ "name": "consulting-peer-llms",
+ "namespace": "@ether-moon/skill-set/consulting-peer-llms",
+ "author": "ether-moon",
+ "license": "mit",
+ "repo": "ether-moon/skill-set",
+ "source_url": "https://github.com/ether-moon/skill-set/tree/main/plugins/skill-set/skills/consulting-peer-llms",
+ "raw_url": "https://raw.githubusercontent.com/ether-moon/skill-set/main/plugins/skill-set/skills/consulting-peer-llms/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

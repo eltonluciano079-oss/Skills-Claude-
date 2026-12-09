@@ -1,0 +1,15 @@
+{
+ "id": "cfd0652a-e361-462a-a903-ba4909be6e4b",
+ "name": "create-presentation",
+ "namespace": "@ddttom/allaboutv2/create-presentation",
+ "author": "ddttom",
+ "license": "apache-2.0",
+ "repo": "ddttom/allaboutv2",
+ "source_url": "https://github.com/ddttom/allaboutv2/tree/main/.claude/skills/create-presentation",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/allaboutv2/main/.claude/skills/create-presentation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

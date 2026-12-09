@@ -1,0 +1,15 @@
+{
+ "id": "69bac7e7-da1a-43b1-91e9-185bba7af5a1",
+ "name": "time-travel-crdt",
+ "namespace": "@plurigrid/asi/time-travel-crdt",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/time-travel-crdt",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/time-travel-crdt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

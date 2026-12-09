@@ -1,0 +1,15 @@
+{
+ "id": "d9c40a89-5302-4ab1-863b-48221d31fea0",
+ "name": "context-infrastructure",
+ "namespace": "@majiayu000/claude-skill-registry/context-infrastructure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/context-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/context-infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

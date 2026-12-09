@@ -1,0 +1,15 @@
+{
+ "id": "b49ae859-a3f0-429d-b859-4d572afa7b24",
+ "name": "uloop-execute-dynamic-code",
+ "namespace": "@hatayama/uLoopMCP/uloop-execute-dynamic-code",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-execute-dynamic-code",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-execute-dynamic-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

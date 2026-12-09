@@ -1,0 +1,15 @@
+{
+ "id": "c869c06c-5644-46da-aba6-93d4d3cac18e",
+ "name": "linear",
+ "namespace": "@ryantking/agentctl/linear",
+ "author": "ryantking",
+ "license": "mit",
+ "repo": "ryantking/agentctl",
+ "source_url": "https://github.com/ryantking/agentctl/tree/master/internal/templates/templates/skills/linear",
+ "raw_url": "https://raw.githubusercontent.com/ryantking/agentctl/master/internal/templates/templates/skills/linear/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

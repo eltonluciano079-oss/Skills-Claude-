@@ -1,0 +1,15 @@
+{
+ "id": "68259a99-b3f8-40bf-bc26-364635bc1b9b",
+ "name": "outbound-plays",
+ "namespace": "@gtmagents/gtm-agents/outbound-plays",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/intent-signal-orchestration/skills/outbound-plays",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/intent-signal-orchestration/skills/outbound-plays/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

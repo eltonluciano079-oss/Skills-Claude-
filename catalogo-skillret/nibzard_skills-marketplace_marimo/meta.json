@@ -1,0 +1,15 @@
+{
+ "id": "5e7be4e8-afa6-40a9-a502-4def78509702",
+ "name": "marimo-notebook",
+ "namespace": "@nibzard/skills-marketplace/marimo",
+ "author": "nibzard",
+ "license": "mit",
+ "repo": "nibzard/skills-marketplace",
+ "source_url": "https://github.com/nibzard/skills-marketplace/tree/main/skills/marimo",
+ "raw_url": "https://raw.githubusercontent.com/nibzard/skills-marketplace/main/skills/marimo/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

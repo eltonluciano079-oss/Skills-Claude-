@@ -1,0 +1,15 @@
+{
+ "id": "9a53cd85-d59a-4852-8b0f-2bbb7821a4be",
+ "name": "shownotes-generator",
+ "namespace": "@WomenDefiningAI/claude-code-skills/shownotes-generator",
+ "author": "WomenDefiningAI",
+ "license": "mit",
+ "repo": "WomenDefiningAI/claude-code-skills",
+ "source_url": "https://github.com/WomenDefiningAI/claude-code-skills/tree/main/skills/shownotes-generator",
+ "raw_url": "https://raw.githubusercontent.com/WomenDefiningAI/claude-code-skills/main/skills/shownotes-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

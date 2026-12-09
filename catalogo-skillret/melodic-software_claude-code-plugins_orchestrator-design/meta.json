@@ -1,0 +1,15 @@
+{
+ "id": "163aeefe-7ed5-43d5-9068-19e17802ee8d",
+ "name": "orchestrator-design",
+ "namespace": "@melodic-software/claude-code-plugins/orchestrator-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/orchestrator-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/orchestrator-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

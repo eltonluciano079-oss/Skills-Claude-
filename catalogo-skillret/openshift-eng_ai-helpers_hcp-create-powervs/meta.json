@@ -1,0 +1,15 @@
+{
+ "id": "25f10f21-3b1e-4123-b52c-b5e7b047c507",
+ "name": "HyperShift PowerVS Provider",
+ "namespace": "@openshift-eng/ai-helpers/hcp-create-powervs",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/hcp/skills/hcp-create-powervs",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/hcp/skills/hcp-create-powervs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

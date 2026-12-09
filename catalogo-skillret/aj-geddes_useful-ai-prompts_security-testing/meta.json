@@ -1,0 +1,15 @@
+{
+ "id": "ebee0e0c-af46-47a8-a2a8-413200c2922c",
+ "name": "security-testing",
+ "namespace": "@aj-geddes/useful-ai-prompts/security-testing",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/security-testing",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/security-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "security"
+}

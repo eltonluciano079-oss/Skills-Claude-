@@ -1,0 +1,15 @@
+{
+ "id": "49d5cff5-43cb-48dc-807d-76e0518631c0",
+ "name": "policyengine-uk-data",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-uk-data-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/data-science/policyengine-uk-data-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/data-science/policyengine-uk-data-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

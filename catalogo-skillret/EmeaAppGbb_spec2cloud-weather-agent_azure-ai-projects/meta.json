@@ -1,0 +1,15 @@
+{
+ "id": "ae258305-2465-4989-beab-172ff77b2f37",
+ "name": "Azure AI Projects Client Library Skill",
+ "namespace": "@EmeaAppGbb/spec2cloud-weather-agent/azure-ai-projects",
+ "author": "EmeaAppGbb",
+ "license": "mit",
+ "repo": "EmeaAppGbb/spec2cloud-weather-agent",
+ "source_url": "https://github.com/EmeaAppGbb/spec2cloud-weather-agent/tree/main/.github/skills/azure-ai-projects",
+ "raw_url": "https://raw.githubusercontent.com/EmeaAppGbb/spec2cloud-weather-agent/main/.github/skills/azure-ai-projects/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

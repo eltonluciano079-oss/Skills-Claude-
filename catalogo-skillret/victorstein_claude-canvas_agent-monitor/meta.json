@@ -1,0 +1,15 @@
+{
+ "id": "03bfb225-b628-4db3-b177-4a2bc6e161c1",
+ "name": "agent-monitor",
+ "namespace": "@victorstein/claude-canvas/agent-monitor",
+ "author": "victorstein",
+ "license": "mit",
+ "repo": "victorstein/claude-canvas",
+ "source_url": "https://github.com/victorstein/claude-canvas/tree/main/canvas/skills/agent-monitor",
+ "raw_url": "https://raw.githubusercontent.com/victorstein/claude-canvas/main/canvas/skills/agent-monitor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

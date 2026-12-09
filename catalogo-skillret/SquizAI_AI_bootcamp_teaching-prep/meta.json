@@ -1,0 +1,15 @@
+{
+ "id": "a3fa0726-8e27-4129-9175-d85bdb5a908c",
+ "name": "teaching-prep",
+ "namespace": "@SquizAI/AI_bootcamp/teaching-prep",
+ "author": "SquizAI",
+ "license": "mit",
+ "repo": "SquizAI/AI_bootcamp",
+ "source_url": "https://github.com/SquizAI/AI_bootcamp/tree/main/.claude/skills/teaching-prep",
+ "raw_url": "https://raw.githubusercontent.com/SquizAI/AI_bootcamp/main/.claude/skills/teaching-prep/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

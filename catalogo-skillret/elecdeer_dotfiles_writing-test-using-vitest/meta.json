@@ -1,0 +1,15 @@
+{
+ "id": "3347b7a7-cc8e-410d-8824-618f3c76fd56",
+ "name": "writing-test-using-vitest",
+ "namespace": "@elecdeer/dotfiles/writing-test-using-vitest",
+ "author": "elecdeer",
+ "license": "mit",
+ "repo": "elecdeer/dotfiles",
+ "source_url": "https://github.com/elecdeer/dotfiles/tree/main/dot_claude/skills/writing-test-using-vitest",
+ "raw_url": "https://raw.githubusercontent.com/elecdeer/dotfiles/main/dot_claude/skills/writing-test-using-vitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

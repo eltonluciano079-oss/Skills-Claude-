@@ -1,0 +1,15 @@
+{
+ "id": "491f8c40-3d70-4b08-9e26-79e7914e5092",
+ "name": "chrome-extension-icons",
+ "namespace": "@Boulea7/ChromeExtensionIconsSkill/skill",
+ "author": "Boulea7",
+ "license": "mit",
+ "repo": "Boulea7/ChromeExtensionIconsSkill",
+ "source_url": "https://github.com/Boulea7/ChromeExtensionIconsSkill/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/Boulea7/ChromeExtensionIconsSkill/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "225d23b1-3da3-4c6e-82a4-a2a22e3af0bb",
+ "name": "r-data-science",
+ "namespace": "@majiayu000/claude-skill-registry/r-data-science",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/r-data-science",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/r-data-science/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

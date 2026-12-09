@@ -1,0 +1,15 @@
+{
+ "id": "b9816371-a137-40f3-a47f-9a548b79fb73",
+ "name": "react-19-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/react-19-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/react-19-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/react-19-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

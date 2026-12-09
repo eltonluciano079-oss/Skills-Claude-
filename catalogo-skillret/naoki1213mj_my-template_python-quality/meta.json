@@ -1,0 +1,15 @@
+{
+ "id": "9d0f1545-6d03-457e-ac6f-922ee68fac46",
+ "name": "python-quality",
+ "namespace": "@naoki1213mj/my-template/python-quality",
+ "author": "naoki1213mj",
+ "license": "mit",
+ "repo": "naoki1213mj/my-template",
+ "source_url": "https://github.com/naoki1213mj/my-template/tree/main/.github/skills/python-quality",
+ "raw_url": "https://raw.githubusercontent.com/naoki1213mj/my-template/main/.github/skills/python-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

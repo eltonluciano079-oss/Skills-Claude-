@@ -1,0 +1,15 @@
+{
+ "id": "534092fb-e114-4066-8f71-c514b64b4529",
+ "name": "configuring-transaction-isolation",
+ "namespace": "@djankies/claude-configs/configuring-transaction-isolation",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/configuring-transaction-isolation",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/configuring-transaction-isolation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

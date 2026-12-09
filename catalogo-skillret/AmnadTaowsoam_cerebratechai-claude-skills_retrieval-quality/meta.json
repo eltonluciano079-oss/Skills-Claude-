@@ -1,0 +1,15 @@
+{
+ "id": "1a468368-862b-4b2b-8777-5393e4f45187",
+ "name": "Retrieval Quality",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/retrieval-quality",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/61-ai-production/retrieval-quality",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/61-ai-production/retrieval-quality/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3cad00a9-0f50-457f-a733-307d28adb88e",
+ "name": "Managing Stacked Pull Requests",
+ "namespace": "@johnnymo87/dotfiles/managing-stacked-prs",
+ "author": "johnnymo87",
+ "license": "mit",
+ "repo": "johnnymo87/dotfiles",
+ "source_url": "https://github.com/johnnymo87/dotfiles/tree/main/.claude/skills/managing-stacked-prs",
+ "raw_url": "https://raw.githubusercontent.com/johnnymo87/dotfiles/main/.claude/skills/managing-stacked-prs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

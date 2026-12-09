@@ -1,0 +1,15 @@
+{
+ "id": "fd8025ce-290c-4890-b6d1-9c035903c161",
+ "name": "sc-implement",
+ "namespace": "@Tony363/SuperClaude/sc-implement",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/sc-implement",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/sc-implement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

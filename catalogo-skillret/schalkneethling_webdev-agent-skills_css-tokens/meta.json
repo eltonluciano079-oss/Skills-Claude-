@@ -1,0 +1,15 @@
+{
+ "id": "90bc1ab4-2d17-45ec-90b2-847fd3d10a29",
+ "name": "css-tokens",
+ "namespace": "@schalkneethling/webdev-agent-skills/css-tokens",
+ "author": "schalkneethling",
+ "license": "mit",
+ "repo": "schalkneethling/webdev-agent-skills",
+ "source_url": "https://github.com/schalkneethling/webdev-agent-skills/tree/main/css-tokens",
+ "raw_url": "https://raw.githubusercontent.com/schalkneethling/webdev-agent-skills/main/css-tokens/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

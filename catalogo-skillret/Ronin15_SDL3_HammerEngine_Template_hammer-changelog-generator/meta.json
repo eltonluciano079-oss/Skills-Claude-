@@ -1,0 +1,15 @@
+{
+ "id": "48c99746-2dda-43e2-8ab4-818967f22bfd",
+ "name": "hammer-changelog-generator",
+ "namespace": "@Ronin15/SDL3_HammerEngine_Template/hammer-changelog-generator",
+ "author": "Ronin15",
+ "license": "mit",
+ "repo": "Ronin15/SDL3_HammerEngine_Template",
+ "source_url": "https://github.com/Ronin15/SDL3_HammerEngine_Template/tree/main/.claude/skills/hammer-changelog-generator",
+ "raw_url": "https://raw.githubusercontent.com/Ronin15/SDL3_HammerEngine_Template/main/.claude/skills/hammer-changelog-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

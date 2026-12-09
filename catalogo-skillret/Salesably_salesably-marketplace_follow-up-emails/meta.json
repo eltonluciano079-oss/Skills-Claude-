@@ -1,0 +1,15 @@
+{
+ "id": "075e1f51-8ccb-48df-9a4b-8682eb37dd3b",
+ "name": "follow-up-emails",
+ "namespace": "@Salesably/salesably-marketplace/follow-up-emails",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/sales-skills/skills/follow-up-emails",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/sales-skills/skills/follow-up-emails/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

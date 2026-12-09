@@ -1,0 +1,15 @@
+{
+ "id": "7a6c82a8-ccc9-42de-8c4b-471ffdf7e21b",
+ "name": "log-analyzer",
+ "namespace": "@CuriousLearner/devkit/log-analyzer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/log-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/log-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

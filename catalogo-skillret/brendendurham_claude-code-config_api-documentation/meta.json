@@ -1,0 +1,15 @@
+{
+ "id": "4d2d1e4c-4444-4e8c-980f-d906dda37ea0",
+ "name": "api-documentation",
+ "namespace": "@brendendurham/claude-code-config/api-documentation",
+ "author": "brendendurham",
+ "license": "mit",
+ "repo": "brendendurham/claude-code-config",
+ "source_url": "https://github.com/brendendurham/claude-code-config/tree/main/skills/api-documentation",
+ "raw_url": "https://raw.githubusercontent.com/brendendurham/claude-code-config/main/skills/api-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6a294444-7fb3-454a-9273-5fa1e874a218",
+ "name": "similarity",
+ "namespace": "@Cantara/lib-electronic-components/similarity",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/similarity",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/similarity/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

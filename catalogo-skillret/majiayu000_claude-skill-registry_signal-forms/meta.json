@@ -1,0 +1,15 @@
+{
+ "id": "cf1fef17-3752-4b45-9885-77734c3146c4",
+ "name": "signal-forms",
+ "namespace": "@majiayu000/claude-skill-registry/signal-forms",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/signal-forms",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/signal-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

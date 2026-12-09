@@ -1,0 +1,15 @@
+{
+ "id": "1c45b2a3-41e4-4981-9a63-514432214f8f",
+ "name": "validate-codex-config",
+ "namespace": "@AFI-Protocol/afi-config/validate-codex-config",
+ "author": "AFI-Protocol",
+ "license": "mit",
+ "repo": "AFI-Protocol/afi-config",
+ "source_url": "https://github.com/AFI-Protocol/afi-config/tree/main/.factory/skills/validate-codex-config",
+ "raw_url": "https://raw.githubusercontent.com/AFI-Protocol/afi-config/main/.factory/skills/validate-codex-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

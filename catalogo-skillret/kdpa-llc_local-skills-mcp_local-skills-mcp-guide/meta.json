@@ -1,0 +1,15 @@
+{
+ "id": "6ad096df-81ab-4604-9a04-7108e31b742f",
+ "name": "local-skills-mcp-guide",
+ "namespace": "@kdpa-llc/local-skills-mcp/local-skills-mcp-guide",
+ "author": "kdpa-llc",
+ "license": "mit",
+ "repo": "kdpa-llc/local-skills-mcp",
+ "source_url": "https://github.com/kdpa-llc/local-skills-mcp/tree/main/skills/local-skills-mcp-guide",
+ "raw_url": "https://raw.githubusercontent.com/kdpa-llc/local-skills-mcp/main/skills/local-skills-mcp-guide/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "64af3350-7580-446c-bad9-82701d077ff3",
+ "name": "environment-triage",
+ "namespace": "@parcadei/Continuous-Claude-v3/environment-triage",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/environment-triage",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/environment-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "064d93b4-0c45-4c9d-8d8c-3185e8c43cfb",
+ "name": "meeting-notes",
+ "namespace": "@CuriousLearner/devkit/meeting-notes",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/meeting-notes",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/meeting-notes/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

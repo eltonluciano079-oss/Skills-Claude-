@@ -1,0 +1,15 @@
+{
+ "id": "e5a95e23-6f98-418c-a301-654b3302d01f",
+ "name": "plan-analysis",
+ "namespace": "@duc01226/EasyPlatform/plan-analysis",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/plan-analysis",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/plan-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

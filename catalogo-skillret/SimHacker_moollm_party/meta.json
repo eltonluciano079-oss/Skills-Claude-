@@ -1,0 +1,15 @@
+{
+ "id": "deb1496c-d168-43bd-b512-d49c5c6faca5",
+ "name": "party",
+ "namespace": "@SimHacker/moollm/party",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/party",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/party/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4a18a3e8-98ed-48f9-a8e9-3489194089c4",
+ "name": "testing",
+ "namespace": "@jarosser06/drift/testing",
+ "author": "jarosser06",
+ "license": "mit",
+ "repo": "jarosser06/drift",
+ "source_url": "https://github.com/jarosser06/drift/tree/main/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/jarosser06/drift/main/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c8c7f697-ff1b-42d4-99c8-18fde53b1a87",
+ "name": "context-management-context-save",
+ "namespace": "@rmyndharis/antigravity-skills/context-management-context-save",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/context-management-context-save",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/context-management-context-save/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

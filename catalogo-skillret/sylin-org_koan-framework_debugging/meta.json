@@ -1,0 +1,15 @@
+{
+ "id": "20375fa1-f20a-48e1-908c-09fb7004781b",
+ "name": "koan-debugging",
+ "namespace": "@sylin-org/koan-framework/debugging",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/debugging",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

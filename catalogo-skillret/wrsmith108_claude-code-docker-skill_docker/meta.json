@@ -1,0 +1,15 @@
+{
+ "id": "5783b429-402d-4acf-a4ca-2dddd9623df7",
+ "name": "docker",
+ "namespace": "@wrsmith108/claude-code-docker-skill/docker",
+ "author": "wrsmith108",
+ "license": "mit",
+ "repo": "wrsmith108/claude-code-docker-skill",
+ "source_url": "https://github.com/wrsmith108/claude-code-docker-skill/tree/main/skills/docker",
+ "raw_url": "https://raw.githubusercontent.com/wrsmith108/claude-code-docker-skill/main/skills/docker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

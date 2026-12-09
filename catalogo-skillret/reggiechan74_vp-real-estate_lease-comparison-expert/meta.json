@@ -1,0 +1,15 @@
+{
+ "id": "e242b9e3-ea85-440f-8a4c-3f73065df27a",
+ "name": "lease-comparison-expert",
+ "namespace": "@reggiechan74/vp-real-estate/lease-comparison-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/lease-comparison-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/lease-comparison-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

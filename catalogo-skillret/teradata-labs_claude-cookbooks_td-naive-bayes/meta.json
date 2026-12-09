@@ -1,0 +1,15 @@
+{
+ "id": "366c92a2-9dab-4e5e-bac5-1630e052288a",
+ "name": "td-naive-bayes",
+ "namespace": "@teradata-labs/claude-cookbooks/td-naive-bayes",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-naive-bayes",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-naive-bayes/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

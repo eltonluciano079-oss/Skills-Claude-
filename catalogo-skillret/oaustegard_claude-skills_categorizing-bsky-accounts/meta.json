@@ -1,0 +1,15 @@
+{
+ "id": "9cbd793f-db52-44ee-b262-194ccf0fdd5c",
+ "name": "categorizing-bsky-accounts",
+ "namespace": "@oaustegard/claude-skills/categorizing-bsky-accounts",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/categorizing-bsky-accounts",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/categorizing-bsky-accounts/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

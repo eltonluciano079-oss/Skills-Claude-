@@ -1,0 +1,15 @@
+{
+ "id": "6929393d-ea59-4225-8651-254b385c2024",
+ "name": "hammerspoon",
+ "namespace": "@whilp/dotfiles/hammerspoon",
+ "author": "whilp",
+ "license": "mit",
+ "repo": "whilp/dotfiles",
+ "source_url": "https://github.com/whilp/dotfiles/tree/main/.claude/skills/hammerspoon",
+ "raw_url": "https://raw.githubusercontent.com/whilp/dotfiles/main/.claude/skills/hammerspoon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "174effc8-7725-4b45-b41b-34f1b8c0c7db",
+ "name": "tester-detective",
+ "namespace": "@MadAppGang/claude-code/tester-detective",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/code-analysis/skills/tester-detective",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/code-analysis/skills/tester-detective/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

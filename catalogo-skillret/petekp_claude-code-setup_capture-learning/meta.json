@@ -1,0 +1,15 @@
+{
+ "id": "3c207392-1078-4c03-bf5f-f0a1eb1fbcc1",
+ "name": "capture-learning",
+ "namespace": "@petekp/claude-code-setup/capture-learning",
+ "author": "petekp",
+ "license": "mit",
+ "repo": "petekp/claude-code-setup",
+ "source_url": "https://github.com/petekp/claude-code-setup/tree/main/skills/capture-learning",
+ "raw_url": "https://raw.githubusercontent.com/petekp/claude-code-setup/main/skills/capture-learning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

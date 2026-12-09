@@ -1,0 +1,15 @@
+{
+ "id": "1fde5b88-760e-42bc-99cb-45aa6fe42873",
+ "name": "classify-lifestyles",
+ "namespace": "@random-lives/random-lives/classify-lifestyles",
+ "author": "random-lives",
+ "license": "mit",
+ "repo": "random-lives/random-lives",
+ "source_url": "https://github.com/random-lives/random-lives/tree/main/.claude/skills/classify-lifestyles",
+ "raw_url": "https://raw.githubusercontent.com/random-lives/random-lives/main/.claude/skills/classify-lifestyles/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

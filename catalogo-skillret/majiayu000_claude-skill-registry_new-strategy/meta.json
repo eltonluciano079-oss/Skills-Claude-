@@ -1,0 +1,15 @@
+{
+ "id": "b187816e-02cc-4ae0-bc89-9afb1deb3430",
+ "name": "new-strategy",
+ "namespace": "@majiayu000/claude-skill-registry/new-strategy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/new-strategy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/new-strategy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

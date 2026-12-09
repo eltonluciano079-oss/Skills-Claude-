@@ -1,0 +1,15 @@
+{
+ "id": "c09cfda6-56df-4523-bb33-aeba849397c3",
+ "name": "deploy",
+ "namespace": "@vercel/vercel-deploy-claude-code-plugin/deploy",
+ "author": "vercel",
+ "license": "mit",
+ "repo": "vercel/vercel-deploy-claude-code-plugin",
+ "source_url": "https://github.com/vercel/vercel-deploy-claude-code-plugin/tree/main/skills/deploy",
+ "raw_url": "https://raw.githubusercontent.com/vercel/vercel-deploy-claude-code-plugin/main/skills/deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

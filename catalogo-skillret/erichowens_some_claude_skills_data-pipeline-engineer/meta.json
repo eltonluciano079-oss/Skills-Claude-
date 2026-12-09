@@ -1,0 +1,15 @@
+{
+ "id": "d2c93935-3e0a-4582-a330-49dd241f525a",
+ "name": "data-pipeline-engineer",
+ "namespace": "@erichowens/some_claude_skills/data-pipeline-engineer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/data-pipeline-engineer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/data-pipeline-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

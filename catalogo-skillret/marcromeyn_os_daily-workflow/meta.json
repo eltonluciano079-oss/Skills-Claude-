@@ -1,0 +1,15 @@
+{
+ "id": "507e3bb9-49f6-4094-81c5-d2caab43f480",
+ "name": "daily-workflow",
+ "namespace": "@marcromeyn/os/daily-workflow",
+ "author": "marcromeyn",
+ "license": "mit",
+ "repo": "marcromeyn/os",
+ "source_url": "https://github.com/marcromeyn/os/tree/main/.claude/skills/daily-workflow",
+ "raw_url": "https://raw.githubusercontent.com/marcromeyn/os/main/.claude/skills/daily-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

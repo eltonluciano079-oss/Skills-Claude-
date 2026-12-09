@@ -1,0 +1,15 @@
+{
+ "id": "af978c51-1d95-4c1f-a4e1-95faf4a2216b",
+ "name": "documentation-criteria",
+ "namespace": "@shinpr/claude-code-workflows/documentation-criteria",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/documentation-criteria",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/documentation-criteria/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

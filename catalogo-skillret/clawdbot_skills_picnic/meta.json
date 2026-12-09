@@ -1,0 +1,15 @@
+{
+ "id": "85045e63-8957-406d-a486-c8c3a7c499d4",
+ "name": "picnic",
+ "namespace": "@clawdbot/skills/picnic",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mpociot/picnic",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mpociot/picnic/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

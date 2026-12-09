@@ -1,0 +1,15 @@
+{
+ "id": "874a8a33-d402-4b42-a663-01d50daee011",
+ "name": "writing-comments",
+ "namespace": "@majiayu000/claude-skill-registry/writing-comments",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/writing-comments",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/writing-comments/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

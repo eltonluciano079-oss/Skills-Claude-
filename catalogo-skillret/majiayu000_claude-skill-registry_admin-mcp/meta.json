@@ -1,0 +1,15 @@
+{
+ "id": "22a73e31-f8b6-48c5-956a-c810de00da9f",
+ "name": "admin-mcp",
+ "namespace": "@majiayu000/claude-skill-registry/admin-mcp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/admin-mcp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/admin-mcp/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

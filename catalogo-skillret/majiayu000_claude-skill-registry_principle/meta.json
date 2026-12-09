@@ -1,0 +1,15 @@
+{
+ "id": "90e619c7-9999-464f-aaac-3434fa36a65e",
+ "name": "principle",
+ "namespace": "@majiayu000/claude-skill-registry/principle",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/principle",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/principle/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

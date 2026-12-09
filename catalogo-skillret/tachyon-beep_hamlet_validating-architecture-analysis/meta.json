@@ -1,0 +1,15 @@
+{
+ "id": "64d0b21a-843d-4022-b9fd-674999bf5ddc",
+ "name": "validating-architecture-analysis",
+ "namespace": "@tachyon-beep/hamlet/validating-architecture-analysis",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-archaeologist/skills/validating-architecture-analysis",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-archaeologist/skills/validating-architecture-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

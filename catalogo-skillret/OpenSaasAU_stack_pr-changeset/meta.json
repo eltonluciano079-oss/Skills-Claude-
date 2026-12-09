@@ -1,0 +1,15 @@
+{
+ "id": "6da57225-0fc6-4125-b715-f9b62468abce",
+ "name": "pr-changeset",
+ "namespace": "@OpenSaasAU/stack/pr-changeset",
+ "author": "OpenSaasAU",
+ "license": "mit",
+ "repo": "OpenSaasAU/stack",
+ "source_url": "https://github.com/OpenSaasAU/stack/tree/main/.claude/skills/pr-changeset",
+ "raw_url": "https://raw.githubusercontent.com/OpenSaasAU/stack/main/.claude/skills/pr-changeset/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

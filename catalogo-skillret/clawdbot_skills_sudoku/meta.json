@@ -1,0 +1,15 @@
+{
+ "id": "072d7226-687c-41dc-979b-9165c4c54fc4",
+ "name": "sudoku",
+ "namespace": "@clawdbot/skills/sudoku",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/odrobnik/sudoku",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/odrobnik/sudoku/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

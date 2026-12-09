@@ -1,0 +1,15 @@
+{
+ "id": "d8f32fa1-f968-4a6c-8a26-02092803b48b",
+ "name": "executing-sequential-phase",
+ "namespace": "@arittr/spectacular/executing-sequential-phase",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/executing-sequential-phase",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/executing-sequential-phase/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c897ba07-a0b5-4a78-8e23-e2bc0819a732",
+ "name": "Config Distribution",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/config-distribution",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/69-platform-engineering-lite/config-distribution",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/69-platform-engineering-lite/config-distribution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

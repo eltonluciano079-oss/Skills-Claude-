@@ -1,0 +1,15 @@
+{
+ "id": "5748c4bc-561a-4481-9833-8db64b8080d8",
+ "name": "Atomic Commit",
+ "namespace": "@chanwit/tdg/atomic",
+ "author": "chanwit",
+ "license": "mit",
+ "repo": "chanwit/tdg",
+ "source_url": "https://github.com/chanwit/tdg/tree/main/skills/atomic",
+ "raw_url": "https://raw.githubusercontent.com/chanwit/tdg/main/skills/atomic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

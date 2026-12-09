@@ -1,0 +1,15 @@
+{
+ "id": "16f66273-8717-4dd6-ab5c-c76039be5eb8",
+ "name": "pulumi-troubleshooting",
+ "namespace": "@pr-pm/prpm/pulumi-troubleshooting",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/pulumi-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/pulumi-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

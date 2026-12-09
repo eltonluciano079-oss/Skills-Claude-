@@ -1,0 +1,15 @@
+{
+ "id": "f8f44624-b1ee-407e-b4cc-f2ada5fc01f8",
+ "name": "push",
+ "namespace": "@ballred/obsidian-claude-pkm/push",
+ "author": "ballred",
+ "license": "mit",
+ "repo": "ballred/obsidian-claude-pkm",
+ "source_url": "https://github.com/ballred/obsidian-claude-pkm/tree/main/vault-template/.claude/skills/push",
+ "raw_url": "https://raw.githubusercontent.com/ballred/obsidian-claude-pkm/main/vault-template/.claude/skills/push/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

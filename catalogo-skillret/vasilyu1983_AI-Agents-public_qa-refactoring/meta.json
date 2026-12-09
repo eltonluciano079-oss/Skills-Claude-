@@ -1,0 +1,15 @@
+{
+ "id": "8f58ecd3-e79e-4f9f-be13-a8017a7c51b2",
+ "name": "qa-refactoring",
+ "namespace": "@vasilyu1983/AI-Agents-public/qa-refactoring",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/qa-refactoring",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/qa-refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

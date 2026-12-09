@@ -1,0 +1,15 @@
+{
+ "id": "e35add1e-762a-4b23-8a17-316a77d88cf0",
+ "name": "Requesting Code Review",
+ "namespace": "@ChunkyTortoise/EnterpriseHub/requesting-code-review",
+ "author": "ChunkyTortoise",
+ "license": "mit",
+ "repo": "ChunkyTortoise/EnterpriseHub",
+ "source_url": "https://github.com/ChunkyTortoise/EnterpriseHub/tree/main/.claude/skills/core/requesting-code-review",
+ "raw_url": "https://raw.githubusercontent.com/ChunkyTortoise/EnterpriseHub/main/.claude/skills/core/requesting-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

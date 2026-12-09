@@ -1,0 +1,15 @@
+{
+ "id": "cf58c441-4cf3-4701-a0b1-0f82ba280076",
+ "name": "testing-flexible",
+ "namespace": "@majiayu000/claude-skill-registry/testing-flexible",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/testing-flexible",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/testing-flexible/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

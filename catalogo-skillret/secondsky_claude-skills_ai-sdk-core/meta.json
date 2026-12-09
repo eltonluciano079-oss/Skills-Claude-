@@ -1,0 +1,15 @@
+{
+ "id": "202896d9-9355-4b74-a6aa-f7249284b02f",
+ "name": "ai-sdk-core",
+ "namespace": "@secondsky/claude-skills/ai-sdk-core",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/ai-sdk-core/skills/ai-sdk-core",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/ai-sdk-core/skills/ai-sdk-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

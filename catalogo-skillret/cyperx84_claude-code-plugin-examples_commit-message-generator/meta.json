@@ -1,0 +1,15 @@
+{
+ "id": "c606d814-f8f9-4d28-a725-67e8db725503",
+ "name": "Commit Message Generator",
+ "namespace": "@cyperx84/claude-code-plugin-examples/commit-message-generator",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/01-beginner/git-helper-plugin/skills/commit-message-generator",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/01-beginner/git-helper-plugin/skills/commit-message-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

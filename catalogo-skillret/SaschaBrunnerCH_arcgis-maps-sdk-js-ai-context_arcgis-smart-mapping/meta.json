@@ -1,0 +1,15 @@
+{
+ "id": "e66fd2f9-09cf-4f9d-bad2-cb7d6a9b1e6c",
+ "name": "arcgis-smart-mapping",
+ "namespace": "@SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context/arcgis-smart-mapping",
+ "author": "SaschaBrunnerCH",
+ "license": "mit",
+ "repo": "SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context",
+ "source_url": "https://github.com/SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context/tree/master/contexts/4.34/skills/arcgis-smart-mapping",
+ "raw_url": "https://raw.githubusercontent.com/SaschaBrunnerCH/arcgis-maps-sdk-js-ai-context/master/contexts/4.34/skills/arcgis-smart-mapping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

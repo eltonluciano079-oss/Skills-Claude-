@@ -1,0 +1,15 @@
+{
+ "id": "42c2305f-e598-40ca-a5d4-33c89b9d768a",
+ "name": "doc-intelligence",
+ "namespace": "@majiayu000/claude-skill-registry/doc-intelligence",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/doc-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/doc-intelligence/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

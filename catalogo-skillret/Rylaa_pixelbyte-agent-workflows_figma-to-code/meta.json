@@ -1,0 +1,15 @@
+{
+ "id": "9a28720d-f776-4c1e-9118-90031f1ba403",
+ "name": "figma-to-code",
+ "namespace": "@Rylaa/pixelbyte-agent-workflows/figma-to-code",
+ "author": "Rylaa",
+ "license": "mit",
+ "repo": "Rylaa/pixelbyte-agent-workflows",
+ "source_url": "https://github.com/Rylaa/pixelbyte-agent-workflows/tree/main/plugins/pb-figma/skills/figma-to-code",
+ "raw_url": "https://raw.githubusercontent.com/Rylaa/pixelbyte-agent-workflows/main/plugins/pb-figma/skills/figma-to-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

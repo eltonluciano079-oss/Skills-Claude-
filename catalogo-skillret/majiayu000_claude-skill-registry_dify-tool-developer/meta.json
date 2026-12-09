@@ -1,0 +1,15 @@
+{
+ "id": "0f49fd84-5493-4fe5-9284-a6ff5003cc15",
+ "name": "dify-tool-developer",
+ "namespace": "@majiayu000/claude-skill-registry/dify-tool-developer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/dify-tool-developer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/dify-tool-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

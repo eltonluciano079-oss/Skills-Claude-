@@ -1,0 +1,15 @@
+{
+ "id": "38d60a0d-ea26-4a9a-a2e5-bac346f4e5bb",
+ "name": "discord-get-messages",
+ "namespace": "@Nice-Wolf-Studio/agent-discord-skills/discord-get-messages",
+ "author": "Nice-Wolf-Studio",
+ "license": "mit",
+ "repo": "Nice-Wolf-Studio/agent-discord-skills",
+ "source_url": "https://github.com/Nice-Wolf-Studio/agent-discord-skills/tree/main/discord-get-messages",
+ "raw_url": "https://raw.githubusercontent.com/Nice-Wolf-Studio/agent-discord-skills/main/discord-get-messages/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

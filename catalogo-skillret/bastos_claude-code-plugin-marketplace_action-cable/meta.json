@@ -1,0 +1,15 @@
+{
+ "id": "b434f6bc-797c-45c2-ae55-5b7bda107d4c",
+ "name": "action-cable",
+ "namespace": "@bastos/claude-code-plugin-marketplace/action-cable",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/claude-code-plugin-marketplace",
+ "source_url": "https://github.com/bastos/claude-code-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/action-cable",
+ "raw_url": "https://raw.githubusercontent.com/bastos/claude-code-plugin-marketplace/main/plugins/ruby-on-rails/skills/action-cable/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8a8e55ed-24fb-4dbd-8130-a4d0702f4e51",
+ "name": "jutsu-bun:bun-sqlite",
+ "namespace": "@majiayu000/claude-skill-registry/jutsu-bunbun-sqlite",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/jutsu-bunbun-sqlite",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/jutsu-bunbun-sqlite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

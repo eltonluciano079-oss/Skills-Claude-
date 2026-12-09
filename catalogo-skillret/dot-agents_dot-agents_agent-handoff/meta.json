@@ -1,0 +1,15 @@
+{
+ "id": "61b70a3a-ffff-4a0f-9832-f3354015e6db",
+ "name": "Agent Handoff",
+ "namespace": "@dot-agents/dot-agents/agent-handoff",
+ "author": "dot-agents",
+ "license": "mit",
+ "repo": "dot-agents/dot-agents",
+ "source_url": "https://github.com/dot-agents/dot-agents/tree/master/src/share/templates/standard/skills/global/agent-handoff",
+ "raw_url": "https://raw.githubusercontent.com/dot-agents/dot-agents/master/src/share/templates/standard/skills/global/agent-handoff/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7337769f-a784-45f1-a54b-f4c7d5a63595",
+ "name": "code-review-checklist",
+ "namespace": "@groupzer0/vs-code-agents/code-review-checklist",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/code-review-checklist",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/code-review-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

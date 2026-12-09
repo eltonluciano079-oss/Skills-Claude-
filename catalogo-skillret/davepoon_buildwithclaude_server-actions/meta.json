@@ -1,0 +1,15 @@
+{
+ "id": "30d9e261-68b4-4901-8b74-d905b1a451e4",
+ "name": "server-actions",
+ "namespace": "@davepoon/buildwithclaude/server-actions",
+ "author": "davepoon",
+ "license": "mit",
+ "repo": "davepoon/buildwithclaude",
+ "source_url": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/nextjs-expert/skills/server-actions",
+ "raw_url": "https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/nextjs-expert/skills/server-actions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

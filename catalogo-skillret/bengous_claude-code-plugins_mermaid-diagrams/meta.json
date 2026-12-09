@@ -1,0 +1,15 @@
+{
+ "id": "9748916f-8896-439a-9905-b3c2e5ac47f3",
+ "name": "mermaid-diagrams",
+ "namespace": "@bengous/claude-code-plugins/mermaid-diagrams",
+ "author": "bengous",
+ "license": "mit",
+ "repo": "bengous/claude-code-plugins",
+ "source_url": "https://github.com/bengous/claude-code-plugins/tree/main/mermaid-diagrams/skills/mermaid-diagrams",
+ "raw_url": "https://raw.githubusercontent.com/bengous/claude-code-plugins/main/mermaid-diagrams/skills/mermaid-diagrams/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ca8a4a8f-67c6-4bb5-bde7-f8935205d532",
+ "name": "auth-tool-cloudbase",
+ "namespace": "@TencentCloudBase/CloudBase-AI-ToolKit/auth-tool",
+ "author": "TencentCloudBase",
+ "license": "mit",
+ "repo": "TencentCloudBase/CloudBase-AI-ToolKit",
+ "source_url": "https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/tree/main/config/.claude/skills/auth-tool",
+ "raw_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-AI-ToolKit/main/config/.claude/skills/auth-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

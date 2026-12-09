@@ -1,0 +1,15 @@
+{
+ "id": "c104c675-add7-4d8a-9757-3899882ae3a5",
+ "name": "swiftui-empty-app-init",
+ "namespace": "@clawdbot/skills/swiftui-empty-app-init",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/ignaciocervino/swiftui-empty-app-init",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/ignaciocervino/swiftui-empty-app-init/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "mobile"
+}

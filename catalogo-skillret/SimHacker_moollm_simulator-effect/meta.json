@@ -1,0 +1,15 @@
+{
+ "id": "ff8175ad-c0b4-4610-80ce-996e61fe5e2c",
+ "name": "simulator-effect",
+ "namespace": "@SimHacker/moollm/simulator-effect",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/simulator-effect",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/simulator-effect/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

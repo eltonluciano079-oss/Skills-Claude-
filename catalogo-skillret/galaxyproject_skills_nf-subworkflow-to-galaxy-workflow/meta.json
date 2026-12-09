@@ -1,0 +1,15 @@
+{
+ "id": "40718e4b-de0d-461a-b51f-2da88a516f12",
+ "name": "nf-subworkflow-to-galaxy-workflow",
+ "namespace": "@galaxyproject/skills/nf-subworkflow-to-galaxy-workflow",
+ "author": "galaxyproject",
+ "license": "mit",
+ "repo": "galaxyproject/skills",
+ "source_url": "https://github.com/galaxyproject/skills/tree/main/nf-to-galaxy/nf-subworkflow-to-galaxy-workflow",
+ "raw_url": "https://raw.githubusercontent.com/galaxyproject/skills/main/nf-to-galaxy/nf-subworkflow-to-galaxy-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

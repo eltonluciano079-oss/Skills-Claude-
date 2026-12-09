@@ -1,0 +1,15 @@
+{
+ "id": "232ddc1f-11f2-4b2d-9cd3-83e055d02daf",
+ "name": "intent-signal-aggregator",
+ "namespace": "@OneWave-AI/claude-skills/intent-signal-aggregator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/intent-signal-aggregator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/intent-signal-aggregator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

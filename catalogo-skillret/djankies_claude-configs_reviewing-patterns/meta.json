@@ -1,0 +1,15 @@
+{
+ "id": "4ae1e46b-e40d-4f74-906f-5fa4341f875a",
+ "name": "reviewing-patterns",
+ "namespace": "@djankies/claude-configs/reviewing-patterns",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/zod-4/skills/reviewing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/zod-4/skills/reviewing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

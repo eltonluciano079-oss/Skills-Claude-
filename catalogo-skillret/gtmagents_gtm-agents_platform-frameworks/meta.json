@@ -1,0 +1,15 @@
+{
+ "id": "c9507994-ddcb-4d49-8f9a-b4a9aa385e05",
+ "name": "platform-frameworks",
+ "namespace": "@gtmagents/gtm-agents/platform-frameworks",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/social-media/skills/platform-frameworks",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/social-media/skills/platform-frameworks/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

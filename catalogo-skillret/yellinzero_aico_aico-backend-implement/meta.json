@@ -1,0 +1,15 @@
+{
+ "id": "12276fed-ee9c-4823-8add-98780da2f53c",
+ "name": "aico-backend-implement",
+ "namespace": "@yellinzero/aico/aico-backend-implement",
+ "author": "yellinzero",
+ "license": "apache-2.0",
+ "repo": "yellinzero/aico",
+ "source_url": "https://github.com/yellinzero/aico/tree/main/.claude/skills/aico-backend-implement",
+ "raw_url": "https://raw.githubusercontent.com/yellinzero/aico/main/.claude/skills/aico-backend-implement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

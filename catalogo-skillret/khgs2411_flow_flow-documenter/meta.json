@@ -1,0 +1,15 @@
+{
+ "id": "08d592e8-1874-42e9-b3dd-4d6d1a66069e",
+ "name": "flow-documenter",
+ "namespace": "@khgs2411/flow/flow-documenter",
+ "author": "khgs2411",
+ "license": "mit",
+ "repo": "khgs2411/flow",
+ "source_url": "https://github.com/khgs2411/flow/tree/master/framework/skills/flow-documenter",
+ "raw_url": "https://raw.githubusercontent.com/khgs2411/flow/master/framework/skills/flow-documenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

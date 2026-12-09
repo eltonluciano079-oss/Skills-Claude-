@@ -1,0 +1,15 @@
+{
+ "id": "cfab83f6-9c4a-43a4-8b07-394ed02645f5",
+ "name": "daily-morning-routine-alice-personal",
+ "namespace": "@ZachBeta/claude-as-coach/daily-morning-routine-alice-personal",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/examples/alice-the-athlete/skills/daily-morning-routine-alice-personal",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/examples/alice-the-athlete/skills/daily-morning-routine-alice-personal/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

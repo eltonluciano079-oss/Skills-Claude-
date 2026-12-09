@@ -1,0 +1,15 @@
+{
+ "id": "b34848d7-7676-48b4-ab31-3a75e57e3ad4",
+ "name": "express",
+ "namespace": "@blencorp/claude-code-kit/express",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/express/skills/express",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/express/skills/express/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

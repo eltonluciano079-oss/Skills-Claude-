@@ -1,0 +1,15 @@
+{
+ "id": "99d6526f-ed87-4468-b3db-0b46fbef453d",
+ "name": "example-visibility-test",
+ "namespace": "@Token-Eater/skills-marketplace/example-visibility-test",
+ "author": "Token-Eater",
+ "license": "mit",
+ "repo": "Token-Eater/skills-marketplace",
+ "source_url": "https://github.com/Token-Eater/skills-marketplace/tree/main/skills/example-visibility-test",
+ "raw_url": "https://raw.githubusercontent.com/Token-Eater/skills-marketplace/main/skills/example-visibility-test/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

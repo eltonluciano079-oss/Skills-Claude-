@@ -1,0 +1,15 @@
+{
+ "id": "de24a137-6d37-4770-a143-1f4f8f0f9b6e",
+ "name": "save-transcript",
+ "namespace": "@wustep/notion-transcripts/save-transcript",
+ "author": "wustep",
+ "license": "mit",
+ "repo": "wustep/notion-transcripts",
+ "source_url": "https://github.com/wustep/notion-transcripts/tree/main/.codex/skills/save-transcript",
+ "raw_url": "https://raw.githubusercontent.com/wustep/notion-transcripts/main/.codex/skills/save-transcript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

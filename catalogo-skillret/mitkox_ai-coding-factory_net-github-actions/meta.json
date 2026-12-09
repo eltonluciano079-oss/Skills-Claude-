@@ -1,0 +1,15 @@
+{
+ "id": "27a3fb06-16e6-44cc-9029-409b397cdc41",
+ "name": "net-github-actions",
+ "namespace": "@mitkox/ai-coding-factory/net-github-actions",
+ "author": "mitkox",
+ "license": "mit",
+ "repo": "mitkox/ai-coding-factory",
+ "source_url": "https://github.com/mitkox/ai-coding-factory/tree/master/.opencode/skill/net-github-actions",
+ "raw_url": "https://raw.githubusercontent.com/mitkox/ai-coding-factory/master/.opencode/skill/net-github-actions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

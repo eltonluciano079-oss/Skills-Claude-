@@ -1,0 +1,15 @@
+{
+ "id": "9bcbf0d1-59bc-487d-94cf-b157d2b23e8d",
+ "name": "case-study-writer",
+ "namespace": "@UsmanBuk/Portfolio/case-study-writer",
+ "author": "UsmanBuk",
+ "license": "mit",
+ "repo": "UsmanBuk/Portfolio",
+ "source_url": "https://github.com/UsmanBuk/Portfolio/tree/main/.claude/skills/case-study-writer",
+ "raw_url": "https://raw.githubusercontent.com/UsmanBuk/Portfolio/main/.claude/skills/case-study-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

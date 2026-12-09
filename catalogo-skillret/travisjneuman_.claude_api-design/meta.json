@@ -1,0 +1,15 @@
+{
+ "id": "e4ae6316-3ba7-4db4-a0bb-21b5a56a9a01",
+ "name": "api-design",
+ "namespace": "@travisjneuman/.claude/api-design",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/api-design",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6c8cf0fd-5773-4beb-a663-257afac88c42",
+ "name": "better-result-migrate-v2",
+ "namespace": "@dmmulroy/better-result/v2",
+ "author": "dmmulroy",
+ "license": "mit",
+ "repo": "dmmulroy/better-result",
+ "source_url": "https://github.com/dmmulroy/better-result/tree/main/skills/migrations/v2",
+ "raw_url": "https://raw.githubusercontent.com/dmmulroy/better-result/main/skills/migrations/v2/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

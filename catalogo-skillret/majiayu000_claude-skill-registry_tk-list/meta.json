@@ -1,0 +1,15 @@
+{
+ "id": "db2bb180-9ff5-4111-85ea-6b291fefb4a3",
+ "name": "tk-list",
+ "namespace": "@majiayu000/claude-skill-registry/tk-list",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/tk-list",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/tk-list/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

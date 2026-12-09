@@ -1,0 +1,15 @@
+{
+ "id": "24192b89-2eb7-403c-9e46-49ad045e0ac7",
+ "name": "Project Workflow & Build System",
+ "namespace": "@bash0C7/picotorokko/project-workflow",
+ "author": "bash0C7",
+ "license": "mit",
+ "repo": "bash0C7/picotorokko",
+ "source_url": "https://github.com/bash0C7/picotorokko/tree/main/.claude/skills/project-workflow",
+ "raw_url": "https://raw.githubusercontent.com/bash0C7/picotorokko/main/.claude/skills/project-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

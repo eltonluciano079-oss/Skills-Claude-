@@ -1,0 +1,15 @@
+{
+ "id": "74726a6c-3db6-4e9b-aa7c-b39e2544cddb",
+ "name": "thoughts-management",
+ "namespace": "@majiayu000/claude-skill-registry/thoughts-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/thoughts-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/thoughts-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9ccf7fca-76be-42f4-b530-f9a8534f5e65",
+ "name": "component-tester",
+ "namespace": "@sgcarstrends/sgcarstrends/component-tester",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/apps/web/.claude/skills/component-tester",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/apps/web/.claude/skills/component-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

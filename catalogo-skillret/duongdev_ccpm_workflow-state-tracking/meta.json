@@ -1,0 +1,15 @@
+{
+ "id": "25775529-f92f-4c94-b087-8f7343ad60ce",
+ "name": "workflow-state-tracking",
+ "namespace": "@duongdev/ccpm/workflow-state-tracking",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/workflow-state-tracking",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/workflow-state-tracking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

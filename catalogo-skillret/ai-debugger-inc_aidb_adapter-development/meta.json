@@ -1,0 +1,15 @@
+{
+ "id": "6c47c1d3-5861-4dd3-bcd8-965b42b25e58",
+ "name": "adapter-development",
+ "namespace": "@ai-debugger-inc/aidb/adapter-development",
+ "author": "ai-debugger-inc",
+ "license": "apache-2.0",
+ "repo": "ai-debugger-inc/aidb",
+ "source_url": "https://github.com/ai-debugger-inc/aidb/tree/main/.claude/skills/adapter-development",
+ "raw_url": "https://raw.githubusercontent.com/ai-debugger-inc/aidb/main/.claude/skills/adapter-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

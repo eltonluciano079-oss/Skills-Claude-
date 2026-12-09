@@ -1,0 +1,15 @@
+{
+ "id": "79ad591b-0ece-417d-88bf-05aeedbb6faf",
+ "name": "php-coding-standards",
+ "namespace": "@majiayu000/claude-skill-registry/php-coding-standards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/php-coding-standards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/php-coding-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

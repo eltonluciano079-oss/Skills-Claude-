@@ -1,0 +1,15 @@
+{
+ "id": "0e921b66-8155-4cbf-945d-cee4a6002558",
+ "name": "deployment-paradigms",
+ "namespace": "@doanchienthangdev/omgkit/deployment-paradigms",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ml-systems/deployment-paradigms",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ml-systems/deployment-paradigms/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

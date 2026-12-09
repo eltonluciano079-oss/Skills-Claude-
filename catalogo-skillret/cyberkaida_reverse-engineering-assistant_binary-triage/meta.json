@@ -1,0 +1,15 @@
+{
+ "id": "502f13d8-8091-4b9e-9a60-c68f7e68d64c",
+ "name": "binary-triage",
+ "namespace": "@cyberkaida/reverse-engineering-assistant/binary-triage",
+ "author": "cyberkaida",
+ "license": "apache-2.0",
+ "repo": "cyberkaida/reverse-engineering-assistant",
+ "source_url": "https://github.com/cyberkaida/reverse-engineering-assistant/tree/main/ReVa/skills/binary-triage",
+ "raw_url": "https://raw.githubusercontent.com/cyberkaida/reverse-engineering-assistant/main/ReVa/skills/binary-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "38c83e17-41e5-47c5-92bc-382f89fc3b15",
+ "name": "find-local-events",
+ "namespace": "@majiayu000/claude-skill-registry/find-local-events",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/find-local-events",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/find-local-events/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

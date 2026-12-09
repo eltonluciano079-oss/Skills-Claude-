@@ -1,0 +1,15 @@
+{
+ "id": "90015a60-e873-44dc-8ae5-391e4912b8aa",
+ "name": "android-development",
+ "namespace": "@travisjneuman/.claude/android-development",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/android-development",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/android-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

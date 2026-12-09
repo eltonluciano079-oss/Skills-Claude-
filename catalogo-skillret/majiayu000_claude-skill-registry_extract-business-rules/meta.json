@@ -1,0 +1,15 @@
+{
+ "id": "88287a91-30ce-40ba-bf93-16b2f6cae3bc",
+ "name": "extract-business-rules",
+ "namespace": "@majiayu000/claude-skill-registry/extract-business-rules",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/extract-business-rules",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/extract-business-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0693e703-21dc-49db-aaed-d7dac6ed998c",
+ "name": "Tool Permission Model",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/tool-permission-model",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/54-agentops/tool-permission-model",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/54-agentops/tool-permission-model/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

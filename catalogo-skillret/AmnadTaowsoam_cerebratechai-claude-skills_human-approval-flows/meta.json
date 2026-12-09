@@ -1,0 +1,15 @@
+{
+ "id": "0ceea136-6626-4dff-9d52-4b84be74540c",
+ "name": "Human-in-the-Loop Workflows",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/human-approval-flows",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/44-ai-governance/human-approval-flows",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/44-ai-governance/human-approval-flows/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

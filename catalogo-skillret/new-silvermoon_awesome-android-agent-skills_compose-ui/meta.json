@@ -1,0 +1,15 @@
+{
+ "id": "59d1ea22-6c3f-40ed-86b3-9419f88de2d0",
+ "name": "compose-ui",
+ "namespace": "@new-silvermoon/awesome-android-agent-skills/compose-ui",
+ "author": "new-silvermoon",
+ "license": "apache-2.0",
+ "repo": "new-silvermoon/awesome-android-agent-skills",
+ "source_url": "https://github.com/new-silvermoon/awesome-android-agent-skills/tree/main/.github/skills/compose-ui",
+ "raw_url": "https://raw.githubusercontent.com/new-silvermoon/awesome-android-agent-skills/main/.github/skills/compose-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

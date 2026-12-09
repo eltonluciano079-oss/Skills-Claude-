@@ -1,0 +1,15 @@
+{
+ "id": "1a05ba1f-4aac-46dd-aa4a-50ea38509b49",
+ "name": "terraform",
+ "namespace": "@mauromedda/agent-toolkit/terraform",
+ "author": "mauromedda",
+ "license": "mit",
+ "repo": "mauromedda/agent-toolkit",
+ "source_url": "https://github.com/mauromedda/agent-toolkit/tree/main/skills/terraform",
+ "raw_url": "https://raw.githubusercontent.com/mauromedda/agent-toolkit/main/skills/terraform/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

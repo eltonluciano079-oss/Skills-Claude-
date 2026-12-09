@@ -1,0 +1,15 @@
+{
+ "id": "35628d6a-9540-4c22-adc2-23e31a9b8d02",
+ "name": "context-degradation",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/context-degradation",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-degradation",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/context-degradation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "debug",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

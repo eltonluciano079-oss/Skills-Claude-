@@ -1,0 +1,15 @@
+{
+ "id": "19d5bd8e-bfe9-406a-9c46-3dcae59c86e8",
+ "name": "websocket-implementation",
+ "namespace": "@secondsky/claude-skills/websocket-implementation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/websocket-implementation/skills/websocket-implementation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/websocket-implementation/skills/websocket-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

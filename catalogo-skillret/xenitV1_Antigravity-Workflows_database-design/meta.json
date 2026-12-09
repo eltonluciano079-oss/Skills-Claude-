@@ -1,0 +1,15 @@
+{
+ "id": "980bef3c-a3c5-4e1c-9244-687d2d997d70",
+ "name": "database-design",
+ "namespace": "@xenitV1/Antigravity-Workflows/database-design",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/database-design",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/database-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

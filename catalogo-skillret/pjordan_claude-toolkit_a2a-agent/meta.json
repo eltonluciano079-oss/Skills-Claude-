@@ -1,0 +1,15 @@
+{
+ "id": "206818da-eacf-4377-b7ad-b08a24204f9c",
+ "name": "a2a-agent",
+ "namespace": "@pjordan/claude-toolkit/a2a-agent",
+ "author": "pjordan",
+ "license": "mit",
+ "repo": "pjordan/claude-toolkit",
+ "source_url": "https://github.com/pjordan/claude-toolkit/tree/main/skills/examples/a2a-agent",
+ "raw_url": "https://raw.githubusercontent.com/pjordan/claude-toolkit/main/skills/examples/a2a-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fda9faa9-49d9-4823-bb31-05770cf30632",
+ "name": "modelica",
+ "namespace": "@plurigrid/asi/modelica",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/modelica",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/modelica/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

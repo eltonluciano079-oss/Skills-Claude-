@@ -1,0 +1,15 @@
+{
+ "id": "fef8da4c-81b1-46d7-a11f-06730bed3204",
+ "name": "fuzzy-match",
+ "namespace": "@benchflow-ai/skillsbench/fuzzy-match",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/invoice-fraud-detection/environment/skills/fuzzy-match",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/invoice-fraud-detection/environment/skills/fuzzy-match/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

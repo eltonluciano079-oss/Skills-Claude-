@@ -1,0 +1,15 @@
+{
+ "id": "70a5cdd0-4152-4306-b266-4b575495cd96",
+ "name": "architecture-review",
+ "namespace": "@All-The-Vibes/skills-catalog/architecture-review",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/engineering/architecture-review",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/engineering/architecture-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

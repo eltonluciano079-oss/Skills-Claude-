@@ -1,0 +1,15 @@
+{
+ "id": "fb5f9895-7518-4e67-b84f-d89ff48c1e77",
+ "name": "sentence-transformers",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/sentence-transformers",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/15-rag/sentence-transformers",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/15-rag/sentence-transformers/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "ai_agents"
+}

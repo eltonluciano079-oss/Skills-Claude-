@@ -1,0 +1,15 @@
+{
+ "id": "66c511a4-7531-482a-b0cf-0ec2b61b2f1d",
+ "name": "mern-patterns",
+ "namespace": "@Lobbi-Docs/claude/mern-patterns",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/lobbi-platform-manager/skills/mern-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/lobbi-platform-manager/skills/mern-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "33bc39b5-a68c-4e4f-8c90-962540635070",
+ "name": "neuropixels-analysis",
+ "namespace": "@davila7/claude-code-templates/neuropixels-analysis",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/scientific/neuropixels-analysis",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/scientific/neuropixels-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

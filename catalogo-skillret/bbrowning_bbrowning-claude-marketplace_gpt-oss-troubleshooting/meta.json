@@ -1,0 +1,15 @@
+{
+ "id": "e885ffe8-c683-4cd2-a4a7-1bf54c186522",
+ "name": "Troubleshooting gpt-oss and vLLM Errors",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/gpt-oss-troubleshooting",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/gpt-oss-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/gpt-oss-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

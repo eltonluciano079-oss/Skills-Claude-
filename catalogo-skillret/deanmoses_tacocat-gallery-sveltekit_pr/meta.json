@@ -1,0 +1,15 @@
+{
+ "id": "5c9de0ca-1bd2-4d54-900a-4c3f1c2e6c12",
+ "name": "pr",
+ "namespace": "@deanmoses/tacocat-gallery-sveltekit/pr",
+ "author": "deanmoses",
+ "license": "mit",
+ "repo": "deanmoses/tacocat-gallery-sveltekit",
+ "source_url": "https://github.com/deanmoses/tacocat-gallery-sveltekit/tree/main/.claude/skills/pr",
+ "raw_url": "https://raw.githubusercontent.com/deanmoses/tacocat-gallery-sveltekit/main/.claude/skills/pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

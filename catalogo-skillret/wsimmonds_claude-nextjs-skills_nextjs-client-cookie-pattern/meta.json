@@ -1,0 +1,15 @@
+{
+ "id": "6833cb36-0eef-4cb3-bcff-6d4116640769",
+ "name": "nextjs-client-cookie-pattern",
+ "namespace": "@wsimmonds/claude-nextjs-skills/nextjs-client-cookie-pattern",
+ "author": "wsimmonds",
+ "license": "mit",
+ "repo": "wsimmonds/claude-nextjs-skills",
+ "source_url": "https://github.com/wsimmonds/claude-nextjs-skills/tree/main/nextjs-client-cookie-pattern",
+ "raw_url": "https://raw.githubusercontent.com/wsimmonds/claude-nextjs-skills/main/nextjs-client-cookie-pattern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6c42d1bd-68b9-43d4-9bcd-239b4e412a2e",
+ "name": "confidence-levels",
+ "namespace": "@jagreehal/jagreehal-claude-skills/confidence-levels",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/confidence-levels",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/confidence-levels/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

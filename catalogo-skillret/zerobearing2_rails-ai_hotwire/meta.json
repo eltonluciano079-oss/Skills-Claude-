@@ -1,0 +1,15 @@
+{
+ "id": "015550a8-6abe-48d2-9011-92d2cfc6f382",
+ "name": "rails-ai:hotwire",
+ "namespace": "@zerobearing2/rails-ai/hotwire",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/hotwire",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/hotwire/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5b716ace-005d-4efc-a076-e82fb98c7d6e",
+ "name": "maker",
+ "namespace": "@alanben/ClaudeSkills/maker",
+ "author": "alanben",
+ "license": "mit",
+ "repo": "alanben/ClaudeSkills",
+ "source_url": "https://github.com/alanben/ClaudeSkills/tree/main/maker",
+ "raw_url": "https://raw.githubusercontent.com/alanben/ClaudeSkills/main/maker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

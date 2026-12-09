@@ -1,0 +1,15 @@
+{
+ "id": "e99dee75-4fe5-48a9-be75-9bb4e4514237",
+ "name": "steno",
+ "namespace": "@shandley/stenograph/steno",
+ "author": "shandley",
+ "license": "mit",
+ "repo": "shandley/stenograph",
+ "source_url": "https://github.com/shandley/stenograph/tree/main/.claude/skills/steno",
+ "raw_url": "https://raw.githubusercontent.com/shandley/stenograph/main/.claude/skills/steno/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dd525160-47d2-45e9-a47f-30465b9a6046",
+ "name": "web-test-report",
+ "namespace": "@automata-network/agent-skills/web-test-report",
+ "author": "automata-network",
+ "license": "mit",
+ "repo": "automata-network/agent-skills",
+ "source_url": "https://github.com/automata-network/agent-skills/tree/main/web-test-report",
+ "raw_url": "https://raw.githubusercontent.com/automata-network/agent-skills/main/web-test-report/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

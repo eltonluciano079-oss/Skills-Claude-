@@ -1,0 +1,15 @@
+{
+ "id": "ed6911a8-1a36-449d-80f2-cfad1a9db03e",
+ "name": "repeller",
+ "namespace": "@plurigrid/asi/repeller",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/repeller",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/repeller/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

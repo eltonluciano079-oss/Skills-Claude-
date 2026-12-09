@@ -1,0 +1,15 @@
+{
+ "id": "fa183ca5-d231-4504-8dcb-3d1ba8029ed9",
+ "name": "api-design",
+ "namespace": "@jakoss/RSSVibe/api-design",
+ "author": "jakoss",
+ "license": "mit",
+ "repo": "jakoss/RSSVibe",
+ "source_url": "https://github.com/jakoss/RSSVibe/tree/main/.claude/skills/api-design",
+ "raw_url": "https://raw.githubusercontent.com/jakoss/RSSVibe/main/.claude/skills/api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

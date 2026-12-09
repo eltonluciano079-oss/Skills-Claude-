@@ -1,0 +1,15 @@
+{
+ "id": "239e2197-c6c8-4884-acd5-bfcc743357ea",
+ "name": "remote-work",
+ "namespace": "@rysweet/AzureHayMaker/remote-work",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/remote-work",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/remote-work/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4bfa5a54-955f-484f-b12e-44bb43f80ff7",
+ "name": "gamma",
+ "namespace": "@clawdbot/skills/gamma",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/stopmoclay/gamma",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/stopmoclay/gamma/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

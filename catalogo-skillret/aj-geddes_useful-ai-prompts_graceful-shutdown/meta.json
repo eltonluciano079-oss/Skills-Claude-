@@ -1,0 +1,15 @@
+{
+ "id": "265633f0-0f83-4183-b3c9-681b11eabc49",
+ "name": "graceful-shutdown",
+ "namespace": "@aj-geddes/useful-ai-prompts/graceful-shutdown",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/graceful-shutdown",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/graceful-shutdown/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

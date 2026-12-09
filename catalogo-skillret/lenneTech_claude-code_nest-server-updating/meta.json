@@ -1,0 +1,15 @@
+{
+ "id": "f0fe92a2-7626-44c8-85eb-1291bb54874a",
+ "name": "nest-server-updating",
+ "namespace": "@lenneTech/claude-code/nest-server-updating",
+ "author": "lenneTech",
+ "license": "mit",
+ "repo": "lenneTech/claude-code",
+ "source_url": "https://github.com/lenneTech/claude-code/tree/main/plugins/lt-dev/skills/nest-server-updating",
+ "raw_url": "https://raw.githubusercontent.com/lenneTech/claude-code/main/plugins/lt-dev/skills/nest-server-updating/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

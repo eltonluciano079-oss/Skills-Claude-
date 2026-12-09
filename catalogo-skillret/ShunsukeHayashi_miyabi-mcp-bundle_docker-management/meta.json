@@ -1,0 +1,15 @@
+{
+ "id": "1ba636a5-8173-4761-b326-5a704b924e78",
+ "name": "docker-management",
+ "namespace": "@ShunsukeHayashi/miyabi-mcp-bundle/docker-management",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/miyabi-mcp-bundle",
+ "source_url": "https://github.com/ShunsukeHayashi/miyabi-mcp-bundle/tree/main/.claude/skills/docker-management",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/miyabi-mcp-bundle/main/.claude/skills/docker-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

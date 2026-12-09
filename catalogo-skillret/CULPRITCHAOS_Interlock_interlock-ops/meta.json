@@ -1,0 +1,15 @@
+{
+ "id": "4f95ae78-d0f3-4d52-92bb-e290557433b9",
+ "name": "interlock-ops",
+ "namespace": "@CULPRITCHAOS/Interlock/interlock-ops",
+ "author": "CULPRITCHAOS",
+ "license": "mit",
+ "repo": "CULPRITCHAOS/Interlock",
+ "source_url": "https://github.com/CULPRITCHAOS/Interlock/tree/main/.claude/skills/interlock-ops",
+ "raw_url": "https://raw.githubusercontent.com/CULPRITCHAOS/Interlock/main/.claude/skills/interlock-ops/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "security"
+}

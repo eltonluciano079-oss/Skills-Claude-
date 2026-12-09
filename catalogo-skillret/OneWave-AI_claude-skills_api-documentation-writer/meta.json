@@ -1,0 +1,15 @@
+{
+ "id": "5557bd44-5f85-4996-b8ca-887bc5b7ec46",
+ "name": "api-documentation-writer",
+ "namespace": "@OneWave-AI/claude-skills/api-documentation-writer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/api-documentation-writer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/api-documentation-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

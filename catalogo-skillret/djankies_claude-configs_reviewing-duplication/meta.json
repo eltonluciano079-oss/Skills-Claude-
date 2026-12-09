@@ -1,0 +1,15 @@
+{
+ "id": "01c82631-b4da-4564-ab7c-66fabb7b3fee",
+ "name": "reviewing-duplication",
+ "namespace": "@djankies/claude-configs/reviewing-duplication",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/review/skills/reviewing-duplication",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/review/skills/reviewing-duplication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

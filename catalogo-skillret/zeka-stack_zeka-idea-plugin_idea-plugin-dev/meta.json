@@ -1,0 +1,15 @@
+{
+ "id": "35b57019-de21-4c62-abfe-cadfc2f43d2e",
+ "name": "idea-plugin-dev",
+ "namespace": "@zeka-stack/zeka-idea-plugin/idea-plugin-dev",
+ "author": "zeka-stack",
+ "license": "mit",
+ "repo": "zeka-stack/zeka-idea-plugin",
+ "source_url": "https://github.com/zeka-stack/zeka-idea-plugin/tree/main/.claude/skills/idea-plugin-dev",
+ "raw_url": "https://raw.githubusercontent.com/zeka-stack/zeka-idea-plugin/main/.claude/skills/idea-plugin-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

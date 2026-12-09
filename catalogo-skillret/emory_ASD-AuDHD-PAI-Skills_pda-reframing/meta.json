@@ -1,0 +1,15 @@
+{
+ "id": "89f165ec-7539-4802-8c2d-b69d18551ea8",
+ "name": "pda-reframing",
+ "namespace": "@emory/ASD-AuDHD-PAI-Skills/pda-reframing",
+ "author": "emory",
+ "license": "mit",
+ "repo": "emory/ASD-AuDHD-PAI-Skills",
+ "source_url": "https://github.com/emory/ASD-AuDHD-PAI-Skills/tree/main/Skills/pda-reframing",
+ "raw_url": "https://raw.githubusercontent.com/emory/ASD-AuDHD-PAI-Skills/main/Skills/pda-reframing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

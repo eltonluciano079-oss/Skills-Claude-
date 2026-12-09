@@ -1,0 +1,15 @@
+{
+ "id": "25c539f3-2b23-476c-9e91-1a1127d5aad4",
+ "name": "generic-fullstack-feature-developer",
+ "namespace": "@travisjneuman/.claude/generic-fullstack-feature-developer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-fullstack-feature-developer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-fullstack-feature-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

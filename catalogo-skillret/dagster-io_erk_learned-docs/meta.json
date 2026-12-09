@@ -1,0 +1,15 @@
+{
+ "id": "f93b0052-aa3d-43f2-b9c7-6d80e165682a",
+ "name": "learned-docs",
+ "namespace": "@dagster-io/erk/learned-docs",
+ "author": "dagster-io",
+ "license": "mit",
+ "repo": "dagster-io/erk",
+ "source_url": "https://github.com/dagster-io/erk/tree/master/.claude/skills/learned-docs",
+ "raw_url": "https://raw.githubusercontent.com/dagster-io/erk/master/.claude/skills/learned-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

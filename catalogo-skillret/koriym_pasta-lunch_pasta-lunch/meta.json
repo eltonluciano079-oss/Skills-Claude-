@@ -1,0 +1,15 @@
+{
+ "id": "c895aefd-e183-4e1a-8c2e-50d0411978ae",
+ "name": "pasta-lunch",
+ "namespace": "@koriym/pasta-lunch/pasta-lunch",
+ "author": "koriym",
+ "license": "mit",
+ "repo": "koriym/pasta-lunch",
+ "source_url": "https://github.com/koriym/pasta-lunch/tree/1.x/skills/pasta-lunch",
+ "raw_url": "https://raw.githubusercontent.com/koriym/pasta-lunch/1.x/skills/pasta-lunch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

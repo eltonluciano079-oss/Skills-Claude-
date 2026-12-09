@@ -1,0 +1,15 @@
+{
+ "id": "1bdfd4e9-41b8-4f33-861d-3506354438d0",
+ "name": "infra-security-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/infra-security-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/infra-security-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/infra-security-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "devops_infra"
+}

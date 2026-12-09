@@ -1,0 +1,15 @@
+{
+ "id": "987b0762-0bbd-4242-b307-45d19e44ee01",
+ "name": "cursor-docs",
+ "namespace": "@melodic-software/claude-code-plugins/cursor-docs",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/cursor-ecosystem/skills/cursor-docs",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/cursor-ecosystem/skills/cursor-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

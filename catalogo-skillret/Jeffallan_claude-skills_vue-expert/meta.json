@@ -1,0 +1,15 @@
+{
+ "id": "233fe245-7627-4a95-8d50-7b62cc552183",
+ "name": "vue-expert",
+ "namespace": "@Jeffallan/claude-skills/vue-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/vue-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/vue-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

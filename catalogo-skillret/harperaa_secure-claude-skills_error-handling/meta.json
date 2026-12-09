@@ -1,0 +1,15 @@
+{
+ "id": "b1da90a6-6f40-4457-a70e-74bb3793ae6f",
+ "name": "secure-error-handling",
+ "namespace": "@harperaa/secure-claude-skills/error-handling",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/error-handling",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

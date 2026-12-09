@@ -1,0 +1,15 @@
+{
+ "id": "7418f659-7c4f-40ee-9cfc-882cf94108a8",
+ "name": "api-load-tester",
+ "namespace": "@TerminalSkills/skills/api-load-tester",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/api-load-tester",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/api-load-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

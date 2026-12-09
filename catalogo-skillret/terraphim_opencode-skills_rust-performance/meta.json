@@ -1,0 +1,15 @@
+{
+ "id": "2745c13d-0a36-4327-97c4-21e1a2285fe9",
+ "name": "rust-performance",
+ "namespace": "@terraphim/opencode-skills/rust-performance",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/rust-performance",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/rust-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

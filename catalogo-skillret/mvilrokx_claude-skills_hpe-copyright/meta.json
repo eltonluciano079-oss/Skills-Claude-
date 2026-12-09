@@ -1,0 +1,15 @@
+{
+ "id": "eac4ebe7-3a30-45b5-9d2d-79786db3ef38",
+ "name": "hpe-copyright",
+ "namespace": "@mvilrokx/claude-skills/hpe-copyright",
+ "author": "mvilrokx",
+ "license": "mit",
+ "repo": "mvilrokx/claude-skills",
+ "source_url": "https://github.com/mvilrokx/claude-skills/tree/main/hpe-copyright",
+ "raw_url": "https://raw.githubusercontent.com/mvilrokx/claude-skills/main/hpe-copyright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

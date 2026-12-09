@@ -1,0 +1,15 @@
+{
+ "id": "7d24fdb3-111a-4691-b72b-1878ae9f27b5",
+ "name": "json-schema",
+ "namespace": "@mcclowes/vague/json-schema",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/json-schema",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/json-schema/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

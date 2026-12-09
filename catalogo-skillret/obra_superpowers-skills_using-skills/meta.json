@@ -1,0 +1,15 @@
+{
+ "id": "b6e61a6f-5be0-4328-9bc5-3096e512dfda",
+ "name": "Getting Started with Skills",
+ "namespace": "@obra/superpowers-skills/using-skills",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers-skills",
+ "source_url": "https://github.com/obra/superpowers-skills/tree/main/skills/using-skills",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers-skills/main/skills/using-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

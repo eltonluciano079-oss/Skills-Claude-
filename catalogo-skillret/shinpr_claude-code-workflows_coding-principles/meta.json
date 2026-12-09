@@ -1,0 +1,15 @@
+{
+ "id": "57406f59-9c85-4929-ac0b-0cc15477121d",
+ "name": "coding-principles",
+ "namespace": "@shinpr/claude-code-workflows/coding-principles",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/claude-code-workflows",
+ "source_url": "https://github.com/shinpr/claude-code-workflows/tree/main/skills/coding-principles",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/claude-code-workflows/main/skills/coding-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

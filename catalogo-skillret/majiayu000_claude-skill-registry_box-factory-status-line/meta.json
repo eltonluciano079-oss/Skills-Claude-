@@ -1,0 +1,15 @@
+{
+ "id": "6d63b690-cf77-4816-bbcf-f956ca17e8f6",
+ "name": "box-factory-status-line",
+ "namespace": "@majiayu000/claude-skill-registry/box-factory-status-line",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/box-factory-status-line",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/box-factory-status-line/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

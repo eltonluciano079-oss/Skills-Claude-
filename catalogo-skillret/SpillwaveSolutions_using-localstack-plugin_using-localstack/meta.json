@@ -1,0 +1,15 @@
+{
+ "id": "4299bf08-8c32-4f14-a23a-06e8c5b8f40f",
+ "name": "using-localstack",
+ "namespace": "@SpillwaveSolutions/using-localstack-plugin/using-localstack",
+ "author": "SpillwaveSolutions",
+ "license": "mit",
+ "repo": "SpillwaveSolutions/using-localstack-plugin",
+ "source_url": "https://github.com/SpillwaveSolutions/using-localstack-plugin/tree/main/plugins/using-localstack-plugin/skills/using-localstack",
+ "raw_url": "https://raw.githubusercontent.com/SpillwaveSolutions/using-localstack-plugin/main/plugins/using-localstack-plugin/skills/using-localstack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

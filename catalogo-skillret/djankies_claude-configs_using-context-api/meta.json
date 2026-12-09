@@ -1,0 +1,15 @@
+{
+ "id": "c359d739-4194-4cb2-a901-19f8eaf3489a",
+ "name": "using-context-api",
+ "namespace": "@djankies/claude-configs/using-context-api",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/using-context-api",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/using-context-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

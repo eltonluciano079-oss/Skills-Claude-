@@ -1,0 +1,15 @@
+{
+ "id": "8fdd2e8c-1751-441a-b09e-27e75017d027",
+ "name": "flutter-expert",
+ "namespace": "@Jeffallan/claude-skills/flutter-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/flutter-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/flutter-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f4686665-00bc-4142-9d12-7d5b64c19c4a",
+ "name": "infrastructure",
+ "namespace": "@williamzujkowski/standards/infrastructure",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/devops/infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/devops/infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

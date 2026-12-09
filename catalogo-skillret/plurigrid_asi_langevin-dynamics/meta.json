@@ -1,0 +1,15 @@
+{
+ "id": "bb345d0b-0b9e-4749-936e-26d2013adb02",
+ "name": "langevin-dynamics",
+ "namespace": "@plurigrid/asi/langevin-dynamics",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/langevin-dynamics",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/langevin-dynamics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

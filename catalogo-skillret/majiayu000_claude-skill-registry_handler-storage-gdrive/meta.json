@@ -1,0 +1,15 @@
+{
+ "id": "50f91232-fcf5-4f8f-abff-4ccdc4dadc1f",
+ "name": "handler-storage-gdrive",
+ "namespace": "@majiayu000/claude-skill-registry/handler-storage-gdrive",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/handler-storage-gdrive",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/handler-storage-gdrive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

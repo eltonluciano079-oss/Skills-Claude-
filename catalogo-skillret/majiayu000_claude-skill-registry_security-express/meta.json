@@ -1,0 +1,15 @@
+{
+ "id": "78778e0a-d832-437d-afc5-7617c69d9385",
+ "name": "security-express",
+ "namespace": "@majiayu000/claude-skill-registry/security-express",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/security-express",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/security-express/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

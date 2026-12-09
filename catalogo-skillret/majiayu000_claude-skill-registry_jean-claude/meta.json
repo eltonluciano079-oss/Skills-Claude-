@@ -1,0 +1,15 @@
+{
+ "id": "2a0e98ea-d323-4834-a14e-b06de8a9c45d",
+ "name": "jean-claude",
+ "namespace": "@majiayu000/claude-skill-registry/jean-claude",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/jean-claude",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/jean-claude/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

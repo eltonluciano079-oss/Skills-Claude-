@@ -1,0 +1,15 @@
+{
+ "id": "6545691f-abf7-4ddf-955a-ee804968c50f",
+ "name": "supabase-nextjs",
+ "namespace": "@alinaqi/claude-bootstrap/supabase-nextjs",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/supabase-nextjs",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/supabase-nextjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff3d81a2-3d04-4a12-9e97-a896aae6ed46",
+ "name": "gherkin-authoring",
+ "namespace": "@melodic-software/claude-code-plugins/gherkin-authoring",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/spec-driven-development/skills/gherkin-authoring",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/spec-driven-development/skills/gherkin-authoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

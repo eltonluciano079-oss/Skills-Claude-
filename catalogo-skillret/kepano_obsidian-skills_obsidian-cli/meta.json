@@ -1,0 +1,15 @@
+{
+ "id": "6c26baaf-160e-41f1-8a04-cc57263758f6",
+ "name": "obsidian-cli",
+ "namespace": "@kepano/obsidian-skills/obsidian-cli",
+ "author": "kepano",
+ "license": "mit",
+ "repo": "kepano/obsidian-skills",
+ "source_url": "https://github.com/kepano/obsidian-skills/tree/main/skills/obsidian-cli",
+ "raw_url": "https://raw.githubusercontent.com/kepano/obsidian-skills/main/skills/obsidian-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "92539ab5-e897-4bcd-8da3-b12d7e4bad9f",
+ "name": "trimet",
+ "namespace": "@clawdbot/skills/trimet",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mjrussell/trimet",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mjrussell/trimet/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

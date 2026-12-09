@@ -1,0 +1,15 @@
+{
+ "id": "89e76e48-e75b-404f-b9bd-ccf3837aa472",
+ "name": "etl-designer",
+ "namespace": "@armanzeroeight/fastagent-plugins/etl-designer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/data-engineer/skills/etl-designer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/data-engineer/skills/etl-designer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

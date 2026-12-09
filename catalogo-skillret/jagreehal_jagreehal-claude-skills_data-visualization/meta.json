@@ -1,0 +1,15 @@
+{
+ "id": "ff4f6b8a-8023-48d8-8159-c3173a253d72",
+ "name": "data-visualization",
+ "namespace": "@jagreehal/jagreehal-claude-skills/data-visualization",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/data-visualization",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/data-visualization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

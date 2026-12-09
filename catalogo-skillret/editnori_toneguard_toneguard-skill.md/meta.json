@@ -1,0 +1,15 @@
+{
+ "id": "5b778c19-b2ef-4a3c-8c30-d3bf9b400942",
+ "name": "ToneGuard Writing Style",
+ "namespace": "@editnori/toneguard/toneguard-skill.md",
+ "author": "editnori",
+ "license": "mit",
+ "repo": "editnori/toneguard",
+ "source_url": "https://github.com/editnori/toneguard/tree/main/vscode-extension/skills/toneguard-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/editnori/toneguard/main/vscode-extension/skills/toneguard-skill.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "11889e8e-7f96-4c48-80ac-17d2ec3ee83b",
+ "name": "skill-audit",
+ "namespace": "@majiayu000/claude-skill-registry/skill-audit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/skill-audit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/skill-audit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

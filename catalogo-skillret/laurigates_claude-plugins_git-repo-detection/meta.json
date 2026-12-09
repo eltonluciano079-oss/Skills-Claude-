@@ -1,0 +1,15 @@
+{
+ "id": "36d9d78c-79f6-4c13-9c53-17dc3380b7e0",
+ "name": "Git Repository Detection",
+ "namespace": "@laurigates/claude-plugins/git-repo-detection",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/git-plugin/skills/git-repo-detection",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/git-plugin/skills/git-repo-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

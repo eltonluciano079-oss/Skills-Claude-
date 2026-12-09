@@ -1,0 +1,15 @@
+{
+ "id": "c6b9992e-f404-4dcb-90d9-9a03edcae5e5",
+ "name": "loop-vectorizer",
+ "namespace": "@omriwen/PRISM/loop-vectorizer",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/loop-vectorizer",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/loop-vectorizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1aa99866-4ed4-42ed-8f09-6f1702a5beb4",
+ "name": "documentation-research",
+ "namespace": "@jpoutrin/product-forge/documentation-research",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/python-experts/skills/documentation-research",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/python-experts/skills/documentation-research/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

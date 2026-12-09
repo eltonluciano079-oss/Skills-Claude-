@@ -1,0 +1,15 @@
+{
+ "id": "8757045f-de9c-4409-9805-ce575e6b1f88",
+ "name": "slo-alerting",
+ "namespace": "@nexus-labs-automation/backend-observability/slo-alerting",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/backend-observability",
+ "source_url": "https://github.com/nexus-labs-automation/backend-observability/tree/main/skills/slo-alerting",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/backend-observability/main/skills/slo-alerting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

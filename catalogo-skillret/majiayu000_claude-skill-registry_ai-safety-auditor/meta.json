@@ -1,0 +1,15 @@
+{
+ "id": "b63aa8ec-7515-4049-a55b-9a4879a2d496",
+ "name": "AI Safety Auditor",
+ "namespace": "@majiayu000/claude-skill-registry/ai-safety-auditor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ai-safety-auditor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ai-safety-auditor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

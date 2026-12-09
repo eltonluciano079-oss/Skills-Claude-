@@ -1,0 +1,15 @@
+{
+ "id": "4ab6cd82-1a6a-4c3b-92c4-d8c0fc4845a7",
+ "name": "julien-mcp-installer",
+ "namespace": "@majiayu000/claude-skill-registry/julien-mcp-installer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/julien-mcp-installer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/julien-mcp-installer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "98eb88cb-fcb6-4df4-a0b7-3244c7cf34e9",
+ "name": "lcp-protocol-spec",
+ "namespace": "@YusukeShimizu/lightning-compute-protocol/lcp-protocol-spec",
+ "author": "YusukeShimizu",
+ "license": "mit",
+ "repo": "YusukeShimizu/lightning-compute-protocol",
+ "source_url": "https://github.com/YusukeShimizu/lightning-compute-protocol/tree/main/.codex/skills/lcp-protocol-spec",
+ "raw_url": "https://raw.githubusercontent.com/YusukeShimizu/lightning-compute-protocol/main/.codex/skills/lcp-protocol-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

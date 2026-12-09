@@ -1,0 +1,15 @@
+{
+ "id": "c39db542-b428-41a1-b118-24c56c48e693",
+ "name": "workflow-automation",
+ "namespace": "@sickn33/antigravity-awesome-skills/workflow-automation",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/workflow-automation",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/workflow-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

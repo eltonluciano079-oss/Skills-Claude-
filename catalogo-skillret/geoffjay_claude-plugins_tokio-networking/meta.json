@@ -1,0 +1,15 @@
+{
+ "id": "c1e903f5-4909-42b9-8868-c8ce122f9a8d",
+ "name": "tokio-networking",
+ "namespace": "@geoffjay/claude-plugins/tokio-networking",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/rust-tokio-expert/skills/tokio-networking",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/rust-tokio-expert/skills/tokio-networking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

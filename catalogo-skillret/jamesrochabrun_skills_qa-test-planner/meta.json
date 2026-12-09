@@ -1,0 +1,15 @@
+{
+ "id": "7857f35d-ae96-47df-9b46-1cc4bb8d7b9d",
+ "name": "qa-test-planner",
+ "namespace": "@jamesrochabrun/skills/qa-test-planner",
+ "author": "jamesrochabrun",
+ "license": "mit",
+ "repo": "jamesrochabrun/skills",
+ "source_url": "https://github.com/jamesrochabrun/skills/tree/main/skills/qa-test-planner",
+ "raw_url": "https://raw.githubusercontent.com/jamesrochabrun/skills/main/skills/qa-test-planner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

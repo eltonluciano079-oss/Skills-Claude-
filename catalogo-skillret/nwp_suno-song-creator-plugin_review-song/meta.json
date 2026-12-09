@@ -1,0 +1,15 @@
+{
+ "id": "098c8a16-df67-4b58-a1a1-723ecd56ce99",
+ "name": "Review Suno Song",
+ "namespace": "@nwp/suno-song-creator-plugin/review-song",
+ "author": "nwp",
+ "license": "mit",
+ "repo": "nwp/suno-song-creator-plugin",
+ "source_url": "https://github.com/nwp/suno-song-creator-plugin/tree/master/skills/suno-song-creator/skills/review-song",
+ "raw_url": "https://raw.githubusercontent.com/nwp/suno-song-creator-plugin/master/skills/suno-song-creator/skills/review-song/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

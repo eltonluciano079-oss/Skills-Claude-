@@ -1,0 +1,15 @@
+{
+ "id": "134f6d9f-9a4b-4f7f-9845-f372d8db9166",
+ "name": "unit-testing-framework",
+ "namespace": "@aj-geddes/useful-ai-prompts/unit-testing-framework",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/unit-testing-framework",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/unit-testing-framework/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c5749c9b-6d7f-43a8-bc5c-c144c05ecd87",
+ "name": "iaqi",
+ "namespace": "@bengous/claude-code-plugins/iaqi",
+ "author": "bengous",
+ "license": "mit",
+ "repo": "bengous/claude-code-plugins",
+ "source_url": "https://github.com/bengous/claude-code-plugins/tree/main/software-craft/skills/iaqi",
+ "raw_url": "https://raw.githubusercontent.com/bengous/claude-code-plugins/main/software-craft/skills/iaqi/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

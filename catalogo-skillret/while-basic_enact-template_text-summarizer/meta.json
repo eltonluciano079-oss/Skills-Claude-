@@ -1,0 +1,15 @@
+{
+ "id": "f081a9df-87a5-4184-a0e9-f65925ce761a",
+ "name": "enact/text-summarizer",
+ "namespace": "@while-basic/enact-template/text-summarizer",
+ "author": "while-basic",
+ "license": "apache-2.0",
+ "repo": "while-basic/enact-template",
+ "source_url": "https://github.com/while-basic/enact-template/tree/main/examples/text-summarizer",
+ "raw_url": "https://raw.githubusercontent.com/while-basic/enact-template/main/examples/text-summarizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

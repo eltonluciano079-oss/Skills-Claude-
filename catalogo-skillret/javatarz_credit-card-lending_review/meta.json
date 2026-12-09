@@ -1,0 +1,15 @@
+{
+ "id": "307387b1-5323-45aa-aa22-4aafccb90924",
+ "name": "review",
+ "namespace": "@javatarz/credit-card-lending/review",
+ "author": "javatarz",
+ "license": "mit",
+ "repo": "javatarz/credit-card-lending",
+ "source_url": "https://github.com/javatarz/credit-card-lending/tree/main/.claude/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/javatarz/credit-card-lending/main/.claude/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

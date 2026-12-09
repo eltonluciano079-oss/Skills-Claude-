@@ -1,0 +1,15 @@
+{
+ "id": "e4eb8801-33e8-4ee6-8f0d-53cbaaac3820",
+ "name": "bdc-xbrl-extraction",
+ "namespace": "@spinbris/BDC_Analysis/bdc-xbrl-extraction",
+ "author": "spinbris",
+ "license": "mit",
+ "repo": "spinbris/BDC_Analysis",
+ "source_url": "https://github.com/spinbris/BDC_Analysis/tree/main/.claude/skills/bdc-xbrl-extraction",
+ "raw_url": "https://raw.githubusercontent.com/spinbris/BDC_Analysis/main/.claude/skills/bdc-xbrl-extraction/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

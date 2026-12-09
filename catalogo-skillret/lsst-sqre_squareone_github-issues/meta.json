@@ -1,0 +1,15 @@
+{
+ "id": "dc5ab38d-121c-423e-a04e-66d598b89377",
+ "name": "github-issues",
+ "namespace": "@lsst-sqre/squareone/github-issues",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/github-issues",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/github-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

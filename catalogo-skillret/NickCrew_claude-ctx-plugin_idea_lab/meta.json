@@ -1,0 +1,15 @@
+{
+ "id": "7cd57c16-4211-41f5-9fab-8b67db3389e5",
+ "name": "idea-lab",
+ "namespace": "@NickCrew/claude-ctx-plugin/idea_lab",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/collaboration/idea_lab",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/collaboration/idea_lab/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "product_design"
+}

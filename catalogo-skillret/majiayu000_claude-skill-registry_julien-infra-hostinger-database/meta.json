@@ -1,0 +1,15 @@
+{
+ "id": "7fa001ce-e947-46fd-839f-e309aab9d0d4",
+ "name": "julien-infra-hostinger-database",
+ "namespace": "@majiayu000/claude-skill-registry/julien-infra-hostinger-database",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/julien-infra-hostinger-database",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/julien-infra-hostinger-database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

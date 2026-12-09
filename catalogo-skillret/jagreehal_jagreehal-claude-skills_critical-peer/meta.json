@@ -1,0 +1,15 @@
+{
+ "id": "3bc03243-5be1-498d-8e7d-8931b0ae0f91",
+ "name": "critical-peer",
+ "namespace": "@jagreehal/jagreehal-claude-skills/critical-peer",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/critical-peer",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/critical-peer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

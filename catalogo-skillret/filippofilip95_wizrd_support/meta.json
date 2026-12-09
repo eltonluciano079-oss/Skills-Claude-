@@ -1,0 +1,15 @@
+{
+ "id": "59c7825a-f342-4dc8-91e5-519d73ab758d",
+ "name": "support",
+ "namespace": "@filippofilip95/wizrd/support",
+ "author": "filippofilip95",
+ "license": "mit",
+ "repo": "filippofilip95/wizrd",
+ "source_url": "https://github.com/filippofilip95/wizrd/tree/main/.claude/skills/support",
+ "raw_url": "https://raw.githubusercontent.com/filippofilip95/wizrd/main/.claude/skills/support/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

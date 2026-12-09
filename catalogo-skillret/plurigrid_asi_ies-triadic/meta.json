@@ -1,0 +1,15 @@
+{
+ "id": "5a96a746-7430-43c0-961a-0ec6de196613",
+ "name": "ies-triadic",
+ "namespace": "@plurigrid/asi/ies-triadic",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ies-triadic",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ies-triadic/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

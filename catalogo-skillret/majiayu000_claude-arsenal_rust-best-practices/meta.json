@@ -1,0 +1,15 @@
+{
+ "id": "a7720432-a777-40ed-bff1-d03c23d2f5c1",
+ "name": "rust-best-practices",
+ "namespace": "@majiayu000/claude-arsenal/rust-best-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/rust-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/rust-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

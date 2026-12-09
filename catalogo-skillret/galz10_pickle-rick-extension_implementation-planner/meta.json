@@ -1,0 +1,15 @@
+{
+ "id": "5dcfd04d-fd8c-4edf-b15f-9adc07945377",
+ "name": "implementation-planner",
+ "namespace": "@galz10/pickle-rick-extension/implementation-planner",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/implementation-planner",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/implementation-planner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

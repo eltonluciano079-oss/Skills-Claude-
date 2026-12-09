@@ -1,0 +1,15 @@
+{
+ "id": "d0b351ea-5a93-42d5-9e2a-4722350e2618",
+ "name": "index",
+ "namespace": "@julwrites/agent-harness/index",
+ "author": "julwrites",
+ "license": "mit",
+ "repo": "julwrites/agent-harness",
+ "source_url": "https://github.com/julwrites/agent-harness/tree/main/.claude/skills/index",
+ "raw_url": "https://raw.githubusercontent.com/julwrites/agent-harness/main/.claude/skills/index/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

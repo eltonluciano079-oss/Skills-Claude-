@@ -1,0 +1,15 @@
+{
+ "id": "1b65121b-1f6a-44a8-a77e-be7497068834",
+ "name": "senior-architect",
+ "namespace": "@ak-eyther/model-project/senior-architect",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/skills/senior-architect",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/skills/senior-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

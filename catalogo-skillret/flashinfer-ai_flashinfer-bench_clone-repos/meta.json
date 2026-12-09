@@ -1,0 +1,15 @@
+{
+ "id": "19bf4dac-d139-4e50-b73c-ad759d7216b2",
+ "name": "clone-repos",
+ "namespace": "@flashinfer-ai/flashinfer-bench/clone-repos",
+ "author": "flashinfer-ai",
+ "license": "apache-2.0",
+ "repo": "flashinfer-ai/flashinfer-bench",
+ "source_url": "https://github.com/flashinfer-ai/flashinfer-bench/tree/main/.claude/skills/clone-repos",
+ "raw_url": "https://raw.githubusercontent.com/flashinfer-ai/flashinfer-bench/main/.claude/skills/clone-repos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

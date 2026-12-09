@@ -1,0 +1,15 @@
+{
+ "id": "a0697dc1-02c6-41e4-822e-f74057cbf40d",
+ "name": "task-manager",
+ "namespace": "@alexsteeel/md-task-mcp/task-manager",
+ "author": "alexsteeel",
+ "license": "mit",
+ "repo": "alexsteeel/md-task-mcp",
+ "source_url": "https://github.com/alexsteeel/md-task-mcp/tree/main/skills/task-manager",
+ "raw_url": "https://raw.githubusercontent.com/alexsteeel/md-task-mcp/main/skills/task-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

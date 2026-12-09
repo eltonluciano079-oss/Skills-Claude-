@@ -1,0 +1,15 @@
+{
+ "id": "fb248a1e-8f3c-429d-99df-18e8f0032de1",
+ "name": "copy-session",
+ "namespace": "@danecando/session-share/copy-session",
+ "author": "danecando",
+ "license": "mit",
+ "repo": "danecando/session-share",
+ "source_url": "https://github.com/danecando/session-share/tree/main/.claude/skills/copy-session",
+ "raw_url": "https://raw.githubusercontent.com/danecando/session-share/main/.claude/skills/copy-session/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

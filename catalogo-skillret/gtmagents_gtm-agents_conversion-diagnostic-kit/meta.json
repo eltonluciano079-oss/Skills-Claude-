@@ -1,0 +1,15 @@
+{
+ "id": "c76ef8ed-4184-4e20-8212-1230827cc0db",
+ "name": "conversion-diagnostic-kit",
+ "namespace": "@gtmagents/gtm-agents/conversion-diagnostic-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/e-commerce/skills/conversion-diagnostic-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/e-commerce/skills/conversion-diagnostic-kit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "67b5d8ad-ab88-45f0-a1b7-89d747c43763",
+ "name": "pacer-classifier",
+ "namespace": "@az9713/pacer-learning-system/pacer-classifier",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/pacer-learning-system",
+ "source_url": "https://github.com/az9713/pacer-learning-system/tree/main/.claude/skills/pacer-classifier",
+ "raw_url": "https://raw.githubusercontent.com/az9713/pacer-learning-system/main/.claude/skills/pacer-classifier/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "data_ml"
+}

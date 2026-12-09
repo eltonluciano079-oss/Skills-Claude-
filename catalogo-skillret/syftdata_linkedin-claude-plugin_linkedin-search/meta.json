@@ -1,0 +1,15 @@
+{
+ "id": "0708141c-3676-4262-81fe-30c8ed7d4072",
+ "name": "linkedin-search",
+ "namespace": "@syftdata/linkedin-claude-plugin/linkedin-search",
+ "author": "syftdata",
+ "license": "mit",
+ "repo": "syftdata/linkedin-claude-plugin",
+ "source_url": "https://github.com/syftdata/linkedin-claude-plugin/tree/main/skills/linkedin-search",
+ "raw_url": "https://raw.githubusercontent.com/syftdata/linkedin-claude-plugin/main/skills/linkedin-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

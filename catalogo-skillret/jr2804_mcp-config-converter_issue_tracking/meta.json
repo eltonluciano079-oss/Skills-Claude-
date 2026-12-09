@@ -1,0 +1,15 @@
+{
+ "id": "4cb14cfd-78f3-4388-a12f-88623485714a",
+ "name": "issue-tracking",
+ "namespace": "@jr2804/mcp-config-converter/issue_tracking",
+ "author": "jr2804",
+ "license": "mit",
+ "repo": "jr2804/mcp-config-converter",
+ "source_url": "https://github.com/jr2804/mcp-config-converter/tree/main/.claude/skills/tool_usage/issue_tracking",
+ "raw_url": "https://raw.githubusercontent.com/jr2804/mcp-config-converter/main/.claude/skills/tool_usage/issue_tracking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

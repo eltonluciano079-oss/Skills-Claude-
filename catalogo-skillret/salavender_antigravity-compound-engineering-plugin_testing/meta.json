@@ -1,0 +1,15 @@
+{
+ "id": "1c318a41-d869-4cb3-935b-07cc5dda5cbf",
+ "name": "testing",
+ "namespace": "@salavender/antigravity-compound-engineering-plugin/testing",
+ "author": "salavender",
+ "license": "mit",
+ "repo": "salavender/antigravity-compound-engineering-plugin",
+ "source_url": "https://github.com/salavender/antigravity-compound-engineering-plugin/tree/main/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/salavender/antigravity-compound-engineering-plugin/main/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

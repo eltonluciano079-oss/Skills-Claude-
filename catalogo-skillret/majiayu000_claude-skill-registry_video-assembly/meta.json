@@ -1,0 +1,15 @@
+{
+ "id": "24cf05d6-df5c-4dfe-99ec-2d9a2cc8708e",
+ "name": "Video Assembly",
+ "namespace": "@majiayu000/claude-skill-registry/video-assembly",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/video-assembly",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/video-assembly/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

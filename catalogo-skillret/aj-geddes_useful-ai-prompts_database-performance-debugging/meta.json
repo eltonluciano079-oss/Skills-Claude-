@@ -1,0 +1,15 @@
+{
+ "id": "472a9bba-48b7-49b1-90de-9ac37d09e5e2",
+ "name": "database-performance-debugging",
+ "namespace": "@aj-geddes/useful-ai-prompts/database-performance-debugging",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/database-performance-debugging",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/database-performance-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

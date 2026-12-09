@@ -1,0 +1,15 @@
+{
+ "id": "f1ce18e8-456e-495e-b999-918e9f42ef82",
+ "name": "operability",
+ "namespace": "@SylphxAI/flow/operability",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/operability",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/operability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

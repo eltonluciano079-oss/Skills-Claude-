@@ -1,0 +1,15 @@
+{
+ "id": "9ac12452-e15b-493d-b3c0-9f62f88b2268",
+ "name": "terminal-expert",
+ "namespace": "@s-hiraoku/vscode-sidebar-terminal/terminal-expert",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/vscode-sidebar-terminal",
+ "source_url": "https://github.com/s-hiraoku/vscode-sidebar-terminal/tree/main/.claude/skills/terminal-expert",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/vscode-sidebar-terminal/main/.claude/skills/terminal-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

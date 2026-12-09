@@ -1,0 +1,15 @@
+{
+ "id": "1c8808f3-0588-497b-84ae-3eb475fd3c5a",
+ "name": "route-transition-tracking",
+ "namespace": "@majiayu000/claude-skill-registry/route-transition-tracking",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/route-transition-tracking",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/route-transition-tracking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

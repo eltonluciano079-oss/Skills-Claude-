@@ -1,0 +1,15 @@
+{
+ "id": "7bf4d884-7d07-46a6-9dc0-470983344808",
+ "name": "typescript-advanced-patterns",
+ "namespace": "@NickCrew/claude-ctx-plugin/typescript-advanced-patterns",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/typescript-advanced-patterns",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/typescript-advanced-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

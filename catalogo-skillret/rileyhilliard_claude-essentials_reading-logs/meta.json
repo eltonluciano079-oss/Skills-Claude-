@@ -1,0 +1,15 @@
+{
+ "id": "b2142e26-8b55-438f-8e82-b1c8d6adc95e",
+ "name": "reading-logs",
+ "namespace": "@rileyhilliard/claude-essentials/reading-logs",
+ "author": "rileyhilliard",
+ "license": "mit",
+ "repo": "rileyhilliard/claude-essentials",
+ "source_url": "https://github.com/rileyhilliard/claude-essentials/tree/main/plugins/ce/skills/reading-logs",
+ "raw_url": "https://raw.githubusercontent.com/rileyhilliard/claude-essentials/main/plugins/ce/skills/reading-logs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "83c77dfc-4d36-4c2e-8276-c33912e31a57",
+ "name": "code-documentation",
+ "namespace": "@aj-geddes/useful-ai-prompts/code-documentation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/code-documentation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/code-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

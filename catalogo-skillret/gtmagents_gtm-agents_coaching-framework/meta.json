@@ -1,0 +1,15 @@
+{
+ "id": "4146b44a-3eb4-46a2-8fa6-603bd78ab3d6",
+ "name": "coaching-framework",
+ "namespace": "@gtmagents/gtm-agents/coaching-framework",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-coaching/skills/coaching-framework",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-coaching/skills/coaching-framework/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

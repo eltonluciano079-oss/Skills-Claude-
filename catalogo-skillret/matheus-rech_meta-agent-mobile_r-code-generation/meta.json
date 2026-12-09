@@ -1,0 +1,15 @@
+{
+ "id": "156c3968-7a16-481e-a3c8-c378998a8dc1",
+ "name": "r-code-generation",
+ "namespace": "@matheus-rech/meta-agent-mobile/r-code-generation",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent-mobile",
+ "source_url": "https://github.com/matheus-rech/meta-agent-mobile/tree/meta/agentskills/r-code-generation",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent-mobile/meta/agentskills/r-code-generation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

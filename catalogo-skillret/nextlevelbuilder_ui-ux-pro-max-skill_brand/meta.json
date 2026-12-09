@@ -1,0 +1,15 @@
+{
+ "id": "6b046aec-cbb9-4c0e-94b8-738b7595795f",
+ "name": "ckm:brand",
+ "namespace": "@nextlevelbuilder/ui-ux-pro-max-skill/brand",
+ "author": "nextlevelbuilder",
+ "license": "mit",
+ "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/brand",
+ "raw_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/brand/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

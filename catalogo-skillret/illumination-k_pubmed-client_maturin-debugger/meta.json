@@ -1,0 +1,15 @@
+{
+ "id": "a1635934-314f-4474-96ac-fd1a7f7361bf",
+ "name": "maturin-debugger",
+ "namespace": "@illumination-k/pubmed-client/maturin-debugger",
+ "author": "illumination-k",
+ "license": "mit",
+ "repo": "illumination-k/pubmed-client",
+ "source_url": "https://github.com/illumination-k/pubmed-client/tree/main/.claude/skills/maturin-debugger",
+ "raw_url": "https://raw.githubusercontent.com/illumination-k/pubmed-client/main/.claude/skills/maturin-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

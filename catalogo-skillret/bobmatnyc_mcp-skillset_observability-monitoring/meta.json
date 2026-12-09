@@ -1,0 +1,15 @@
+{
+ "id": "d04bcd89-a928-4375-80c3-efc635de762e",
+ "name": "Observability with Prometheus & Grafana",
+ "namespace": "@bobmatnyc/mcp-skillset/observability-monitoring",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/mcp-skillset",
+ "source_url": "https://github.com/bobmatnyc/mcp-skillset/tree/main/docs/skill-templates/observability-monitoring",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/mcp-skillset/main/docs/skill-templates/observability-monitoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

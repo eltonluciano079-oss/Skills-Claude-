@@ -1,0 +1,15 @@
+{
+ "id": "388b4efa-21de-469a-84dd-c5149cf2c899",
+ "name": "lark-doc",
+ "namespace": "@XiaoMi/mone/lark-doc",
+ "author": "XiaoMi",
+ "license": "apache-2.0",
+ "repo": "XiaoMi/mone",
+ "source_url": "https://github.com/XiaoMi/mone/tree/master/jcommon/mcp/mcp-smartsre/.claude/skills/lark-doc",
+ "raw_url": "https://raw.githubusercontent.com/XiaoMi/mone/master/jcommon/mcp/mcp-smartsre/.claude/skills/lark-doc/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

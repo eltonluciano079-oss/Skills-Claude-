@@ -1,0 +1,15 @@
+{
+ "id": "bf2a2eda-69da-4515-85d8-cbe3c057914e",
+ "name": "boltz",
+ "namespace": "@adaptyvbio/protein-design-skills/boltz",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/boltz",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/boltz/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

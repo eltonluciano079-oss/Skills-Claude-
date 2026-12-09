@@ -1,0 +1,15 @@
+{
+ "id": "d27b4e16-c128-495a-933b-a4dfd57efdb5",
+ "name": "ant-design-knowledge-base",
+ "namespace": "@majiayu000/claude-skill-registry/ant-design-knowledge-base",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/ant-design-knowledge-base",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/ant-design-knowledge-base/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

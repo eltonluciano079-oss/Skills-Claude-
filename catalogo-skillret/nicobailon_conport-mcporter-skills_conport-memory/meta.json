@@ -1,0 +1,15 @@
+{
+ "id": "d4486a74-717c-4541-a586-79c718f63dc1",
+ "name": "conport-memory",
+ "namespace": "@nicobailon/conport-mcporter-skills/conport-memory",
+ "author": "nicobailon",
+ "license": "mit",
+ "repo": "nicobailon/conport-mcporter-skills",
+ "source_url": "https://github.com/nicobailon/conport-mcporter-skills/tree/main/skills/conport-memory",
+ "raw_url": "https://raw.githubusercontent.com/nicobailon/conport-mcporter-skills/main/skills/conport-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

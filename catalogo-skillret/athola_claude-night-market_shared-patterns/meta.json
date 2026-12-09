@@ -1,0 +1,15 @@
+{
+ "id": "7501d642-0d05-44a4-85e0-c13bd9bf8ca2",
+ "name": "shared-patterns",
+ "namespace": "@athola/claude-night-market/shared-patterns",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/abstract/skills/shared-patterns",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/abstract/skills/shared-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

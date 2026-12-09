@@ -1,0 +1,15 @@
+{
+ "id": "46fad3b3-a665-4b12-9666-031221f8163a",
+ "name": "gemini-pdf",
+ "namespace": "@majiayu000/claude-skill-registry/gemini-pdf",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/gemini-pdf",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/gemini-pdf/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

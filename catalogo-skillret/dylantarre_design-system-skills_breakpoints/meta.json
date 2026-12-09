@@ -1,0 +1,15 @@
+{
+ "id": "87385f04-f316-4122-9ef0-c293fb0e3e98",
+ "name": "breakpoints",
+ "namespace": "@dylantarre/design-system-skills/breakpoints",
+ "author": "dylantarre",
+ "license": "mit",
+ "repo": "dylantarre/design-system-skills",
+ "source_url": "https://github.com/dylantarre/design-system-skills/tree/main/skills/tokens/breakpoints",
+ "raw_url": "https://raw.githubusercontent.com/dylantarre/design-system-skills/main/skills/tokens/breakpoints/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

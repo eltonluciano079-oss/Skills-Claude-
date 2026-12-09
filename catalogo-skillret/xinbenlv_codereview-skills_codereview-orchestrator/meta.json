@@ -1,0 +1,15 @@
+{
+ "id": "280fb113-c7bf-4306-bdc1-e6dac9763b07",
+ "name": "codereview-orchestrator",
+ "namespace": "@xinbenlv/codereview-skills/codereview-orchestrator",
+ "author": "xinbenlv",
+ "license": "mit",
+ "repo": "xinbenlv/codereview-skills",
+ "source_url": "https://github.com/xinbenlv/codereview-skills/tree/main/skills/codereview-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/xinbenlv/codereview-skills/main/skills/codereview-orchestrator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

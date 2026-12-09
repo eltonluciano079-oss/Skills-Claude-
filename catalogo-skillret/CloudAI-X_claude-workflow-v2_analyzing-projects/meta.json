@@ -1,0 +1,15 @@
+{
+ "id": "c972bea1-4d87-4919-a348-337ed2076737",
+ "name": "analyzing-projects",
+ "namespace": "@CloudAI-X/claude-workflow-v2/analyzing-projects",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/analyzing-projects",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/analyzing-projects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

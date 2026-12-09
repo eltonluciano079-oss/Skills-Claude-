@@ -1,0 +1,15 @@
+{
+ "id": "c94f7f68-edf4-4e47-a298-987f414766a8",
+ "name": "biz-doc-generator",
+ "namespace": "@majiayu000/claude-skill-registry/biz-doc-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/biz-doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/biz-doc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

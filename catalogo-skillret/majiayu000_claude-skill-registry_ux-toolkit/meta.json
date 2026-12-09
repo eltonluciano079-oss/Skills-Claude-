@@ -1,0 +1,15 @@
+{
+ "id": "2a5134ca-cce8-4b2d-a9ee-5cc9fd1262e2",
+ "name": "ux-toolkit",
+ "namespace": "@majiayu000/claude-skill-registry/ux-toolkit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ux-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ux-toolkit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

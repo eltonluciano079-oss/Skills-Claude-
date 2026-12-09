@@ -1,0 +1,15 @@
+{
+ "id": "7326a5f8-9314-4f4a-8a69-492310f4adf6",
+ "name": "orchestration:native-invoke",
+ "namespace": "@Consiliency/treesitter-chunker/native-invoke",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/orchestration/native-invoke",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/orchestration/native-invoke/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

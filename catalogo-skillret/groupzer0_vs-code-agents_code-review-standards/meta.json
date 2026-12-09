@@ -1,0 +1,15 @@
+{
+ "id": "cac1ee97-48b3-47cf-a4b3-6310100c911d",
+ "name": "code-review-standards",
+ "namespace": "@groupzer0/vs-code-agents/code-review-standards",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/code-review-standards",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/code-review-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

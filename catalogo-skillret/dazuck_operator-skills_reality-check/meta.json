@@ -1,0 +1,15 @@
+{
+ "id": "613dddb8-be86-47c2-be6e-cbeb905a69e3",
+ "name": "reality-check",
+ "namespace": "@dazuck/operator-skills/reality-check",
+ "author": "dazuck",
+ "license": "mit",
+ "repo": "dazuck/operator-skills",
+ "source_url": "https://github.com/dazuck/operator-skills/tree/main/skills/reality-check",
+ "raw_url": "https://raw.githubusercontent.com/dazuck/operator-skills/main/skills/reality-check/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

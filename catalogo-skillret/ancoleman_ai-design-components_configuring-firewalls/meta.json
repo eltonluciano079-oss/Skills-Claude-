@@ -1,0 +1,15 @@
+{
+ "id": "61c2cd47-bba2-4389-9459-684f026acc27",
+ "name": "configuring-firewalls",
+ "namespace": "@ancoleman/ai-design-components/configuring-firewalls",
+ "author": "ancoleman",
+ "license": "mit",
+ "repo": "ancoleman/ai-design-components",
+ "source_url": "https://github.com/ancoleman/ai-design-components/tree/main/skills/configuring-firewalls",
+ "raw_url": "https://raw.githubusercontent.com/ancoleman/ai-design-components/main/skills/configuring-firewalls/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b164c2b0-f0e2-41c2-8e8a-1cc7621d0c04",
+ "name": "drizzle-setup",
+ "namespace": "@majiayu000/claude-skill-registry/drizzle-setup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/drizzle-setup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/drizzle-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

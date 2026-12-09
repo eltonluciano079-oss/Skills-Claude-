@@ -1,0 +1,15 @@
+{
+ "id": "d21fbf3e-65a2-4249-a99f-debd3b01a970",
+ "name": "invalid-long-description",
+ "namespace": "@sfmskywalker/agentskillsdotnet/invalid-long-description",
+ "author": "sfmskywalker",
+ "license": "mit",
+ "repo": "sfmskywalker/agentskillsdotnet",
+ "source_url": "https://github.com/sfmskywalker/agentskillsdotnet/tree/main/fixtures/skills/invalid-long-description",
+ "raw_url": "https://raw.githubusercontent.com/sfmskywalker/agentskillsdotnet/main/fixtures/skills/invalid-long-description/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "503ab71e-570d-45bc-aae0-057d9a09deb2",
+ "name": "typedoc",
+ "namespace": "@ue-too/ue-too/typedoc",
+ "author": "ue-too",
+ "license": "mit",
+ "repo": "ue-too/ue-too",
+ "source_url": "https://github.com/ue-too/ue-too/tree/main/.claude/skills/typedoc",
+ "raw_url": "https://raw.githubusercontent.com/ue-too/ue-too/main/.claude/skills/typedoc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

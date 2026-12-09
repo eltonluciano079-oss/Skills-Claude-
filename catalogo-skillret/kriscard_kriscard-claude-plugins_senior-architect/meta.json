@@ -1,0 +1,15 @@
+{
+ "id": "837de7fb-15d3-4610-982d-07178b03f567",
+ "name": "senior-architect",
+ "namespace": "@kriscard/kriscard-claude-plugins/senior-architect",
+ "author": "kriscard",
+ "license": "mit",
+ "repo": "kriscard/kriscard-claude-plugins",
+ "source_url": "https://github.com/kriscard/kriscard-claude-plugins/tree/main/plugins/architecture/skills/senior-architect",
+ "raw_url": "https://raw.githubusercontent.com/kriscard/kriscard-claude-plugins/main/plugins/architecture/skills/senior-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

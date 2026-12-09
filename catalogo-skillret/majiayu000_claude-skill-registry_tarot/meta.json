@@ -1,0 +1,15 @@
+{
+ "id": "8622c2fe-220c-48a7-b048-dfbfcc6920b3",
+ "name": "tarot",
+ "namespace": "@majiayu000/claude-skill-registry/tarot",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/tarot",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/tarot/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f5ea9f9-b4af-46e3-80d9-85ad0a212b8c",
+ "name": "cli-development",
+ "namespace": "@pwarnock/liaison-toolkit/cli-development",
+ "author": "pwarnock",
+ "license": "mit",
+ "repo": "pwarnock/liaison-toolkit",
+ "source_url": "https://github.com/pwarnock/liaison-toolkit/tree/main/.skills/cli-development",
+ "raw_url": "https://raw.githubusercontent.com/pwarnock/liaison-toolkit/main/.skills/cli-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

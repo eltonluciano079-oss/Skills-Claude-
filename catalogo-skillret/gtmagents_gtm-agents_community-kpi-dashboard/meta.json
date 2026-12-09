@@ -1,0 +1,15 @@
+{
+ "id": "55cab877-3927-4457-b22b-b22eb45e8822",
+ "name": "community-kpi-dashboard",
+ "namespace": "@gtmagents/gtm-agents/community-kpi-dashboard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/community-building/skills/community-kpi-dashboard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/community-building/skills/community-kpi-dashboard/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

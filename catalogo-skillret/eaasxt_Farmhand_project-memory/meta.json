@@ -1,0 +1,15 @@
+{
+ "id": "1ffb836b-9bdb-4fe4-b41b-d64419202f11",
+ "name": "project-memory",
+ "namespace": "@eaasxt/Farmhand/project-memory",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/project-memory",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/project-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

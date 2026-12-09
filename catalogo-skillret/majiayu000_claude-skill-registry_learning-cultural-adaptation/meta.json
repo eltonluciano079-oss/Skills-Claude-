@@ -1,0 +1,15 @@
+{
+ "id": "800887b2-1a29-4134-b0c4-e9db74fa9f0c",
+ "name": "learning-cultural-adaptation",
+ "namespace": "@majiayu000/claude-skill-registry/learning-cultural-adaptation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/learning-cultural-adaptation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/learning-cultural-adaptation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "153eb6f9-65d8-4126-9d1a-897d5fb69333",
+ "name": "prd",
+ "namespace": "@tollebrandon/cc-ralph/prd",
+ "author": "tollebrandon",
+ "license": "mit",
+ "repo": "tollebrandon/cc-ralph",
+ "source_url": "https://github.com/tollebrandon/cc-ralph/tree/main/.claude/skills/prd",
+ "raw_url": "https://raw.githubusercontent.com/tollebrandon/cc-ralph/main/.claude/skills/prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

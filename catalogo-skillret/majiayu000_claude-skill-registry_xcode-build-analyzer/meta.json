@@ -1,0 +1,15 @@
+{
+ "id": "8117458c-a94c-4e75-88d9-6da2df1bc821",
+ "name": "Xcode Build Analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/xcode-build-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/xcode-build-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/xcode-build-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

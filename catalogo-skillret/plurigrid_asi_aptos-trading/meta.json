@@ -1,0 +1,15 @@
+{
+ "id": "ae5bf66e-9049-4305-8d53-794ca61649c3",
+ "name": "aptos-trading",
+ "namespace": "@plurigrid/asi/aptos-trading",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/aptos-trading",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/aptos-trading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

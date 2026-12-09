@@ -1,0 +1,15 @@
+{
+ "id": "1b3b011d-9dc0-48cc-a046-25759d0bcf49",
+ "name": "security-assessor",
+ "namespace": "@matteocervelli/llms/security-assessor",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/security-assessor",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/security-assessor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

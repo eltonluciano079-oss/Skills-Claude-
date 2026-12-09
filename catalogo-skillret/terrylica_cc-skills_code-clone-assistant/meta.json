@@ -1,0 +1,15 @@
+{
+ "id": "88a604f8-9f46-49cc-9224-7090bfd75ecc",
+ "name": "code-clone-assistant",
+ "namespace": "@terrylica/cc-skills/code-clone-assistant",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/quality-tools/skills/code-clone-assistant",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/quality-tools/skills/code-clone-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "953f6276-6913-4d93-bac4-93afc3b5bced",
+ "name": "code-review",
+ "namespace": "@duc01226/EasyPlatform/code-review",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6b9d8779-ab5d-4014-9f4a-7cef5707945f",
+ "name": "csv-data-visualizer",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/csv-data-visualizer",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/csv-data-visualizer",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/csv-data-visualizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

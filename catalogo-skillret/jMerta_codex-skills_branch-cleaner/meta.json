@@ -1,0 +1,15 @@
+{
+ "id": "cb01db72-0f77-4de2-be83-d386eb3e7ffb",
+ "name": "branch-cleaner",
+ "namespace": "@jMerta/codex-skills/branch-cleaner",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/branch-cleaner",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/branch-cleaner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

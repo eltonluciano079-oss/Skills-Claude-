@@ -1,0 +1,15 @@
+{
+ "id": "65107066-052e-4ab7-936e-190ee65df24e",
+ "name": "document-review",
+ "namespace": "@EveryInc/compound-engineering-plugin/document-review",
+ "author": "EveryInc",
+ "license": "mit",
+ "repo": "EveryInc/compound-engineering-plugin",
+ "source_url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/document-review",
+ "raw_url": "https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/main/plugins/compound-engineering/skills/document-review/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

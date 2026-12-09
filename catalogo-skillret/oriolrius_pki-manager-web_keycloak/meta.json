@@ -1,0 +1,15 @@
+{
+ "id": "58b23f94-cdb2-45ea-9f64-6bd95461916a",
+ "name": "Keycloak",
+ "namespace": "@oriolrius/pki-manager-web/keycloak",
+ "author": "oriolrius",
+ "license": "apache-2.0",
+ "repo": "oriolrius/pki-manager-web",
+ "source_url": "https://github.com/oriolrius/pki-manager-web/tree/main/.claude/skills/keycloak",
+ "raw_url": "https://raw.githubusercontent.com/oriolrius/pki-manager-web/main/.claude/skills/keycloak/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

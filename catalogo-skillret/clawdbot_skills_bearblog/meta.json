@@ -1,0 +1,15 @@
+{
+ "id": "bac58f85-8123-4509-bb01-4b0da87bebab",
+ "name": "bearblog",
+ "namespace": "@clawdbot/skills/bearblog",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/azade-c/bearblog",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/azade-c/bearblog/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

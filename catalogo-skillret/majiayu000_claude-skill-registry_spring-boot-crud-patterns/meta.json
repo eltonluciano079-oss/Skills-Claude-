@@ -1,0 +1,15 @@
+{
+ "id": "19eb1ceb-ea09-43c2-987e-7e325f52b200",
+ "name": "spring-boot-crud-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/spring-boot-crud-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/spring-boot-crud-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/spring-boot-crud-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

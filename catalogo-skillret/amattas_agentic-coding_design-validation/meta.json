@@ -1,0 +1,15 @@
+{
+ "id": "7019264e-9c02-4e32-b036-48ec73ec392f",
+ "name": "design-validation",
+ "namespace": "@amattas/agentic-coding/design-validation",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/design-validation",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/design-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

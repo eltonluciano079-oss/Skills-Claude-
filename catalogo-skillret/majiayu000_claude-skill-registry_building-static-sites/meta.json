@@ -1,0 +1,15 @@
+{
+ "id": "374ab556-e53d-48e3-8952-be2836686463",
+ "name": "building-static-sites",
+ "namespace": "@majiayu000/claude-skill-registry/building-static-sites",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/building-static-sites",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/building-static-sites/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

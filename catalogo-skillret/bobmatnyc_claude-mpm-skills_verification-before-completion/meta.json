@@ -1,0 +1,15 @@
+{
+ "id": "c961eb10-1811-49ad-979d-1b92ae04bf3e",
+ "name": "verification-before-completion",
+ "namespace": "@bobmatnyc/claude-mpm-skills/verification-before-completion",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/debugging/verification-before-completion",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/debugging/verification-before-completion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

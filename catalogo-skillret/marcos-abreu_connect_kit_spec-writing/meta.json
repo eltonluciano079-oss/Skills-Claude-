@@ -1,0 +1,15 @@
+{
+ "id": "2c9fdf8a-a593-4d7c-820a-13c055a12aa4",
+ "name": "spec-writing",
+ "namespace": "@marcos-abreu/connect_kit/spec-writing",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/spec-writing",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/spec-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

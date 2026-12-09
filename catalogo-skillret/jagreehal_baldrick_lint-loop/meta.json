@@ -1,0 +1,15 @@
+{
+ "id": "23bde7db-8543-4b0d-9d78-5aa28e2db193",
+ "name": "lint-loop",
+ "namespace": "@jagreehal/baldrick/lint-loop",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/baldrick",
+ "source_url": "https://github.com/jagreehal/baldrick/tree/main/skills/lint-loop",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/baldrick/main/skills/lint-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

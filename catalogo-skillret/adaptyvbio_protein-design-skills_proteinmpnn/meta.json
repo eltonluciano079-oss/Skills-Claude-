@@ -1,0 +1,15 @@
+{
+ "id": "a1ced0f2-df56-4f8d-9ceb-d935df970ad7",
+ "name": "proteinmpnn",
+ "namespace": "@adaptyvbio/protein-design-skills/proteinmpnn",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/proteinmpnn",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/proteinmpnn/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

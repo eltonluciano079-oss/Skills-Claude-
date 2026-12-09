@@ -1,0 +1,15 @@
+{
+ "id": "a09772df-57f6-4ea7-b07c-9aea80a4f10a",
+ "name": "dap-protocol-guide",
+ "namespace": "@ai-debugger-inc/aidb/dap-protocol-guide",
+ "author": "ai-debugger-inc",
+ "license": "apache-2.0",
+ "repo": "ai-debugger-inc/aidb",
+ "source_url": "https://github.com/ai-debugger-inc/aidb/tree/main/.claude/skills/dap-protocol-guide",
+ "raw_url": "https://raw.githubusercontent.com/ai-debugger-inc/aidb/main/.claude/skills/dap-protocol-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

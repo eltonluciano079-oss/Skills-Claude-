@@ -1,0 +1,15 @@
+{
+ "id": "767b6ce2-fc2b-4f6a-bc2e-27e7422635a6",
+ "name": "aws-package-upgrading",
+ "namespace": "@tmorin/plantuml-libs/aws-package-upgrading",
+ "author": "tmorin",
+ "license": "mit",
+ "repo": "tmorin/plantuml-libs",
+ "source_url": "https://github.com/tmorin/plantuml-libs/tree/master/.github/skills/aws-package-upgrading",
+ "raw_url": "https://raw.githubusercontent.com/tmorin/plantuml-libs/master/.github/skills/aws-package-upgrading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

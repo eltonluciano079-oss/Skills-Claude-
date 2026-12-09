@@ -1,0 +1,15 @@
+{
+ "id": "59d16c06-e19a-4313-8169-e29ba7d95174",
+ "name": "burn-backends",
+ "namespace": "@johnzfitch/burn-plugin/burn-backends",
+ "author": "johnzfitch",
+ "license": "mit",
+ "repo": "johnzfitch/burn-plugin",
+ "source_url": "https://github.com/johnzfitch/burn-plugin/tree/master/skills/burn-backends",
+ "raw_url": "https://raw.githubusercontent.com/johnzfitch/burn-plugin/master/skills/burn-backends/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

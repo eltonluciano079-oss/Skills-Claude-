@@ -1,0 +1,15 @@
+{
+ "id": "09fd953a-85a0-43f8-b94e-2f28d4586476",
+ "name": "schema.linter",
+ "namespace": "@chrislyons/carbon-acx/schema-linter",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/carbon-acx",
+ "source_url": "https://github.com/chrislyons/carbon-acx/tree/main/.claude/skills/shared/schema-linter",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/carbon-acx/main/.claude/skills/shared/schema-linter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a2df39ef-9f64-4f70-9d6e-80c236bb775b",
+ "name": "worktree-operations",
+ "namespace": "@orient-bot/orient/worktree-operations",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/worktree-operations",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/worktree-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

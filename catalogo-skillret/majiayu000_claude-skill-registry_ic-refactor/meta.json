@@ -1,0 +1,15 @@
+{
+ "id": "d1dfa6b8-0baf-46ff-a325-2c0ca7572272",
+ "name": "ic-refactor",
+ "namespace": "@majiayu000/claude-skill-registry/ic-refactor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ic-refactor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ic-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

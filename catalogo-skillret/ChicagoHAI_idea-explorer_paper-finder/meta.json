@@ -1,0 +1,15 @@
+{
+ "id": "802f6409-87f9-4a96-9f0a-28b8ce71d14c",
+ "name": "paper-finder",
+ "namespace": "@ChicagoHAI/idea-explorer/paper-finder",
+ "author": "ChicagoHAI",
+ "license": "apache-2.0",
+ "repo": "ChicagoHAI/idea-explorer",
+ "source_url": "https://github.com/ChicagoHAI/idea-explorer/tree/main/templates/skills/paper-finder",
+ "raw_url": "https://raw.githubusercontent.com/ChicagoHAI/idea-explorer/main/templates/skills/paper-finder/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

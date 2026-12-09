@@ -1,0 +1,15 @@
+{
+ "id": "a68b6156-f76d-4d0e-be78-581735ac4d54",
+ "name": "supabase",
+ "namespace": "@salavender/antigravity-compound-engineering-plugin/supabase",
+ "author": "salavender",
+ "license": "mit",
+ "repo": "salavender/antigravity-compound-engineering-plugin",
+ "source_url": "https://github.com/salavender/antigravity-compound-engineering-plugin/tree/main/skills/examples/supabase",
+ "raw_url": "https://raw.githubusercontent.com/salavender/antigravity-compound-engineering-plugin/main/skills/examples/supabase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

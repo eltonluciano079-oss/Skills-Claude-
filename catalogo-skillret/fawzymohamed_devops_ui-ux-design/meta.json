@@ -1,0 +1,15 @@
+{
+ "id": "06d38c6f-aeca-4e9c-9583-32e37694a659",
+ "name": "ui-ux-design",
+ "namespace": "@fawzymohamed/devops/ui-ux-design",
+ "author": "fawzymohamed",
+ "license": "mit",
+ "repo": "fawzymohamed/devops",
+ "source_url": "https://github.com/fawzymohamed/devops/tree/main/.claude/skills/ui-ux-design",
+ "raw_url": "https://raw.githubusercontent.com/fawzymohamed/devops/main/.claude/skills/ui-ux-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

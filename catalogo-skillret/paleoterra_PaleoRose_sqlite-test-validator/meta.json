@@ -1,0 +1,15 @@
+{
+ "id": "020fd028-ec35-452c-9678-d81ebae95dd1",
+ "name": "sqlite-test-validator",
+ "namespace": "@paleoterra/PaleoRose/sqlite-test-validator",
+ "author": "paleoterra",
+ "license": "mit",
+ "repo": "paleoterra/PaleoRose",
+ "source_url": "https://github.com/paleoterra/PaleoRose/tree/main/.claude/skills/sqlite-test-validator",
+ "raw_url": "https://raw.githubusercontent.com/paleoterra/PaleoRose/main/.claude/skills/sqlite-test-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "database",
+ "domain": "database"
+}

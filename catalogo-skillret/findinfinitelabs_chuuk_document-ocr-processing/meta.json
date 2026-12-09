@@ -1,0 +1,15 @@
+{
+ "id": "45f81be2-1cf1-4385-b7db-7f2ba2133f03",
+ "name": "document-ocr-processing",
+ "namespace": "@findinfinitelabs/chuuk/document-ocr-processing",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/document-ocr-processing",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/document-ocr-processing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

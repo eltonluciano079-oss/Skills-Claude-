@@ -1,0 +1,15 @@
+{
+ "id": "d6c2cd13-2288-4773-9ad4-b346172c6645",
+ "name": "design-principles",
+ "namespace": "@eser/rules/design-principles",
+ "author": "eser",
+ "license": "apache-2.0",
+ "repo": "eser/rules",
+ "source_url": "https://github.com/eser/rules/tree/main/.claude/skills/design-principles",
+ "raw_url": "https://raw.githubusercontent.com/eser/rules/main/.claude/skills/design-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

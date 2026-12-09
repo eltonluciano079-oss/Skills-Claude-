@@ -1,0 +1,15 @@
+{
+ "id": "a4d91c58-e032-4d49-bce7-9d824270da00",
+ "name": "tensorboard",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/tensorboard",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/13-mlops/tensorboard",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/13-mlops/tensorboard/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

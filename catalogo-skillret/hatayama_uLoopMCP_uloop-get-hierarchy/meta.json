@@ -1,0 +1,15 @@
+{
+ "id": "ccb1bb50-89e8-4c69-ae38-639ffcc69bb0",
+ "name": "uloop-get-hierarchy",
+ "namespace": "@hatayama/uLoopMCP/uloop-get-hierarchy",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-get-hierarchy",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-get-hierarchy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

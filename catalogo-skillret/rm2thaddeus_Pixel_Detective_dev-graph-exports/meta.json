@@ -1,0 +1,15 @@
+{
+ "id": "b6633e19-9a55-4e87-8497-323187f5045b",
+ "name": "dev-graph-exports",
+ "namespace": "@rm2thaddeus/Pixel_Detective/dev-graph-exports",
+ "author": "rm2thaddeus",
+ "license": "mit",
+ "repo": "rm2thaddeus/Pixel_Detective",
+ "source_url": "https://github.com/rm2thaddeus/Pixel_Detective/tree/main/skills/dev-graph-exports",
+ "raw_url": "https://raw.githubusercontent.com/rm2thaddeus/Pixel_Detective/main/skills/dev-graph-exports/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e715b74e-f534-4a27-a2ce-b7bee6f233bf",
+ "name": "codex-parallel-subagents",
+ "namespace": "@moonbit-community/codex-sdk/codex-parallel-subagents",
+ "author": "moonbit-community",
+ "license": "apache-2.0",
+ "repo": "moonbit-community/codex-sdk",
+ "source_url": "https://github.com/moonbit-community/codex-sdk/tree/main/skills/codex-parallel-subagents",
+ "raw_url": "https://raw.githubusercontent.com/moonbit-community/codex-sdk/main/skills/codex-parallel-subagents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e9bf1cf7-885c-4594-90f3-fc5c2b3b31b6",
+ "name": "lint",
+ "namespace": "@sachitv/avro-typescript/lint",
+ "author": "sachitv",
+ "license": "mit",
+ "repo": "sachitv/avro-typescript",
+ "source_url": "https://github.com/sachitv/avro-typescript/tree/main/.opencode/skill/lint",
+ "raw_url": "https://raw.githubusercontent.com/sachitv/avro-typescript/main/.opencode/skill/lint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9008faf5-9481-4a9f-8637-112fe6303574",
+ "name": "project-planning",
+ "namespace": "@jackspace/ClaudeSkillz/project-planning",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/project-planning",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/project-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

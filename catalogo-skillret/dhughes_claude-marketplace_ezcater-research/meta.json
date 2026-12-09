@@ -1,0 +1,15 @@
+{
+ "id": "b5e84a1e-26a6-433d-8794-3eb03d2c57a0",
+ "name": "ezcater-research",
+ "namespace": "@dhughes/claude-marketplace/ezcater-research",
+ "author": "dhughes",
+ "license": "mit",
+ "repo": "dhughes/claude-marketplace",
+ "source_url": "https://github.com/dhughes/claude-marketplace/tree/main/plugins/ezcater-research/skills/ezcater-research",
+ "raw_url": "https://raw.githubusercontent.com/dhughes/claude-marketplace/main/plugins/ezcater-research/skills/ezcater-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

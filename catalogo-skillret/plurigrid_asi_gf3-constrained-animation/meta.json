@@ -1,0 +1,15 @@
+{
+ "id": "23c2f867-419a-4aa2-addf-4be3e5089bc7",
+ "name": "gf3-constrained-animation",
+ "namespace": "@plurigrid/asi/gf3-constrained-animation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/gf3-constrained-animation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/gf3-constrained-animation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

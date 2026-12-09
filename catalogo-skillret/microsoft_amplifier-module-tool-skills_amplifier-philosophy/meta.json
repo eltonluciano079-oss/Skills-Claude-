@@ -1,0 +1,15 @@
+{
+ "id": "b7c4994b-2ee9-4a7b-9f17-d0dbfcf77438",
+ "name": "amplifier-philosophy",
+ "namespace": "@microsoft/amplifier-module-tool-skills/amplifier-philosophy",
+ "author": "microsoft",
+ "license": "mit",
+ "repo": "microsoft/amplifier-module-tool-skills",
+ "source_url": "https://github.com/microsoft/amplifier-module-tool-skills/tree/main/tests/fixtures/skills/amplifier-philosophy",
+ "raw_url": "https://raw.githubusercontent.com/microsoft/amplifier-module-tool-skills/main/tests/fixtures/skills/amplifier-philosophy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

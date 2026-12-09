@@ -1,0 +1,15 @@
+{
+ "id": "f9705e9c-7ca4-4222-8fd3-e569c9f46082",
+ "name": "fail-fast",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/fail-fast",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/fail-fast",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/fail-fast/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

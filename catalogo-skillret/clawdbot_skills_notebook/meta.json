@@ -1,0 +1,15 @@
+{
+ "id": "fac28204-5b26-4138-99d5-0c58a845490d",
+ "name": "Notebook",
+ "namespace": "@clawdbot/skills/notebook",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/thesethrose/notebook",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/thesethrose/notebook/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

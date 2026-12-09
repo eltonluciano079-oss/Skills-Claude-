@@ -1,0 +1,15 @@
+{
+ "id": "eb1de757-4a43-47dc-94fc-ff6c8bb53cb7",
+ "name": "prompt-engineer",
+ "namespace": "@kriscard/kriscard-claude-plugins/prompt-engineer",
+ "author": "kriscard",
+ "license": "mit",
+ "repo": "kriscard/kriscard-claude-plugins",
+ "source_url": "https://github.com/kriscard/kriscard-claude-plugins/tree/main/plugins/ai-development/skills/prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/kriscard/kriscard-claude-plugins/main/plugins/ai-development/skills/prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

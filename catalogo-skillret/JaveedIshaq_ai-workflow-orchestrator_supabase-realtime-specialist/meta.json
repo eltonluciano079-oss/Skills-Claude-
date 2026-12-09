@@ -1,0 +1,15 @@
+{
+ "id": "6186d8e3-ecbc-4ef7-9dcd-18137d727273",
+ "name": "supabase-realtime-specialist",
+ "namespace": "@JaveedIshaq/ai-workflow-orchestrator/supabase-realtime-specialist",
+ "author": "JaveedIshaq",
+ "license": "mit",
+ "repo": "JaveedIshaq/ai-workflow-orchestrator",
+ "source_url": "https://github.com/JaveedIshaq/ai-workflow-orchestrator/tree/main/skills/ballee/supabase-realtime-specialist",
+ "raw_url": "https://raw.githubusercontent.com/JaveedIshaq/ai-workflow-orchestrator/main/skills/ballee/supabase-realtime-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

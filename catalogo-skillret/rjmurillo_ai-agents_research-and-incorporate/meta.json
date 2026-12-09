@@ -1,0 +1,15 @@
+{
+ "id": "2770f7eb-25cd-4b81-b14f-29057986f5cc",
+ "name": "research-and-incorporate",
+ "namespace": "@rjmurillo/ai-agents/research-and-incorporate",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/research-and-incorporate",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/research-and-incorporate/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

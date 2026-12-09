@@ -1,0 +1,15 @@
+{
+ "id": "44f2c6af-e4c3-41d2-a722-1ca39880b683",
+ "name": "audit",
+ "namespace": "@ekson73/multi-agent-os/audit",
+ "author": "ekson73",
+ "license": "mit",
+ "repo": "ekson73/multi-agent-os",
+ "source_url": "https://github.com/ekson73/multi-agent-os/tree/main/skills/audit",
+ "raw_url": "https://raw.githubusercontent.com/ekson73/multi-agent-os/main/skills/audit/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

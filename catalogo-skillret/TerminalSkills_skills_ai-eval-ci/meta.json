@@ -1,0 +1,15 @@
+{
+ "id": "16a8529d-845a-4328-a59b-4a1a4386d2b4",
+ "name": "ai-eval-ci",
+ "namespace": "@TerminalSkills/skills/ai-eval-ci",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ai-eval-ci",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ai-eval-ci/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

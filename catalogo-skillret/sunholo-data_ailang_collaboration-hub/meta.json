@@ -1,0 +1,15 @@
+{
+ "id": "4e113a33-aa47-448e-bc72-2f3487a0fb21",
+ "name": "collaboration-hub",
+ "namespace": "@sunholo-data/ailang/collaboration-hub",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/collaboration-hub",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/collaboration-hub/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

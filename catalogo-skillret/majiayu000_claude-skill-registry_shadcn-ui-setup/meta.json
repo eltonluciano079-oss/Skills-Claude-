@@ -1,0 +1,15 @@
+{
+ "id": "f2b5744a-67db-49ad-86d7-43de9495d059",
+ "name": "shadcn-ui-setup",
+ "namespace": "@majiayu000/claude-skill-registry/shadcn-ui-setup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/shadcn-ui-setup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/shadcn-ui-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

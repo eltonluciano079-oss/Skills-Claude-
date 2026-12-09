@@ -1,0 +1,15 @@
+{
+ "id": "e06c75f8-4dc4-4f41-86f0-b9ef452a269f",
+ "name": "code-review",
+ "namespace": "@sgcarstrends/sgcarstrends/code-review",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

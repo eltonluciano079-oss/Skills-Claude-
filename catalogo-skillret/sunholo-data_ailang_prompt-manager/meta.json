@@ -1,0 +1,15 @@
+{
+ "id": "b6dfe804-133a-4fe3-b85f-5d1e217d6ccd",
+ "name": "Prompt Manager",
+ "namespace": "@sunholo-data/ailang/prompt-manager",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/prompt-manager",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/prompt-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

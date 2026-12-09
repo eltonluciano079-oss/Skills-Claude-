@@ -1,0 +1,15 @@
+{
+ "id": "50ad9e89-9e9f-490e-8418-00325918d06c",
+ "name": "correct-git-commits-no-exceptions",
+ "namespace": "@ships/eden/correct-git-commits-no-exceptions",
+ "author": "ships",
+ "license": "mit",
+ "repo": "ships/eden",
+ "source_url": "https://github.com/ships/eden/tree/main/assets/claude/skills/correct-git-commits-no-exceptions",
+ "raw_url": "https://raw.githubusercontent.com/ships/eden/main/assets/claude/skills/correct-git-commits-no-exceptions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

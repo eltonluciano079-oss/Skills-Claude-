@@ -1,0 +1,15 @@
+{
+ "id": "d9ce80d8-0528-4f8b-afa7-d0037ffdee96",
+ "name": "character-dialogue",
+ "namespace": "@bybren-llc/seoul-identity/character-dialogue",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/seoul-identity",
+ "source_url": "https://github.com/bybren-llc/seoul-identity/tree/main/.claude/skills/character-dialogue",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/seoul-identity/main/.claude/skills/character-dialogue/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

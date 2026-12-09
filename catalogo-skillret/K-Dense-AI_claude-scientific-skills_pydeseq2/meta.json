@@ -1,0 +1,15 @@
+{
+ "id": "a330eb09-fd13-4cae-a408-240a3be8ed10",
+ "name": "pydeseq2",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/pydeseq2",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/pydeseq2",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/pydeseq2/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

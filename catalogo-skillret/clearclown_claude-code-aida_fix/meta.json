@@ -1,0 +1,15 @@
+{
+ "id": "fdc84d7c-525a-41bd-bea4-84a2a45c5de5",
+ "name": "aida:fix",
+ "namespace": "@clearclown/claude-code-aida/fix",
+ "author": "clearclown",
+ "license": "mit",
+ "repo": "clearclown/claude-code-aida",
+ "source_url": "https://github.com/clearclown/claude-code-aida/tree/main/skills/fix",
+ "raw_url": "https://raw.githubusercontent.com/clearclown/claude-code-aida/main/skills/fix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

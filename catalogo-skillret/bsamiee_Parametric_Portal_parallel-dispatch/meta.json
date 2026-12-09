@@ -1,0 +1,15 @@
+{
+ "id": "e49ee403-cd58-4d63-83ed-03b4b5385500",
+ "name": "parallel-dispatch",
+ "namespace": "@bsamiee/Parametric_Portal/parallel-dispatch",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/parallel-dispatch",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/parallel-dispatch/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

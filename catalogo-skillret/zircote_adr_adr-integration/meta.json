@@ -1,0 +1,15 @@
+{
+ "id": "1231f473-9224-41cd-8a77-c54cef79c497",
+ "name": "ADR Integration",
+ "namespace": "@zircote/adr/adr-integration",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/adr",
+ "source_url": "https://github.com/zircote/adr/tree/main/skills/adr-integration",
+ "raw_url": "https://raw.githubusercontent.com/zircote/adr/main/skills/adr-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

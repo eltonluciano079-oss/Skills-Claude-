@@ -1,0 +1,15 @@
+{
+ "id": "d605970a-0b12-4472-9f4a-bbb6f168d494",
+ "name": "axiom-metrickit-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-metrickit-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-metrickit-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-metrickit-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "mobile"
+}

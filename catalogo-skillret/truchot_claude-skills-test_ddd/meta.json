@@ -1,0 +1,15 @@
+{
+ "id": "589ffced-27ea-4df3-9cec-0404cc0761ae",
+ "name": "ddd",
+ "namespace": "@truchot/claude-skills-test/ddd",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/skills/ddd",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/skills/ddd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

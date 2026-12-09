@@ -1,0 +1,15 @@
+{
+ "id": "fb5119a4-c629-4114-9709-3e6caee8f859",
+ "name": "network-security-groups",
+ "namespace": "@aj-geddes/useful-ai-prompts/network-security-groups",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/network-security-groups",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/network-security-groups/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

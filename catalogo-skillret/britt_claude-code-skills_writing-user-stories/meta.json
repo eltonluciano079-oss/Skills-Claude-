@@ -1,0 +1,15 @@
+{
+ "id": "b78229ba-2b88-4755-8163-fd738ac486a8",
+ "name": "writing-user-stories",
+ "namespace": "@britt/claude-code-skills/writing-user-stories",
+ "author": "britt",
+ "license": "mit",
+ "repo": "britt/claude-code-skills",
+ "source_url": "https://github.com/britt/claude-code-skills/tree/main/skills/writing-user-stories",
+ "raw_url": "https://raw.githubusercontent.com/britt/claude-code-skills/main/skills/writing-user-stories/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6cb33c84-7f79-45eb-9591-f96f771e3c18",
+ "name": "verify-before-commit",
+ "namespace": "@jhlee0409/claude-vibe-flow/verify-before-commit",
+ "author": "jhlee0409",
+ "license": "mit",
+ "repo": "jhlee0409/claude-vibe-flow",
+ "source_url": "https://github.com/jhlee0409/claude-vibe-flow/tree/main/.claude/skills/verify-before-commit",
+ "raw_url": "https://raw.githubusercontent.com/jhlee0409/claude-vibe-flow/main/.claude/skills/verify-before-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dda5f841-6c9f-48d9-8371-0309ee5da3dc",
+ "name": "tailwind",
+ "namespace": "@helpermedia/AppWaffle/tailwind",
+ "author": "helpermedia",
+ "license": "mit",
+ "repo": "helpermedia/AppWaffle",
+ "source_url": "https://github.com/helpermedia/AppWaffle/tree/main/.claude/skills/tailwind",
+ "raw_url": "https://raw.githubusercontent.com/helpermedia/AppWaffle/main/.claude/skills/tailwind/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

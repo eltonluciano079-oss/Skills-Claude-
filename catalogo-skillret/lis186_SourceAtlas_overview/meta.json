@@ -1,0 +1,15 @@
+{
+ "id": "79108182-69b7-45a7-a1bb-960a4cacec24",
+ "name": "overview",
+ "namespace": "@lis186/SourceAtlas/overview",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/commands/overview",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/commands/overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

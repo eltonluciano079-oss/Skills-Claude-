@@ -1,0 +1,15 @@
+{
+ "id": "a57a4df7-c825-42d8-983d-1cc97160e181",
+ "name": "setup",
+ "namespace": "@genlayerlabs/genlayer-studio/setup",
+ "author": "genlayerlabs",
+ "license": "mit",
+ "repo": "genlayerlabs/genlayer-studio",
+ "source_url": "https://github.com/genlayerlabs/genlayer-studio/tree/main/.claude/skills/setup",
+ "raw_url": "https://raw.githubusercontent.com/genlayerlabs/genlayer-studio/main/.claude/skills/setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

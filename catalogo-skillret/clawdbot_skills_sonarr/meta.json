@@ -1,0 +1,15 @@
+{
+ "id": "0ad4215d-1dcc-4148-9266-313dc587479a",
+ "name": "sonarr",
+ "namespace": "@clawdbot/skills/sonarr",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jordyvandomselaar/sonarr",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jordyvandomselaar/sonarr/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

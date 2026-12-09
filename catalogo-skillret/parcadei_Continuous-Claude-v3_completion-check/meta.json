@@ -1,0 +1,15 @@
+{
+ "id": "928a6d8b-7ba4-44a0-b4e8-aeef8a8a554b",
+ "name": "completion-check",
+ "namespace": "@parcadei/Continuous-Claude-v3/completion-check",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/completion-check",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/completion-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

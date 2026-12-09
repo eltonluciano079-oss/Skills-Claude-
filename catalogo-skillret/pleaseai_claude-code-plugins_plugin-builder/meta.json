@@ -1,0 +1,15 @@
+{
+ "id": "d4f475bb-dc25-4d2f-90d4-269d48f15640",
+ "name": "Claude Code Plugin Builder",
+ "namespace": "@pleaseai/claude-code-plugins/plugin-builder",
+ "author": "pleaseai",
+ "license": "mit",
+ "repo": "pleaseai/claude-code-plugins",
+ "source_url": "https://github.com/pleaseai/claude-code-plugins/tree/main/.claude/skills/plugin-builder",
+ "raw_url": "https://raw.githubusercontent.com/pleaseai/claude-code-plugins/main/.claude/skills/plugin-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

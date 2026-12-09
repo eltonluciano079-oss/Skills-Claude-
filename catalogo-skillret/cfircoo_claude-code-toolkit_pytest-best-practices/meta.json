@@ -1,0 +1,15 @@
+{
+ "id": "b8f2a809-a556-4919-8327-75179c313334",
+ "name": "pytest-best-practices",
+ "namespace": "@cfircoo/claude-code-toolkit/pytest-best-practices",
+ "author": "cfircoo",
+ "license": "mit",
+ "repo": "cfircoo/claude-code-toolkit",
+ "source_url": "https://github.com/cfircoo/claude-code-toolkit/tree/main/skills/pytest-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/cfircoo/claude-code-toolkit/main/skills/pytest-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

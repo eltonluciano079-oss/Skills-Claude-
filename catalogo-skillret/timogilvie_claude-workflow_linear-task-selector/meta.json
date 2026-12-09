@@ -1,0 +1,15 @@
+{
+ "id": "269a73be-d705-46f6-9200-8cbe5344d71f",
+ "name": "linear-task-selector",
+ "namespace": "@timogilvie/claude-workflow/linear-task-selector",
+ "author": "timogilvie",
+ "license": "mit",
+ "repo": "timogilvie/claude-workflow",
+ "source_url": "https://github.com/timogilvie/claude-workflow/tree/main/skills/linear-task-selector",
+ "raw_url": "https://raw.githubusercontent.com/timogilvie/claude-workflow/main/skills/linear-task-selector/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

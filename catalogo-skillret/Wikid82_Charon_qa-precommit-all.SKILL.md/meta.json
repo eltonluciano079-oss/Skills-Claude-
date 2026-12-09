@@ -1,0 +1,15 @@
+{
+ "id": "234beb9c-63fe-4aea-9b1b-5a50964c030e",
+ "name": "qa-precommit-all",
+ "namespace": "@Wikid82/Charon/qa-precommit-all.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/qa-precommit-all.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/qa-precommit-all.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

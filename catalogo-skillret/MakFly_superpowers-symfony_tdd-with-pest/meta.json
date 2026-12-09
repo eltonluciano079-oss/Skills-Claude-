@@ -1,0 +1,15 @@
+{
+ "id": "835a2667-237c-4e24-a5e8-8d8337bc01c0",
+ "name": "symfony:tdd-with-pest",
+ "namespace": "@MakFly/superpowers-symfony/tdd-with-pest",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/tdd-with-pest",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/tdd-with-pest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1d2f4bb4-635e-4053-95af-a2bb283e210f",
+ "name": "parallel-execution",
+ "namespace": "@CloudAI-X/claude-workflow-v2/parallel-execution",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/parallel-execution",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/parallel-execution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

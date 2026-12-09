@@ -1,0 +1,15 @@
+{
+ "id": "0634aa47-54ee-43c2-b8b4-0679b43579c2",
+ "name": "axiom-swiftui-debugging-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-swiftui-debugging-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-debugging-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui-debugging-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

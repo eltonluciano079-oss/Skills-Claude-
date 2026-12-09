@@ -1,0 +1,15 @@
+{
+ "id": "f9f603b4-ea56-45a3-9a5e-1c678e513e55",
+ "name": "sports-betting-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/sports-betting-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/sports-betting-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sports-betting-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

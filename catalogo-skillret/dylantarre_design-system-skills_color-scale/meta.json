@@ -1,0 +1,15 @@
+{
+ "id": "dfe5b8d1-b1b9-4a17-ba4e-f60978c9bbde",
+ "name": "color-scale",
+ "namespace": "@dylantarre/design-system-skills/color-scale",
+ "author": "dylantarre",
+ "license": "mit",
+ "repo": "dylantarre/design-system-skills",
+ "source_url": "https://github.com/dylantarre/design-system-skills/tree/main/skills/tokens/color-scale",
+ "raw_url": "https://raw.githubusercontent.com/dylantarre/design-system-skills/main/skills/tokens/color-scale/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

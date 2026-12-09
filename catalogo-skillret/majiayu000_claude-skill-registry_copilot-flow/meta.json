@@ -1,0 +1,15 @@
+{
+ "id": "6a09fca9-3b40-4d84-8dbd-5662eecd149c",
+ "name": "copilot-flow",
+ "namespace": "@majiayu000/claude-skill-registry/copilot-flow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/copilot-flow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/copilot-flow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

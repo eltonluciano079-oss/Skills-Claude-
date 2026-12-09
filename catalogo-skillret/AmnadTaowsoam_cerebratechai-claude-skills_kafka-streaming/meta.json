@@ -1,0 +1,15 @@
+{
+ "id": "ea5b7da4-07e4-42cf-b31e-b5b2b52cb0af",
+ "name": "Kafka Streaming",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/kafka-streaming",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/53-data-engineering/kafka-streaming",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/53-data-engineering/kafka-streaming/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "34eb9bc5-bc08-492c-8f6f-d263b50aed94",
+ "name": "aico-worktree",
+ "namespace": "@yellinzero/aico/aico-worktree",
+ "author": "yellinzero",
+ "license": "apache-2.0",
+ "repo": "yellinzero/aico",
+ "source_url": "https://github.com/yellinzero/aico/tree/main/.claude/skills/aico-worktree",
+ "raw_url": "https://raw.githubusercontent.com/yellinzero/aico/main/.claude/skills/aico-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

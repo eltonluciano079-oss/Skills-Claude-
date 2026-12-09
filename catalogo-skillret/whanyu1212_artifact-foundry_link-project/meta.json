@@ -1,0 +1,15 @@
+{
+ "id": "0331f703-1ca2-4d8a-aab6-e6b05bc6289d",
+ "name": "link-project",
+ "namespace": "@whanyu1212/artifact-foundry/link-project",
+ "author": "whanyu1212",
+ "license": "mit",
+ "repo": "whanyu1212/artifact-foundry",
+ "source_url": "https://github.com/whanyu1212/artifact-foundry/tree/main/.claude/skills/link-project",
+ "raw_url": "https://raw.githubusercontent.com/whanyu1212/artifact-foundry/main/.claude/skills/link-project/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

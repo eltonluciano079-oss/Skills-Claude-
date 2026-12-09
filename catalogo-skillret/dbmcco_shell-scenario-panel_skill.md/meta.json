@@ -1,0 +1,15 @@
+{
+ "id": "950aa82b-0156-4555-ba29-371a1f5688f1",
+ "name": "worldview-elicitor",
+ "namespace": "@dbmcco/shell-scenario-panel/skill.md",
+ "author": "dbmcco",
+ "license": "mit",
+ "repo": "dbmcco/shell-scenario-panel",
+ "source_url": "https://github.com/dbmcco/shell-scenario-panel/tree/main/skills/worldview-elicitor/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/dbmcco/shell-scenario-panel/main/skills/worldview-elicitor/skill.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1cf04628-ab0f-445b-a124-a641a2460e7f",
+ "name": "picocom",
+ "namespace": "@BrownFineSecurity/iothackbot/picocom",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/picocom",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/picocom/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

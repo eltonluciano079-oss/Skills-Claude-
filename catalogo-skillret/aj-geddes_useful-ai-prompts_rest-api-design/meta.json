@@ -1,0 +1,15 @@
+{
+ "id": "ef4036cd-de6d-4b5a-a2b3-83eb78d4fa7b",
+ "name": "rest-api-design",
+ "namespace": "@aj-geddes/useful-ai-prompts/rest-api-design",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/rest-api-design",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/rest-api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

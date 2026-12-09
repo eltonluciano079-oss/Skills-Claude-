@@ -1,0 +1,15 @@
+{
+ "id": "6bd5266b-1ee1-49e0-bf74-cf8355aeee1c",
+ "name": "eos-usage",
+ "namespace": "@neurofoo/agent-skills/eos-usage",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/eos-usage",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/eos-usage/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

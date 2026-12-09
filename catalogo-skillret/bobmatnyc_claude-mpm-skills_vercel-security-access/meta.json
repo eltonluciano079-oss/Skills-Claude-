@@ -1,0 +1,15 @@
+{
+ "id": "41fdf57a-e12a-4229-92bf-dd5bf0637e52",
+ "name": "vercel-security-access",
+ "namespace": "@bobmatnyc/claude-mpm-skills/vercel-security-access",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/platforms/deployment/vercel-security-access",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/platforms/deployment/vercel-security-access/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

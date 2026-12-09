@@ -1,0 +1,15 @@
+{
+ "id": "130ef78b-b4d4-4f7d-9035-c800760ee5b4",
+ "name": "analytics-interpretation",
+ "namespace": "@MadAppGang/claude-code/analytics-interpretation",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/seo/skills/analytics-interpretation",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/seo/skills/analytics-interpretation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

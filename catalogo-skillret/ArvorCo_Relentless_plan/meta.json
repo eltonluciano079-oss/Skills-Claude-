@@ -1,0 +1,15 @@
+{
+ "id": "b91268d8-bfd5-450d-82b9-48a32a3a0792",
+ "name": "plan",
+ "namespace": "@ArvorCo/Relentless/plan",
+ "author": "ArvorCo",
+ "license": "mit",
+ "repo": "ArvorCo/Relentless",
+ "source_url": "https://github.com/ArvorCo/Relentless/tree/main/.claude/skills/plan",
+ "raw_url": "https://raw.githubusercontent.com/ArvorCo/Relentless/main/.claude/skills/plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

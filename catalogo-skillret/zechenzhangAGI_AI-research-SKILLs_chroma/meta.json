@@ -1,0 +1,15 @@
+{
+ "id": "ab6ab2a3-9d2c-4cce-801d-deb0c437b030",
+ "name": "chroma",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/chroma",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/15-rag/chroma",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/15-rag/chroma/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

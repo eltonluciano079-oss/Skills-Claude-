@@ -1,0 +1,15 @@
+{
+ "id": "2514e708-c495-4693-a743-73f9cf877f51",
+ "name": "Jules PR Manager",
+ "namespace": "@timothyfroehlich/PinPoint-SkillEval/jules-pr-manager",
+ "author": "timothyfroehlich",
+ "license": "apache-2.0",
+ "repo": "timothyfroehlich/PinPoint-SkillEval",
+ "source_url": "https://github.com/timothyfroehlich/PinPoint-SkillEval/tree/main/.gemini/skills/jules-pr-manager",
+ "raw_url": "https://raw.githubusercontent.com/timothyfroehlich/PinPoint-SkillEval/main/.gemini/skills/jules-pr-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

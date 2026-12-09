@@ -1,0 +1,15 @@
+{
+ "id": "f876484e-a0d6-4d21-b66e-c4e03f22b465",
+ "name": "glhf",
+ "namespace": "@majiayu000/claude-skill-registry/glhf",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/glhf",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/glhf/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

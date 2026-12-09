@@ -1,0 +1,15 @@
+{
+ "id": "85dd7377-920a-4c77-87f7-56d3b6b09d07",
+ "name": "odoo-upgrade",
+ "namespace": "@majiayu000/claude-skill-registry/odoo-upgrade",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/odoo-upgrade",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/odoo-upgrade/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

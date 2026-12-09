@@ -1,0 +1,15 @@
+{
+ "id": "b9d80b67-0308-4116-b4e5-1db2418569e9",
+ "name": "kan",
+ "namespace": "@amterp/kan/claude-skill",
+ "author": "amterp",
+ "license": "apache-2.0",
+ "repo": "amterp/kan",
+ "source_url": "https://github.com/amterp/kan/tree/main/extras/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/amterp/kan/main/extras/claude-skill/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

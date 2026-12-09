@@ -1,0 +1,15 @@
+{
+ "id": "5d768135-07be-4d61-9648-6b028194b6f1",
+ "name": "data-science",
+ "namespace": "@travisjneuman/.claude/data-science",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/data-science",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/data-science/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7a41838b-2017-4c57-bba1-12dc361cd588",
+ "name": "bundle-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/bundle-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/bundle-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/bundle-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "49565318-394c-412b-b330-2304bcf6f5b5",
+ "name": "heroui-recommender",
+ "namespace": "@majiayu000/claude-skill-registry/heroui-recommender",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/heroui-recommender",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/heroui-recommender/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

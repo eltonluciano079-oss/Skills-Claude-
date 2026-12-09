@@ -1,0 +1,15 @@
+{
+ "id": "b69eb04b-ea91-4710-9ddc-f56322894063",
+ "name": "scrum-event-backlog-refinement",
+ "namespace": "@atusy/agentic-scrum/scrum-event-backlog-refinement",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/agentic-scrum",
+ "source_url": "https://github.com/atusy/agentic-scrum/tree/main/claude-plugins/agentic-scrum/skills/scrum-event-backlog-refinement",
+ "raw_url": "https://raw.githubusercontent.com/atusy/agentic-scrum/main/claude-plugins/agentic-scrum/skills/scrum-event-backlog-refinement/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

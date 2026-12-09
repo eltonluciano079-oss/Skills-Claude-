@@ -1,0 +1,15 @@
+{
+ "id": "3a333654-6a86-49b8-b2c9-037762fbc90c",
+ "name": "Confidence Check",
+ "namespace": "@SuperClaude-Org/SuperClaude_Framework/confidence-check",
+ "author": "SuperClaude-Org",
+ "license": "mit",
+ "repo": "SuperClaude-Org/SuperClaude_Framework",
+ "source_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework/tree/master/skills/confidence-check",
+ "raw_url": "https://raw.githubusercontent.com/SuperClaude-Org/SuperClaude_Framework/master/skills/confidence-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

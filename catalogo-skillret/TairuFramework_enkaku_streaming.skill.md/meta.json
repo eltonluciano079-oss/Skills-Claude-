@@ -1,0 +1,15 @@
+{
+ "id": "890f2e02-b7e6-4de4-a6f8-e72f6651f9fa",
+ "name": "enkaku:streaming",
+ "namespace": "@TairuFramework/enkaku/streaming.skill.md",
+ "author": "TairuFramework",
+ "license": "mit",
+ "repo": "TairuFramework/enkaku",
+ "source_url": "https://github.com/TairuFramework/enkaku/tree/main/docs/skills/streaming.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/TairuFramework/enkaku/main/docs/skills/streaming.skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

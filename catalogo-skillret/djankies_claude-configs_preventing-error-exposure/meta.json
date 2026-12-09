@@ -1,0 +1,15 @@
+{
+ "id": "8a30c82d-d25c-41a3-9a73-45a5af00d1a0",
+ "name": "preventing-error-exposure",
+ "namespace": "@djankies/claude-configs/preventing-error-exposure",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/preventing-error-exposure",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/preventing-error-exposure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "security"
+}

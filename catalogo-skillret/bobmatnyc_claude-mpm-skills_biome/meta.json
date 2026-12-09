@@ -1,0 +1,15 @@
+{
+ "id": "12d169b9-ac3e-49cc-ae90-50ae69cec8ca",
+ "name": "biome",
+ "namespace": "@bobmatnyc/claude-mpm-skills/biome",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/tooling/biome",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/tooling/biome/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b33a0251-7b9a-4530-bc4e-6fe7f8e913e4",
+ "name": "architecture-guardian",
+ "namespace": "@JoeCotellese/rpggame/architecture-guardian",
+ "author": "JoeCotellese",
+ "license": "mit",
+ "repo": "JoeCotellese/rpggame",
+ "source_url": "https://github.com/JoeCotellese/rpggame/tree/main/.claude/skills/architecture-guardian",
+ "raw_url": "https://raw.githubusercontent.com/JoeCotellese/rpggame/main/.claude/skills/architecture-guardian/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

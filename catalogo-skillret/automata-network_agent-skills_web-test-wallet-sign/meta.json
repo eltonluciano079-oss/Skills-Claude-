@@ -1,0 +1,15 @@
+{
+ "id": "1ece99f1-e6ee-4727-b3fc-53d95735fbc8",
+ "name": "web-test-wallet-sign",
+ "namespace": "@automata-network/agent-skills/web-test-wallet-sign",
+ "author": "automata-network",
+ "license": "mit",
+ "repo": "automata-network/agent-skills",
+ "source_url": "https://github.com/automata-network/agent-skills/tree/main/web-test-wallet-sign",
+ "raw_url": "https://raw.githubusercontent.com/automata-network/agent-skills/main/web-test-wallet-sign/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

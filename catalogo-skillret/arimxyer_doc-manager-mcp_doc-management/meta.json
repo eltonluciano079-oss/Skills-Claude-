@@ -1,0 +1,15 @@
+{
+ "id": "49ea6091-0ec0-42c8-b18b-54a5b4d8aa61",
+ "name": "doc-management",
+ "namespace": "@arimxyer/doc-manager-mcp/doc-management",
+ "author": "arimxyer",
+ "license": "mit",
+ "repo": "arimxyer/doc-manager-mcp",
+ "source_url": "https://github.com/arimxyer/doc-manager-mcp/tree/main/plugin/skills/doc-management",
+ "raw_url": "https://raw.githubusercontent.com/arimxyer/doc-manager-mcp/main/plugin/skills/doc-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

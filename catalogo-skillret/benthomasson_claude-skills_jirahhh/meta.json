@@ -1,0 +1,15 @@
+{
+ "id": "e3fde728-e12d-4319-b848-e5a5117e822b",
+ "name": "jirahhh",
+ "namespace": "@benthomasson/claude-skills/jirahhh",
+ "author": "benthomasson",
+ "license": "mit",
+ "repo": "benthomasson/claude-skills",
+ "source_url": "https://github.com/benthomasson/claude-skills/tree/main/skills/jirahhh",
+ "raw_url": "https://raw.githubusercontent.com/benthomasson/claude-skills/main/skills/jirahhh/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

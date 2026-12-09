@@ -1,0 +1,15 @@
+{
+ "id": "8b4c9f62-7f13-4cce-9d03-c58acf240de3",
+ "name": "node-red",
+ "namespace": "@tonylofgren/aurora-smart-home/node-red",
+ "author": "tonylofgren",
+ "license": "mit",
+ "repo": "tonylofgren/aurora-smart-home",
+ "source_url": "https://github.com/tonylofgren/aurora-smart-home/tree/main/node-red",
+ "raw_url": "https://raw.githubusercontent.com/tonylofgren/aurora-smart-home/main/node-red/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

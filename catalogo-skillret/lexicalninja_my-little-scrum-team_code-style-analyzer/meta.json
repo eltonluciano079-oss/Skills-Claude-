@@ -1,0 +1,15 @@
+{
+ "id": "6c7f6695-a773-4b3c-b61a-8b7757410e86",
+ "name": "code-style-analyzer",
+ "namespace": "@lexicalninja/my-little-scrum-team/code-style-analyzer",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/code-style-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/code-style-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

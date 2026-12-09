@@ -1,0 +1,15 @@
+{
+ "id": "4b7fa97f-e457-4bf0-a633-917dc4b3829e",
+ "name": "ask-questions-if-underspecified",
+ "namespace": "@graysurf/codex-kit/ask-questions-if-underspecified",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/workflows/conversation/ask-questions-if-underspecified",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/workflows/conversation/ask-questions-if-underspecified/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

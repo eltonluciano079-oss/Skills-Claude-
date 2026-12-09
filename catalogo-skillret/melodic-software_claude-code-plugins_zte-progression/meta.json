@@ -1,0 +1,15 @@
+{
+ "id": "19b3911c-4a24-41e2-ad21-b4fd4fae12d9",
+ "name": "zte-progression",
+ "namespace": "@melodic-software/claude-code-plugins/zte-progression",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/zte-progression",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/zte-progression/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

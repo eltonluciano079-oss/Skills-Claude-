@@ -1,0 +1,15 @@
+{
+ "id": "20080413-c7df-46dd-9e6e-d2c6ce2480be",
+ "name": "servicenow-agent",
+ "namespace": "@clawdbot/skills/servicenow-agent",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/thesethrose/servicenow-agent",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/thesethrose/servicenow-agent/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bfcebb5c-a190-42dc-b1cf-c0e2e330feb5",
+ "name": "code-review",
+ "namespace": "@DavidDworetzky/Geist/code-review",
+ "author": "DavidDworetzky",
+ "license": "mit",
+ "repo": "DavidDworetzky/Geist",
+ "source_url": "https://github.com/DavidDworetzky/Geist/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/DavidDworetzky/Geist/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

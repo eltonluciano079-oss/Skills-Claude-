@@ -1,0 +1,15 @@
+{
+ "id": "e557a322-fa1d-403b-9b19-74100058ee98",
+ "name": "readiness-check",
+ "namespace": "@majiayu000/claude-skill-registry/readiness-check",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/readiness-check",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/readiness-check/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

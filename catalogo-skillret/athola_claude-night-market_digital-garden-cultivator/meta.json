@@ -1,0 +1,15 @@
+{
+ "id": "40e6addc-5eab-4f79-b5b0-7999f0777627",
+ "name": "digital-garden-cultivator",
+ "namespace": "@athola/claude-night-market/digital-garden-cultivator",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/memory-palace/skills/digital-garden-cultivator",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/memory-palace/skills/digital-garden-cultivator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

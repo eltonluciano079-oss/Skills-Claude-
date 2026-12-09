@@ -1,0 +1,15 @@
+{
+ "id": "89c298d5-edb0-40f3-8294-5544378ce705",
+ "name": "component-generator",
+ "namespace": "@markus41/nabip-association-ma/component-generator",
+ "author": "markus41",
+ "license": "mit",
+ "repo": "markus41/nabip-association-ma",
+ "source_url": "https://github.com/markus41/nabip-association-ma/tree/main/.claude/skills/component-generator",
+ "raw_url": "https://raw.githubusercontent.com/markus41/nabip-association-ma/main/.claude/skills/component-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

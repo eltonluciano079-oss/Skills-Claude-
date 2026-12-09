@@ -1,0 +1,15 @@
+{
+ "id": "2dc39953-9e57-4cf4-8421-fda60591c0b0",
+ "name": "cursor-git-commit",
+ "namespace": "@go-go-golems/docmgr/cursor-git-commit",
+ "author": "go-go-golems",
+ "license": "mit",
+ "repo": "go-go-golems/docmgr",
+ "source_url": "https://github.com/go-go-golems/docmgr/tree/main/.codex/skills/cursor-git-commit",
+ "raw_url": "https://raw.githubusercontent.com/go-go-golems/docmgr/main/.codex/skills/cursor-git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

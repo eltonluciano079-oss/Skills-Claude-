@@ -1,0 +1,15 @@
+{
+ "id": "4f091798-1d29-4806-b5a2-4d2aabd8821a",
+ "name": "fastapi-development",
+ "namespace": "@aj-geddes/useful-ai-prompts/fastapi-development",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/fastapi-development",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/fastapi-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

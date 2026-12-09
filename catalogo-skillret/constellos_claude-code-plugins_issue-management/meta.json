@@ -1,0 +1,15 @@
+{
+ "id": "0296e3d6-2523-487f-aef7-3c9bf8bc7b73",
+ "name": "Issue Management",
+ "namespace": "@constellos/claude-code-plugins/issue-management",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/github-orchestration/skills/issue-management",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/github-orchestration/skills/issue-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

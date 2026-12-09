@@ -1,0 +1,15 @@
+{
+ "id": "ecfccbb9-63ae-4674-a54b-12dc33b2d654",
+ "name": "hegelion",
+ "namespace": "@Hmbown/Hegelion/hegelion",
+ "author": "Hmbown",
+ "license": "mit",
+ "repo": "Hmbown/Hegelion",
+ "source_url": "https://github.com/Hmbown/Hegelion/tree/main/skills/hegelion",
+ "raw_url": "https://raw.githubusercontent.com/Hmbown/Hegelion/main/skills/hegelion/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

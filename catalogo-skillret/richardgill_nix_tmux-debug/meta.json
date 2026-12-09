@@ -1,0 +1,15 @@
+{
+ "id": "c50bfdea-164c-4639-a0c3-57f660a70bf2",
+ "name": "tmux-debug",
+ "namespace": "@richardgill/nix/tmux-debug",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/nix",
+ "source_url": "https://github.com/richardgill/nix/tree/main/.claude/skills/tmux-debug",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/nix/main/.claude/skills/tmux-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

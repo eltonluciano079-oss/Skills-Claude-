@@ -1,0 +1,15 @@
+{
+ "id": "9a960a0b-90ed-4b9b-90f8-2713d273e13a",
+ "name": "mr-generator",
+ "namespace": "@majiayu000/claude-skill-registry/mr-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/mr-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/mr-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

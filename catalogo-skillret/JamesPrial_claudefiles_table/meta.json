@@ -1,0 +1,15 @@
+{
+ "id": "ee84dadd-658e-4609-8981-8c897a61264f",
+ "name": "go-testing-table",
+ "namespace": "@JamesPrial/claudefiles/table",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/testing/table",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/testing/table/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

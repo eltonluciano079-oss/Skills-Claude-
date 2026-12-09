@@ -1,0 +1,15 @@
+{
+ "id": "4d2ecfec-fc51-4c02-b185-fdd57b36da77",
+ "name": "axiom-app-shortcuts-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-app-shortcuts-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-app-shortcuts-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-app-shortcuts-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "mobile"
+}

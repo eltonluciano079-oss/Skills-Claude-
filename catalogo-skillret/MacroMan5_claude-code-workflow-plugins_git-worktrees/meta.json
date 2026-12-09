@@ -1,0 +1,15 @@
+{
+ "id": "6abbe092-e5f8-4df6-8c42-c3c41eccab2b",
+ "name": "git-worktrees",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/git-worktrees",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/git-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/git-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3627b250-55d9-4b25-89ff-13364edfe4aa",
+ "name": "testing-with-api-mocks",
+ "namespace": "@stacklok/toolhive-studio/testing-with-api-mocks",
+ "author": "stacklok",
+ "license": "apache-2.0",
+ "repo": "stacklok/toolhive-studio",
+ "source_url": "https://github.com/stacklok/toolhive-studio/tree/main/.claude/skills/testing-with-api-mocks",
+ "raw_url": "https://raw.githubusercontent.com/stacklok/toolhive-studio/main/.claude/skills/testing-with-api-mocks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d163a367-f0e3-4913-8774-186a65ddec10",
+ "name": "observe-before-editing",
+ "namespace": "@parcadei/Continuous-Claude-v3/observe-before-editing",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/observe-before-editing",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/observe-before-editing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "092211a3-f107-4202-86c6-553b55d05e50",
+ "name": "templ-syntax",
+ "namespace": "@homveloper/doodle/templ-syntax",
+ "author": "homveloper",
+ "license": "mit",
+ "repo": "homveloper/doodle",
+ "source_url": "https://github.com/homveloper/doodle/tree/main/.claude/skills/templ-skills/templ-syntax",
+ "raw_url": "https://raw.githubusercontent.com/homveloper/doodle/main/.claude/skills/templ-skills/templ-syntax/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

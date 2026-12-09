@@ -1,0 +1,15 @@
+{
+ "id": "9cd113b7-fac8-4e1a-9fe6-38c69f6b2ec3",
+ "name": "spring-boot-web-api",
+ "namespace": "@joaquimscosta/arkhe-claude-plugins/spring-boot-web-api",
+ "author": "joaquimscosta",
+ "license": "mit",
+ "repo": "joaquimscosta/arkhe-claude-plugins",
+ "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/tree/main/plugins/spring-boot/skills/spring-boot-web-api",
+ "raw_url": "https://raw.githubusercontent.com/joaquimscosta/arkhe-claude-plugins/main/plugins/spring-boot/skills/spring-boot-web-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

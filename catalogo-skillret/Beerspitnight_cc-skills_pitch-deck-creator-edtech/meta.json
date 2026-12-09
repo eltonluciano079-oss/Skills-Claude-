@@ -1,0 +1,15 @@
+{
+ "id": "6a401a0e-e3e9-46d8-b0fa-52971b4606de",
+ "name": "pitch-deck-creator-edtech",
+ "namespace": "@Beerspitnight/cc-skills/pitch-deck-creator-edtech",
+ "author": "Beerspitnight",
+ "license": "mit",
+ "repo": "Beerspitnight/cc-skills",
+ "source_url": "https://github.com/Beerspitnight/cc-skills/tree/main/plugins/pitch-deck-creator-edtech",
+ "raw_url": "https://raw.githubusercontent.com/Beerspitnight/cc-skills/main/plugins/pitch-deck-creator-edtech/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

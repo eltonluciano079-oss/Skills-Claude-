@@ -1,0 +1,15 @@
+{
+ "id": "bab095bf-901e-4ffa-bc52-f4cbbe904779",
+ "name": "agile-retrospective",
+ "namespace": "@majiayu000/claude-skill-registry/agile-retrospective",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/agile-retrospective",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/agile-retrospective/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

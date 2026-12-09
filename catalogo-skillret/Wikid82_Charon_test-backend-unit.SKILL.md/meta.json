@@ -1,0 +1,15 @@
+{
+ "id": "566b9f79-a709-4c1a-b62d-640a0a4cd1b9",
+ "name": "test-backend-unit",
+ "namespace": "@Wikid82/Charon/test-backend-unit.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/test-backend-unit.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/test-backend-unit.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

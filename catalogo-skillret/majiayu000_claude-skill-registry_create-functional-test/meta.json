@@ -1,0 +1,15 @@
+{
+ "id": "0b3392c7-d91f-431d-9d05-04268e52711f",
+ "name": "create-functional-test",
+ "namespace": "@majiayu000/claude-skill-registry/create-functional-test",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/create-functional-test",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/create-functional-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

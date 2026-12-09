@@ -1,0 +1,15 @@
+{
+ "id": "e1cca9ab-9bc1-42e2-97d9-c9619639f17a",
+ "name": "play-by-play-generator",
+ "namespace": "@OneWave-AI/claude-skills/play-by-play-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/play-by-play-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/play-by-play-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

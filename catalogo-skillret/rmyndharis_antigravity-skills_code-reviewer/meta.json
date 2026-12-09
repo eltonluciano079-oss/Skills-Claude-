@@ -1,0 +1,15 @@
+{
+ "id": "40b1487c-56e0-4f9b-b60b-7d0ee3ffbcdc",
+ "name": "code-reviewer",
+ "namespace": "@rmyndharis/antigravity-skills/code-reviewer",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2760919a-f4de-4322-b93d-57049d04cc05",
+ "name": "stonk",
+ "namespace": "@majiayu000/claude-skill-registry/stonk",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/stonk",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/stonk/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

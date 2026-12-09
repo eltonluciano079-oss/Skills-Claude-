@@ -1,0 +1,15 @@
+{
+ "id": "b11be6c0-7035-427b-a86a-b2854216796a",
+ "name": "brainstorm-proof-of-concept-plan",
+ "namespace": "@majiayu000/claude-skill-registry/brainstorm-proof-of-concept-plan",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/brainstorm-proof-of-concept-plan",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/brainstorm-proof-of-concept-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

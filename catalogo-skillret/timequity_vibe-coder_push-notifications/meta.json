@@ -1,0 +1,15 @@
+{
+ "id": "8a1eb633-240b-440b-b6eb-84d958dd8f8b",
+ "name": "push-notifications",
+ "namespace": "@timequity/vibe-coder/push-notifications",
+ "author": "timequity",
+ "license": "mit",
+ "repo": "timequity/vibe-coder",
+ "source_url": "https://github.com/timequity/vibe-coder/tree/main/skills/mobile/push-notifications",
+ "raw_url": "https://raw.githubusercontent.com/timequity/vibe-coder/main/skills/mobile/push-notifications/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

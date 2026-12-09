@@ -1,0 +1,15 @@
+{
+ "id": "4bb9b00b-6af3-4fe1-b3e0-16d067eaffdd",
+ "name": "git-commit",
+ "namespace": "@davidgasquez/dotfiles/git-commit",
+ "author": "davidgasquez",
+ "license": "mit",
+ "repo": "davidgasquez/dotfiles",
+ "source_url": "https://github.com/davidgasquez/dotfiles/tree/main/agents/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/davidgasquez/dotfiles/main/agents/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

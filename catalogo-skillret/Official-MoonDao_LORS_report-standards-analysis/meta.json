@@ -1,0 +1,15 @@
+{
+ "id": "3e136890-22b0-4cae-b084-e43b0ca627b0",
+ "name": "report-standards-analysis",
+ "namespace": "@Official-MoonDao/LORS/report-standards-analysis",
+ "author": "Official-MoonDao",
+ "license": "mit",
+ "repo": "Official-MoonDao/LORS",
+ "source_url": "https://github.com/Official-MoonDao/LORS/tree/main/skills/report-standards-analysis",
+ "raw_url": "https://raw.githubusercontent.com/Official-MoonDao/LORS/main/skills/report-standards-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

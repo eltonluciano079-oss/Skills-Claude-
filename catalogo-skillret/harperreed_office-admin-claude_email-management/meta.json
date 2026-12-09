@@ -1,0 +1,15 @@
+{
+ "id": "8fcba486-5626-46ae-8baa-d173c688efc4",
+ "name": "office:email-management",
+ "namespace": "@harperreed/office-admin-claude/email-management",
+ "author": "harperreed",
+ "license": "mit",
+ "repo": "harperreed/office-admin-claude",
+ "source_url": "https://github.com/harperreed/office-admin-claude/tree/main/skills/email-management",
+ "raw_url": "https://raw.githubusercontent.com/harperreed/office-admin-claude/main/skills/email-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

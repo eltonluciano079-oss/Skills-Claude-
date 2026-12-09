@@ -1,0 +1,15 @@
+{
+ "id": "6fb90e78-e2b5-4cc4-9427-138dcdb7f754",
+ "name": "CI Orchestration",
+ "namespace": "@constellos/claude-code-plugins/ci-orchestration",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/github-orchestration/skills/ci-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/github-orchestration/skills/ci-orchestration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

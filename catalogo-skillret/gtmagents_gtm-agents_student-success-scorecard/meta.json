@@ -1,0 +1,15 @@
+{
+ "id": "9622c788-4990-4d2a-b632-e34a812d6a34",
+ "name": "student-success-scorecard",
+ "namespace": "@gtmagents/gtm-agents/student-success-scorecard",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/edtech-growth/skills/student-success-scorecard",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/edtech-growth/skills/student-success-scorecard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c4acebcd-815c-4484-b602-850a4c31d5b9",
+ "name": "mdm-planning",
+ "namespace": "@majiayu000/claude-skill-registry/mdm-planning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/mdm-planning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/mdm-planning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

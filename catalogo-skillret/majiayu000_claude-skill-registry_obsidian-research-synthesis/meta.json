@@ -1,0 +1,15 @@
+{
+ "id": "a7a759bb-8d52-4012-aa06-4d92019e5f0c",
+ "name": "obsidian-research-synthesis",
+ "namespace": "@majiayu000/claude-skill-registry/obsidian-research-synthesis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/obsidian-research-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/obsidian-research-synthesis/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

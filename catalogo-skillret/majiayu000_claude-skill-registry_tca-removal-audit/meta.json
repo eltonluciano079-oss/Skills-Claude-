@@ -1,0 +1,15 @@
+{
+ "id": "5e721165-e38d-4c62-b7d2-bcbafb875334",
+ "name": "TCA Removal Audit",
+ "namespace": "@majiayu000/claude-skill-registry/tca-removal-audit",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tca-removal-audit",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tca-removal-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "42dd5a81-1b2e-4c46-a4d7-53c0894156b1",
+ "name": "nuget-manager",
+ "namespace": "@github/awesome-copilot/nuget-manager",
+ "author": "github",
+ "license": "mit",
+ "repo": "github/awesome-copilot",
+ "source_url": "https://github.com/github/awesome-copilot/tree/main/skills/nuget-manager",
+ "raw_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/nuget-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

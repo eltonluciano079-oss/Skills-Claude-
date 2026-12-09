@@ -1,0 +1,15 @@
+{
+ "id": "e6aa5d23-9504-4316-b034-184980f6cbd4",
+ "name": "Component-Aware Test Gap Analysis",
+ "namespace": "@openshift-eng/ai-helpers/gaps",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/test-coverage/skills/gaps",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/test-coverage/skills/gaps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

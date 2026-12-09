@@ -1,0 +1,15 @@
+{
+ "id": "b5f6c67f-75b0-41e2-93b0-905f114bf30d",
+ "name": "testing-best-practices",
+ "namespace": "@OmerMachluf/vscode-copilot-chat/testing-best-practices",
+ "author": "OmerMachluf",
+ "license": "mit",
+ "repo": "OmerMachluf/vscode-copilot-chat",
+ "source_url": "https://github.com/OmerMachluf/vscode-copilot-chat/tree/main/assets/skills/testing-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/OmerMachluf/vscode-copilot-chat/main/assets/skills/testing-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

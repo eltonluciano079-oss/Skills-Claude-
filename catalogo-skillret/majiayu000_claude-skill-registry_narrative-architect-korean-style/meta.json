@@ -1,0 +1,15 @@
+{
+ "id": "2386b100-dbf5-43fa-abc2-1a56f6bf3f5e",
+ "name": "narrative-architect-korean-style",
+ "namespace": "@majiayu000/claude-skill-registry/narrative-architect-korean-style",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/narrative-architect-korean-style",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/narrative-architect-korean-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "product_design"
+}

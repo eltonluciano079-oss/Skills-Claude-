@@ -1,0 +1,15 @@
+{
+ "id": "24f70cba-81d8-4e8c-b66b-fa0fbc188748",
+ "name": "Using Ghost Admin API",
+ "namespace": "@houfu/blog-alt-counsel/using-ghost-admin-api",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/blog-alt-counsel",
+ "source_url": "https://github.com/houfu/blog-alt-counsel/tree/main/.claude/skills/using-ghost-admin-api",
+ "raw_url": "https://raw.githubusercontent.com/houfu/blog-alt-counsel/main/.claude/skills/using-ghost-admin-api/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

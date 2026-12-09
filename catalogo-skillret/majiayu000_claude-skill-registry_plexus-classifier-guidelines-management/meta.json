@@ -1,0 +1,15 @@
+{
+ "id": "b74a9f78-138d-4abc-945d-acd80b6c5e50",
+ "name": "Plexus Classifier Guidelines Management",
+ "namespace": "@majiayu000/claude-skill-registry/plexus-classifier-guidelines-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/plexus-classifier-guidelines-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/plexus-classifier-guidelines-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5f8f38b8-75a6-46a0-8df5-fd58839845d5",
+ "name": "add-resource",
+ "namespace": "@whanyu1212/artifact-foundry/add-resource",
+ "author": "whanyu1212",
+ "license": "mit",
+ "repo": "whanyu1212/artifact-foundry",
+ "source_url": "https://github.com/whanyu1212/artifact-foundry/tree/main/.claude/skills/add-resource",
+ "raw_url": "https://raw.githubusercontent.com/whanyu1212/artifact-foundry/main/.claude/skills/add-resource/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "735f36d4-908e-4cd0-b3e7-1ab1211a7b34",
+ "name": "video-subtitle-cutter",
+ "namespace": "@different-ai/agent-bank/video-subtitle-cutter",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/video-subtitle-cutter",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/video-subtitle-cutter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "data_ml"
+}

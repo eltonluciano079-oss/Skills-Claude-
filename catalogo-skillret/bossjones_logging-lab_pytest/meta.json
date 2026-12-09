@@ -1,0 +1,15 @@
+{
+ "id": "ed3b0c1f-861b-4674-88da-0463daa32d0b",
+ "name": "pytest",
+ "namespace": "@bossjones/logging-lab/pytest",
+ "author": "bossjones",
+ "license": "mit",
+ "repo": "bossjones/logging-lab",
+ "source_url": "https://github.com/bossjones/logging-lab/tree/main/.claude/skills/pytest",
+ "raw_url": "https://raw.githubusercontent.com/bossjones/logging-lab/main/.claude/skills/pytest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

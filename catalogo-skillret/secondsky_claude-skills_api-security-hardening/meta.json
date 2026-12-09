@@ -1,0 +1,15 @@
+{
+ "id": "a7785897-28f9-4350-846a-f549fedc1a9e",
+ "name": "api-security-hardening",
+ "namespace": "@secondsky/claude-skills/api-security-hardening",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-security-hardening/skills/api-security-hardening",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-security-hardening/skills/api-security-hardening/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

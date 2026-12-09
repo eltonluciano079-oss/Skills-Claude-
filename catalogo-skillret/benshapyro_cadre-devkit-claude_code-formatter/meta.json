@@ -1,0 +1,15 @@
+{
+ "id": "73d846ad-6e11-4e01-8895-b3bb94b55c95",
+ "name": "code-formatter",
+ "namespace": "@benshapyro/cadre-devkit-claude/code-formatter",
+ "author": "benshapyro",
+ "license": "mit",
+ "repo": "benshapyro/cadre-devkit-claude",
+ "source_url": "https://github.com/benshapyro/cadre-devkit-claude/tree/main/skills/code-formatter",
+ "raw_url": "https://raw.githubusercontent.com/benshapyro/cadre-devkit-claude/main/skills/code-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

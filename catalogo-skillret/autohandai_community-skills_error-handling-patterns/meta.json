@@ -1,0 +1,15 @@
+{
+ "id": "c01482f3-6c42-41b3-90e9-20b02b70faee",
+ "name": "error-handling-patterns",
+ "namespace": "@autohandai/community-skills/error-handling-patterns",
+ "author": "autohandai",
+ "license": "apache-2.0",
+ "repo": "autohandai/community-skills",
+ "source_url": "https://github.com/autohandai/community-skills/tree/main/error-handling-patterns",
+ "raw_url": "https://raw.githubusercontent.com/autohandai/community-skills/main/error-handling-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

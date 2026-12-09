@@ -1,0 +1,15 @@
+{
+ "id": "c2b78fd8-e98e-4937-89c9-dd36e9d9df2c",
+ "name": "holtek",
+ "namespace": "@Cantara/lib-electronic-components/holtek",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/holtek",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/holtek/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

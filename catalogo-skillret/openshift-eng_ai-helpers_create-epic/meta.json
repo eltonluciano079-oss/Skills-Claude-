@@ -1,0 +1,15 @@
+{
+ "id": "f1088dae-15b9-47e7-ac10-c46fbb777465",
+ "name": "Create Jira Epic",
+ "namespace": "@openshift-eng/ai-helpers/create-epic",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/create-epic",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/create-epic/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

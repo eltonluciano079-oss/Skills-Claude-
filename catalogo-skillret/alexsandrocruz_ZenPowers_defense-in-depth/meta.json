@@ -1,0 +1,15 @@
+{
+ "id": "fb2b8595-0955-41ba-89ac-ad5d560b709b",
+ "name": "defense-in-depth",
+ "namespace": "@alexsandrocruz/ZenPowers/defense-in-depth",
+ "author": "alexsandrocruz",
+ "license": "mit",
+ "repo": "alexsandrocruz/ZenPowers",
+ "source_url": "https://github.com/alexsandrocruz/ZenPowers/tree/main/skills/defense-in-depth",
+ "raw_url": "https://raw.githubusercontent.com/alexsandrocruz/ZenPowers/main/skills/defense-in-depth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

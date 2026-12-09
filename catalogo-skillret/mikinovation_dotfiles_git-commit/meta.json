@@ -1,0 +1,15 @@
+{
+ "id": "ded730d9-58cf-48f3-ae74-08ec74b35e4c",
+ "name": "git-commit",
+ "namespace": "@mikinovation/dotfiles/git-commit",
+ "author": "mikinovation",
+ "license": "mit",
+ "repo": "mikinovation/dotfiles",
+ "source_url": "https://github.com/mikinovation/dotfiles/tree/main/config/claude/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/mikinovation/dotfiles/main/config/claude/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

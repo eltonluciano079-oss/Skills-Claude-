@@ -1,0 +1,15 @@
+{
+ "id": "b668e49b-de1c-410c-8be1-d2a131f0cbb8",
+ "name": "draft-article",
+ "namespace": "@brucehart/bhart-org/draft-article",
+ "author": "brucehart",
+ "license": "mit",
+ "repo": "brucehart/bhart-org",
+ "source_url": "https://github.com/brucehart/bhart-org/tree/main/.codex/skills/draft-article",
+ "raw_url": "https://raw.githubusercontent.com/brucehart/bhart-org/main/.codex/skills/draft-article/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

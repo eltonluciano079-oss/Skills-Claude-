@@ -1,0 +1,15 @@
+{
+ "id": "54b736e5-315f-47ff-9935-44869ce1eb78",
+ "name": "fda-consultant-specialist",
+ "namespace": "@alirezarezvani/claude-skills/fda-consultant-specialist",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/fda-consultant-specialist",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/fda-consultant-specialist/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

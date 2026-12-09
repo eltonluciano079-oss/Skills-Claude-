@@ -1,0 +1,15 @@
+{
+ "id": "bf2e5682-1f9f-4409-9855-36095c1dfab2",
+ "name": "staging-validation-phase",
+ "namespace": "@marcusgoll/Spec-Flow/staging-validation-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.codex/skills/staging-validation-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.codex/skills/staging-validation-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "review",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

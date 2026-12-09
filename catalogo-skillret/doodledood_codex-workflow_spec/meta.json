@@ -1,0 +1,15 @@
+{
+ "id": "9aa4d461-4cbe-4fbb-98a6-980d0720b52d",
+ "name": "spec",
+ "namespace": "@doodledood/codex-workflow/spec",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/skills/spec",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/skills/spec/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

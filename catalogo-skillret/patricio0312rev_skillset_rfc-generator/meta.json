@@ -1,0 +1,15 @@
+{
+ "id": "9e466a8c-8a6e-4305-8d6a-2150d70d5f25",
+ "name": "rfc-generator",
+ "namespace": "@patricio0312rev/skillset/rfc-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/architecture/rfc-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/architecture/rfc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

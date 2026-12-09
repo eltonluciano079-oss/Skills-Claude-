@@ -1,0 +1,15 @@
+{
+ "id": "afea8ed1-615e-44fb-893f-34a3456e8052",
+ "name": "ring:requesting-code-review",
+ "namespace": "@LerianStudio/ring/requesting-code-review",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/requesting-code-review",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/requesting-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

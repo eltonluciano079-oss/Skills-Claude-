@@ -1,0 +1,15 @@
+{
+ "id": "1fe72f99-3b9a-4005-ad58-39ab9dc09724",
+ "name": "root-cause-tracing",
+ "namespace": "@secondsky/claude-skills/root-cause-tracing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/root-cause-tracing/skills/root-cause-tracing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/root-cause-tracing/skills/root-cause-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

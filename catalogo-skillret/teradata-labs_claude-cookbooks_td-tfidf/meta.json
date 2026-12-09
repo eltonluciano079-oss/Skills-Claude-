@@ -1,0 +1,15 @@
+{
+ "id": "d9d6b090-a905-4cc4-b119-468078a8ea8e",
+ "name": "td-tfidf",
+ "namespace": "@teradata-labs/claude-cookbooks/td-tfidf",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-tfidf",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-tfidf/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

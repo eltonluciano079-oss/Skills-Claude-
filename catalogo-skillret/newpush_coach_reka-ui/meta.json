@@ -1,0 +1,15 @@
+{
+ "id": "5355a4c3-2ba0-441e-bc63-96ab112da436",
+ "name": "reka-ui",
+ "namespace": "@newpush/coach/reka-ui",
+ "author": "newpush",
+ "license": "apache-2.0",
+ "repo": "newpush/coach",
+ "source_url": "https://github.com/newpush/coach/tree/master/.gemini/skills/reka-ui",
+ "raw_url": "https://raw.githubusercontent.com/newpush/coach/master/.gemini/skills/reka-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

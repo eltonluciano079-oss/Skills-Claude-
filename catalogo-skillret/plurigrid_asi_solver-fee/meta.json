@@ -1,0 +1,15 @@
+{
+ "id": "a41d7471-17ac-4cb4-bb19-6b8a9a1ac1d4",
+ "name": "solver-fee",
+ "namespace": "@plurigrid/asi/solver-fee",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/solver-fee",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/solver-fee/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

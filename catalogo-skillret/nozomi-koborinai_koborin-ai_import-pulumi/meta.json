@@ -1,0 +1,15 @@
+{
+ "id": "d62cdf83-2035-44ed-9edb-6701b708e39b",
+ "name": "import-pulumi",
+ "namespace": "@nozomi-koborinai/koborin-ai/import-pulumi",
+ "author": "nozomi-koborinai",
+ "license": "mit",
+ "repo": "nozomi-koborinai/koborin-ai",
+ "source_url": "https://github.com/nozomi-koborinai/koborin-ai/tree/main/.claude/skills/import-pulumi",
+ "raw_url": "https://raw.githubusercontent.com/nozomi-koborinai/koborin-ai/main/.claude/skills/import-pulumi/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

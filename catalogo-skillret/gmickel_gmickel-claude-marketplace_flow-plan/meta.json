@@ -1,0 +1,15 @@
+{
+ "id": "383a54c9-b2cc-4f4f-b329-5ef58c9efeb0",
+ "name": "flow-plan",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-plan",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/flow-plan",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/flow-plan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

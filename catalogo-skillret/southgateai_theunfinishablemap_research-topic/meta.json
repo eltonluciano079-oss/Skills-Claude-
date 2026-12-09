@@ -1,0 +1,15 @@
+{
+ "id": "7f475b6d-28b7-4b5e-ae0a-803495efb969",
+ "name": "research-topic",
+ "namespace": "@southgateai/theunfinishablemap/research-topic",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/research-topic",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/research-topic/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

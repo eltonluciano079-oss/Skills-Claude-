@@ -1,0 +1,15 @@
+{
+ "id": "19890b62-7dab-471d-a9cb-ac5f114e973b",
+ "name": "dependency-analyzer",
+ "namespace": "@lis186/SourceAtlas/dependency-analyzer",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/skills/dependency-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/skills/dependency-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

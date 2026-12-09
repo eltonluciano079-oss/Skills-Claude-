@@ -1,0 +1,15 @@
+{
+ "id": "3f249f73-b1f6-41f2-a329-34b440b10ab9",
+ "name": "markdownlint",
+ "namespace": "@PovertyAction/ipa-stata-template/markdownlint",
+ "author": "PovertyAction",
+ "license": "mit",
+ "repo": "PovertyAction/ipa-stata-template",
+ "source_url": "https://github.com/PovertyAction/ipa-stata-template/tree/main/.claude/skills/markdownlint",
+ "raw_url": "https://raw.githubusercontent.com/PovertyAction/ipa-stata-template/main/.claude/skills/markdownlint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

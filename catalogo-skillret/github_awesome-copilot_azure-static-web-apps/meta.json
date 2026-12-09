@@ -1,0 +1,15 @@
+{
+ "id": "0ac46132-52dc-4b50-b882-d839fb338640",
+ "name": "azure-static-web-apps",
+ "namespace": "@github/awesome-copilot/azure-static-web-apps",
+ "author": "github",
+ "license": "mit",
+ "repo": "github/awesome-copilot",
+ "source_url": "https://github.com/github/awesome-copilot/tree/main/skills/azure-static-web-apps",
+ "raw_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/azure-static-web-apps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

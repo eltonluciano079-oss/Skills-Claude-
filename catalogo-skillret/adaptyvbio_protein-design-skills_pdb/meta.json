@@ -1,0 +1,15 @@
+{
+ "id": "8256c8ae-ba18-4c34-8e2e-c607c22adddb",
+ "name": "pdb",
+ "namespace": "@adaptyvbio/protein-design-skills/pdb",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/pdb",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/pdb/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

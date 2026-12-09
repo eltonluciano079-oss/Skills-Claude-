@@ -1,0 +1,15 @@
+{
+ "id": "73c73a53-60f3-4d3e-a2b2-3f4eb430dcbe",
+ "name": "blazemeter-test-data",
+ "namespace": "@Blazemeter/bzm-mcp/blazemeter-test-data",
+ "author": "Blazemeter",
+ "license": "apache-2.0",
+ "repo": "Blazemeter/bzm-mcp",
+ "source_url": "https://github.com/Blazemeter/bzm-mcp/tree/main/resources/skills/blazemeter-test-data",
+ "raw_url": "https://raw.githubusercontent.com/Blazemeter/bzm-mcp/main/resources/skills/blazemeter-test-data/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

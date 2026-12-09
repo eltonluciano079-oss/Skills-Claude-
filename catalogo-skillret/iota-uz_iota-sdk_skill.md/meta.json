@@ -1,0 +1,15 @@
+{
+ "id": "e58a8698-37c1-4855-ba58-d7eea4b4cd7a",
+ "name": "Database Connection",
+ "namespace": "@iota-uz/iota-sdk/skill.md",
+ "author": "iota-uz",
+ "license": "apache-2.0",
+ "repo": "iota-uz/iota-sdk",
+ "source_url": "https://github.com/iota-uz/iota-sdk/tree/main/.claude/skills/database-connection/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/iota-uz/iota-sdk/main/.claude/skills/database-connection/skill.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

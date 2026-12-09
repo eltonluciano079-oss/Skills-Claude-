@@ -1,0 +1,15 @@
+{
+ "id": "48a686ca-87e2-4594-9b98-d7e541ae6a53",
+ "name": "changelog-newsletter",
+ "namespace": "@majiayu000/claude-skill-registry/changelog-newsletter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/changelog-newsletter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/changelog-newsletter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

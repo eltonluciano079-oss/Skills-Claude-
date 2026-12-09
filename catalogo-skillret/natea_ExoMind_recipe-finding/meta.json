@@ -1,0 +1,15 @@
+{
+ "id": "abda210e-2908-429f-994d-7e078c379fd1",
+ "name": "recipe-finding",
+ "namespace": "@natea/ExoMind/recipe-finding",
+ "author": "natea",
+ "license": "mit",
+ "repo": "natea/ExoMind",
+ "source_url": "https://github.com/natea/ExoMind/tree/main/skills/recipe-finding",
+ "raw_url": "https://raw.githubusercontent.com/natea/ExoMind/main/skills/recipe-finding/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

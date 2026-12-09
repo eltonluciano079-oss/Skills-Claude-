@@ -1,0 +1,15 @@
+{
+ "id": "bfaa5d1a-74a1-4824-889c-580dbe6c5676",
+ "name": "git-pr-workflows-onboard",
+ "namespace": "@rmyndharis/antigravity-skills/git-pr-workflows-onboard",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/git-pr-workflows-onboard",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/git-pr-workflows-onboard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

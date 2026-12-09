@@ -1,0 +1,15 @@
+{
+ "id": "371c50cb-8c81-4778-92a3-972f73669dea",
+ "name": "git",
+ "namespace": "@maragudk/skills/git",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/git",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/git/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

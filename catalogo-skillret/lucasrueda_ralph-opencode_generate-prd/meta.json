@@ -1,0 +1,15 @@
+{
+ "id": "9a04b3a8-8cda-4be1-a070-fed6af901672",
+ "name": "generate-prd",
+ "namespace": "@lucasrueda/ralph-opencode/generate-prd",
+ "author": "lucasrueda",
+ "license": "mit",
+ "repo": "lucasrueda/ralph-opencode",
+ "source_url": "https://github.com/lucasrueda/ralph-opencode/tree/main/skills/generate-prd",
+ "raw_url": "https://raw.githubusercontent.com/lucasrueda/ralph-opencode/main/skills/generate-prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

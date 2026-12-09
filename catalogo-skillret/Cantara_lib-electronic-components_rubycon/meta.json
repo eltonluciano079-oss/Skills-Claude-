@@ -1,0 +1,15 @@
+{
+ "id": "ac19cf02-dd6e-46da-adae-d30e706a8b0a",
+ "name": "rubycon",
+ "namespace": "@Cantara/lib-electronic-components/rubycon",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/rubycon",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/rubycon/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

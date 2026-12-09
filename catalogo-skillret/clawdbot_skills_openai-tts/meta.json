@@ -1,0 +1,15 @@
+{
+ "id": "ab45da8e-5cb6-488c-82f9-530a6efd53cc",
+ "name": "openai-tts",
+ "namespace": "@clawdbot/skills/openai-tts",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pors/openai-tts",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pors/openai-tts/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

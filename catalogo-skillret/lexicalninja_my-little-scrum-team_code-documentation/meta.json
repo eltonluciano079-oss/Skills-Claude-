@@ -1,0 +1,15 @@
+{
+ "id": "82fcc700-e200-4f56-821e-fa27af8a7ee6",
+ "name": "code-documentation",
+ "namespace": "@lexicalninja/my-little-scrum-team/code-documentation",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/code-documentation",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/code-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

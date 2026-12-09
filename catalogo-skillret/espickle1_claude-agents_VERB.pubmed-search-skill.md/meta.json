@@ -1,0 +1,15 @@
+{
+ "id": "e7ebe715-2c73-4f08-87ef-9e1a41b22930",
+ "name": "pubmed-search",
+ "namespace": "@espickle1/claude-agents/VERB.pubmed-search-skill.md",
+ "author": "espickle1",
+ "license": "apache-2.0",
+ "repo": "espickle1/claude-agents",
+ "source_url": "https://github.com/espickle1/claude-agents/tree/main/agents/literature-survey-agents/verb/VERB.pubmed-search-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/espickle1/claude-agents/main/agents/literature-survey-agents/verb/VERB.pubmed-search-skill.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

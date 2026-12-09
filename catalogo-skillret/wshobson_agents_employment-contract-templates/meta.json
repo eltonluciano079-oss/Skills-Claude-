@@ -1,0 +1,15 @@
+{
+ "id": "8d0acd66-12c0-4038-a499-0abf8350f488",
+ "name": "employment-contract-templates",
+ "namespace": "@wshobson/agents/employment-contract-templates",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/hr-legal-compliance/skills/employment-contract-templates",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

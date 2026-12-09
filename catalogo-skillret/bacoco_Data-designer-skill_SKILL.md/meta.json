@@ -1,0 +1,15 @@
+{
+ "id": "e8f59d5f-c4cb-4f5f-b118-0efefaa08c9f",
+ "name": "data-designer",
+ "namespace": "@bacoco/Data-designer-skill/SKILL.md",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/Data-designer-skill",
+ "source_url": "https://github.com/bacoco/Data-designer-skill/tree/claude/data-designer-skill/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/Data-designer-skill/claude/data-designer-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "84878f5e-1dfa-4dc2-9b1e-50900a16c0c3",
+ "name": "bootstrap-node",
+ "namespace": "@majiayu000/claude-skill-registry/bootstrap-node",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/bootstrap-node",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/bootstrap-node/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

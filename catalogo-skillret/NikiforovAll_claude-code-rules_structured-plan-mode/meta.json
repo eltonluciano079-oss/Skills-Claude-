@@ -1,0 +1,15 @@
+{
+ "id": "78dbe104-3a96-4416-8556-8d4901142b59",
+ "name": "structured-plan-mode",
+ "namespace": "@NikiforovAll/claude-code-rules/structured-plan-mode",
+ "author": "NikiforovAll",
+ "license": "apache-2.0",
+ "repo": "NikiforovAll/claude-code-rules",
+ "source_url": "https://github.com/NikiforovAll/claude-code-rules/tree/main/plugins/handbook-structured-plan-mode/skills/structured-plan-mode",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/claude-code-rules/main/plugins/handbook-structured-plan-mode/skills/structured-plan-mode/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6b0adb81-1a90-4b64-82ff-604d7e8b6247",
+ "name": "Testing Code",
+ "namespace": "@rysweet/AzureHayMaker/testing-code",
+ "author": "rysweet",
+ "license": "mit",
+ "repo": "rysweet/AzureHayMaker",
+ "source_url": "https://github.com/rysweet/AzureHayMaker/tree/main/.claude/skills/quality/testing-code",
+ "raw_url": "https://raw.githubusercontent.com/rysweet/AzureHayMaker/main/.claude/skills/quality/testing-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ebbfc622-77ee-4dbb-a916-f87ea050f780",
+ "name": "ai-slides",
+ "namespace": "@TerminalSkills/skills/ai-slides",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ai-slides",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ai-slides/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

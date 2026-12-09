@@ -1,0 +1,15 @@
+{
+ "id": "3c392434-91a1-46db-bb22-263e7a6105d9",
+ "name": "trust-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/trust-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/trust-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/trust-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

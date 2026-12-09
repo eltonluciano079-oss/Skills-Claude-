@@ -1,0 +1,15 @@
+{
+ "id": "5243b082-7f7d-4cd9-bfc4-da8a7ce3df09",
+ "name": "edx",
+ "namespace": "@majiayu000/claude-skill-registry/edx",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/edx",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/edx/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

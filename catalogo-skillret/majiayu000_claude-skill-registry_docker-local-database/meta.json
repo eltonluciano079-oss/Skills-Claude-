@@ -1,0 +1,15 @@
+{
+ "id": "e19b40b0-6c2b-49fc-b343-1bf9796e3f89",
+ "name": "docker-local-database",
+ "namespace": "@majiayu000/claude-skill-registry/docker-local-database",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/docker-local-database",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/docker-local-database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "devops_infra"
+}

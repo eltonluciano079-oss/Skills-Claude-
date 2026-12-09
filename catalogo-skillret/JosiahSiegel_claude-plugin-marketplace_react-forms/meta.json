@@ -1,0 +1,15 @@
+{
+ "id": "4b555cc2-fa55-4bb1-8660-ca659cdbd713",
+ "name": "react-forms",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/react-forms",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/react-master/skills/react-forms",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/react-master/skills/react-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

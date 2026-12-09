@@ -1,0 +1,15 @@
+{
+ "id": "ea6585e2-54e6-413c-8b5a-30926d4dfa7c",
+ "name": "technical-bid-library",
+ "namespace": "@gtmagents/gtm-agents/technical-bid-library",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/manufacturing-sales/skills/technical-bid-library",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/manufacturing-sales/skills/technical-bid-library/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

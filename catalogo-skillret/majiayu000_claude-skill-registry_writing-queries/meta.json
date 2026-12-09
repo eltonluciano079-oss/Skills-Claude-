@@ -1,0 +1,15 @@
+{
+ "id": "e6ce7d11-0525-4d94-b1e5-48e4db3a6265",
+ "name": "writing-queries",
+ "namespace": "@majiayu000/claude-skill-registry/writing-queries",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/writing-queries",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/writing-queries/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

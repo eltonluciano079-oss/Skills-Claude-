@@ -1,0 +1,15 @@
+{
+ "id": "c76c0ef0-0381-4b6c-a0dc-02ffd8c6cfcf",
+ "name": "app-router-helper",
+ "namespace": "@armanzeroeight/fastagent-plugins/app-router-helper",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/nextjs-toolkit/skills/app-router-helper",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/nextjs-toolkit/skills/app-router-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

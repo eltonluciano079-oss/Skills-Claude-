@@ -1,0 +1,15 @@
+{
+ "id": "995dbc68-a1da-4a31-8ded-52f246d1f2f6",
+ "name": "Meeting Notes Taker",
+ "namespace": "@majiayu000/claude-skill-registry/meeting-notes-taker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/meeting-notes-taker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/meeting-notes-taker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

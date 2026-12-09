@@ -1,0 +1,15 @@
+{
+ "id": "210d5329-4c6f-4192-9158-95aed445cd61",
+ "name": "skill-bonds",
+ "namespace": "@plurigrid/asi/skill-bonds",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/skill-bonds",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/skill-bonds/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

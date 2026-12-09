@@ -1,0 +1,15 @@
+{
+ "id": "74311ecc-6a3c-4e79-af70-41eea61cb37e",
+ "name": "bug-analysis",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/bug-analysis",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/bug-analysis",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/bug-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

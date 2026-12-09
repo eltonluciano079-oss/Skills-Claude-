@@ -1,0 +1,15 @@
+{
+ "id": "49c186ef-cfad-4f7f-a5ce-22849566a400",
+ "name": "process-journals",
+ "namespace": "@tnez/docent/process-journals",
+ "author": "tnez",
+ "license": "mit",
+ "repo": "tnez/docent",
+ "source_url": "https://github.com/tnez/docent/tree/main/skills/docent/process-journals",
+ "raw_url": "https://raw.githubusercontent.com/tnez/docent/main/skills/docent/process-journals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

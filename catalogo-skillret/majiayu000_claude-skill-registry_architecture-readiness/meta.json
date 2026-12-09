@@ -1,0 +1,15 @@
+{
+ "id": "b063bba3-234f-46cd-9d10-ab02f9872153",
+ "name": "architecture-readiness",
+ "namespace": "@majiayu000/claude-skill-registry/architecture-readiness",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/architecture-readiness",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/architecture-readiness/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

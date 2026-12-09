@@ -1,0 +1,15 @@
+{
+ "id": "187f8162-eed6-41f5-8106-e89b6b524f52",
+ "name": "tech-spec-writer",
+ "namespace": "@majiayu000/claude-skill-registry/tech-spec-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/tech-spec-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/tech-spec-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

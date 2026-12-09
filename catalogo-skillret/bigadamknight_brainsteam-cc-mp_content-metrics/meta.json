@@ -1,0 +1,15 @@
+{
+ "id": "d480f302-3db1-42bb-a7f3-34cc9e86442c",
+ "name": "content-metrics",
+ "namespace": "@bigadamknight/brainsteam-cc-mp/content-metrics",
+ "author": "bigadamknight",
+ "license": "mit",
+ "repo": "bigadamknight/brainsteam-cc-mp",
+ "source_url": "https://github.com/bigadamknight/brainsteam-cc-mp/tree/main/plugins/brainsteam-skills/skills/content-metrics",
+ "raw_url": "https://raw.githubusercontent.com/bigadamknight/brainsteam-cc-mp/main/plugins/brainsteam-skills/skills/content-metrics/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

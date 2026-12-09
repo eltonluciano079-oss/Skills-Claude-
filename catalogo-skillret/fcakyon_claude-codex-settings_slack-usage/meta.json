@@ -1,0 +1,15 @@
+{
+ "id": "47dd4b1a-58c3-4030-98d9-4f9f6a5c66d6",
+ "name": "slack-usage",
+ "namespace": "@fcakyon/claude-codex-settings/slack-usage",
+ "author": "fcakyon",
+ "license": "apache-2.0",
+ "repo": "fcakyon/claude-codex-settings",
+ "source_url": "https://github.com/fcakyon/claude-codex-settings/tree/main/plugins/slack-tools/skills/slack-usage",
+ "raw_url": "https://raw.githubusercontent.com/fcakyon/claude-codex-settings/main/plugins/slack-tools/skills/slack-usage/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

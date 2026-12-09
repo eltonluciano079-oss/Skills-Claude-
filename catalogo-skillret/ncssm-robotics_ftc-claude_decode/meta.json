@@ -1,0 +1,15 @@
+{
+ "id": "c82fd7a5-f3f1-4709-93af-fa3aafe9a52b",
+ "name": "decode",
+ "namespace": "@ncssm-robotics/ftc-claude/decode",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/plugins/decode/skills/decode",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/plugins/decode/skills/decode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

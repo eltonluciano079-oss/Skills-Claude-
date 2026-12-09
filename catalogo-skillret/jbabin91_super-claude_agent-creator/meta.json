@@ -1,0 +1,15 @@
+{
+ "id": "d8b5ef8d-041e-478e-be08-f9d9be4329df",
+ "name": "agent-creator",
+ "namespace": "@jbabin91/super-claude/agent-creator",
+ "author": "jbabin91",
+ "license": "mit",
+ "repo": "jbabin91/super-claude",
+ "source_url": "https://github.com/jbabin91/super-claude/tree/main/plugins/meta/skills/agent-creator",
+ "raw_url": "https://raw.githubusercontent.com/jbabin91/super-claude/main/plugins/meta/skills/agent-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

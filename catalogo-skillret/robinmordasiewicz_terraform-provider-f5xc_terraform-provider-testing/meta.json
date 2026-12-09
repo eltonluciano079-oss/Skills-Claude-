@@ -1,0 +1,15 @@
+{
+ "id": "b44f1526-b330-4045-b646-018889c35833",
+ "name": "terraform-provider-testing",
+ "namespace": "@robinmordasiewicz/terraform-provider-f5xc/terraform-provider-testing",
+ "author": "robinmordasiewicz",
+ "license": "mit",
+ "repo": "robinmordasiewicz/terraform-provider-f5xc",
+ "source_url": "https://github.com/robinmordasiewicz/terraform-provider-f5xc/tree/main/.claude/skills/terraform-provider-testing",
+ "raw_url": "https://raw.githubusercontent.com/robinmordasiewicz/terraform-provider-f5xc/main/.claude/skills/terraform-provider-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "devops_infra"
+}

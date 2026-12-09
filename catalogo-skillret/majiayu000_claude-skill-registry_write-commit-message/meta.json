@@ -1,0 +1,15 @@
+{
+ "id": "44336e1d-9f4f-430c-b0b6-7951ad97d68b",
+ "name": "write-commit-message",
+ "namespace": "@majiayu000/claude-skill-registry/write-commit-message",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/write-commit-message",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/write-commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c772f165-3804-4169-89a8-dc2f0a281384",
+ "name": "web-cli-teleport",
+ "namespace": "@DNYoussef/ai-chrome-extension/web-cli-teleport",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/web-cli-teleport",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/web-cli-teleport/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

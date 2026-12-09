@@ -1,0 +1,15 @@
+{
+ "id": "e8e2867e-0da4-4aa6-8292-1f432ab612d9",
+ "name": "product-manager-toolkit",
+ "namespace": "@alirezarezvani/claude-skills/product-manager-toolkit",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-manager-toolkit",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/product-team/product-manager-toolkit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6ad75ccd-d76c-4392-a7db-fcc1ebc027b6",
+ "name": "aip",
+ "namespace": "@fredrikaverpil/dotfiles/aip",
+ "author": "fredrikaverpil",
+ "license": "mit",
+ "repo": "fredrikaverpil/dotfiles",
+ "source_url": "https://github.com/fredrikaverpil/dotfiles/tree/main/stow/shared/.claude/skills/aip",
+ "raw_url": "https://raw.githubusercontent.com/fredrikaverpil/dotfiles/main/stow/shared/.claude/skills/aip/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

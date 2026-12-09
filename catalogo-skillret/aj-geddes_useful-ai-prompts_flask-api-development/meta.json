@@ -1,0 +1,15 @@
+{
+ "id": "30005adb-cdd5-4409-aab0-2c229a7d0c03",
+ "name": "flask-api-development",
+ "namespace": "@aj-geddes/useful-ai-prompts/flask-api-development",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/flask-api-development",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/flask-api-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

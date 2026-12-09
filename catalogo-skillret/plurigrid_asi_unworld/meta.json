@@ -1,0 +1,15 @@
+{
+ "id": "09940698-ecaa-4f28-b2a2-9175dd452e39",
+ "name": "unworld",
+ "namespace": "@plurigrid/asi/unworld",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/unworld",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/unworld/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "34725e2a-43f1-4e55-9a20-074cf6bf0a05",
+ "name": "validation-task-artifacts",
+ "namespace": "@deepeshBodh/human-in-loop/validation-task-artifacts",
+ "author": "deepeshBodh",
+ "license": "mit",
+ "repo": "deepeshBodh/human-in-loop",
+ "source_url": "https://github.com/deepeshBodh/human-in-loop/tree/main/plugins/humaninloop/skills/validation-task-artifacts",
+ "raw_url": "https://raw.githubusercontent.com/deepeshBodh/human-in-loop/main/plugins/humaninloop/skills/validation-task-artifacts/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

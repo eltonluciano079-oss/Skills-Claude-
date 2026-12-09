@@ -1,0 +1,15 @@
+{
+ "id": "43f448bc-29de-4a71-a02a-2544d3d0a71f",
+ "name": "doc-issue-readme",
+ "namespace": "@majiayu000/claude-skill-registry/doc-issue-readme",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/doc-issue-readme",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/doc-issue-readme/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

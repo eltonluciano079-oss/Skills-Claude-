@@ -1,0 +1,15 @@
+{
+ "id": "d0a0f098-e734-4680-9c4f-16418ff8f410",
+ "name": "uv",
+ "namespace": "@PovertyAction/ipa-stata-template/uv",
+ "author": "PovertyAction",
+ "license": "mit",
+ "repo": "PovertyAction/ipa-stata-template",
+ "source_url": "https://github.com/PovertyAction/ipa-stata-template/tree/main/.claude/skills/uv",
+ "raw_url": "https://raw.githubusercontent.com/PovertyAction/ipa-stata-template/main/.claude/skills/uv/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5ff4ab90-227d-4931-9f00-bb69cbb5b4c8",
+ "name": "axum",
+ "namespace": "@bobmatnyc/claude-mpm-skills/axum",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/rust/frameworks/axum",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/rust/frameworks/axum/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

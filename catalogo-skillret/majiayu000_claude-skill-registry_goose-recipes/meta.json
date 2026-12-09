@@ -1,0 +1,15 @@
+{
+ "id": "9f3aeff5-44fe-40e3-ba20-3d4bdf04cf03",
+ "name": "goose-recipes",
+ "namespace": "@majiayu000/claude-skill-registry/goose-recipes",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/goose-recipes",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/goose-recipes/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

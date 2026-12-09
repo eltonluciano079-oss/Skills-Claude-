@@ -1,0 +1,15 @@
+{
+ "id": "ab5916c5-f9b4-4d36-85dc-652dd1b993b7",
+ "name": "pr-comment-responder",
+ "namespace": "@rjmurillo/ai-agents/pr-comment-responder",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/pr-comment-responder",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/pr-comment-responder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

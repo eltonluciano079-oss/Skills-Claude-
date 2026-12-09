@@ -1,0 +1,15 @@
+{
+ "id": "30d00087-dbec-4317-91ef-ef22a2241891",
+ "name": "frontend-dev",
+ "namespace": "@j-r-beckett/SpeedReader/frontend-dev",
+ "author": "j-r-beckett",
+ "license": "apache-2.0",
+ "repo": "j-r-beckett/SpeedReader",
+ "source_url": "https://github.com/j-r-beckett/SpeedReader/tree/main/.claude/skills/frontend-dev",
+ "raw_url": "https://raw.githubusercontent.com/j-r-beckett/SpeedReader/main/.claude/skills/frontend-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

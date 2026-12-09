@@ -1,0 +1,15 @@
+{
+ "id": "4f77d2a7-31ce-445a-8669-fc61ade8a224",
+ "name": "doc-requirements-matrix",
+ "namespace": "@gtmagents/gtm-agents/doc-requirements-matrix",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/technical-writing/skills/doc-requirements-matrix",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/technical-writing/skills/doc-requirements-matrix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

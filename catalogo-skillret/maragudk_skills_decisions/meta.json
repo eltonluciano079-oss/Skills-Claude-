@@ -1,0 +1,15 @@
+{
+ "id": "af9e7f43-c666-4286-8bbf-fbdcdc43769a",
+ "name": "decisions",
+ "namespace": "@maragudk/skills/decisions",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/decisions",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/decisions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

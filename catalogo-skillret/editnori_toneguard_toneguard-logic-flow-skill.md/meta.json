@@ -1,0 +1,15 @@
+{
+ "id": "c1526a87-3a85-4ef4-a2fa-eebf207ba8ce",
+ "name": "ToneGuard Logic Flow Guardrails",
+ "namespace": "@editnori/toneguard/toneguard-logic-flow-skill.md",
+ "author": "editnori",
+ "license": "mit",
+ "repo": "editnori/toneguard",
+ "source_url": "https://github.com/editnori/toneguard/tree/main/vscode-extension/skills/toneguard-logic-flow-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/editnori/toneguard/main/vscode-extension/skills/toneguard-logic-flow-skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

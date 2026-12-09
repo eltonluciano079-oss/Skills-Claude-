@@ -1,0 +1,15 @@
+{
+ "id": "92dcca67-8cce-4000-bb2b-14a9b1ec748b",
+ "name": "symfony:doctrine-transactions",
+ "namespace": "@MakFly/superpowers-symfony/doctrine-transactions",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/doctrine-transactions",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/doctrine-transactions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a418ed89-9ef6-42bf-ac0e-336c8fc8e887",
+ "name": "frontend-design",
+ "namespace": "@nicholasgriffintn/claude-code/frontend-design",
+ "author": "nicholasgriffintn",
+ "license": "apache-2.0",
+ "repo": "nicholasgriffintn/claude-code",
+ "source_url": "https://github.com/nicholasgriffintn/claude-code/tree/main/skills/frontend-design",
+ "raw_url": "https://raw.githubusercontent.com/nicholasgriffintn/claude-code/main/skills/frontend-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

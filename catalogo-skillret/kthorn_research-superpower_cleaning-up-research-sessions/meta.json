@@ -1,0 +1,15 @@
+{
+ "id": "54a00228-ea6a-4bea-bd83-1b8d0ead18b8",
+ "name": "Cleaning Up Research Sessions",
+ "namespace": "@kthorn/research-superpower/cleaning-up-research-sessions",
+ "author": "kthorn",
+ "license": "mit",
+ "repo": "kthorn/research-superpower",
+ "source_url": "https://github.com/kthorn/research-superpower/tree/main/skills/research/cleaning-up-research-sessions",
+ "raw_url": "https://raw.githubusercontent.com/kthorn/research-superpower/main/skills/research/cleaning-up-research-sessions/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

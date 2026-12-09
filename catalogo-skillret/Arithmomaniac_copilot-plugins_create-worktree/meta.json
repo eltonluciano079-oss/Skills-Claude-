@@ -1,0 +1,15 @@
+{
+ "id": "24381604-39a7-4df6-af93-15a6cb346e60",
+ "name": "create-worktree",
+ "namespace": "@Arithmomaniac/copilot-plugins/create-worktree",
+ "author": "Arithmomaniac",
+ "license": "mit",
+ "repo": "Arithmomaniac/copilot-plugins",
+ "source_url": "https://github.com/Arithmomaniac/copilot-plugins/tree/main/skills/create-worktree",
+ "raw_url": "https://raw.githubusercontent.com/Arithmomaniac/copilot-plugins/main/skills/create-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

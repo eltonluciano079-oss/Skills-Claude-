@@ -1,0 +1,15 @@
+{
+ "id": "bc9021fb-15de-4d7e-b95a-d9f29cd49ff3",
+ "name": "code-documentation",
+ "namespace": "@skillcreatorai/Ai-Agent-Skills/code-documentation",
+ "author": "skillcreatorai",
+ "license": "mit",
+ "repo": "skillcreatorai/Ai-Agent-Skills",
+ "source_url": "https://github.com/skillcreatorai/Ai-Agent-Skills/tree/main/skills/code-documentation",
+ "raw_url": "https://raw.githubusercontent.com/skillcreatorai/Ai-Agent-Skills/main/skills/code-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

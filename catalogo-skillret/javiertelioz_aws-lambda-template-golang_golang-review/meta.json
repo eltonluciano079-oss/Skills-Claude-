@@ -1,0 +1,15 @@
+{
+ "id": "2a2aeb1d-be22-48d2-b0ff-e3fe68fe7968",
+ "name": "golang-review",
+ "namespace": "@javiertelioz/aws-lambda-template-golang/golang-review",
+ "author": "javiertelioz",
+ "license": "mit",
+ "repo": "javiertelioz/aws-lambda-template-golang",
+ "source_url": "https://github.com/javiertelioz/aws-lambda-template-golang/tree/main/.github/skills/golang-review",
+ "raw_url": "https://raw.githubusercontent.com/javiertelioz/aws-lambda-template-golang/main/.github/skills/golang-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

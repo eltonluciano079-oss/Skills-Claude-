@@ -1,0 +1,15 @@
+{
+ "id": "80de8243-206b-47dd-8904-ae198dba926b",
+ "name": "openspec-ff-change",
+ "namespace": "@davojta/project-templates/openspec-ff-change",
+ "author": "davojta",
+ "license": "mit",
+ "repo": "davojta/project-templates",
+ "source_url": "https://github.com/davojta/project-templates/tree/main/bun-api-fe-review-geojson/.claude/skills/openspec-ff-change",
+ "raw_url": "https://raw.githubusercontent.com/davojta/project-templates/main/bun-api-fe-review-geojson/.claude/skills/openspec-ff-change/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

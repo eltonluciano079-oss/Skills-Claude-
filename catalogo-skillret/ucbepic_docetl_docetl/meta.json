@@ -1,0 +1,15 @@
+{
+ "id": "11d8b81f-ab65-4366-bd58-bfc308f35279",
+ "name": "docetl",
+ "namespace": "@ucbepic/docetl/docetl",
+ "author": "ucbepic",
+ "license": "mit",
+ "repo": "ucbepic/docetl",
+ "source_url": "https://github.com/ucbepic/docetl/tree/main/.claude/skills/docetl",
+ "raw_url": "https://raw.githubusercontent.com/ucbepic/docetl/main/.claude/skills/docetl/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

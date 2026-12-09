@@ -1,0 +1,15 @@
+{
+ "id": "2bfa0a66-5a37-46cb-b02c-358d0a7d5b05",
+ "name": "Drafty",
+ "namespace": "@shellen/drafty-claude-integrations/skill",
+ "author": "shellen",
+ "license": "mit",
+ "repo": "shellen/drafty-claude-integrations",
+ "source_url": "https://github.com/shellen/drafty-claude-integrations/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/shellen/drafty-claude-integrations/main/skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

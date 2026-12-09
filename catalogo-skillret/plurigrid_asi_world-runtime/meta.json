@@ -1,0 +1,15 @@
+{
+ "id": "03c29767-d30d-4bc4-9965-47ac555c8dd7",
+ "name": "world-runtime",
+ "namespace": "@plurigrid/asi/world-runtime",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/world-runtime",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/world-runtime/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

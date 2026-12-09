@@ -1,0 +1,15 @@
+{
+ "id": "4cf2db6f-11d2-4f19-b4cf-199eba7b710f",
+ "name": "SSO (SAML & OIDC)",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/sso-saml-oidc",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/50-enterprise-integrations/sso-saml-oidc",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/50-enterprise-integrations/sso-saml-oidc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

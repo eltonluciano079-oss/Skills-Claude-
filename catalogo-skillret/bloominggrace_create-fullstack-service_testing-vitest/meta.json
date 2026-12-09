@@ -1,0 +1,15 @@
+{
+ "id": "efa4503c-cc93-4539-9a1e-746b0053d2a6",
+ "name": "testing-vitest",
+ "namespace": "@bloominggrace/create-fullstack-service/testing-vitest",
+ "author": "bloominggrace",
+ "license": "mit",
+ "repo": "bloominggrace/create-fullstack-service",
+ "source_url": "https://github.com/bloominggrace/create-fullstack-service/tree/main/.cursor/skills/testing-vitest",
+ "raw_url": "https://raw.githubusercontent.com/bloominggrace/create-fullstack-service/main/.cursor/skills/testing-vitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

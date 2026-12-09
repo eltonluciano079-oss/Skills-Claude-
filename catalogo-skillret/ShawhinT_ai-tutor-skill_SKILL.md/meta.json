@@ -1,0 +1,15 @@
+{
+ "id": "aedade8a-6213-4288-8f16-e15354d55d57",
+ "name": "ai-tutor",
+ "namespace": "@ShawhinT/ai-tutor-skill/SKILL.md",
+ "author": "ShawhinT",
+ "license": "apache-2.0",
+ "repo": "ShawhinT/ai-tutor-skill",
+ "source_url": "https://github.com/ShawhinT/ai-tutor-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/ShawhinT/ai-tutor-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "28052da3-6f4a-4a28-9078-880b7364d1ce",
+ "name": "observability",
+ "namespace": "@doanchienthangdev/omgkit/observability",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/devops/observability",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/devops/observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

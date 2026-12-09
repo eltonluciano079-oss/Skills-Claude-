@@ -1,0 +1,15 @@
+{
+ "id": "1ed3b1c8-ed51-4391-9877-387a62e438d3",
+ "name": "scientific-schematics",
+ "namespace": "@cndoit18/dotfiles/scientific-schematics",
+ "author": "cndoit18",
+ "license": "apache-2.0",
+ "repo": "cndoit18/dotfiles",
+ "source_url": "https://github.com/cndoit18/dotfiles/tree/master/home/dot_claude/skills/scientific-schematics",
+ "raw_url": "https://raw.githubusercontent.com/cndoit18/dotfiles/master/home/dot_claude/skills/scientific-schematics/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

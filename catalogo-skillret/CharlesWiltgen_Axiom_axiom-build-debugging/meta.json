@@ -1,0 +1,15 @@
+{
+ "id": "f3ef9a8a-0e07-4947-b46b-2390d1c7c75a",
+ "name": "axiom-build-debugging",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-build-debugging",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-build-debugging",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-build-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "dependency",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4df1e284-b916-4496-8a66-feee14d7c705",
+ "name": "pomodoro",
+ "namespace": "@jakedahn/pomodoro/src",
+ "author": "jakedahn",
+ "license": "mit",
+ "repo": "jakedahn/pomodoro",
+ "source_url": "https://github.com/jakedahn/pomodoro/tree/main/src",
+ "raw_url": "https://raw.githubusercontent.com/jakedahn/pomodoro/main/src/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d574bd2a-35b0-4703-abff-4a9249b9150e",
+ "name": "nextftc",
+ "namespace": "@ncssm-robotics/ftc-claude/nextftc",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/plugins/nextftc/skills/nextftc",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/plugins/nextftc/skills/nextftc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

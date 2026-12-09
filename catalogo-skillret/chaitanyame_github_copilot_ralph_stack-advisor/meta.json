@@ -1,0 +1,15 @@
+{
+ "id": "0a694429-d6f6-489c-96dc-30d2a75ada44",
+ "name": "stack-advisor",
+ "namespace": "@chaitanyame/github_copilot_ralph/stack-advisor",
+ "author": "chaitanyame",
+ "license": "mit",
+ "repo": "chaitanyame/github_copilot_ralph",
+ "source_url": "https://github.com/chaitanyame/github_copilot_ralph/tree/main/.github/skills/stack-advisor",
+ "raw_url": "https://raw.githubusercontent.com/chaitanyame/github_copilot_ralph/main/.github/skills/stack-advisor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

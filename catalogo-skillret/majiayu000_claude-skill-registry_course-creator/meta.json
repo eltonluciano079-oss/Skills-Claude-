@@ -1,0 +1,15 @@
+{
+ "id": "2a5744ee-2fd6-47ed-a781-736aa582c3b6",
+ "name": "Course Creator",
+ "namespace": "@majiayu000/claude-skill-registry/course-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/course-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/course-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

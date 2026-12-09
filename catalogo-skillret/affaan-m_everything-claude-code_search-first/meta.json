@@ -1,0 +1,15 @@
+{
+ "id": "f69155b5-c9ba-4a0d-8540-f1adb5129fba",
+ "name": "search-first",
+ "namespace": "@affaan-m/everything-claude-code/search-first",
+ "author": "affaan-m",
+ "license": "mit",
+ "repo": "affaan-m/everything-claude-code",
+ "source_url": "https://github.com/affaan-m/everything-claude-code/tree/main/skills/search-first",
+ "raw_url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/main/skills/search-first/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

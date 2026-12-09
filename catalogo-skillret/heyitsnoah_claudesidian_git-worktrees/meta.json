@@ -1,0 +1,15 @@
+{
+ "id": "5cf8947f-948b-43ae-bba4-dc4cead933ba",
+ "name": "git-worktrees",
+ "namespace": "@heyitsnoah/claudesidian/git-worktrees",
+ "author": "heyitsnoah",
+ "license": "mit",
+ "repo": "heyitsnoah/claudesidian",
+ "source_url": "https://github.com/heyitsnoah/claudesidian/tree/main/.claude/skills/git-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/heyitsnoah/claudesidian/main/.claude/skills/git-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

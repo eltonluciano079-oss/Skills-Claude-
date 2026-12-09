@@ -1,0 +1,15 @@
+{
+ "id": "595d63f9-54dc-440e-b927-0289c3d96123",
+ "name": "dotnet-core-expert",
+ "namespace": "@zenobi-us/dotfiles/dotnet-core-expert",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/language-specialists/dotnet-core-expert",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/language-specialists/dotnet-core-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

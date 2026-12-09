@@ -1,0 +1,15 @@
+{
+ "id": "0a72c0e1-417c-4569-a66f-4356aed7fc9e",
+ "name": "learned-skills-index",
+ "namespace": "@Tony363/SuperClaude/learned",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/learned",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/learned/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

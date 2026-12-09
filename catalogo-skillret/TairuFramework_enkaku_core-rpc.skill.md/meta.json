@@ -1,0 +1,15 @@
+{
+ "id": "f6986dea-bb4c-4442-b0d0-3c960e732767",
+ "name": "enkaku:core-rpc",
+ "namespace": "@TairuFramework/enkaku/core-rpc.skill.md",
+ "author": "TairuFramework",
+ "license": "mit",
+ "repo": "TairuFramework/enkaku",
+ "source_url": "https://github.com/TairuFramework/enkaku/tree/main/docs/skills/core-rpc.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/TairuFramework/enkaku/main/docs/skills/core-rpc.skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

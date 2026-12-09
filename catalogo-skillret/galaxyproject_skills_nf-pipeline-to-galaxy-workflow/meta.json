@@ -1,0 +1,15 @@
+{
+ "id": "5fbb22b6-0b1c-4c45-87c7-e5ced9042e78",
+ "name": "nf-pipeline-to-galaxy-workflow",
+ "namespace": "@galaxyproject/skills/nf-pipeline-to-galaxy-workflow",
+ "author": "galaxyproject",
+ "license": "mit",
+ "repo": "galaxyproject/skills",
+ "source_url": "https://github.com/galaxyproject/skills/tree/main/nf-to-galaxy/nf-pipeline-to-galaxy-workflow",
+ "raw_url": "https://raw.githubusercontent.com/galaxyproject/skills/main/nf-to-galaxy/nf-pipeline-to-galaxy-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

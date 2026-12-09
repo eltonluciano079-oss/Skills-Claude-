@@ -1,0 +1,15 @@
+{
+ "id": "6b4d0690-9d59-4868-89e7-76f368557d50",
+ "name": "artifact-metadata",
+ "namespace": "@majiayu000/claude-skill-registry/artifact-metadata",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/artifact-metadata",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/artifact-metadata/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ecc1f095-392b-4e0e-b539-091a3ca93751",
+ "name": "web3-research",
+ "namespace": "@XSpoonAi/spoon-core/web3-research",
+ "author": "XSpoonAi",
+ "license": "apache-2.0",
+ "repo": "XSpoonAi/spoon-core",
+ "source_url": "https://github.com/XSpoonAi/spoon-core/tree/main/examples/skills/web3-research",
+ "raw_url": "https://raw.githubusercontent.com/XSpoonAi/spoon-core/main/examples/skills/web3-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

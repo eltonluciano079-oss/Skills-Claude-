@@ -1,0 +1,15 @@
+{
+ "id": "e0d11c54-177a-4b62-ac83-2b02c26da32d",
+ "name": "figram-diagrams",
+ "namespace": "@7nohe/figram/figram-diagrams",
+ "author": "7nohe",
+ "license": "mit",
+ "repo": "7nohe/figram",
+ "source_url": "https://github.com/7nohe/figram/tree/main/.claude-plugin/skills/figram-diagrams",
+ "raw_url": "https://raw.githubusercontent.com/7nohe/figram/main/.claude-plugin/skills/figram-diagrams/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

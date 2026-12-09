@@ -1,0 +1,15 @@
+{
+ "id": "f2a83d90-c82b-43df-9aac-9800beb4c47b",
+ "name": "musubix-adr-generation",
+ "namespace": "@nahisaho/MUSUBIX/musubix-adr-generation",
+ "author": "nahisaho",
+ "license": "mit",
+ "repo": "nahisaho/MUSUBIX",
+ "source_url": "https://github.com/nahisaho/MUSUBIX/tree/main/.claude/skills/musubix-adr-generation",
+ "raw_url": "https://raw.githubusercontent.com/nahisaho/MUSUBIX/main/.claude/skills/musubix-adr-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bb49db60-3cab-4fe9-9c41-9c3a93a5bb74",
+ "name": "socket-io",
+ "namespace": "@majiayu000/claude-skill-registry/socket-io",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/socket-io",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/socket-io/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

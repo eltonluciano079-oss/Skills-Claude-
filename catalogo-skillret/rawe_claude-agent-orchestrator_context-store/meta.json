@@ -1,0 +1,15 @@
+{
+ "id": "6b840bfe-01db-426e-a6dd-8d927e53ee71",
+ "name": "context-store",
+ "namespace": "@rawe/claude-agent-orchestrator/context-store",
+ "author": "rawe",
+ "license": "mit",
+ "repo": "rawe/claude-agent-orchestrator",
+ "source_url": "https://github.com/rawe/claude-agent-orchestrator/tree/main/plugins/context-store/skills/context-store",
+ "raw_url": "https://raw.githubusercontent.com/rawe/claude-agent-orchestrator/main/plugins/context-store/skills/context-store/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

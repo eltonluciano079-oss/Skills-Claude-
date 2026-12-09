@@ -1,0 +1,15 @@
+{
+ "id": "f93f0f6a-5601-46b3-b0ae-5c61317e16d3",
+ "name": "day-planning",
+ "namespace": "@britt/claude-code-skills/daily-planning-ritual",
+ "author": "britt",
+ "license": "mit",
+ "repo": "britt/claude-code-skills",
+ "source_url": "https://github.com/britt/claude-code-skills/tree/main/skills/daily-planning-ritual",
+ "raw_url": "https://raw.githubusercontent.com/britt/claude-code-skills/main/skills/daily-planning-ritual/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

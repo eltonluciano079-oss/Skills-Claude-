@@ -1,0 +1,15 @@
+{
+ "id": "142f3e36-ca1e-4847-99b8-25d2b94a6e94",
+ "name": "gtm",
+ "namespace": "@majiayu000/claude-skill-registry/gtm",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gtm",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gtm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "web_frontend"
+}

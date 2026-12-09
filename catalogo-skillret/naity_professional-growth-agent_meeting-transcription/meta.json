@@ -1,0 +1,15 @@
+{
+ "id": "a50288f6-4ef2-4f28-a054-7eb0405d8bf0",
+ "name": "Meeting Transcription",
+ "namespace": "@naity/professional-growth-agent/meeting-transcription",
+ "author": "naity",
+ "license": "mit",
+ "repo": "naity/professional-growth-agent",
+ "source_url": "https://github.com/naity/professional-growth-agent/tree/main/.claude/skills/meeting-transcription",
+ "raw_url": "https://raw.githubusercontent.com/naity/professional-growth-agent/main/.claude/skills/meeting-transcription/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

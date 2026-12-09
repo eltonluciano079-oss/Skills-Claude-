@@ -1,0 +1,15 @@
+{
+ "id": "de8b30cf-8ec6-4923-b476-50f70da13ba2",
+ "name": "Fluxwing Library Browser",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-library-browser",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-library-browser",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-library-browser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

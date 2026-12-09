@@ -1,0 +1,15 @@
+{
+ "id": "8ef90be1-10ee-4be9-b92a-f6e4c1a12b9f",
+ "name": "cloudflare-vectorize",
+ "namespace": "@secondsky/claude-skills/cloudflare-vectorize",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-vectorize/skills/cloudflare-vectorize",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-vectorize/skills/cloudflare-vectorize/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

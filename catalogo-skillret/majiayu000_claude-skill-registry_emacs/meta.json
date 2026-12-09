@@ -1,0 +1,15 @@
+{
+ "id": "9075afd1-5db9-43a7-9c27-da98a44182ce",
+ "name": "emacs",
+ "namespace": "@majiayu000/claude-skill-registry/emacs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/emacs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/emacs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

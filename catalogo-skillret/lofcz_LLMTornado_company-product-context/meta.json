@@ -1,0 +1,15 @@
+{
+ "id": "a977e488-94e8-4755-b64b-408bf68aead0",
+ "name": "company-product-context",
+ "namespace": "@lofcz/LLMTornado/company-product-context",
+ "author": "lofcz",
+ "license": "mit",
+ "repo": "lofcz/LLMTornado",
+ "source_url": "https://github.com/lofcz/LLMTornado/tree/master/src/LlmTornado.Tests/Static/Files/Skills/company-product-context",
+ "raw_url": "https://raw.githubusercontent.com/lofcz/LLMTornado/master/src/LlmTornado.Tests/Static/Files/Skills/company-product-context/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "626fc767-6170-4fd8-9da0-1615a2be3f08",
+ "name": "tailwindcss-v4",
+ "namespace": "@fusengine/agents/tailwindcss-v4",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-v4",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-v4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "140e1fbe-3532-4422-8458-2918dff46456",
+ "name": "bq-query-optimization",
+ "namespace": "@FunnelEnvy/agents_webinar_demos/bq-query-optimization",
+ "author": "FunnelEnvy",
+ "license": "mit",
+ "repo": "FunnelEnvy/agents_webinar_demos",
+ "source_url": "https://github.com/FunnelEnvy/agents_webinar_demos/tree/main/.claude/skills/bq-query-optimization",
+ "raw_url": "https://raw.githubusercontent.com/FunnelEnvy/agents_webinar_demos/main/.claude/skills/bq-query-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

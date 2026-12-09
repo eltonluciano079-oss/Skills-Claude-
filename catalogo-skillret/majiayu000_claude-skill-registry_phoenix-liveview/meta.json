@@ -1,0 +1,15 @@
+{
+ "id": "d5168f0e-64da-4c4f-9d8f-ef1794b0f49c",
+ "name": "phoenix-liveview",
+ "namespace": "@majiayu000/claude-skill-registry/phoenix-liveview",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/phoenix-liveview",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/phoenix-liveview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

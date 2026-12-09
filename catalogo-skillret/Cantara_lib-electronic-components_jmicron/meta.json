@@ -1,0 +1,15 @@
+{
+ "id": "da4bbc2b-f5f6-42ac-bb62-6cc28dc2a1f5",
+ "name": "jmicron",
+ "namespace": "@Cantara/lib-electronic-components/jmicron",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/jmicron",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/jmicron/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

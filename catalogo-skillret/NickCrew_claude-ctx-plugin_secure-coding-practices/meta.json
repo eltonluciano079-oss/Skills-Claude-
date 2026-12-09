@@ -1,0 +1,15 @@
+{
+ "id": "53c778cf-15a9-49e5-9001-8cbc2eb70b32",
+ "name": "secure-coding-practices",
+ "namespace": "@NickCrew/claude-ctx-plugin/secure-coding-practices",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/secure-coding-practices",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/secure-coding-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "95824864-270b-4ba5-9d5a-e12c5ac59764",
+ "name": "git-hygiene-enforcer",
+ "namespace": "@patricio0312rev/skillset/git-hygiene-enforcer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/foundation/git-hygiene-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/foundation/git-hygiene-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

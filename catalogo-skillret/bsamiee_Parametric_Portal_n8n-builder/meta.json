@@ -1,0 +1,15 @@
+{
+ "id": "dce99853-de81-4fbb-8f2f-d7b4cfcfc6ef",
+ "name": "n8n-builder",
+ "namespace": "@bsamiee/Parametric_Portal/n8n-builder",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/n8n-builder",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/n8n-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

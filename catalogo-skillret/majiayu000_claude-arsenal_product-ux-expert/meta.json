@@ -1,0 +1,15 @@
+{
+ "id": "f3cec1b7-98fb-4cf1-9d60-ab421e02206c",
+ "name": "product-ux-expert",
+ "namespace": "@majiayu000/claude-arsenal/product-ux-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/product-ux-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/product-ux-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

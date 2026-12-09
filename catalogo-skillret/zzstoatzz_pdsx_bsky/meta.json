@@ -1,0 +1,15 @@
+{
+ "id": "d3ae59e8-dd2c-41f7-8e3e-b474a4868594",
+ "name": "bsky",
+ "namespace": "@zzstoatzz/pdsx/bsky",
+ "author": "zzstoatzz",
+ "license": "mit",
+ "repo": "zzstoatzz/pdsx",
+ "source_url": "https://github.com/zzstoatzz/pdsx/tree/main/skills/bsky",
+ "raw_url": "https://raw.githubusercontent.com/zzstoatzz/pdsx/main/skills/bsky/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

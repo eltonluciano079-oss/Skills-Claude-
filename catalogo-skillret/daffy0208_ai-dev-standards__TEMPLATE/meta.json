@@ -1,0 +1,15 @@
+{
+ "id": "e9423fed-d64f-476d-9ae4-36c093f8a9b5",
+ "name": "Skill Name",
+ "namespace": "@daffy0208/ai-dev-standards/_TEMPLATE",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/_TEMPLATE",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/_TEMPLATE/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

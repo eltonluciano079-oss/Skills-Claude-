@@ -1,0 +1,15 @@
+{
+ "id": "36ffc612-07cd-4a99-9e49-641c3117017c",
+ "name": "gemini-cli-extension-porting",
+ "namespace": "@dbmcco/claude-agent-toolkit/gemini-cli-extension-porting",
+ "author": "dbmcco",
+ "license": "mit",
+ "repo": "dbmcco/claude-agent-toolkit",
+ "source_url": "https://github.com/dbmcco/claude-agent-toolkit/tree/main/skills/gemini-cli-extension-porting",
+ "raw_url": "https://raw.githubusercontent.com/dbmcco/claude-agent-toolkit/main/skills/gemini-cli-extension-porting/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

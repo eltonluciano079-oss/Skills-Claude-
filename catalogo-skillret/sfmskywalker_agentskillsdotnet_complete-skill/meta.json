@@ -1,0 +1,15 @@
+{
+ "id": "08aee7a9-3372-4d3a-8e6d-3a62c69898ad",
+ "name": "complete-skill",
+ "namespace": "@sfmskywalker/agentskillsdotnet/complete-skill",
+ "author": "sfmskywalker",
+ "license": "mit",
+ "repo": "sfmskywalker/agentskillsdotnet",
+ "source_url": "https://github.com/sfmskywalker/agentskillsdotnet/tree/main/fixtures/skills/complete-skill",
+ "raw_url": "https://raw.githubusercontent.com/sfmskywalker/agentskillsdotnet/main/fixtures/skills/complete-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

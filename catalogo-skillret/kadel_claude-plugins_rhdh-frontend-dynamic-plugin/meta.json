@@ -1,0 +1,15 @@
+{
+ "id": "f6ca2d84-74fc-4461-9379-3a60e38810b4",
+ "name": "RHDH Frontend Dynamic Plugin Bootstrap",
+ "namespace": "@kadel/claude-plugins/rhdh-frontend-dynamic-plugin",
+ "author": "kadel",
+ "license": "mit",
+ "repo": "kadel/claude-plugins",
+ "source_url": "https://github.com/kadel/claude-plugins/tree/main/plugins/rhdh-plugin-dev/skills/rhdh-frontend-dynamic-plugin",
+ "raw_url": "https://raw.githubusercontent.com/kadel/claude-plugins/main/plugins/rhdh-plugin-dev/skills/rhdh-frontend-dynamic-plugin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

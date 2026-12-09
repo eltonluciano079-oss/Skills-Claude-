@@ -1,0 +1,15 @@
+{
+ "id": "2489d4c7-06a9-472a-9972-34dcea65c831",
+ "name": "mobile-security-coder",
+ "namespace": "@rmyndharis/antigravity-skill-vault/mobile-security-coder",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skill-vault",
+ "source_url": "https://github.com/rmyndharis/antigravity-skill-vault/tree/main/skills/mobile-security-coder",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skill-vault/main/skills/mobile-security-coder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "mobile"
+}

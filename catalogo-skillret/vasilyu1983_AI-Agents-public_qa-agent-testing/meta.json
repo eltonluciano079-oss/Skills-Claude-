@@ -1,0 +1,15 @@
+{
+ "id": "fe269299-fbf7-4344-85f3-54fa92d7e390",
+ "name": "qa-agent-testing",
+ "namespace": "@vasilyu1983/AI-Agents-public/qa-agent-testing",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/qa-agent-testing",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/qa-agent-testing/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "ai_agents"
+}

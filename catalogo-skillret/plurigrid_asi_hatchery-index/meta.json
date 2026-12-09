@@ -1,0 +1,15 @@
+{
+ "id": "304614d6-8c5e-442d-8455-4ae09b1aeb32",
+ "name": "hatchery-index",
+ "namespace": "@plurigrid/asi/hatchery-index",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/hatchery-index",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/hatchery-index/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

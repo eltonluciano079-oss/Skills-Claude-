@@ -1,0 +1,15 @@
+{
+ "id": "07818a29-6cd1-4999-9b46-a9a62618f8fe",
+ "name": "appsmith",
+ "namespace": "@TerminalSkills/skills/appsmith",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/appsmith",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/appsmith/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d103b9e7-a04f-4f86-96de-5cdf78086e61",
+ "name": "gtm-javascript",
+ "namespace": "@ekusiadadus/claude-skill-gtm-javascript/gtm-javascript",
+ "author": "ekusiadadus",
+ "license": "mit",
+ "repo": "ekusiadadus/claude-skill-gtm-javascript",
+ "source_url": "https://github.com/ekusiadadus/claude-skill-gtm-javascript/tree/main/skills/gtm-javascript",
+ "raw_url": "https://raw.githubusercontent.com/ekusiadadus/claude-skill-gtm-javascript/main/skills/gtm-javascript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

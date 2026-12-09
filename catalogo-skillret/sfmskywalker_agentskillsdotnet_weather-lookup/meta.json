@@ -1,0 +1,15 @@
+{
+ "id": "4ba20c52-ccd3-4c6f-90c1-74308c51f83e",
+ "name": "weather-lookup",
+ "namespace": "@sfmskywalker/agentskillsdotnet/weather-lookup",
+ "author": "sfmskywalker",
+ "license": "mit",
+ "repo": "sfmskywalker/agentskillsdotnet",
+ "source_url": "https://github.com/sfmskywalker/agentskillsdotnet/tree/main/samples/AgentSkills.MicrosoftAgentFramework.Sample/skills/weather-lookup",
+ "raw_url": "https://raw.githubusercontent.com/sfmskywalker/agentskillsdotnet/main/samples/AgentSkills.MicrosoftAgentFramework.Sample/skills/weather-lookup/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

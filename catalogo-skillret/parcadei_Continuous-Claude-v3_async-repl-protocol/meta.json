@@ -1,0 +1,15 @@
+{
+ "id": "99cd3bca-e555-46e0-8d4e-092fa92bc2ac",
+ "name": "async-repl-protocol",
+ "namespace": "@parcadei/Continuous-Claude-v3/async-repl-protocol",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/async-repl-protocol",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/async-repl-protocol/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

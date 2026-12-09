@@ -1,0 +1,15 @@
+{
+ "id": "36cd8ba5-998a-4b3e-849d-386534853637",
+ "name": "llm-router",
+ "namespace": "@jamesrochabrun/skills/llm-router",
+ "author": "jamesrochabrun",
+ "license": "mit",
+ "repo": "jamesrochabrun/skills",
+ "source_url": "https://github.com/jamesrochabrun/skills/tree/main/skills/llm-router",
+ "raw_url": "https://raw.githubusercontent.com/jamesrochabrun/skills/main/skills/llm-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

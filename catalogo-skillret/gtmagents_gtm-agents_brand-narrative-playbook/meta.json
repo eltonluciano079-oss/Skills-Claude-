@@ -1,0 +1,15 @@
+{
+ "id": "b8e077d9-e785-49b9-ae3e-6d628de38c0d",
+ "name": "brand-narrative-playbook",
+ "namespace": "@gtmagents/gtm-agents/brand-narrative-playbook",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/brand-strategy/skills/brand-narrative-playbook",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/brand-strategy/skills/brand-narrative-playbook/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

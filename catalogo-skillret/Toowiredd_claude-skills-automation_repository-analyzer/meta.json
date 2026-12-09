@@ -1,0 +1,15 @@
+{
+ "id": "fd1401fc-eb04-48bf-940e-92228316b8ae",
+ "name": "repository-analyzer",
+ "namespace": "@Toowiredd/claude-skills-automation/repository-analyzer",
+ "author": "Toowiredd",
+ "license": "mit",
+ "repo": "Toowiredd/claude-skills-automation",
+ "source_url": "https://github.com/Toowiredd/claude-skills-automation/tree/master/skills/repository-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/Toowiredd/claude-skills-automation/master/skills/repository-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

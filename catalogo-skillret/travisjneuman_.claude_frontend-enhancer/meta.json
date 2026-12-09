@@ -1,0 +1,15 @@
+{
+ "id": "7611c6ca-ff80-4d69-a633-86687a887468",
+ "name": "frontend-enhancer",
+ "namespace": "@travisjneuman/.claude/frontend-enhancer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/frontend-enhancer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/frontend-enhancer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

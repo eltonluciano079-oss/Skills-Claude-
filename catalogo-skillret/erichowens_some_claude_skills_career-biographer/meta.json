@@ -1,0 +1,15 @@
+{
+ "id": "e8935728-d08b-4a3d-a130-765e9a59ca5d",
+ "name": "career-biographer",
+ "namespace": "@erichowens/some_claude_skills/career-biographer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/career-biographer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/career-biographer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

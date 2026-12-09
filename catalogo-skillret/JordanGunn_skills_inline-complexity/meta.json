@@ -1,0 +1,15 @@
+{
+ "id": "e498bb14-8742-4685-9754-f22fc225b82d",
+ "name": "refactor-inline-complexity",
+ "namespace": "@JordanGunn/skills/inline-complexity",
+ "author": "JordanGunn",
+ "license": "mit",
+ "repo": "JordanGunn/skills",
+ "source_url": "https://github.com/JordanGunn/skills/tree/master/skills/refactor/inline-complexity",
+ "raw_url": "https://raw.githubusercontent.com/JordanGunn/skills/master/skills/refactor/inline-complexity/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

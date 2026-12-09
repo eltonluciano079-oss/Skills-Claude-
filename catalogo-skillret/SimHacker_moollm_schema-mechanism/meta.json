@@ -1,0 +1,15 @@
+{
+ "id": "4f080ba3-480a-4414-9dc2-4a94eacaad56",
+ "name": "schema-mechanism",
+ "namespace": "@SimHacker/moollm/schema-mechanism",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/schema-mechanism",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/schema-mechanism/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

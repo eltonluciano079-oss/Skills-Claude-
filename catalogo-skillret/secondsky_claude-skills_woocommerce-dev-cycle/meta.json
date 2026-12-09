@@ -1,0 +1,15 @@
+{
+ "id": "a9f4ef9b-8717-480b-b72d-599f225d5381",
+ "name": "woocommerce-dev-cycle",
+ "namespace": "@secondsky/claude-skills/woocommerce-dev-cycle",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/woocommerce-dev-cycle/skills/woocommerce-dev-cycle",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/woocommerce-dev-cycle/skills/woocommerce-dev-cycle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

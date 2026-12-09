@@ -1,0 +1,15 @@
+{
+ "id": "4424791c-70e8-492d-902e-75f8c0038454",
+ "name": "file-todos",
+ "namespace": "@salavender/antigravity-compound-engineering-plugin/file-todos",
+ "author": "salavender",
+ "license": "mit",
+ "repo": "salavender/antigravity-compound-engineering-plugin",
+ "source_url": "https://github.com/salavender/antigravity-compound-engineering-plugin/tree/main/skills/file-todos",
+ "raw_url": "https://raw.githubusercontent.com/salavender/antigravity-compound-engineering-plugin/main/skills/file-todos/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

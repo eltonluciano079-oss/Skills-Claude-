@@ -1,0 +1,15 @@
+{
+ "id": "98978d9d-d8b2-4b21-a62d-f6864eae9a7c",
+ "name": "verification-sweep",
+ "namespace": "@tommymorgan/claude-plugins/verification-sweep",
+ "author": "tommymorgan",
+ "license": "mit",
+ "repo": "tommymorgan/claude-plugins",
+ "source_url": "https://github.com/tommymorgan/claude-plugins/tree/main/tommymorgan/planning/skills/verification-sweep",
+ "raw_url": "https://raw.githubusercontent.com/tommymorgan/claude-plugins/main/tommymorgan/planning/skills/verification-sweep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

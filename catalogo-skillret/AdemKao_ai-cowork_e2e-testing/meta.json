@@ -1,0 +1,15 @@
+{
+ "id": "01ca43aa-b999-4b14-b5f5-c3f25a618d55",
+ "name": "e2e-testing",
+ "namespace": "@AdemKao/ai-cowork/e2e-testing",
+ "author": "AdemKao",
+ "license": "mit",
+ "repo": "AdemKao/ai-cowork",
+ "source_url": "https://github.com/AdemKao/ai-cowork/tree/main/.ai/stacks/react-typescript/skills/e2e-testing",
+ "raw_url": "https://raw.githubusercontent.com/AdemKao/ai-cowork/main/.ai/stacks/react-typescript/skills/e2e-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

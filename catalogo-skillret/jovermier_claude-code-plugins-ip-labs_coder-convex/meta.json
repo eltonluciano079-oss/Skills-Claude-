@@ -1,0 +1,15 @@
+{
+ "id": "a6cb7f60-59d3-4dfd-8fc2-c0199124b59c",
+ "name": "coder-convex",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/coder-convex",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/convex/skills/coder-convex",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/convex/skills/coder-convex/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

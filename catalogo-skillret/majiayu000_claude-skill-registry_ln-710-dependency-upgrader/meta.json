@@ -1,0 +1,15 @@
+{
+ "id": "4ed4598a-7a3c-41e8-9453-c22e6f1b7387",
+ "name": "ln-710-dependency-upgrader",
+ "namespace": "@majiayu000/claude-skill-registry/ln-710-dependency-upgrader",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-710-dependency-upgrader",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-710-dependency-upgrader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

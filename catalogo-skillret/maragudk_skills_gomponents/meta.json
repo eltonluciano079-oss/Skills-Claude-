@@ -1,0 +1,15 @@
+{
+ "id": "8c7d73fa-01b6-4f23-88be-9331be62a18c",
+ "name": "gomponents",
+ "namespace": "@maragudk/skills/gomponents",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/gomponents",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/gomponents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "248d7f06-2bd1-418b-b127-dfacd85e56b6",
+ "name": "utility-version-check",
+ "namespace": "@Wikid82/Charon/utility-version-check.SKILL.md",
+ "author": "Wikid82",
+ "license": "mit",
+ "repo": "Wikid82/Charon",
+ "source_url": "https://github.com/Wikid82/Charon/tree/main/.github/skills/utility-version-check.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/Wikid82/Charon/main/.github/skills/utility-version-check.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

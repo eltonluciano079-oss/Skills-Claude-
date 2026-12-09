@@ -1,0 +1,15 @@
+{
+ "id": "f8cfb2c8-4034-48bf-809f-3b07dd19f28d",
+ "name": "creating-effective-skills",
+ "namespace": "@taisukeoe/agentic-ai-skills-creator/creating-effective-skills",
+ "author": "taisukeoe",
+ "license": "apache-2.0",
+ "repo": "taisukeoe/agentic-ai-skills-creator",
+ "source_url": "https://github.com/taisukeoe/agentic-ai-skills-creator/tree/main/plugins/skills-helper/skills/creating-effective-skills",
+ "raw_url": "https://raw.githubusercontent.com/taisukeoe/agentic-ai-skills-creator/main/plugins/skills-helper/skills/creating-effective-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

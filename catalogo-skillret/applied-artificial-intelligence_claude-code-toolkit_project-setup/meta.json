@@ -1,0 +1,15 @@
+{
+ "id": "a1455a2b-16e3-46ab-a77a-f216f924d447",
+ "name": "project-setup",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/project-setup",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/plugins/system/skills/project-setup",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/plugins/system/skills/project-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

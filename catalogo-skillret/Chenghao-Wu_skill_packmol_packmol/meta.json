@@ -1,0 +1,15 @@
+{
+ "id": "4e7a3b6d-0076-44a2-9b44-d9926ffec7f8",
+ "name": "packmol",
+ "namespace": "@Chenghao-Wu/skill_packmol/packmol",
+ "author": "Chenghao-Wu",
+ "license": "mit",
+ "repo": "Chenghao-Wu/skill_packmol",
+ "source_url": "https://github.com/Chenghao-Wu/skill_packmol/tree/main/.claude/skills/packmol",
+ "raw_url": "https://raw.githubusercontent.com/Chenghao-Wu/skill_packmol/main/.claude/skills/packmol/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

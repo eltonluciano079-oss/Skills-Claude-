@@ -1,0 +1,15 @@
+{
+ "id": "3dacac8d-64d7-4e20-99ed-c7233fea6fb0",
+ "name": "debate-simulator",
+ "namespace": "@OneWave-AI/claude-skills/debate-simulator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/debate-simulator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/debate-simulator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "12aebc63-9cff-4da4-bba8-18fc5b2be75f",
+ "name": "vercel-react-best-practices",
+ "namespace": "@CloudAI-X/claude-workflow-v2/vercel-react-best-practices",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/vercel-react-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/vercel-react-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

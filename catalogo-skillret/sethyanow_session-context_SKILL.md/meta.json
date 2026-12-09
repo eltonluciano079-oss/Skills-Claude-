@@ -1,0 +1,15 @@
+{
+ "id": "2bd05bf2-5b74-43de-b7e5-3074e04c8794",
+ "name": "start",
+ "namespace": "@sethyanow/session-context/SKILL.md",
+ "author": "sethyanow",
+ "license": "mit",
+ "repo": "sethyanow/session-context",
+ "source_url": "https://github.com/sethyanow/session-context/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/sethyanow/session-context/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "aaa45198-f556-4e82-af61-ab3fc164ce9b",
+ "name": "download-docs",
+ "namespace": "@JokeJason/local-context7/download-docs",
+ "author": "JokeJason",
+ "license": "mit",
+ "repo": "JokeJason/local-context7",
+ "source_url": "https://github.com/JokeJason/local-context7/tree/main/.claude/skills/download-docs",
+ "raw_url": "https://raw.githubusercontent.com/JokeJason/local-context7/main/.claude/skills/download-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "68db73e2-9750-4735-8071-3e663f50f41b",
+ "name": "config-hygiene",
+ "namespace": "@majiayu000/claude-skill-registry/config-hygiene",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/config-hygiene",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/config-hygiene/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

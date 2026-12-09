@@ -1,0 +1,15 @@
+{
+ "id": "5859c00c-a487-4bfc-8358-61dcc43069d1",
+ "name": "research",
+ "namespace": "@zmre/nix-pai/research",
+ "author": "zmre",
+ "license": "mit",
+ "repo": "zmre/nix-pai",
+ "source_url": "https://github.com/zmre/nix-pai/tree/main/claude/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/zmre/nix-pai/main/claude/skills/research/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

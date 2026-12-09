@@ -1,0 +1,15 @@
+{
+ "id": "b9c99314-d61f-4d79-a10a-97e6595b127d",
+ "name": "github-issue-workflow",
+ "namespace": "@robinmordasiewicz/terraform-provider-f5xc/github-issue-workflow",
+ "author": "robinmordasiewicz",
+ "license": "mit",
+ "repo": "robinmordasiewicz/terraform-provider-f5xc",
+ "source_url": "https://github.com/robinmordasiewicz/terraform-provider-f5xc/tree/main/.claude/skills/github-issue-workflow",
+ "raw_url": "https://raw.githubusercontent.com/robinmordasiewicz/terraform-provider-f5xc/main/.claude/skills/github-issue-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

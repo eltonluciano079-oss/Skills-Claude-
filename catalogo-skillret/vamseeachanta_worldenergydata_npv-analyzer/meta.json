@@ -1,0 +1,15 @@
+{
+ "id": "89d2c592-497a-46b1-8bd3-5215765e8828",
+ "name": "npv-analyzer",
+ "namespace": "@vamseeachanta/worldenergydata/npv-analyzer",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/npv-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/npv-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

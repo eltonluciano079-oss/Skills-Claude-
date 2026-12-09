@@ -1,0 +1,15 @@
+{
+ "id": "20d66eff-c2be-40df-a15a-80d6aabf02b9",
+ "name": "axiom-storage-management-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-storage-management-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-storage-management-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-storage-management-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

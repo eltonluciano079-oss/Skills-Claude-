@@ -1,0 +1,15 @@
+{
+ "id": "4ec19b24-f49a-4c9b-90e9-ba17cde09e48",
+ "name": "template-skill",
+ "namespace": "@jgardner04/skills/template-skill",
+ "author": "jgardner04",
+ "license": "mit",
+ "repo": "jgardner04/skills",
+ "source_url": "https://github.com/jgardner04/skills/tree/main/template-skill",
+ "raw_url": "https://raw.githubusercontent.com/jgardner04/skills/main/template-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

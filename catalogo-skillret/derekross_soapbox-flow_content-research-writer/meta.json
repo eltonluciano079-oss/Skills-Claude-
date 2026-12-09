@@ -1,0 +1,15 @@
+{
+ "id": "f3f14cdb-7ef4-41f8-b89d-5d066b552e9e",
+ "name": "content-research-writer",
+ "namespace": "@derekross/soapbox-flow/content-research-writer",
+ "author": "derekross",
+ "license": "mit",
+ "repo": "derekross/soapbox-flow",
+ "source_url": "https://github.com/derekross/soapbox-flow/tree/main/skills/content-research-writer",
+ "raw_url": "https://raw.githubusercontent.com/derekross/soapbox-flow/main/skills/content-research-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

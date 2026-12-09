@@ -1,0 +1,15 @@
+{
+ "id": "f7f3339d-ac42-4a93-b9f6-2339da2a97af",
+ "name": "reviewing-code",
+ "namespace": "@martinffx/claude-code/reviewing-code",
+ "author": "martinffx",
+ "license": "mit",
+ "repo": "martinffx/claude-code",
+ "source_url": "https://github.com/martinffx/claude-code/tree/main/skills/reviewing-code",
+ "raw_url": "https://raw.githubusercontent.com/martinffx/claude-code/main/skills/reviewing-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

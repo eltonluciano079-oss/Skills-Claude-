@@ -1,0 +1,15 @@
+{
+ "id": "bfc36f2b-8383-407f-a82d-f158882bde1d",
+ "name": "Cloud Run Manager",
+ "namespace": "@Verridian-ai/life-os-Pulse-banner-generator/cloud_run_manager",
+ "author": "Verridian-ai",
+ "license": "apache-2.0",
+ "repo": "Verridian-ai/life-os-Pulse-banner-generator",
+ "source_url": "https://github.com/Verridian-ai/life-os-Pulse-banner-generator/tree/main/.claude/skills/cloud_run_manager",
+ "raw_url": "https://raw.githubusercontent.com/Verridian-ai/life-os-Pulse-banner-generator/main/.claude/skills/cloud_run_manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

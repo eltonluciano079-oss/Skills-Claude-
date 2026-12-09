@@ -1,0 +1,15 @@
+{
+ "id": "9f242b24-696e-4de1-8c98-7d55502b1fde",
+ "name": "sentry-code-review",
+ "namespace": "@getsentry/sentry-for-claude/sentry-code-review",
+ "author": "getsentry",
+ "license": "mit",
+ "repo": "getsentry/sentry-for-claude",
+ "source_url": "https://github.com/getsentry/sentry-for-claude/tree/main/skills/sentry-code-review",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/sentry-for-claude/main/skills/sentry-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

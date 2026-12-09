@@ -1,0 +1,15 @@
+{
+ "id": "52ea3608-4dd2-4b3a-be14-f4c79d21ea6a",
+ "name": "framework:make:entity",
+ "namespace": "@atournayre/claude-marketplace/make-entity",
+ "author": "atournayre",
+ "license": "mit",
+ "repo": "atournayre/claude-marketplace",
+ "source_url": "https://github.com/atournayre/claude-marketplace/tree/main/framework/skills/make-entity",
+ "raw_url": "https://raw.githubusercontent.com/atournayre/claude-marketplace/main/framework/skills/make-entity/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

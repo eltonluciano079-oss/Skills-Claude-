@@ -1,0 +1,15 @@
+{
+ "id": "4bc87291-8a0f-4437-aa42-80d6467a4883",
+ "name": "proxmox-infrastructure",
+ "namespace": "@majiayu000/claude-skill-registry/proxmox-infrastructure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/proxmox-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/proxmox-infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

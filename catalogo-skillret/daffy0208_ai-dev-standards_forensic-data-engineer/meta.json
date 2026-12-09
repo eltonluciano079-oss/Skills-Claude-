@@ -1,0 +1,15 @@
+{
+ "id": "f4841622-ae64-44fd-a9a0-6f98f779d446",
+ "name": "forensic-data-engineer",
+ "namespace": "@daffy0208/ai-dev-standards/forensic-data-engineer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/forensic-data-engineer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/forensic-data-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

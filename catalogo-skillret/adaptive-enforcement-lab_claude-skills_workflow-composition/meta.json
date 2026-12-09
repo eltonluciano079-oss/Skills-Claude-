@@ -1,0 +1,15 @@
+{
+ "id": "b6e9bd19-ddef-48ed-8f51-e6de08c246e4",
+ "name": "workflow-composition",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/workflow-composition",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/patterns/skills/workflow-composition",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/patterns/skills/workflow-composition/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

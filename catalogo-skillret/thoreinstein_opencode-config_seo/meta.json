@@ -1,0 +1,15 @@
+{
+ "id": "57788d15-0519-4f14-838c-a4e07c884f05",
+ "name": "seo",
+ "namespace": "@thoreinstein/opencode-config/seo",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/seo",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/seo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

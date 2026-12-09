@@ -1,0 +1,15 @@
+{
+ "id": "76903dd9-8d50-456c-9b62-3a8fd12a214d",
+ "name": "nextjs-v16",
+ "namespace": "@bobmatnyc/claude-mpm-skills/v16",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/nextjs/v16",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/nextjs/v16/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

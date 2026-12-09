@@ -1,0 +1,15 @@
+{
+ "id": "78f56204-6d71-446d-b3a6-f7bc9ef0c6a4",
+ "name": "Python Security Scan",
+ "namespace": "@sugarforever/01coder-agent-skills/python-security-scan",
+ "author": "sugarforever",
+ "license": "mit",
+ "repo": "sugarforever/01coder-agent-skills",
+ "source_url": "https://github.com/sugarforever/01coder-agent-skills/tree/main/skills/python-security-scan",
+ "raw_url": "https://raw.githubusercontent.com/sugarforever/01coder-agent-skills/main/skills/python-security-scan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

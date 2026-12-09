@@ -1,0 +1,15 @@
+{
+ "id": "b51e4031-811e-464e-8ddd-8aabfb136dbc",
+ "name": "simulation-validator",
+ "namespace": "@HeshamFS/materials-simulation-skills/simulation-validator",
+ "author": "HeshamFS",
+ "license": "apache-2.0",
+ "repo": "HeshamFS/materials-simulation-skills",
+ "source_url": "https://github.com/HeshamFS/materials-simulation-skills/tree/main/skills/simulation-workflow/simulation-validator",
+ "raw_url": "https://raw.githubusercontent.com/HeshamFS/materials-simulation-skills/main/skills/simulation-workflow/simulation-validator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

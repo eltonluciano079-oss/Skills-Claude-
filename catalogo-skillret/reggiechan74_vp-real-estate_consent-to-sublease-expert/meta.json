@@ -1,0 +1,15 @@
+{
+ "id": "25d0fffb-65a7-4408-be0a-4e30320c8523",
+ "name": "consent-to-sublease-expert",
+ "namespace": "@reggiechan74/vp-real-estate/consent-to-sublease-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/consent-to-sublease-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/consent-to-sublease-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

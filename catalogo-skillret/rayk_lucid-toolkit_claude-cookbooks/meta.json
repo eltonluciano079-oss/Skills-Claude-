@@ -1,0 +1,15 @@
+{
+ "id": "30cd7e9c-15c3-488e-85e2-00277cc991c3",
+ "name": "claude-cookbooks",
+ "namespace": "@rayk/lucid-toolkit/claude-cookbooks",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/.claude/skills/claude-cookbooks",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/.claude/skills/claude-cookbooks/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

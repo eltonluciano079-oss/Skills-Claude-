@@ -1,0 +1,15 @@
+{
+ "id": "30dfe864-04a1-45fa-9021-9e417054ac78",
+ "name": "ui-guidelines",
+ "namespace": "@ludiscan/ludiscan-webapp/ui-guidlines",
+ "author": "ludiscan",
+ "license": "mit",
+ "repo": "ludiscan/ludiscan-webapp",
+ "source_url": "https://github.com/ludiscan/ludiscan-webapp/tree/develop/.claude/skills/ui-guidlines",
+ "raw_url": "https://raw.githubusercontent.com/ludiscan/ludiscan-webapp/develop/.claude/skills/ui-guidlines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

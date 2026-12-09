@@ -1,0 +1,15 @@
+{
+ "id": "3e100ef3-fb99-45f3-8b5e-1ecac547fa56",
+ "name": "narwhals",
+ "namespace": "@anam-org/metaxy/narwhals",
+ "author": "anam-org",
+ "license": "apache-2.0",
+ "repo": "anam-org/metaxy",
+ "source_url": "https://github.com/anam-org/metaxy/tree/main/.claude/skills/narwhals",
+ "raw_url": "https://raw.githubusercontent.com/anam-org/metaxy/main/.claude/skills/narwhals/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

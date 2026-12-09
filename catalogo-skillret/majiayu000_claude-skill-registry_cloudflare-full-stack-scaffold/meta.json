@@ -1,0 +1,15 @@
+{
+ "id": "c5575ac7-9d4e-4f52-a578-f34ae269562a",
+ "name": "cloudflare-full-stack-scaffold",
+ "namespace": "@majiayu000/claude-skill-registry/cloudflare-full-stack-scaffold",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cloudflare-full-stack-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cloudflare-full-stack-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "eb1c97a0-50bc-400b-bd83-1c063be8d56a",
+ "name": "commit-message-generator",
+ "namespace": "@aig787/agpm/commit-message-generator",
+ "author": "aig787",
+ "license": "mit",
+ "repo": "aig787/agpm",
+ "source_url": "https://github.com/aig787/agpm/tree/main/examples/deps/skills/commit-message-generator",
+ "raw_url": "https://raw.githubusercontent.com/aig787/agpm/main/examples/deps/skills/commit-message-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

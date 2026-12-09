@@ -1,0 +1,15 @@
+{
+ "id": "2c1ed94f-4c74-4953-b301-fd631ae3dc75",
+ "name": "multi-presence",
+ "namespace": "@SimHacker/moollm/multi-presence",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/multi-presence",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/multi-presence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

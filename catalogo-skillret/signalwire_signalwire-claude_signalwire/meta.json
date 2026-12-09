@@ -1,0 +1,15 @@
+{
+ "id": "d52feac2-6f1b-4a15-9093-fff358afae80",
+ "name": "signalwire",
+ "namespace": "@signalwire/signalwire-claude/signalwire",
+ "author": "signalwire",
+ "license": "mit",
+ "repo": "signalwire/signalwire-claude",
+ "source_url": "https://github.com/signalwire/signalwire-claude/tree/main/skills/signalwire",
+ "raw_url": "https://raw.githubusercontent.com/signalwire/signalwire-claude/main/skills/signalwire/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

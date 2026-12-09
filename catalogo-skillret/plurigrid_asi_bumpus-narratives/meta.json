@@ -1,0 +1,15 @@
+{
+ "id": "8beb4ce4-310e-4925-a648-25f21da3a18e",
+ "name": "bumpus-narratives",
+ "namespace": "@plurigrid/asi/bumpus-narratives",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/bumpus-narratives",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/bumpus-narratives/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ae5c520e-e8ee-40d3-9f74-b42301203ebf",
+ "name": "phoenix-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/phoenix-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/phoenix-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/phoenix-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

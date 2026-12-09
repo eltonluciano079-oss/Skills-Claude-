@@ -1,0 +1,15 @@
+{
+ "id": "4147d04a-6557-4164-bb07-5293dfa07c28",
+ "name": "phpstan-fixer",
+ "namespace": "@LongTermSupport/php-qa-ci/phpstan-fixer",
+ "author": "LongTermSupport",
+ "license": "mit",
+ "repo": "LongTermSupport/php-qa-ci",
+ "source_url": "https://github.com/LongTermSupport/php-qa-ci/tree/php8.4/.claude/skills/phpstan-fixer",
+ "raw_url": "https://raw.githubusercontent.com/LongTermSupport/php-qa-ci/php8.4/.claude/skills/phpstan-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

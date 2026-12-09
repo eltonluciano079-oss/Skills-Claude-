@@ -1,0 +1,15 @@
+{
+ "id": "9fe5c477-c9ee-4ecd-a6e4-e2ffe5079baf",
+ "name": "agent-memory",
+ "namespace": "@OpenHands/skills/agent-memory",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/agent-memory",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/agent-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

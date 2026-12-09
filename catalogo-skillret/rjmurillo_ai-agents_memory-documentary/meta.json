@@ -1,0 +1,15 @@
+{
+ "id": "53b51443-5179-45c8-add1-16c4f09e0f09",
+ "name": "memory-documentary",
+ "namespace": "@rjmurillo/ai-agents/memory-documentary",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/memory-documentary",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/memory-documentary/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

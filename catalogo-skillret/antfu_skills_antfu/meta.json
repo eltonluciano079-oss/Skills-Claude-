@@ -1,0 +1,15 @@
+{
+ "id": "7a894a97-03b0-4e71-a121-2c4f3b8b2bcc",
+ "name": "antfu",
+ "namespace": "@antfu/skills/antfu",
+ "author": "antfu",
+ "license": "mit",
+ "repo": "antfu/skills",
+ "source_url": "https://github.com/antfu/skills/tree/main/skills/antfu",
+ "raw_url": "https://raw.githubusercontent.com/antfu/skills/main/skills/antfu/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ba7e951c-9243-4db0-ab68-290e7a6f045d",
+ "name": "network-debugging",
+ "namespace": "@aj-geddes/useful-ai-prompts/network-debugging",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/network-debugging",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/network-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

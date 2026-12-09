@@ -1,0 +1,15 @@
+{
+ "id": "25f9e880-d6c1-4fb1-81e4-64cee0488ae7",
+ "name": "critique",
+ "namespace": "@pbakaus/impeccable/critique",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.agents/skills/critique",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/critique/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

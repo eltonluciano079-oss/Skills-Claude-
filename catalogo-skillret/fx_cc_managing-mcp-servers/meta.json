@@ -1,0 +1,15 @@
+{
+ "id": "dd62e21f-5893-45bf-87e0-6292e6ffa837",
+ "name": "managing-mcp-servers",
+ "namespace": "@fx/cc/managing-mcp-servers",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-mcp/skills/managing-mcp-servers",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-mcp/skills/managing-mcp-servers/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

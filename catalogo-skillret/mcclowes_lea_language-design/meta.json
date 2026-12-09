@@ -1,0 +1,15 @@
+{
+ "id": "4c9e3c7b-43f6-4033-8adc-f5252e7f6907",
+ "name": "language-design",
+ "namespace": "@mcclowes/lea/language-design",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/lea",
+ "source_url": "https://github.com/mcclowes/lea/tree/main/.claude/skills/language-design",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/lea/main/.claude/skills/language-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

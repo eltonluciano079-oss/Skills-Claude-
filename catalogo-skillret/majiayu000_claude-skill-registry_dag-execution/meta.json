@@ -1,0 +1,15 @@
+{
+ "id": "d8d037bf-bfce-41b4-b223-fd459c729b82",
+ "name": "DAG Execution",
+ "namespace": "@majiayu000/claude-skill-registry/dag-execution",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/dag-execution",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/dag-execution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

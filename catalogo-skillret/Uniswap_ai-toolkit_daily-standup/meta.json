@@ -1,0 +1,15 @@
+{
+ "id": "440bb250-b6da-43d3-a548-9a131b033afc",
+ "name": "daily-standup",
+ "namespace": "@Uniswap/ai-toolkit/daily-standup",
+ "author": "Uniswap",
+ "license": "mit",
+ "repo": "Uniswap/ai-toolkit",
+ "source_url": "https://github.com/Uniswap/ai-toolkit/tree/next/packages/plugins/uniswap-integrations/skills/daily-standup",
+ "raw_url": "https://raw.githubusercontent.com/Uniswap/ai-toolkit/next/packages/plugins/uniswap-integrations/skills/daily-standup/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

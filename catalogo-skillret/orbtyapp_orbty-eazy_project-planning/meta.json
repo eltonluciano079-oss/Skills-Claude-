@@ -1,0 +1,15 @@
+{
+ "id": "e20ca946-c800-465b-a761-934c95dd0163",
+ "name": "project-planning",
+ "namespace": "@orbtyapp/orbty-eazy/project-planning",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/project-planning",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/project-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "product_design"
+}

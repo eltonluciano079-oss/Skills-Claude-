@@ -1,0 +1,15 @@
+{
+ "id": "305b197f-af3d-4207-ad22-0ebd779c3cc1",
+ "name": "pre-commit-review",
+ "namespace": "@awegg/BackupChrono/pre-commit-review",
+ "author": "awegg",
+ "license": "apache-2.0",
+ "repo": "awegg/BackupChrono",
+ "source_url": "https://github.com/awegg/BackupChrono/tree/main/.github/skills/pre-commit-review",
+ "raw_url": "https://raw.githubusercontent.com/awegg/BackupChrono/main/.github/skills/pre-commit-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

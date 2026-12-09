@@ -1,0 +1,15 @@
+{
+ "id": "06465af9-dcf2-4319-8eb8-63d0b359cbf8",
+ "name": "workers-observability",
+ "namespace": "@secondsky/claude-skills/cloudflare-workers-observability",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-workers/skills/cloudflare-workers-observability",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-workers/skills/cloudflare-workers-observability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

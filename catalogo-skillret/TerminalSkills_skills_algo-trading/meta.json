@@ -1,0 +1,15 @@
+{
+ "id": "dc0e2e3a-da54-4b0e-87f6-65a3ddb467d4",
+ "name": "algo-trading",
+ "namespace": "@TerminalSkills/skills/algo-trading",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/algo-trading",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/algo-trading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

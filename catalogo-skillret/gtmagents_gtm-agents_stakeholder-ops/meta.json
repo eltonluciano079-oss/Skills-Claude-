@@ -1,0 +1,15 @@
+{
+ "id": "b8ae7f4c-ee2d-4059-b9d2-cb579a5b41e0",
+ "name": "stakeholder-ops",
+ "namespace": "@gtmagents/gtm-agents/stakeholder-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-feedback-orchestration/skills/stakeholder-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-feedback-orchestration/skills/stakeholder-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3ba6aeba-0ee0-4265-8f60-b3f632c86b82",
+ "name": "specify",
+ "namespace": "@shanewwarren/claude-skills/specify",
+ "author": "shanewwarren",
+ "license": "mit",
+ "repo": "shanewwarren/claude-skills",
+ "source_url": "https://github.com/shanewwarren/claude-skills/tree/trunk/skills/specify",
+ "raw_url": "https://raw.githubusercontent.com/shanewwarren/claude-skills/trunk/skills/specify/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

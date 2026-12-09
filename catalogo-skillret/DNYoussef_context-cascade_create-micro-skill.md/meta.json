@@ -1,0 +1,15 @@
+{
+ "id": "4da91dcd-69a7-4eb3-8898-d8e566d9c409",
+ "name": "create-micro-skill",
+ "namespace": "@DNYoussef/context-cascade/create-micro-skill.md",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/context-cascade",
+ "source_url": "https://github.com/DNYoussef/context-cascade/tree/main/commands/delivery/workflow-commands/create-micro-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/context-cascade/main/commands/delivery/workflow-commands/create-micro-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

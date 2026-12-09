@@ -1,0 +1,15 @@
+{
+ "id": "ff3e0bb4-801e-4545-b53f-8268a0f7bce1",
+ "name": "receive-feedback",
+ "namespace": "@majiayu000/claude-skill-registry/receive-feedback",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/receive-feedback",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/receive-feedback/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

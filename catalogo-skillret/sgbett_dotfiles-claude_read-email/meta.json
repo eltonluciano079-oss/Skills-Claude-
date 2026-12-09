@@ -1,0 +1,15 @@
+{
+ "id": "433d853a-d1e3-47e4-9b88-8450b4234def",
+ "name": "read-email",
+ "namespace": "@sgbett/dotfiles-claude/read-email",
+ "author": "sgbett",
+ "license": "mit",
+ "repo": "sgbett/dotfiles-claude",
+ "source_url": "https://github.com/sgbett/dotfiles-claude/tree/master/skills/read-email",
+ "raw_url": "https://raw.githubusercontent.com/sgbett/dotfiles-claude/master/skills/read-email/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

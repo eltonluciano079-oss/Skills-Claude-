@@ -1,0 +1,15 @@
+{
+ "id": "17531943-e074-45ee-84fc-2c60ed170122",
+ "name": "azure-ad-sso",
+ "namespace": "@julianobarbosa/claude-code-skills/azure-ad-sso-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/azure-ad-sso-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/azure-ad-sso-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

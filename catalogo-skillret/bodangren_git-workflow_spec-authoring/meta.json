@@ -1,0 +1,15 @@
+{
+ "id": "8212da23-74ce-40ed-8220-fd1a7b278ef7",
+ "name": "spec-authoring",
+ "namespace": "@bodangren/git-workflow/spec-authoring",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/.claude/skills/spec-authoring",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/.claude/skills/spec-authoring/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

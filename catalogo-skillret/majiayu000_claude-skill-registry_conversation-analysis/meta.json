@@ -1,0 +1,15 @@
+{
+ "id": "ee1853a5-860a-461e-8661-63b0b6b5fe1f",
+ "name": "Conversation Analysis",
+ "namespace": "@majiayu000/claude-skill-registry/conversation-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/conversation-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/conversation-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

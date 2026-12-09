@@ -1,0 +1,15 @@
+{
+ "id": "136d75a5-1c1d-4f4f-826d-9d249e7f70df",
+ "name": "github-integration",
+ "namespace": "@dbmcco/claude-agent-toolkit/github",
+ "author": "dbmcco",
+ "license": "mit",
+ "repo": "dbmcco/claude-agent-toolkit",
+ "source_url": "https://github.com/dbmcco/claude-agent-toolkit/tree/main/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/dbmcco/claude-agent-toolkit/main/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

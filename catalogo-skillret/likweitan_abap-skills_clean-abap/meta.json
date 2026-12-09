@@ -1,0 +1,15 @@
+{
+ "id": "56cae7e9-0805-4455-a861-35ef0633fc65",
+ "name": "clean-abap",
+ "namespace": "@likweitan/abap-skills/clean-abap",
+ "author": "likweitan",
+ "license": "mit",
+ "repo": "likweitan/abap-skills",
+ "source_url": "https://github.com/likweitan/abap-skills/tree/main/skills/clean-abap",
+ "raw_url": "https://raw.githubusercontent.com/likweitan/abap-skills/main/skills/clean-abap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

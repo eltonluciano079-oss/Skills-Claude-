@@ -1,0 +1,15 @@
+{
+ "id": "a410d0fd-b50a-4450-8368-c9d1393d6f67",
+ "name": "prompt-engineer",
+ "namespace": "@zenobi-us/dotfiles/prompt-engineer",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/data-ai/prompt-engineer",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/data-ai/prompt-engineer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

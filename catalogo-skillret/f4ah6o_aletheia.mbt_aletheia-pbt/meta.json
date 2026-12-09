@@ -1,0 +1,15 @@
+{
+ "id": "1b5165f0-506c-45fe-8e68-7ec87ce1cef2",
+ "name": "aletheia-pbt",
+ "namespace": "@f4ah6o/aletheia.mbt/aletheia-pbt",
+ "author": "f4ah6o",
+ "license": "apache-2.0",
+ "repo": "f4ah6o/aletheia.mbt",
+ "source_url": "https://github.com/f4ah6o/aletheia.mbt/tree/main/.claude-plugin/plugins/aletheia-pbt",
+ "raw_url": "https://raw.githubusercontent.com/f4ah6o/aletheia.mbt/main/.claude-plugin/plugins/aletheia-pbt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

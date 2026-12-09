@@ -1,0 +1,15 @@
+{
+ "id": "c5cbbd0a-5fdc-47d1-a83e-4e24ba191ca1",
+ "name": "verbump",
+ "namespace": "@majiayu000/claude-skill-registry/verbump",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/verbump",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/verbump/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

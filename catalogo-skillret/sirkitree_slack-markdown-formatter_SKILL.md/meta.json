@@ -1,0 +1,15 @@
+{
+ "id": "9dddb299-61e7-41fc-9770-5b247a8f3932",
+ "name": "slack-markdown-formatter",
+ "namespace": "@sirkitree/slack-markdown-formatter/SKILL.md",
+ "author": "sirkitree",
+ "license": "mit",
+ "repo": "sirkitree/slack-markdown-formatter",
+ "source_url": "https://github.com/sirkitree/slack-markdown-formatter/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/sirkitree/slack-markdown-formatter/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "784ba82c-45fc-4ca8-8681-5d9c3d5fc1a0",
+ "name": "task-status-sync",
+ "namespace": "@marcusgoll/Spec-Flow/task-status-sync",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/task-status-sync",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/task-status-sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

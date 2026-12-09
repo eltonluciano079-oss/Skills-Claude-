@@ -1,0 +1,15 @@
+{
+ "id": "775aa956-d16b-4384-b3cc-dda89a2c0ffe",
+ "name": "citrix-pvs",
+ "namespace": "@majiayu000/claude-skill-registry/citrix-pvs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/citrix-pvs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/citrix-pvs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

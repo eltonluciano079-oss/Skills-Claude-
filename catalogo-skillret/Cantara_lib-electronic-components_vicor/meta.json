@@ -1,0 +1,15 @@
+{
+ "id": "e1c92f0b-21f6-40df-b41b-b48c5c0a1dca",
+ "name": "vicor",
+ "namespace": "@Cantara/lib-electronic-components/vicor",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/vicor",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/vicor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3fd067e3-b8a0-4e83-8bb4-3ecb477f08bf",
+ "name": "infrastructure-skill-builder",
+ "namespace": "@jackspace/ClaudeSkillz/infrastructure-skill-builder",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/infrastructure-skill-builder",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/infrastructure-skill-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "devops_infra"
+}

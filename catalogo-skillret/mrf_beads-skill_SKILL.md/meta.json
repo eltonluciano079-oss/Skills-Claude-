@@ -1,0 +1,15 @@
+{
+ "id": "627298c6-cc9c-4451-904e-ce5ccfc213bf",
+ "name": "beads",
+ "namespace": "@mrf/beads-skill/SKILL.md",
+ "author": "mrf",
+ "license": "mit",
+ "repo": "mrf/beads-skill",
+ "source_url": "https://github.com/mrf/beads-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/mrf/beads-skill/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "71163373-81df-4e8f-b928-3f355817d260",
+ "name": "sense",
+ "namespace": "@plurigrid/asi/sense",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/sense",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/sense/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

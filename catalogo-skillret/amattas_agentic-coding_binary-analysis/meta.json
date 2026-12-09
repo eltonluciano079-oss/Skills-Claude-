@@ -1,0 +1,15 @@
+{
+ "id": "3fcff9d1-8549-4b2e-b0a4-fc8adf64886d",
+ "name": "binary-analysis",
+ "namespace": "@amattas/agentic-coding/binary-analysis",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/binary-analysis",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/binary-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

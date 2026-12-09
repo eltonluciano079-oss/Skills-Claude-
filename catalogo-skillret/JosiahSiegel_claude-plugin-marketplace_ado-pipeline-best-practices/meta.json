@@ -1,0 +1,15 @@
+{
+ "id": "299a3d1b-93f8-4381-b333-30a041e2707c",
+ "name": "ado-pipeline-best-practices",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/ado-pipeline-best-practices",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/ado-master/skills/ado-pipeline-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/ado-master/skills/ado-pipeline-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

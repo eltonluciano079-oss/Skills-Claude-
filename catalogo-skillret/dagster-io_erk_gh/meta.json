@@ -1,0 +1,15 @@
+{
+ "id": "bcf124a7-9155-4573-88e4-a0b361acfd59",
+ "name": "gh",
+ "namespace": "@dagster-io/erk/gh",
+ "author": "dagster-io",
+ "license": "mit",
+ "repo": "dagster-io/erk",
+ "source_url": "https://github.com/dagster-io/erk/tree/master/.claude/skills/gh",
+ "raw_url": "https://raw.githubusercontent.com/dagster-io/erk/master/.claude/skills/gh/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

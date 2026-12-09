@@ -1,0 +1,15 @@
+{
+ "id": "f0fc9757-c28c-4746-bcc9-880233804ad6",
+ "name": "epic",
+ "namespace": "@skilluse/skilluse/epic",
+ "author": "skilluse",
+ "license": "mit",
+ "repo": "skilluse/skilluse",
+ "source_url": "https://github.com/skilluse/skilluse/tree/main/.claude/skills/epic",
+ "raw_url": "https://raw.githubusercontent.com/skilluse/skilluse/main/.claude/skills/epic/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

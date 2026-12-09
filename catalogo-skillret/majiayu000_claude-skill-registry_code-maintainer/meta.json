@@ -1,0 +1,15 @@
+{
+ "id": "f54a9ab7-e4d9-4fdc-99ed-2dc503f52c2a",
+ "name": "code-maintainer",
+ "namespace": "@majiayu000/claude-skill-registry/code-maintainer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/code-maintainer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/code-maintainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

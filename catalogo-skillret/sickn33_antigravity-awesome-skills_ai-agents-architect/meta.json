@@ -1,0 +1,15 @@
+{
+ "id": "45f46155-1074-4fc3-8f39-d7a250bd74fe",
+ "name": "ai-agents-architect",
+ "namespace": "@sickn33/antigravity-awesome-skills/ai-agents-architect",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/ai-agents-architect",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/ai-agents-architect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

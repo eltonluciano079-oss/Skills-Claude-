@@ -1,0 +1,15 @@
+{
+ "id": "40a8f4fa-f84b-4c82-be68-e36659d3d85b",
+ "name": "error-recovery",
+ "namespace": "@marcusgoll/Spec-Flow/error-recovery",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/error-recovery",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/error-recovery/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

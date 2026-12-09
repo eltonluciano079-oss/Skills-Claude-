@@ -1,0 +1,15 @@
+{
+ "id": "156c84de-edaa-472c-9022-a10cd0d87ff6",
+ "name": "Context Health Monitor",
+ "namespace": "@toonight/get-shit-done-for-antigravity/context-health-monitor",
+ "author": "toonight",
+ "license": "mit",
+ "repo": "toonight/get-shit-done-for-antigravity",
+ "source_url": "https://github.com/toonight/get-shit-done-for-antigravity/tree/main/.agent/skills/context-health-monitor",
+ "raw_url": "https://raw.githubusercontent.com/toonight/get-shit-done-for-antigravity/main/.agent/skills/context-health-monitor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

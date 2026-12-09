@@ -1,0 +1,15 @@
+{
+ "id": "eb69b9d0-0b00-42e3-b561-5e129abb8275",
+ "name": "zotero-mcp",
+ "namespace": "@kerim/zotero-mcp-skill/SKILL.md",
+ "author": "kerim",
+ "license": "mit",
+ "repo": "kerim/zotero-mcp-skill",
+ "source_url": "https://github.com/kerim/zotero-mcp-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/kerim/zotero-mcp-skill/main/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

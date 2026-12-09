@@ -1,0 +1,15 @@
+{
+ "id": "1cd5e903-9d6f-4159-8ce7-1c22eaef46aa",
+ "name": "security",
+ "namespace": "@SylphxAI/flow/security",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/security",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

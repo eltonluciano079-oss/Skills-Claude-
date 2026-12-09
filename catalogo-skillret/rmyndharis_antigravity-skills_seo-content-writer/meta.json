@@ -1,0 +1,15 @@
+{
+ "id": "d7be09a9-e0c8-4f9e-8885-e217e38f7cff",
+ "name": "seo-content-writer",
+ "namespace": "@rmyndharis/antigravity-skills/seo-content-writer",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/seo-content-writer",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/seo-content-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "458da26a-2b1f-46bc-b527-c708567519ba",
+ "name": "threat-modeling-techniques",
+ "namespace": "@NickCrew/claude-cortex/threat-modeling-techniques",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/threat-modeling-techniques",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/threat-modeling-techniques/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

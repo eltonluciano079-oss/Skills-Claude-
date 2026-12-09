@@ -1,0 +1,15 @@
+{
+ "id": "2b7c7dad-9d92-4e47-9c1e-877faf383529",
+ "name": "sc-improve",
+ "namespace": "@Tony363/SuperClaude/sc-improve",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/sc-improve",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/sc-improve/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

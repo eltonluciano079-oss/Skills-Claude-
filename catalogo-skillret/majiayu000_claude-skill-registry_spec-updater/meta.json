@@ -1,0 +1,15 @@
+{
+ "id": "760b2895-af74-4740-93a7-44d5a5b289a8",
+ "name": "spec-updater",
+ "namespace": "@majiayu000/claude-skill-registry/spec-updater",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/spec-updater",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/spec-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "230bca2d-567e-4ea0-80d4-ea3fd03ffee6",
+ "name": "third-party-integration",
+ "namespace": "@aj-geddes/useful-ai-prompts/third-party-integration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/third-party-integration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/third-party-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

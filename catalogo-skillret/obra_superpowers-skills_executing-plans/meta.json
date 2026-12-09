@@ -1,0 +1,15 @@
+{
+ "id": "cc1bc180-4b17-4953-b39b-9b84e25c5dbc",
+ "name": "Executing Plans",
+ "namespace": "@obra/superpowers-skills/executing-plans",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers-skills",
+ "source_url": "https://github.com/obra/superpowers-skills/tree/main/skills/collaboration/executing-plans",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers-skills/main/skills/collaboration/executing-plans/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

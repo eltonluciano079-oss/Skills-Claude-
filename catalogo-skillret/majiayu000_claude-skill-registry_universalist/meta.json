@@ -1,0 +1,15 @@
+{
+ "id": "1612a84b-9d17-4e56-9b51-ea71910f473b",
+ "name": "universalist",
+ "namespace": "@majiayu000/claude-skill-registry/universalist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/universalist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/universalist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

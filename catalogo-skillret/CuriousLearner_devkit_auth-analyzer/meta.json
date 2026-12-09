@@ -1,0 +1,15 @@
+{
+ "id": "542d3917-d342-42da-8f79-a8653a1dd6e1",
+ "name": "auth-analyzer",
+ "namespace": "@CuriousLearner/devkit/auth-analyzer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/auth-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/auth-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

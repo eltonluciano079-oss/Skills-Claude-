@@ -1,0 +1,15 @@
+{
+ "id": "cfe20d89-0b67-40cd-853a-d258385e1377",
+ "name": "github-repo-management",
+ "namespace": "@d-oit/gemini-search-plugin/github-repo-management",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/gemini-search-plugin",
+ "source_url": "https://github.com/d-oit/gemini-search-plugin/tree/main/.claude/skills/github-repo-management",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/gemini-search-plugin/main/.claude/skills/github-repo-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

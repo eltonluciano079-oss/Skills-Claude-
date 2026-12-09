@@ -1,0 +1,15 @@
+{
+ "id": "56904221-a644-4a71-ba60-2e7ebac978e2",
+ "name": "generating-code-connect",
+ "namespace": "@bitovi/superconnect/generating-code-connect",
+ "author": "bitovi",
+ "license": "mit",
+ "repo": "bitovi/superconnect",
+ "source_url": "https://github.com/bitovi/superconnect/tree/main/skill/generating-code-connect",
+ "raw_url": "https://raw.githubusercontent.com/bitovi/superconnect/main/skill/generating-code-connect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

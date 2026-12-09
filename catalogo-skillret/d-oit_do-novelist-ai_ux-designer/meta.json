@@ -1,0 +1,15 @@
+{
+ "id": "83b04dc8-876f-41c9-ae6f-067f84a6b219",
+ "name": "ux-designer",
+ "namespace": "@d-oit/do-novelist-ai/ux-designer",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/do-novelist-ai",
+ "source_url": "https://github.com/d-oit/do-novelist-ai/tree/main/.claude/skills/ux-designer",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/do-novelist-ai/main/.claude/skills/ux-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

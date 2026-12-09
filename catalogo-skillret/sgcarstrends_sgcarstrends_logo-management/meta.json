@@ -1,0 +1,15 @@
+{
+ "id": "e3bc0513-5b8f-4e9c-87da-3909731df3ed",
+ "name": "logo-management",
+ "namespace": "@sgcarstrends/sgcarstrends/logo-management",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/logo-management",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/logo-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

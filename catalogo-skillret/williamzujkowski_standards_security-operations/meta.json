@@ -1,0 +1,15 @@
+{
+ "id": "7f5bd33a-be4e-4fe6-ad28-da401f26ca2c",
+ "name": "security-operations",
+ "namespace": "@williamzujkowski/standards/security-operations",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/security/security-operations",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/security/security-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "orchestrate",
+ "primary_object": "security",
+ "domain": "security"
+}

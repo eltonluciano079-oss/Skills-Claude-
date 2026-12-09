@@ -1,0 +1,15 @@
+{
+ "id": "3925ea66-f6d6-439d-abf0-c04cb732ca0a",
+ "name": "tune-system",
+ "namespace": "@southgateai/theunfinishablemap/tune-system",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/tune-system",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/tune-system/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

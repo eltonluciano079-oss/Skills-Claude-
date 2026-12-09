@@ -1,0 +1,15 @@
+{
+ "id": "50b35ce2-f4ff-48ec-b5f6-e3becbc138db",
+ "name": "repairpal",
+ "namespace": "@majiayu000/claude-skill-registry/repairpal",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/repairpal",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/repairpal/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

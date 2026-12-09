@@ -1,0 +1,15 @@
+{
+ "id": "fd58fe9c-a913-498a-8e39-327e5e795040",
+ "name": "browser-pilot",
+ "namespace": "@majiayu000/claude-skill-registry/browser-pilot",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/browser-pilot",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/browser-pilot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

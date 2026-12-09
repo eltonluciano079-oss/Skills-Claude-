@@ -1,0 +1,15 @@
+{
+ "id": "863a89ce-220e-454b-9e88-12a5963c0ca6",
+ "name": "Python Pyupgrade Syntax Modernizer",
+ "namespace": "@FlexNetOS/ripple-env/python-pyupgrade-tool",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/python-pyupgrade-tool",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/python-pyupgrade-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

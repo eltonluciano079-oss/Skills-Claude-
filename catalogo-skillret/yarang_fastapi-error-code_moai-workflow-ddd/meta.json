@@ -1,0 +1,15 @@
+{
+ "id": "ca203e80-7518-4941-bea9-79b873dff86a",
+ "name": "moai-workflow-ddd",
+ "namespace": "@yarang/fastapi-error-code/moai-workflow-ddd",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-workflow-ddd",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-workflow-ddd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

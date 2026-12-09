@@ -1,0 +1,15 @@
+{
+ "id": "5c7d30bb-8d64-45e3-a714-83c72581b882",
+ "name": "prompt-optimizer",
+ "namespace": "@joaocarlos/prompt-optimizer-skill/skill",
+ "author": "joaocarlos",
+ "license": "mit",
+ "repo": "joaocarlos/prompt-optimizer-skill",
+ "source_url": "https://github.com/joaocarlos/prompt-optimizer-skill/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/joaocarlos/prompt-optimizer-skill/main/skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

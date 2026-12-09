@@ -1,0 +1,15 @@
+{
+ "id": "54ec4d06-3e4f-4144-bc40-14b541a3a22f",
+ "name": "universal-captp-derivation",
+ "namespace": "@plurigrid/asi/universal-captp-derivation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/universal-captp-derivation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/universal-captp-derivation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

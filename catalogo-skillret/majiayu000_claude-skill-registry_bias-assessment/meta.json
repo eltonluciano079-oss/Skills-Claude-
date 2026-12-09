@@ -1,0 +1,15 @@
+{
+ "id": "eaa69f8c-1ddf-4338-8037-1df2164293c0",
+ "name": "bias-assessment",
+ "namespace": "@majiayu000/claude-skill-registry/bias-assessment",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/bias-assessment",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/bias-assessment/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

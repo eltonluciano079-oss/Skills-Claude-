@@ -1,0 +1,15 @@
+{
+ "id": "31be50eb-c6ee-449a-9c9a-0cda3ed93966",
+ "name": "linkedin-post",
+ "namespace": "@different-ai/agent-bank/linkedin-post",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/linkedin-post",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/linkedin-post/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

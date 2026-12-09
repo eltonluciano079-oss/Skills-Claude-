@@ -1,0 +1,15 @@
+{
+ "id": "8a326bb4-bbbf-47bc-83fd-930ef6781bd8",
+ "name": "escape-room-balance-engineer",
+ "namespace": "@majiayu000/claude-skill-registry/escape-room-balance-engineer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/escape-room-balance-engineer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/escape-room-balance-engineer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "product_design"
+}

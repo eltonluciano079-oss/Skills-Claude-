@@ -1,0 +1,15 @@
+{
+ "id": "22628ea4-c8f4-434e-bf8f-3a6a2bbe953f",
+ "name": "openai-whisper-api",
+ "namespace": "@clawdbot/clawdbot/openai-whisper-api",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/openai-whisper-api",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/openai-whisper-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

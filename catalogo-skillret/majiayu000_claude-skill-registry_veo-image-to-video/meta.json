@@ -1,0 +1,15 @@
+{
+ "id": "36a097a4-a0dc-42a6-b4b0-47bc89bc3ab6",
+ "name": "veo-image-to-video",
+ "namespace": "@majiayu000/claude-skill-registry/veo-image-to-video",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/veo-image-to-video",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/veo-image-to-video/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

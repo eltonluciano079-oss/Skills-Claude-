@@ -1,0 +1,15 @@
+{
+ "id": "ee8bbe61-a7a8-4558-994d-989e7d5462b9",
+ "name": "tradeblocks-health-check",
+ "namespace": "@davidromeo/tradeblocks/tradeblocks-health-check",
+ "author": "davidromeo",
+ "license": "mit",
+ "repo": "davidromeo/tradeblocks",
+ "source_url": "https://github.com/davidromeo/tradeblocks/tree/master/packages/agent-skills/tradeblocks-health-check",
+ "raw_url": "https://raw.githubusercontent.com/davidromeo/tradeblocks/master/packages/agent-skills/tradeblocks-health-check/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

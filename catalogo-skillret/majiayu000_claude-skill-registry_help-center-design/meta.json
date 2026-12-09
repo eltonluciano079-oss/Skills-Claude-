@@ -1,0 +1,15 @@
+{
+ "id": "e4de621e-8f80-4aee-bf29-ac5e5b593b04",
+ "name": "help-center-design",
+ "namespace": "@majiayu000/claude-skill-registry/help-center-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/help-center-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/help-center-design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

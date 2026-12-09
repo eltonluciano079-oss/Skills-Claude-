@@ -1,0 +1,15 @@
+{
+ "id": "baa82d89-9357-49a2-8593-cf50443139a1",
+ "name": "testing-strategy-builder",
+ "namespace": "@ArieGoldkin/ai-agent-hub/testing-strategy-builder",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/testing-strategy-builder",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/testing-strategy-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

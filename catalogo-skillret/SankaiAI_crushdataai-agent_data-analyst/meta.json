@@ -1,0 +1,15 @@
+{
+ "id": "291e4ead-ac61-4506-af31-5220bf1f0274",
+ "name": "data-analyst",
+ "namespace": "@SankaiAI/crushdataai-agent/data-analyst",
+ "author": "SankaiAI",
+ "license": "apache-2.0",
+ "repo": "SankaiAI/crushdataai-agent",
+ "source_url": "https://github.com/SankaiAI/crushdataai-agent/tree/main/.claude/skills/data-analyst",
+ "raw_url": "https://raw.githubusercontent.com/SankaiAI/crushdataai-agent/main/.claude/skills/data-analyst/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

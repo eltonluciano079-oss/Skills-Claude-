@@ -1,0 +1,15 @@
+{
+ "id": "de6aad9c-cdcf-42c6-9cd6-120fade351de",
+ "name": "synalinks",
+ "namespace": "@SynaLinks/synalinks-skills/synalinks",
+ "author": "SynaLinks",
+ "license": "apache-2.0",
+ "repo": "SynaLinks/synalinks-skills",
+ "source_url": "https://github.com/SynaLinks/synalinks-skills/tree/main/synalinks",
+ "raw_url": "https://raw.githubusercontent.com/SynaLinks/synalinks-skills/main/synalinks/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

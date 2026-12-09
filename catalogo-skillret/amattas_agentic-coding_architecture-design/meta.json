@@ -1,0 +1,15 @@
+{
+ "id": "d8a7f3dc-514c-4b4d-9f47-5fafb6a69299",
+ "name": "architecture-design",
+ "namespace": "@amattas/agentic-coding/architecture-design",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/architecture-design",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/architecture-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

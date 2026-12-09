@@ -1,0 +1,15 @@
+{
+ "id": "214e69f9-a7ac-4d51-8164-ac0050c6d87a",
+ "name": "drone-inspection-specialist",
+ "namespace": "@erichowens/some_claude_skills/drone-inspection-specialist",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/drone-inspection-specialist",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/drone-inspection-specialist/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

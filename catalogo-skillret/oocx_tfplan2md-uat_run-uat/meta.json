@@ -1,0 +1,15 @@
+{
+ "id": "04adf077-7597-47e6-9a37-23d1e3f36b9a",
+ "name": "run-uat",
+ "namespace": "@oocx/tfplan2md-uat/run-uat",
+ "author": "oocx",
+ "license": "mit",
+ "repo": "oocx/tfplan2md-uat",
+ "source_url": "https://github.com/oocx/tfplan2md-uat/tree/uat/workflow-uat-automation-uat-20251227080443/.github/skills/run-uat",
+ "raw_url": "https://raw.githubusercontent.com/oocx/tfplan2md-uat/uat/workflow-uat-automation-uat-20251227080443/.github/skills/run-uat/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

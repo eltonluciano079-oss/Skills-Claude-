@@ -1,0 +1,15 @@
+{
+ "id": "9b2dfefa-7374-4d9f-8051-4d9e8f2104b3",
+ "name": "azd-aca-deploy",
+ "namespace": "@naoki1213mj/my-template/azd-aca-deploy",
+ "author": "naoki1213mj",
+ "license": "mit",
+ "repo": "naoki1213mj/my-template",
+ "source_url": "https://github.com/naoki1213mj/my-template/tree/main/.github/skills/azd-aca-deploy",
+ "raw_url": "https://raw.githubusercontent.com/naoki1213mj/my-template/main/.github/skills/azd-aca-deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

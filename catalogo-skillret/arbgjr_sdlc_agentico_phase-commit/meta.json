@@ -1,0 +1,15 @@
+{
+ "id": "81e05e2f-384e-45e3-bb68-09332a706f64",
+ "name": "phase-commit",
+ "namespace": "@arbgjr/sdlc_agentico/phase-commit",
+ "author": "arbgjr",
+ "license": "mit",
+ "repo": "arbgjr/sdlc_agentico",
+ "source_url": "https://github.com/arbgjr/sdlc_agentico/tree/main/.claude/skills/phase-commit",
+ "raw_url": "https://raw.githubusercontent.com/arbgjr/sdlc_agentico/main/.claude/skills/phase-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

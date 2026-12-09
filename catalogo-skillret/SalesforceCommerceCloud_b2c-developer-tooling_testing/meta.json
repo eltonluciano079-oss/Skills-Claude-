@@ -1,0 +1,15 @@
+{
+ "id": "0683c173-4bd0-4650-a2bb-b6e9525c4105",
+ "name": "testing",
+ "namespace": "@SalesforceCommerceCloud/b2c-developer-tooling/testing",
+ "author": "SalesforceCommerceCloud",
+ "license": "apache-2.0",
+ "repo": "SalesforceCommerceCloud/b2c-developer-tooling",
+ "source_url": "https://github.com/SalesforceCommerceCloud/b2c-developer-tooling/tree/main/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/SalesforceCommerceCloud/b2c-developer-tooling/main/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

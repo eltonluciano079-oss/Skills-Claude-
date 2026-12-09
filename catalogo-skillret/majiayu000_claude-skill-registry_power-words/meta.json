@@ -1,0 +1,15 @@
+{
+ "id": "95751129-27dc-4250-a389-916aea7d5f30",
+ "name": "power-words",
+ "namespace": "@majiayu000/claude-skill-registry/power-words",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/power-words",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/power-words/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

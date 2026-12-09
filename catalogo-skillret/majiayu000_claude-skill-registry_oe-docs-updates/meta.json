@@ -1,0 +1,15 @@
+{
+ "id": "45df55d6-a66c-4450-affa-38b0acfe5e6b",
+ "name": "oe-docs-updates",
+ "namespace": "@majiayu000/claude-skill-registry/oe-docs-updates",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/oe-docs-updates",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/oe-docs-updates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

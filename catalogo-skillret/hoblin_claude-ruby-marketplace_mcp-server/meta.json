@@ -1,0 +1,15 @@
+{
+ "id": "fdbe7f02-84c0-45fc-84fd-e450e831a849",
+ "name": "MCP Server (Ruby)",
+ "namespace": "@hoblin/claude-ruby-marketplace/mcp-server",
+ "author": "hoblin",
+ "license": "mit",
+ "repo": "hoblin/claude-ruby-marketplace",
+ "source_url": "https://github.com/hoblin/claude-ruby-marketplace/tree/main/plugins/mcp/skills/mcp-server",
+ "raw_url": "https://raw.githubusercontent.com/hoblin/claude-ruby-marketplace/main/plugins/mcp/skills/mcp-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

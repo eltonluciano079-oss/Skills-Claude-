@@ -1,0 +1,15 @@
+{
+ "id": "709b328d-cfd3-41e9-adcc-974f7203bad6",
+ "name": "finish-issue",
+ "namespace": "@majiayu000/claude-skill-registry/finish-issue",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/finish-issue",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/finish-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

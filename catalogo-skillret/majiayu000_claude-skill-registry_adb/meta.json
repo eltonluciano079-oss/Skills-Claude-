@@ -1,0 +1,15 @@
+{
+ "id": "e9ac2fec-9f44-46f4-9ce2-822b54a58a9a",
+ "name": "adb",
+ "namespace": "@majiayu000/claude-skill-registry/adb",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/adb",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/adb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "59a30fbd-8b58-4dcc-8e71-aae4921f7565",
+ "name": "fine-tuning-expert",
+ "namespace": "@Jeffallan/claude-skills/fine-tuning-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/fine-tuning-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/fine-tuning-expert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

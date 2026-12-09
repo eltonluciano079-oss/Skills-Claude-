@@ -1,0 +1,15 @@
+{
+ "id": "b9f7974e-a9ee-42dc-b7f1-a4ee74da3f83",
+ "name": "finding-arbitrage-opportunities",
+ "namespace": "@majiayu000/claude-skill-registry/finding-arbitrage-opportunities",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/finding-arbitrage-opportunities",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/finding-arbitrage-opportunities/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

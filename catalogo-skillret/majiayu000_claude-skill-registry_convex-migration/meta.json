@@ -1,0 +1,15 @@
+{
+ "id": "60654da9-e6f3-4396-b86f-5654b130fc76",
+ "name": "convex-migration",
+ "namespace": "@majiayu000/claude-skill-registry/convex-migration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convex-migration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convex-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

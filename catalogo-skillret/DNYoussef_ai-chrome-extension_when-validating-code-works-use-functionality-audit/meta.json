@@ -1,0 +1,15 @@
+{
+ "id": "1bbc1c0d-6db7-46c8-8d11-6d4b5dc9ad4f",
+ "name": "when-validating-code-works-use-functionality-audit",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-validating-code-works-use-functionality-audit",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/testing-quality/when-validating-code-works-use-functionality-audit",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/testing-quality/when-validating-code-works-use-functionality-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

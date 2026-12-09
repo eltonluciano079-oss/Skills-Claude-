@@ -1,0 +1,15 @@
+{
+ "id": "7ef46b76-bd2e-421d-bede-010ab316f1f0",
+ "name": "obsidian-manager",
+ "namespace": "@majiayu000/claude-skill-registry/obsidian-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/obsidian-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/obsidian-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

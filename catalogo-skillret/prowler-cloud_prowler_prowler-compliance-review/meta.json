@@ -1,0 +1,15 @@
+{
+ "id": "44aff2c9-50dd-48a4-8dcb-62f15ade1b95",
+ "name": "prowler-compliance-review",
+ "namespace": "@prowler-cloud/prowler/prowler-compliance-review",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/prowler-compliance-review",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/prowler-compliance-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

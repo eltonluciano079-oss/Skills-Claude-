@@ -1,0 +1,15 @@
+{
+ "id": "c250adb8-3bcd-400f-8f91-36405c4cbd57",
+ "name": "worktree-user",
+ "namespace": "@graphlessdb/graphlessdb/worktree-user",
+ "author": "graphlessdb",
+ "license": "mit",
+ "repo": "graphlessdb/graphlessdb",
+ "source_url": "https://github.com/graphlessdb/graphlessdb/tree/main/.claude/skills/worktree-user",
+ "raw_url": "https://raw.githubusercontent.com/graphlessdb/graphlessdb/main/.claude/skills/worktree-user/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

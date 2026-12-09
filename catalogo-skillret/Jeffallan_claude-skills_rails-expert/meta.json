@@ -1,0 +1,15 @@
+{
+ "id": "03ff4efc-2706-42d3-98dc-c60327add493",
+ "name": "rails-expert",
+ "namespace": "@Jeffallan/claude-skills/rails-expert",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/rails-expert",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/rails-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "56c46629-2c95-485f-b23e-a27a69357630",
+ "name": "data-products",
+ "namespace": "@vivekgana/databricks-platform-marketplace/data-products",
+ "author": "vivekgana",
+ "license": "mit",
+ "repo": "vivekgana/databricks-platform-marketplace",
+ "source_url": "https://github.com/vivekgana/databricks-platform-marketplace/tree/first_commit/plugins/databricks-engineering/skills/data-products",
+ "raw_url": "https://raw.githubusercontent.com/vivekgana/databricks-platform-marketplace/first_commit/plugins/databricks-engineering/skills/data-products/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

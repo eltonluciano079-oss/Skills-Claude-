@@ -1,0 +1,15 @@
+{
+ "id": "d879a560-aa7d-4ddc-89bb-8a1c587b9e40",
+ "name": "component-tester",
+ "namespace": "@chaorenex1/coding-workflow/component-tester",
+ "author": "chaorenex1",
+ "license": "mit",
+ "repo": "chaorenex1/coding-workflow",
+ "source_url": "https://github.com/chaorenex1/coding-workflow/tree/main/skills/component-tester",
+ "raw_url": "https://raw.githubusercontent.com/chaorenex1/coding-workflow/main/skills/component-tester/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "testing_qa"
+}

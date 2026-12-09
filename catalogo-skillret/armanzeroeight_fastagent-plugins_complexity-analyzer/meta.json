@@ -1,0 +1,15 @@
+{
+ "id": "a44634b4-c2fb-4434-9d64-1cba5c71f91f",
+ "name": "complexity-analyzer",
+ "namespace": "@armanzeroeight/fastagent-plugins/complexity-analyzer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/code-quality-toolkit/skills/complexity-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/code-quality-toolkit/skills/complexity-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

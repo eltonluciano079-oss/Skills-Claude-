@@ -1,0 +1,15 @@
+{
+ "id": "62d98f51-1c59-4f3d-bd40-9752b61c73ca",
+ "name": "Global Commenting",
+ "namespace": "@coreyja/coreyja.com/global-commenting",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/global-commenting",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/global-commenting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

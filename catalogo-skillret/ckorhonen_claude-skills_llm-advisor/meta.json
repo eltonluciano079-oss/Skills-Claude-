@@ -1,0 +1,15 @@
+{
+ "id": "2d6ff956-03ff-4302-a588-1ecad7ae2409",
+ "name": "llm-advisor",
+ "namespace": "@ckorhonen/claude-skills/llm-advisor",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/llm-advisor",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/llm-advisor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c44bdcb7-d6e1-441b-b743-a357fc34a98b",
+ "name": "seo-visibility-expert",
+ "namespace": "@erichowens/some_claude_skills/seo-visibility-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/seo-visibility-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/seo-visibility-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

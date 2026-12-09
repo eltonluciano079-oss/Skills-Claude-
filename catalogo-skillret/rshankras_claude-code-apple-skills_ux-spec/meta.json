@@ -1,0 +1,15 @@
+{
+ "id": "6e35547c-1f09-42b0-9f9e-19f8d9710e2d",
+ "name": "ux-spec",
+ "namespace": "@rshankras/claude-code-apple-skills/ux-spec",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/product/ux-spec",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/product/ux-spec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

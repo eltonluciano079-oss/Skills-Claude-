@@ -1,0 +1,15 @@
+{
+ "id": "1c8b1f42-3fa9-420b-bd85-765402668a4c",
+ "name": "databricks-apps-cookie-auth",
+ "namespace": "@hurtener/penguiflow/databricks-apps-cookie-auth",
+ "author": "hurtener",
+ "license": "mit",
+ "repo": "hurtener/penguiflow",
+ "source_url": "https://github.com/hurtener/penguiflow/tree/main/.claude/skills/databricks-apps-cookie-auth",
+ "raw_url": "https://raw.githubusercontent.com/hurtener/penguiflow/main/.claude/skills/databricks-apps-cookie-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

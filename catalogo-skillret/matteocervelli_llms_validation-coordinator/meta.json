@@ -1,0 +1,15 @@
+{
+ "id": "2e98a018-cd53-4e6a-8dbf-380115af6eea",
+ "name": "validation-coordinator",
+ "namespace": "@matteocervelli/llms/validation-coordinator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/validation-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/validation-coordinator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

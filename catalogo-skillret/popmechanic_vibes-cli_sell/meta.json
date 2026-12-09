@@ -1,0 +1,15 @@
+{
+ "id": "5edcff3e-8e22-4e64-9c4e-a5f72e52b599",
+ "name": "sell",
+ "namespace": "@popmechanic/vibes-cli/sell",
+ "author": "popmechanic",
+ "license": "mit",
+ "repo": "popmechanic/vibes-cli",
+ "source_url": "https://github.com/popmechanic/vibes-cli/tree/main/skills/sell",
+ "raw_url": "https://raw.githubusercontent.com/popmechanic/vibes-cli/main/skills/sell/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

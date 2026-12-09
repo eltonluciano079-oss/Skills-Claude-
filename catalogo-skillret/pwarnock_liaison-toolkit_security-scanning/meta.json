@@ -1,0 +1,15 @@
+{
+ "id": "e0ccdd10-a565-4538-9120-9e1986ad89f9",
+ "name": "security-scanning",
+ "namespace": "@pwarnock/liaison-toolkit/security-scanning",
+ "author": "pwarnock",
+ "license": "mit",
+ "repo": "pwarnock/liaison-toolkit",
+ "source_url": "https://github.com/pwarnock/liaison-toolkit/tree/main/.skills/security-scanning",
+ "raw_url": "https://raw.githubusercontent.com/pwarnock/liaison-toolkit/main/.skills/security-scanning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

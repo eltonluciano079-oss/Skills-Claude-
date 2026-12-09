@@ -1,0 +1,15 @@
+{
+ "id": "37150c86-bfa7-47b7-8c32-45276f6b7346",
+ "name": "document-conversion",
+ "namespace": "@Harryoung/efka/document-conversion",
+ "author": "Harryoung",
+ "license": "apache-2.0",
+ "repo": "Harryoung/efka",
+ "source_url": "https://github.com/Harryoung/efka/tree/main/skills/document-conversion",
+ "raw_url": "https://raw.githubusercontent.com/Harryoung/efka/main/skills/document-conversion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

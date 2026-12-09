@@ -1,0 +1,15 @@
+{
+ "id": "62aeda09-5128-48e4-a28b-e76db530e877",
+ "name": "react-component-generator",
+ "namespace": "@staruhub/ClaudeSkills/react-component-generator",
+ "author": "staruhub",
+ "license": "mit",
+ "repo": "staruhub/ClaudeSkills",
+ "source_url": "https://github.com/staruhub/ClaudeSkills/tree/main/skills/react-component-generator",
+ "raw_url": "https://raw.githubusercontent.com/staruhub/ClaudeSkills/main/skills/react-component-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

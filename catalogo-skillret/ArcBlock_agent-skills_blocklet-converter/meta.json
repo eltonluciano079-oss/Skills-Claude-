@@ -1,0 +1,15 @@
+{
+ "id": "e3467ae1-0b98-45eb-93af-b669204950b3",
+ "name": "blocklet-converter",
+ "namespace": "@ArcBlock/agent-skills/blocklet-converter",
+ "author": "ArcBlock",
+ "license": "mit",
+ "repo": "ArcBlock/agent-skills",
+ "source_url": "https://github.com/ArcBlock/agent-skills/tree/main/plugins/blocklet/skills/blocklet-converter",
+ "raw_url": "https://raw.githubusercontent.com/ArcBlock/agent-skills/main/plugins/blocklet/skills/blocklet-converter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

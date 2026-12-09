@@ -1,0 +1,15 @@
+{
+ "id": "2d4440f9-f3eb-4582-9ecb-ec86c9b09d70",
+ "name": "Security Auditing",
+ "namespace": "@jeanluciano/quaestor/security-auditing",
+ "author": "jeanluciano",
+ "license": "mit",
+ "repo": "jeanluciano/quaestor",
+ "source_url": "https://github.com/jeanluciano/quaestor/tree/main/src/quaestor/skills/security-auditing",
+ "raw_url": "https://raw.githubusercontent.com/jeanluciano/quaestor/main/src/quaestor/skills/security-auditing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cb3f2bba-9dce-49ba-92fe-80cdc376be05",
+ "name": "security-review",
+ "namespace": "@Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/security-review",
+ "author": "Rene-Kuhm",
+ "license": "mit",
+ "repo": "Rene-Kuhm/opencode-ohmyopencode-claude-configuracion",
+ "source_url": "https://github.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/tree/main/skills/security-review",
+ "raw_url": "https://raw.githubusercontent.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/main/skills/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f128cd2f-48df-43de-9c79-badd7508809c",
+ "name": "code-assist",
+ "namespace": "@brazil-bench/pourpoise/code-assist",
+ "author": "brazil-bench",
+ "license": "apache-2.0",
+ "repo": "brazil-bench/pourpoise",
+ "source_url": "https://github.com/brazil-bench/pourpoise/tree/main/skills/code-assist",
+ "raw_url": "https://raw.githubusercontent.com/brazil-bench/pourpoise/main/skills/code-assist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

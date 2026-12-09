@@ -1,0 +1,15 @@
+{
+ "id": "075be9c3-1ded-43d9-aaf4-742dbd08d8e2",
+ "name": "Async Feedback Loop",
+ "namespace": "@Sounder25/Google-Antigravity-Skills-Library/10_async_feedback",
+ "author": "Sounder25",
+ "license": "apache-2.0",
+ "repo": "Sounder25/Google-Antigravity-Skills-Library",
+ "source_url": "https://github.com/Sounder25/Google-Antigravity-Skills-Library/tree/main/10_async_feedback",
+ "raw_url": "https://raw.githubusercontent.com/Sounder25/Google-Antigravity-Skills-Library/main/10_async_feedback/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

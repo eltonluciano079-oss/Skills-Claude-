@@ -1,0 +1,15 @@
+{
+ "id": "14964f52-0242-43f4-8c03-fd3a2df68ebe",
+ "name": "leetcode-teacher",
+ "namespace": "@jamesrochabrun/skills/leetcode-teacher",
+ "author": "jamesrochabrun",
+ "license": "mit",
+ "repo": "jamesrochabrun/skills",
+ "source_url": "https://github.com/jamesrochabrun/skills/tree/main/skills/leetcode-teacher",
+ "raw_url": "https://raw.githubusercontent.com/jamesrochabrun/skills/main/skills/leetcode-teacher/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

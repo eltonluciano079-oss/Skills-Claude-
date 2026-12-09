@@ -1,0 +1,15 @@
+{
+ "id": "adfdfa46-18c5-4dd8-9e86-f3352a73551a",
+ "name": "php",
+ "namespace": "@majiayu000/claude-skill-registry/php",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/php",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/php/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

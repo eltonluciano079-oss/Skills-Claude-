@@ -1,0 +1,15 @@
+{
+ "id": "c0c3713d-1e69-4f9d-9add-dd18dd43385a",
+ "name": "exercise-builder",
+ "namespace": "@SquizAI/AI_bootcamp/exercise-builder",
+ "author": "SquizAI",
+ "license": "mit",
+ "repo": "SquizAI/AI_bootcamp",
+ "source_url": "https://github.com/SquizAI/AI_bootcamp/tree/main/.claude/skills/exercise-builder",
+ "raw_url": "https://raw.githubusercontent.com/SquizAI/AI_bootcamp/main/.claude/skills/exercise-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

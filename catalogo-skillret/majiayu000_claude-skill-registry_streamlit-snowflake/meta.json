@@ -1,0 +1,15 @@
+{
+ "id": "06faaf58-5560-4cae-9413-3749d37f5de5",
+ "name": "streamlit-snowflake",
+ "namespace": "@majiayu000/claude-skill-registry/streamlit-snowflake",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/streamlit-snowflake",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/streamlit-snowflake/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

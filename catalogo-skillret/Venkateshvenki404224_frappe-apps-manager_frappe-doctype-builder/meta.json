@@ -1,0 +1,15 @@
+{
+ "id": "a2b5721e-83be-4047-a6e5-6b4a60a6cce0",
+ "name": "frappe-doctype-builder",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-doctype-builder",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-doctype-builder",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-doctype-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

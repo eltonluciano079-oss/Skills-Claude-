@@ -1,0 +1,15 @@
+{
+ "id": "daa7e144-7dae-4aeb-9cd1-389b821d548f",
+ "name": "subagent-driven-development",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/subagent-driven-development",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/subagent-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/subagent-driven-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

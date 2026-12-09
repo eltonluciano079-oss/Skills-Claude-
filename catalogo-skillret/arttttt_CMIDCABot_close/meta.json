@@ -1,0 +1,15 @@
+{
+ "id": "325b87cb-b761-4622-959d-c3009547a2da",
+ "name": "close",
+ "namespace": "@arttttt/CMIDCABot/close",
+ "author": "arttttt",
+ "license": "apache-2.0",
+ "repo": "arttttt/CMIDCABot",
+ "source_url": "https://github.com/arttttt/CMIDCABot/tree/main/.codex/skills/close",
+ "raw_url": "https://raw.githubusercontent.com/arttttt/CMIDCABot/main/.codex/skills/close/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

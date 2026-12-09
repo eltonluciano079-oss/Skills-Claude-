@@ -1,0 +1,15 @@
+{
+ "id": "7f7661b8-ec74-484c-a108-a9810aae3a05",
+ "name": "pr-description-writer",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/pr-description-writer",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/pr-description-writer/skills/pr-description-writer",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/pr-description-writer/skills/pr-description-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

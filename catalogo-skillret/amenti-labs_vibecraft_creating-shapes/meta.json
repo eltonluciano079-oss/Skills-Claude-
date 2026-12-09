@@ -1,0 +1,15 @@
+{
+ "id": "2681c9df-3248-474e-871b-d605bd947f12",
+ "name": "creating-shapes",
+ "namespace": "@amenti-labs/vibecraft/creating-shapes",
+ "author": "amenti-labs",
+ "license": "mit",
+ "repo": "amenti-labs/vibecraft",
+ "source_url": "https://github.com/amenti-labs/vibecraft/tree/main/agent/.claude/skills/creating-shapes",
+ "raw_url": "https://raw.githubusercontent.com/amenti-labs/vibecraft/main/agent/.claude/skills/creating-shapes/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

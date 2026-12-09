@@ -1,0 +1,15 @@
+{
+ "id": "b85b2871-ffb4-4f0d-8b46-42fbf1784e39",
+ "name": "chronicle-remote-summarizer",
+ "namespace": "@ChandlerHardy/chronicle/chronicle-remote-summarizer",
+ "author": "ChandlerHardy",
+ "license": "mit",
+ "repo": "ChandlerHardy/chronicle",
+ "source_url": "https://github.com/ChandlerHardy/chronicle/tree/main/chronicle-skills/chronicle-remote-summarizer",
+ "raw_url": "https://raw.githubusercontent.com/ChandlerHardy/chronicle/main/chronicle-skills/chronicle-remote-summarizer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

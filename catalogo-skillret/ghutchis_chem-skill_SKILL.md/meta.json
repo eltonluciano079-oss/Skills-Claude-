@@ -1,0 +1,15 @@
+{
+ "id": "a72483e0-76ff-4806-863e-086590442001",
+ "name": "chem-vis",
+ "namespace": "@ghutchis/chem-skill/SKILL.md",
+ "author": "ghutchis",
+ "license": "mit",
+ "repo": "ghutchis/chem-skill",
+ "source_url": "https://github.com/ghutchis/chem-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/ghutchis/chem-skill/main/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

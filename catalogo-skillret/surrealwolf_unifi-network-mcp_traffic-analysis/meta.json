@@ -1,0 +1,15 @@
+{
+ "id": "c5ee3df5-c1e8-4dfb-b354-7677ef9f206f",
+ "name": "traffic-analysis",
+ "namespace": "@surrealwolf/unifi-network-mcp/traffic-analysis",
+ "author": "surrealwolf",
+ "license": "mit",
+ "repo": "surrealwolf/unifi-network-mcp",
+ "source_url": "https://github.com/surrealwolf/unifi-network-mcp/tree/main/.github/skills/traffic-analysis",
+ "raw_url": "https://raw.githubusercontent.com/surrealwolf/unifi-network-mcp/main/.github/skills/traffic-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

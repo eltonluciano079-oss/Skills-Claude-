@@ -1,0 +1,15 @@
+{
+ "id": "babdc557-e70a-4693-931e-210af783437b",
+ "name": "sync-docs",
+ "namespace": "@washanhanzi/connectrpc-axum/sync-docs",
+ "author": "washanhanzi",
+ "license": "mit",
+ "repo": "washanhanzi/connectrpc-axum",
+ "source_url": "https://github.com/washanhanzi/connectrpc-axum/tree/main/.claude/skills/sync-docs",
+ "raw_url": "https://raw.githubusercontent.com/washanhanzi/connectrpc-axum/main/.claude/skills/sync-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "121dd3b8-a7af-4433-a86c-868d78bcdf0b",
+ "name": "matrix-optimizer",
+ "namespace": "@armanzeroeight/fastagent-plugins/matrix-optimizer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/github-actions-toolkit/skills/matrix-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/github-actions-toolkit/skills/matrix-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

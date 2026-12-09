@@ -1,0 +1,15 @@
+{
+ "id": "821d89e1-0582-44df-8c7a-cecab77b14f1",
+ "name": "repomix-safe-mixer",
+ "namespace": "@daymade/claude-code-skills/repomix-safe-mixer",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/repomix-safe-mixer",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/repomix-safe-mixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

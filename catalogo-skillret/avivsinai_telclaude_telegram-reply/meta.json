@@ -1,0 +1,15 @@
+{
+ "id": "fbb309b4-8392-452f-8351-f36304e2da6d",
+ "name": "telegram-reply",
+ "namespace": "@avivsinai/telclaude/telegram-reply",
+ "author": "avivsinai",
+ "license": "mit",
+ "repo": "avivsinai/telclaude",
+ "source_url": "https://github.com/avivsinai/telclaude/tree/main/.claude/skills/telegram-reply",
+ "raw_url": "https://raw.githubusercontent.com/avivsinai/telclaude/main/.claude/skills/telegram-reply/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

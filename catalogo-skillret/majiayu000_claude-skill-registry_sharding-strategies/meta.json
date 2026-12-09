@@ -1,0 +1,15 @@
+{
+ "id": "96a688ba-da90-4a6d-8709-73e8c0c2bec4",
+ "name": "sharding-strategies",
+ "namespace": "@majiayu000/claude-skill-registry/sharding-strategies",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sharding-strategies",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sharding-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

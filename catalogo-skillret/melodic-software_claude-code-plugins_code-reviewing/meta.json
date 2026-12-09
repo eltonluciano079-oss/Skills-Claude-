@@ -1,0 +1,15 @@
+{
+ "id": "e8ebb90d-a214-4f8c-a7be-b8f329891740",
+ "name": "code-reviewing",
+ "namespace": "@melodic-software/claude-code-plugins/code-reviewing",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/code-quality/skills/code-reviewing",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/code-quality/skills/code-reviewing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

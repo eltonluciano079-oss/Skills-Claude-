@@ -1,0 +1,15 @@
+{
+ "id": "6d960ce2-f534-4018-99ee-faf23631615c",
+ "name": "brutal-honesty-review",
+ "namespace": "@proffesor-for-testing/agentic-qe/brutal-honesty-review",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/brutal-honesty-review",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/brutal-honesty-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

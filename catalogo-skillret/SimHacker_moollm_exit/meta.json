@@ -1,0 +1,15 @@
+{
+ "id": "078168db-f057-450e-be5c-77235e91b765",
+ "name": "exit",
+ "namespace": "@SimHacker/moollm/exit",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/exit",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/exit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

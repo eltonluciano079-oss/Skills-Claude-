@@ -1,0 +1,15 @@
+{
+ "id": "fcab9206-1e40-4424-93d8-6b13a4c53e39",
+ "name": "api-testing",
+ "namespace": "@secondsky/claude-skills/api-testing",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-testing/skills/api-testing",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-testing/skills/api-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

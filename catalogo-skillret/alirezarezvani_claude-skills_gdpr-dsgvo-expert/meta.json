@@ -1,0 +1,15 @@
+{
+ "id": "4c8a12c4-5ddf-4d0b-afd4-2fadff56cec8",
+ "name": "gdpr-dsgvo-expert",
+ "namespace": "@alirezarezvani/claude-skills/gdpr-dsgvo-expert",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/gdpr-dsgvo-expert",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/gdpr-dsgvo-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

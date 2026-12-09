@@ -1,0 +1,15 @@
+{
+ "id": "c38b0f68-636d-4ca1-a5ba-6fb9ebfb073f",
+ "name": "request-tracing",
+ "namespace": "@majiayu000/claude-skill-registry/request-tracing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/request-tracing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/request-tracing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1a2704f8-5161-47f2-b72c-684c88ff2cdb",
+ "name": "git-commit-message",
+ "namespace": "@bkircher/skills/git-commit-message",
+ "author": "bkircher",
+ "license": "mit",
+ "repo": "bkircher/skills",
+ "source_url": "https://github.com/bkircher/skills/tree/main/git-commit-message",
+ "raw_url": "https://raw.githubusercontent.com/bkircher/skills/main/git-commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

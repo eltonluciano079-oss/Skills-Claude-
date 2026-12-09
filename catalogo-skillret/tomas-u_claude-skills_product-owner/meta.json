@@ -1,0 +1,15 @@
+{
+ "id": "3cf8e5f6-e31f-4837-9c99-def6fc79726f",
+ "name": "product-owner",
+ "namespace": "@tomas-u/claude-skills/product-owner",
+ "author": "tomas-u",
+ "license": "mit",
+ "repo": "tomas-u/claude-skills",
+ "source_url": "https://github.com/tomas-u/claude-skills/tree/main/product-owner",
+ "raw_url": "https://raw.githubusercontent.com/tomas-u/claude-skills/main/product-owner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

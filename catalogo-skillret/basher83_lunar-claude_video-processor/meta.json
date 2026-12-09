@@ -1,0 +1,15 @@
+{
+ "id": "bf6525b1-d85b-4d5b-bc07-4b88bebd7139",
+ "name": "Video Processor",
+ "namespace": "@basher83/lunar-claude/video-processor",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/examples/skills/video-processor",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/examples/skills/video-processor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

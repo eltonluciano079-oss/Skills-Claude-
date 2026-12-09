@@ -1,0 +1,15 @@
+{
+ "id": "aa6401e8-f8cc-48c8-9a69-b33fe1c93913",
+ "name": "sdd-tasks",
+ "namespace": "@yi-john-huang/sdd-mcp/sdd-tasks",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/sdd-tasks",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/sdd-tasks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

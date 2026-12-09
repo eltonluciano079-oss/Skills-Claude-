@@ -1,0 +1,15 @@
+{
+ "id": "1ceffe3f-f610-4804-900f-dd842c7d6bbd",
+ "name": "chgis-tgaz",
+ "namespace": "@majiayu000/claude-skill-registry/chgis-tgaz",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/chgis-tgaz",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/chgis-tgaz/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4ed5a09d-8b58-4d14-908a-2db11da8d307",
+ "name": "prp-generator",
+ "namespace": "@matteocervelli/llms/prp-generator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/prp-generator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/prp-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

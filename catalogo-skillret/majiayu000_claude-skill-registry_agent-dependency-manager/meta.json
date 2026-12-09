@@ -1,0 +1,15 @@
+{
+ "id": "86aca9f2-347b-4fda-8e4c-2f084b08d0b0",
+ "name": "agent-dependency-manager",
+ "namespace": "@majiayu000/claude-skill-registry/agent-dependency-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/agent-dependency-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/agent-dependency-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

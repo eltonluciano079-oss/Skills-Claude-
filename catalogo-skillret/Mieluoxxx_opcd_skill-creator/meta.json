@@ -1,0 +1,15 @@
+{
+ "id": "1c876b9b-8e36-423e-b2a3-f4668d3d9114",
+ "name": "skill-creator",
+ "namespace": "@Mieluoxxx/opcd/skill-creator",
+ "author": "Mieluoxxx",
+ "license": "mit",
+ "repo": "Mieluoxxx/opcd",
+ "source_url": "https://github.com/Mieluoxxx/opcd/tree/opencode/.opencode/skill/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/Mieluoxxx/opcd/opencode/.opencode/skill/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

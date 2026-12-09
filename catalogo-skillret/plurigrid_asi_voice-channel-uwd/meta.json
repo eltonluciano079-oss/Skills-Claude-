@@ -1,0 +1,15 @@
+{
+ "id": "4d4fece7-13a0-46fc-98cc-4c6ef56b27ce",
+ "name": "voice-channel-uwd",
+ "namespace": "@plurigrid/asi/voice-channel-uwd",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/voice-channel-uwd",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/voice-channel-uwd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

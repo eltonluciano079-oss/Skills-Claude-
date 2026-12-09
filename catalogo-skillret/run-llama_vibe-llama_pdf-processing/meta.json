@@ -1,0 +1,15 @@
+{
+ "id": "4e7ae42b-e2dc-48aa-b6a2-76db4153151e",
+ "name": "PDF Processing",
+ "namespace": "@run-llama/vibe-llama/pdf-processing",
+ "author": "run-llama",
+ "license": "mit",
+ "repo": "run-llama/vibe-llama",
+ "source_url": "https://github.com/run-llama/vibe-llama/tree/main/documentation/skills/pdf-processing",
+ "raw_url": "https://raw.githubusercontent.com/run-llama/vibe-llama/main/documentation/skills/pdf-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

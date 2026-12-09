@@ -1,0 +1,15 @@
+{
+ "id": "f8fb127a-dca0-4223-b923-fd8fdbe144f1",
+ "name": "benchmark-report-creator",
+ "namespace": "@majiayu000/claude-skill-registry/benchmark-report-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/benchmark-report-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/benchmark-report-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

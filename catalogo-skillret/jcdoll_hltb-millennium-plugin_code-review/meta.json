@@ -1,0 +1,15 @@
+{
+ "id": "de86327a-c76f-4dc2-b847-7189e05957d0",
+ "name": "code-review",
+ "namespace": "@jcdoll/hltb-millennium-plugin/code-review",
+ "author": "jcdoll",
+ "license": "mit",
+ "repo": "jcdoll/hltb-millennium-plugin",
+ "source_url": "https://github.com/jcdoll/hltb-millennium-plugin/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/jcdoll/hltb-millennium-plugin/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

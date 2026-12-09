@@ -1,0 +1,15 @@
+{
+ "id": "9e2a864a-cf14-44d0-b025-6d8a760b256f",
+ "name": "processing-files",
+ "namespace": "@binome-dev/humcp/files",
+ "author": "binome-dev",
+ "license": "mit",
+ "repo": "binome-dev/humcp",
+ "source_url": "https://github.com/binome-dev/humcp/tree/main/src/tools/files",
+ "raw_url": "https://raw.githubusercontent.com/binome-dev/humcp/main/src/tools/files/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

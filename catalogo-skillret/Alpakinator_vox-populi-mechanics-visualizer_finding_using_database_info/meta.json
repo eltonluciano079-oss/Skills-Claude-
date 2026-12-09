@@ -1,0 +1,15 @@
+{
+ "id": "083cc70f-5dd5-471a-8f08-ac13c5d72d38",
+ "name": "finding, using database info",
+ "namespace": "@Alpakinator/vox-populi-mechanics-visualizer/finding_using_database_info",
+ "author": "Alpakinator",
+ "license": "apache-2.0",
+ "repo": "Alpakinator/vox-populi-mechanics-visualizer",
+ "source_url": "https://github.com/Alpakinator/vox-populi-mechanics-visualizer/tree/main/.github/skills/finding_using_database_info",
+ "raw_url": "https://raw.githubusercontent.com/Alpakinator/vox-populi-mechanics-visualizer/main/.github/skills/finding_using_database_info/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "database"
+}

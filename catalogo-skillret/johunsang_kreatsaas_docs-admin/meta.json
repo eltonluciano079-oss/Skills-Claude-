@@ -1,0 +1,15 @@
+{
+ "id": "67d33982-3c6a-4c22-82ab-2d6bf2d39e03",
+ "name": "docs-admin",
+ "namespace": "@johunsang/kreatsaas/docs-admin",
+ "author": "johunsang",
+ "license": "mit",
+ "repo": "johunsang/kreatsaas",
+ "source_url": "https://github.com/johunsang/kreatsaas/tree/main/.claude-plugin/skills/docs-admin",
+ "raw_url": "https://raw.githubusercontent.com/johunsang/kreatsaas/main/.claude-plugin/skills/docs-admin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "67f87a66-7221-45ee-a86d-c73d8e4d9f25",
+ "name": "ahu-cost",
+ "namespace": "@majiayu000/claude-skill-registry/ahu-cost",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ahu-cost",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ahu-cost/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

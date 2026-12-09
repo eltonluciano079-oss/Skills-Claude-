@@ -1,0 +1,15 @@
+{
+ "id": "8a3245e2-88fd-4da3-b679-691007a6e86b",
+ "name": "Dark Matter Analyzer",
+ "namespace": "@daffy0208/ai-dev-standards/dark-matter-analyzer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/dark-matter-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/dark-matter-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

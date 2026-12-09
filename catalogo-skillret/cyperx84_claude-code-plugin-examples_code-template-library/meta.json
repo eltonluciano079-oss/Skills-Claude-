@@ -1,0 +1,15 @@
+{
+ "id": "61e53e4f-d52f-4c1c-80f9-a327ed790d43",
+ "name": "Code Template Library",
+ "namespace": "@cyperx84/claude-code-plugin-examples/code-template-library",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/01-beginner/code-snippets-plugin/skills/code-template-library",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/01-beginner/code-snippets-plugin/skills/code-template-library/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

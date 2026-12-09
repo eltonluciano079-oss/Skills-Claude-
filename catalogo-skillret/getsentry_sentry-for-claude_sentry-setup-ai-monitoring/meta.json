@@ -1,0 +1,15 @@
+{
+ "id": "7560f78a-2524-4cc3-97d7-4ca0b085ca2b",
+ "name": "sentry-setup-ai-monitoring",
+ "namespace": "@getsentry/sentry-for-claude/sentry-setup-ai-monitoring",
+ "author": "getsentry",
+ "license": "mit",
+ "repo": "getsentry/sentry-for-claude",
+ "source_url": "https://github.com/getsentry/sentry-for-claude/tree/main/skills/sentry-setup-ai-monitoring",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/sentry-for-claude/main/skills/sentry-setup-ai-monitoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

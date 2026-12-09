@@ -1,0 +1,15 @@
+{
+ "id": "8f18f1f1-02df-4edf-be51-14eeb01b4fac",
+ "name": "infrastructure",
+ "namespace": "@All-The-Vibes/skills-catalog/infrastructure",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/devops/infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/devops/infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

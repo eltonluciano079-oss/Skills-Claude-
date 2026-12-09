@@ -1,0 +1,15 @@
+{
+ "id": "691905fe-7b7e-473f-99dc-dd71054f299f",
+ "name": "debugging",
+ "namespace": "@LangConfig/langconfig/debugging",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/debugging",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

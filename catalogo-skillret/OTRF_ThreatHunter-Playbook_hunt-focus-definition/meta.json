@@ -1,0 +1,15 @@
+{
+ "id": "ff15e285-8a41-4b6d-83a3-1c1f220716f7",
+ "name": "hunt-focus-definition",
+ "namespace": "@OTRF/ThreatHunter-Playbook/hunt-focus-definition",
+ "author": "OTRF",
+ "license": "mit",
+ "repo": "OTRF/ThreatHunter-Playbook",
+ "source_url": "https://github.com/OTRF/ThreatHunter-Playbook/tree/main/.github/skills/hunt-focus-definition",
+ "raw_url": "https://raw.githubusercontent.com/OTRF/ThreatHunter-Playbook/main/.github/skills/hunt-focus-definition/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

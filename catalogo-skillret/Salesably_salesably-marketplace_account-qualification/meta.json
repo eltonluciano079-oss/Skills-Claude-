@@ -1,0 +1,15 @@
+{
+ "id": "9041fa60-44a2-4e3a-a070-882a7afff465",
+ "name": "account-qualification",
+ "namespace": "@Salesably/salesably-marketplace/account-qualification",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/sales-skills/skills/account-qualification",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/sales-skills/skills/account-qualification/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

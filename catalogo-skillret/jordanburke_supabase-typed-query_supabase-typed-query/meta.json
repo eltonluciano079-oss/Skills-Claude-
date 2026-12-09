@@ -1,0 +1,15 @@
+{
+ "id": "96a13685-8b4e-4072-824d-62d058c54342",
+ "name": "supabase-typed-query",
+ "namespace": "@jordanburke/supabase-typed-query/supabase-typed-query",
+ "author": "jordanburke",
+ "license": "mit",
+ "repo": "jordanburke/supabase-typed-query",
+ "source_url": "https://github.com/jordanburke/supabase-typed-query/tree/main/.claude/skills/supabase-typed-query",
+ "raw_url": "https://raw.githubusercontent.com/jordanburke/supabase-typed-query/main/.claude/skills/supabase-typed-query/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

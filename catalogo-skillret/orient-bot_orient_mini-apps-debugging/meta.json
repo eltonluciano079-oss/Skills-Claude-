@@ -1,0 +1,15 @@
+{
+ "id": "90c25308-96ce-440d-b11b-9c8a333a3c19",
+ "name": "mini-apps-debugging",
+ "namespace": "@orient-bot/orient/mini-apps-debugging",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/mini-apps-debugging",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/mini-apps-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

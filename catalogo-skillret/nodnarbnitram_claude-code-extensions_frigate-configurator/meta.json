@@ -1,0 +1,15 @@
+{
+ "id": "a080452f-d7ce-4e5b-815f-866853687bb5",
+ "name": "frigate-configurator",
+ "namespace": "@nodnarbnitram/claude-code-extensions/frigate-configurator",
+ "author": "nodnarbnitram",
+ "license": "mit",
+ "repo": "nodnarbnitram/claude-code-extensions",
+ "source_url": "https://github.com/nodnarbnitram/claude-code-extensions/tree/main/.claude/skills/frigate-configurator",
+ "raw_url": "https://raw.githubusercontent.com/nodnarbnitram/claude-code-extensions/main/.claude/skills/frigate-configurator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

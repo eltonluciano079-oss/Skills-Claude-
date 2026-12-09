@@ -1,0 +1,15 @@
+{
+ "id": "c4e48f44-97ab-4e0d-9071-c11866a52c0c",
+ "name": "Priority Detector",
+ "namespace": "@chrisboulet/Nexus/priority-detector",
+ "author": "chrisboulet",
+ "license": "mit",
+ "repo": "chrisboulet/Nexus",
+ "source_url": "https://github.com/chrisboulet/Nexus/tree/main/skills/priority-detector",
+ "raw_url": "https://raw.githubusercontent.com/chrisboulet/Nexus/main/skills/priority-detector/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

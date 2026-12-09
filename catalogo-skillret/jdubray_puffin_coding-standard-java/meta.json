@@ -1,0 +1,15 @@
+{
+ "id": "a1269662-6ddf-4439-aaba-eae7a6a90308",
+ "name": "coding-standard-java",
+ "namespace": "@jdubray/puffin/coding-standard-java",
+ "author": "jdubray",
+ "license": "mit",
+ "repo": "jdubray/puffin",
+ "source_url": "https://github.com/jdubray/puffin/tree/main/.claude/skills/coding-standard-java",
+ "raw_url": "https://raw.githubusercontent.com/jdubray/puffin/main/.claude/skills/coding-standard-java/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

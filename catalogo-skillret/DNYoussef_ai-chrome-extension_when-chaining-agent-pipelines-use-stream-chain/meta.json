@@ -1,0 +1,15 @@
+{
+ "id": "db37c6f5-7bd5-46d5-9057-8883d39cdab4",
+ "name": "when-chaining-agent-pipelines-use-stream-chain",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-chaining-agent-pipelines-use-stream-chain",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/workflow/when-chaining-agent-pipelines-use-stream-chain",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/workflow/when-chaining-agent-pipelines-use-stream-chain/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

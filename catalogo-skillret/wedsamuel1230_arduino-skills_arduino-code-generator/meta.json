@@ -1,0 +1,15 @@
+{
+ "id": "14d7abe4-b5ff-495e-a538-558115531a62",
+ "name": "arduino-code-generator",
+ "namespace": "@wedsamuel1230/arduino-skills/arduino-code-generator",
+ "author": "wedsamuel1230",
+ "license": "mit",
+ "repo": "wedsamuel1230/arduino-skills",
+ "source_url": "https://github.com/wedsamuel1230/arduino-skills/tree/main/skills/arduino-code-generator",
+ "raw_url": "https://raw.githubusercontent.com/wedsamuel1230/arduino-skills/main/skills/arduino-code-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "systems"
+}

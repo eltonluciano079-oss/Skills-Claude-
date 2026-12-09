@@ -1,0 +1,15 @@
+{
+ "id": "ede73c7c-985b-4f75-ab29-b03ebc13c039",
+ "name": "executive-briefing-kit",
+ "namespace": "@gtmagents/gtm-agents/executive-briefing-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/competitive-intelligence/skills/executive-briefing-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/competitive-intelligence/skills/executive-briefing-kit/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

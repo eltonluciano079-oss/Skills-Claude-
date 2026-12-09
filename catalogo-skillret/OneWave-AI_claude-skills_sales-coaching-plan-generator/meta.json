@@ -1,0 +1,15 @@
+{
+ "id": "70bf5bfa-a9e6-45b5-bf28-4baf65c9227a",
+ "name": "sales-coaching-plan-generator",
+ "namespace": "@OneWave-AI/claude-skills/sales-coaching-plan-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-coaching-plan-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-coaching-plan-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

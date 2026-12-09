@@ -1,0 +1,15 @@
+{
+ "id": "6e9c3c2f-cf1b-45d6-bf88-0044fe8998d2",
+ "name": "zero-trust",
+ "namespace": "@melodic-software/claude-code-plugins/zero-trust",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/security/skills/zero-trust",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/security/skills/zero-trust/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

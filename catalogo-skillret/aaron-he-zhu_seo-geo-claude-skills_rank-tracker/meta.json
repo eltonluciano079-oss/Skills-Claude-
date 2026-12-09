@@ -1,0 +1,15 @@
+{
+ "id": "d15fdb7e-ca3f-43a3-b9ef-cd8209af0e78",
+ "name": "rank-tracker",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/rank-tracker",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/monitor/rank-tracker",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/monitor/rank-tracker/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

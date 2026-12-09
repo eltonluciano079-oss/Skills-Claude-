@@ -1,0 +1,15 @@
+{
+ "id": "9f3b439c-ddd9-4b19-b502-4f3ec7c4c441",
+ "name": "documentation-style",
+ "namespace": "@inchan/zettel-memory/documentation-style",
+ "author": "inchan",
+ "license": "mit",
+ "repo": "inchan/zettel-memory",
+ "source_url": "https://github.com/inchan/zettel-memory/tree/main/.claude/skills/documentation-style",
+ "raw_url": "https://raw.githubusercontent.com/inchan/zettel-memory/main/.claude/skills/documentation-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

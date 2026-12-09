@@ -1,0 +1,15 @@
+{
+ "id": "003c9ff2-61ec-49f5-b0b7-c11f74c9f381",
+ "name": "discover-mobile",
+ "namespace": "@rand/cc-polymath/discover-mobile",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-mobile",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-mobile/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "mobile"
+}

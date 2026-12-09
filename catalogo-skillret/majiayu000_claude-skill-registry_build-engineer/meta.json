@@ -1,0 +1,15 @@
+{
+ "id": "2ebbcdb7-a9e9-417c-ac05-3d37e6857ef5",
+ "name": "build-engineer",
+ "namespace": "@majiayu000/claude-skill-registry/build-engineer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/build-engineer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/build-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

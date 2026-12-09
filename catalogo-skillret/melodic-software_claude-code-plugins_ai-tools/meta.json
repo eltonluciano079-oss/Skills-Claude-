@@ -1,0 +1,15 @@
+{
+ "id": "d81b87b2-5cae-4dd9-8ef8-1d181707bcb3",
+ "name": "ai-tools",
+ "namespace": "@melodic-software/claude-code-plugins/ai-tools",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/melodic-software/skills/ai-tools",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/melodic-software/skills/ai-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

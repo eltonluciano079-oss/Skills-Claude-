@@ -1,0 +1,15 @@
+{
+ "id": "a55a9eb8-62a2-4ff6-91ce-14f1a94d8e6f",
+ "name": "typography",
+ "namespace": "@majiayu000/claude-skill-registry/typography",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/typography",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/typography/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

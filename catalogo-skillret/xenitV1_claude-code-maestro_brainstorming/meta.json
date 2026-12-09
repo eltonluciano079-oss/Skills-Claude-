@@ -1,0 +1,15 @@
+{
+ "id": "f643e7d8-867f-41af-af43-82fbc1e68cb7",
+ "name": "brainstorming",
+ "namespace": "@xenitV1/claude-code-maestro/brainstorming",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/claude-code-maestro",
+ "source_url": "https://github.com/xenitV1/claude-code-maestro/tree/main/skills/brainstorming",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/claude-code-maestro/main/skills/brainstorming/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fd1b13ba-d31a-4bef-8c2b-40130fd17864",
+ "name": "weasel-validate",
+ "namespace": "@slvDev/weasel/weasel-validate",
+ "author": "slvDev",
+ "license": "mit",
+ "repo": "slvDev/weasel",
+ "source_url": "https://github.com/slvDev/weasel/tree/main/weasel/skills/weasel-validate",
+ "raw_url": "https://raw.githubusercontent.com/slvDev/weasel/main/weasel/skills/weasel-validate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

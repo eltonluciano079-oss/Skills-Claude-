@@ -1,0 +1,15 @@
+{
+ "id": "58c3d5d9-b1a6-4241-820d-67497f3d3769",
+ "name": "tailwindcss",
+ "namespace": "@blencorp/claude-code-kit/tailwindcss",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/tailwindcss/skills/tailwindcss",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/tailwindcss/skills/tailwindcss/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

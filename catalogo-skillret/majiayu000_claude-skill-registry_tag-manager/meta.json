@@ -1,0 +1,15 @@
+{
+ "id": "6ca75e76-bbe1-488e-9cf5-3a26d4cd3d53",
+ "name": "tag-manager",
+ "namespace": "@majiayu000/claude-skill-registry/tag-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/tag-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/tag-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

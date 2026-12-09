@@ -1,0 +1,15 @@
+{
+ "id": "3da1bb7d-e39e-4050-8dd7-fd6f77debe07",
+ "name": "fix-review-issues",
+ "namespace": "@doodledood/codex-workflow/fix-review-issues",
+ "author": "doodledood",
+ "license": "mit",
+ "repo": "doodledood/codex-workflow",
+ "source_url": "https://github.com/doodledood/codex-workflow/tree/main/skills/fix-review-issues",
+ "raw_url": "https://raw.githubusercontent.com/doodledood/codex-workflow/main/skills/fix-review-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

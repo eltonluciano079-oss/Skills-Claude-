@@ -1,0 +1,15 @@
+{
+ "id": "ecd5bdde-ff85-45eb-be53-20c18a584848",
+ "name": "rr-debugger",
+ "namespace": "@thomasdullien/ffmpeg-patch-analysis-claude/rr-debugger",
+ "author": "thomasdullien",
+ "license": "apache-2.0",
+ "repo": "thomasdullien/ffmpeg-patch-analysis-claude",
+ "source_url": "https://github.com/thomasdullien/ffmpeg-patch-analysis-claude/tree/main/rr-debugger",
+ "raw_url": "https://raw.githubusercontent.com/thomasdullien/ffmpeg-patch-analysis-claude/main/rr-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

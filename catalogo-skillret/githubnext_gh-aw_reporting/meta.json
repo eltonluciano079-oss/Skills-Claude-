@@ -1,0 +1,15 @@
+{
+ "id": "27ac0562-695a-4c43-b366-2d54133caf7c",
+ "name": "reporting",
+ "namespace": "@githubnext/gh-aw/reporting",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/reporting",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/reporting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

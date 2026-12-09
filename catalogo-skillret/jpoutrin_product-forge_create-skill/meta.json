@@ -1,0 +1,15 @@
+{
+ "id": "dbf6c192-718b-441f-ac8a-bf483ed72265",
+ "name": "create-skill",
+ "namespace": "@jpoutrin/product-forge/create-skill",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/claude-code-dev/skills/create-skill",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/claude-code-dev/skills/create-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

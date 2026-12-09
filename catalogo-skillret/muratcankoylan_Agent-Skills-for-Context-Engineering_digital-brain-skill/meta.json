@@ -1,0 +1,15 @@
+{
+ "id": "bb4314da-40d5-4324-9573-0e5905e26139",
+ "name": "digital-brain",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/digital-brain-skill",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/examples/digital-brain-skill",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/examples/digital-brain-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

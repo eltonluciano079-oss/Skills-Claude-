@@ -1,0 +1,15 @@
+{
+ "id": "c683b007-7d2f-466f-8a57-0a69fc2080d9",
+ "name": "code-review",
+ "namespace": "@maragudk/skills/code-review",
+ "author": "maragudk",
+ "license": "mit",
+ "repo": "maragudk/skills",
+ "source_url": "https://github.com/maragudk/skills/tree/main/code-review",
+ "raw_url": "https://raw.githubusercontent.com/maragudk/skills/main/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6d68280d-e3bb-4bc1-a8ba-ddfed572a393",
+ "name": "project-creator",
+ "namespace": "@DaronVee/ccgg-project-creator-skill/project-creator",
+ "author": "DaronVee",
+ "license": "mit",
+ "repo": "DaronVee/ccgg-project-creator-skill",
+ "source_url": "https://github.com/DaronVee/ccgg-project-creator-skill/tree/master/project-creator",
+ "raw_url": "https://raw.githubusercontent.com/DaronVee/ccgg-project-creator-skill/master/project-creator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

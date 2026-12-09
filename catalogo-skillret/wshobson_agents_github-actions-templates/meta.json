@@ -1,0 +1,15 @@
+{
+ "id": "5f17b1f9-739b-4e31-bbe2-2d9432cfe181",
+ "name": "github-actions-templates",
+ "namespace": "@wshobson/agents/github-actions-templates",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/cicd-automation/skills/github-actions-templates",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

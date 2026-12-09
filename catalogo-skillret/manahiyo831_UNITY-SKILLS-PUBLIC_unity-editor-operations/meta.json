@@ -1,0 +1,15 @@
+{
+ "id": "16ebcc86-ff4b-44b2-92bc-2f6dd89cf512",
+ "name": "unity-editor-operations",
+ "namespace": "@manahiyo831/UNITY-SKILLS-PUBLIC/unity-editor-operations",
+ "author": "manahiyo831",
+ "license": "mit",
+ "repo": "manahiyo831/UNITY-SKILLS-PUBLIC",
+ "source_url": "https://github.com/manahiyo831/UNITY-SKILLS-PUBLIC/tree/main/ClaudeCode/.claude/skills/unity-editor-operations",
+ "raw_url": "https://raw.githubusercontent.com/manahiyo831/UNITY-SKILLS-PUBLIC/main/ClaudeCode/.claude/skills/unity-editor-operations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c5775979-f990-4797-a753-7b168fef5a8c",
+ "name": "orchestration",
+ "namespace": "@williamzujkowski/standards/orchestration",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/data-engineering/orchestration",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/data-engineering/orchestration/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

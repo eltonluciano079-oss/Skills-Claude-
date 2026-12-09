@@ -1,0 +1,15 @@
+{
+ "id": "f7c065c1-ca26-4c1e-99ea-0046294f27e7",
+ "name": "sentry-cli",
+ "namespace": "@diegopetrucci/ai-agents-skills/sentry-cli",
+ "author": "diegopetrucci",
+ "license": "mit",
+ "repo": "diegopetrucci/ai-agents-skills",
+ "source_url": "https://github.com/diegopetrucci/ai-agents-skills/tree/main/sentry-cli",
+ "raw_url": "https://raw.githubusercontent.com/diegopetrucci/ai-agents-skills/main/sentry-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

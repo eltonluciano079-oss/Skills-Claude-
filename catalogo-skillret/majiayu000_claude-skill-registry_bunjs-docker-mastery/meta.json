@@ -1,0 +1,15 @@
+{
+ "id": "52e6866d-2fe5-45bd-9fa6-a81e0f50b889",
+ "name": "bunjs-docker-mastery",
+ "namespace": "@majiayu000/claude-skill-registry/bunjs-docker-mastery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/bunjs-docker-mastery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/bunjs-docker-mastery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2cfaaf72-73a0-4606-9050-7328b711f172",
+ "name": "skill-creator",
+ "namespace": "@mekalz/skill-creator/SKILL.md",
+ "author": "mekalz",
+ "license": "mit",
+ "repo": "mekalz/skill-creator",
+ "source_url": "https://github.com/mekalz/skill-creator/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/mekalz/skill-creator/main/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

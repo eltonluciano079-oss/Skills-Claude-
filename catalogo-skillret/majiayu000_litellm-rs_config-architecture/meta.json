@@ -1,0 +1,15 @@
+{
+ "id": "886fb773-cf7f-45e1-be7f-1b56ae229ebf",
+ "name": "config-architecture",
+ "namespace": "@majiayu000/litellm-rs/config-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/litellm-rs",
+ "source_url": "https://github.com/majiayu000/litellm-rs/tree/main/.claude/skills/config-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/litellm-rs/main/.claude/skills/config-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

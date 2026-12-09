@@ -1,0 +1,15 @@
+{
+ "id": "2fb19dc2-b6e7-4faa-a26e-49c741d3da74",
+ "name": "check-tenets",
+ "namespace": "@southgateai/theunfinishablemap/check-tenets",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/check-tenets",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/check-tenets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

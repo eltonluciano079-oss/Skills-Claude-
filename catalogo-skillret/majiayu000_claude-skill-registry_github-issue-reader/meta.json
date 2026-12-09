@@ -1,0 +1,15 @@
+{
+ "id": "73ac4554-23ae-433f-b1d2-00690771bf11",
+ "name": "github-issue-reader",
+ "namespace": "@majiayu000/claude-skill-registry/github-issue-reader",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/github-issue-reader",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/github-issue-reader/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

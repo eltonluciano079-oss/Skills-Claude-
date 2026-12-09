@@ -1,0 +1,15 @@
+{
+ "id": "d0f7c902-99a6-4782-b7e1-e9cf0e4726ae",
+ "name": "telemetry-validator-agent",
+ "namespace": "@Kart-rc/dataobservability-agents/telemetry-validator-agent",
+ "author": "Kart-rc",
+ "license": "mit",
+ "repo": "Kart-rc/dataobservability-agents",
+ "source_url": "https://github.com/Kart-rc/dataobservability-agents/tree/main/docs/autopilot-agent-expert/skills/telemetry-validator-agent",
+ "raw_url": "https://raw.githubusercontent.com/Kart-rc/dataobservability-agents/main/docs/autopilot-agent-expert/skills/telemetry-validator-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

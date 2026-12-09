@@ -1,0 +1,15 @@
+{
+ "id": "e6dd0b29-7558-4ac1-b0cc-83849330090c",
+ "name": "pytest-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/pytest-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pytest-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pytest-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

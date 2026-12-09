@@ -1,0 +1,15 @@
+{
+ "id": "dbfa99f1-fa5c-4b65-8489-a0811382e425",
+ "name": "health-check-endpoints",
+ "namespace": "@secondsky/claude-skills/health-check-endpoints",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/health-check-endpoints/skills/health-check-endpoints",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/health-check-endpoints/skills/health-check-endpoints/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

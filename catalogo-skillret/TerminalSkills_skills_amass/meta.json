@@ -1,0 +1,15 @@
+{
+ "id": "6473a1e7-fdbe-45d9-816c-17c3006b5ff5",
+ "name": "amass",
+ "namespace": "@TerminalSkills/skills/amass",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/amass",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/amass/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

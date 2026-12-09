@@ -1,0 +1,15 @@
+{
+ "id": "8198ff0b-b2d4-442a-ac4c-0767425a43c8",
+ "name": "docker-troubleshoot",
+ "namespace": "@majiayu000/claude-skill-registry/docker-troubleshoot",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/docker-troubleshoot",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/docker-troubleshoot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

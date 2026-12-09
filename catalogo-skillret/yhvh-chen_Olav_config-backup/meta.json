@@ -1,0 +1,15 @@
+{
+ "id": "f8a8ede6-0bda-41db-9aae-417014ba628c",
+ "name": "Config Backup",
+ "namespace": "@yhvh-chen/Olav/config-backup",
+ "author": "yhvh-chen",
+ "license": "mit",
+ "repo": "yhvh-chen/Olav",
+ "source_url": "https://github.com/yhvh-chen/Olav/tree/main/.olav/skills/config-backup",
+ "raw_url": "https://raw.githubusercontent.com/yhvh-chen/Olav/main/.olav/skills/config-backup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

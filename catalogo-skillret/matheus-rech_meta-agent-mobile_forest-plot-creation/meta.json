@@ -1,0 +1,15 @@
+{
+ "id": "2a4ef69c-2227-418c-93ff-f854f5d1ce7d",
+ "name": "forest-plot-creation",
+ "namespace": "@matheus-rech/meta-agent-mobile/forest-plot-creation",
+ "author": "matheus-rech",
+ "license": "mit",
+ "repo": "matheus-rech/meta-agent-mobile",
+ "source_url": "https://github.com/matheus-rech/meta-agent-mobile/tree/meta/agentskills/forest-plot-creation",
+ "raw_url": "https://raw.githubusercontent.com/matheus-rech/meta-agent-mobile/meta/agentskills/forest-plot-creation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

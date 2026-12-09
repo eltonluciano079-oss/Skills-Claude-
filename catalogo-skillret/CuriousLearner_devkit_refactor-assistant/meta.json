@@ -1,0 +1,15 @@
+{
+ "id": "ae52502d-75cc-4e87-ae89-5111bc141d35",
+ "name": "refactor-assistant",
+ "namespace": "@CuriousLearner/devkit/refactor-assistant",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/refactor-assistant",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/refactor-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

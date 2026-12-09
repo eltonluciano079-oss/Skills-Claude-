@@ -1,0 +1,15 @@
+{
+ "id": "7c90af33-fd0b-4c42-a4e5-b48d389525a6",
+ "name": "recall",
+ "namespace": "@robabby/claude-skills/recall",
+ "author": "robabby",
+ "license": "mit",
+ "repo": "robabby/claude-skills",
+ "source_url": "https://github.com/robabby/claude-skills/tree/main/skills/recall",
+ "raw_url": "https://raw.githubusercontent.com/robabby/claude-skills/main/skills/recall/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

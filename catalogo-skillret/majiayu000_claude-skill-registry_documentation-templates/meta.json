@@ -1,0 +1,15 @@
+{
+ "id": "c4e68825-1974-498a-ac88-6c363052c2a4",
+ "name": "documentation-templates",
+ "namespace": "@majiayu000/claude-skill-registry/documentation-templates",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/documentation-templates",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/documentation-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

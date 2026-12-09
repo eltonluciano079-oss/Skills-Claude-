@@ -1,0 +1,15 @@
+{
+ "id": "4232e538-5ff1-47d1-bf6b-45b33054b000",
+ "name": "websocket",
+ "namespace": "@adelabdelgawad/fullstack-agents/websocket",
+ "author": "adelabdelgawad",
+ "license": "mit",
+ "repo": "adelabdelgawad/fullstack-agents",
+ "source_url": "https://github.com/adelabdelgawad/fullstack-agents/tree/main/plugins/fullstack-agents/skills/websocket",
+ "raw_url": "https://raw.githubusercontent.com/adelabdelgawad/fullstack-agents/main/plugins/fullstack-agents/skills/websocket/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

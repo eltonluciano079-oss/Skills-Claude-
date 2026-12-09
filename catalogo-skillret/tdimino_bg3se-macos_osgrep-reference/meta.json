@@ -1,0 +1,15 @@
+{
+ "id": "d12d69fd-7f57-4209-83b6-a19493ca99bc",
+ "name": "osgrep-reference",
+ "namespace": "@tdimino/bg3se-macos/osgrep-reference",
+ "author": "tdimino",
+ "license": "mit",
+ "repo": "tdimino/bg3se-macos",
+ "source_url": "https://github.com/tdimino/bg3se-macos/tree/main/tools/skills/osgrep-reference",
+ "raw_url": "https://raw.githubusercontent.com/tdimino/bg3se-macos/main/tools/skills/osgrep-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

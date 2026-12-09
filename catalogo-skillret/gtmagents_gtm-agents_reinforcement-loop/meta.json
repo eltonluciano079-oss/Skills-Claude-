@@ -1,0 +1,15 @@
+{
+ "id": "161180d1-6106-42c2-a50e-029aa7511a45",
+ "name": "reinforcement-loop",
+ "namespace": "@gtmagents/gtm-agents/reinforcement-loop",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-enablement/skills/reinforcement-loop",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-enablement/skills/reinforcement-loop/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

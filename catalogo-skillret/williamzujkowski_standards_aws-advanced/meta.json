@@ -1,0 +1,15 @@
+{
+ "id": "c5131f94-977e-422f-8b61-09b6e88fce07",
+ "name": "aws-advanced-patterns",
+ "namespace": "@williamzujkowski/standards/aws-advanced",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/cloud-native/aws-advanced",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/cloud-native/aws-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

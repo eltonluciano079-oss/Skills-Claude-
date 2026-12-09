@@ -1,0 +1,15 @@
+{
+ "id": "56ddb6a4-f73c-42e0-9213-422053f684e0",
+ "name": "hello-world",
+ "namespace": "@Lordjiggy/claude-code-marketplace/hello-world",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/examples/hello-world",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/examples/hello-world/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

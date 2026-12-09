@@ -1,0 +1,15 @@
+{
+ "id": "8d5fbd58-9675-4e50-820e-c86611482eb3",
+ "name": "weather-check",
+ "namespace": "@Willyfrog/pi-agent-extensions/weather-check",
+ "author": "Willyfrog",
+ "license": "mit",
+ "repo": "Willyfrog/pi-agent-extensions",
+ "source_url": "https://github.com/Willyfrog/pi-agent-extensions/tree/main/skills/weather-check",
+ "raw_url": "https://raw.githubusercontent.com/Willyfrog/pi-agent-extensions/main/skills/weather-check/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

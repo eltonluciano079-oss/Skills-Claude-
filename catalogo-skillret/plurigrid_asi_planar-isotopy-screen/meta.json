@@ -1,0 +1,15 @@
+{
+ "id": "2df60bf8-3e8d-4437-8e37-fd0d5808cb1b",
+ "name": "planar-isotopy-screen",
+ "namespace": "@plurigrid/asi/planar-isotopy-screen",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/planar-isotopy-screen",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/planar-isotopy-screen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

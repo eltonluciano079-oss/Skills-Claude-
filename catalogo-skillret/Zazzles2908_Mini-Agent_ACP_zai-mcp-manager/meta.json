@@ -1,0 +1,15 @@
+{
+ "id": "d413e088-5ddc-478d-8baa-331e055ca538",
+ "name": "zai-mcp-manager",
+ "namespace": "@Zazzles2908/Mini-Agent_ACP/zai-mcp-manager",
+ "author": "Zazzles2908",
+ "license": "mit",
+ "repo": "Zazzles2908/Mini-Agent_ACP",
+ "source_url": "https://github.com/Zazzles2908/Mini-Agent_ACP/tree/main/mini_agent/skills/zai-mcp-manager",
+ "raw_url": "https://raw.githubusercontent.com/Zazzles2908/Mini-Agent_ACP/main/mini_agent/skills/zai-mcp-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

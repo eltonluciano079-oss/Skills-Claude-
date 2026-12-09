@@ -1,0 +1,15 @@
+{
+ "id": "f8cd829b-1e29-4cd8-8d21-0d24e8c1281a",
+ "name": "firecrawl-scrape",
+ "namespace": "@parcadei/Continuous-Claude-v3/firecrawl-scrape",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/firecrawl-scrape",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/firecrawl-scrape/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

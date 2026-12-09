@@ -1,0 +1,15 @@
+{
+ "id": "f1b8e797-1899-4625-b405-7c61b58dfc97",
+ "name": "premium-healthcare-redesign",
+ "namespace": "@majiayu000/claude-skill-registry/premium-healthcare-redesign",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/premium-healthcare-redesign",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/premium-healthcare-redesign/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "50db9c58-5c3a-4eae-ac64-4c9a1cc68119",
+ "name": "mcp-chrome-devtools",
+ "namespace": "@ulasbilgen/mcp-skills-plugins/mcp-chrome-devtools",
+ "author": "ulasbilgen",
+ "license": "mit",
+ "repo": "ulasbilgen/mcp-skills-plugins",
+ "source_url": "https://github.com/ulasbilgen/mcp-skills-plugins/tree/main/chrome-devtools-plugin/skills/mcp-chrome-devtools",
+ "raw_url": "https://raw.githubusercontent.com/ulasbilgen/mcp-skills-plugins/main/chrome-devtools-plugin/skills/mcp-chrome-devtools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

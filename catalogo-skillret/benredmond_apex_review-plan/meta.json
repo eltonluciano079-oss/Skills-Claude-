@@ -1,0 +1,15 @@
+{
+ "id": "c2a6210c-326d-4e2a-a4ca-8b2ac54d0561",
+ "name": "review-plan",
+ "namespace": "@benredmond/apex/review-plan",
+ "author": "benredmond",
+ "license": "mit",
+ "repo": "benredmond/apex",
+ "source_url": "https://github.com/benredmond/apex/tree/main/skills/review-plan",
+ "raw_url": "https://raw.githubusercontent.com/benredmond/apex/main/skills/review-plan/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

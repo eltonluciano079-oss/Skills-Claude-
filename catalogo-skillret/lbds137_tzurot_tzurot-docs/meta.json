@@ -1,0 +1,15 @@
+{
+ "id": "570202af-a257-42b2-adaa-14079b8dc68c",
+ "name": "tzurot-docs",
+ "namespace": "@lbds137/tzurot/tzurot-docs",
+ "author": "lbds137",
+ "license": "mit",
+ "repo": "lbds137/tzurot",
+ "source_url": "https://github.com/lbds137/tzurot/tree/main/.claude/skills/tzurot-docs",
+ "raw_url": "https://raw.githubusercontent.com/lbds137/tzurot/main/.claude/skills/tzurot-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

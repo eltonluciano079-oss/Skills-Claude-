@@ -1,0 +1,15 @@
+{
+ "id": "8bff7d53-3bc6-41e0-8904-71ad9c62b1ed",
+ "name": "automating-calendar",
+ "namespace": "@SpillwaveSolutions/automating-mac-apps-plugin/automating-calendar",
+ "author": "SpillwaveSolutions",
+ "license": "mit",
+ "repo": "SpillwaveSolutions/automating-mac-apps-plugin",
+ "source_url": "https://github.com/SpillwaveSolutions/automating-mac-apps-plugin/tree/main/plugins/automating-mac-apps-plugin/skills/automating-calendar",
+ "raw_url": "https://raw.githubusercontent.com/SpillwaveSolutions/automating-mac-apps-plugin/main/plugins/automating-mac-apps-plugin/skills/automating-calendar/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

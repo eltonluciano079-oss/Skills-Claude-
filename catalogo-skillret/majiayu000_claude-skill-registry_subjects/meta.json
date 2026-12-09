@@ -1,0 +1,15 @@
+{
+ "id": "107856ad-60bd-4544-8f72-af4345020d4a",
+ "name": "subjects",
+ "namespace": "@majiayu000/claude-skill-registry/subjects",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/subjects",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/subjects/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

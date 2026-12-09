@@ -1,0 +1,15 @@
+{
+ "id": "e8467e95-aa1c-4c38-9cd0-bbd54237d1d5",
+ "name": "langchain",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/langchain",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/14-agents/langchain",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/14-agents/langchain/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

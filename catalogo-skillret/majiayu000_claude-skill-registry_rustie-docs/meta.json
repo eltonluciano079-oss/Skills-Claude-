@@ -1,0 +1,15 @@
+{
+ "id": "f8af6e07-4751-4bb6-9b76-545cd811ca1b",
+ "name": "rustie-docs",
+ "namespace": "@majiayu000/claude-skill-registry/rustie-docs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/rustie-docs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/rustie-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "217f5c36-4bb6-40e0-bca5-f0b3bbb367c0",
+ "name": "translations-updater",
+ "namespace": "@djaiss/journalOS/translations-updater",
+ "author": "djaiss",
+ "license": "mit",
+ "repo": "djaiss/journalOS",
+ "source_url": "https://github.com/djaiss/journalOS/tree/main/.codex/skills/translations-updater",
+ "raw_url": "https://raw.githubusercontent.com/djaiss/journalOS/main/.codex/skills/translations-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

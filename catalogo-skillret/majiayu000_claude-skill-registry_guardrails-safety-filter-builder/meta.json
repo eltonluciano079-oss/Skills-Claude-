@@ -1,0 +1,15 @@
+{
+ "id": "1a979d7f-79f9-40fb-b840-c4dcf3752ad9",
+ "name": "guardrails-safety-filter-builder",
+ "namespace": "@majiayu000/claude-skill-registry/guardrails-safety-filter-builder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/guardrails-safety-filter-builder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/guardrails-safety-filter-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

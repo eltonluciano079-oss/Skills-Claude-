@@ -1,0 +1,15 @@
+{
+ "id": "6ec8397a-9f28-4939-9675-db5acb645537",
+ "name": "git-workflow-enforcer",
+ "namespace": "@marcusgoll/Spec-Flow/git-workflow-enforcer",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.codex/skills/git-workflow-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.codex/skills/git-workflow-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

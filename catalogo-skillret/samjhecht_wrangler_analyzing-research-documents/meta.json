@@ -1,0 +1,15 @@
+{
+ "id": "7d78b875-3602-4b79-9857-1eb9c1ddda98",
+ "name": "analyzing-research-documents",
+ "namespace": "@samjhecht/wrangler/analyzing-research-documents",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/analyzing-research-documents",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/analyzing-research-documents/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

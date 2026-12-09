@@ -1,0 +1,15 @@
+{
+ "id": "50b1b300-459b-4801-a546-d0551cb2bf13",
+ "name": "pokemon-card-prices",
+ "namespace": "@majiayu000/claude-skill-registry/pokemon-card-prices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pokemon-card-prices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pokemon-card-prices/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

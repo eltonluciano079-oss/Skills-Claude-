@@ -1,0 +1,15 @@
+{
+ "id": "ed9266d7-5175-48c3-87dd-e6dc0fd745cd",
+ "name": "ic-example",
+ "namespace": "@majiayu000/claude-skill-registry/ic-example",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ic-example",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ic-example/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

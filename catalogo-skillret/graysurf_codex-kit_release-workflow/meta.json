@@ -1,0 +1,15 @@
+{
+ "id": "65b2286b-d362-4d04-97ae-d5655895a2d5",
+ "name": "release-workflow",
+ "namespace": "@graysurf/codex-kit/release-workflow",
+ "author": "graysurf",
+ "license": "mit",
+ "repo": "graysurf/codex-kit",
+ "source_url": "https://github.com/graysurf/codex-kit/tree/main/skills/automation/release-workflow",
+ "raw_url": "https://raw.githubusercontent.com/graysurf/codex-kit/main/skills/automation/release-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

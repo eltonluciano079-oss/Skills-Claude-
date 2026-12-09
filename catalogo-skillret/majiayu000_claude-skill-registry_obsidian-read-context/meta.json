@@ -1,0 +1,15 @@
+{
+ "id": "7738d05e-5f4b-4d05-8d30-7a960ca327ef",
+ "name": "obsidian-read-context",
+ "namespace": "@majiayu000/claude-skill-registry/obsidian-read-context",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/obsidian-read-context",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/obsidian-read-context/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

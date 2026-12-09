@@ -1,0 +1,15 @@
+{
+ "id": "165c906d-0603-4ead-a982-fdf6cdda6ff3",
+ "name": "go-interfaces",
+ "namespace": "@majiayu000/claude-skill-registry/go-interfaces",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/go-interfaces",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/go-interfaces/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

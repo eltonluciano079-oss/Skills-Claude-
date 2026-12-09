@@ -1,0 +1,15 @@
+{
+ "id": "61221447-e903-4c0a-bc5d-acf5afbbe377",
+ "name": "Gen Alpha Output Style",
+ "namespace": "@sjnims/gen-alpha-output-style/gen-alpha-style",
+ "author": "sjnims",
+ "license": "mit",
+ "repo": "sjnims/gen-alpha-output-style",
+ "source_url": "https://github.com/sjnims/gen-alpha-output-style/tree/main/plugins/gen-alpha-output-style/skills/gen-alpha-style",
+ "raw_url": "https://raw.githubusercontent.com/sjnims/gen-alpha-output-style/main/plugins/gen-alpha-output-style/skills/gen-alpha-style/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

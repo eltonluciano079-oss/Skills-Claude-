@@ -1,0 +1,15 @@
+{
+ "id": "21f1a9ee-7e55-4661-bfac-0a5d8577d00f",
+ "name": "synchronization",
+ "namespace": "@plurigrid/asi/synchronization",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/synchronization",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/synchronization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

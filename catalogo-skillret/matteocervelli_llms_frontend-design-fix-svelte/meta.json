@@ -1,0 +1,15 @@
+{
+ "id": "6dda4054-759e-4ce1-8de6-bbc753b0d45c",
+ "name": "frontend-design-fix-svelte",
+ "namespace": "@matteocervelli/llms/frontend-design-fix-svelte",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/frontend-design-system/skills/_archive/frontend-design-fix-svelte",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/frontend-design-system/skills/_archive/frontend-design-fix-svelte/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

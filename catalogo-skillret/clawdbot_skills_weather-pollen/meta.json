@@ -1,0 +1,15 @@
+{
+ "id": "ad6429f9-5e01-4d59-b606-0dc26eafd514",
+ "name": "weather-pollen",
+ "namespace": "@clawdbot/skills/weather-pollen",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/thesethrose/weather-pollen",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/thesethrose/weather-pollen/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

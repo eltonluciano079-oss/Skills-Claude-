@@ -1,0 +1,15 @@
+{
+ "id": "4cddef90-1504-43b4-821c-bd271f52ace6",
+ "name": "loading-datasets",
+ "namespace": "@majiayu000/claude-skill-registry/loading-datasets",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/loading-datasets",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/loading-datasets/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

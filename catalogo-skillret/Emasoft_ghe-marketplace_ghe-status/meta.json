@@ -1,0 +1,15 @@
+{
+ "id": "acfb5bfa-70b6-4238-943e-e0641c7997eb",
+ "name": "ghe-status",
+ "namespace": "@Emasoft/ghe-marketplace/ghe-status",
+ "author": "Emasoft",
+ "license": "mit",
+ "repo": "Emasoft/ghe-marketplace",
+ "source_url": "https://github.com/Emasoft/ghe-marketplace/tree/main/plugins/ghe/skills/ghe-status",
+ "raw_url": "https://raw.githubusercontent.com/Emasoft/ghe-marketplace/main/plugins/ghe/skills/ghe-status/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

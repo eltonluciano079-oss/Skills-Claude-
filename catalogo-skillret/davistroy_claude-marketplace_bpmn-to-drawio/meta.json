@@ -1,0 +1,15 @@
+{
+ "id": "19073cff-3fa1-420d-a4ed-c3873307669a",
+ "name": "bpmn-to-drawio",
+ "namespace": "@davistroy/claude-marketplace/bpmn-to-drawio",
+ "author": "davistroy",
+ "license": "mit",
+ "repo": "davistroy/claude-marketplace",
+ "source_url": "https://github.com/davistroy/claude-marketplace/tree/main/plugins/bpmn-plugin/skills/bpmn-to-drawio",
+ "raw_url": "https://raw.githubusercontent.com/davistroy/claude-marketplace/main/plugins/bpmn-plugin/skills/bpmn-to-drawio/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

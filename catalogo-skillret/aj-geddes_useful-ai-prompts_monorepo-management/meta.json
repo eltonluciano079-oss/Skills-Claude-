@@ -1,0 +1,15 @@
+{
+ "id": "26561c50-28b3-43b2-b633-fabefb757fc4",
+ "name": "monorepo-management",
+ "namespace": "@aj-geddes/useful-ai-prompts/monorepo-management",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/monorepo-management",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/monorepo-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

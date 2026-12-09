@@ -1,0 +1,15 @@
+{
+ "id": "0839cc40-2108-4e15-8912-b9c03ce1a2f2",
+ "name": "pymatgen",
+ "namespace": "@jkitchin/skillz/pymatgen",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/programming/pymatgen",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/programming/pymatgen/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e7831027-66a6-47a3-b189-563c1ff929a5",
+ "name": "software-debugging",
+ "namespace": "@majiayu000/claude-skill-registry/software-debugging",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/software-debugging",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/software-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

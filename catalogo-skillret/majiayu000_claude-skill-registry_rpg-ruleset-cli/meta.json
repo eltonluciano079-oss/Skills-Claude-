@@ -1,0 +1,15 @@
+{
+ "id": "e0f9956c-6b1b-43cf-846d-7639533d45a3",
+ "name": "rpg-ruleset-cli",
+ "namespace": "@majiayu000/claude-skill-registry/rpg-ruleset-cli",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rpg-ruleset-cli",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rpg-ruleset-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "18817f83-a7cc-4c47-8ed5-6981cfccd592",
+ "name": "backend-developer",
+ "namespace": "@truchot/claude-skills-test/backend-developer",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/skills/backend-developer",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/skills/backend-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

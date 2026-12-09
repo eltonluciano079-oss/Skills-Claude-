@@ -1,0 +1,15 @@
+{
+ "id": "4a61ffb9-37a0-4739-8ef1-b10cdc0d8721",
+ "name": "crispr-design-agent",
+ "namespace": "@mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-/CRISPR_Design_Agent",
+ "author": "mdbabumiamssm",
+ "license": "mit",
+ "repo": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+ "source_url": "https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-/tree/main/Skills/Genomics/CRISPR_Design_Agent",
+ "raw_url": "https://raw.githubusercontent.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-/main/Skills/Genomics/CRISPR_Design_Agent/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

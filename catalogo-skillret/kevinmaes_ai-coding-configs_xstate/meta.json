@@ -1,0 +1,15 @@
+{
+ "id": "bc64c092-d5ae-4564-8c4d-a0a4bafe3c22",
+ "name": "xstate",
+ "namespace": "@kevinmaes/ai-coding-configs/xstate",
+ "author": "kevinmaes",
+ "license": "mit",
+ "repo": "kevinmaes/ai-coding-configs",
+ "source_url": "https://github.com/kevinmaes/ai-coding-configs/tree/main/.claude/skills/xstate",
+ "raw_url": "https://raw.githubusercontent.com/kevinmaes/ai-coding-configs/main/.claude/skills/xstate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

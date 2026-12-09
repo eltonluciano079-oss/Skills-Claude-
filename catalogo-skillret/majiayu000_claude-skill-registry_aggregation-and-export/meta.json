@@ -1,0 +1,15 @@
+{
+ "id": "9f042cc2-f35b-422e-be12-7c0131ebd5b8",
+ "name": "Aggregation and Export",
+ "namespace": "@majiayu000/claude-skill-registry/aggregation-and-export",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/aggregation-and-export",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/aggregation-and-export/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

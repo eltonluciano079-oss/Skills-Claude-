@@ -1,0 +1,15 @@
+{
+ "id": "dec7ca04-a950-493c-a891-dd70172a49f0",
+ "name": "frappecli",
+ "namespace": "@clawdbot/skills/frappecli",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pasogott/frappecli",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pasogott/frappecli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "92fe5735-7e10-4b0c-8560-2c774c2034bd",
+ "name": "dojo-model",
+ "namespace": "@dojoengine/book/dojo-model",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/book",
+ "source_url": "https://github.com/dojoengine/book/tree/main/skills/dojo-model",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/book/main/skills/dojo-model/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

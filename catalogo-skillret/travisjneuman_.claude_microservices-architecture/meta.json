@@ -1,0 +1,15 @@
+{
+ "id": "634b2394-cf0c-4795-80fb-397824f8aa12",
+ "name": "microservices-architecture",
+ "namespace": "@travisjneuman/.claude/microservices-architecture",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/microservices-architecture",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/microservices-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

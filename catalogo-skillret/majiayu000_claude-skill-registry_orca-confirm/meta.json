@@ -1,0 +1,15 @@
+{
+ "id": "ec61e02d-3a0f-4845-a053-11e2c0b4e302",
+ "name": "orca-confirm",
+ "namespace": "@majiayu000/claude-skill-registry/orca-confirm",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/orca-confirm",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/orca-confirm/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

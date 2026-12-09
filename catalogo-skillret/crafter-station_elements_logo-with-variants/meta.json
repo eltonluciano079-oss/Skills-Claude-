@@ -1,0 +1,15 @@
+{
+ "id": "18240e68-4af4-4e74-8f44-17366dfa0c4d",
+ "name": "logo-with-variants",
+ "namespace": "@crafter-station/elements/logo-with-variants",
+ "author": "crafter-station",
+ "license": "mit",
+ "repo": "crafter-station/elements",
+ "source_url": "https://github.com/crafter-station/elements/tree/main/.claude/skills/logo-with-variants",
+ "raw_url": "https://raw.githubusercontent.com/crafter-station/elements/main/.claude/skills/logo-with-variants/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

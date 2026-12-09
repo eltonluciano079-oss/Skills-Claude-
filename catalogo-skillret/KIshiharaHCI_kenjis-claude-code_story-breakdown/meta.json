@@ -1,0 +1,15 @@
+{
+ "id": "73397d65-a551-44df-a81d-351c8787b130",
+ "name": "story-breakdown",
+ "namespace": "@KIshiharaHCI/kenjis-claude-code/story-breakdown",
+ "author": "KIshiharaHCI",
+ "license": "mit",
+ "repo": "KIshiharaHCI/kenjis-claude-code",
+ "source_url": "https://github.com/KIshiharaHCI/kenjis-claude-code/tree/main/skills/story-breakdown",
+ "raw_url": "https://raw.githubusercontent.com/KIshiharaHCI/kenjis-claude-code/main/skills/story-breakdown/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

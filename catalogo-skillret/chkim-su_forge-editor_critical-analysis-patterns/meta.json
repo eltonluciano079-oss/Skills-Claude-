@@ -1,0 +1,15 @@
+{
+ "id": "171161b7-2fbe-4218-a1dd-cc024fe70de1",
+ "name": "critical-analysis-patterns",
+ "namespace": "@chkim-su/forge-editor/critical-analysis-patterns",
+ "author": "chkim-su",
+ "license": "mit",
+ "repo": "chkim-su/forge-editor",
+ "source_url": "https://github.com/chkim-su/forge-editor/tree/main/skills/critical-analysis-patterns",
+ "raw_url": "https://raw.githubusercontent.com/chkim-su/forge-editor/main/skills/critical-analysis-patterns/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

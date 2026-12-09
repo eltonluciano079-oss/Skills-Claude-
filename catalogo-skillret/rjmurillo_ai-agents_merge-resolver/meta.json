@@ -1,0 +1,15 @@
+{
+ "id": "da837e78-4109-4517-acc0-f988b3feb2f0",
+ "name": "merge-resolver",
+ "namespace": "@rjmurillo/ai-agents/merge-resolver",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/merge-resolver",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/merge-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "de8e309e-e77f-41b2-a135-8142a2690319",
+ "name": "web-search-researcher",
+ "namespace": "@d-oit/do-novelist-ai/web-search-researcher",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/do-novelist-ai",
+ "source_url": "https://github.com/d-oit/do-novelist-ai/tree/main/.claude/skills/web-search-researcher",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/do-novelist-ai/main/.claude/skills/web-search-researcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5ae822a7-c63f-491f-918b-880e4842a336",
+ "name": "apple-contacts",
+ "namespace": "@clawdbot/skills/apple-contacts",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/tyler6204/apple-contacts",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/tyler6204/apple-contacts/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

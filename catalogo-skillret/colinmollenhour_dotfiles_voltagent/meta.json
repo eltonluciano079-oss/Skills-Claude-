@@ -1,0 +1,15 @@
+{
+ "id": "9e87e069-931f-40f3-bc68-6871feb0ad88",
+ "name": "VoltAgent Development",
+ "namespace": "@colinmollenhour/dotfiles/voltagent",
+ "author": "colinmollenhour",
+ "license": "apache-2.0",
+ "repo": "colinmollenhour/dotfiles",
+ "source_url": "https://github.com/colinmollenhour/dotfiles/tree/main/.claude/skills/voltagent",
+ "raw_url": "https://raw.githubusercontent.com/colinmollenhour/dotfiles/main/.claude/skills/voltagent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

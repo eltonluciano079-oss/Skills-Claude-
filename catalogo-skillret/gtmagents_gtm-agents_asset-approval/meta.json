@@ -1,0 +1,15 @@
+{
+ "id": "5e8f7e6d-bab1-4cb0-9d19-9355e2b7f9f7",
+ "name": "asset-approval",
+ "namespace": "@gtmagents/gtm-agents/asset-approval",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/partner-co-marketing-orchestration/skills/asset-approval",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/partner-co-marketing-orchestration/skills/asset-approval/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

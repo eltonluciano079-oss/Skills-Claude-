@@ -1,0 +1,15 @@
+{
+ "id": "f9edc834-cc3b-4fac-b7c3-8fe21bd803e6",
+ "name": "backend-dev-guidelines",
+ "namespace": "@jhouser/actionphase/backend-dev-guidelines",
+ "author": "jhouser",
+ "license": "mit",
+ "repo": "jhouser/actionphase",
+ "source_url": "https://github.com/jhouser/actionphase/tree/master/.claude/skills/backend-dev-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/jhouser/actionphase/master/.claude/skills/backend-dev-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b4058dd9-4d8c-4a03-837b-48edfe66e4d8",
+ "name": "income-approach-expert",
+ "namespace": "@reggiechan74/vp-real-estate/income-approach-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/income-approach-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/income-approach-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

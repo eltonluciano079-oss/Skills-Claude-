@@ -1,0 +1,15 @@
+{
+ "id": "b7af8bbb-ab44-4d4e-abf1-0dd2497777c3",
+ "name": "claude-hook-writer",
+ "namespace": "@secondsky/claude-skills/claude-hook-writer",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/claude-hook-writer/skills/claude-hook-writer",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/claude-hook-writer/skills/claude-hook-writer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

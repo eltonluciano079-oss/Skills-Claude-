@@ -1,0 +1,15 @@
+{
+ "id": "a3e854fc-d59d-4ed9-8ab3-d07cb09533bc",
+ "name": "create-slash-commands",
+ "namespace": "@glittercowboy/taches-cc-resources/create-slash-commands",
+ "author": "glittercowboy",
+ "license": "mit",
+ "repo": "glittercowboy/taches-cc-resources",
+ "source_url": "https://github.com/glittercowboy/taches-cc-resources/tree/main/skills/create-slash-commands",
+ "raw_url": "https://raw.githubusercontent.com/glittercowboy/taches-cc-resources/main/skills/create-slash-commands/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1b26095f-9a71-464f-bb4a-ff47732cab78",
+ "name": "Bun SQLite",
+ "namespace": "@secondsky/claude-skills/bun-sqlite",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-sqlite",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-sqlite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

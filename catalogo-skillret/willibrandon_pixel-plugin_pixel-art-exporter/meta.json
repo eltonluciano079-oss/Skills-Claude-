@@ -1,0 +1,15 @@
+{
+ "id": "72b1765b-06f4-46ff-ae5e-69c07fa6186b",
+ "name": "Pixel Art Exporter",
+ "namespace": "@willibrandon/pixel-plugin/pixel-art-exporter",
+ "author": "willibrandon",
+ "license": "mit",
+ "repo": "willibrandon/pixel-plugin",
+ "source_url": "https://github.com/willibrandon/pixel-plugin/tree/main/skills/pixel-art-exporter",
+ "raw_url": "https://raw.githubusercontent.com/willibrandon/pixel-plugin/main/skills/pixel-art-exporter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b6e24668-ac8f-4aa8-997e-afbe1f4da9be",
+ "name": "spec-refactoring",
+ "namespace": "@majiayu000/claude-skill-registry/spec-refactoring",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/spec-refactoring",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/spec-refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "refactor",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

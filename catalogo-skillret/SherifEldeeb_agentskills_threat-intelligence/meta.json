@@ -1,0 +1,15 @@
+{
+ "id": "620a0a26-324e-4150-bc2b-e1d0a5a88c72",
+ "name": "threat-intelligence",
+ "namespace": "@SherifEldeeb/agentskills/threat-intelligence",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/cybersecurity/threat-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/cybersecurity/threat-intelligence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "56ba8968-a78e-4136-9e39-ad9b0737c40c",
+ "name": "package-configuration",
+ "namespace": "@bretuobay/web-loom/package-configuration",
+ "author": "bretuobay",
+ "license": "mit",
+ "repo": "bretuobay/web-loom",
+ "source_url": "https://github.com/bretuobay/web-loom/tree/main/skills/package-configuration",
+ "raw_url": "https://raw.githubusercontent.com/bretuobay/web-loom/main/skills/package-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "59300bb5-ebbd-4d6f-9106-61c45f0eff45",
+ "name": "shared-memory",
+ "namespace": "@clawdbot/skills/shared-memory",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/christinetyip/shared-memory",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/christinetyip/shared-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

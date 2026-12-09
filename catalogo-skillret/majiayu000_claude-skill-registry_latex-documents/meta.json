@@ -1,0 +1,15 @@
+{
+ "id": "a7b10562-291b-4596-9295-ebda87d7dce9",
+ "name": "LaTeX Documents",
+ "namespace": "@majiayu000/claude-skill-registry/latex-documents",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/latex-documents",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/latex-documents/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

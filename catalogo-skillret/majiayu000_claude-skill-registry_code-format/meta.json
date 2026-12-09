@@ -1,0 +1,15 @@
+{
+ "id": "50e81dc5-2ae7-4788-93b0-f0b7a1635edd",
+ "name": "code-format",
+ "namespace": "@majiayu000/claude-skill-registry/code-format",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/code-format",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/code-format/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

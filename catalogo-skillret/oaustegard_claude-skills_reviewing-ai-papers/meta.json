@@ -1,0 +1,15 @@
+{
+ "id": "406982b0-14f3-4241-9eb7-e8c9e3b63c5f",
+ "name": "reviewing-ai-papers",
+ "namespace": "@oaustegard/claude-skills/reviewing-ai-papers",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/reviewing-ai-papers",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/reviewing-ai-papers/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

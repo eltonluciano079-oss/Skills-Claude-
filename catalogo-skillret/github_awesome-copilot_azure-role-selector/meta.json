@@ -1,0 +1,15 @@
+{
+ "id": "7fc11a46-90c2-4768-b54e-ff6fa5b8c6b9",
+ "name": "azure-role-selector",
+ "namespace": "@github/awesome-copilot/azure-role-selector",
+ "author": "github",
+ "license": "mit",
+ "repo": "github/awesome-copilot",
+ "source_url": "https://github.com/github/awesome-copilot/tree/main/skills/azure-role-selector",
+ "raw_url": "https://raw.githubusercontent.com/github/awesome-copilot/main/skills/azure-role-selector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

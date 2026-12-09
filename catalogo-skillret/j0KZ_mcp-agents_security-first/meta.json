@@ -1,0 +1,15 @@
+{
+ "id": "8a701d71-26bb-439a-8ecb-48de43bfa0f3",
+ "name": "security-first",
+ "namespace": "@j0KZ/mcp-agents/security-first",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/docs/universal-skills/security-first",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/docs/universal-skills/security-first/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

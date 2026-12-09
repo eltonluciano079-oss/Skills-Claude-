@@ -1,0 +1,15 @@
+{
+ "id": "dad131cd-636b-4490-aa7f-efac801715c2",
+ "name": "create-skill",
+ "namespace": "@qazuor/claude-code-config/create-skill.md",
+ "author": "qazuor",
+ "license": "mit",
+ "repo": "qazuor/claude-code-config",
+ "source_url": "https://github.com/qazuor/claude-code-config/tree/main/templates/commands/meta/create-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/qazuor/claude-code-config/main/templates/commands/meta/create-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

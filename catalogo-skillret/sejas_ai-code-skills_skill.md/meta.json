@@ -1,0 +1,15 @@
+{
+ "id": "0752e262-1387-4426-98ed-cf3edaa66a25",
+ "name": "intent-list",
+ "namespace": "@sejas/ai-code-skills/skill.md",
+ "author": "sejas",
+ "license": "mit",
+ "repo": "sejas/ai-code-skills",
+ "source_url": "https://github.com/sejas/ai-code-skills/tree/main/plugins/intents/commands/intent-list/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/sejas/ai-code-skills/main/plugins/intents/commands/intent-list/skill.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

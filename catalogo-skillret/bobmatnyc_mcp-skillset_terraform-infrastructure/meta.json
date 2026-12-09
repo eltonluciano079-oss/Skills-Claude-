@@ -1,0 +1,15 @@
+{
+ "id": "14ad4dc4-6dfa-48a1-9b9f-cad2026611f2",
+ "name": "Terraform Infrastructure as Code",
+ "namespace": "@bobmatnyc/mcp-skillset/terraform-infrastructure",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/mcp-skillset",
+ "source_url": "https://github.com/bobmatnyc/mcp-skillset/tree/main/docs/skill-templates/terraform-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/mcp-skillset/main/docs/skill-templates/terraform-infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

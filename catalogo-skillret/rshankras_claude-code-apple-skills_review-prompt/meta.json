@@ -1,0 +1,15 @@
+{
+ "id": "cbf95138-94ef-4ef4-8b7f-bfb88c4bdb41",
+ "name": "review-prompt",
+ "namespace": "@rshankras/claude-code-apple-skills/review-prompt",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/generators/review-prompt",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/generators/review-prompt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

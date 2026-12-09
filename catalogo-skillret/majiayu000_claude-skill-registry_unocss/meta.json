@@ -1,0 +1,15 @@
+{
+ "id": "5b064447-1d08-4eda-bc2b-15282cc76207",
+ "name": "unocss",
+ "namespace": "@majiayu000/claude-skill-registry/unocss",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/unocss",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/unocss/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

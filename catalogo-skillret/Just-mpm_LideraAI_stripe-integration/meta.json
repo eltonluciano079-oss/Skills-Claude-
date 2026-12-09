@@ -1,0 +1,15 @@
+{
+ "id": "15061b6f-31e5-4b85-a13e-30e2849808ed",
+ "name": "stripe-integration",
+ "namespace": "@Just-mpm/LideraAI/stripe-integration",
+ "author": "Just-mpm",
+ "license": "mit",
+ "repo": "Just-mpm/LideraAI",
+ "source_url": "https://github.com/Just-mpm/LideraAI/tree/master/.claude/skills/stripe-integration",
+ "raw_url": "https://raw.githubusercontent.com/Just-mpm/LideraAI/master/.claude/skills/stripe-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

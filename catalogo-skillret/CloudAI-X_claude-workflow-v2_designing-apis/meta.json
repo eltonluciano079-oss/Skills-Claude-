@@ -1,0 +1,15 @@
+{
+ "id": "51bd7379-6172-4128-9481-5afe040acb87",
+ "name": "designing-apis",
+ "namespace": "@CloudAI-X/claude-workflow-v2/designing-apis",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/claude-workflow-v2",
+ "source_url": "https://github.com/CloudAI-X/claude-workflow-v2/tree/main/skills/designing-apis",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/claude-workflow-v2/main/skills/designing-apis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

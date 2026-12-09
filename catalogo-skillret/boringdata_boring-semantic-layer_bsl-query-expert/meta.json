@@ -1,0 +1,15 @@
+{
+ "id": "341c8ad4-6982-499e-a0a4-539a53051097",
+ "name": "bsl-query-expert",
+ "namespace": "@boringdata/boring-semantic-layer/bsl-query-expert",
+ "author": "boringdata",
+ "license": "mit",
+ "repo": "boringdata/boring-semantic-layer",
+ "source_url": "https://github.com/boringdata/boring-semantic-layer/tree/main/docs/md/skills/claude-code/bsl-query-expert",
+ "raw_url": "https://raw.githubusercontent.com/boringdata/boring-semantic-layer/main/docs/md/skills/claude-code/bsl-query-expert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

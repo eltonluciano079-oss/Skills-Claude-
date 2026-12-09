@@ -1,0 +1,15 @@
+{
+ "id": "505cc3ed-ed9c-4e85-a31b-c83dad6a2ad2",
+ "name": "Runbooks & Ops",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/runbooks-ops",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/63-professional-services/runbooks-ops",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/63-professional-services/runbooks-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

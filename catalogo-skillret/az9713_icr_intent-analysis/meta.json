@@ -1,0 +1,15 @@
+{
+ "id": "d1d43edc-fe06-4349-9db8-b5d56e2f3487",
+ "name": "intent-analysis",
+ "namespace": "@az9713/icr/intent-analysis",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/icr",
+ "source_url": "https://github.com/az9713/icr/tree/main/skills/intent-analysis",
+ "raw_url": "https://raw.githubusercontent.com/az9713/icr/main/skills/intent-analysis/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

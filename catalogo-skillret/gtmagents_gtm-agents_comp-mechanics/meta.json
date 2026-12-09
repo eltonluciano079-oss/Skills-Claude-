@@ -1,0 +1,15 @@
+{
+ "id": "aa1b664d-cb01-4d84-8f2a-582898b6c77d",
+ "name": "comp-mechanics",
+ "namespace": "@gtmagents/gtm-agents/comp-mechanics",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-operations/skills/comp-mechanics",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-operations/skills/comp-mechanics/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

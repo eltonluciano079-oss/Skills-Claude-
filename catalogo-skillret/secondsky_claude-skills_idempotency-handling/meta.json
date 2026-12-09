@@ -1,0 +1,15 @@
+{
+ "id": "fad81f2c-1513-4328-9be8-6df12fbbabcb",
+ "name": "idempotency-handling",
+ "namespace": "@secondsky/claude-skills/idempotency-handling",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/idempotency-handling/skills/idempotency-handling",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/idempotency-handling/skills/idempotency-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

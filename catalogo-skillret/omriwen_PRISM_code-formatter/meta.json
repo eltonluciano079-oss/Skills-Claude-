@@ -1,0 +1,15 @@
+{
+ "id": "d2c9f2bd-1573-4d72-a6ce-6171aba3d204",
+ "name": "code-formatter",
+ "namespace": "@omriwen/PRISM/code-formatter",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/code-formatter",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/code-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15e70d12-068a-43f9-b24a-95d07cc3e624",
+ "name": "cui-java-core",
+ "namespace": "@cuioss/cui-llm-rules/cui-java-core",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-java-expert/skills/cui-java-core",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-java-expert/skills/cui-java-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

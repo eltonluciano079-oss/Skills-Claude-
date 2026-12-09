@@ -1,0 +1,15 @@
+{
+ "id": "fc3809be-2851-44c0-be98-170669208abd",
+ "name": "write-app-change-log",
+ "namespace": "@AnySoftKeyboard/janus/write-app-change-log",
+ "author": "AnySoftKeyboard",
+ "license": "apache-2.0",
+ "repo": "AnySoftKeyboard/janus",
+ "source_url": "https://github.com/AnySoftKeyboard/janus/tree/main/.claude/skills/write-app-change-log",
+ "raw_url": "https://raw.githubusercontent.com/AnySoftKeyboard/janus/main/.claude/skills/write-app-change-log/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

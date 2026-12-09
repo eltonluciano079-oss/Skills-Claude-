@@ -1,0 +1,15 @@
+{
+ "id": "fb5968d5-7e8c-4ef3-bee3-b2bd2052be6d",
+ "name": "project-syncer",
+ "namespace": "@majiayu000/claude-skill-registry/project-syncer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/project-syncer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/project-syncer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

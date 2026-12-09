@@ -1,0 +1,15 @@
+{
+ "id": "362e3f56-b4d0-4709-9933-ae6e0f6c8fe7",
+ "name": "PETase 2024â2025 Literature Scan",
+ "namespace": "@majiayu000/claude-skill-registry/petase-20242025-literature-scan",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/petase-20242025-literature-scan",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/petase-20242025-literature-scan/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

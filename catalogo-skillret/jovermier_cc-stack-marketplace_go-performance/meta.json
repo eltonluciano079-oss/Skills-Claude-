@@ -1,0 +1,15 @@
+{
+ "id": "289d579b-8346-4f86-901c-a8217e41f2dd",
+ "name": "go-performance",
+ "namespace": "@jovermier/cc-stack-marketplace/go-performance",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/cc-stack-marketplace",
+ "source_url": "https://github.com/jovermier/cc-stack-marketplace/tree/main/plugins/cc-go/skills/go-performance",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/cc-stack-marketplace/main/plugins/cc-go/skills/go-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

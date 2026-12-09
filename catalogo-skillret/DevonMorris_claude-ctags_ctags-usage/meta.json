@@ -1,0 +1,15 @@
+{
+ "id": "4444c982-bfdd-43ef-8836-422afda837a7",
+ "name": "ctags-usage",
+ "namespace": "@DevonMorris/claude-ctags/ctags-usage",
+ "author": "DevonMorris",
+ "license": "mit",
+ "repo": "DevonMorris/claude-ctags",
+ "source_url": "https://github.com/DevonMorris/claude-ctags/tree/main/plugins/claude-ctags/skills/ctags-usage",
+ "raw_url": "https://raw.githubusercontent.com/DevonMorris/claude-ctags/main/plugins/claude-ctags/skills/ctags-usage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

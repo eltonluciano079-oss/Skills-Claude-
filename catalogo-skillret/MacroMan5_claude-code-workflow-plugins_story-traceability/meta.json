@@ -1,0 +1,15 @@
+{
+ "id": "92de88c6-b018-423b-9cdb-e2e55bbc069c",
+ "name": "story-traceability",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/story-traceability",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/story-traceability",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/story-traceability/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

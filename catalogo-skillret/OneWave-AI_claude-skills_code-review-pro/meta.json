@@ -1,0 +1,15 @@
+{
+ "id": "41b93670-4979-4052-955b-a1d799229b5b",
+ "name": "code-review-pro",
+ "namespace": "@OneWave-AI/claude-skills/code-review-pro",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/code-review-pro",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/code-review-pro/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

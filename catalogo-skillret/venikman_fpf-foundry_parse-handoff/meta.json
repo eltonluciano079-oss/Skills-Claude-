@@ -1,0 +1,15 @@
+{
+ "id": "09515674-826d-46f6-98f3-ba8706a77a71",
+ "name": "workflow/parse-handoff",
+ "namespace": "@venikman/fpf-foundry/parse-handoff",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/design/skills/workflow/parse-handoff",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/design/skills/workflow/parse-handoff/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

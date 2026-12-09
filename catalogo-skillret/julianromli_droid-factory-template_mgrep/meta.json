@@ -1,0 +1,15 @@
+{
+ "id": "6a7876ec-67ee-4ef6-b9b0-864e749bedd0",
+ "name": "mgrep",
+ "namespace": "@julianromli/droid-factory-template/mgrep",
+ "author": "julianromli",
+ "license": "mit",
+ "repo": "julianromli/droid-factory-template",
+ "source_url": "https://github.com/julianromli/droid-factory-template/tree/main/skills/mgrep",
+ "raw_url": "https://raw.githubusercontent.com/julianromli/droid-factory-template/main/skills/mgrep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

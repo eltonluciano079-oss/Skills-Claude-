@@ -1,0 +1,15 @@
+{
+ "id": "0287f01c-8cba-40cd-a6fa-a71bc11d367f",
+ "name": "tables",
+ "namespace": "@majiayu000/claude-skill-registry/tables",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tables",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tables/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

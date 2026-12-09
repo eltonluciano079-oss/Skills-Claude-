@@ -1,0 +1,15 @@
+{
+ "id": "b85e89ce-9680-46f0-bd18-d6d491dc1c15",
+ "name": "flashcards",
+ "namespace": "@dwfennell/claude-skills/flashcards",
+ "author": "dwfennell",
+ "license": "mit",
+ "repo": "dwfennell/claude-skills",
+ "source_url": "https://github.com/dwfennell/claude-skills/tree/main/flashcards",
+ "raw_url": "https://raw.githubusercontent.com/dwfennell/claude-skills/main/flashcards/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

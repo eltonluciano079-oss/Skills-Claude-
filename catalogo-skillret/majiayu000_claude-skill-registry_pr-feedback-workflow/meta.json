@@ -1,0 +1,15 @@
+{
+ "id": "5a2e762b-f0fb-489f-8209-e51aebabbba5",
+ "name": "pr-feedback-workflow",
+ "namespace": "@majiayu000/claude-skill-registry/pr-feedback-workflow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pr-feedback-workflow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pr-feedback-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

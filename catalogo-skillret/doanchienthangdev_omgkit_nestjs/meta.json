@@ -1,0 +1,15 @@
+{
+ "id": "256057d6-6ce0-4690-9827-1f57dd625257",
+ "name": "building-nestjs-apis",
+ "namespace": "@doanchienthangdev/omgkit/nestjs",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frameworks/nestjs",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frameworks/nestjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

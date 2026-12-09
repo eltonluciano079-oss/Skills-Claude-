@@ -1,0 +1,15 @@
+{
+ "id": "11176878-59c4-405d-8a98-523b97686a50",
+ "name": "customizing-errors",
+ "namespace": "@djankies/claude-configs/customizing-errors",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/zod-4/skills/customizing-errors",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/zod-4/skills/customizing-errors/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

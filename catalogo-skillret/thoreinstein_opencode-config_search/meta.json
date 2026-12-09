@@ -1,0 +1,15 @@
+{
+ "id": "545a6fbf-c7b0-4ec1-8a03-abfd423196ef",
+ "name": "search",
+ "namespace": "@thoreinstein/opencode-config/search",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/search",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

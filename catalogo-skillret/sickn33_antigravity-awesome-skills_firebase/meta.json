@@ -1,0 +1,15 @@
+{
+ "id": "1ba0fe42-f1b8-4a3a-a531-29f6ee2026d5",
+ "name": "firebase",
+ "namespace": "@sickn33/antigravity-awesome-skills/firebase",
+ "author": "sickn33",
+ "license": "mit",
+ "repo": "sickn33/antigravity-awesome-skills",
+ "source_url": "https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/firebase",
+ "raw_url": "https://raw.githubusercontent.com/sickn33/antigravity-awesome-skills/main/skills/firebase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

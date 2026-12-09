@@ -1,0 +1,15 @@
+{
+ "id": "b9bd269e-74e7-41cf-b24b-d775cb6ce9e3",
+ "name": "blogwatcher",
+ "namespace": "@clawdbot/clawdbot/blogwatcher",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/blogwatcher",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/blogwatcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

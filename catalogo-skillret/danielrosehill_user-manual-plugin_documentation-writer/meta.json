@@ -1,0 +1,15 @@
+{
+ "id": "783f2bf6-e6f7-486d-86a1-9b1a32e4a1e0",
+ "name": "documentation-writer",
+ "namespace": "@danielrosehill/user-manual-plugin/documentation-writer",
+ "author": "danielrosehill",
+ "license": "mit",
+ "repo": "danielrosehill/user-manual-plugin",
+ "source_url": "https://github.com/danielrosehill/user-manual-plugin/tree/main/skills/documentation-writer",
+ "raw_url": "https://raw.githubusercontent.com/danielrosehill/user-manual-plugin/main/skills/documentation-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

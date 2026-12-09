@@ -1,0 +1,15 @@
+{
+ "id": "6ce76258-cc85-4bb9-bc83-925be60660c5",
+ "name": "resilience-patterns",
+ "namespace": "@melodic-software/claude-code-plugins/resilience-patterns",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/enterprise-architecture/skills/resilience-patterns",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/enterprise-architecture/skills/resilience-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

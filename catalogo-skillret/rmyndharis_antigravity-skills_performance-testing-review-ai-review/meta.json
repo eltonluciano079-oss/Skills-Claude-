@@ -1,0 +1,15 @@
+{
+ "id": "15df59cf-d742-4919-a462-a2aa0d2f7274",
+ "name": "performance-testing-review-ai-review",
+ "namespace": "@rmyndharis/antigravity-skills/performance-testing-review-ai-review",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/performance-testing-review-ai-review",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/performance-testing-review-ai-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

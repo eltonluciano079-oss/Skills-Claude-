@@ -1,0 +1,15 @@
+{
+ "id": "c25f0f90-00cc-4399-94ec-98cc82c27780",
+ "name": "grepai",
+ "namespace": "@yoanbernabeu/grepai/grepai",
+ "author": "yoanbernabeu",
+ "license": "mit",
+ "repo": "yoanbernabeu/grepai",
+ "source_url": "https://github.com/yoanbernabeu/grepai/tree/main/.claude/skills/grepai",
+ "raw_url": "https://raw.githubusercontent.com/yoanbernabeu/grepai/main/.claude/skills/grepai/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

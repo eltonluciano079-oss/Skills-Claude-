@@ -1,0 +1,15 @@
+{
+ "id": "8f9745b0-8209-46e9-91cf-5cbf019767ca",
+ "name": "flowkit-naming",
+ "namespace": "@webflow/webflow-skills/flowkit-naming",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/flowkit-naming",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-skills/skills/flowkit-naming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5a4cd794-3a27-4806-92dd-876b64fa6c59",
+ "name": "assessment-creator",
+ "namespace": "@SquizAI/AI_bootcamp/assessment-creator",
+ "author": "SquizAI",
+ "license": "mit",
+ "repo": "SquizAI/AI_bootcamp",
+ "source_url": "https://github.com/SquizAI/AI_bootcamp/tree/main/.claude/skills/assessment-creator",
+ "raw_url": "https://raw.githubusercontent.com/SquizAI/AI_bootcamp/main/.claude/skills/assessment-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

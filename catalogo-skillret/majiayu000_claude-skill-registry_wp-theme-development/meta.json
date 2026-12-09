@@ -1,0 +1,15 @@
+{
+ "id": "740fb783-2bb0-4a4a-8531-1bc0d3055a32",
+ "name": "wp-theme-development",
+ "namespace": "@majiayu000/claude-skill-registry/wp-theme-development",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/wp-theme-development",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/wp-theme-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

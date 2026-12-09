@@ -1,0 +1,15 @@
+{
+ "id": "487f3c90-607f-4f28-876e-16f605608344",
+ "name": "filling-pdf-forms",
+ "namespace": "@jhs/Chatfield/filling-pdf-forms",
+ "author": "jhs",
+ "license": "apache-2.0",
+ "repo": "jhs/Chatfield",
+ "source_url": "https://github.com/jhs/Chatfield/tree/main/Claude/filling-pdf-forms/skills/filling-pdf-forms",
+ "raw_url": "https://raw.githubusercontent.com/jhs/Chatfield/main/Claude/filling-pdf-forms/skills/filling-pdf-forms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

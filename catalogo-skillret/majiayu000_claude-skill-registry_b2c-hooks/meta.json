@@ -1,0 +1,15 @@
+{
+ "id": "fa64750a-1401-4518-9662-4ceb0ec522cf",
+ "name": "b2c-hooks",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-hooks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-hooks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-hooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d2351ce3-cb6f-4753-b990-ce0bd55a9f2d",
+ "name": "docs-snippets",
+ "namespace": "@majiayu000/claude-skill-registry/docs-snippets",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/docs-snippets",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/docs-snippets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b6dd8137-0677-42d8-ac6d-1822f96b82b4",
+ "name": "cold-outreach",
+ "namespace": "@gtmagents/gtm-agents/cold-outreach",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-prospecting/skills/cold-outreach",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-prospecting/skills/cold-outreach/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

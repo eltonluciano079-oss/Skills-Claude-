@@ -1,0 +1,15 @@
+{
+ "id": "b69d4248-3ca9-46ef-ae53-e78f6a3ee6fe",
+ "name": "development-guidelines",
+ "namespace": "@inchan/zettel-memory/development-guidelines",
+ "author": "inchan",
+ "license": "mit",
+ "repo": "inchan/zettel-memory",
+ "source_url": "https://github.com/inchan/zettel-memory/tree/main/.claude/skills/development-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/inchan/zettel-memory/main/.claude/skills/development-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9df18fc4-dbef-4fd2-b8a0-58522543ee40",
+ "name": "frappe-workflow-generator",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-workflow-generator",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-workflow-generator",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-workflow-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "33149fdb-a9e2-4e23-af0c-d87cc1da6faa",
+ "name": "generate-tasks",
+ "namespace": "@yokharian/AIBoilerplate/generate-tasks",
+ "author": "yokharian",
+ "license": "mit",
+ "repo": "yokharian/AIBoilerplate",
+ "source_url": "https://github.com/yokharian/AIBoilerplate/tree/master/.agents/skills/generate-tasks",
+ "raw_url": "https://raw.githubusercontent.com/yokharian/AIBoilerplate/master/.agents/skills/generate-tasks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c900b847-a158-408d-9737-fad4ed994ee6",
+ "name": "koan-data-modeling",
+ "namespace": "@sylin-org/koan-framework/data-modeling",
+ "author": "sylin-org",
+ "license": "apache-2.0",
+ "repo": "sylin-org/koan-framework",
+ "source_url": "https://github.com/sylin-org/koan-framework/tree/main/.claude/skills/data-modeling",
+ "raw_url": "https://raw.githubusercontent.com/sylin-org/koan-framework/main/.claude/skills/data-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

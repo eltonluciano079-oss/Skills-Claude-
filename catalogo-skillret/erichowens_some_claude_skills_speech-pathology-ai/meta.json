@@ -1,0 +1,15 @@
+{
+ "id": "401a1dd8-a7a0-4d7f-be34-509c9983d140",
+ "name": "speech-pathology-ai",
+ "namespace": "@erichowens/some_claude_skills/speech-pathology-ai",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/speech-pathology-ai",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/speech-pathology-ai/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

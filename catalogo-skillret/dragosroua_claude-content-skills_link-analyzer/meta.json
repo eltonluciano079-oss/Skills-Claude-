@@ -1,0 +1,15 @@
+{
+ "id": "01896db6-1808-4391-889a-d8151589c587",
+ "name": "link-analyzer",
+ "namespace": "@dragosroua/claude-content-skills/link-analyzer",
+ "author": "dragosroua",
+ "license": "mit",
+ "repo": "dragosroua/claude-content-skills",
+ "source_url": "https://github.com/dragosroua/claude-content-skills/tree/main/skills/link-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/dragosroua/claude-content-skills/main/skills/link-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d3e90ea1-a451-4f27-a41f-4bd850ed1d9c",
+ "name": "training-llms-megatron",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/megatron-core",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/08-distributed-training/megatron-core",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/08-distributed-training/megatron-core/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

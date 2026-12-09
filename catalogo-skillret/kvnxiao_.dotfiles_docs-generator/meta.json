@@ -1,0 +1,15 @@
+{
+ "id": "2fe5a66e-ac3d-4256-b196-46c6c68a0a49",
+ "name": "docs-generator",
+ "namespace": "@kvnxiao/.dotfiles/docs-generator",
+ "author": "kvnxiao",
+ "license": "mit",
+ "repo": "kvnxiao/.dotfiles",
+ "source_url": "https://github.com/kvnxiao/.dotfiles/tree/main/claude/skills/docs-generator",
+ "raw_url": "https://raw.githubusercontent.com/kvnxiao/.dotfiles/main/claude/skills/docs-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

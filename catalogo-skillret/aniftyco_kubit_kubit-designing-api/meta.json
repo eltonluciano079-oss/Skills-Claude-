@@ -1,0 +1,15 @@
+{
+ "id": "36b83740-4524-41fa-8918-1d83803077ab",
+ "name": "kubit-designing-api",
+ "namespace": "@aniftyco/kubit/kubit-designing-api",
+ "author": "aniftyco",
+ "license": "mit",
+ "repo": "aniftyco/kubit",
+ "source_url": "https://github.com/aniftyco/kubit/tree/master/.claude/skills/kubit-designing-api",
+ "raw_url": "https://raw.githubusercontent.com/aniftyco/kubit/master/.claude/skills/kubit-designing-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

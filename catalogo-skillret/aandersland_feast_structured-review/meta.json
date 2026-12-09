@@ -1,0 +1,15 @@
+{
+ "id": "3c641691-5139-4822-9969-26e4957ac9c7",
+ "name": "structured-review",
+ "namespace": "@aandersland/feast/structured-review",
+ "author": "aandersland",
+ "license": "mit",
+ "repo": "aandersland/feast",
+ "source_url": "https://github.com/aandersland/feast/tree/main/.claude/skills/structured-review",
+ "raw_url": "https://raw.githubusercontent.com/aandersland/feast/main/.claude/skills/structured-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

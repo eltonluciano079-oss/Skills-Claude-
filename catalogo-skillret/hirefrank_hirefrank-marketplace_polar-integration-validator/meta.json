@@ -1,0 +1,15 @@
+{
+ "id": "b32ca52d-b27c-4df8-9615-ac5284b9b001",
+ "name": "polar-integration-validator",
+ "namespace": "@hirefrank/hirefrank-marketplace/polar-integration-validator",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/polar-integration-validator",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/polar-integration-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ce0d4e90-302a-4e07-9199-f9381876bfd8",
+ "name": "large-document-processing",
+ "namespace": "@findinfinitelabs/chuuk/large-document-processing",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/large-document-processing",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/large-document-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

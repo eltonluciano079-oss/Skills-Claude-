@@ -1,0 +1,15 @@
+{
+ "id": "1f5a15e2-e3b9-4b1f-99b5-72674c59bfd2",
+ "name": "release-guard",
+ "namespace": "@majiayu000/claude-skill-registry/release-guard",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/release-guard",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/release-guard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

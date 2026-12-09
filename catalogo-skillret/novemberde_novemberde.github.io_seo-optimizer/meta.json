@@ -1,0 +1,15 @@
+{
+ "id": "9378f3b0-f2c5-4d9d-a1ef-e0e66fb4a00b",
+ "name": "seo-optimizer",
+ "namespace": "@novemberde/novemberde.github.io/seo-optimizer",
+ "author": "novemberde",
+ "license": "mit",
+ "repo": "novemberde/novemberde.github.io",
+ "source_url": "https://github.com/novemberde/novemberde.github.io/tree/hugo/.claude/skills/seo-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/novemberde/novemberde.github.io/hugo/.claude/skills/seo-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

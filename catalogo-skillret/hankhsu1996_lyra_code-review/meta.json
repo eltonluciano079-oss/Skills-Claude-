@@ -1,0 +1,15 @@
+{
+ "id": "e2deaee9-9b06-48c8-a9e7-66ec76c07bd9",
+ "name": "code-review",
+ "namespace": "@hankhsu1996/lyra/code-review",
+ "author": "hankhsu1996",
+ "license": "mit",
+ "repo": "hankhsu1996/lyra",
+ "source_url": "https://github.com/hankhsu1996/lyra/tree/main/.claude/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/hankhsu1996/lyra/main/.claude/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "67e19914-b41b-47d0-b500-29f82525dff3",
+ "name": "frontend-developer",
+ "namespace": "@donggyun112/ai-librarian/frontend-developer",
+ "author": "donggyun112",
+ "license": "apache-2.0",
+ "repo": "donggyun112/ai-librarian",
+ "source_url": "https://github.com/donggyun112/ai-librarian/tree/main/.claude/skills/frontend-developer",
+ "raw_url": "https://raw.githubusercontent.com/donggyun112/ai-librarian/main/.claude/skills/frontend-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

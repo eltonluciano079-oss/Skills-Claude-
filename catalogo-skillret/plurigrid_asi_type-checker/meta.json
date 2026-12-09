@@ -1,0 +1,15 @@
+{
+ "id": "7b9267b9-e0e7-4a38-b315-a03b0e192577",
+ "name": "type-checker",
+ "namespace": "@plurigrid/asi/type-checker",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/type-checker",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/type-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

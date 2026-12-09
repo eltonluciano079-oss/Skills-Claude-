@@ -1,0 +1,15 @@
+{
+ "id": "098298fc-99d4-4df2-8845-f1534b21ca88",
+ "name": "tableconvert",
+ "namespace": "@martianzhang/tableconvert/tableconvert",
+ "author": "martianzhang",
+ "license": "apache-2.0",
+ "repo": "martianzhang/tableconvert",
+ "source_url": "https://github.com/martianzhang/tableconvert/tree/main/skills/tableconvert",
+ "raw_url": "https://raw.githubusercontent.com/martianzhang/tableconvert/main/skills/tableconvert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

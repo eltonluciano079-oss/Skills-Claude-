@@ -1,0 +1,15 @@
+{
+ "id": "7cb32738-d342-496b-88e4-5119a2ffb7d8",
+ "name": "deep-gemini",
+ "namespace": "@VCnoC/Claude-Code-Zen-mcp-Skill-Work/deep-gemini",
+ "author": "VCnoC",
+ "license": "apache-2.0",
+ "repo": "VCnoC/Claude-Code-Zen-mcp-Skill-Work",
+ "source_url": "https://github.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/tree/main/skills/deep-gemini",
+ "raw_url": "https://raw.githubusercontent.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/main/skills/deep-gemini/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

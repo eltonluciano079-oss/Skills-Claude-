@@ -1,0 +1,15 @@
+{
+ "id": "cf7f03a9-b41a-4a33-9728-50c0cf89cdd9",
+ "name": "css-architecture",
+ "namespace": "@aj-geddes/useful-ai-prompts/css-architecture",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/css-architecture",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/css-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

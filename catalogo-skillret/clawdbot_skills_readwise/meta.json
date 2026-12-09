@@ -1,0 +1,15 @@
+{
+ "id": "f1f32768-16aa-4bf6-851a-7af4d6f3ef0b",
+ "name": "readwise",
+ "namespace": "@clawdbot/skills/readwise",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/refrigerator/readwise",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/refrigerator/readwise/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

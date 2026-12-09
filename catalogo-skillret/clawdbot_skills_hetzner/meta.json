@@ -1,0 +1,15 @@
+{
+ "id": "3669e1ea-26ed-4616-bf02-723005fa67f5",
+ "name": "hetzner",
+ "namespace": "@clawdbot/skills/hetzner",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/thesethrose/hetzner",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/thesethrose/hetzner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

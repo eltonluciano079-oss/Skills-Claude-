@@ -1,0 +1,15 @@
+{
+ "id": "f2922c81-d382-46ce-8027-cea5ecfc3c28",
+ "name": "trello-manager",
+ "namespace": "@kedbin/opencode-skills/trello-manager",
+ "author": "kedbin",
+ "license": "mit",
+ "repo": "kedbin/opencode-skills",
+ "source_url": "https://github.com/kedbin/opencode-skills/tree/main/skills/trello-manager",
+ "raw_url": "https://raw.githubusercontent.com/kedbin/opencode-skills/main/skills/trello-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

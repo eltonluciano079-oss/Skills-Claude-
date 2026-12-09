@@ -1,0 +1,15 @@
+{
+ "id": "594a5cea-b6e7-473a-8d70-47e80d41d12f",
+ "name": "inbox-assistant",
+ "namespace": "@dparedesi/inboxd/inbox-assistant",
+ "author": "dparedesi",
+ "license": "mit",
+ "repo": "dparedesi/inboxd",
+ "source_url": "https://github.com/dparedesi/inboxd/tree/main/.claude/skills/inbox-assistant",
+ "raw_url": "https://raw.githubusercontent.com/dparedesi/inboxd/main/.claude/skills/inbox-assistant/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

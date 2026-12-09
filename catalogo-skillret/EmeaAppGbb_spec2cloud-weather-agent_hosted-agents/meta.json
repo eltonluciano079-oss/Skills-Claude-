@@ -1,0 +1,15 @@
+{
+ "id": "25b8dbd1-05c6-4da7-9fbe-d4a9eb45c530",
+ "name": "Hosted Agents in Microsoft Foundry",
+ "namespace": "@EmeaAppGbb/spec2cloud-weather-agent/hosted-agents",
+ "author": "EmeaAppGbb",
+ "license": "mit",
+ "repo": "EmeaAppGbb/spec2cloud-weather-agent",
+ "source_url": "https://github.com/EmeaAppGbb/spec2cloud-weather-agent/tree/main/.github/skills/hosted-agents",
+ "raw_url": "https://raw.githubusercontent.com/EmeaAppGbb/spec2cloud-weather-agent/main/.github/skills/hosted-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

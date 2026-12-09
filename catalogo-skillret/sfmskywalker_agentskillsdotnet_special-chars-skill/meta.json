@@ -1,0 +1,15 @@
+{
+ "id": "a3dc593c-7892-4e55-99e6-d630c543d29d",
+ "name": "special-chars-skill",
+ "namespace": "@sfmskywalker/agentskillsdotnet/special-chars-skill",
+ "author": "sfmskywalker",
+ "license": "mit",
+ "repo": "sfmskywalker/agentskillsdotnet",
+ "source_url": "https://github.com/sfmskywalker/agentskillsdotnet/tree/main/fixtures/skills/special-chars-skill",
+ "raw_url": "https://raw.githubusercontent.com/sfmskywalker/agentskillsdotnet/main/fixtures/skills/special-chars-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "856d8f6f-0060-478f-9474-f0baeb757044",
+ "name": "unity-game-ui-toolkit-design",
+ "namespace": "@akiojin/unity-mcp-server/unity-game-ui-toolkit-design",
+ "author": "akiojin",
+ "license": "mit",
+ "repo": "akiojin/unity-mcp-server",
+ "source_url": "https://github.com/akiojin/unity-mcp-server/tree/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-game-ui-toolkit-design",
+ "raw_url": "https://raw.githubusercontent.com/akiojin/unity-mcp-server/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-game-ui-toolkit-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

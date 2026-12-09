@@ -1,0 +1,15 @@
+{
+ "id": "0073fcca-2de7-432d-8e54-003638e27645",
+ "name": "prisma-connection-pool-exhaustion",
+ "namespace": "@blader/Claudeception/prisma-connection-pool-exhaustion",
+ "author": "blader",
+ "license": "mit",
+ "repo": "blader/Claudeception",
+ "source_url": "https://github.com/blader/Claudeception/tree/main/examples/prisma-connection-pool-exhaustion",
+ "raw_url": "https://raw.githubusercontent.com/blader/Claudeception/main/examples/prisma-connection-pool-exhaustion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

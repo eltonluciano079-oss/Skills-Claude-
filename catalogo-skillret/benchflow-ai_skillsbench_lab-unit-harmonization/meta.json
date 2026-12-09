@@ -1,0 +1,15 @@
+{
+ "id": "353c43ba-cf65-4bcd-bf91-c524c187d943",
+ "name": "lab-unit-harmonization",
+ "namespace": "@benchflow-ai/skillsbench/lab-unit-harmonization",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

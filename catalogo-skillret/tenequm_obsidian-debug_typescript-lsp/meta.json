@@ -1,0 +1,15 @@
+{
+ "id": "30f59165-2d2f-4c15-bfbf-b80855fc814e",
+ "name": "typescript-lsp",
+ "namespace": "@tenequm/obsidian-debug/typescript-lsp",
+ "author": "tenequm",
+ "license": "mit",
+ "repo": "tenequm/obsidian-debug",
+ "source_url": "https://github.com/tenequm/obsidian-debug/tree/main/.claude/skills/typescript-lsp",
+ "raw_url": "https://raw.githubusercontent.com/tenequm/obsidian-debug/main/.claude/skills/typescript-lsp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

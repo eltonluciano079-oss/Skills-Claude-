@@ -1,0 +1,15 @@
+{
+ "id": "ac3860d7-9adb-4fc2-abaa-ab39b3bd971c",
+ "name": "bubbletea",
+ "namespace": "@hmans/beans/bubbletea",
+ "author": "hmans",
+ "license": "apache-2.0",
+ "repo": "hmans/beans",
+ "source_url": "https://github.com/hmans/beans/tree/main/.claude/skills/bubbletea",
+ "raw_url": "https://raw.githubusercontent.com/hmans/beans/main/.claude/skills/bubbletea/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

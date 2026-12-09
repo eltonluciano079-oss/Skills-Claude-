@@ -1,0 +1,15 @@
+{
+ "id": "de3c2e9d-0154-4b55-8888-866d38a60832",
+ "name": "workspace-unified",
+ "namespace": "@plurigrid/asi/workspace-unified",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/workspace-unified",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/workspace-unified/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

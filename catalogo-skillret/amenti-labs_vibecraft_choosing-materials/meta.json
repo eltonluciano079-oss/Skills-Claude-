@@ -1,0 +1,15 @@
+{
+ "id": "9b7e7c53-ec03-4cdf-811a-1c00ccc6a133",
+ "name": "choosing-materials",
+ "namespace": "@amenti-labs/vibecraft/choosing-materials",
+ "author": "amenti-labs",
+ "license": "mit",
+ "repo": "amenti-labs/vibecraft",
+ "source_url": "https://github.com/amenti-labs/vibecraft/tree/main/agent/.claude/skills/choosing-materials",
+ "raw_url": "https://raw.githubusercontent.com/amenti-labs/vibecraft/main/agent/.claude/skills/choosing-materials/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

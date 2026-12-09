@@ -1,0 +1,15 @@
+{
+ "id": "2a5bc316-7bac-4e6d-8e6e-4e0b2e6949d3",
+ "name": "workflow-orchestrator",
+ "namespace": "@zenobi-us/dotfiles/workflow-orchestrator",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/meta-orchestration/workflow-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/meta-orchestration/workflow-orchestrator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2f37cf83-5bb7-48d8-a2ae-6f0cf79af1dd",
+ "name": "doc-to-vector-dataset-generator",
+ "namespace": "@patricio0312rev/skillset/doc-to-vector-dataset-generator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/ai-engineering/doc-to-vector-dataset-generator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/ai-engineering/doc-to-vector-dataset-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

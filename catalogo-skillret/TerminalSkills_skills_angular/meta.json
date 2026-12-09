@@ -1,0 +1,15 @@
+{
+ "id": "3bc2cbc0-8af8-4f3c-93b2-dac23df705e2",
+ "name": "angular",
+ "namespace": "@TerminalSkills/skills/angular",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/angular",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/angular/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

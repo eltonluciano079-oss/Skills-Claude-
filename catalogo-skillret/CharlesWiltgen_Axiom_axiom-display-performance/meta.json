@@ -1,0 +1,15 @@
+{
+ "id": "0ed7e835-80a2-4393-b4b3-9febf876bc0c",
+ "name": "axiom-display-performance",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-display-performance",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-display-performance",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-display-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15bb7e53-5778-4d60-aa0f-457dd426419b",
+ "name": "rag-systems",
+ "namespace": "@doanchienthangdev/omgkit/rag-systems",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ai-engineering/rag-systems",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ai-engineering/rag-systems/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

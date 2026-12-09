@@ -1,0 +1,15 @@
+{
+ "id": "7610b8ab-04d4-4d61-bb5a-55851e000e70",
+ "name": "inference-optimization",
+ "namespace": "@doanchienthangdev/omgkit/inference-optimization",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/ai-engineering/inference-optimization",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/ai-engineering/inference-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

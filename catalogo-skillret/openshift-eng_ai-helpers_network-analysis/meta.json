@@ -1,0 +1,15 @@
+{
+ "id": "d17be3ad-da68-49d9-a808-d43b7d828987",
+ "name": "Network Analysis",
+ "namespace": "@openshift-eng/ai-helpers/network-analysis",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/sosreport/skills/network-analysis",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/sosreport/skills/network-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

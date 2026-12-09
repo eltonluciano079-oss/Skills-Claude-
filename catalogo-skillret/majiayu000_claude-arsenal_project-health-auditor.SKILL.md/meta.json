@@ -1,0 +1,15 @@
+{
+ "id": "b7d28b20-fc48-4dcc-8f59-fa42fcbcb861",
+ "name": "project-health-auditor",
+ "namespace": "@majiayu000/claude-arsenal/project-health-auditor.SKILL.md",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/project-health-auditor.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/project-health-auditor.SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

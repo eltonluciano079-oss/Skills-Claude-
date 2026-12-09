@@ -1,0 +1,15 @@
+{
+ "id": "2a1eab52-1fe4-402c-84be-f792563340d9",
+ "name": "reviewing-component-architecture",
+ "namespace": "@djankies/claude-configs/reviewing-component-architecture",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/reviewing-component-architecture",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/reviewing-component-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

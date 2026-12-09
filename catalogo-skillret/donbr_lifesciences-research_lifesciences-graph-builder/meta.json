@@ -1,0 +1,15 @@
+{
+ "id": "fedcfbc0-ead1-461f-beb7-aa825d93760e",
+ "name": "lifesciences-graph-builder",
+ "namespace": "@donbr/lifesciences-research/lifesciences-graph-builder",
+ "author": "donbr",
+ "license": "mit",
+ "repo": "donbr/lifesciences-research",
+ "source_url": "https://github.com/donbr/lifesciences-research/tree/main/.claude/skills/lifesciences-graph-builder",
+ "raw_url": "https://raw.githubusercontent.com/donbr/lifesciences-research/main/.claude/skills/lifesciences-graph-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

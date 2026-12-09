@@ -1,0 +1,15 @@
+{
+ "id": "8d8ddcdf-5bcf-4dba-987e-b6bef10ce6a8",
+ "name": "spec-kit-skill",
+ "namespace": "@feiskyer/claude-code-settings/spec-kit-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/claude-code-settings",
+ "source_url": "https://github.com/feiskyer/claude-code-settings/tree/main/plugins/spec-kit-skill/skills/spec-kit-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/claude-code-settings/main/plugins/spec-kit-skill/skills/spec-kit-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

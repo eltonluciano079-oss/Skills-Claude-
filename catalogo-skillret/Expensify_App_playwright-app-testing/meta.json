@@ -1,0 +1,15 @@
+{
+ "id": "1033d28f-43c7-4fc2-a793-84e636bcec01",
+ "name": "playwright-app-testing",
+ "namespace": "@Expensify/App/playwright-app-testing",
+ "author": "Expensify",
+ "license": "mit",
+ "repo": "Expensify/App",
+ "source_url": "https://github.com/Expensify/App/tree/main/.claude/skills/playwright-app-testing",
+ "raw_url": "https://raw.githubusercontent.com/Expensify/App/main/.claude/skills/playwright-app-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cbac704d-4d7c-4ccd-ac0c-3da99d201a36",
+ "name": "Project Orchestration",
+ "namespace": "@doanchienthangdev/omgkit/project-orchestration",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/autonomous/project-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/autonomous/project-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

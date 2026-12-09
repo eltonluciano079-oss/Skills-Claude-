@@ -1,0 +1,15 @@
+{
+ "id": "3746884e-1359-4740-a874-fda9b395cc33",
+ "name": "textmate-grammar",
+ "namespace": "@mcclowes/omg/textmate-grammar",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/omg",
+ "source_url": "https://github.com/mcclowes/omg/tree/main/.claude/skills/textmate-grammar",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/omg/main/.claude/skills/textmate-grammar/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

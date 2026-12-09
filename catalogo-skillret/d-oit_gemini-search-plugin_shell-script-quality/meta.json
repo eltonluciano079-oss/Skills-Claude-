@@ -1,0 +1,15 @@
+{
+ "id": "63110f79-e8de-4e0b-8525-ebc9c4204ffe",
+ "name": "shell-script-quality",
+ "namespace": "@d-oit/gemini-search-plugin/shell-script-quality",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/gemini-search-plugin",
+ "source_url": "https://github.com/d-oit/gemini-search-plugin/tree/main/.claude/skills/shell-script-quality",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/gemini-search-plugin/main/.claude/skills/shell-script-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

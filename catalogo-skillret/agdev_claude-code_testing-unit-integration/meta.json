@@ -1,0 +1,15 @@
+{
+ "id": "235bd543-cfcb-40b7-a2b2-8cc01bb47258",
+ "name": "testing-unit-integration",
+ "namespace": "@agdev/claude-code/testing-unit-integration",
+ "author": "agdev",
+ "license": "mit",
+ "repo": "agdev/claude-code",
+ "source_url": "https://github.com/agdev/claude-code/tree/main/skills/testing-unit-integration",
+ "raw_url": "https://raw.githubusercontent.com/agdev/claude-code/main/skills/testing-unit-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

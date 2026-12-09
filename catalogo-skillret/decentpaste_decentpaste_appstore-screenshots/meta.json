@@ -1,0 +1,15 @@
+{
+ "id": "f1fc29af-c93f-48b3-838f-e5524e3047dd",
+ "name": "appstore-screenshots",
+ "namespace": "@decentpaste/decentpaste/appstore-screenshots",
+ "author": "decentpaste",
+ "license": "apache-2.0",
+ "repo": "decentpaste/decentpaste",
+ "source_url": "https://github.com/decentpaste/decentpaste/tree/dev/.claude/skills/appstore-screenshots",
+ "raw_url": "https://raw.githubusercontent.com/decentpaste/decentpaste/dev/.claude/skills/appstore-screenshots/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

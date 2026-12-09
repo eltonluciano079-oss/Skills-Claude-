@@ -1,0 +1,15 @@
+{
+ "id": "1355ac96-b3ae-4a99-9d6d-c2da9cbaff0e",
+ "name": "sfh-mfg",
+ "namespace": "@majiayu000/claude-skill-registry/sfh-mfg",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sfh-mfg",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sfh-mfg/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

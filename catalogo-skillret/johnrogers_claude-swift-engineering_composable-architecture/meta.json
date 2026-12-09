@@ -1,0 +1,15 @@
+{
+ "id": "50a4bb0d-e237-4d38-a1c5-bee6d082cd9c",
+ "name": "composable-architecture",
+ "namespace": "@johnrogers/claude-swift-engineering/composable-architecture",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/composable-architecture",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/composable-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9f16473c-ca9f-44cc-812c-32599750971b",
+ "name": "task-externalization",
+ "namespace": "@attunehq/hurry/task-externalization",
+ "author": "attunehq",
+ "license": "apache-2.0",
+ "repo": "attunehq/hurry",
+ "source_url": "https://github.com/attunehq/hurry/tree/main/.claude/skills/task-externalization",
+ "raw_url": "https://raw.githubusercontent.com/attunehq/hurry/main/.claude/skills/task-externalization/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

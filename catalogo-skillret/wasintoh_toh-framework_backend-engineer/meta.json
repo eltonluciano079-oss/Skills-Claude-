@@ -1,0 +1,15 @@
+{
+ "id": "cfa0433e-738e-4344-a37f-23585103fd62",
+ "name": "backend-engineer",
+ "namespace": "@wasintoh/toh-framework/backend-engineer",
+ "author": "wasintoh",
+ "license": "mit",
+ "repo": "wasintoh/toh-framework",
+ "source_url": "https://github.com/wasintoh/toh-framework/tree/main/src/skills/backend-engineer",
+ "raw_url": "https://raw.githubusercontent.com/wasintoh/toh-framework/main/src/skills/backend-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

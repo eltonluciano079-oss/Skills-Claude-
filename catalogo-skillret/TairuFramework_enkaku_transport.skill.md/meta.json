@@ -1,0 +1,15 @@
+{
+ "id": "5b875a1e-c28f-40af-a1af-1df8f2877957",
+ "name": "enkaku:transport",
+ "namespace": "@TairuFramework/enkaku/transport.skill.md",
+ "author": "TairuFramework",
+ "license": "mit",
+ "repo": "TairuFramework/enkaku",
+ "source_url": "https://github.com/TairuFramework/enkaku/tree/main/docs/skills/transport.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/TairuFramework/enkaku/main/docs/skills/transport.skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

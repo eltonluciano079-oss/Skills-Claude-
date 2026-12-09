@@ -1,0 +1,15 @@
+{
+ "id": "738987be-c657-4eef-8442-c97adb785405",
+ "name": "spark-engineer",
+ "namespace": "@Jeffallan/claude-skills/spark-engineer",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/spark-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/spark-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

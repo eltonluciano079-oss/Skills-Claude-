@@ -1,0 +1,15 @@
+{
+ "id": "3ee89551-7768-4d4a-8d19-2e61e4a8a717",
+ "name": "communication-tracker",
+ "namespace": "@eternnoir/claude-tool/communication-tracker",
+ "author": "eternnoir",
+ "license": "mit",
+ "repo": "eternnoir/claude-tool",
+ "source_url": "https://github.com/eternnoir/claude-tool/tree/main/projectmaster/skills/communication-tracker",
+ "raw_url": "https://raw.githubusercontent.com/eternnoir/claude-tool/main/projectmaster/skills/communication-tracker/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

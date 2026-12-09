@@ -1,0 +1,15 @@
+{
+ "id": "b25da9eb-5e4a-49e5-97cc-d3e52869fb59",
+ "name": "llm-artifacts-detection",
+ "namespace": "@majiayu000/claude-skill-registry/llm-artifacts-detection",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/llm-artifacts-detection",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/llm-artifacts-detection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

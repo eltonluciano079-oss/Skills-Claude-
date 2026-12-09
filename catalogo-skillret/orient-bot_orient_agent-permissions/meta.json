@@ -1,0 +1,15 @@
+{
+ "id": "37497bf8-b1e8-49e8-8661-6b4c5801b8ec",
+ "name": "agent-permissions",
+ "namespace": "@orient-bot/orient/agent-permissions",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/agent-permissions",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/agent-permissions/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "security"
+}

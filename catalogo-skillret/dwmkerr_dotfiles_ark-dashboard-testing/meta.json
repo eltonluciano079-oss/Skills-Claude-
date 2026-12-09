@@ -1,0 +1,15 @@
+{
+ "id": "0d0f6cd0-aa71-4e81-a528-42aa189a46cc",
+ "name": "ark-dashboard-testing",
+ "namespace": "@dwmkerr/dotfiles/ark-dashboard-testing",
+ "author": "dwmkerr",
+ "license": "mit",
+ "repo": "dwmkerr/dotfiles",
+ "source_url": "https://github.com/dwmkerr/dotfiles/tree/main/claude/skills/ark-dashboard-testing",
+ "raw_url": "https://raw.githubusercontent.com/dwmkerr/dotfiles/main/claude/skills/ark-dashboard-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

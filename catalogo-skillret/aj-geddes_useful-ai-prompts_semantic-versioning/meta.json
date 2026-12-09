@@ -1,0 +1,15 @@
+{
+ "id": "39a81645-33cc-416c-844e-1c56b546fd4c",
+ "name": "semantic-versioning",
+ "namespace": "@aj-geddes/useful-ai-prompts/semantic-versioning",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/semantic-versioning",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/semantic-versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

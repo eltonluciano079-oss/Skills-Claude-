@@ -1,0 +1,15 @@
+{
+ "id": "3a4b4d6c-a3d1-4696-8b21-aa7d01fc36fc",
+ "name": "integracao-odoo",
+ "namespace": "@majiayu000/claude-skill-registry/integracao-odoo",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/integracao-odoo",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/integracao-odoo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

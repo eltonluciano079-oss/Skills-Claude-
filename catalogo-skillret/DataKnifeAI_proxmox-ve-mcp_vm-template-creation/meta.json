@@ -1,0 +1,15 @@
+{
+ "id": "75c52fb0-b0a0-4376-90e0-34aa5b3dd4f6",
+ "name": "vm-template-creation",
+ "namespace": "@DataKnifeAI/proxmox-ve-mcp/vm-template-creation",
+ "author": "DataKnifeAI",
+ "license": "mit",
+ "repo": "DataKnifeAI/proxmox-ve-mcp",
+ "source_url": "https://github.com/DataKnifeAI/proxmox-ve-mcp/tree/main/.github/skills/vm-template-creation",
+ "raw_url": "https://raw.githubusercontent.com/DataKnifeAI/proxmox-ve-mcp/main/.github/skills/vm-template-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

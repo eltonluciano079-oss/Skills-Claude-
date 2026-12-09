@@ -1,0 +1,15 @@
+{
+ "id": "ee9c000f-74c7-4ada-9317-dd953ae4ec58",
+ "name": "color-palette",
+ "namespace": "@majiayu000/claude-skill-registry/color-palette",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/color-palette",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/color-palette/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ab5ca283-f3d4-4e2b-8e8e-0861a314e6c4",
+ "name": "playwright-best-practices",
+ "namespace": "@0xBigBoss/claude-code/playwright-best-practices",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/playwright-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/playwright-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

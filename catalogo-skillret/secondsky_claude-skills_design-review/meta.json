@@ -1,0 +1,15 @@
+{
+ "id": "7bf5050b-568a-4caf-8573-b7f31f82eab9",
+ "name": "design-review",
+ "namespace": "@secondsky/claude-skills/design-review",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/design-review/skills/design-review",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/design-review/skills/design-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

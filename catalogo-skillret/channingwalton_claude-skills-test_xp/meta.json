@@ -1,0 +1,15 @@
+{
+ "id": "03798d31-bb7d-4ea0-b281-ee1a4c0fa197",
+ "name": "XP",
+ "namespace": "@channingwalton/claude-skills-test/xp",
+ "author": "channingwalton",
+ "license": "mit",
+ "repo": "channingwalton/claude-skills-test",
+ "source_url": "https://github.com/channingwalton/claude-skills-test/tree/main/xp-scala/.claude/skills/xp",
+ "raw_url": "https://raw.githubusercontent.com/channingwalton/claude-skills-test/main/xp-scala/.claude/skills/xp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

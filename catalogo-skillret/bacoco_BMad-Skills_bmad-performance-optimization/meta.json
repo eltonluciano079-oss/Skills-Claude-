@@ -1,0 +1,15 @@
+{
+ "id": "c99bed66-0044-4712-8eb5-6f3f2a38cae9",
+ "name": "bmad-performance-optimization",
+ "namespace": "@bacoco/BMad-Skills/bmad-performance-optimization",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "63edf0bc-3a1a-4d7a-9cd9-1de31e3221f1",
+ "name": "speckit2beads",
+ "namespace": "@kbrockhoff/brockhoff-tools-claude/speckit2beads",
+ "author": "kbrockhoff",
+ "license": "mit",
+ "repo": "kbrockhoff/brockhoff-tools-claude",
+ "source_url": "https://github.com/kbrockhoff/brockhoff-tools-claude/tree/main/.claude/skills/speckit2beads",
+ "raw_url": "https://raw.githubusercontent.com/kbrockhoff/brockhoff-tools-claude/main/.claude/skills/speckit2beads/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

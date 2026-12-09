@@ -1,0 +1,15 @@
+{
+ "id": "4e584740-a7c4-4892-b11d-217307b22e3b",
+ "name": "create-ticket",
+ "namespace": "@stillmoment-app/stillmoment/create-ticket",
+ "author": "stillmoment-app",
+ "license": "apache-2.0",
+ "repo": "stillmoment-app/stillmoment",
+ "source_url": "https://github.com/stillmoment-app/stillmoment/tree/main/.claude/skills/create-ticket",
+ "raw_url": "https://raw.githubusercontent.com/stillmoment-app/stillmoment/main/.claude/skills/create-ticket/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

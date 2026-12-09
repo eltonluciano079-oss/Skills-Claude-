@@ -1,0 +1,15 @@
+{
+ "id": "9c9071e7-3bee-4e5f-a309-9ed7c0c1a11e",
+ "name": "tradeblocks-compare",
+ "namespace": "@davidromeo/tradeblocks/tradeblocks-compare",
+ "author": "davidromeo",
+ "license": "mit",
+ "repo": "davidromeo/tradeblocks",
+ "source_url": "https://github.com/davidromeo/tradeblocks/tree/master/packages/agent-skills/tradeblocks-compare",
+ "raw_url": "https://raw.githubusercontent.com/davidromeo/tradeblocks/master/packages/agent-skills/tradeblocks-compare/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

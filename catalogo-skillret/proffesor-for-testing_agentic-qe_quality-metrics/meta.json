@@ -1,0 +1,15 @@
+{
+ "id": "cbe46497-6196-493b-bb08-559ebf65fa2e",
+ "name": "quality-metrics",
+ "namespace": "@proffesor-for-testing/agentic-qe/quality-metrics",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/quality-metrics",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/quality-metrics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

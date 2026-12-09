@@ -1,0 +1,15 @@
+{
+ "id": "0aeadac7-9204-446a-8368-39d6fbe4af4d",
+ "name": "executive-kpi-briefings",
+ "namespace": "@gtmagents/gtm-agents/executive-kpi-briefings",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/business-intelligence/skills/executive-kpi-briefings",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/business-intelligence/skills/executive-kpi-briefings/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

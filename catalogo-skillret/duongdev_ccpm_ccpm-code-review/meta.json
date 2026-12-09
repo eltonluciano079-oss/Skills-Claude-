@@ -1,0 +1,15 @@
+{
+ "id": "5d202dab-5671-4f1d-a37d-e829aea8c992",
+ "name": "ccpm-code-review",
+ "namespace": "@duongdev/ccpm/ccpm-code-review",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/ccpm-code-review",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/ccpm-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

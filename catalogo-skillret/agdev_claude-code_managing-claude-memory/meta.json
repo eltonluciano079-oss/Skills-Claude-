@@ -1,0 +1,15 @@
+{
+ "id": "f1979838-7e47-413e-8821-1f100bde305a",
+ "name": "managing-claude-memory",
+ "namespace": "@agdev/claude-code/managing-claude-memory",
+ "author": "agdev",
+ "license": "mit",
+ "repo": "agdev/claude-code",
+ "source_url": "https://github.com/agdev/claude-code/tree/main/skills/managing-claude-memory",
+ "raw_url": "https://raw.githubusercontent.com/agdev/claude-code/main/skills/managing-claude-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

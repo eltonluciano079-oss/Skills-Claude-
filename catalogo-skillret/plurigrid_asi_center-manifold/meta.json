@@ -1,0 +1,15 @@
+{
+ "id": "8bb7cfc5-7a3d-4bec-8448-b2c343c85679",
+ "name": "center-manifold",
+ "namespace": "@plurigrid/asi/center-manifold",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/center-manifold",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/center-manifold/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

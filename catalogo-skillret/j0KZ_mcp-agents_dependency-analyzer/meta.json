@@ -1,0 +1,15 @@
+{
+ "id": "77e50ec2-b067-4eb1-a8dc-0cec7deed663",
+ "name": "dependency-analyzer",
+ "namespace": "@j0KZ/mcp-agents/dependency-analyzer",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/dependency-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/dependency-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6b8cf558-cccc-4912-ba5c-907dacba9ee0",
+ "name": "gameplay-sql",
+ "namespace": "@discountedcookie/10x-mapmaster/gameplay-sql",
+ "author": "discountedcookie",
+ "license": "mit",
+ "repo": "discountedcookie/10x-mapmaster",
+ "source_url": "https://github.com/discountedcookie/10x-mapmaster/tree/main/.opencode/skills/gameplay-sql",
+ "raw_url": "https://raw.githubusercontent.com/discountedcookie/10x-mapmaster/main/.opencode/skills/gameplay-sql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "database",
+ "domain": "database"
+}

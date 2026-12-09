@@ -1,0 +1,15 @@
+{
+ "id": "ab46e116-e525-4dc3-b147-cf3e2cc64536",
+ "name": "rapid-prototyper",
+ "namespace": "@Toowiredd/claude-skills-automation/rapid-prototyper",
+ "author": "Toowiredd",
+ "license": "mit",
+ "repo": "Toowiredd/claude-skills-automation",
+ "source_url": "https://github.com/Toowiredd/claude-skills-automation/tree/master/skills/rapid-prototyper",
+ "raw_url": "https://raw.githubusercontent.com/Toowiredd/claude-skills-automation/master/skills/rapid-prototyper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

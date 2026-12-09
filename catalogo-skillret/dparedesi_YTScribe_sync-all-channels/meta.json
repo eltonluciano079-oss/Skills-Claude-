@@ -1,0 +1,15 @@
+{
+ "id": "484dbdb8-044b-4b38-b611-b5bed82b54e9",
+ "name": "sync-all-channels",
+ "namespace": "@dparedesi/YTScribe/sync-all-channels",
+ "author": "dparedesi",
+ "license": "mit",
+ "repo": "dparedesi/YTScribe",
+ "source_url": "https://github.com/dparedesi/YTScribe/tree/main/.agent/skills/sync-all-channels",
+ "raw_url": "https://raw.githubusercontent.com/dparedesi/YTScribe/main/.agent/skills/sync-all-channels/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d74afd8d-d51f-454c-9c39-2c6b960c69a5",
+ "name": "Frontend CSS",
+ "namespace": "@EIS-ITS/vss-cli/frontend-css",
+ "author": "EIS-ITS",
+ "license": "mit",
+ "repo": "EIS-ITS/vss-cli",
+ "source_url": "https://github.com/EIS-ITS/vss-cli/tree/main/.claude/skills/frontend-css",
+ "raw_url": "https://raw.githubusercontent.com/EIS-ITS/vss-cli/main/.claude/skills/frontend-css/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

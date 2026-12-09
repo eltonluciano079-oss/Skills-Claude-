@@ -1,0 +1,15 @@
+{
+ "id": "901000d2-c059-47db-ba38-b09ffd2e4ef5",
+ "name": "ai-model-nodejs",
+ "namespace": "@TencentCloudBase/CloudBase-MCP/ai-model-nodejs",
+ "author": "TencentCloudBase",
+ "license": "mit",
+ "repo": "TencentCloudBase/CloudBase-MCP",
+ "source_url": "https://github.com/TencentCloudBase/CloudBase-MCP/tree/main/config/.claude/skills/ai-model-nodejs",
+ "raw_url": "https://raw.githubusercontent.com/TencentCloudBase/CloudBase-MCP/main/config/.claude/skills/ai-model-nodejs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

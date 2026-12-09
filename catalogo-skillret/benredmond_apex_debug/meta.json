@@ -1,0 +1,15 @@
+{
+ "id": "1f4947b8-86c6-4caf-ae8f-f151f23873e7",
+ "name": "apex:debug",
+ "namespace": "@benredmond/apex/debug",
+ "author": "benredmond",
+ "license": "mit",
+ "repo": "benredmond/apex",
+ "source_url": "https://github.com/benredmond/apex/tree/main/skills/debug",
+ "raw_url": "https://raw.githubusercontent.com/benredmond/apex/main/skills/debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

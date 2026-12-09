@@ -1,0 +1,15 @@
+{
+ "id": "38ff02fa-fbe6-4f7b-9be3-b3671258eb30",
+ "name": "chaotic-attractor",
+ "namespace": "@plurigrid/asi/chaotic-attractor",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/chaotic-attractor",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/chaotic-attractor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

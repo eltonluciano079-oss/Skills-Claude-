@@ -1,0 +1,15 @@
+{
+ "id": "21d26bcd-ac85-4a1b-b93c-299e1a7c55ad",
+ "name": "hook-configuration",
+ "namespace": "@majiayu000/claude-skill-registry/hook-configuration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/hook-configuration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/hook-configuration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

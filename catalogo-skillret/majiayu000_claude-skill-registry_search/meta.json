@@ -1,0 +1,15 @@
+{
+ "id": "d5b9347b-1257-45a8-a7a9-ffee962ddbeb",
+ "name": "search",
+ "namespace": "@majiayu000/claude-skill-registry/search",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/search",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/search/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

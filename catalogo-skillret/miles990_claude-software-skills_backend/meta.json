@@ -1,0 +1,15 @@
+{
+ "id": "ae9f08b4-b483-44a8-891b-6d168fe2f3b8",
+ "name": "backend",
+ "namespace": "@miles990/claude-software-skills/backend",
+ "author": "miles990",
+ "license": "mit",
+ "repo": "miles990/claude-software-skills",
+ "source_url": "https://github.com/miles990/claude-software-skills/tree/main/development-stacks/backend",
+ "raw_url": "https://raw.githubusercontent.com/miles990/claude-software-skills/main/development-stacks/backend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

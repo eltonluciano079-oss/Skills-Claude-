@@ -1,0 +1,15 @@
+{
+ "id": "e87fb538-bc7b-4bd1-a76e-d3a5f66d894a",
+ "name": "processing-data",
+ "namespace": "@binome-dev/humcp/data",
+ "author": "binome-dev",
+ "license": "mit",
+ "repo": "binome-dev/humcp",
+ "source_url": "https://github.com/binome-dev/humcp/tree/main/src/tools/data",
+ "raw_url": "https://raw.githubusercontent.com/binome-dev/humcp/main/src/tools/data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

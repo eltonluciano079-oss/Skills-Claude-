@@ -1,0 +1,15 @@
+{
+ "id": "f160612b-af54-4c15-9fa9-306992c428f0",
+ "name": "axiom-concurrency-profiling",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-concurrency-profiling",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-concurrency-profiling",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-concurrency-profiling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "mobile"
+}

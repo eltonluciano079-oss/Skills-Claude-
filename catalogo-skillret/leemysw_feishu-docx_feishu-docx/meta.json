@@ -1,0 +1,15 @@
+{
+ "id": "4cc8f7cf-f2fb-48fb-9769-54fd7c1e718d",
+ "name": "feishu-docx",
+ "namespace": "@leemysw/feishu-docx/feishu-docx",
+ "author": "leemysw",
+ "license": "mit",
+ "repo": "leemysw/feishu-docx",
+ "source_url": "https://github.com/leemysw/feishu-docx/tree/main/.skills/feishu-docx",
+ "raw_url": "https://raw.githubusercontent.com/leemysw/feishu-docx/main/.skills/feishu-docx/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

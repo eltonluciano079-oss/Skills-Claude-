@@ -1,0 +1,15 @@
+{
+ "id": "14410496-0866-4c13-b416-447a1e48476e",
+ "name": "distil-cli",
+ "namespace": "@distil-labs/distil-cli-skill/SKILL.md",
+ "author": "distil-labs",
+ "license": "apache-2.0",
+ "repo": "distil-labs/distil-cli-skill",
+ "source_url": "https://github.com/distil-labs/distil-cli-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/distil-labs/distil-cli-skill/main/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

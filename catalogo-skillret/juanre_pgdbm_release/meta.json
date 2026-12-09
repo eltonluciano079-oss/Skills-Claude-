@@ -1,0 +1,15 @@
+{
+ "id": "dba57a9e-f491-4301-8886-0912b1b2c196",
+ "name": "release",
+ "namespace": "@juanre/pgdbm/release",
+ "author": "juanre",
+ "license": "mit",
+ "repo": "juanre/pgdbm",
+ "source_url": "https://github.com/juanre/pgdbm/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/juanre/pgdbm/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

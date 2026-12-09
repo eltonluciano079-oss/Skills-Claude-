@@ -1,0 +1,15 @@
+{
+ "id": "0e5ecacf-adc7-47d0-9bb4-dc5b7447296d",
+ "name": "perform-forge-review",
+ "namespace": "@bootc-dev/agent-skills/perform-forge-review",
+ "author": "bootc-dev",
+ "license": "apache-2.0",
+ "repo": "bootc-dev/agent-skills",
+ "source_url": "https://github.com/bootc-dev/agent-skills/tree/main/perform-forge-review",
+ "raw_url": "https://raw.githubusercontent.com/bootc-dev/agent-skills/main/perform-forge-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

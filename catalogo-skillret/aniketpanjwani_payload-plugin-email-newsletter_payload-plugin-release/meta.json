@@ -1,0 +1,15 @@
+{
+ "id": "728ec1ab-5871-4482-b971-71a77fb59363",
+ "name": "payload-plugin-release",
+ "namespace": "@aniketpanjwani/payload-plugin-email-newsletter/payload-plugin-release",
+ "author": "aniketpanjwani",
+ "license": "mit",
+ "repo": "aniketpanjwani/payload-plugin-email-newsletter",
+ "source_url": "https://github.com/aniketpanjwani/payload-plugin-email-newsletter/tree/main/.claude/skills/payload-plugin-release",
+ "raw_url": "https://raw.githubusercontent.com/aniketpanjwani/payload-plugin-email-newsletter/main/.claude/skills/payload-plugin-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

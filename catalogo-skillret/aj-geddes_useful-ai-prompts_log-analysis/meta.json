@@ -1,0 +1,15 @@
+{
+ "id": "5d9245ae-2e3c-48ff-a9ca-173b34d338ed",
+ "name": "log-analysis",
+ "namespace": "@aj-geddes/useful-ai-prompts/log-analysis",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/log-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/log-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3d7569d9-1747-4a2f-b28a-59083379c6df",
+ "name": "refactor-150",
+ "namespace": "@majiayu000/claude-skill-registry/refactor-150",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/refactor-150",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/refactor-150/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

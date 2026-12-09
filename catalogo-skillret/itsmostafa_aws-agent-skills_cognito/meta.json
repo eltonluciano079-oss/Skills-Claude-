@@ -1,0 +1,15 @@
+{
+ "id": "eb60b76b-678c-462b-b3ff-4a3541ebe764",
+ "name": "cognito",
+ "namespace": "@itsmostafa/aws-agent-skills/cognito",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/cognito",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/cognito/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

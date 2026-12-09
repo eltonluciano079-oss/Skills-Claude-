@@ -1,0 +1,15 @@
+{
+ "id": "e2b1b9ef-ee43-4637-98aa-a79a91e0405a",
+ "name": "reviewing-plugin-marketplace",
+ "namespace": "@majiayu000/claude-skill-registry/reviewing-plugin-marketplace",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/reviewing-plugin-marketplace",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/reviewing-plugin-marketplace/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

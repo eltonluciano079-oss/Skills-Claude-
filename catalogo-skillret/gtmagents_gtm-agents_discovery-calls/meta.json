@@ -1,0 +1,15 @@
+{
+ "id": "6c56809e-073a-485f-b825-eb8555163cdf",
+ "name": "discovery-calls",
+ "namespace": "@gtmagents/gtm-agents/discovery-calls",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-prospecting/skills/discovery-calls",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-prospecting/skills/discovery-calls/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

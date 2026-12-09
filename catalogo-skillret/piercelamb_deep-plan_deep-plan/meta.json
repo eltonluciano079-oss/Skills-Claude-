@@ -1,0 +1,15 @@
+{
+ "id": "9ca2ee95-de70-4b4a-8fb8-2e9efc707e08",
+ "name": "deep-plan",
+ "namespace": "@piercelamb/deep-plan/deep-plan",
+ "author": "piercelamb",
+ "license": "mit",
+ "repo": "piercelamb/deep-plan",
+ "source_url": "https://github.com/piercelamb/deep-plan/tree/main/skills/deep-plan",
+ "raw_url": "https://raw.githubusercontent.com/piercelamb/deep-plan/main/skills/deep-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

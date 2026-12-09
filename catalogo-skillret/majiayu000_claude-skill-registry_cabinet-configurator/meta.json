@@ -1,0 +1,15 @@
+{
+ "id": "5db4c81a-ec3f-4f53-8b5a-b56b6abc7b0b",
+ "name": "cabinet-configurator",
+ "namespace": "@majiayu000/claude-skill-registry/cabinet-configurator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/cabinet-configurator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/cabinet-configurator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "35eb7461-877e-4c42-85c4-ef4302dcebf5",
+ "name": "generating-rbs-inline",
+ "namespace": "@DmitryPogrebnoy/ruby-agent-skills/generating-rbs-inline",
+ "author": "DmitryPogrebnoy",
+ "license": "mit",
+ "repo": "DmitryPogrebnoy/ruby-agent-skills",
+ "source_url": "https://github.com/DmitryPogrebnoy/ruby-agent-skills/tree/main/source/plugins/ruby-type-signature-skills/skills/generating-rbs-inline",
+ "raw_url": "https://raw.githubusercontent.com/DmitryPogrebnoy/ruby-agent-skills/main/source/plugins/ruby-type-signature-skills/skills/generating-rbs-inline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

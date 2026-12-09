@@ -1,0 +1,15 @@
+{
+ "id": "d94e44b7-9ee4-4f6a-9c85-d6a2e7bd7ef6",
+ "name": "generating-commits",
+ "namespace": "@sabertazimi/claude-code/generating-commits",
+ "author": "sabertazimi",
+ "license": "mit",
+ "repo": "sabertazimi/claude-code",
+ "source_url": "https://github.com/sabertazimi/claude-code/tree/main/skills/generating-commits",
+ "raw_url": "https://raw.githubusercontent.com/sabertazimi/claude-code/main/skills/generating-commits/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

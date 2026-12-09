@@ -1,0 +1,15 @@
+{
+ "id": "580e098e-3879-404b-8d28-64f99f1c7df6",
+ "name": "owasp-checker",
+ "namespace": "@matteocervelli/llms/owasp-checker",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/owasp-checker",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/owasp-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

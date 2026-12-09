@@ -1,0 +1,15 @@
+{
+ "id": "7a00614e-ea2e-4167-b72f-0b5547e3b776",
+ "name": "tachikoma-frontmatter",
+ "namespace": "@joshuacook/motoko/tachikoma-frontmatter",
+ "author": "joshuacook",
+ "license": "mit",
+ "repo": "joshuacook/motoko",
+ "source_url": "https://github.com/joshuacook/motoko/tree/main/.claude/skills/tachikoma-frontmatter",
+ "raw_url": "https://raw.githubusercontent.com/joshuacook/motoko/main/.claude/skills/tachikoma-frontmatter/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1781f2c7-e5fb-4d1d-9396-7af96e8e22a5",
+ "name": "Bun React SSR",
+ "namespace": "@secondsky/claude-skills/bun-react-ssr",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-react-ssr",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-react-ssr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

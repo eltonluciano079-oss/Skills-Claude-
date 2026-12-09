@@ -1,0 +1,15 @@
+{
+ "id": "b868d5a1-b79c-40c0-aaa1-6dce15932ad3",
+ "name": "clippy-advanced",
+ "namespace": "@laurigates/claude-plugins/clippy-advanced",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/rust-plugin/skills/clippy-advanced",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/rust-plugin/skills/clippy-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "systems"
+}

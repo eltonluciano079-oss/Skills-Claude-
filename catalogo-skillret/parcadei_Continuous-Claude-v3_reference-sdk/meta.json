@@ -1,0 +1,15 @@
+{
+ "id": "a8c99c17-121d-4170-9356-68421d76bfeb",
+ "name": "reference-sdk",
+ "namespace": "@parcadei/Continuous-Claude-v3/reference-sdk",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/reference-sdk",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/reference-sdk/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

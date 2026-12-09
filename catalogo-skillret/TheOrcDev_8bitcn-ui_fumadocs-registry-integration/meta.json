@@ -1,0 +1,15 @@
+{
+ "id": "b41066c8-408e-4cfc-a98c-cb4868ae4e2d",
+ "name": "fumadocs-registry-integration",
+ "namespace": "@TheOrcDev/8bitcn-ui/fumadocs-registry-integration",
+ "author": "TheOrcDev",
+ "license": "mit",
+ "repo": "TheOrcDev/8bitcn-ui",
+ "source_url": "https://github.com/TheOrcDev/8bitcn-ui/tree/main/.claude/skills/fumadocs-registry-integration",
+ "raw_url": "https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/.claude/skills/fumadocs-registry-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f1e8ed3f-d696-49c1-a5d3-fc63e493d6f2",
+ "name": "dojo-test",
+ "namespace": "@dojoengine/book/dojo-test",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/book",
+ "source_url": "https://github.com/dojoengine/book/tree/main/skills/dojo-test",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/book/main/skills/dojo-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

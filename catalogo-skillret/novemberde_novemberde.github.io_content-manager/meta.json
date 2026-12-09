@@ -1,0 +1,15 @@
+{
+ "id": "698e4802-385f-4cf4-848a-689dfd0c5f93",
+ "name": "content-manager",
+ "namespace": "@novemberde/novemberde.github.io/content-manager",
+ "author": "novemberde",
+ "license": "mit",
+ "repo": "novemberde/novemberde.github.io",
+ "source_url": "https://github.com/novemberde/novemberde.github.io/tree/hugo/.claude/skills/content-manager",
+ "raw_url": "https://raw.githubusercontent.com/novemberde/novemberde.github.io/hugo/.claude/skills/content-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

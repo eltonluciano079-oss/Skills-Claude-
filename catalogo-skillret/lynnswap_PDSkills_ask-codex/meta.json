@@ -1,0 +1,15 @@
+{
+ "id": "3f0a77f9-30e0-411e-a5fa-ebe10bc563e0",
+ "name": "ask-codex",
+ "namespace": "@lynnswap/PDSkills/ask-codex",
+ "author": "lynnswap",
+ "license": "mit",
+ "repo": "lynnswap/PDSkills",
+ "source_url": "https://github.com/lynnswap/PDSkills/tree/main/skills/claude/ask-codex",
+ "raw_url": "https://raw.githubusercontent.com/lynnswap/PDSkills/main/skills/claude/ask-codex/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

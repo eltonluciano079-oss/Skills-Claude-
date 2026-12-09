@@ -1,0 +1,15 @@
+{
+ "id": "212758c6-aef4-439f-a470-5cab148c6a1e",
+ "name": "run-linters",
+ "namespace": "@Cloud-Officer/claude-code-plugin-dev/run-linters",
+ "author": "Cloud-Officer",
+ "license": "mit",
+ "repo": "Cloud-Officer/claude-code-plugin-dev",
+ "source_url": "https://github.com/Cloud-Officer/claude-code-plugin-dev/tree/master/skills/run-linters",
+ "raw_url": "https://raw.githubusercontent.com/Cloud-Officer/claude-code-plugin-dev/master/skills/run-linters/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

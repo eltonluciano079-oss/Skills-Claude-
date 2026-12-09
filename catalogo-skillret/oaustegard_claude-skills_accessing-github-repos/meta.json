@@ -1,0 +1,15 @@
+{
+ "id": "95bb8601-0aab-4d43-871f-c8d4a725f63e",
+ "name": "accessing-github-repos",
+ "namespace": "@oaustegard/claude-skills/accessing-github-repos",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/accessing-github-repos",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/accessing-github-repos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

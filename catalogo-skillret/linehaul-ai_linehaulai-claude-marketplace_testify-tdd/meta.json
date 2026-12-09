@@ -1,0 +1,15 @@
+{
+ "id": "46ec4b60-b1d0-4b10-a3d5-a1db6bcf8077",
+ "name": "testify-tdd",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/testify-tdd",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/go-tdd/skills/testify-tdd",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/go-tdd/skills/testify-tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

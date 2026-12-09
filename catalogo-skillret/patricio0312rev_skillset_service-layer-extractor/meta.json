@@ -1,0 +1,15 @@
+{
+ "id": "e0f84897-5f67-4b11-8548-5c82a1fe7e67",
+ "name": "service-layer-extractor",
+ "namespace": "@patricio0312rev/skillset/service-layer-extractor",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/backend/service-layer-extractor",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/backend/service-layer-extractor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

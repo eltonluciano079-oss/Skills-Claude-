@@ -1,0 +1,15 @@
+{
+ "id": "4a6c8a0d-bc1b-4df5-98a2-b88671fb389f",
+ "name": "parallel-execution",
+ "namespace": "@CloudAI-X/opencode-workflow/parallel-execution",
+ "author": "CloudAI-X",
+ "license": "mit",
+ "repo": "CloudAI-X/opencode-workflow",
+ "source_url": "https://github.com/CloudAI-X/opencode-workflow/tree/main/skills/parallel-execution",
+ "raw_url": "https://raw.githubusercontent.com/CloudAI-X/opencode-workflow/main/skills/parallel-execution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

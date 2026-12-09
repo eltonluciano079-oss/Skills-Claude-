@@ -1,0 +1,15 @@
+{
+ "id": "0fcebd04-b22e-4b78-9d34-e9aaa8c3517b",
+ "name": "vscode-bug-hunter",
+ "namespace": "@s-hiraoku/vscode-sidebar-terminal/vscode-bug-hunter",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/vscode-sidebar-terminal",
+ "source_url": "https://github.com/s-hiraoku/vscode-sidebar-terminal/tree/main/.claude/skills/vscode-bug-hunter",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/vscode-sidebar-terminal/main/.claude/skills/vscode-bug-hunter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

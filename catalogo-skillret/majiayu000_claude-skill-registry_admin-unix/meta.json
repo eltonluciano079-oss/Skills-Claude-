@@ -1,0 +1,15 @@
+{
+ "id": "5752efb7-0416-486c-9155-be9589b637f5",
+ "name": "admin-unix",
+ "namespace": "@majiayu000/claude-skill-registry/admin-unix",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/admin-unix",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/admin-unix/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

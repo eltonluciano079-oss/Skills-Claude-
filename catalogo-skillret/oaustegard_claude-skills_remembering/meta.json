@@ -1,0 +1,15 @@
+{
+ "id": "b4758307-4c81-4fe0-a1e8-4fc5b3c224be",
+ "name": "remembering",
+ "namespace": "@oaustegard/claude-skills/remembering",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/remembering",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/remembering/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

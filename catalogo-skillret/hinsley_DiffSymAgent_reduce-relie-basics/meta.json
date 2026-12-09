@@ -1,0 +1,15 @@
+{
+ "id": "60c83e55-b80a-47fe-a640-c86f9997bf61",
+ "name": "reduce-relie-basics",
+ "namespace": "@hinsley/DiffSymAgent/reduce-relie-basics",
+ "author": "hinsley",
+ "license": "mit",
+ "repo": "hinsley/DiffSymAgent",
+ "source_url": "https://github.com/hinsley/DiffSymAgent/tree/main/.codex/skills/reduce-relie-basics",
+ "raw_url": "https://raw.githubusercontent.com/hinsley/DiffSymAgent/main/.codex/skills/reduce-relie-basics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

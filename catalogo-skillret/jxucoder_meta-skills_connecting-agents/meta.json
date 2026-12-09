@@ -1,0 +1,15 @@
+{
+ "id": "26e42e8a-b535-476f-a1f8-971ee53d7d79",
+ "name": "connecting-agents",
+ "namespace": "@jxucoder/meta-skills/connecting-agents",
+ "author": "jxucoder",
+ "license": "apache-2.0",
+ "repo": "jxucoder/meta-skills",
+ "source_url": "https://github.com/jxucoder/meta-skills/tree/main/.claude/skills/connecting-agents",
+ "raw_url": "https://raw.githubusercontent.com/jxucoder/meta-skills/main/.claude/skills/connecting-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

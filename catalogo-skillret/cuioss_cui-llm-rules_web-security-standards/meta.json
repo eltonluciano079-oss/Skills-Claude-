@@ -1,0 +1,15 @@
+{
+ "id": "93262447-4fcd-4359-9d1f-830e48def085",
+ "name": "web-security-standards",
+ "namespace": "@cuioss/cui-llm-rules/web-security-standards",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-utility-commands/skills/web-security-standards",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-utility-commands/skills/web-security-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

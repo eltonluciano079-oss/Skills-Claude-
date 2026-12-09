@@ -1,0 +1,15 @@
+{
+ "id": "a5cce1bb-766a-4588-b44a-41a6da769a84",
+ "name": "insightpulse-superset-embedded-analytics",
+ "namespace": "@jgtolentino/opex/insightpulse-superset-embedded-analytics",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/.claude/skills/insightpulse-superset-embedded-analytics",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/.claude/skills/insightpulse-superset-embedded-analytics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

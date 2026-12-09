@@ -1,0 +1,15 @@
+{
+ "id": "8d3bc1f7-651d-4ed6-9515-2c9b05066668",
+ "name": "alignment-verification",
+ "namespace": "@majiayu000/claude-skill-registry/alignment-verification",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/alignment-verification",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/alignment-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

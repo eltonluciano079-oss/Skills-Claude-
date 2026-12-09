@@ -1,0 +1,15 @@
+{
+ "id": "31714025-b19b-497c-8ee2-1ede14b80541",
+ "name": "Eval Analyzer",
+ "namespace": "@sunholo-data/ailang/eval-analyzer",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/eval-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/eval-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

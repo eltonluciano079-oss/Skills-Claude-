@@ -1,0 +1,15 @@
+{
+ "id": "066990d4-fa5c-41fb-80d2-711315e4af9a",
+ "name": "rails-ai:controllers",
+ "namespace": "@zerobearing2/rails-ai/controllers",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/controllers",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/controllers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

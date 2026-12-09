@@ -1,0 +1,15 @@
+{
+ "id": "07daf74e-3ff7-42bd-95bc-1688eb7e91cb",
+ "name": "auditing-security",
+ "namespace": "@meirm/askGPT/auditing-security",
+ "author": "meirm",
+ "license": "mit",
+ "repo": "meirm/askGPT",
+ "source_url": "https://github.com/meirm/askGPT/tree/main/src/askGPT/data/builtin_skills/auditing-security",
+ "raw_url": "https://raw.githubusercontent.com/meirm/askGPT/main/src/askGPT/data/builtin_skills/auditing-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

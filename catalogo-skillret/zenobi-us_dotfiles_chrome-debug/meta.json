@@ -1,0 +1,15 @@
+{
+ "id": "1288aa0b-b4f3-48dc-b048-570ca9f210f5",
+ "name": "chrome-debug",
+ "namespace": "@zenobi-us/dotfiles/chrome-debug",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/devtools/chrome-debug",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/devtools/chrome-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

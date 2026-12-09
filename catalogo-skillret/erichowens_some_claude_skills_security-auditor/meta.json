@@ -1,0 +1,15 @@
+{
+ "id": "61ecb666-302d-4204-ac57-276689bc8ffd",
+ "name": "security-auditor",
+ "namespace": "@erichowens/some_claude_skills/security-auditor",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/security-auditor",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/security-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

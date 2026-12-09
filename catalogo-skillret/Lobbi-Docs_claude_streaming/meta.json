@@ -1,0 +1,15 @@
+{
+ "id": "9e714b9d-3634-45a0-aa91-91f70984cfd7",
+ "name": "streaming",
+ "namespace": "@Lobbi-Docs/claude/streaming",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/.claude/skills/streaming",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/.claude/skills/streaming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6d5c8bbb-6497-4bda-8bf8-24417e09812c",
+ "name": "Reviewing Authentication and Authorization Security",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/auth-security",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/auth-security",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/auth-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

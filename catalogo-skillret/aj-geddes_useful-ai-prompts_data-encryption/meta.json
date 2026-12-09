@@ -1,0 +1,15 @@
+{
+ "id": "89df96f3-b028-48c1-8cb0-eded86692a7a",
+ "name": "data-encryption",
+ "namespace": "@aj-geddes/useful-ai-prompts/data-encryption",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/data-encryption",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/data-encryption/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

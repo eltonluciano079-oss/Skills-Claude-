@@ -1,0 +1,15 @@
+{
+ "id": "a4a79b92-80cb-4f5d-bde3-aea439e098c6",
+ "name": "documentation-criteria",
+ "namespace": "@shinpr/agentic-code/documentation-criteria",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/agentic-code",
+ "source_url": "https://github.com/shinpr/agentic-code/tree/main/.agents/skills/documentation-criteria",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/agentic-code/main/.agents/skills/documentation-criteria/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

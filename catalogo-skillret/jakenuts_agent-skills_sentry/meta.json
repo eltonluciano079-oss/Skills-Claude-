@@ -1,0 +1,15 @@
+{
+ "id": "b16a29a8-d30c-41d8-be05-58b2a80b0995",
+ "name": "sentry",
+ "namespace": "@jakenuts/agent-skills/sentry",
+ "author": "jakenuts",
+ "license": "mit",
+ "repo": "jakenuts/agent-skills",
+ "source_url": "https://github.com/jakenuts/agent-skills/tree/main/skills/sentry",
+ "raw_url": "https://raw.githubusercontent.com/jakenuts/agent-skills/main/skills/sentry/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

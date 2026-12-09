@@ -1,0 +1,15 @@
+{
+ "id": "1ded66d6-2927-4750-9b46-1f93aea17de9",
+ "name": "Using the Block Collection and Block Party",
+ "namespace": "@adobe/helix-website/block-collection-and-party",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/block-collection-and-party",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/block-collection-and-party/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

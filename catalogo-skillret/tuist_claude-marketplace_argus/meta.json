@@ -1,0 +1,15 @@
+{
+ "id": "52479bd2-0f22-43ba-939d-e3bb66eda985",
+ "name": "argus-build-diagnostics",
+ "namespace": "@tuist/claude-marketplace/argus",
+ "author": "tuist",
+ "license": "mit",
+ "repo": "tuist/claude-marketplace",
+ "source_url": "https://github.com/tuist/claude-marketplace/tree/main/plugins/xcode/skills/argus",
+ "raw_url": "https://raw.githubusercontent.com/tuist/claude-marketplace/main/plugins/xcode/skills/argus/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

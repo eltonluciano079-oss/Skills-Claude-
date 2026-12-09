@@ -1,0 +1,15 @@
+{
+ "id": "626b3330-5fc4-4cec-a358-6ed940122b5f",
+ "name": "vague",
+ "namespace": "@mcclowes/vague/vague",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/vague",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/vague/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

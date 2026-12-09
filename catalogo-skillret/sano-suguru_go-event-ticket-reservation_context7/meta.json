@@ -1,0 +1,15 @@
+{
+ "id": "ef7eca21-b709-498c-9cab-e3f753399e86",
+ "name": "context7",
+ "namespace": "@sano-suguru/go-event-ticket-reservation/context7",
+ "author": "sano-suguru",
+ "license": "mit",
+ "repo": "sano-suguru/go-event-ticket-reservation",
+ "source_url": "https://github.com/sano-suguru/go-event-ticket-reservation/tree/main/.claude/skills/context7",
+ "raw_url": "https://raw.githubusercontent.com/sano-suguru/go-event-ticket-reservation/main/.claude/skills/context7/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

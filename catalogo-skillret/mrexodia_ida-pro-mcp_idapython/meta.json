@@ -1,0 +1,15 @@
+{
+ "id": "41512741-72f0-41ad-8cff-53e46000c6f2",
+ "name": "idapython",
+ "namespace": "@mrexodia/ida-pro-mcp/idapython",
+ "author": "mrexodia",
+ "license": "mit",
+ "repo": "mrexodia/ida-pro-mcp",
+ "source_url": "https://github.com/mrexodia/ida-pro-mcp/tree/main/skills/idapython",
+ "raw_url": "https://raw.githubusercontent.com/mrexodia/ida-pro-mcp/main/skills/idapython/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

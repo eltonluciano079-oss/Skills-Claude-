@@ -1,0 +1,15 @@
+{
+ "id": "ec89df72-de80-405a-8b51-a3a2e13c63c4",
+ "name": "debug-validator-checkpoint-inconsistency",
+ "namespace": "@hyperlane-xyz/hyperlane-monorepo/alert-validator-checkpoints-inconsistent",
+ "author": "hyperlane-xyz",
+ "license": "apache-2.0",
+ "repo": "hyperlane-xyz/hyperlane-monorepo",
+ "source_url": "https://github.com/hyperlane-xyz/hyperlane-monorepo/tree/main/.claude/skills/alert-validator-checkpoints-inconsistent",
+ "raw_url": "https://raw.githubusercontent.com/hyperlane-xyz/hyperlane-monorepo/main/.claude/skills/alert-validator-checkpoints-inconsistent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

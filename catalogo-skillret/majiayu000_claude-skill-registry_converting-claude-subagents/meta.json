@@ -1,0 +1,15 @@
+{
+ "id": "e0d16d41-ed7b-4b43-b7d8-8396f003af99",
+ "name": "converting-claude-subagents",
+ "namespace": "@majiayu000/claude-skill-registry/converting-claude-subagents",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/converting-claude-subagents",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/converting-claude-subagents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

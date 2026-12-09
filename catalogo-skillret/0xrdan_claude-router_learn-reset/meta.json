@@ -1,0 +1,15 @@
+{
+ "id": "be4a087e-ccc7-4bb5-a1ea-22488dbc438d",
+ "name": "learn-reset",
+ "namespace": "@0xrdan/claude-router/learn-reset",
+ "author": "0xrdan",
+ "license": "mit",
+ "repo": "0xrdan/claude-router",
+ "source_url": "https://github.com/0xrdan/claude-router/tree/main/.claude-plugin/skills/learn-reset",
+ "raw_url": "https://raw.githubusercontent.com/0xrdan/claude-router/main/.claude-plugin/skills/learn-reset/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2124a7b6-d8dc-4335-a557-e6e2afc4c8f9",
+ "name": "n8n-integration-testing-patterns",
+ "namespace": "@proffesor-for-testing/agentic-qe/n8n-integration-testing-patterns",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/n8n-integration-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/n8n-integration-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

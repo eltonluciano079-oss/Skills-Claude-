@@ -1,0 +1,15 @@
+{
+ "id": "7e6ee170-dfa1-4ddc-91e1-c6538ccadcfe",
+ "name": "extracting-keywords",
+ "namespace": "@oaustegard/claude-skills/extracting-keywords",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/extracting-keywords",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/extracting-keywords/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

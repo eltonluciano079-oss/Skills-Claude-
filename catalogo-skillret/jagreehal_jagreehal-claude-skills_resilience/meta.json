@@ -1,0 +1,15 @@
+{
+ "id": "b4b4ed42-a3de-49ba-812a-e9b473b768a9",
+ "name": "resilience",
+ "namespace": "@jagreehal/jagreehal-claude-skills/resilience",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/resilience",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/resilience/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

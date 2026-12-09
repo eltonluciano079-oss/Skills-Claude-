@@ -1,0 +1,15 @@
+{
+ "id": "8acd4088-3ad5-45fa-9f4f-f096e93f3105",
+ "name": "cfo-wizard",
+ "namespace": "@majiayu000/claude-skill-registry/cfo-wizard",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/cfo-wizard",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/cfo-wizard/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "705c04b3-7df8-48c0-b4a7-4c353e6ce17e",
+ "name": "release-notes",
+ "namespace": "@Tai-ch0802/arc-like-chrome-extension/release-notes",
+ "author": "Tai-ch0802",
+ "license": "mit",
+ "repo": "Tai-ch0802/arc-like-chrome-extension",
+ "source_url": "https://github.com/Tai-ch0802/arc-like-chrome-extension/tree/main/.agent/skills/release-notes",
+ "raw_url": "https://raw.githubusercontent.com/Tai-ch0802/arc-like-chrome-extension/main/.agent/skills/release-notes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

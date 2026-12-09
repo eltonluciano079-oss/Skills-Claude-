@@ -1,0 +1,15 @@
+{
+ "id": "6bae3942-f3f4-4ed0-a212-67298e49bf1a",
+ "name": "symfony:interfaces-and-autowiring",
+ "namespace": "@MakFly/superpowers-symfony/interfaces-and-autowiring",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/interfaces-and-autowiring",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/interfaces-and-autowiring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

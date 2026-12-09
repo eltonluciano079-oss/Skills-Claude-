@@ -1,0 +1,15 @@
+{
+ "id": "686ae90a-7af7-4d9a-97ea-8a463669420b",
+ "name": "generating-terrain",
+ "namespace": "@amenti-labs/vibecraft/generating-terrain",
+ "author": "amenti-labs",
+ "license": "mit",
+ "repo": "amenti-labs/vibecraft",
+ "source_url": "https://github.com/amenti-labs/vibecraft/tree/main/agent/.claude/skills/generating-terrain",
+ "raw_url": "https://raw.githubusercontent.com/amenti-labs/vibecraft/main/agent/.claude/skills/generating-terrain/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

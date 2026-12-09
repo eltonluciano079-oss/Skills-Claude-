@@ -1,0 +1,15 @@
+{
+ "id": "b3515ce6-6ec9-4d27-b720-1ce5347905d3",
+ "name": "decision-framework",
+ "namespace": "@majiayu000/claude-skill-registry/decision-framework",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/decision-framework",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/decision-framework/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

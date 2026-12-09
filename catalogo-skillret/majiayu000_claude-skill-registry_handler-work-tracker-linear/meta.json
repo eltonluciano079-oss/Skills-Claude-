@@ -1,0 +1,15 @@
+{
+ "id": "9ac96b49-903f-47d0-94f0-5ca6dbddee3e",
+ "name": "handler-work-tracker-linear",
+ "namespace": "@majiayu000/claude-skill-registry/handler-work-tracker-linear",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/handler-work-tracker-linear",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/handler-work-tracker-linear/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

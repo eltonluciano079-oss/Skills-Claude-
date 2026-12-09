@@ -1,0 +1,15 @@
+{
+ "id": "9fdac6a4-cf43-4619-b119-601246d6582e",
+ "name": "ai-cache-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/ai-cache-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ai-cache-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ai-cache-patterns/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

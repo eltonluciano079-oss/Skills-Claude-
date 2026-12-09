@@ -1,0 +1,15 @@
+{
+ "id": "22a52419-d844-4781-8e77-975abab1da5f",
+ "name": "dignified-python",
+ "namespace": "@majiayu000/claude-skill-registry/dignified-python",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dignified-python",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dignified-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

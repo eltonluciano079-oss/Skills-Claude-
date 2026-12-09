@@ -1,0 +1,15 @@
+{
+ "id": "3b3eb4d2-b82a-40aa-9727-4f5b6f8d8359",
+ "name": "data-sourcing",
+ "namespace": "@gtmagents/gtm-agents/data-sourcing",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/data-enrichment-master/skills/data-sourcing",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/data-enrichment-master/skills/data-sourcing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

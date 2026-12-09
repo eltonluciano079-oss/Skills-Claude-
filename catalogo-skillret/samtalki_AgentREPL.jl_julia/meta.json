@@ -1,0 +1,15 @@
+{
+ "id": "a3b26710-0591-4f4e-91e4-e504dec2cf79",
+ "name": "julia-evaluation",
+ "namespace": "@samtalki/AgentREPL.jl/julia",
+ "author": "samtalki",
+ "license": "apache-2.0",
+ "repo": "samtalki/AgentREPL.jl",
+ "source_url": "https://github.com/samtalki/AgentREPL.jl/tree/main/claude-plugin/skills/julia",
+ "raw_url": "https://raw.githubusercontent.com/samtalki/AgentREPL.jl/main/claude-plugin/skills/julia/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

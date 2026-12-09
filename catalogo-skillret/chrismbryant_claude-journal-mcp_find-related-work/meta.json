@@ -1,0 +1,15 @@
+{
+ "id": "b042debe-d793-40be-a8f5-e671ad335a86",
+ "name": "find-related-work",
+ "namespace": "@chrismbryant/claude-journal-mcp/find-related-work",
+ "author": "chrismbryant",
+ "license": "mit",
+ "repo": "chrismbryant/claude-journal-mcp",
+ "source_url": "https://github.com/chrismbryant/claude-journal-mcp/tree/main/skills/find-related-work",
+ "raw_url": "https://raw.githubusercontent.com/chrismbryant/claude-journal-mcp/main/skills/find-related-work/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "22a4557e-9ecb-4ee4-a580-df963c793f3a",
+ "name": "senior-data-engineer",
+ "namespace": "@alirezarezvani/claude-skills/senior-data-engineer",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/senior-data-engineer",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/engineering-team/senior-data-engineer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

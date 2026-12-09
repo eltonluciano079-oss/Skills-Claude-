@@ -1,0 +1,15 @@
+{
+ "id": "17648809-59a4-46d3-9a5c-fe8bab4dac5b",
+ "name": "ui-component-builder",
+ "namespace": "@kuse-ai/kuse-skills/ui-component-builder",
+ "author": "kuse-ai",
+ "license": "mit",
+ "repo": "kuse-ai/kuse-skills",
+ "source_url": "https://github.com/kuse-ai/kuse-skills/tree/main/ui-component-builder",
+ "raw_url": "https://raw.githubusercontent.com/kuse-ai/kuse-skills/main/ui-component-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

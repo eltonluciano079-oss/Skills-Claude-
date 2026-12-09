@@ -1,0 +1,15 @@
+{
+ "id": "77e3a098-f8f2-49a6-b82b-5c85403c911e",
+ "name": "ios-hig",
+ "namespace": "@johnrogers/claude-swift-engineering/ios-hig",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/ios-hig",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/ios-hig/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

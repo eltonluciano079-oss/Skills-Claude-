@@ -1,0 +1,15 @@
+{
+ "id": "2df0d812-5588-4ff5-848b-927e4426fc5d",
+ "name": "applicant-screening",
+ "namespace": "@TerminalSkills/skills/applicant-screening",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/applicant-screening",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/applicant-screening/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fa9ebdbf-4c74-40dd-849c-16333f8a7f30",
+ "name": "document-skills",
+ "namespace": "@travisjneuman/.claude/document-skills",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/document-skills",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/document-skills/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

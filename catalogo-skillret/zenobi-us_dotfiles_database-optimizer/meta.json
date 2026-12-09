@@ -1,0 +1,15 @@
+{
+ "id": "8963251d-13cf-4880-84dd-92ce231eafcd",
+ "name": "database-optimizer",
+ "namespace": "@zenobi-us/dotfiles/database-optimizer",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/data-ai/database-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/data-ai/database-optimizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

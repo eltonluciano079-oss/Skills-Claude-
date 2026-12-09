@@ -1,0 +1,15 @@
+{
+ "id": "f7e41aaa-c368-4983-9e5f-3ba24bd38608",
+ "name": "create-component",
+ "namespace": "@eqtylab/equality/create-component",
+ "author": "eqtylab",
+ "license": "apache-2.0",
+ "repo": "eqtylab/equality",
+ "source_url": "https://github.com/eqtylab/equality/tree/main/.claude/skills/create-component",
+ "raw_url": "https://raw.githubusercontent.com/eqtylab/equality/main/.claude/skills/create-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

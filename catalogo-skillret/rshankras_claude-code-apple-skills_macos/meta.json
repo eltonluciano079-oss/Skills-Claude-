@@ -1,0 +1,15 @@
+{
+ "id": "b3342896-742b-4f30-908a-a51fa0abf807",
+ "name": "macos-development",
+ "namespace": "@rshankras/claude-code-apple-skills/macos",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/macos",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/macos/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

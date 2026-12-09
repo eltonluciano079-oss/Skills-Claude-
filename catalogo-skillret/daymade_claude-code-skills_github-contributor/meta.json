@@ -1,0 +1,15 @@
+{
+ "id": "7ee302fb-4233-441b-9041-1d4ac8f9be36",
+ "name": "github-contributor",
+ "namespace": "@daymade/claude-code-skills/github-contributor",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/github-contributor",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/github-contributor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

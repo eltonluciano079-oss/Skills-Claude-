@@ -1,0 +1,15 @@
+{
+ "id": "8b39e85d-86f7-450b-bbf4-62709e05aafd",
+ "name": "editorial-calendar",
+ "namespace": "@gtmagents/gtm-agents/editorial-calendar",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/content-pipeline-orchestration/skills/editorial-calendar",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/content-pipeline-orchestration/skills/editorial-calendar/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

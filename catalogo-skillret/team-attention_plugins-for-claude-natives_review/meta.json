@@ -1,0 +1,15 @@
+{
+ "id": "5f036e17-73c1-4ce2-8c21-370777e5c5a9",
+ "name": "review",
+ "namespace": "@team-attention/plugins-for-claude-natives/review",
+ "author": "team-attention",
+ "license": "mit",
+ "repo": "team-attention/plugins-for-claude-natives",
+ "source_url": "https://github.com/team-attention/plugins-for-claude-natives/tree/main/plugins/interactive-review/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/team-attention/plugins-for-claude-natives/main/plugins/interactive-review/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

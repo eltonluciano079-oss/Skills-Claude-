@@ -1,0 +1,15 @@
+{
+ "id": "438c69cc-7336-4255-b2cc-8715acbcfadb",
+ "name": "Prisma ORM Database",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/prisma-orm-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/prisma-orm-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/prisma-orm-skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

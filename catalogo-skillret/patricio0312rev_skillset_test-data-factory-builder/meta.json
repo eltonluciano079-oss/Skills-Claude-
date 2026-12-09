@@ -1,0 +1,15 @@
+{
+ "id": "ecfbded5-970d-43e1-a590-52db86befdcb",
+ "name": "test-data-factory-builder",
+ "namespace": "@patricio0312rev/skillset/test-data-factory-builder",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/testing/test-data-factory-builder",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/testing/test-data-factory-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

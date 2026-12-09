@@ -1,0 +1,15 @@
+{
+ "id": "e30fc863-4e77-4a24-bf04-8cb7672dccc8",
+ "name": "geo-content-optimizer",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/geo-content-optimizer",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/build/geo-content-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/build/geo-content-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

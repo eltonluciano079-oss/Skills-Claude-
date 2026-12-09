@@ -1,0 +1,15 @@
+{
+ "id": "fa6252f8-6ddd-4dfc-b052-551b2d1afebc",
+ "name": "discover-database",
+ "namespace": "@rand/cc-polymath/discover-database",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-database",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

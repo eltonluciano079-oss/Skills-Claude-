@@ -1,0 +1,15 @@
+{
+ "id": "da369e2e-42cf-423b-adac-725ebe67fec7",
+ "name": "one-ui-migration",
+ "namespace": "@Michael0520/milo-claudekit/one-ui-migration",
+ "author": "Michael0520",
+ "license": "mit",
+ "repo": "Michael0520/milo-claudekit",
+ "source_url": "https://github.com/Michael0520/milo-claudekit/tree/main/plugins/one-ui-migration/skills/one-ui-migration",
+ "raw_url": "https://raw.githubusercontent.com/Michael0520/milo-claudekit/main/plugins/one-ui-migration/skills/one-ui-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

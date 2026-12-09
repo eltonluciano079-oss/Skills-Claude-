@@ -1,0 +1,15 @@
+{
+ "id": "e9337737-e147-484c-bc6a-d833e837f19d",
+ "name": "requirements-reviewer",
+ "namespace": "@nahisaho/MUSUBI/requirements-reviewer",
+ "author": "nahisaho",
+ "license": "mit",
+ "repo": "nahisaho/MUSUBI",
+ "source_url": "https://github.com/nahisaho/MUSUBI/tree/main/src/templates/agents/claude-code/skills/requirements-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/nahisaho/MUSUBI/main/src/templates/agents/claude-code/skills/requirements-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

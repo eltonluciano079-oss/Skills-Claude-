@@ -1,0 +1,15 @@
+{
+ "id": "8739e57c-f71a-4d63-aaf4-86939714267d",
+ "name": "wordlift-kg-builder",
+ "namespace": "@wordlift/wordlift-gemini-cli-extension/wordlift-kg-builder",
+ "author": "wordlift",
+ "license": "mit",
+ "repo": "wordlift/wordlift-gemini-cli-extension",
+ "source_url": "https://github.com/wordlift/wordlift-gemini-cli-extension/tree/main/skills/wordlift-kg-builder",
+ "raw_url": "https://raw.githubusercontent.com/wordlift/wordlift-gemini-cli-extension/main/skills/wordlift-kg-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

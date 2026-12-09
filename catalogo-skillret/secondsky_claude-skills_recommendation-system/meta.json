@@ -1,0 +1,15 @@
+{
+ "id": "afbfcb90-0861-4716-bf63-4868342722cd",
+ "name": "recommendation-system",
+ "namespace": "@secondsky/claude-skills/recommendation-system",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/recommendation-system/skills/recommendation-system",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/recommendation-system/skills/recommendation-system/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

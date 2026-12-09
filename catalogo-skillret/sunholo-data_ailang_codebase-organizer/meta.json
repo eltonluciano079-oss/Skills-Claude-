@@ -1,0 +1,15 @@
+{
+ "id": "6a72cfd5-3ace-4099-a98d-3298efc897ee",
+ "name": "Codebase Organizer",
+ "namespace": "@sunholo-data/ailang/codebase-organizer",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/codebase-organizer",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/codebase-organizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "faa9ae98-a4ad-4872-a5cf-2f148d178a76",
+ "name": "detecting-buffer-overflows",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-buffer-overflows",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-buffer-overflows",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-buffer-overflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

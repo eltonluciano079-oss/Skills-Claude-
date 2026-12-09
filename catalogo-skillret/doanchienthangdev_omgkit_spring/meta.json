@@ -1,0 +1,15 @@
+{
+ "id": "e846e49d-bb1a-4b98-90ae-79e49f85e62c",
+ "name": "spring",
+ "namespace": "@doanchienthangdev/omgkit/spring",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frameworks/spring",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frameworks/spring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

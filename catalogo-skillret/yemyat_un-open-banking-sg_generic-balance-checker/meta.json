@@ -1,0 +1,15 @@
+{
+ "id": "58288457-830c-4700-9ce9-3891e4ca6490",
+ "name": "generic-balance-checker",
+ "namespace": "@yemyat/un-open-banking-sg/generic-balance-checker",
+ "author": "yemyat",
+ "license": "mit",
+ "repo": "yemyat/un-open-banking-sg",
+ "source_url": "https://github.com/yemyat/un-open-banking-sg/tree/main/generic-balance-checker",
+ "raw_url": "https://raw.githubusercontent.com/yemyat/un-open-banking-sg/main/generic-balance-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

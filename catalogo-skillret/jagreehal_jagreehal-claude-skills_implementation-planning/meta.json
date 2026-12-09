@@ -1,0 +1,15 @@
+{
+ "id": "dd790fb1-0edf-4374-be0f-e3c5ae6a7278",
+ "name": "implementation-planning",
+ "namespace": "@jagreehal/jagreehal-claude-skills/implementation-planning",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/implementation-planning",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/implementation-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

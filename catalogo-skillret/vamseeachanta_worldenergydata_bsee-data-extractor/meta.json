@@ -1,0 +1,15 @@
+{
+ "id": "bd6e2e27-85da-4390-845e-68dfb5aa7d5d",
+ "name": "bsee-data-extractor",
+ "namespace": "@vamseeachanta/worldenergydata/bsee-data-extractor",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/bsee-data-extractor",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/bsee-data-extractor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "36a67d71-a7bf-48e9-b49a-d972c989fa53",
+ "name": "duckdb-quadruple-interleave",
+ "namespace": "@plurigrid/asi/duckdb-quadruple-interleave",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/duckdb-quadruple-interleave",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/duckdb-quadruple-interleave/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

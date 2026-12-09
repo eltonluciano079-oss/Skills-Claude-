@@ -1,0 +1,15 @@
+{
+ "id": "f8c1f284-3cb5-4871-9d45-7c0bbf59f6c1",
+ "name": "when-documenting-code-use-doc-generator",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-documenting-code-use-doc-generator",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/documentation/when-documenting-code-use-doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/documentation/when-documenting-code-use-doc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

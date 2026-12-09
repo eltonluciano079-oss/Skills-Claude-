@@ -1,0 +1,15 @@
+{
+ "id": "4884044f-7a47-4a13-aa46-b1bdbd27219e",
+ "name": "prd-v07-implementation-loop",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/prd-v07-implementation-loop",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/prd-v07-implementation-loop",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/prd-v07-implementation-loop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

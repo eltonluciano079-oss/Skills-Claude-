@@ -1,0 +1,15 @@
+{
+ "id": "a8213702-ec53-4d69-9fd0-777e74f3a0b6",
+ "name": "excel",
+ "namespace": "@Fergana-Labs/claude_agent_desktop/excel",
+ "author": "Fergana-Labs",
+ "license": "mit",
+ "repo": "Fergana-Labs/claude_agent_desktop",
+ "source_url": "https://github.com/Fergana-Labs/claude_agent_desktop/tree/main/.claude/skills/excel",
+ "raw_url": "https://raw.githubusercontent.com/Fergana-Labs/claude_agent_desktop/main/.claude/skills/excel/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

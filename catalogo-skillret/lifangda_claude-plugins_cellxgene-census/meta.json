@@ -1,0 +1,15 @@
+{
+ "id": "292a58b5-5558-41b6-9560-48dd7859966c",
+ "name": "cellxgene-census",
+ "namespace": "@lifangda/claude-plugins/cellxgene-census",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/bioinformatics/cellxgene-census",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/bioinformatics/cellxgene-census/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

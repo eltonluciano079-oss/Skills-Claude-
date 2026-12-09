@@ -1,0 +1,15 @@
+{
+ "id": "005f73e8-3559-4909-b89d-350d8c823bc2",
+ "name": "optimize-tests",
+ "namespace": "@syntrixbase/syntrix/optimize-tests",
+ "author": "syntrixbase",
+ "license": "mit",
+ "repo": "syntrixbase/syntrix",
+ "source_url": "https://github.com/syntrixbase/syntrix/tree/main/.claude/skills/optimize-tests",
+ "raw_url": "https://raw.githubusercontent.com/syntrixbase/syntrix/main/.claude/skills/optimize-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

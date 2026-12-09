@@ -1,0 +1,15 @@
+{
+ "id": "c6c2311c-426b-4a9d-bff7-25f1029d5fce",
+ "name": "plugin-packager-validation",
+ "namespace": "@JamesPrial/claudefiles/validation",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/plugin-packager/validation",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/plugin-packager/validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

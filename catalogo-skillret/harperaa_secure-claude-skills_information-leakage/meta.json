@@ -1,0 +1,15 @@
+{
+ "id": "cca4eb70-95c8-4196-91e0-4212e38a88b4",
+ "name": "information-leakage-hardcoded-secrets-ai-code",
+ "namespace": "@harperaa/secure-claude-skills/information-leakage",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-awareness/information-leakage",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-awareness/information-leakage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

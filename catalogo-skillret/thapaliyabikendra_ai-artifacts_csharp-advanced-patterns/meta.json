@@ -1,0 +1,15 @@
+{
+ "id": "82aa3dae-b7f0-4028-8813-9f48d8041f7c",
+ "name": "csharp-advanced-patterns",
+ "namespace": "@thapaliyabikendra/ai-artifacts/csharp-advanced-patterns",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/csharp-advanced-patterns",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/csharp-advanced-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

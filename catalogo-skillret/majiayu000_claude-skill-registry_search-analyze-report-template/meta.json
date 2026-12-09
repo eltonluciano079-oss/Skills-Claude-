@@ -1,0 +1,15 @@
+{
+ "id": "62c94b67-cd13-4401-9e64-e91548568bcd",
+ "name": "search-analyze-report-template",
+ "namespace": "@majiayu000/claude-skill-registry/search-analyze-report-template",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/search-analyze-report-template",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/search-analyze-report-template/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

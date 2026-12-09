@@ -1,0 +1,15 @@
+{
+ "id": "26568111-7988-434f-91a1-7d67ac8be85d",
+ "name": "shellspec",
+ "namespace": "@OleksandrKucherenko/e-bash/shellspec",
+ "author": "OleksandrKucherenko",
+ "license": "mit",
+ "repo": "OleksandrKucherenko/e-bash",
+ "source_url": "https://github.com/OleksandrKucherenko/e-bash/tree/master/.claude/skills/shellspec",
+ "raw_url": "https://raw.githubusercontent.com/OleksandrKucherenko/e-bash/master/.claude/skills/shellspec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

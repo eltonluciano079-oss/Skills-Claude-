@@ -1,0 +1,15 @@
+{
+ "id": "16b29495-6c43-47be-ad38-0764413334ec",
+ "name": "resume-manager",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/resume-manager",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/resume-manager",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/resume-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

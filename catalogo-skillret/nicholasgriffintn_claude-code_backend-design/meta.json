@@ -1,0 +1,15 @@
+{
+ "id": "fc4dbd93-aefd-4814-9697-e737c2fa9eb3",
+ "name": "backend-design",
+ "namespace": "@nicholasgriffintn/claude-code/backend-design",
+ "author": "nicholasgriffintn",
+ "license": "apache-2.0",
+ "repo": "nicholasgriffintn/claude-code",
+ "source_url": "https://github.com/nicholasgriffintn/claude-code/tree/main/skills/backend-design",
+ "raw_url": "https://raw.githubusercontent.com/nicholasgriffintn/claude-code/main/skills/backend-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a006f20a-64e2-4be4-b7e8-39a0b3d6d265",
+ "name": "executing-tasks",
+ "namespace": "@discountedcookie/10x-mapmaster/executing-tasks",
+ "author": "discountedcookie",
+ "license": "mit",
+ "repo": "discountedcookie/10x-mapmaster",
+ "source_url": "https://github.com/discountedcookie/10x-mapmaster/tree/main/.opencode/skills/executing-tasks",
+ "raw_url": "https://raw.githubusercontent.com/discountedcookie/10x-mapmaster/main/.opencode/skills/executing-tasks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

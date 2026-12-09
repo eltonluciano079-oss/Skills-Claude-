@@ -1,0 +1,15 @@
+{
+ "id": "2ab343f8-cc99-4217-a7b1-39646ea87343",
+ "name": "python-ml-workflow",
+ "namespace": "@alfred1137/ScreenBanter/python-ml-workflow",
+ "author": "alfred1137",
+ "license": "mit",
+ "repo": "alfred1137/ScreenBanter",
+ "source_url": "https://github.com/alfred1137/ScreenBanter/tree/main/.gemini/skills/python-ml-workflow",
+ "raw_url": "https://raw.githubusercontent.com/alfred1137/ScreenBanter/main/.gemini/skills/python-ml-workflow/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

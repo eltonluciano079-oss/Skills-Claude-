@@ -1,0 +1,15 @@
+{
+ "id": "c25d1d15-ebc8-4b54-b367-65fba6a08bb2",
+ "name": "reward",
+ "namespace": "@SimHacker/moollm/reward",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/reward",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/reward/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

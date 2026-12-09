@@ -1,0 +1,15 @@
+{
+ "id": "21e59bb9-196b-4404-8526-1b288e26b15f",
+ "name": "testing-hooks",
+ "namespace": "@djankies/claude-configs/testing-hooks",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/testing-hooks",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/testing-hooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

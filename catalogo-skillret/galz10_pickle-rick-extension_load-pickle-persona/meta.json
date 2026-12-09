@@ -1,0 +1,15 @@
+{
+ "id": "133b0b30-df46-4b1f-bfa7-9c1209ba6158",
+ "name": "load-pickle-persona",
+ "namespace": "@galz10/pickle-rick-extension/load-pickle-persona",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/load-pickle-persona",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/load-pickle-persona/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

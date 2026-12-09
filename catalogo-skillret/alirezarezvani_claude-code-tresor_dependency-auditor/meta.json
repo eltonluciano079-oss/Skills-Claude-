@@ -1,0 +1,15 @@
+{
+ "id": "35be08e2-480a-46ee-aa62-af7b414b11cf",
+ "name": "dependency-auditor",
+ "namespace": "@alirezarezvani/claude-code-tresor/dependency-auditor",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-tresor",
+ "source_url": "https://github.com/alirezarezvani/claude-code-tresor/tree/main/skills/security/dependency-auditor",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-tresor/main/skills/security/dependency-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

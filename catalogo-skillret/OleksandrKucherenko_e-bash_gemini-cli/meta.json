@@ -1,0 +1,15 @@
+{
+ "id": "97b7fd20-2e4f-4f2f-a4c6-74f9aef171d4",
+ "name": "gemini-cli",
+ "namespace": "@OleksandrKucherenko/e-bash/gemini-cli",
+ "author": "OleksandrKucherenko",
+ "license": "mit",
+ "repo": "OleksandrKucherenko/e-bash",
+ "source_url": "https://github.com/OleksandrKucherenko/e-bash/tree/master/.claude/skills/gemini-cli",
+ "raw_url": "https://raw.githubusercontent.com/OleksandrKucherenko/e-bash/master/.claude/skills/gemini-cli/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

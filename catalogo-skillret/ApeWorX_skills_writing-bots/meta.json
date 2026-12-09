@@ -1,0 +1,15 @@
+{
+ "id": "98a17850-c001-4782-a10d-01937a31efe2",
+ "name": "writing-bots",
+ "namespace": "@ApeWorX/skills/writing-bots",
+ "author": "ApeWorX",
+ "license": "apache-2.0",
+ "repo": "ApeWorX/skills",
+ "source_url": "https://github.com/ApeWorX/skills/tree/main/silverback/writing-bots",
+ "raw_url": "https://raw.githubusercontent.com/ApeWorX/skills/main/silverback/writing-bots/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

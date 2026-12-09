@@ -1,0 +1,15 @@
+{
+ "id": "6549790e-b942-4662-b4ce-969cd29b1aa0",
+ "name": "Session Summary Generator",
+ "namespace": "@majiayu000/claude-skill-registry/final-3-skills-for-today",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/final-3-skills-for-today",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/final-3-skills-for-today/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

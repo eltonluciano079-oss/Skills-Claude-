@@ -1,0 +1,15 @@
+{
+ "id": "b7a62e24-39c1-4273-8076-c66e512345d4",
+ "name": "plox",
+ "namespace": "@michalkucharczyk/plox/claude-skill",
+ "author": "michalkucharczyk",
+ "license": "apache-2.0",
+ "repo": "michalkucharczyk/plox",
+ "source_url": "https://github.com/michalkucharczyk/plox/tree/master/misc/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/michalkucharczyk/plox/master/misc/claude-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

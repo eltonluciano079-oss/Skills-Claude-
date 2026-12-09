@@ -1,0 +1,15 @@
+{
+ "id": "52b27306-a4d2-4443-8103-4c2188ebf2f5",
+ "name": "subagent-coordination",
+ "namespace": "@pwarnock/liaison-toolkit/subagent-coordination",
+ "author": "pwarnock",
+ "license": "mit",
+ "repo": "pwarnock/liaison-toolkit",
+ "source_url": "https://github.com/pwarnock/liaison-toolkit/tree/main/.skills/subagent-coordination",
+ "raw_url": "https://raw.githubusercontent.com/pwarnock/liaison-toolkit/main/.skills/subagent-coordination/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

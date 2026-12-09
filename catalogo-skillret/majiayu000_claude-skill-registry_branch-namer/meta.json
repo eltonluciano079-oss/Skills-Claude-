@@ -1,0 +1,15 @@
+{
+ "id": "9f8c34cc-e75d-408f-9b96-e5414a7abeac",
+ "name": "branch-namer",
+ "namespace": "@majiayu000/claude-skill-registry/branch-namer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/branch-namer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/branch-namer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "576d8747-95ef-404c-ac53-d2b4a4563314",
+ "name": "rust-pyo3-bridge",
+ "namespace": "@gar-ai/mallorn/rust-integration-pyo3-bridge",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-integration-pyo3-bridge",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-integration-pyo3-bridge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

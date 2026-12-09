@@ -1,0 +1,15 @@
+{
+ "id": "09e80173-dcdd-4b0f-a85d-fea48ac97832",
+ "name": "performance-optimization",
+ "namespace": "@All-The-Vibes/skills-catalog/performance-optimization",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/engineering/performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/engineering/performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

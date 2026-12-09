@@ -1,0 +1,15 @@
+{
+ "id": "8df493aa-ccb4-4812-ad20-b78d0039d0cc",
+ "name": "dojo-review",
+ "namespace": "@dojoengine/book/dojo-review",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/book",
+ "source_url": "https://github.com/dojoengine/book/tree/main/skills/dojo-review",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/book/main/skills/dojo-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

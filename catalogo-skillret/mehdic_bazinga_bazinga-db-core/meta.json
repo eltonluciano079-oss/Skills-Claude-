@@ -1,0 +1,15 @@
+{
+ "id": "dd7f60f4-6691-4718-a218-8c9d8422b237",
+ "name": "bazinga-db-core",
+ "namespace": "@mehdic/bazinga/bazinga-db-core",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/bazinga-db-core",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/bazinga-db-core/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

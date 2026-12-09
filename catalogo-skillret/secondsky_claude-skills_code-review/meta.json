@@ -1,0 +1,15 @@
+{
+ "id": "903631f7-06bb-4e7e-96fd-a104f1a45661",
+ "name": "code-review",
+ "namespace": "@secondsky/claude-skills/code-review",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/code-review/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/code-review/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

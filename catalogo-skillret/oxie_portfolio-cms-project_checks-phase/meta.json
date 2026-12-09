@@ -1,0 +1,15 @@
+{
+ "id": "e8880d92-360c-4844-be1f-f25bb8deca9e",
+ "name": "checks-phase",
+ "namespace": "@oxie/portfolio-cms-project/checks-phase",
+ "author": "oxie",
+ "license": "mit",
+ "repo": "oxie/portfolio-cms-project",
+ "source_url": "https://github.com/oxie/portfolio-cms-project/tree/main/.claude/skills/checks-phase",
+ "raw_url": "https://raw.githubusercontent.com/oxie/portfolio-cms-project/main/.claude/skills/checks-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

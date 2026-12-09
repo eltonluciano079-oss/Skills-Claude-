@@ -1,0 +1,15 @@
+{
+ "id": "d50aa7d9-cdf2-4736-b90f-ff795ee63c17",
+ "name": "adversarial-review",
+ "namespace": "@seanchatmangpt/agile-protocol-specification/adversarial-review",
+ "author": "seanchatmangpt",
+ "license": "mit",
+ "repo": "seanchatmangpt/agile-protocol-specification",
+ "source_url": "https://github.com/seanchatmangpt/agile-protocol-specification/tree/main/.claude/skills/adversarial-review",
+ "raw_url": "https://raw.githubusercontent.com/seanchatmangpt/agile-protocol-specification/main/.claude/skills/adversarial-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

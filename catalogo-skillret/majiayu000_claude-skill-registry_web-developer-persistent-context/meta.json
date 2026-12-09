@@ -1,0 +1,15 @@
+{
+ "id": "c724c0f0-70f6-47ba-9e86-915f6277320f",
+ "name": "web-developer-persistent-context",
+ "namespace": "@majiayu000/claude-skill-registry/web-developer-persistent-context",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/web-developer-persistent-context",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/web-developer-persistent-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

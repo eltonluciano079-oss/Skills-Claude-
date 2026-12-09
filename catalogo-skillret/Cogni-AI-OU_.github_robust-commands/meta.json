@@ -1,0 +1,15 @@
+{
+ "id": "d7f28a51-1156-41b3-835c-591534fc31ca",
+ "name": "robust-commands",
+ "namespace": "@Cogni-AI-OU/.github/robust-commands",
+ "author": "Cogni-AI-OU",
+ "license": "mit",
+ "repo": "Cogni-AI-OU/.github",
+ "source_url": "https://github.com/Cogni-AI-OU/.github/tree/main/.github/skills/robust-commands",
+ "raw_url": "https://raw.githubusercontent.com/Cogni-AI-OU/.github/main/.github/skills/robust-commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

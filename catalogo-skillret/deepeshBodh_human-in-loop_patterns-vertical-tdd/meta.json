@@ -1,0 +1,15 @@
+{
+ "id": "aba869c9-474e-46a3-a1fe-9f61763cb5c0",
+ "name": "patterns-vertical-tdd",
+ "namespace": "@deepeshBodh/human-in-loop/patterns-vertical-tdd",
+ "author": "deepeshBodh",
+ "license": "mit",
+ "repo": "deepeshBodh/human-in-loop",
+ "source_url": "https://github.com/deepeshBodh/human-in-loop/tree/main/plugins/humaninloop/skills/patterns-vertical-tdd",
+ "raw_url": "https://raw.githubusercontent.com/deepeshBodh/human-in-loop/main/plugins/humaninloop/skills/patterns-vertical-tdd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

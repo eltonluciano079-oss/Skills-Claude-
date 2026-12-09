@@ -1,0 +1,15 @@
+{
+ "id": "626ca51a-9d0a-44cf-8e5e-b4135f1ce236",
+ "name": "workflow-orchestrator",
+ "namespace": "@EdWrld/config.files/workflow-orchestrator",
+ "author": "EdWrld",
+ "license": "mit",
+ "repo": "EdWrld/config.files",
+ "source_url": "https://github.com/EdWrld/config.files/tree/master/skills/workflow-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/EdWrld/config.files/master/skills/workflow-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

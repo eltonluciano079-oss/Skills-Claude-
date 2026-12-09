@@ -1,0 +1,15 @@
+{
+ "id": "3afbc89c-bcc0-4690-8402-0d3988b9887e",
+ "name": "prompt-section-design",
+ "namespace": "@melodic-software/claude-code-plugins/prompt-section-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/prompt-section-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/prompt-section-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

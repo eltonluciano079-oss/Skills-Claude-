@@ -1,0 +1,15 @@
+{
+ "id": "b353fdd9-7ff5-4795-a5d6-1a4b96aa1ef0",
+ "name": "creating-custom-utilities",
+ "namespace": "@djankies/claude-configs/creating-custom-utilities",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/tailwind-4/skills/creating-custom-utilities",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/tailwind-4/skills/creating-custom-utilities/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

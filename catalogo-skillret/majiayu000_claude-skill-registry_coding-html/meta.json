@@ -1,0 +1,15 @@
+{
+ "id": "39ad6b82-c3c4-4302-a7e6-34a3a359d6e9",
+ "name": "coding-html",
+ "namespace": "@majiayu000/claude-skill-registry/coding-html",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/coding-html",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/coding-html/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

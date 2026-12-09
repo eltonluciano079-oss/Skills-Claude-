@@ -1,0 +1,15 @@
+{
+ "id": "ff6d64f9-f7e8-479c-8ec9-bbd652ec00de",
+ "name": "discover-zig",
+ "namespace": "@rand/cc-polymath/discover-zig",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-zig",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-zig/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ceb6382a-0e55-4fd8-9d0f-7d4e5d35a95a",
+ "name": "chrome-devtools-site-search",
+ "namespace": "@majiayu000/claude-skill-registry/chrome-devtools-site-search",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/chrome-devtools-site-search",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/chrome-devtools-site-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0bfa39fa-9e84-4cc2-be29-c84be46bfbc0",
+ "name": "cli-demo-generator",
+ "namespace": "@daymade/claude-code-skills/cli-demo-generator",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/cli-demo-generator",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/cli-demo-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

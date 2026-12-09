@@ -1,0 +1,15 @@
+{
+ "id": "25325166-9952-4226-92a7-f4628f051963",
+ "name": "aws-dynamodb",
+ "namespace": "@TerminalSkills/skills/aws-dynamodb",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/aws-dynamodb",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/aws-dynamodb/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "devops_infra"
+}

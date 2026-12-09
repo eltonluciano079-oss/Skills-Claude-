@@ -1,0 +1,15 @@
+{
+ "id": "0d234362-4194-4538-a695-7e500ebc356c",
+ "name": "update-liboqs",
+ "namespace": "@djx-y-z/liboqs_dart/update-liboqs",
+ "author": "djx-y-z",
+ "license": "mit",
+ "repo": "djx-y-z/liboqs_dart",
+ "source_url": "https://github.com/djx-y-z/liboqs_dart/tree/main/.claude/skills/update-liboqs",
+ "raw_url": "https://raw.githubusercontent.com/djx-y-z/liboqs_dart/main/.claude/skills/update-liboqs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

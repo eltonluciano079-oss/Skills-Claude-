@@ -1,0 +1,15 @@
+{
+ "id": "fb77f41d-0460-43d5-bbf2-7a599b50dcb1",
+ "name": "team-topologies",
+ "namespace": "@melodic-software/claude-code-plugins/team-topologies",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/team-design/skills/team-topologies",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/team-design/skills/team-topologies/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

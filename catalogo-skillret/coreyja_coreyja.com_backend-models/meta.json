@@ -1,0 +1,15 @@
+{
+ "id": "bd244c6d-0678-44de-a2cf-008ffaaa1e80",
+ "name": "Backend Models",
+ "namespace": "@coreyja/coreyja.com/backend-models",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/backend-models",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/backend-models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

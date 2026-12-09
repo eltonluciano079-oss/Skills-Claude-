@@ -1,0 +1,15 @@
+{
+ "id": "893e4ae6-a4b0-41ce-8a84-0969c7606e96",
+ "name": "schema-designer",
+ "namespace": "@clidey/whodb/schema-designer",
+ "author": "clidey",
+ "license": "apache-2.0",
+ "repo": "clidey/whodb",
+ "source_url": "https://github.com/clidey/whodb/tree/main/cli/external-plugin/whodb/skills/schema-designer",
+ "raw_url": "https://raw.githubusercontent.com/clidey/whodb/main/cli/external-plugin/whodb/skills/schema-designer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

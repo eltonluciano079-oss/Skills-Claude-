@@ -1,0 +1,15 @@
+{
+ "id": "e656e2f9-9abf-408d-b5b3-88bb7eb8aef3",
+ "name": "atl-cli",
+ "namespace": "@lroolle/atlas-cli/atl-cli",
+ "author": "lroolle",
+ "license": "mit",
+ "repo": "lroolle/atlas-cli",
+ "source_url": "https://github.com/lroolle/atlas-cli/tree/main/skills/atl-cli",
+ "raw_url": "https://raw.githubusercontent.com/lroolle/atlas-cli/main/skills/atl-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

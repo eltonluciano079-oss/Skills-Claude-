@@ -1,0 +1,15 @@
+{
+ "id": "92317d46-57fd-4283-984d-507b25a7bb2e",
+ "name": "pr-review-reply",
+ "namespace": "@majiayu000/claude-skill-registry/pr-review-reply",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/pr-review-reply",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/pr-review-reply/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

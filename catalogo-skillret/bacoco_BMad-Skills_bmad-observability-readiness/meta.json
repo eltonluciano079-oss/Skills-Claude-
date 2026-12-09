@@ -1,0 +1,15 @@
+{
+ "id": "551cf1f8-b1ed-4997-ab15-b953501650e0",
+ "name": "bmad-observability-readiness",
+ "namespace": "@bacoco/BMad-Skills/bmad-observability-readiness",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-observability-readiness",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-observability-readiness/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9ff92e45-08eb-488a-83ee-a57344386db1",
+ "name": "git-operator",
+ "namespace": "@majiayu000/claude-skill-registry/git-operator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/git-operator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/git-operator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

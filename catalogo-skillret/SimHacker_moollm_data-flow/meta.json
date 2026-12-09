@@ -1,0 +1,15 @@
+{
+ "id": "e5b4b8b7-cc40-4ad8-bf22-4f83d9d549f0",
+ "name": "data-flow",
+ "namespace": "@SimHacker/moollm/data-flow",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/data-flow",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/data-flow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

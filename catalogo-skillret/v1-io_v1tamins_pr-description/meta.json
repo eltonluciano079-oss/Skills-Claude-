@@ -1,0 +1,15 @@
+{
+ "id": "f862c574-6d6f-4c09-85d9-bf6c1af01d3c",
+ "name": "pr-description",
+ "namespace": "@v1-io/v1tamins/pr-description",
+ "author": "v1-io",
+ "license": "mit",
+ "repo": "v1-io/v1tamins",
+ "source_url": "https://github.com/v1-io/v1tamins/tree/main/claude/skills/pr-description",
+ "raw_url": "https://raw.githubusercontent.com/v1-io/v1tamins/main/claude/skills/pr-description/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

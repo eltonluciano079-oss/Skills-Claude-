@@ -1,0 +1,15 @@
+{
+ "id": "b0ab9450-a8c1-477b-9e02-8fc614e2284d",
+ "name": "today",
+ "namespace": "@ghiret/claudio/today",
+ "author": "ghiret",
+ "license": "mit",
+ "repo": "ghiret/claudio",
+ "source_url": "https://github.com/ghiret/claudio/tree/main/skills/today",
+ "raw_url": "https://raw.githubusercontent.com/ghiret/claudio/main/skills/today/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

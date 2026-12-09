@@ -1,0 +1,15 @@
+{
+ "id": "45cdc72c-a6da-425b-b1e8-4e49210f69fd",
+ "name": "ui-agent-patterns",
+ "namespace": "@HermeticOrmus/LibreUIUX-Claude-Code/ui-agent-patterns",
+ "author": "HermeticOrmus",
+ "license": "mit",
+ "repo": "HermeticOrmus/LibreUIUX-Claude-Code",
+ "source_url": "https://github.com/HermeticOrmus/LibreUIUX-Claude-Code/tree/main/plugins/agent-orchestration/skills/ui-agent-patterns",
+ "raw_url": "https://raw.githubusercontent.com/HermeticOrmus/LibreUIUX-Claude-Code/main/plugins/agent-orchestration/skills/ui-agent-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

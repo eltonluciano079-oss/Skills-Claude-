@@ -1,0 +1,15 @@
+{
+ "id": "6bf72c2d-7063-4f96-abb5-cde225305956",
+ "name": "Mandatory Testing & Linting Guard",
+ "namespace": "@spartDev/My-Prompt-Manager/test-lint-guard",
+ "author": "spartDev",
+ "license": "mit",
+ "repo": "spartDev/My-Prompt-Manager",
+ "source_url": "https://github.com/spartDev/My-Prompt-Manager/tree/main/.claude/skills/test-lint-guard",
+ "raw_url": "https://raw.githubusercontent.com/spartDev/My-Prompt-Manager/main/.claude/skills/test-lint-guard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

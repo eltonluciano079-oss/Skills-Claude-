@@ -1,0 +1,15 @@
+{
+ "id": "d5d32f02-aecb-4b63-8ca2-cdfc01c6d8cb",
+ "name": "content-repurposer",
+ "namespace": "@OneWave-AI/claude-skills/content-repurposer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/content-repurposer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/content-repurposer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

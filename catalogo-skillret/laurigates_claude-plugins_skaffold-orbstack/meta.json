@@ -1,0 +1,15 @@
+{
+ "id": "29b3a62a-b11f-4138-906a-9d3882ecd2d9",
+ "name": "skaffold-orbstack",
+ "namespace": "@laurigates/claude-plugins/skaffold-orbstack",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/container-plugin/skills/skaffold-orbstack",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/container-plugin/skills/skaffold-orbstack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

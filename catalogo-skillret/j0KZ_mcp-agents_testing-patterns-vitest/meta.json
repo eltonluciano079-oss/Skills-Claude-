@@ -1,0 +1,15 @@
+{
+ "id": "c357c105-8a08-4275-b9cc-87a30492aa4a",
+ "name": "testing-patterns-vitest",
+ "namespace": "@j0KZ/mcp-agents/testing-patterns-vitest",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/testing-patterns-vitest",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/testing-patterns-vitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

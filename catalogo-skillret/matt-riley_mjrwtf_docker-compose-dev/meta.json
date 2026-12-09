@@ -1,0 +1,15 @@
+{
+ "id": "ccc7e710-66b9-491f-bc3a-993f8f1d7b8e",
+ "name": "docker-compose-dev",
+ "namespace": "@matt-riley/mjrwtf/docker-compose-dev",
+ "author": "matt-riley",
+ "license": "mit",
+ "repo": "matt-riley/mjrwtf",
+ "source_url": "https://github.com/matt-riley/mjrwtf/tree/main/.github/skills/docker-compose-dev",
+ "raw_url": "https://raw.githubusercontent.com/matt-riley/mjrwtf/main/.github/skills/docker-compose-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "17aaa0a6-5a1d-472f-a16b-6135c26d3f64",
+ "name": "discord-doctor",
+ "namespace": "@clawdbot/skills/discord-doctor",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/kn71gxkg16twyqz5wzkvt61sh17yjnpd/discord-doctor",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/kn71gxkg16twyqz5wzkvt61sh17yjnpd/discord-doctor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

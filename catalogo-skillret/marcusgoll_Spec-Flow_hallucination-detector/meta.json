@@ -1,0 +1,15 @@
+{
+ "id": "c5b2eb3f-9a67-46d2-aaf9-14864990e2ce",
+ "name": "hallucination-detector",
+ "namespace": "@marcusgoll/Spec-Flow/hallucination-detector",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/hallucination-detector",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/hallucination-detector/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

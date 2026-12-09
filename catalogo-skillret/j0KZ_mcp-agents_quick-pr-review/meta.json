@@ -1,0 +1,15 @@
+{
+ "id": "a6b22d62-c605-4e62-8da9-59e22f79fd73",
+ "name": "quick-pr-review",
+ "namespace": "@j0KZ/mcp-agents/quick-pr-review",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/template/.claude/skills/quick-pr-review",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/template/.claude/skills/quick-pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

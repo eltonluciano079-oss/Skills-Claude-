@@ -1,0 +1,15 @@
+{
+ "id": "2ce00675-9e4a-4e70-a38c-1309a4475c3d",
+ "name": "legal-ocr",
+ "namespace": "@fbmoulin/legal-ocr-skill/SKILL.md",
+ "author": "fbmoulin",
+ "license": "mit",
+ "repo": "fbmoulin/legal-ocr-skill",
+ "source_url": "https://github.com/fbmoulin/legal-ocr-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/fbmoulin/legal-ocr-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "01762d13-5221-41e2-aeef-01ecf8bbd89f",
+ "name": "skill-creator",
+ "namespace": "@mandersogit/brynhild-harness/skill-creator",
+ "author": "mandersogit",
+ "license": "mit",
+ "repo": "mandersogit/brynhild-harness",
+ "source_url": "https://github.com/mandersogit/brynhild-harness/tree/main/src/brynhild/builtin_skills/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/mandersogit/brynhild-harness/main/src/brynhild/builtin_skills/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

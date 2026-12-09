@@ -1,0 +1,15 @@
+{
+ "id": "da286adf-e510-419d-8fce-f941a095b213",
+ "name": "robust-first",
+ "namespace": "@SimHacker/moollm/robust-first",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/robust-first",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/robust-first/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

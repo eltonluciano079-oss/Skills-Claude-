@@ -1,0 +1,15 @@
+{
+ "id": "19ab9e05-888b-47c9-95ef-c031e9502678",
+ "name": "orchestration",
+ "namespace": "@motlin/claude-code-plugins/orchestration",
+ "author": "motlin",
+ "license": "apache-2.0",
+ "repo": "motlin/claude-code-plugins",
+ "source_url": "https://github.com/motlin/claude-code-plugins/tree/main/plugins/orchestration/skills/orchestration",
+ "raw_url": "https://raw.githubusercontent.com/motlin/claude-code-plugins/main/plugins/orchestration/skills/orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

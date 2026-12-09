@@ -1,0 +1,15 @@
+{
+ "id": "b76c284f-cb05-4a20-bb7e-678b3789e4a5",
+ "name": "vuln-patterns-core",
+ "namespace": "@Zate/cc-plugins/vuln-patterns-core",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/security/skills/vuln-patterns-core",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/security/skills/vuln-patterns-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

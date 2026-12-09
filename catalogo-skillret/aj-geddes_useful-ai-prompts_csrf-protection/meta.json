@@ -1,0 +1,15 @@
+{
+ "id": "1e8caf15-3d7b-4d8b-b200-72e508a30b96",
+ "name": "csrf-protection",
+ "namespace": "@aj-geddes/useful-ai-prompts/csrf-protection",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/csrf-protection",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/csrf-protection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

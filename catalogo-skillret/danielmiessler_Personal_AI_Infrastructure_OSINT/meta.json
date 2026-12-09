@@ -1,0 +1,15 @@
+{
+ "id": "8ffd4aa0-0a21-402f-8958-ce51e6853675",
+ "name": "OSINT",
+ "namespace": "@danielmiessler/Personal_AI_Infrastructure/OSINT",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/Personal_AI_Infrastructure",
+ "source_url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/tree/main/Releases/v2.3/.claude/skills/OSINT",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/Personal_AI_Infrastructure/main/Releases/v2.3/.claude/skills/OSINT/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "security"
+}

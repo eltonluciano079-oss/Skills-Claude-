@@ -1,0 +1,15 @@
+{
+ "id": "a997ea46-33dd-47df-bdfb-700087f89a8b",
+ "name": "merkle-proof-validation",
+ "namespace": "@plurigrid/asi/merkle-proof-validation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/merkle-proof-validation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/merkle-proof-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

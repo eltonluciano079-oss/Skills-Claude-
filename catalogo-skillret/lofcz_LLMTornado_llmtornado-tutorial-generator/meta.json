@@ -1,0 +1,15 @@
+{
+ "id": "595c09f6-48af-4e23-8200-ed16f994f87c",
+ "name": "llmtornado-tutorial-generator",
+ "namespace": "@lofcz/LLMTornado/llmtornado-tutorial-generator",
+ "author": "lofcz",
+ "license": "mit",
+ "repo": "lofcz/LLMTornado",
+ "source_url": "https://github.com/lofcz/LLMTornado/tree/master/src/LlmTornado.Demo/Static/Files/Skills/llmtornado-tutorial-generator",
+ "raw_url": "https://raw.githubusercontent.com/lofcz/LLMTornado/master/src/LlmTornado.Demo/Static/Files/Skills/llmtornado-tutorial-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

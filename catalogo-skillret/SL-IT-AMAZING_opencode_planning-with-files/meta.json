@@ -1,0 +1,15 @@
+{
+ "id": "cf531f19-171c-4461-8a88-4f3b528d7281",
+ "name": "planning-with-files",
+ "namespace": "@SL-IT-AMAZING/opencode/planning-with-files",
+ "author": "SL-IT-AMAZING",
+ "license": "mit",
+ "repo": "SL-IT-AMAZING/opencode",
+ "source_url": "https://github.com/SL-IT-AMAZING/opencode/tree/main/.claude/skills/planning-with-files",
+ "raw_url": "https://raw.githubusercontent.com/SL-IT-AMAZING/opencode/main/.claude/skills/planning-with-files/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

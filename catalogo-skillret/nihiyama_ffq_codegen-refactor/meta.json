@@ -1,0 +1,15 @@
+{
+ "id": "5f999670-fa42-4eb8-a34d-b8992b66d181",
+ "name": "codegen-refactor",
+ "namespace": "@nihiyama/ffq/codegen-refactor",
+ "author": "nihiyama",
+ "license": "mit",
+ "repo": "nihiyama/ffq",
+ "source_url": "https://github.com/nihiyama/ffq/tree/main/.codex/skills/codegen-refactor",
+ "raw_url": "https://raw.githubusercontent.com/nihiyama/ffq/main/.codex/skills/codegen-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

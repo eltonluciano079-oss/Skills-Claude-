@@ -1,0 +1,15 @@
+{
+ "id": "f16b0d3a-e90f-40b0-8df7-850c1b12401f",
+ "name": "standards-international-curriculum",
+ "namespace": "@majiayu000/claude-skill-registry/standards-international-curriculum",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/standards-international-curriculum",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/standards-international-curriculum/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

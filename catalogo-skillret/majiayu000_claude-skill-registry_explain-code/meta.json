@@ -1,0 +1,15 @@
+{
+ "id": "bef8bf03-f5a1-4004-996e-2bd463fd52a7",
+ "name": "explain-code",
+ "namespace": "@majiayu000/claude-skill-registry/explain-code",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/explain-code",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/explain-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "000178f4-0d0e-4c1a-9d54-64371ecd7c27",
+ "name": "railway-environment",
+ "namespace": "@davila7/claude-code-templates/environment",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/railway/environment",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/railway/environment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

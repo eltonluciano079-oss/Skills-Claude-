@@ -1,0 +1,15 @@
+{
+ "id": "5fb97b5d-361b-4e9e-add4-db92f34c1cd4",
+ "name": "integration-test",
+ "namespace": "@avivsinai/telclaude/integration-test",
+ "author": "avivsinai",
+ "license": "mit",
+ "repo": "avivsinai/telclaude",
+ "source_url": "https://github.com/avivsinai/telclaude/tree/main/.claude/skills/integration-test",
+ "raw_url": "https://raw.githubusercontent.com/avivsinai/telclaude/main/.claude/skills/integration-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

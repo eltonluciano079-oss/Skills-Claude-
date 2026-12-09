@@ -1,0 +1,15 @@
+{
+ "id": "32ea0069-9f82-4b85-a0be-ab0f0f85df73",
+ "name": "tradeblocks-optimize",
+ "namespace": "@davidromeo/tradeblocks/tradeblocks-optimize",
+ "author": "davidromeo",
+ "license": "mit",
+ "repo": "davidromeo/tradeblocks",
+ "source_url": "https://github.com/davidromeo/tradeblocks/tree/master/packages/agent-skills/tradeblocks-optimize",
+ "raw_url": "https://raw.githubusercontent.com/davidromeo/tradeblocks/master/packages/agent-skills/tradeblocks-optimize/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

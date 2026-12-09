@@ -1,0 +1,15 @@
+{
+ "id": "6b32d388-4bdd-488e-af9b-d8f4e6f8f821",
+ "name": "code-quality-standards",
+ "namespace": "@webdevtodayjason/titanium-plugins/code-quality-standards",
+ "author": "webdevtodayjason",
+ "license": "mit",
+ "repo": "webdevtodayjason/titanium-plugins",
+ "source_url": "https://github.com/webdevtodayjason/titanium-plugins/tree/main/plugins/titanium-toolkit/skills/code-quality-standards",
+ "raw_url": "https://raw.githubusercontent.com/webdevtodayjason/titanium-plugins/main/plugins/titanium-toolkit/skills/code-quality-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

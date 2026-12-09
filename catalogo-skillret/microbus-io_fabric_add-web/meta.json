@@ -1,0 +1,15 @@
+{
+ "id": "356cf20e-6513-47f5-98eb-b381e70abc0c",
+ "name": "Adding a Web Handler Endpoint",
+ "namespace": "@microbus-io/fabric/add-web",
+ "author": "microbus-io",
+ "license": "apache-2.0",
+ "repo": "microbus-io/fabric",
+ "source_url": "https://github.com/microbus-io/fabric/tree/main/.claude/skills/microbus/add-web",
+ "raw_url": "https://raw.githubusercontent.com/microbus-io/fabric/main/.claude/skills/microbus/add-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

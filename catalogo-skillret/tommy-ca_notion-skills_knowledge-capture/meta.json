@@ -1,0 +1,15 @@
+{
+ "id": "c0f3ae39-a8da-4cfd-ae4f-7e9b32e4f44d",
+ "name": "knowledge-capture",
+ "namespace": "@tommy-ca/notion-skills/knowledge-capture",
+ "author": "tommy-ca",
+ "license": "mit",
+ "repo": "tommy-ca/notion-skills",
+ "source_url": "https://github.com/tommy-ca/notion-skills/tree/main/plugins/notion-skills/skills/knowledge-capture",
+ "raw_url": "https://raw.githubusercontent.com/tommy-ca/notion-skills/main/plugins/notion-skills/skills/knowledge-capture/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

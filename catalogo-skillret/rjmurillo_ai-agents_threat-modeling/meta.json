@@ -1,0 +1,15 @@
+{
+ "id": "f1771f6f-742e-4fb5-87cf-9e81e51a2b96",
+ "name": "threat-modeling",
+ "namespace": "@rjmurillo/ai-agents/threat-modeling",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/threat-modeling",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/threat-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

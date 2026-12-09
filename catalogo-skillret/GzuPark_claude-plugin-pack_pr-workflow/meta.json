@@ -1,0 +1,15 @@
+{
+ "id": "6424611e-5b49-420e-ae7a-d112b3b70951",
+ "name": "pr-workflow",
+ "namespace": "@GzuPark/claude-plugin-pack/pr-workflow",
+ "author": "GzuPark",
+ "license": "mit",
+ "repo": "GzuPark/claude-plugin-pack",
+ "source_url": "https://github.com/GzuPark/claude-plugin-pack/tree/main/plugins/hello-world/skills/pr-workflow",
+ "raw_url": "https://raw.githubusercontent.com/GzuPark/claude-plugin-pack/main/plugins/hello-world/skills/pr-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

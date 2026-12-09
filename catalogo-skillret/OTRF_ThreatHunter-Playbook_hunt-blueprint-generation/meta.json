@@ -1,0 +1,15 @@
+{
+ "id": "2a18bf71-4a79-4d9b-bf10-e2dc8b7dd44d",
+ "name": "hunt-blueprint-generation",
+ "namespace": "@OTRF/ThreatHunter-Playbook/hunt-blueprint-generation",
+ "author": "OTRF",
+ "license": "mit",
+ "repo": "OTRF/ThreatHunter-Playbook",
+ "source_url": "https://github.com/OTRF/ThreatHunter-Playbook/tree/main/.github/skills/hunt-blueprint-generation",
+ "raw_url": "https://raw.githubusercontent.com/OTRF/ThreatHunter-Playbook/main/.github/skills/hunt-blueprint-generation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "security"
+}

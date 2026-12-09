@@ -1,0 +1,15 @@
+{
+ "id": "387b9810-f632-4941-ae45-d8f5fcb3ea0f",
+ "name": "architecture-lint",
+ "namespace": "@varubogu/gbf_discord_bot_rs/architecture-lint",
+ "author": "varubogu",
+ "license": "mit",
+ "repo": "varubogu/gbf_discord_bot_rs",
+ "source_url": "https://github.com/varubogu/gbf_discord_bot_rs/tree/main/.claude/skills/architecture-lint",
+ "raw_url": "https://raw.githubusercontent.com/varubogu/gbf_discord_bot_rs/main/.claude/skills/architecture-lint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1d47d2e6-4798-4f14-96c4-0c0c77c2aa62",
+ "name": "api-versioning",
+ "namespace": "@useautumn/autumn/api-versioning",
+ "author": "useautumn",
+ "license": "apache-2.0",
+ "repo": "useautumn/autumn",
+ "source_url": "https://github.com/useautumn/autumn/tree/dev/.claude/skills/api-versioning",
+ "raw_url": "https://raw.githubusercontent.com/useautumn/autumn/dev/.claude/skills/api-versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

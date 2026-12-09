@@ -1,0 +1,15 @@
+{
+ "id": "4da7649e-f50b-4b4a-b72f-27657293ec93",
+ "name": "git-safety",
+ "namespace": "@yzlin/supaviber/git-safety",
+ "author": "yzlin",
+ "license": "mit",
+ "repo": "yzlin/supaviber",
+ "source_url": "https://github.com/yzlin/supaviber/tree/main/skills/git-safety",
+ "raw_url": "https://raw.githubusercontent.com/yzlin/supaviber/main/skills/git-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

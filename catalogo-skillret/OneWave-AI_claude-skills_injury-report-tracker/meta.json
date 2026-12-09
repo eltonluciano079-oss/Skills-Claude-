@@ -1,0 +1,15 @@
+{
+ "id": "17d12a95-f6ee-4984-ac19-e92e3a76ee57",
+ "name": "injury-report-tracker",
+ "namespace": "@OneWave-AI/claude-skills/injury-report-tracker",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/injury-report-tracker",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/injury-report-tracker/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

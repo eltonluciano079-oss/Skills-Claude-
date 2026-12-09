@@ -1,0 +1,15 @@
+{
+ "id": "b524dab7-fe17-431f-8e70-4980f37f532e",
+ "name": "kanban-agent",
+ "namespace": "@SimonBlancoE/kanban-mcp/kanban-agent",
+ "author": "SimonBlancoE",
+ "license": "mit",
+ "repo": "SimonBlancoE/kanban-mcp",
+ "source_url": "https://github.com/SimonBlancoE/kanban-mcp/tree/main/.claude/skills/kanban-agent",
+ "raw_url": "https://raw.githubusercontent.com/SimonBlancoE/kanban-mcp/main/.claude/skills/kanban-agent/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

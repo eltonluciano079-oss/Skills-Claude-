@@ -1,0 +1,15 @@
+{
+ "id": "773a3037-304b-495e-bd9f-aca6923a5992",
+ "name": "Context7 Usage",
+ "namespace": "@mtaku3/nix-config/context7-usage",
+ "author": "mtaku3",
+ "license": "mit",
+ "repo": "mtaku3/nix-config",
+ "source_url": "https://github.com/mtaku3/nix-config/tree/main/modules/home/app/dev/claude-code/skills/context7-usage",
+ "raw_url": "https://raw.githubusercontent.com/mtaku3/nix-config/main/modules/home/app/dev/claude-code/skills/context7-usage/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ded5477-d6bf-4d29-8918-45fc55c4127d",
+ "name": "cost-estimator",
+ "namespace": "@alirezarezvani/claude-cto-team/cost-estimator",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/cost-estimator",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/cost-estimator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e9ad2ad0-75e4-4051-a576-f2dd7fd28da2",
+ "name": "amqplib",
+ "namespace": "@TerminalSkills/skills/amqplib",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/amqplib",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/amqplib/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

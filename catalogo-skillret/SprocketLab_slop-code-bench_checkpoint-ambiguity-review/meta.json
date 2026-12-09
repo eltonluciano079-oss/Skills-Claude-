@@ -1,0 +1,15 @@
+{
+ "id": "180aa4c3-ffe5-43ff-bba9-dccf768da6ff",
+ "name": "checkpoint-ambiguity-review",
+ "namespace": "@SprocketLab/slop-code-bench/checkpoint-ambiguity-review",
+ "author": "SprocketLab",
+ "license": "mit",
+ "repo": "SprocketLab/slop-code-bench",
+ "source_url": "https://github.com/SprocketLab/slop-code-bench/tree/main/.codex/skills/checkpoint-ambiguity-review",
+ "raw_url": "https://raw.githubusercontent.com/SprocketLab/slop-code-bench/main/.codex/skills/checkpoint-ambiguity-review/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "815b5fd2-96b6-4162-a698-6560dd0016f1",
+ "name": "git-ops",
+ "namespace": "@daturkel/dt-cc/git-ops",
+ "author": "daturkel",
+ "license": "mit",
+ "repo": "daturkel/dt-cc",
+ "source_url": "https://github.com/daturkel/dt-cc/tree/main/plugins/dt-git/skills/git-ops",
+ "raw_url": "https://raw.githubusercontent.com/daturkel/dt-cc/main/plugins/dt-git/skills/git-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

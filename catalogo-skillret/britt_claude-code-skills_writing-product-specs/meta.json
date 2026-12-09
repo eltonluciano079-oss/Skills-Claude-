@@ -1,0 +1,15 @@
+{
+ "id": "f5e62a6d-047d-4a49-8aa3-a8a092cd7988",
+ "name": "writing-product-specs",
+ "namespace": "@britt/claude-code-skills/writing-product-specs",
+ "author": "britt",
+ "license": "mit",
+ "repo": "britt/claude-code-skills",
+ "source_url": "https://github.com/britt/claude-code-skills/tree/main/skills/writing-product-specs",
+ "raw_url": "https://raw.githubusercontent.com/britt/claude-code-skills/main/skills/writing-product-specs/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "296de89f-d087-4323-a88f-93b1d4b630ee",
+ "name": "dspy-evaluation-suite",
+ "namespace": "@OmidZamani/dspy-skills/dspy-evaluation-suite",
+ "author": "OmidZamani",
+ "license": "mit",
+ "repo": "OmidZamani/dspy-skills",
+ "source_url": "https://github.com/OmidZamani/dspy-skills/tree/master/skills/dspy-evaluation-suite",
+ "raw_url": "https://raw.githubusercontent.com/OmidZamani/dspy-skills/master/skills/dspy-evaluation-suite/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "ai_agents"
+}

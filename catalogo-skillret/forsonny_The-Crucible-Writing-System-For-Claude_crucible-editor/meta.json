@@ -1,0 +1,15 @@
+{
+ "id": "6f9fe1f8-c288-4292-a464-d00bc1ce9f62",
+ "name": "crucible-editor",
+ "namespace": "@forsonny/The-Crucible-Writing-System-For-Claude/crucible-editor",
+ "author": "forsonny",
+ "license": "mit",
+ "repo": "forsonny/The-Crucible-Writing-System-For-Claude",
+ "source_url": "https://github.com/forsonny/The-Crucible-Writing-System-For-Claude/tree/main/skills/crucible-editor",
+ "raw_url": "https://raw.githubusercontent.com/forsonny/The-Crucible-Writing-System-For-Claude/main/skills/crucible-editor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "refactor",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

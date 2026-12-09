@@ -1,0 +1,15 @@
+{
+ "id": "12dca831-32f5-4d6b-9ba7-e37d095b5c9c",
+ "name": "Skill Maker: AI Skill Factory for Tools",
+ "namespace": "@plurigrid/asi/skill-maker",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.cursor/skills/skill-maker",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.cursor/skills/skill-maker/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

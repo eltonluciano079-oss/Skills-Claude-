@@ -1,0 +1,15 @@
+{
+ "id": "26a992f2-a527-44e7-acc3-508ae395a04b",
+ "name": "Caching Strategies",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/caching-strategies",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/47-performance-engineering/caching-strategies",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/47-performance-engineering/caching-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

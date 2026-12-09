@@ -1,0 +1,15 @@
+{
+ "id": "4c34c12b-477a-417c-b78b-60c21a3f9424",
+ "name": "create-element",
+ "namespace": "@crafter-station/elements/create-element",
+ "author": "crafter-station",
+ "license": "mit",
+ "repo": "crafter-station/elements",
+ "source_url": "https://github.com/crafter-station/elements/tree/main/.claude/skills/create-element",
+ "raw_url": "https://raw.githubusercontent.com/crafter-station/elements/main/.claude/skills/create-element/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

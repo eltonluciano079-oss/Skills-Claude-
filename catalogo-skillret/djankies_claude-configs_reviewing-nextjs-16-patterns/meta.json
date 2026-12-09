@@ -1,0 +1,15 @@
+{
+ "id": "6340aae0-cddc-46f0-8f32-235bfc12f23e",
+ "name": "reviewing-nextjs-16-patterns",
+ "namespace": "@djankies/claude-configs/reviewing-nextjs-16-patterns",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/nextjs-16/skills/reviewing-nextjs-16-patterns",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/nextjs-16/skills/reviewing-nextjs-16-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

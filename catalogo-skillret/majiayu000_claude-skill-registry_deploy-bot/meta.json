@@ -1,0 +1,15 @@
+{
+ "id": "cbbf07ae-8509-458b-b7ea-608f51e3069c",
+ "name": "deploy-bot",
+ "namespace": "@majiayu000/claude-skill-registry/deploy-bot",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/deploy-bot",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/deploy-bot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

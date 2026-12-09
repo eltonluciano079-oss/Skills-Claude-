@@ -1,0 +1,15 @@
+{
+ "id": "1bae8410-978d-4fef-b946-83769daf267a",
+ "name": "native-app-designer",
+ "namespace": "@erichowens/some_claude_skills/native-app-designer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/native-app-designer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/native-app-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

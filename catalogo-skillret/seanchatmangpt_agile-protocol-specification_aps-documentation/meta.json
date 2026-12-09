@@ -1,0 +1,15 @@
+{
+ "id": "bc3dd349-2895-44ee-a2bc-98e78cd8e349",
+ "name": "aps-documentation",
+ "namespace": "@seanchatmangpt/agile-protocol-specification/aps-documentation",
+ "author": "seanchatmangpt",
+ "license": "mit",
+ "repo": "seanchatmangpt/agile-protocol-specification",
+ "source_url": "https://github.com/seanchatmangpt/agile-protocol-specification/tree/main/.claude/skills/aps-documentation",
+ "raw_url": "https://raw.githubusercontent.com/seanchatmangpt/agile-protocol-specification/main/.claude/skills/aps-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

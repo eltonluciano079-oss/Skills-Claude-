@@ -1,0 +1,15 @@
+{
+ "id": "534ea0e9-2964-4fd7-95ea-43391b205f8a",
+ "name": "product-discovery",
+ "namespace": "@majiayu000/claude-arsenal/product-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/product-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/product-discovery/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

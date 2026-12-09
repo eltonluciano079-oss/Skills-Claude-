@@ -1,0 +1,15 @@
+{
+ "id": "a64c7630-0a1c-4cbc-8255-4ad262cf8c8f",
+ "name": "pursuit-governance",
+ "namespace": "@gtmagents/gtm-agents/pursuit-governance",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/enterprise-sales/skills/pursuit-governance",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/enterprise-sales/skills/pursuit-governance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

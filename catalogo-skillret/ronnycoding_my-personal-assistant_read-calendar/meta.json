@@ -1,0 +1,15 @@
+{
+ "id": "efa12396-1e23-47e7-b521-4e907b4b674b",
+ "name": "read-calendar",
+ "namespace": "@ronnycoding/my-personal-assistant/read-calendar",
+ "author": "ronnycoding",
+ "license": "mit",
+ "repo": "ronnycoding/my-personal-assistant",
+ "source_url": "https://github.com/ronnycoding/my-personal-assistant/tree/main/.claude/skills/read-calendar",
+ "raw_url": "https://raw.githubusercontent.com/ronnycoding/my-personal-assistant/main/.claude/skills/read-calendar/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f6b1f21a-729a-4333-846c-1841207c44a9",
+ "name": "github-manage",
+ "namespace": "@matteocervelli/llms/github-manage",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.archive/skills/github-manage",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.archive/skills/github-manage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

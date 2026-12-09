@@ -1,0 +1,15 @@
+{
+ "id": "d6ab8948-fc1b-4beb-bbd4-2ee3672555d7",
+ "name": "RSpec Mocks",
+ "namespace": "@bastos/ruby-plugin-marketplace/rspec-mocks",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/ruby-plugin-marketplace",
+ "source_url": "https://github.com/bastos/ruby-plugin-marketplace/tree/main/plugins/rspec/skills/rspec-mocks",
+ "raw_url": "https://raw.githubusercontent.com/bastos/ruby-plugin-marketplace/main/plugins/rspec/skills/rspec-mocks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

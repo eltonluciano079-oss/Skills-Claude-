@@ -1,0 +1,15 @@
+{
+ "id": "fad57422-d739-46aa-ab32-73d3b5100ead",
+ "name": "data-quality",
+ "namespace": "@williamzujkowski/standards/data-quality",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/data-engineering/data-quality",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/data-engineering/data-quality/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

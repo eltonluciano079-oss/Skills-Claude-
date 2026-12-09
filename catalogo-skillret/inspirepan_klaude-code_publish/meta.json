@@ -1,0 +1,15 @@
+{
+ "id": "b792be9f-eb47-4fab-af87-cd5eb27f5c8c",
+ "name": "publish",
+ "namespace": "@inspirepan/klaude-code/publish",
+ "author": "inspirepan",
+ "license": "mit",
+ "repo": "inspirepan/klaude-code",
+ "source_url": "https://github.com/inspirepan/klaude-code/tree/main/.claude/skills/publish",
+ "raw_url": "https://raw.githubusercontent.com/inspirepan/klaude-code/main/.claude/skills/publish/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

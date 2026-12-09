@@ -1,0 +1,15 @@
+{
+ "id": "1c2cf483-ed12-43b4-81d4-bbed32e1a357",
+ "name": "task-execution-engine",
+ "namespace": "@davila7/claude-code-templates/task-execution-engine",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/task-execution-engine",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/development/task-execution-engine/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

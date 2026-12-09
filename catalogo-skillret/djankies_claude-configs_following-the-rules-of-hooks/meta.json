@@ -1,0 +1,15 @@
+{
+ "id": "a84cb4d6-2068-41ec-b787-e868cf2dcc1b",
+ "name": "following-the-rules-of-hooks",
+ "namespace": "@djankies/claude-configs/following-the-rules-of-hooks",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/following-the-rules-of-hooks",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/following-the-rules-of-hooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

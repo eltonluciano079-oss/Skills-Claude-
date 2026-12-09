@@ -1,0 +1,15 @@
+{
+ "id": "6fbe23d2-9aa3-4e76-b6ce-76cc2487e4c7",
+ "name": "uvicorn",
+ "namespace": "@bossjones/logging-lab/uvicorn",
+ "author": "bossjones",
+ "license": "mit",
+ "repo": "bossjones/logging-lab",
+ "source_url": "https://github.com/bossjones/logging-lab/tree/main/.claude/skills/uvicorn",
+ "raw_url": "https://raw.githubusercontent.com/bossjones/logging-lab/main/.claude/skills/uvicorn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

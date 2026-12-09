@@ -1,0 +1,15 @@
+{
+ "id": "e003c090-69f6-4a86-9b9c-bcfc6d4d0042",
+ "name": "dialyzer-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/dialyzer-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dialyzer-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dialyzer-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

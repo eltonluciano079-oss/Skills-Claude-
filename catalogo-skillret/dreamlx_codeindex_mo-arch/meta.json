@@ -1,0 +1,15 @@
+{
+ "id": "e288e981-c812-49e1-8f84-91904f636593",
+ "name": "mo-arch",
+ "namespace": "@dreamlx/codeindex/mo-arch",
+ "author": "dreamlx",
+ "license": "mit",
+ "repo": "dreamlx/codeindex",
+ "source_url": "https://github.com/dreamlx/codeindex/tree/master/.claude/skills/mo-arch",
+ "raw_url": "https://raw.githubusercontent.com/dreamlx/codeindex/master/.claude/skills/mo-arch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

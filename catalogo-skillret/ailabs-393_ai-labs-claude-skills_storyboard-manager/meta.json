@@ -1,0 +1,15 @@
+{
+ "id": "e13502d7-ab05-4b34-bc44-8d09727e00ea",
+ "name": "storyboard-manager",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/storyboard-manager",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/storyboard-manager",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/storyboard-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

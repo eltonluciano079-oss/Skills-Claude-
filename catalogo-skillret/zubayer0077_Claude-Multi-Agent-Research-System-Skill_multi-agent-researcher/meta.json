@@ -1,0 +1,15 @@
+{
+ "id": "6b53a51a-6fc9-434a-85d1-42ceaf636a3b",
+ "name": "multi-agent-researcher",
+ "namespace": "@zubayer0077/Claude-Multi-Agent-Research-System-Skill/multi-agent-researcher",
+ "author": "zubayer0077",
+ "license": "apache-2.0",
+ "repo": "zubayer0077/Claude-Multi-Agent-Research-System-Skill",
+ "source_url": "https://github.com/zubayer0077/Claude-Multi-Agent-Research-System-Skill/tree/main/.claude/skills/multi-agent-researcher",
+ "raw_url": "https://raw.githubusercontent.com/zubayer0077/Claude-Multi-Agent-Research-System-Skill/main/.claude/skills/multi-agent-researcher/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

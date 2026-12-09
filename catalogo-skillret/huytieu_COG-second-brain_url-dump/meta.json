@@ -1,0 +1,15 @@
+{
+ "id": "73d40b56-b0cb-4f18-b89a-27666aa7e28c",
+ "name": "url-dump",
+ "namespace": "@huytieu/COG-second-brain/url-dump",
+ "author": "huytieu",
+ "license": "mit",
+ "repo": "huytieu/COG-second-brain",
+ "source_url": "https://github.com/huytieu/COG-second-brain/tree/main/.claude/skills/url-dump",
+ "raw_url": "https://raw.githubusercontent.com/huytieu/COG-second-brain/main/.claude/skills/url-dump/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

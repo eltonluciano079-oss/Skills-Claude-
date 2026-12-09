@@ -1,0 +1,15 @@
+{
+ "id": "0b247ceb-d0d7-4b39-ba9e-f42bd1a67d0e",
+ "name": "hr-talent",
+ "namespace": "@travisjneuman/.claude/hr-talent",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/hr-talent",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/hr-talent/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

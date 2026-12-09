@@ -1,0 +1,15 @@
+{
+ "id": "a6abfbb4-c987-4bc1-b5af-3e5b71797e50",
+ "name": "performance-monitor",
+ "namespace": "@majiayu000/claude-skill-registry/performance-monitor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/performance-monitor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/performance-monitor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

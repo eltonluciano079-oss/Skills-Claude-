@@ -1,0 +1,15 @@
+{
+ "id": "54e759fb-23f0-46c3-9a3c-2501c739375a",
+ "name": "channel-integration",
+ "namespace": "@gtmagents/gtm-agents/channel-integration",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/campaign-orchestration/skills/channel-integration",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/campaign-orchestration/skills/channel-integration/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

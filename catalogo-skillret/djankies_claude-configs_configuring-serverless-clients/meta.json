@@ -1,0 +1,15 @@
+{
+ "id": "3d769836-ba44-4013-9f53-be5140a68b67",
+ "name": "configuring-serverless-clients",
+ "namespace": "@djankies/claude-configs/configuring-serverless-clients",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/configuring-serverless-clients",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/configuring-serverless-clients/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

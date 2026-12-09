@@ -1,0 +1,15 @@
+{
+ "id": "db4ff0be-000e-4645-bd69-2f89444ecf2a",
+ "name": "windows-expert",
+ "namespace": "@jackspace/ClaudeSkillz/windows-expert",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/windows-expert",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/windows-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fbd5cdbe-8535-40d8-8bb5-0ad70d6da8f4",
+ "name": "elixir-no-placeholders",
+ "namespace": "@mkreyman/bmad-elixir/elixir-no-placeholders",
+ "author": "mkreyman",
+ "license": "mit",
+ "repo": "mkreyman/bmad-elixir",
+ "source_url": "https://github.com/mkreyman/bmad-elixir/tree/master/priv/skills/elixir-no-placeholders",
+ "raw_url": "https://raw.githubusercontent.com/mkreyman/bmad-elixir/master/priv/skills/elixir-no-placeholders/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0fca2250-c7b0-4d3a-a102-3a709ffb3771",
+ "name": "claude-a11y-audit",
+ "namespace": "@SwitchbackTech/compass/a11y-audit",
+ "author": "SwitchbackTech",
+ "license": "mit",
+ "repo": "SwitchbackTech/compass",
+ "source_url": "https://github.com/SwitchbackTech/compass/tree/main/.claude/skills/a11y-audit",
+ "raw_url": "https://raw.githubusercontent.com/SwitchbackTech/compass/main/.claude/skills/a11y-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

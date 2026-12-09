@@ -1,0 +1,15 @@
+{
+ "id": "84b30961-eeba-40c8-8d26-85872e9f110d",
+ "name": "visual-qa",
+ "namespace": "@chriscarrollsmith/chriscarrollsmith.github.io/visual-qa",
+ "author": "chriscarrollsmith",
+ "license": "mit",
+ "repo": "chriscarrollsmith/chriscarrollsmith.github.io",
+ "source_url": "https://github.com/chriscarrollsmith/chriscarrollsmith.github.io/tree/main/.claude/skills/visual-qa",
+ "raw_url": "https://raw.githubusercontent.com/chriscarrollsmith/chriscarrollsmith.github.io/main/.claude/skills/visual-qa/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

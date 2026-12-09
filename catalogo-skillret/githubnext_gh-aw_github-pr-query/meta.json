@@ -1,0 +1,15 @@
+{
+ "id": "e95526f5-21f8-412a-9d95-27d5a55b3bc4",
+ "name": "github-pr-query",
+ "namespace": "@githubnext/gh-aw/github-pr-query",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/github-pr-query",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/github-pr-query/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

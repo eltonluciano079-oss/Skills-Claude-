@@ -1,0 +1,15 @@
+{
+ "id": "71d81aca-86ab-4465-a490-476224e54a30",
+ "name": "musubix-test-generation",
+ "namespace": "@nahisaho/MUSUBIX/musubix-test-generation",
+ "author": "nahisaho",
+ "license": "mit",
+ "repo": "nahisaho/MUSUBIX",
+ "source_url": "https://github.com/nahisaho/MUSUBIX/tree/main/.claude/skills/musubix-test-generation",
+ "raw_url": "https://raw.githubusercontent.com/nahisaho/MUSUBIX/main/.claude/skills/musubix-test-generation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

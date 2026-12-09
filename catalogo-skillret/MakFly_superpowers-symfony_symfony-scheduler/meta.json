@@ -1,0 +1,15 @@
+{
+ "id": "6b34b145-122b-41f6-8ab4-6fb720a79660",
+ "name": "symfony:symfony-scheduler",
+ "namespace": "@MakFly/superpowers-symfony/symfony-scheduler",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/symfony-scheduler",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/symfony-scheduler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

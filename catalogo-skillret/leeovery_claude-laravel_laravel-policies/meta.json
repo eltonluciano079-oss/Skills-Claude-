@@ -1,0 +1,15 @@
+{
+ "id": "453367ab-f120-42e5-8fb9-4f0585f798a7",
+ "name": "laravel-policies",
+ "namespace": "@leeovery/claude-laravel/laravel-policies",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-policies",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-policies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

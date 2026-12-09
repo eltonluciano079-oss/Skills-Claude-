@@ -1,0 +1,15 @@
+{
+ "id": "b53189c9-f16f-4288-90a0-f3a11cea9875",
+ "name": "agent-support-matrix",
+ "namespace": "@jazzyalex/agent-sessions/agent-support-matrix",
+ "author": "jazzyalex",
+ "license": "mit",
+ "repo": "jazzyalex/agent-sessions",
+ "source_url": "https://github.com/jazzyalex/agent-sessions/tree/main/skills/agent-support-matrix",
+ "raw_url": "https://raw.githubusercontent.com/jazzyalex/agent-sessions/main/skills/agent-support-matrix/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

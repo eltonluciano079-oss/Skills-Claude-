@@ -1,0 +1,15 @@
+{
+ "id": "bb3e178d-d7f9-40d0-a3ea-10bdb1370632",
+ "name": "go-development-expert",
+ "namespace": "@SteelMorgan/cursor-anthropic-skills/GO_SKILL.md",
+ "author": "SteelMorgan",
+ "license": "mit",
+ "repo": "SteelMorgan/cursor-anthropic-skills",
+ "source_url": "https://github.com/SteelMorgan/cursor-anthropic-skills/tree/main/custom-skills/GO_SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/SteelMorgan/cursor-anthropic-skills/main/custom-skills/GO_SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "96fdcf4a-9f71-4f21-b719-7edd27ba476a",
+ "name": "post-pr-review",
+ "namespace": "@wadakatu/laravel-spectrum/post-pr-review",
+ "author": "wadakatu",
+ "license": "mit",
+ "repo": "wadakatu/laravel-spectrum",
+ "source_url": "https://github.com/wadakatu/laravel-spectrum/tree/main/.claude/skills/post-pr-review",
+ "raw_url": "https://raw.githubusercontent.com/wadakatu/laravel-spectrum/main/.claude/skills/post-pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

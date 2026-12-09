@@ -1,0 +1,15 @@
+{
+ "id": "dac7924e-d914-4e79-a299-a8d448ec712b",
+ "name": "research-methods",
+ "namespace": "@majiayu000/claude-skill-registry/research-methods",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/research-methods",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/research-methods/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

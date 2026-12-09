@@ -1,0 +1,15 @@
+{
+ "id": "5d6721f5-a300-4945-bb90-ad5a621e325b",
+ "name": "security-architecture-overview",
+ "namespace": "@harperaa/secure-claude-skills/security-overview",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-overview",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

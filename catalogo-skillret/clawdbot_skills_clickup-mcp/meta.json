@@ -1,0 +1,15 @@
+{
+ "id": "7c470f77-1f55-4483-8463-3722f51cdb34",
+ "name": "clickup-mcp",
+ "namespace": "@clawdbot/skills/clickup-mcp",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pvoo/clickup-mcp",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pvoo/clickup-mcp/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

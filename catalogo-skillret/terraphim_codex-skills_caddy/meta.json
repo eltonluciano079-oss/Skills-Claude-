@@ -1,0 +1,15 @@
+{
+ "id": "ac13c862-634b-4024-8bc8-f0c0b155eed9",
+ "name": "caddy",
+ "namespace": "@terraphim/codex-skills/caddy",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/codex-skills",
+ "source_url": "https://github.com/terraphim/codex-skills/tree/main/skills/caddy",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/codex-skills/main/skills/caddy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

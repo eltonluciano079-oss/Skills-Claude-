@@ -1,0 +1,15 @@
+{
+ "id": "374ecf81-452f-4004-bdfd-1e5b3f8ab7e3",
+ "name": "android-accessibility",
+ "namespace": "@new-silvermoon/awesome-android-agent-skills/android-accessibility",
+ "author": "new-silvermoon",
+ "license": "apache-2.0",
+ "repo": "new-silvermoon/awesome-android-agent-skills",
+ "source_url": "https://github.com/new-silvermoon/awesome-android-agent-skills/tree/main/.github/skills/android-accessibility",
+ "raw_url": "https://raw.githubusercontent.com/new-silvermoon/awesome-android-agent-skills/main/.github/skills/android-accessibility/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

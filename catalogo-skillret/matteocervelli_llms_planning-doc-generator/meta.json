@@ -1,0 +1,15 @@
+{
+ "id": "0ed3f1aa-3386-4168-9fba-b98fcd459014",
+ "name": "planning-doc-generator",
+ "namespace": "@matteocervelli/llms/planning-doc-generator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/planning-doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/planning-doc-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "572f66dd-dbce-4882-9e2e-a5aaae8a1f7c",
+ "name": "flow-next-ralph-init",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-next-ralph-init",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow-next/skills/flow-next-ralph-init",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow-next/skills/flow-next-ralph-init/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

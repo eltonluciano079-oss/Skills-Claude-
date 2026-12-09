@@ -1,0 +1,15 @@
+{
+ "id": "1c26ec42-ba60-47b9-9035-c6c1ae01b16d",
+ "name": "xaffinity-cli-usage",
+ "namespace": "@majiayu000/claude-skill-registry/xaffinity-cli-usage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/xaffinity-cli-usage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/xaffinity-cli-usage/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

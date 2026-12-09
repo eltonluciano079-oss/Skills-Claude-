@@ -1,0 +1,15 @@
+{
+ "id": "07ef053d-4724-443b-afb0-cab8a5755085",
+ "name": "oapply-colimit",
+ "namespace": "@plurigrid/asi/oapply-colimit",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/oapply-colimit",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/oapply-colimit/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

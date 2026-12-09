@@ -1,0 +1,15 @@
+{
+ "id": "7a1d411f-0c4c-4dae-af04-2e85c8fdf2b9",
+ "name": "speckit-generator",
+ "namespace": "@ddunnock/claude-plugins/speckit-generator",
+ "author": "ddunnock",
+ "license": "mit",
+ "repo": "ddunnock/claude-plugins",
+ "source_url": "https://github.com/ddunnock/claude-plugins/tree/main/skills/speckit-generator",
+ "raw_url": "https://raw.githubusercontent.com/ddunnock/claude-plugins/main/skills/speckit-generator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

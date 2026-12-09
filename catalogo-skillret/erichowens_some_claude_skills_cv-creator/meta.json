@@ -1,0 +1,15 @@
+{
+ "id": "8b264459-a22b-4d4e-aa04-f5a3db5807bd",
+ "name": "cv-creator",
+ "namespace": "@erichowens/some_claude_skills/cv-creator",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/cv-creator",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/cv-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "document",
+ "domain": "business_ops"
+}

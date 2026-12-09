@@ -1,0 +1,15 @@
+{
+ "id": "6edad06f-1eaa-44dd-8419-c6ff9effc0e2",
+ "name": "telegram-integration",
+ "namespace": "@imehr/skills/telegram-integration",
+ "author": "imehr",
+ "license": "mit",
+ "repo": "imehr/skills",
+ "source_url": "https://github.com/imehr/skills/tree/main/skills/deployment/telegram-integration",
+ "raw_url": "https://raw.githubusercontent.com/imehr/skills/main/skills/deployment/telegram-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

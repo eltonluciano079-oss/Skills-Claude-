@@ -1,0 +1,15 @@
+{
+ "id": "d01ba9d0-3365-4406-9b7f-3c58faeb6c87",
+ "name": "glossary-modal-editor",
+ "namespace": "@Gambitnl/Aralia/glossary-modal-editor",
+ "author": "Gambitnl",
+ "license": "mit",
+ "repo": "Gambitnl/Aralia",
+ "source_url": "https://github.com/Gambitnl/Aralia/tree/master/skills/glossary-modal-editor",
+ "raw_url": "https://raw.githubusercontent.com/Gambitnl/Aralia/master/skills/glossary-modal-editor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

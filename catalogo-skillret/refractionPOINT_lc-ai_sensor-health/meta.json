@@ -1,0 +1,15 @@
+{
+ "id": "b3912686-3c44-4489-be81-029969d9310a",
+ "name": "sensor-health",
+ "namespace": "@refractionPOINT/lc-ai/sensor-health",
+ "author": "refractionPOINT",
+ "license": "apache-2.0",
+ "repo": "refractionPOINT/lc-ai",
+ "source_url": "https://github.com/refractionPOINT/lc-ai/tree/master/marketplace/plugins/lc-essentials/skills/sensor-health",
+ "raw_url": "https://raw.githubusercontent.com/refractionPOINT/lc-ai/master/marketplace/plugins/lc-essentials/skills/sensor-health/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b47ccb15-23f6-4c80-8c17-fa03d4f68636",
+ "name": "embedding-pipeline-builder",
+ "namespace": "@patricio0312rev/skills/embedding-pipeline-builder",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/ai-engineering/embedding-pipeline-builder",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/ai-engineering/embedding-pipeline-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

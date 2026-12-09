@@ -1,0 +1,15 @@
+{
+ "id": "026079a0-0f6c-4970-8ae5-b029591bee82",
+ "name": "publish-skills",
+ "namespace": "@juanre/pgdbm/publish-skills",
+ "author": "juanre",
+ "license": "mit",
+ "repo": "juanre/pgdbm",
+ "source_url": "https://github.com/juanre/pgdbm/tree/main/.claude/skills/publish-skills",
+ "raw_url": "https://raw.githubusercontent.com/juanre/pgdbm/main/.claude/skills/publish-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "deploy",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

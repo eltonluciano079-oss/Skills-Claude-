@@ -1,0 +1,15 @@
+{
+ "id": "3b4ed010-bf0f-48b7-a9aa-f85e0102fdb0",
+ "name": "org",
+ "namespace": "@plurigrid/asi/org",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/org",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/org/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

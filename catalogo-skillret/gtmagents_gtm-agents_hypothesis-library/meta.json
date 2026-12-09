@@ -1,0 +1,15 @@
+{
+ "id": "7c8b07fb-2b08-40b0-b2c1-a8b319a4f3ab",
+ "name": "hypothesis-library",
+ "namespace": "@gtmagents/gtm-agents/hypothesis-library",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/growth-experiments/skills/hypothesis-library",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/growth-experiments/skills/hypothesis-library/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

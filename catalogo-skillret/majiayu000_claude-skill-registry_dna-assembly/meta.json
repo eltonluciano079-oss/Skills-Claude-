@@ -1,0 +1,15 @@
+{
+ "id": "34f67980-fe36-4c11-8ca8-77b66c679d5b",
+ "name": "dna-assembly",
+ "namespace": "@majiayu000/claude-skill-registry/dna-assembly",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/dna-assembly",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/dna-assembly/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

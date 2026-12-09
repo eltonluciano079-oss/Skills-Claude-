@@ -1,0 +1,15 @@
+{
+ "id": "77fda37e-560d-4ff9-9aa9-87aaaa5ffc08",
+ "name": "add-wikipedia-references",
+ "namespace": "@majiayu000/claude-skill-registry/add-wikipedia-references",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/add-wikipedia-references",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/add-wikipedia-references/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

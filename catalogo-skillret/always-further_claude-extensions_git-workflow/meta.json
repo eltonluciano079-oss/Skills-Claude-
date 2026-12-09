@@ -1,0 +1,15 @@
+{
+ "id": "71b30431-ef8b-4238-90c1-cc34966562e3",
+ "name": "git-workflow",
+ "namespace": "@always-further/claude-extensions/git-workflow",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

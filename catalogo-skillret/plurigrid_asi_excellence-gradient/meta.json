@@ -1,0 +1,15 @@
+{
+ "id": "f7cc372b-e89b-4757-b246-8e4561e29986",
+ "name": "excellence-gradient",
+ "namespace": "@plurigrid/asi/excellence-gradient",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/excellence-gradient",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/excellence-gradient/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

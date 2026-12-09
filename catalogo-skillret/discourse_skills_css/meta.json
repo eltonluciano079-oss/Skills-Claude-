@@ -1,0 +1,15 @@
+{
+ "id": "139407b1-609b-4e58-804a-72b31b784db4",
+ "name": "css",
+ "namespace": "@discourse/skills/css",
+ "author": "discourse",
+ "license": "mit",
+ "repo": "discourse/skills",
+ "source_url": "https://github.com/discourse/skills/tree/main/skills/css",
+ "raw_url": "https://raw.githubusercontent.com/discourse/skills/main/skills/css/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

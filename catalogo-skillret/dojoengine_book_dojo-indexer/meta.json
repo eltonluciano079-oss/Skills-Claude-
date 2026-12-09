@@ -1,0 +1,15 @@
+{
+ "id": "8df50607-c702-4ad9-8620-cc16fdab56f9",
+ "name": "dojo-indexer",
+ "namespace": "@dojoengine/book/dojo-indexer",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/book",
+ "source_url": "https://github.com/dojoengine/book/tree/main/skills/dojo-indexer",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/book/main/skills/dojo-indexer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "63ef5dd5-ea83-402b-80ed-823b70d538cd",
+ "name": "pattern-miner",
+ "namespace": "@mehdic/bazinga/pattern-miner",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/pattern-miner",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/pattern-miner/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

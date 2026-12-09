@@ -1,0 +1,15 @@
+{
+ "id": "346b8faf-aac3-4559-89c5-98c9ee83a250",
+ "name": "stride-analysis-patterns",
+ "namespace": "@wshobson/agents/stride-analysis-patterns",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/stride-analysis-patterns",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ec499548-585e-4aaa-af8f-6002946ead35",
+ "name": "context-admin-ui",
+ "namespace": "@majiayu000/claude-skill-registry/context-admin-ui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/context-admin-ui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/context-admin-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

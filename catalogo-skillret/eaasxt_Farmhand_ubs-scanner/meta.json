@@ -1,0 +1,15 @@
+{
+ "id": "47594fa8-137e-4faf-a50a-190e0baa74eb",
+ "name": "ubs-scanner",
+ "namespace": "@eaasxt/Farmhand/ubs-scanner",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/ubs-scanner",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/ubs-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

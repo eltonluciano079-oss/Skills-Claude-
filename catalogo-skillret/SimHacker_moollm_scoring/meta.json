@@ -1,0 +1,15 @@
+{
+ "id": "f8dc994b-2084-4c35-8270-af037f52ada4",
+ "name": "scoring",
+ "namespace": "@SimHacker/moollm/scoring",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/scoring",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/scoring/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

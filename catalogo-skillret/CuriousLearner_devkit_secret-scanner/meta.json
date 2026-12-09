@@ -1,0 +1,15 @@
+{
+ "id": "4febde34-7e94-4f64-8a31-9b681e172ea1",
+ "name": "secret-scanner",
+ "namespace": "@CuriousLearner/devkit/secret-scanner",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/secret-scanner",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/secret-scanner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

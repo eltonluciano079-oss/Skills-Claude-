@@ -1,0 +1,15 @@
+{
+ "id": "672d4a8b-6ba6-4e59-be9f-2d4cead7919e",
+ "name": "designer-skills",
+ "namespace": "@llama-farm/llamafarm/designer-skills",
+ "author": "llama-farm",
+ "license": "apache-2.0",
+ "repo": "llama-farm/llamafarm",
+ "source_url": "https://github.com/llama-farm/llamafarm/tree/main/.claude/skills/designer-skills",
+ "raw_url": "https://raw.githubusercontent.com/llama-farm/llamafarm/main/.claude/skills/designer-skills/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

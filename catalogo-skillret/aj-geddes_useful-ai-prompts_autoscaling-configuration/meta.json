@@ -1,0 +1,15 @@
+{
+ "id": "13f7ebaa-242e-46f0-ab53-900244856e85",
+ "name": "autoscaling-configuration",
+ "namespace": "@aj-geddes/useful-ai-prompts/autoscaling-configuration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/autoscaling-configuration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/autoscaling-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

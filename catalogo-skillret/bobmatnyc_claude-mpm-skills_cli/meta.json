@@ -1,0 +1,15 @@
+{
+ "id": "859a1b13-3ae5-49c7-892a-d789089c3c0a",
+ "name": "golang-cli-cobra-viper",
+ "namespace": "@bobmatnyc/claude-mpm-skills/cli",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/golang/cli",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/golang/cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

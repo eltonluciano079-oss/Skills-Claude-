@@ -1,0 +1,15 @@
+{
+ "id": "90c1aa9f-d604-4ea6-bcf8-1a7af75625d8",
+ "name": "multi-repository-orchestrator",
+ "namespace": "@jackspace/ClaudeSkillz/multi-repository-orchestrator",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/multi-repository-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/multi-repository-orchestrator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

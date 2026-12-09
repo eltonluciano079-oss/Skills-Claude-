@@ -1,0 +1,15 @@
+{
+ "id": "efe09034-4a53-437c-9240-f2ae226f6fa2",
+ "name": "subtest-isolation",
+ "namespace": "@bearcove/pikru/subtest-isolation",
+ "author": "bearcove",
+ "license": "apache-2.0",
+ "repo": "bearcove/pikru",
+ "source_url": "https://github.com/bearcove/pikru/tree/main/.claude/skills/subtest-isolation",
+ "raw_url": "https://raw.githubusercontent.com/bearcove/pikru/main/.claude/skills/subtest-isolation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

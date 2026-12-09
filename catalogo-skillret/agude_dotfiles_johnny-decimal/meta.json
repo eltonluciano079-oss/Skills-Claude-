@@ -1,0 +1,15 @@
+{
+ "id": "3cb6d03b-3bba-48b5-b482-1585b9dad2f4",
+ "name": "johnny-decimal",
+ "namespace": "@agude/dotfiles/johnny-decimal",
+ "author": "agude",
+ "license": "mit",
+ "repo": "agude/dotfiles",
+ "source_url": "https://github.com/agude/dotfiles/tree/main/llm/skills/johnny-decimal",
+ "raw_url": "https://raw.githubusercontent.com/agude/dotfiles/main/llm/skills/johnny-decimal/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

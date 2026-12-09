@@ -1,0 +1,15 @@
+{
+ "id": "4efef7b3-6d94-436f-951e-097914f05c61",
+ "name": "pijul",
+ "namespace": "@plurigrid/asi/pijul",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/pijul",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/pijul/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

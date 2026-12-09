@@ -1,0 +1,15 @@
+{
+ "id": "0ce085f2-3fec-4563-a738-135c3b156ceb",
+ "name": "when-creating-presentations-use-pptx-generation",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-creating-presentations-use-pptx-generation",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/utilities/when-creating-presentations-use-pptx-generation",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/utilities/when-creating-presentations-use-pptx-generation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

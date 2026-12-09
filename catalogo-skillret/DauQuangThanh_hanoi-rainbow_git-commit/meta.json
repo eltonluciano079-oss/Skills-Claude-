@@ -1,0 +1,15 @@
+{
+ "id": "ae2cae2b-2743-40a7-838c-8a24dff09fcb",
+ "name": "git-commit",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/git-commit",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

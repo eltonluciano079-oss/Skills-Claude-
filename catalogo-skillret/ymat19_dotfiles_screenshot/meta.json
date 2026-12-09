@@ -1,0 +1,15 @@
+{
+ "id": "dadbd07c-d4cf-46c3-a40d-8b89078a6001",
+ "name": "screenshot",
+ "namespace": "@ymat19/dotfiles/screenshot",
+ "author": "ymat19",
+ "license": "mit",
+ "repo": "ymat19/dotfiles",
+ "source_url": "https://github.com/ymat19/dotfiles/tree/main/configs/claude-code/skills/screenshot",
+ "raw_url": "https://raw.githubusercontent.com/ymat19/dotfiles/main/configs/claude-code/skills/screenshot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

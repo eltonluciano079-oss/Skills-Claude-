@@ -1,0 +1,15 @@
+{
+ "id": "5d0d4b64-8910-4222-b6b9-4d8d5e327727",
+ "name": "tdd-workflow",
+ "namespace": "@chaitanyame/github_copilot_ralph/tdd-workflow",
+ "author": "chaitanyame",
+ "license": "mit",
+ "repo": "chaitanyame/github_copilot_ralph",
+ "source_url": "https://github.com/chaitanyame/github_copilot_ralph/tree/main/.github/skills/tdd-workflow",
+ "raw_url": "https://raw.githubusercontent.com/chaitanyame/github_copilot_ralph/main/.github/skills/tdd-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bfc48f43-5770-4f26-b36b-10c79a0389c3",
+ "name": "ic-explain",
+ "namespace": "@majiayu000/claude-skill-registry/ic-explain",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ic-explain",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ic-explain/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

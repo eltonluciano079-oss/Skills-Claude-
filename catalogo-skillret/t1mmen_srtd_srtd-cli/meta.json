@@ -1,0 +1,15 @@
+{
+ "id": "76c9e3fc-8c9d-44ba-8266-93637189460f",
+ "name": "srtd-cli",
+ "namespace": "@t1mmen/srtd/srtd-cli",
+ "author": "t1mmen",
+ "license": "mit",
+ "repo": "t1mmen/srtd",
+ "source_url": "https://github.com/t1mmen/srtd/tree/main/.claude/skills/srtd-cli",
+ "raw_url": "https://raw.githubusercontent.com/t1mmen/srtd/main/.claude/skills/srtd-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6fc9dc44-58a0-4b63-b64c-479074882bff",
+ "name": "architecture-decision-record",
+ "namespace": "@ArieGoldkin/ai-agent-hub/architecture-decision-record",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/architecture-decision-record",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/architecture-decision-record/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

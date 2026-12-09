@@ -1,0 +1,15 @@
+{
+ "id": "561ed9fe-a948-4364-8433-3880879fed62",
+ "name": "gmail-skill",
+ "namespace": "@benchflow-ai/skillsbench/gmail-skill",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/scheduling-email-assistant/environment/skills/gmail-skill",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/scheduling-email-assistant/environment/skills/gmail-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

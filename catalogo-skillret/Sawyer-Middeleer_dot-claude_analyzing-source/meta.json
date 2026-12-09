@@ -1,0 +1,15 @@
+{
+ "id": "b42ae0e6-c27d-4bb8-b2d1-5074ce09b842",
+ "name": "analyzing-source",
+ "namespace": "@Sawyer-Middeleer/dot-claude/analyzing-source",
+ "author": "Sawyer-Middeleer",
+ "license": "mit",
+ "repo": "Sawyer-Middeleer/dot-claude",
+ "source_url": "https://github.com/Sawyer-Middeleer/dot-claude/tree/main/plugins/dot-claude/skills/analyzing-source",
+ "raw_url": "https://raw.githubusercontent.com/Sawyer-Middeleer/dot-claude/main/plugins/dot-claude/skills/analyzing-source/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

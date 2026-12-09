@@ -1,0 +1,15 @@
+{
+ "id": "f4905b8f-40c1-48f4-a208-148e0146be16",
+ "name": "spec-kit-workflow",
+ "namespace": "@majiayu000/claude-skill-registry/spec-kit-workflow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/spec-kit-workflow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/spec-kit-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

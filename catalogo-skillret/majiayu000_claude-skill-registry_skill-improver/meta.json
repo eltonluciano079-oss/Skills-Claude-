@@ -1,0 +1,15 @@
+{
+ "id": "ff9a3e5a-1bc5-4c35-a170-bbd70d9f4456",
+ "name": "skill-improver",
+ "namespace": "@majiayu000/claude-skill-registry/skill-improver",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/skill-improver",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/skill-improver/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

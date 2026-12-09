@@ -1,0 +1,15 @@
+{
+ "id": "df438bcd-9748-4919-96a9-7e6acca38274",
+ "name": "use-toon",
+ "namespace": "@rayk/lucid-toolkit/use-toon",
+ "author": "rayk",
+ "license": "mit",
+ "repo": "rayk/lucid-toolkit",
+ "source_url": "https://github.com/rayk/lucid-toolkit/tree/main/plugins/luc/skills/use-toon",
+ "raw_url": "https://raw.githubusercontent.com/rayk/lucid-toolkit/main/plugins/luc/skills/use-toon/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

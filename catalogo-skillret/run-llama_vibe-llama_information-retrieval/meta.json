@@ -1,0 +1,15 @@
+{
+ "id": "db3a787b-e5f2-48f3-9c2b-0b4e2e5fe934",
+ "name": "Retrieve relevant information through RAG",
+ "namespace": "@run-llama/vibe-llama/information-retrieval",
+ "author": "run-llama",
+ "license": "mit",
+ "repo": "run-llama/vibe-llama",
+ "source_url": "https://github.com/run-llama/vibe-llama/tree/main/documentation/skills/information-retrieval",
+ "raw_url": "https://raw.githubusercontent.com/run-llama/vibe-llama/main/documentation/skills/information-retrieval/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

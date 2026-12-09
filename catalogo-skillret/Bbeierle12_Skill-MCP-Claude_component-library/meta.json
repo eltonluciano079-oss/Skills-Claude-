@@ -1,0 +1,15 @@
+{
+ "id": "f8081aba-1916-4ef0-92f8-6e6be9384c23",
+ "name": "component-library",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/component-library",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/component-library",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/component-library/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

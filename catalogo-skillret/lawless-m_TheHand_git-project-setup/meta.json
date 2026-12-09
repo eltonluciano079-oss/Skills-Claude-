@@ -1,0 +1,15 @@
+{
+ "id": "f5ee803d-f8c7-4b80-8628-2d8c16a437b8",
+ "name": "git-project-setup",
+ "namespace": "@lawless-m/TheHand/git-project-setup",
+ "author": "lawless-m",
+ "license": "mit",
+ "repo": "lawless-m/TheHand",
+ "source_url": "https://github.com/lawless-m/TheHand/tree/main/.claude/skills/git-project-setup",
+ "raw_url": "https://raw.githubusercontent.com/lawless-m/TheHand/main/.claude/skills/git-project-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

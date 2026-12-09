@@ -1,0 +1,15 @@
+{
+ "id": "8b58ea39-7e83-4ace-83f9-467b90411e73",
+ "name": "l0",
+ "namespace": "@PolicyEngine/policyengine-claude/l0-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/data-science/l0-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/data-science/l0-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

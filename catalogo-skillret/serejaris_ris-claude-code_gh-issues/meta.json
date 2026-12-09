@@ -1,0 +1,15 @@
+{
+ "id": "7d6432b2-5693-4d2b-b2a9-d931aa29da2b",
+ "name": "gh-issues",
+ "namespace": "@serejaris/ris-claude-code/gh-issues",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/gh-issues",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/gh-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

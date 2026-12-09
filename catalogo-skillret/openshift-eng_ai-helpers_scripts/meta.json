@@ -1,0 +1,15 @@
+{
+ "id": "9bb47f21-c0ac-42ba-9023-163dd55d6291",
+ "name": "Node Tuning Helper Scripts",
+ "namespace": "@openshift-eng/ai-helpers/scripts",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/node-tuning/skills/scripts",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/node-tuning/skills/scripts/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

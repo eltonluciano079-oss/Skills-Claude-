@@ -1,0 +1,15 @@
+{
+ "id": "6b69347e-d0d9-4f61-909d-3a6f0fe4e750",
+ "name": "annas-archive-ebooks",
+ "namespace": "@majiayu000/claude-skill-registry/annas-archive-ebooks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/annas-archive-ebooks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/annas-archive-ebooks/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

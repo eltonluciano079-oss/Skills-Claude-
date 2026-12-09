@@ -1,0 +1,15 @@
+{
+ "id": "60afda11-206a-4762-962b-522a821d679b",
+ "name": "workflow-testing",
+ "namespace": "@gtmagents/gtm-agents/workflow-testing",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/marketing-automation/skills/workflow-testing",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/marketing-automation/skills/workflow-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

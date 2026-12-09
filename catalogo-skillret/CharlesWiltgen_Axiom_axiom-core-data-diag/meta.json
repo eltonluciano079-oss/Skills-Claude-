@@ -1,0 +1,15 @@
+{
+ "id": "a72d2a01-1d4d-481f-9bcf-526d919b429e",
+ "name": "axiom-core-data-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-core-data-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-core-data-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-core-data-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "mobile"
+}

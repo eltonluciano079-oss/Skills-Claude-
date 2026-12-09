@@ -1,0 +1,15 @@
+{
+ "id": "5d81d7dc-d645-400a-b8f5-80d8fd09ce4b",
+ "name": "testing-database-code",
+ "namespace": "@majiayu000/claude-skill-registry/testing-database-code",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/testing-database-code",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/testing-database-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "database",
+ "domain": "testing_qa"
+}

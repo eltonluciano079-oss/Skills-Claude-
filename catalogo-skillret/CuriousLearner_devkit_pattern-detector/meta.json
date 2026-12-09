@@ -1,0 +1,15 @@
+{
+ "id": "f00e73d3-306e-4ac0-a1eb-fee0984230c2",
+ "name": "pattern-detector",
+ "namespace": "@CuriousLearner/devkit/pattern-detector",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/pattern-detector",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/pattern-detector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

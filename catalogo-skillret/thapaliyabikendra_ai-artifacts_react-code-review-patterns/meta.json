@@ -1,0 +1,15 @@
+{
+ "id": "9b518287-bedf-496b-8aec-ee4080194ac1",
+ "name": "react-code-review-patterns",
+ "namespace": "@thapaliyabikendra/ai-artifacts/react-code-review-patterns",
+ "author": "thapaliyabikendra",
+ "license": "apache-2.0",
+ "repo": "thapaliyabikendra/ai-artifacts",
+ "source_url": "https://github.com/thapaliyabikendra/ai-artifacts/tree/develop/.claude/skills/react-code-review-patterns",
+ "raw_url": "https://raw.githubusercontent.com/thapaliyabikendra/ai-artifacts/develop/.claude/skills/react-code-review-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f07602fc-378d-407d-9999-1b1f8580b4cb",
+ "name": "use-facet-crates",
+ "namespace": "@facet-rs/facet/use-facet-crates",
+ "author": "facet-rs",
+ "license": "apache-2.0",
+ "repo": "facet-rs/facet",
+ "source_url": "https://github.com/facet-rs/facet/tree/main/.claude/skills/use-facet-crates",
+ "raw_url": "https://raw.githubusercontent.com/facet-rs/facet/main/.claude/skills/use-facet-crates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

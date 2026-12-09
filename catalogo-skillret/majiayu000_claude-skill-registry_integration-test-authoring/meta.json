@@ -1,0 +1,15 @@
+{
+ "id": "1171101f-7f2d-4a73-a294-e6c5316d1337",
+ "name": "integration-test-authoring",
+ "namespace": "@majiayu000/claude-skill-registry/integration-test-authoring",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/integration-test-authoring",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/integration-test-authoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

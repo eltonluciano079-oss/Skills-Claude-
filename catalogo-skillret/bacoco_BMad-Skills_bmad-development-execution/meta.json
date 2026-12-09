@@ -1,0 +1,15 @@
+{
+ "id": "6725bd83-f6b4-43b1-8ace-fc56df3ead77",
+ "name": "bmad-development-execution",
+ "namespace": "@bacoco/BMad-Skills/bmad-development-execution",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-development-execution",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-development-execution/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

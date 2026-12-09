@@ -1,0 +1,15 @@
+{
+ "id": "64bde8e9-efd6-407f-baf2-09dad63b63b8",
+ "name": "blueprints-writing",
+ "namespace": "@majiayu000/claude-skill-registry/blueprints-writing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/blueprints-writing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/blueprints-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7489498c-69a7-4836-bfba-0de641d808c3",
+ "name": "tmf-mcp-builder",
+ "namespace": "@oopsyz/skills/tmf-mcp-builder",
+ "author": "oopsyz",
+ "license": "apache-2.0",
+ "repo": "oopsyz/skills",
+ "source_url": "https://github.com/oopsyz/skills/tree/main/tmf-mcp-builder",
+ "raw_url": "https://raw.githubusercontent.com/oopsyz/skills/main/tmf-mcp-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

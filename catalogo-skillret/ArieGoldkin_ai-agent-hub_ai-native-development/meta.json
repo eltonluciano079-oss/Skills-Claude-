@@ -1,0 +1,15 @@
+{
+ "id": "be64cd01-6dbc-4858-b7b0-e9b5ebbc160d",
+ "name": "ai-native-development",
+ "namespace": "@ArieGoldkin/ai-agent-hub/ai-native-development",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/ai-native-development",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/ai-native-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

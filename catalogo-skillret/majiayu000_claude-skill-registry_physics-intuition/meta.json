@@ -1,0 +1,15 @@
+{
+ "id": "6c9a119f-278b-48e6-8673-b740c2e456d4",
+ "name": "physics-intuition",
+ "namespace": "@majiayu000/claude-skill-registry/physics-intuition",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/physics-intuition",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/physics-intuition/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

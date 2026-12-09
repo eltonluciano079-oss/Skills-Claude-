@@ -1,0 +1,15 @@
+{
+ "id": "8ba2e1ff-dabf-4225-a5ce-67d0ec3abd3f",
+ "name": "battery-selector",
+ "namespace": "@majiayu000/claude-skill-registry/battery-selector",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/battery-selector",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/battery-selector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "systems"
+}

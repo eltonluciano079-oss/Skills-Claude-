@@ -1,0 +1,15 @@
+{
+ "id": "9008f1e9-f2b4-4911-b4b7-f6939fb7bb5c",
+ "name": "obsidian-bases",
+ "namespace": "@davepoon/buildwithclaude/obsidian-bases",
+ "author": "davepoon",
+ "license": "mit",
+ "repo": "davepoon/buildwithclaude",
+ "source_url": "https://github.com/davepoon/buildwithclaude/tree/main/plugins/obsidian-skills/skills/obsidian-bases",
+ "raw_url": "https://raw.githubusercontent.com/davepoon/buildwithclaude/main/plugins/obsidian-skills/skills/obsidian-bases/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

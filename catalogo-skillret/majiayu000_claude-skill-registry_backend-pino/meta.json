@@ -1,0 +1,15 @@
+{
+ "id": "6191fe89-4f01-4a90-8bca-5819c7380f9a",
+ "name": "backend-pino",
+ "namespace": "@majiayu000/claude-skill-registry/backend-pino",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/backend-pino",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/backend-pino/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

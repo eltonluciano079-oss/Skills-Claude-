@@ -1,0 +1,15 @@
+{
+ "id": "9766fbf5-b69a-463f-8b07-019b65c7a28f",
+ "name": "make-issue-spec",
+ "namespace": "@pchalasani/claude-code-tools/make-issue-spec",
+ "author": "pchalasani",
+ "license": "mit",
+ "repo": "pchalasani/claude-code-tools",
+ "source_url": "https://github.com/pchalasani/claude-code-tools/tree/main/plugins/workflow/skills/make-issue-spec",
+ "raw_url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/plugins/workflow/skills/make-issue-spec/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

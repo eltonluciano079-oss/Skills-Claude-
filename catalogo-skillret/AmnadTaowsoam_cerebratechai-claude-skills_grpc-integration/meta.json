@@ -1,0 +1,15 @@
+{
+ "id": "efebfeda-9eb4-4a9d-a2e8-5305160df658",
+ "name": "gRPC Integration",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/grpc-integration",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/03-backend-api/grpc-integration",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/03-backend-api/grpc-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ca90ca7d-cb6e-430c-9a03-039b1f59e828",
+ "name": "git-rebase-main",
+ "namespace": "@oocx/tfplan2md-uat/git-rebase-main",
+ "author": "oocx",
+ "license": "mit",
+ "repo": "oocx/tfplan2md-uat",
+ "source_url": "https://github.com/oocx/tfplan2md-uat/tree/uat/workflow-uat-automation-uat-20251227080443/.github/skills/git-rebase-main",
+ "raw_url": "https://raw.githubusercontent.com/oocx/tfplan2md-uat/uat/workflow-uat-automation-uat-20251227080443/.github/skills/git-rebase-main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

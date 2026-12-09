@@ -1,0 +1,15 @@
+{
+ "id": "1e4606b8-b376-4721-a659-6c18e4a21583",
+ "name": "ai-slop-detector",
+ "namespace": "@majiayu000/claude-skill-registry/ai-slop-detector",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ai-slop-detector",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ai-slop-detector/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

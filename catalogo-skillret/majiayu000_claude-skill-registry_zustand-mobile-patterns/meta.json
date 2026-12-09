@@ -1,0 +1,15 @@
+{
+ "id": "62d3c94c-6883-4bb7-a573-9c74a00859f3",
+ "name": "zustand-mobile-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/zustand-mobile-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/zustand-mobile-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/zustand-mobile-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

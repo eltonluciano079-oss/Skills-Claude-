@@ -1,0 +1,15 @@
+{
+ "id": "3c698bb9-d2f1-421e-ae45-eabf1a56e652",
+ "name": "nitro-testing",
+ "namespace": "@majiayu000/claude-skill-registry/nitro-testing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/nitro-testing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/nitro-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

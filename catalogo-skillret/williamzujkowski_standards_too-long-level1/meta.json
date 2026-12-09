@@ -1,0 +1,15 @@
+{
+ "id": "13e940c7-f0cd-4106-bb26-ecb97ac1a41b",
+ "name": "too-long-level1",
+ "namespace": "@williamzujkowski/standards/too-long-level1",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/tests/scripts/fixtures/skills/too-long-level1",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/tests/scripts/fixtures/skills/too-long-level1/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

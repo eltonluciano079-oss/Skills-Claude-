@@ -1,0 +1,15 @@
+{
+ "id": "2bf49b6e-7739-4bf8-8046-99085156552d",
+ "name": "extract-wisdom",
+ "namespace": "@majiayu000/claude-skill-registry/extract-wisdom",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/extract-wisdom",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/extract-wisdom/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

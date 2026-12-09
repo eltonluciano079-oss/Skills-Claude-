@@ -1,0 +1,15 @@
+{
+ "id": "5ecda95e-08f7-4de8-9240-b8f589988cc9",
+ "name": "axiom-background-processing-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-background-processing-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-background-processing-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-background-processing-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

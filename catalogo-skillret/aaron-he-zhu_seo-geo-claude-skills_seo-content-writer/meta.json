@@ -1,0 +1,15 @@
+{
+ "id": "f8c7de9a-0208-4363-9dae-fbd5467ef4bb",
+ "name": "seo-content-writer",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/seo-content-writer",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/build/seo-content-writer",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/build/seo-content-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

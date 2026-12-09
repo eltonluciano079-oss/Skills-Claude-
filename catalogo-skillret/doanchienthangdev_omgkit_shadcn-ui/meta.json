@@ -1,0 +1,15 @@
+{
+ "id": "ffdbefce-f24a-4d32-84f2-fc2b32451954",
+ "name": "building-with-shadcn",
+ "namespace": "@doanchienthangdev/omgkit/shadcn-ui",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frontend/shadcn-ui",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frontend/shadcn-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

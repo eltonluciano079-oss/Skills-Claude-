@@ -1,0 +1,15 @@
+{
+ "id": "e6f1e316-3a9e-4592-8d28-230b736a43ac",
+ "name": "policyengine-analysis",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-analysis-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/analysis/policyengine-analysis-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/analysis/policyengine-analysis-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

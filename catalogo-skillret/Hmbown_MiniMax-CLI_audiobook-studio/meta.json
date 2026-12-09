@@ -1,0 +1,15 @@
+{
+ "id": "69c3d549-4b6f-4955-8834-3d4bde567f88",
+ "name": "audiobook-studio",
+ "namespace": "@Hmbown/MiniMax-CLI/audiobook-studio",
+ "author": "Hmbown",
+ "license": "mit",
+ "repo": "Hmbown/MiniMax-CLI",
+ "source_url": "https://github.com/Hmbown/MiniMax-CLI/tree/main/skills/audiobook-studio",
+ "raw_url": "https://raw.githubusercontent.com/Hmbown/MiniMax-CLI/main/skills/audiobook-studio/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

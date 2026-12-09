@@ -1,0 +1,15 @@
+{
+ "id": "007f596b-f980-4c63-960a-a53562511bb8",
+ "name": "UI Wireframing",
+ "namespace": "@constellos/claude-code-plugins/ui-wireframing",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ui-wireframing",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/nextjs-supabase-ai-sdk-dev/skills/ui-wireframing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

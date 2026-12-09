@@ -1,0 +1,15 @@
+{
+ "id": "a928eb7f-db7c-4926-abc5-ce769e6d9871",
+ "name": "lagoon-onboarding",
+ "namespace": "@hopperlabsxyz/lagoon-mcp/lagoon-onboarding",
+ "author": "hopperlabsxyz",
+ "license": "apache-2.0",
+ "repo": "hopperlabsxyz/lagoon-mcp",
+ "source_url": "https://github.com/hopperlabsxyz/lagoon-mcp/tree/main/skills/lagoon-onboarding",
+ "raw_url": "https://raw.githubusercontent.com/hopperlabsxyz/lagoon-mcp/main/skills/lagoon-onboarding/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

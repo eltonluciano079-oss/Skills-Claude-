@@ -1,0 +1,15 @@
+{
+ "id": "e11192bf-9b3e-4590-966d-1d67df2cf992",
+ "name": "your-skill-name",
+ "namespace": "@khgs2411/flow/_TEMPLATE",
+ "author": "khgs2411",
+ "license": "mit",
+ "repo": "khgs2411/flow",
+ "source_url": "https://github.com/khgs2411/flow/tree/master/framework/skills/_TEMPLATE",
+ "raw_url": "https://raw.githubusercontent.com/khgs2411/flow/master/framework/skills/_TEMPLATE/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "73fa82ee-10cb-4d79-bddf-4ef29bee3026",
+ "name": "planning-innovation-cost-and-capacity",
+ "namespace": "@Poll-The-People/customgpt-claude-code/planning-innovation-cost-and-capacity",
+ "author": "Poll-The-People",
+ "license": "mit",
+ "repo": "Poll-The-People/customgpt-claude-code",
+ "source_url": "https://github.com/Poll-The-People/customgpt-claude-code/tree/main/.claude/skills/planning-innovation-cost-and-capacity",
+ "raw_url": "https://raw.githubusercontent.com/Poll-The-People/customgpt-claude-code/main/.claude/skills/planning-innovation-cost-and-capacity/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

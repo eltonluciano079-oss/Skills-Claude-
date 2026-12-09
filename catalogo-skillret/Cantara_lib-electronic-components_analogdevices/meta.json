@@ -1,0 +1,15 @@
+{
+ "id": "057e9079-a7db-4b12-9521-3166ea177b75",
+ "name": "analogdevices",
+ "namespace": "@Cantara/lib-electronic-components/analogdevices",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/analogdevices",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/analogdevices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

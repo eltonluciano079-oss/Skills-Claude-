@@ -1,0 +1,15 @@
+{
+ "id": "b8fd8c7c-73ad-4493-a102-834b8f6cd5fe",
+ "name": "branch-review",
+ "namespace": "@arjunrajlaboratory/NimbusImage/branch-review",
+ "author": "arjunrajlaboratory",
+ "license": "apache-2.0",
+ "repo": "arjunrajlaboratory/NimbusImage",
+ "source_url": "https://github.com/arjunrajlaboratory/NimbusImage/tree/master/.claude/skills/branch-review",
+ "raw_url": "https://raw.githubusercontent.com/arjunrajlaboratory/NimbusImage/master/.claude/skills/branch-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

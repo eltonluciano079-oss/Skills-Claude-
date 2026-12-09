@@ -1,0 +1,15 @@
+{
+ "id": "36cdfee1-ff99-4e68-9172-b752fcb7d096",
+ "name": "phoenix-thinking",
+ "namespace": "@georgeguimaraes/claude-code-elixir/phoenix-thinking",
+ "author": "georgeguimaraes",
+ "license": "apache-2.0",
+ "repo": "georgeguimaraes/claude-code-elixir",
+ "source_url": "https://github.com/georgeguimaraes/claude-code-elixir/tree/main/plugins/elixir/skills/phoenix-thinking",
+ "raw_url": "https://raw.githubusercontent.com/georgeguimaraes/claude-code-elixir/main/plugins/elixir/skills/phoenix-thinking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c5c4e09f-2c60-4f68-8722-28a446ac15be",
+ "name": "commit-conventions",
+ "namespace": "@derKlinke/codex-config/commit-conventions",
+ "author": "derKlinke",
+ "license": "mit",
+ "repo": "derKlinke/codex-config",
+ "source_url": "https://github.com/derKlinke/codex-config/tree/main/skills/commit-conventions",
+ "raw_url": "https://raw.githubusercontent.com/derKlinke/codex-config/main/skills/commit-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

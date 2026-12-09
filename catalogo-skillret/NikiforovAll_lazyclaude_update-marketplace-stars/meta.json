@@ -1,0 +1,15 @@
+{
+ "id": "ed998a89-6cfc-4b10-8dfd-3c768659d01f",
+ "name": "update-marketplace-stars",
+ "namespace": "@NikiforovAll/lazyclaude/update-marketplace-stars",
+ "author": "NikiforovAll",
+ "license": "mit",
+ "repo": "NikiforovAll/lazyclaude",
+ "source_url": "https://github.com/NikiforovAll/lazyclaude/tree/main/.claude/skills/update-marketplace-stars",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/lazyclaude/main/.claude/skills/update-marketplace-stars/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

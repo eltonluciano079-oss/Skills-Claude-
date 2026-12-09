@@ -1,0 +1,15 @@
+{
+ "id": "bc31d905-6fcc-452b-9ae5-9bacac93a722",
+ "name": "API Documentation Generator",
+ "namespace": "@kousen/claude-code-training/api-documentation-skill",
+ "author": "kousen",
+ "license": "mit",
+ "repo": "kousen/claude-code-training",
+ "source_url": "https://github.com/kousen/claude-code-training/tree/main/skills-and-plugins/api-documentation-skill",
+ "raw_url": "https://raw.githubusercontent.com/kousen/claude-code-training/main/skills-and-plugins/api-documentation-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

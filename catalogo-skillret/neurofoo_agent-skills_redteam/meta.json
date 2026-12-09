@@ -1,0 +1,15 @@
+{
+ "id": "2a6c6ef4-e447-4e4b-8737-d7a4c41e15e3",
+ "name": "redteam",
+ "namespace": "@neurofoo/agent-skills/redteam",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/redteam",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/redteam/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

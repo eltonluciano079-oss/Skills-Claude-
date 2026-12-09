@@ -1,0 +1,15 @@
+{
+ "id": "57fe2b4f-cf15-4240-a701-18bb0d47ec0e",
+ "name": "payment-adapters",
+ "namespace": "@Rytass/Utils/payment-adapters",
+ "author": "Rytass",
+ "license": "mit",
+ "repo": "Rytass/Utils",
+ "source_url": "https://github.com/Rytass/Utils/tree/main/.claude/skills/payment-adapters",
+ "raw_url": "https://raw.githubusercontent.com/Rytass/Utils/main/.claude/skills/payment-adapters/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

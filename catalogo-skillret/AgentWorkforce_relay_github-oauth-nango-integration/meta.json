@@ -1,0 +1,15 @@
+{
+ "id": "dff334de-a80d-40d7-887f-1e8fb6f24e34",
+ "name": "github-oauth-nango-integration",
+ "namespace": "@AgentWorkforce/relay/github-oauth-nango-integration",
+ "author": "AgentWorkforce",
+ "license": "apache-2.0",
+ "repo": "AgentWorkforce/relay",
+ "source_url": "https://github.com/AgentWorkforce/relay/tree/main/.claude/skills/github-oauth-nango-integration",
+ "raw_url": "https://raw.githubusercontent.com/AgentWorkforce/relay/main/.claude/skills/github-oauth-nango-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

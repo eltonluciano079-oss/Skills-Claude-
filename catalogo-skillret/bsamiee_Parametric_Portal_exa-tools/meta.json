@@ -1,0 +1,15 @@
+{
+ "id": "a9db4585-93f1-461d-942f-732cc1ed5bac",
+ "name": "exa-tools",
+ "namespace": "@bsamiee/Parametric_Portal/exa-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/exa-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/exa-tools/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e5970376-a748-49c9-8f78-ac5c562abde6",
+ "name": "iac-generator",
+ "namespace": "@arbgjr/sdlc_agentico/iac-generator",
+ "author": "arbgjr",
+ "license": "mit",
+ "repo": "arbgjr/sdlc_agentico",
+ "source_url": "https://github.com/arbgjr/sdlc_agentico/tree/main/.claude/skills/iac-generator",
+ "raw_url": "https://raw.githubusercontent.com/arbgjr/sdlc_agentico/main/.claude/skills/iac-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

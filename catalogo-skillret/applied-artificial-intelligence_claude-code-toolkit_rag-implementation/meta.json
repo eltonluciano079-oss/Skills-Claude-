@@ -1,0 +1,15 @@
+{
+ "id": "140700cd-3c5c-48a1-93ec-02059912c937",
+ "name": "rag-implementation",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/rag-implementation",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/skills/rag-implementation",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/skills/rag-implementation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

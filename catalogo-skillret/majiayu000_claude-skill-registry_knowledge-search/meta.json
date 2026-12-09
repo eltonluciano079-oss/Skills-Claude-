@@ -1,0 +1,15 @@
+{
+ "id": "3f96bb8c-2d2d-431c-be07-ac36554bffd1",
+ "name": "knowledge-search",
+ "namespace": "@majiayu000/claude-skill-registry/knowledge-search",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/knowledge-search",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/knowledge-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

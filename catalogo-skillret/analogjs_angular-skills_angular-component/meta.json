@@ -1,0 +1,15 @@
+{
+ "id": "2baf430a-16ea-45ef-b8f7-2497488760cb",
+ "name": "angular-component",
+ "namespace": "@analogjs/angular-skills/angular-component",
+ "author": "analogjs",
+ "license": "mit",
+ "repo": "analogjs/angular-skills",
+ "source_url": "https://github.com/analogjs/angular-skills/tree/main/skills/angular-component",
+ "raw_url": "https://raw.githubusercontent.com/analogjs/angular-skills/main/skills/angular-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

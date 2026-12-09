@@ -1,0 +1,15 @@
+{
+ "id": "d298d263-d994-4bb2-8501-780f78884b02",
+ "name": "vacation-rental-seller",
+ "namespace": "@fracabu/claude-skill-factory/vacation-rental-seller",
+ "author": "fracabu",
+ "license": "mit",
+ "repo": "fracabu/claude-skill-factory",
+ "source_url": "https://github.com/fracabu/claude-skill-factory/tree/main/generated_skills/vacation-rental-seller",
+ "raw_url": "https://raw.githubusercontent.com/fracabu/claude-skill-factory/main/generated_skills/vacation-rental-seller/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

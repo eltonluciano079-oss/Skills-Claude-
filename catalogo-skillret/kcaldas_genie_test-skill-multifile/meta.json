@@ -1,0 +1,15 @@
+{
+ "id": "4171dfbc-2f8b-4228-95a2-4fcc50adbc35",
+ "name": "test-skill-multifile",
+ "namespace": "@kcaldas/genie/test-skill-multifile",
+ "author": "kcaldas",
+ "license": "mit",
+ "repo": "kcaldas/genie",
+ "source_url": "https://github.com/kcaldas/genie/tree/main/pkg/skills/internal/skills/test-skill-multifile",
+ "raw_url": "https://raw.githubusercontent.com/kcaldas/genie/main/pkg/skills/internal/skills/test-skill-multifile/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

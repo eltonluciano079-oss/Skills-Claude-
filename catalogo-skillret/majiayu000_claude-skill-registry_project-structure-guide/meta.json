@@ -1,0 +1,15 @@
+{
+ "id": "78714d14-583e-4845-bd98-4cf914e8a469",
+ "name": "project-structure-guide",
+ "namespace": "@majiayu000/claude-skill-registry/project-structure-guide",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/project-structure-guide",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/project-structure-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

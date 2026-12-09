@@ -1,0 +1,15 @@
+{
+ "id": "51884373-5746-498c-a448-fb787968c765",
+ "name": "api-designer",
+ "namespace": "@always-further/claude-extensions/api-designer",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/api-designer",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/api-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

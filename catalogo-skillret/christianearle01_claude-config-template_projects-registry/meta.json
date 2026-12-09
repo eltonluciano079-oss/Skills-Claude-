@@ -1,0 +1,15 @@
+{
+ "id": "ddd65164-5e08-42b7-a49e-ff63fab8c758",
+ "name": "projects-registry",
+ "namespace": "@christianearle01/claude-config-template/projects-registry",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/projects-registry",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/projects-registry/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

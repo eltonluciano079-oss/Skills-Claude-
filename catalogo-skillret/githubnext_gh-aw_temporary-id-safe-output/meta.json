@@ -1,0 +1,15 @@
+{
+ "id": "b762ea12-e814-4afb-9b04-1be6e52eb571",
+ "name": "temporary-id-safe-output",
+ "namespace": "@githubnext/gh-aw/temporary-id-safe-output",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/temporary-id-safe-output",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/temporary-id-safe-output/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "219a4f25-6d02-4f45-bee2-1bb6265037c5",
+ "name": "debug-mode",
+ "namespace": "@MadAppGang/claude-code/debug-mode",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/agentdev/skills/debug-mode",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/agentdev/skills/debug-mode/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "debug",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

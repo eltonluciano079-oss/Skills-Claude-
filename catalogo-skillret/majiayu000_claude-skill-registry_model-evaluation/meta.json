@@ -1,0 +1,15 @@
+{
+ "id": "5437bce9-ec34-4597-8003-8ba748a0dc14",
+ "name": "model-evaluation",
+ "namespace": "@majiayu000/claude-skill-registry/model-evaluation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/model-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/model-evaluation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

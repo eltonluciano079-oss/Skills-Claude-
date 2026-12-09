@@ -1,0 +1,15 @@
+{
+ "id": "93a90ca0-1a16-408b-ae44-b9f77aaf8e02",
+ "name": "customer-feedback-analyzer",
+ "namespace": "@daffy0208/ai-dev-standards/customer-feedback-analyzer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/customer-feedback-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/customer-feedback-analyzer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

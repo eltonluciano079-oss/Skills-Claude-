@@ -1,0 +1,15 @@
+{
+ "id": "2c3d6779-f00d-4b4d-a234-f65a5bfa5311",
+ "name": "agentlens",
+ "namespace": "@clawdbot/skills/agentlens",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/nguyenphutrong/agentlens",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/nguyenphutrong/agentlens/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

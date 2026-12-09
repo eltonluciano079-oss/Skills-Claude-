@@ -1,0 +1,15 @@
+{
+ "id": "4bf0da84-6dfb-41c2-86a7-0d1e0f3a0efc",
+ "name": "ibkr-gateway-python",
+ "namespace": "@MrRolie/mm-ibkr-gateway/ibkr-gateway-python",
+ "author": "MrRolie",
+ "license": "mit",
+ "repo": "MrRolie/mm-ibkr-gateway",
+ "source_url": "https://github.com/MrRolie/mm-ibkr-gateway/tree/main/.skills/ibkr-gateway-python",
+ "raw_url": "https://raw.githubusercontent.com/MrRolie/mm-ibkr-gateway/main/.skills/ibkr-gateway-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

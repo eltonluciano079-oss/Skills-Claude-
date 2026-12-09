@@ -1,0 +1,15 @@
+{
+ "id": "251cd123-a853-4877-a3e6-084d552f5d5f",
+ "name": "mcp-builder",
+ "namespace": "@LangConfig/langconfig/mcp-builder",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/mcp-builder",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/mcp-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9cdd5e44-714e-4a2b-ab19-5d24c6e46752",
+ "name": "asmedia",
+ "namespace": "@Cantara/lib-electronic-components/asmedia",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/asmedia",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/asmedia/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2150a7bf-4ea0-4fd2-b141-5417feec5786",
+ "name": "finance",
+ "namespace": "@travisjneuman/.claude/finance",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/finance",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/finance/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

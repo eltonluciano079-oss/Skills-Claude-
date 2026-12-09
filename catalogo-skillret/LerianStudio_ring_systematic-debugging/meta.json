@@ -1,0 +1,15 @@
+{
+ "id": "26ad6e0e-e881-409a-8eab-2a4537cc8b00",
+ "name": "systematic-debugging",
+ "namespace": "@LerianStudio/ring/systematic-debugging",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/systematic-debugging",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/systematic-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

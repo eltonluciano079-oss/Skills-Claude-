@@ -1,0 +1,15 @@
+{
+ "id": "5e031121-f2ee-46ac-b56b-adf7f4b7902f",
+ "name": "baseline-check",
+ "namespace": "@spiralhouse/vagrant-orbstack-provider/baseline-check",
+ "author": "spiralhouse",
+ "license": "mit",
+ "repo": "spiralhouse/vagrant-orbstack-provider",
+ "source_url": "https://github.com/spiralhouse/vagrant-orbstack-provider/tree/main/.claude/skills/baseline-check",
+ "raw_url": "https://raw.githubusercontent.com/spiralhouse/vagrant-orbstack-provider/main/.claude/skills/baseline-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

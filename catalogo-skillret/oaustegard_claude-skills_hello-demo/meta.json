@@ -1,0 +1,15 @@
+{
+ "id": "39957244-5663-43e3-a6de-1cec033137b9",
+ "name": "hello-demo",
+ "namespace": "@oaustegard/claude-skills/hello-demo",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/hello-demo",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/hello-demo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

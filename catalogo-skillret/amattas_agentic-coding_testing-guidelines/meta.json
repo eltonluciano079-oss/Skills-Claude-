@@ -1,0 +1,15 @@
+{
+ "id": "cb9532c7-9d5d-424a-88f8-6f3b50d02b83",
+ "name": "testing-guidelines",
+ "namespace": "@amattas/agentic-coding/testing-guidelines",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/testing-guidelines",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/testing-guidelines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "document",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

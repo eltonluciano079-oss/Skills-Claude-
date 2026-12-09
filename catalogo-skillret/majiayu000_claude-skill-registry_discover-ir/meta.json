@@ -1,0 +1,15 @@
+{
+ "id": "e6d3134c-f46f-4d10-b58d-f2056f25c2da",
+ "name": "discover-ir",
+ "namespace": "@majiayu000/claude-skill-registry/discover-ir",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/discover-ir",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/discover-ir/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "systems"
+}

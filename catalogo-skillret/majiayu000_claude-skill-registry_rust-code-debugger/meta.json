@@ -1,0 +1,15 @@
+{
+ "id": "72ed2e08-5f14-4c03-8c1c-236e9e48a30b",
+ "name": "rust-code-debugger",
+ "namespace": "@majiayu000/claude-skill-registry/rust-code-debugger",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rust-code-debugger",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rust-code-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

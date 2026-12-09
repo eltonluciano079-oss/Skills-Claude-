@@ -1,0 +1,15 @@
+{
+ "id": "30239015-0a02-4bff-9be7-0f652ca2bc0a",
+ "name": "gcloud-usage",
+ "namespace": "@fcakyon/claude-codex-settings/gcloud-usage",
+ "author": "fcakyon",
+ "license": "apache-2.0",
+ "repo": "fcakyon/claude-codex-settings",
+ "source_url": "https://github.com/fcakyon/claude-codex-settings/tree/main/plugins/gcloud-tools/skills/gcloud-usage",
+ "raw_url": "https://raw.githubusercontent.com/fcakyon/claude-codex-settings/main/plugins/gcloud-tools/skills/gcloud-usage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

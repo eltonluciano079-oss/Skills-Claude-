@@ -1,0 +1,15 @@
+{
+ "id": "a6f26acc-249a-444b-a94a-e6787c83a727",
+ "name": "reviewing-dotnet-code",
+ "namespace": "@majiayu000/claude-skill-registry/reviewing-dotnet-code",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/reviewing-dotnet-code",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/reviewing-dotnet-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "947fd8f2-50d4-4dda-bd51-9e4ae61c37b4",
+ "name": "setup",
+ "namespace": "@Tsuchiya2/evaluator-driven-agent-flow/setup",
+ "author": "Tsuchiya2",
+ "license": "mit",
+ "repo": "Tsuchiya2/evaluator-driven-agent-flow",
+ "source_url": "https://github.com/Tsuchiya2/evaluator-driven-agent-flow/tree/main/.claude/skills/setup",
+ "raw_url": "https://raw.githubusercontent.com/Tsuchiya2/evaluator-driven-agent-flow/main/.claude/skills/setup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

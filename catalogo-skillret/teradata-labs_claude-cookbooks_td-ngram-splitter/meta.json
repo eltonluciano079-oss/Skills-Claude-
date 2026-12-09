@@ -1,0 +1,15 @@
+{
+ "id": "a7ad382c-5c2e-4c95-9fa6-0bc042ede62a",
+ "name": "td-ngram-splitter",
+ "namespace": "@teradata-labs/claude-cookbooks/td-ngram-splitter",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-ngram-splitter",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-ngram-splitter/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

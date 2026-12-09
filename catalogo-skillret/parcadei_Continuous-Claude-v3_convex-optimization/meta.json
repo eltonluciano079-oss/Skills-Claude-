@@ -1,0 +1,15 @@
+{
+ "id": "fd3f92e5-1811-46bc-8aaa-1b32486b86f9",
+ "name": "convex-optimization",
+ "namespace": "@parcadei/Continuous-Claude-v3/convex-optimization",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/optimization/convex-optimization",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/optimization/convex-optimization/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

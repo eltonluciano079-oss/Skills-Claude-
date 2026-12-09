@@ -1,0 +1,15 @@
+{
+ "id": "b3225a4c-c103-4557-89e9-118d8d5b0835",
+ "name": "update-description",
+ "namespace": "@fx/cc/update-description",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/release-please/skills/update-description",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/release-please/skills/update-description/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

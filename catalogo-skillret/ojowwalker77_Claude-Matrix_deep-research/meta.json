@@ -1,0 +1,15 @@
+{
+ "id": "82a883e8-c495-409a-90c5-8fee712471c0",
+ "name": "Matrix Deep Research",
+ "namespace": "@ojowwalker77/Claude-Matrix/deep-research",
+ "author": "ojowwalker77",
+ "license": "mit",
+ "repo": "ojowwalker77/Claude-Matrix",
+ "source_url": "https://github.com/ojowwalker77/Claude-Matrix/tree/main/skills/deep-research",
+ "raw_url": "https://raw.githubusercontent.com/ojowwalker77/Claude-Matrix/main/skills/deep-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

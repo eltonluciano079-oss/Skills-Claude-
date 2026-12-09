@@ -1,0 +1,15 @@
+{
+ "id": "4042cec8-0c15-42c0-996b-e6925ac02093",
+ "name": "btb-workflow",
+ "namespace": "@ships/eden/btb-workflow",
+ "author": "ships",
+ "license": "mit",
+ "repo": "ships/eden",
+ "source_url": "https://github.com/ships/eden/tree/main/assets/claude/skills/btb-workflow",
+ "raw_url": "https://raw.githubusercontent.com/ships/eden/main/assets/claude/skills/btb-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

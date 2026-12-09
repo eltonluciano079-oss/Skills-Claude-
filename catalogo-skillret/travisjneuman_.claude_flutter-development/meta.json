@@ -1,0 +1,15 @@
+{
+ "id": "3c40d041-8284-489e-bdb8-289147bcbd18",
+ "name": "flutter-development",
+ "namespace": "@travisjneuman/.claude/flutter-development",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/flutter-development",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/flutter-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

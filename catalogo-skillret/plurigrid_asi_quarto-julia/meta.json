@@ -1,0 +1,15 @@
+{
+ "id": "558f79d7-08d0-4b6e-9a01-5fdaf7a262b4",
+ "name": "quarto-julia",
+ "namespace": "@plurigrid/asi/quarto-julia",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/quarto-julia",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/quarto-julia/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

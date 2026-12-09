@@ -1,0 +1,15 @@
+{
+ "id": "7200066b-0a56-487e-ac2c-8dd5899c8e3a",
+ "name": "api-patterns",
+ "namespace": "@NaoyaTakashima/claude-code-template/api-patterns",
+ "author": "NaoyaTakashima",
+ "license": "mit",
+ "repo": "NaoyaTakashima/claude-code-template",
+ "source_url": "https://github.com/NaoyaTakashima/claude-code-template/tree/main/examples/saas-development/.claude/skills/api-patterns",
+ "raw_url": "https://raw.githubusercontent.com/NaoyaTakashima/claude-code-template/main/examples/saas-development/.claude/skills/api-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

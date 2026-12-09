@@ -1,0 +1,15 @@
+{
+ "id": "71a0e88f-9cec-4f58-b371-c64a934dd850",
+ "name": "security-documentation",
+ "namespace": "@aj-geddes/useful-ai-prompts/security-documentation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/security-documentation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/security-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "security",
+ "domain": "security"
+}

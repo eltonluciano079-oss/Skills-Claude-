@@ -1,0 +1,15 @@
+{
+ "id": "eb39c1ea-de37-4b35-bd83-75fd1bdf10ba",
+ "name": "shadcn-ui",
+ "namespace": "@bobmatnyc/claude-mpm-skills/shadcn",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/ui/components/shadcn",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/ui/components/shadcn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

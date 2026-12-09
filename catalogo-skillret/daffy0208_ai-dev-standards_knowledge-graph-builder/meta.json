@@ -1,0 +1,15 @@
+{
+ "id": "3af42d6f-f6f7-4094-98c9-e497bdf3084e",
+ "name": "Knowledge Graph Builder",
+ "namespace": "@daffy0208/ai-dev-standards/knowledge-graph-builder",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/knowledge-graph-builder",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/knowledge-graph-builder/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9c7f8bd4-a1a8-4671-9097-fa756e79694a",
+ "name": "edge-function-generator",
+ "namespace": "@majiayu000/claude-skill-registry/edge-function-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/edge-function-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/edge-function-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

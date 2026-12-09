@@ -1,0 +1,15 @@
+{
+ "id": "81443623-ff9a-4b1a-a500-705442dadfa0",
+ "name": "ken-style-social-media",
+ "namespace": "@majiayu000/claude-skill-registry/ken-style-social-media",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/ken-style-social-media",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/ken-style-social-media/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

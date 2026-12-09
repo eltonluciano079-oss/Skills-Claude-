@@ -1,0 +1,15 @@
+{
+ "id": "98b07107-87e9-4725-bf7d-6b722081e9b5",
+ "name": "review-changes-java",
+ "namespace": "@majiayu000/claude-skill-registry/review-changes-java",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/review-changes-java",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/review-changes-java/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

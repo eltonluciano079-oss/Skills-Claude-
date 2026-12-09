@@ -1,0 +1,15 @@
+{
+ "id": "011bc912-a276-4580-9725-fb275bec6f70",
+ "name": "grant",
+ "namespace": "@poemswe/co-researcher/grant",
+ "author": "poemswe",
+ "license": "mit",
+ "repo": "poemswe/co-researcher",
+ "source_url": "https://github.com/poemswe/co-researcher/tree/main/.codex/skills/grant",
+ "raw_url": "https://raw.githubusercontent.com/poemswe/co-researcher/main/.codex/skills/grant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

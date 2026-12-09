@@ -1,0 +1,15 @@
+{
+ "id": "5c04356e-31cb-4587-9d52-e251f8999072",
+ "name": "autogenerate-validators",
+ "namespace": "@majiayu000/claude-skill-registry/autogenerate-validators",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/autogenerate-validators",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/autogenerate-validators/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

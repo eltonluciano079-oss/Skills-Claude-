@@ -1,0 +1,15 @@
+{
+ "id": "1ccf7e3a-3374-4d1f-bac7-a35facd1481b",
+ "name": "Global Best Practices",
+ "namespace": "@ianyimi/payloadcms-redis-plugin/global-best-practices",
+ "author": "ianyimi",
+ "license": "mit",
+ "repo": "ianyimi/payloadcms-redis-plugin",
+ "source_url": "https://github.com/ianyimi/payloadcms-redis-plugin/tree/master/.claude/skills/global-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/ianyimi/payloadcms-redis-plugin/master/.claude/skills/global-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

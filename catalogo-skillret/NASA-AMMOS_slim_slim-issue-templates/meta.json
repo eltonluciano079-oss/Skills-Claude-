@@ -1,0 +1,15 @@
+{
+ "id": "0602d25a-a49b-45ee-811f-2d4d5fefc778",
+ "name": "slim-issue-templates",
+ "namespace": "@NASA-AMMOS/slim/slim-issue-templates",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-issue-templates",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-issue-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

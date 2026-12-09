@@ -1,0 +1,15 @@
+{
+ "id": "a6bd3667-1112-4617-9cdf-dd99e8cbdce0",
+ "name": "secret-code",
+ "namespace": "@UKGovernmentBEIS/inspect_ai/secret-code",
+ "author": "UKGovernmentBEIS",
+ "license": "mit",
+ "repo": "UKGovernmentBEIS/inspect_ai",
+ "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai/tree/main/tests/tools/skills/secret-code",
+ "raw_url": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_ai/main/tests/tools/skills/secret-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

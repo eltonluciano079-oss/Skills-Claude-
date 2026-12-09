@@ -1,0 +1,15 @@
+{
+ "id": "4830e7a3-eb5c-4423-bbbf-4234f1ebf1dd",
+ "name": "discord-list-channels",
+ "namespace": "@Nice-Wolf-Studio/agent-discord-skills/discord-list-channels",
+ "author": "Nice-Wolf-Studio",
+ "license": "mit",
+ "repo": "Nice-Wolf-Studio/agent-discord-skills",
+ "source_url": "https://github.com/Nice-Wolf-Studio/agent-discord-skills/tree/main/discord-list-channels",
+ "raw_url": "https://raw.githubusercontent.com/Nice-Wolf-Studio/agent-discord-skills/main/discord-list-channels/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

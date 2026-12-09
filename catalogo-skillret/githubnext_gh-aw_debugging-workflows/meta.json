@@ -1,0 +1,15 @@
+{
+ "id": "86fa1235-8f4b-49ee-8a38-527fe1d22942",
+ "name": "debugging-workflows",
+ "namespace": "@githubnext/gh-aw/debugging-workflows",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/.github/skills/debugging-workflows",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/.github/skills/debugging-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

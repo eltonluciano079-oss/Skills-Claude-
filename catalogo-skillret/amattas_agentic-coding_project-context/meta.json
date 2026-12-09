@@ -1,0 +1,15 @@
+{
+ "id": "cb7e58da-9b79-45c1-8296-e8b5807d551f",
+ "name": "project-context",
+ "namespace": "@amattas/agentic-coding/project-context",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/project-context",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/project-context/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c11f6cf3-f0a5-4f59-9574-473d4cc26f78",
+ "name": "dipeo-frontend-dev",
+ "namespace": "@sorryhyun/DiPeO/dipeo-frontend-dev",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/dipeo-frontend-dev",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/dipeo-frontend-dev/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

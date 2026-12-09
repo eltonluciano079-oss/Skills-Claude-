@@ -1,0 +1,15 @@
+{
+ "id": "52fdb845-3d5c-4548-84eb-83b82b170ea0",
+ "name": "kotlin-coroutines",
+ "namespace": "@sids/airbot/kotlin-coroutines",
+ "author": "sids",
+ "license": "apache-2.0",
+ "repo": "sids/airbot",
+ "source_url": "https://github.com/sids/airbot/tree/main/plugins/airbot-backend/skills/kotlin-coroutines",
+ "raw_url": "https://raw.githubusercontent.com/sids/airbot/main/plugins/airbot-backend/skills/kotlin-coroutines/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

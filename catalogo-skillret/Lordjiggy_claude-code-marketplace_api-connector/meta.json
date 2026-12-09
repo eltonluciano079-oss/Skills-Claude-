@@ -1,0 +1,15 @@
+{
+ "id": "500d825e-4d98-494f-9456-fdf297b67e5e",
+ "name": "api-connector",
+ "namespace": "@Lordjiggy/claude-code-marketplace/api-connector",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/integrations/api-connector",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/integrations/api-connector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

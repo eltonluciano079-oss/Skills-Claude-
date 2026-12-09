@@ -1,0 +1,15 @@
+{
+ "id": "36bc701a-9ba4-4f0f-a929-abe8a5994040",
+ "name": "Notion Template Processor",
+ "namespace": "@ashleytower/claude-skills-collection/notion-template-processor",
+ "author": "ashleytower",
+ "license": "mit",
+ "repo": "ashleytower/claude-skills-collection",
+ "source_url": "https://github.com/ashleytower/claude-skills-collection/tree/main/skills/notion-template-processor",
+ "raw_url": "https://raw.githubusercontent.com/ashleytower/claude-skills-collection/main/skills/notion-template-processor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

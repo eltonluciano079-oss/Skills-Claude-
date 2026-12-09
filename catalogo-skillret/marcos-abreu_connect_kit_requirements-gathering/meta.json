@@ -1,0 +1,15 @@
+{
+ "id": "2b077342-5e9b-42ef-8ccc-4d57d9498ef3",
+ "name": "requirements-gathering",
+ "namespace": "@marcos-abreu/connect_kit/requirements-gathering",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/requirements-gathering",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/requirements-gathering/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

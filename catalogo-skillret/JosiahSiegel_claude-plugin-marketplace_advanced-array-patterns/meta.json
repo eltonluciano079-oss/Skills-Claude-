@@ -1,0 +1,15 @@
+{
+ "id": "646cba9a-4e40-4c16-9027-4cee7d81bb81",
+ "name": "advanced-array-patterns",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/advanced-array-patterns",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/bash-master/skills/advanced-array-patterns",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/bash-master/skills/advanced-array-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

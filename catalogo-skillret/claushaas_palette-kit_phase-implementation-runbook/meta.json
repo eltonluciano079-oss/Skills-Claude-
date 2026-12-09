@@ -1,0 +1,15 @@
+{
+ "id": "374840fa-f7a7-40f2-afff-c76c1ebdaae2",
+ "name": "phase-implementation-runbook",
+ "namespace": "@claushaas/palette-kit/phase-implementation-runbook",
+ "author": "claushaas",
+ "license": "mit",
+ "repo": "claushaas/palette-kit",
+ "source_url": "https://github.com/claushaas/palette-kit/tree/main/.codex/skills/phase-implementation-runbook",
+ "raw_url": "https://raw.githubusercontent.com/claushaas/palette-kit/main/.codex/skills/phase-implementation-runbook/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

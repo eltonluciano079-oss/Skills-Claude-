@@ -1,0 +1,15 @@
+{
+ "id": "e17b4927-2d58-42b0-8a3e-9719396d3788",
+ "name": "setup-assistant",
+ "namespace": "@squirrelsoft-dev/infinite-memory/setup-assistant",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/infinite-memory",
+ "source_url": "https://github.com/squirrelsoft-dev/infinite-memory/tree/main/skills/setup-assistant",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/infinite-memory/main/skills/setup-assistant/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

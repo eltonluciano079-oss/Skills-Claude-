@@ -1,0 +1,15 @@
+{
+ "id": "e22b05a8-cb02-4783-bdb3-5551562dd1e5",
+ "name": "create-unit-test",
+ "namespace": "@AnySoftKeyboard/AnySoftKeyboard/create-unit-test",
+ "author": "AnySoftKeyboard",
+ "license": "apache-2.0",
+ "repo": "AnySoftKeyboard/AnySoftKeyboard",
+ "source_url": "https://github.com/AnySoftKeyboard/AnySoftKeyboard/tree/main/.claude/skills/create-unit-test",
+ "raw_url": "https://raw.githubusercontent.com/AnySoftKeyboard/AnySoftKeyboard/main/.claude/skills/create-unit-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "mobile"
+}

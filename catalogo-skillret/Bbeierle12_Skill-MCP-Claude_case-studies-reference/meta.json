@@ -1,0 +1,15 @@
+{
+ "id": "d7c3dc05-9b29-4ed6-81e1-a365f34a1889",
+ "name": "case-studies-reference",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/case-studies-reference",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/case-studies-reference",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/case-studies-reference/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "432a9f6e-9e04-4934-889f-fd6ad2b3d435",
+ "name": "worktree",
+ "namespace": "@sgbett/dotfiles-claude/worktree",
+ "author": "sgbett",
+ "license": "mit",
+ "repo": "sgbett/dotfiles-claude",
+ "source_url": "https://github.com/sgbett/dotfiles-claude/tree/master/skills/worktree",
+ "raw_url": "https://raw.githubusercontent.com/sgbett/dotfiles-claude/master/skills/worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c151f5a9-19e2-42bd-86ba-1a9e6bf536e1",
+ "name": "design-postgres-tables",
+ "namespace": "@timescale/pg-aiguide/design-postgres-tables",
+ "author": "timescale",
+ "license": "apache-2.0",
+ "repo": "timescale/pg-aiguide",
+ "source_url": "https://github.com/timescale/pg-aiguide/tree/main/skills/design-postgres-tables",
+ "raw_url": "https://raw.githubusercontent.com/timescale/pg-aiguide/main/skills/design-postgres-tables/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

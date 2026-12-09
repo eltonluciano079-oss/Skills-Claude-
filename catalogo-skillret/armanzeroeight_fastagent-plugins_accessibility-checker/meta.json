@@ -1,0 +1,15 @@
+{
+ "id": "b12c4993-5ac2-48ae-a0c6-020ac689c6a8",
+ "name": "accessibility-checker",
+ "namespace": "@armanzeroeight/fastagent-plugins/accessibility-checker",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/frontend-developer/skills/accessibility-checker",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/frontend-developer/skills/accessibility-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

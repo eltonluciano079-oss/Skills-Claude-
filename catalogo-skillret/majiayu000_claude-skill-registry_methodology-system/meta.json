@@ -1,0 +1,15 @@
+{
+ "id": "874859e4-d354-4970-942a-315ec9fed094",
+ "name": "methodology-system",
+ "namespace": "@majiayu000/claude-skill-registry/methodology-system",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/methodology-system",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/methodology-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

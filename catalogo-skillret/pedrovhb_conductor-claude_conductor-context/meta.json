@@ -1,0 +1,15 @@
+{
+ "id": "a7ecc4ee-0084-4cfc-a3bb-a86916acaa06",
+ "name": "conductor-context",
+ "namespace": "@pedrovhb/conductor-claude/conductor-context",
+ "author": "pedrovhb",
+ "license": "apache-2.0",
+ "repo": "pedrovhb/conductor-claude",
+ "source_url": "https://github.com/pedrovhb/conductor-claude/tree/main/skills/conductor-context",
+ "raw_url": "https://raw.githubusercontent.com/pedrovhb/conductor-claude/main/skills/conductor-context/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

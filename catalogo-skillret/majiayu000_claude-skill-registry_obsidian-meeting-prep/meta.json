@@ -1,0 +1,15 @@
+{
+ "id": "051e529a-0181-4bc0-aba4-4a6cd4e41b03",
+ "name": "obsidian-meeting-prep",
+ "namespace": "@majiayu000/claude-skill-registry/obsidian-meeting-prep",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/obsidian-meeting-prep",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/obsidian-meeting-prep/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

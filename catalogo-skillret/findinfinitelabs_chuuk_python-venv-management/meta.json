@@ -1,0 +1,15 @@
+{
+ "id": "12b867c9-4f00-4b99-a588-e4600013227b",
+ "name": "python-venv-management",
+ "namespace": "@findinfinitelabs/chuuk/python-venv-management",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/python-venv-management",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/python-venv-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

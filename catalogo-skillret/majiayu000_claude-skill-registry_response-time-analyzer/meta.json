@@ -1,0 +1,15 @@
+{
+ "id": "43df02cc-3a84-4cc6-a5f4-8f8724560cda",
+ "name": "response-time-analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/response-time-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/response-time-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/response-time-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

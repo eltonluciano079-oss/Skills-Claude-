@@ -1,0 +1,15 @@
+{
+ "id": "03c481cb-5a15-47db-be15-e207acfc56d5",
+ "name": "yaml-config-helper",
+ "namespace": "@jackspace/ClaudeSkillz/yaml-config-helper",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/yaml-config-helper",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/yaml-config-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

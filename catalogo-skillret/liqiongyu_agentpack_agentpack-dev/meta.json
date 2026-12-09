@@ -1,0 +1,15 @@
+{
+ "id": "9aeeab26-b113-4f4f-8484-7ef41c6d3db7",
+ "name": "agentpack-dev",
+ "namespace": "@liqiongyu/agentpack/agentpack-dev",
+ "author": "liqiongyu",
+ "license": "mit",
+ "repo": "liqiongyu/agentpack",
+ "source_url": "https://github.com/liqiongyu/agentpack/tree/main/.codex/skills/agentpack-dev",
+ "raw_url": "https://raw.githubusercontent.com/liqiongyu/agentpack/main/.codex/skills/agentpack-dev/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

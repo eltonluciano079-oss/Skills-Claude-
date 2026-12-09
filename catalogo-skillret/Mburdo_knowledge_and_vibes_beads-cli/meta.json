@@ -1,0 +1,15 @@
+{
+ "id": "5df40729-a679-49bc-a7a4-3d4a3e34465b",
+ "name": "beads-cli",
+ "namespace": "@Mburdo/knowledge_and_vibes/beads-cli",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/beads-cli",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/beads-cli/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bcd1aa67-9b33-4ff6-820b-bfbba04be3e0",
+ "name": "mbt-wasip1-tools",
+ "namespace": "@moonbit-community/wasip1/mbt-wasip1-tools",
+ "author": "moonbit-community",
+ "license": "apache-2.0",
+ "repo": "moonbit-community/wasip1",
+ "source_url": "https://github.com/moonbit-community/wasip1/tree/main/skills/mbt-wasip1-tools",
+ "raw_url": "https://raw.githubusercontent.com/moonbit-community/wasip1/main/skills/mbt-wasip1-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

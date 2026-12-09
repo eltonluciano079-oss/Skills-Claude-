@@ -1,0 +1,15 @@
+{
+ "id": "67bbac3f-6a24-4ee0-8c8e-2dff7e16b764",
+ "name": "vscode-theme",
+ "namespace": "@jugyo/vscode-theme-skill/vscode-theme",
+ "author": "jugyo",
+ "license": "mit",
+ "repo": "jugyo/vscode-theme-skill",
+ "source_url": "https://github.com/jugyo/vscode-theme-skill/tree/main/skills/vscode-theme",
+ "raw_url": "https://raw.githubusercontent.com/jugyo/vscode-theme-skill/main/skills/vscode-theme/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

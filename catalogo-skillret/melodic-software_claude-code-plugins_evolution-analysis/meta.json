@@ -1,0 +1,15 @@
+{
+ "id": "369975bb-e11d-49bb-8217-4f600cf7a739",
+ "name": "evolution-analysis",
+ "namespace": "@melodic-software/claude-code-plugins/evolution-analysis",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/wardley-mapping/skills/evolution-analysis",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/wardley-mapping/skills/evolution-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

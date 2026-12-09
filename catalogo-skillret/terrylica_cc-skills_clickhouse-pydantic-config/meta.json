@@ -1,0 +1,15 @@
+{
+ "id": "fcc93dba-bdcd-4152-9779-73f0751da554",
+ "name": "clickhouse-pydantic-config",
+ "namespace": "@terrylica/cc-skills/clickhouse-pydantic-config",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/devops-tools/skills/clickhouse-pydantic-config",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/devops-tools/skills/clickhouse-pydantic-config/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

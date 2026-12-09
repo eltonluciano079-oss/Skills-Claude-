@@ -1,0 +1,15 @@
+{
+ "id": "5945c742-f579-45e2-a121-fd44ddec7deb",
+ "name": "frontend-security",
+ "namespace": "@schalkneethling/webdev-agent-skills/frontend-security",
+ "author": "schalkneethling",
+ "license": "mit",
+ "repo": "schalkneethling/webdev-agent-skills",
+ "source_url": "https://github.com/schalkneethling/webdev-agent-skills/tree/main/frontend-security",
+ "raw_url": "https://raw.githubusercontent.com/schalkneethling/webdev-agent-skills/main/frontend-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

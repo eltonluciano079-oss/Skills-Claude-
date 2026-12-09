@@ -1,0 +1,15 @@
+{
+ "id": "c00a2add-4a75-4b97-8f48-ba848f86ae0d",
+ "name": "mcp-gateway",
+ "namespace": "@majiayu000/litellm-rs/mcp-gateway",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/litellm-rs",
+ "source_url": "https://github.com/majiayu000/litellm-rs/tree/main/.claude/skills/mcp-gateway",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/litellm-rs/main/.claude/skills/mcp-gateway/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

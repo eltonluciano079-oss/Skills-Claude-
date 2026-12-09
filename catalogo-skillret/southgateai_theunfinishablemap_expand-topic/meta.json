@@ -1,0 +1,15 @@
+{
+ "id": "226b9a53-6397-4abb-9ac0-6e1805ba588b",
+ "name": "expand-topic",
+ "namespace": "@southgateai/theunfinishablemap/expand-topic",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/expand-topic",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/expand-topic/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

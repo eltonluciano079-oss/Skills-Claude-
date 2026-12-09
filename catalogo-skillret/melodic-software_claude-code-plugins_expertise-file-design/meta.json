@@ -1,0 +1,15 @@
+{
+ "id": "beed30d5-b9de-4216-b227-471c222cdb90",
+ "name": "expertise-file-design",
+ "namespace": "@melodic-software/claude-code-plugins/expertise-file-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/expertise-file-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/expertise-file-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

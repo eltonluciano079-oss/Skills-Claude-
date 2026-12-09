@@ -1,0 +1,15 @@
+{
+ "id": "22e0f17e-8206-496b-b734-7d178ad5dab2",
+ "name": "git-workflow-mastery",
+ "namespace": "@autohandai/community-skills/git-workflow-mastery",
+ "author": "autohandai",
+ "license": "apache-2.0",
+ "repo": "autohandai/community-skills",
+ "source_url": "https://github.com/autohandai/community-skills/tree/main/git-workflow-mastery",
+ "raw_url": "https://raw.githubusercontent.com/autohandai/community-skills/main/git-workflow-mastery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f0046249-6379-49ab-9aa6-b5d6c4c9af95",
+ "name": "domain-storytelling",
+ "namespace": "@melodic-software/claude-code-plugins/domain-storytelling",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/enterprise-architecture/skills/domain-storytelling",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/enterprise-architecture/skills/domain-storytelling/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

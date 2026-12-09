@@ -1,0 +1,15 @@
+{
+ "id": "63f09127-82c9-407d-a39a-8294a0d9b637",
+ "name": "codex-self-rewriting",
+ "namespace": "@plurigrid/asi/codex-self-rewriting",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/codex-self-rewriting",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/codex-self-rewriting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

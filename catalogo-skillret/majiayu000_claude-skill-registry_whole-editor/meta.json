@@ -1,0 +1,15 @@
+{
+ "id": "d97a2844-03bf-4818-9a6c-9af2b7d09ab7",
+ "name": "whole-editor",
+ "namespace": "@majiayu000/claude-skill-registry/whole-editor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/whole-editor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/whole-editor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

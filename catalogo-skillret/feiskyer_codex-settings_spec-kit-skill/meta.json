@@ -1,0 +1,15 @@
+{
+ "id": "90bc7b9f-8326-45e1-a824-aaa608053af8",
+ "name": "spec-kit-skill",
+ "namespace": "@feiskyer/codex-settings/spec-kit-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/codex-settings",
+ "source_url": "https://github.com/feiskyer/codex-settings/tree/main/skills/spec-kit-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/codex-settings/main/skills/spec-kit-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

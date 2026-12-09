@@ -1,0 +1,15 @@
+{
+ "id": "bea9220d-404c-4201-95c4-5f2809758ec9",
+ "name": "ghe-thread-manager",
+ "namespace": "@Emasoft/ghe-marketplace/ghe-thread-manager",
+ "author": "Emasoft",
+ "license": "mit",
+ "repo": "Emasoft/ghe-marketplace",
+ "source_url": "https://github.com/Emasoft/ghe-marketplace/tree/main/plugins/ghe/skills/ghe-thread-manager",
+ "raw_url": "https://raw.githubusercontent.com/Emasoft/ghe-marketplace/main/plugins/ghe/skills/ghe-thread-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

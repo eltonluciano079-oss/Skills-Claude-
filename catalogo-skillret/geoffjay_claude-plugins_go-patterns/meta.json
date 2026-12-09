@@ -1,0 +1,15 @@
+{
+ "id": "9d3101df-c9c5-4105-9bc2-577033d640f5",
+ "name": "go-patterns",
+ "namespace": "@geoffjay/claude-plugins/go-patterns",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/golang-development/skills/go-patterns",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/golang-development/skills/go-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

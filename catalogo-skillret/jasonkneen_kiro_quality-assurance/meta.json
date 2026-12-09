@@ -1,0 +1,15 @@
+{
+ "id": "bafa1c67-d84f-4bf1-8bba-88596ba692cf",
+ "name": "quality-assurance",
+ "namespace": "@jasonkneen/kiro/quality-assurance",
+ "author": "jasonkneen",
+ "license": "mit",
+ "repo": "jasonkneen/kiro",
+ "source_url": "https://github.com/jasonkneen/kiro/tree/main/skills/quality-assurance",
+ "raw_url": "https://raw.githubusercontent.com/jasonkneen/kiro/main/skills/quality-assurance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

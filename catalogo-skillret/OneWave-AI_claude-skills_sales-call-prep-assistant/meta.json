@@ -1,0 +1,15 @@
+{
+ "id": "f62a2994-7032-40d9-85a9-3095003872ea",
+ "name": "sales-call-prep-assistant",
+ "namespace": "@OneWave-AI/claude-skills/sales-call-prep-assistant",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/sales-call-prep-assistant",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sales-call-prep-assistant/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

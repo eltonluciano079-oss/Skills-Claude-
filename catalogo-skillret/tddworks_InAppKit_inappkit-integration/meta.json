@@ -1,0 +1,15 @@
+{
+ "id": "cfd931f7-113b-4afd-b948-cc4d1b6c69c9",
+ "name": "inappkit-integration",
+ "namespace": "@tddworks/InAppKit/inappkit-integration",
+ "author": "tddworks",
+ "license": "apache-2.0",
+ "repo": "tddworks/InAppKit",
+ "source_url": "https://github.com/tddworks/InAppKit/tree/main/.claude/skills/inappkit-integration",
+ "raw_url": "https://raw.githubusercontent.com/tddworks/InAppKit/main/.claude/skills/inappkit-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

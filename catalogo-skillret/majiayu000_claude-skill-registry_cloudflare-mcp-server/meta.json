@@ -1,0 +1,15 @@
+{
+ "id": "e8316f4c-1bd5-45f2-bc90-840795b06c8d",
+ "name": "cloudflare-mcp-server",
+ "namespace": "@majiayu000/claude-skill-registry/cloudflare-mcp-server",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cloudflare-mcp-server",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cloudflare-mcp-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "ai_agents"
+}

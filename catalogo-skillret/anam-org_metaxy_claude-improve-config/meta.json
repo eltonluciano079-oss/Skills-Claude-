@@ -1,0 +1,15 @@
+{
+ "id": "ac01ff11-b37f-44ef-939f-9c7aaccfdc35",
+ "name": "claude-improve-config",
+ "namespace": "@anam-org/metaxy/claude-improve-config",
+ "author": "anam-org",
+ "license": "apache-2.0",
+ "repo": "anam-org/metaxy",
+ "source_url": "https://github.com/anam-org/metaxy/tree/main/.claude/skills/claude-improve-config",
+ "raw_url": "https://raw.githubusercontent.com/anam-org/metaxy/main/.claude/skills/claude-improve-config/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

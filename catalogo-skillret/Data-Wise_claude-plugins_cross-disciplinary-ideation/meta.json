@@ -1,0 +1,15 @@
+{
+ "id": "dd74818d-bd00-4c6b-9c61-35238fd817fb",
+ "name": "cross-disciplinary-ideation",
+ "namespace": "@Data-Wise/claude-plugins/cross-disciplinary-ideation",
+ "author": "Data-Wise",
+ "license": "mit",
+ "repo": "Data-Wise/claude-plugins",
+ "source_url": "https://github.com/Data-Wise/claude-plugins/tree/main/statistical-research/skills/research/cross-disciplinary-ideation",
+ "raw_url": "https://raw.githubusercontent.com/Data-Wise/claude-plugins/main/statistical-research/skills/research/cross-disciplinary-ideation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

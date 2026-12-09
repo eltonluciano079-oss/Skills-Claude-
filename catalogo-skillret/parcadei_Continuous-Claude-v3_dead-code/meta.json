@@ -1,0 +1,15 @@
+{
+ "id": "72ade211-032f-464d-a208-9fcfaee05855",
+ "name": "dead-code",
+ "namespace": "@parcadei/Continuous-Claude-v3/dead-code",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/dead-code",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/dead-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

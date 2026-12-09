@@ -1,0 +1,15 @@
+{
+ "id": "5a2d6e59-ef93-4776-bb98-2172f4e732e2",
+ "name": "doc-consistency-checker",
+ "namespace": "@majiayu000/claude-skill-registry/doc-consistency-checker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/doc-consistency-checker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/doc-consistency-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

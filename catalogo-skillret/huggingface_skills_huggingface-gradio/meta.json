@@ -1,0 +1,15 @@
+{
+ "id": "6c976dcf-1037-4d6d-9144-9cca0b1dd762",
+ "name": "gradio",
+ "namespace": "@huggingface/skills/huggingface-gradio",
+ "author": "huggingface",
+ "license": "apache-2.0",
+ "repo": "huggingface/skills",
+ "source_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-gradio",
+ "raw_url": "https://raw.githubusercontent.com/huggingface/skills/main/skills/huggingface-gradio/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

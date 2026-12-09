@@ -1,0 +1,15 @@
+{
+ "id": "3bee7584-a507-4489-852e-4bc9c15300c5",
+ "name": "gptq",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/gptq",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/10-optimization/gptq",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/10-optimization/gptq/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

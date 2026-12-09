@@ -1,0 +1,15 @@
+{
+ "id": "c16d199c-e5e2-4b98-a417-058c61b25771",
+ "name": "backend-design-review",
+ "namespace": "@majiayu000/claude-skill-registry/backend-design-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/backend-design-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/backend-design-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

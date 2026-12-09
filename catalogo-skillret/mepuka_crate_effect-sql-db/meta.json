@@ -1,0 +1,15 @@
+{
+ "id": "0e87e10e-a95f-499b-a60f-443d4bbaa73c",
+ "name": "effect-sql-db",
+ "namespace": "@mepuka/crate/effect-sql-db",
+ "author": "mepuka",
+ "license": "mit",
+ "repo": "mepuka/crate",
+ "source_url": "https://github.com/mepuka/crate/tree/adjunct_new/.claude/skills/effect-sql-db",
+ "raw_url": "https://raw.githubusercontent.com/mepuka/crate/adjunct_new/.claude/skills/effect-sql-db/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

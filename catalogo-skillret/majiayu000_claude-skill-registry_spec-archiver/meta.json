@@ -1,0 +1,15 @@
+{
+ "id": "4073839e-f308-4025-b262-6f62d9eae315",
+ "name": "spec-archiver",
+ "namespace": "@majiayu000/claude-skill-registry/spec-archiver",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/spec-archiver",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/spec-archiver/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "deploy",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

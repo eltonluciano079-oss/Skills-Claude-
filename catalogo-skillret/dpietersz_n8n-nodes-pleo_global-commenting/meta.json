@@ -1,0 +1,15 @@
+{
+ "id": "12eec7db-272b-46b6-95e6-c20e23510592",
+ "name": "Global Commenting",
+ "namespace": "@dpietersz/n8n-nodes-pleo/global-commenting",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/global-commenting",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/global-commenting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

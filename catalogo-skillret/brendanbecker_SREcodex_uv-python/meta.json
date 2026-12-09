@@ -1,0 +1,15 @@
+{
+ "id": "42929ef2-7900-46d0-8760-f6d594b77082",
+ "name": "UV Python Workflow",
+ "namespace": "@brendanbecker/SREcodex/uv-python",
+ "author": "brendanbecker",
+ "license": "mit",
+ "repo": "brendanbecker/SREcodex",
+ "source_url": "https://github.com/brendanbecker/SREcodex/tree/master/skills/uv-python",
+ "raw_url": "https://raw.githubusercontent.com/brendanbecker/SREcodex/master/skills/uv-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

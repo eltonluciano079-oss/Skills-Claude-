@@ -1,0 +1,15 @@
+{
+ "id": "7e25a71e-337c-4ca5-8b9f-b393981a2ac8",
+ "name": "weathercli",
+ "namespace": "@clawdbot/skills/weathercli",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/pjtf93/weathercli",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/pjtf93/weathercli/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

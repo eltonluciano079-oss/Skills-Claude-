@@ -1,0 +1,15 @@
+{
+ "id": "af4b3af9-70e6-489d-bae5-370f114e29e6",
+ "name": "teach-charter",
+ "namespace": "@hereinthehive/gotrino-inclusion/teach-charter",
+ "author": "hereinthehive",
+ "license": "mit",
+ "repo": "hereinthehive/gotrino-inclusion",
+ "source_url": "https://github.com/hereinthehive/gotrino-inclusion/tree/main/skills/teach-charter",
+ "raw_url": "https://raw.githubusercontent.com/hereinthehive/gotrino-inclusion/main/skills/teach-charter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

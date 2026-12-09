@@ -1,0 +1,15 @@
+{
+ "id": "e66e7235-123f-48eb-889d-470756880a5d",
+ "name": "dotnet-devops",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-devops",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/skills/dotnet-devops",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/skills/dotnet-devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

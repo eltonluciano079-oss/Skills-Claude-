@@ -1,0 +1,15 @@
+{
+ "id": "46f73690-28c2-449c-b4dd-d6d81185d2d8",
+ "name": "process-management",
+ "namespace": "@ShunsukeHayashi/miyabi-mcp-bundle/process-management",
+ "author": "ShunsukeHayashi",
+ "license": "mit",
+ "repo": "ShunsukeHayashi/miyabi-mcp-bundle",
+ "source_url": "https://github.com/ShunsukeHayashi/miyabi-mcp-bundle/tree/main/.claude/skills/process-management",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/miyabi-mcp-bundle/main/.claude/skills/process-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "09c4f580-b0be-444c-ac7a-2f099cd23b61",
+ "name": "integration-e2e-testing",
+ "namespace": "@shinpr/agentic-code/integration-e2e-testing",
+ "author": "shinpr",
+ "license": "mit",
+ "repo": "shinpr/agentic-code",
+ "source_url": "https://github.com/shinpr/agentic-code/tree/main/.agents/skills/integration-e2e-testing",
+ "raw_url": "https://raw.githubusercontent.com/shinpr/agentic-code/main/.agents/skills/integration-e2e-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "042a79ee-9e40-4b9a-ab25-b59fd0a32503",
+ "name": "generate-pr-description",
+ "namespace": "@yulolimum/cccp/generate-pr-description",
+ "author": "yulolimum",
+ "license": "mit",
+ "repo": "yulolimum/cccp",
+ "source_url": "https://github.com/yulolimum/cccp/tree/master/.claude/skills/generate-pr-description",
+ "raw_url": "https://raw.githubusercontent.com/yulolimum/cccp/master/.claude/skills/generate-pr-description/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

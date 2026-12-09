@@ -1,0 +1,15 @@
+{
+ "id": "138214b6-1eff-4d91-8003-29c7f8c3f21f",
+ "name": "content-saver",
+ "namespace": "@costiash/CognivAgent/content-saver",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/app/agent/resources/.claude/skills/content-saver",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/app/agent/resources/.claude/skills/content-saver/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

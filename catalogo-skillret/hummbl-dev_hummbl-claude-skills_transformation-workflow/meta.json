@@ -1,0 +1,15 @@
+{
+ "id": "ca37acfc-a20a-4039-b18f-f413e89f7555",
+ "name": "transformation-workflow",
+ "namespace": "@hummbl-dev/hummbl-claude-skills/transformation-workflow",
+ "author": "hummbl-dev",
+ "license": "mit",
+ "repo": "hummbl-dev/hummbl-claude-skills",
+ "source_url": "https://github.com/hummbl-dev/hummbl-claude-skills/tree/main/transformation-workflow",
+ "raw_url": "https://raw.githubusercontent.com/hummbl-dev/hummbl-claude-skills/main/transformation-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

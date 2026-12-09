@@ -1,0 +1,15 @@
+{
+ "id": "7dccb549-6dd4-477e-91be-3f09cde47ad3",
+ "name": "aidb-architecture",
+ "namespace": "@ai-debugger-inc/aidb/aidb-architecture",
+ "author": "ai-debugger-inc",
+ "license": "apache-2.0",
+ "repo": "ai-debugger-inc/aidb",
+ "source_url": "https://github.com/ai-debugger-inc/aidb/tree/main/.claude/skills/aidb-architecture",
+ "raw_url": "https://raw.githubusercontent.com/ai-debugger-inc/aidb/main/.claude/skills/aidb-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

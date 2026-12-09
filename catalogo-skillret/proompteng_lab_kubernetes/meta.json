@@ -1,0 +1,15 @@
+{
+ "id": "aebeb6c4-ee3a-4c53-b32c-1d33752e66cf",
+ "name": "kubernetes",
+ "namespace": "@proompteng/lab/kubernetes",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/kubernetes",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/kubernetes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

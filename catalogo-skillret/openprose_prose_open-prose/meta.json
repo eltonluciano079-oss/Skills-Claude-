@@ -1,0 +1,15 @@
+{
+ "id": "8c7de50e-8d10-41ed-930f-fc83a45a197e",
+ "name": "open-prose",
+ "namespace": "@openprose/prose/open-prose",
+ "author": "openprose",
+ "license": "mit",
+ "repo": "openprose/prose",
+ "source_url": "https://github.com/openprose/prose/tree/main/skills/open-prose",
+ "raw_url": "https://raw.githubusercontent.com/openprose/prose/main/skills/open-prose/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

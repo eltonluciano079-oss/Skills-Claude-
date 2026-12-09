@@ -1,0 +1,15 @@
+{
+ "id": "f6d4df43-f937-4170-bacd-6218f5a0f941",
+ "name": "lunar-landers-expert",
+ "namespace": "@Official-MoonDao/LORS/lunar-landers",
+ "author": "Official-MoonDao",
+ "license": "mit",
+ "repo": "Official-MoonDao/LORS",
+ "source_url": "https://github.com/Official-MoonDao/LORS/tree/main/skills/lunar-landers",
+ "raw_url": "https://raw.githubusercontent.com/Official-MoonDao/LORS/main/skills/lunar-landers/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

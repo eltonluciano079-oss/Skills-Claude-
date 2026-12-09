@@ -1,0 +1,15 @@
+{
+ "id": "bcc5054d-ba4d-423c-a6f7-f1410d434888",
+ "name": "tmux",
+ "namespace": "@plurigrid/asi/tmux",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/tmux",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/tmux/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f2d0c0b9-a019-4684-8473-6e619dee6932",
+ "name": "gitlab-custom-api",
+ "namespace": "@majiayu000/claude-skill-registry/gitlab-custom-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/gitlab-custom-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/gitlab-custom-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

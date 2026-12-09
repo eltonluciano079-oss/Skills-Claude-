@@ -1,0 +1,15 @@
+{
+ "id": "5557402d-10d4-4147-8148-e37c87e32e6d",
+ "name": "Scala Development",
+ "namespace": "@channingwalton/dotfiles/scala-developer",
+ "author": "channingwalton",
+ "license": "mit",
+ "repo": "channingwalton/dotfiles",
+ "source_url": "https://github.com/channingwalton/dotfiles/tree/main/.claude/skills/scala-developer",
+ "raw_url": "https://raw.githubusercontent.com/channingwalton/dotfiles/main/.claude/skills/scala-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

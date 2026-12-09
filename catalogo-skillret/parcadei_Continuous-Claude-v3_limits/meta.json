@@ -1,0 +1,15 @@
+{
+ "id": "87f32eb5-4637-46ba-8b71-fe2bd62a90d5",
+ "name": "limits",
+ "namespace": "@parcadei/Continuous-Claude-v3/limits",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/real-analysis/limits",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/real-analysis/limits/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

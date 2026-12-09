@@ -1,0 +1,15 @@
+{
+ "id": "0cbc4163-38d3-4d6f-a1f4-e666c4accafa",
+ "name": "detection-tuner",
+ "namespace": "@refractionPOINT/lc-ai/detection-tuner",
+ "author": "refractionPOINT",
+ "license": "apache-2.0",
+ "repo": "refractionPOINT/lc-ai",
+ "source_url": "https://github.com/refractionPOINT/lc-ai/tree/master/marketplace/plugins/lc-essentials/skills/detection-tuner",
+ "raw_url": "https://raw.githubusercontent.com/refractionPOINT/lc-ai/master/marketplace/plugins/lc-essentials/skills/detection-tuner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "340c3d14-ab5e-49e1-b4f1-4be82139a24d",
+ "name": "implementation-debugging",
+ "namespace": "@dylantarre/animation-principles/implementation-debugging",
+ "author": "dylantarre",
+ "license": "mit",
+ "repo": "dylantarre/animation-principles",
+ "source_url": "https://github.com/dylantarre/animation-principles/tree/main/skills/12-by-problem-type/implementation-debugging",
+ "raw_url": "https://raw.githubusercontent.com/dylantarre/animation-principles/main/skills/12-by-problem-type/implementation-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

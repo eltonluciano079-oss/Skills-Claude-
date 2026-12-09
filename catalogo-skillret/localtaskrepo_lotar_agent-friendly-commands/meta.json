@@ -1,0 +1,15 @@
+{
+ "id": "a4e832e4-72e7-4c61-a628-51d03bb718bb",
+ "name": "agent-friendly-commands",
+ "namespace": "@localtaskrepo/lotar/agent-friendly-commands",
+ "author": "localtaskrepo",
+ "license": "mit",
+ "repo": "localtaskrepo/lotar",
+ "source_url": "https://github.com/localtaskrepo/lotar/tree/main/.github/skills/agent-friendly-commands",
+ "raw_url": "https://raw.githubusercontent.com/localtaskrepo/lotar/main/.github/skills/agent-friendly-commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

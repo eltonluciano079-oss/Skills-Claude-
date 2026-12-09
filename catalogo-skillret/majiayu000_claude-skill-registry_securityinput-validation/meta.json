@@ -1,0 +1,15 @@
+{
+ "id": "20226b72-ebf4-4e7a-85dc-d312814ef1e6",
+ "name": "security/input-validation",
+ "namespace": "@majiayu000/claude-skill-registry/securityinput-validation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/securityinput-validation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/securityinput-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

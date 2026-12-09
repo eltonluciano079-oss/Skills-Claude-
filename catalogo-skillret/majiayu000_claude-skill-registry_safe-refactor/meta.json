@@ -1,0 +1,15 @@
+{
+ "id": "4571ba15-0ef9-4f11-8bcb-eb0c93772238",
+ "name": "safe-refactor",
+ "namespace": "@majiayu000/claude-skill-registry/safe-refactor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/safe-refactor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/safe-refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

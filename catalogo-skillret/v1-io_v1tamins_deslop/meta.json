@@ -1,0 +1,15 @@
+{
+ "id": "a9454e84-eee8-46d0-81c7-a7b3c097f75d",
+ "name": "deslop",
+ "namespace": "@v1-io/v1tamins/deslop",
+ "author": "v1-io",
+ "license": "mit",
+ "repo": "v1-io/v1tamins",
+ "source_url": "https://github.com/v1-io/v1tamins/tree/main/claude/skills/deslop",
+ "raw_url": "https://raw.githubusercontent.com/v1-io/v1tamins/main/claude/skills/deslop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

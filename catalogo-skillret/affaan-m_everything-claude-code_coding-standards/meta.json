@@ -1,0 +1,15 @@
+{
+ "id": "aa36e274-6d81-48ac-a0d3-a2800c2af4d4",
+ "name": "coding-standards",
+ "namespace": "@affaan-m/everything-claude-code/coding-standards",
+ "author": "affaan-m",
+ "license": "mit",
+ "repo": "affaan-m/everything-claude-code",
+ "source_url": "https://github.com/affaan-m/everything-claude-code/tree/main/skills/coding-standards",
+ "raw_url": "https://raw.githubusercontent.com/affaan-m/everything-claude-code/main/skills/coding-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

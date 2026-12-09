@@ -1,0 +1,15 @@
+{
+ "id": "5d9229e6-b1c9-4b3a-bb2d-435591f0bd16",
+ "name": "tilt-logs",
+ "namespace": "@0xBigBoss/tilt-logs/tilt-logs",
+ "author": "0xBigBoss",
+ "license": "mit",
+ "repo": "0xBigBoss/tilt-logs",
+ "source_url": "https://github.com/0xBigBoss/tilt-logs/tree/main/skills/tilt-logs",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/tilt-logs/main/skills/tilt-logs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

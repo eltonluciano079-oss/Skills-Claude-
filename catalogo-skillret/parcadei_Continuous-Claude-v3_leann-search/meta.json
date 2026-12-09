@@ -1,0 +1,15 @@
+{
+ "id": "ecee796a-b8b5-45d1-8d98-7bd4c2716fc6",
+ "name": "leann-search",
+ "namespace": "@parcadei/Continuous-Claude-v3/leann-search",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/archive/leann-search",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/archive/leann-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

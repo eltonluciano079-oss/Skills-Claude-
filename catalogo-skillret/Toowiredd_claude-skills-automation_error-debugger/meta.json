@@ -1,0 +1,15 @@
+{
+ "id": "2f7f440b-af6e-4c86-879c-6b952ddebcc4",
+ "name": "error-debugger",
+ "namespace": "@Toowiredd/claude-skills-automation/error-debugger",
+ "author": "Toowiredd",
+ "license": "mit",
+ "repo": "Toowiredd/claude-skills-automation",
+ "source_url": "https://github.com/Toowiredd/claude-skills-automation/tree/master/skills/error-debugger",
+ "raw_url": "https://raw.githubusercontent.com/Toowiredd/claude-skills-automation/master/skills/error-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

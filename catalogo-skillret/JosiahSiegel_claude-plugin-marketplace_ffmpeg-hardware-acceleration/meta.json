@@ -1,0 +1,15 @@
+{
+ "id": "707498c0-6f71-4142-b02b-debf1668fbd4",
+ "name": "ffmpeg-hardware-acceleration",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/ffmpeg-hardware-acceleration",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/ffmpeg-master/skills/ffmpeg-hardware-acceleration",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/ffmpeg-master/skills/ffmpeg-hardware-acceleration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

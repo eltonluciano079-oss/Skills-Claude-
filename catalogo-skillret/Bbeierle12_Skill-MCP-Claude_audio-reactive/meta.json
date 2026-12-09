@@ -1,0 +1,15 @@
+{
+ "id": "94bd367f-3852-4b50-a429-dc7ac6f454a1",
+ "name": "audio-reactive",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/audio-reactive",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/audio-reactive",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/audio-reactive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

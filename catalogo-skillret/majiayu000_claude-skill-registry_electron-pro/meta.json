@@ -1,0 +1,15 @@
+{
+ "id": "65fc86db-8a6f-423d-9c55-67e185f5e740",
+ "name": "electron-pro",
+ "namespace": "@majiayu000/claude-skill-registry/electron-pro",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/electron-pro",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/electron-pro/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4fe76d6f-e599-49fa-bd37-5e52be6b68f8",
+ "name": "meta-library-dev",
+ "namespace": "@majiayu000/claude-skill-registry/meta-library-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/meta-library-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/meta-library-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

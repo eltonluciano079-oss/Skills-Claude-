@@ -1,0 +1,15 @@
+{
+ "id": "df0ba78e-2733-4a21-aaf6-72af93470b64",
+ "name": "interface-builder-validator",
+ "namespace": "@paleoterra/PaleoRose/interface-builder-validator",
+ "author": "paleoterra",
+ "license": "mit",
+ "repo": "paleoterra/PaleoRose",
+ "source_url": "https://github.com/paleoterra/PaleoRose/tree/main/.claude/skills/interface-builder-validator",
+ "raw_url": "https://raw.githubusercontent.com/paleoterra/PaleoRose/main/.claude/skills/interface-builder-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

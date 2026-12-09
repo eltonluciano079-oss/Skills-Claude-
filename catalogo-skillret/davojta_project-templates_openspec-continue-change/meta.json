@@ -1,0 +1,15 @@
+{
+ "id": "2c9e9bdb-1ebd-4826-a193-82c818db1479",
+ "name": "openspec-continue-change",
+ "namespace": "@davojta/project-templates/openspec-continue-change",
+ "author": "davojta",
+ "license": "mit",
+ "repo": "davojta/project-templates",
+ "source_url": "https://github.com/davojta/project-templates/tree/main/bun-api-fe-review-geojson/.claude/skills/openspec-continue-change",
+ "raw_url": "https://raw.githubusercontent.com/davojta/project-templates/main/bun-api-fe-review-geojson/.claude/skills/openspec-continue-change/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

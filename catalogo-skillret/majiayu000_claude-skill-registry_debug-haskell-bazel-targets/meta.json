@@ -1,0 +1,15 @@
+{
+ "id": "a26dd9cf-5a46-4146-b41e-1e2c8634add4",
+ "name": "debug-haskell-bazel-targets",
+ "namespace": "@majiayu000/claude-skill-registry/debug-haskell-bazel-targets",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/debug-haskell-bazel-targets",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/debug-haskell-bazel-targets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

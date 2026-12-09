@@ -1,0 +1,15 @@
+{
+ "id": "80ff63d7-0851-4b7e-9ed5-1bfe6d3555b8",
+ "name": "fin",
+ "namespace": "@tkersey/dotfiles/fin",
+ "author": "tkersey",
+ "license": "mit",
+ "repo": "tkersey/dotfiles",
+ "source_url": "https://github.com/tkersey/dotfiles/tree/main/codex/skills/fin",
+ "raw_url": "https://raw.githubusercontent.com/tkersey/dotfiles/main/codex/skills/fin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

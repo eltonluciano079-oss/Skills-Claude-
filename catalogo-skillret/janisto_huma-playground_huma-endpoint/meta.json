@@ -1,0 +1,15 @@
+{
+ "id": "34c7b53d-5f77-40cd-a636-029ca0a82492",
+ "name": "huma-endpoint",
+ "namespace": "@janisto/huma-playground/huma-endpoint",
+ "author": "janisto",
+ "license": "mit",
+ "repo": "janisto/huma-playground",
+ "source_url": "https://github.com/janisto/huma-playground/tree/main/.github/skills/huma-endpoint",
+ "raw_url": "https://raw.githubusercontent.com/janisto/huma-playground/main/.github/skills/huma-endpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

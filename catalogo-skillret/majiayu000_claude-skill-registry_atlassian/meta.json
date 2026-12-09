@@ -1,0 +1,15 @@
+{
+ "id": "6de169d7-d3ca-4a2b-9061-26b231fff235",
+ "name": "atlassian",
+ "namespace": "@majiayu000/claude-skill-registry/atlassian",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/atlassian",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/atlassian/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

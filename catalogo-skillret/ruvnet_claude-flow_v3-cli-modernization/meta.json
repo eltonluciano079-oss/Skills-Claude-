@@ -1,0 +1,15 @@
+{
+ "id": "d8c72649-5e93-4ca4-a9dc-ba233145b27e",
+ "name": "V3 CLI Modernization",
+ "namespace": "@ruvnet/claude-flow/v3-cli-modernization",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/cli/.claude/skills/v3-cli-modernization",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/cli/.claude/skills/v3-cli-modernization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

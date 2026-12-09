@@ -1,0 +1,15 @@
+{
+ "id": "f2e24305-5b56-4bc4-9fe6-4ac34086c2cd",
+ "name": "documentation-site-setup",
+ "namespace": "@aj-geddes/useful-ai-prompts/documentation-site-setup",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/documentation-site-setup",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/documentation-site-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

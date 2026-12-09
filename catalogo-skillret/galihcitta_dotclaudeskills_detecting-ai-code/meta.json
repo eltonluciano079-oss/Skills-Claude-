@@ -1,0 +1,15 @@
+{
+ "id": "1dcf901c-fe7d-494c-848d-2c6a33753c3b",
+ "name": "detecting-ai-code",
+ "namespace": "@galihcitta/dotclaudeskills/detecting-ai-code",
+ "author": "galihcitta",
+ "license": "mit",
+ "repo": "galihcitta/dotclaudeskills",
+ "source_url": "https://github.com/galihcitta/dotclaudeskills/tree/main/skills/detecting-ai-code",
+ "raw_url": "https://raw.githubusercontent.com/galihcitta/dotclaudeskills/main/skills/detecting-ai-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

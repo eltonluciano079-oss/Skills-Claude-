@@ -1,0 +1,15 @@
+{
+ "id": "f433dffa-1fe3-4884-91e8-b2d69e20bc96",
+ "name": "Deployment Strategies",
+ "namespace": "@cyperx84/claude-code-plugin-examples/deployment-strategies",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/03-advanced/devops-plugin/skills/deployment-strategies",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/03-advanced/devops-plugin/skills/deployment-strategies/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

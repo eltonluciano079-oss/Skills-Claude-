@@ -1,0 +1,15 @@
+{
+ "id": "c812c319-c314-4842-bbcb-e8be13a36f09",
+ "name": "story-validator",
+ "namespace": "@matteocervelli/llms/story-validator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/user-story-system/.claude/skills/story-validator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/user-story-system/.claude/skills/story-validator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

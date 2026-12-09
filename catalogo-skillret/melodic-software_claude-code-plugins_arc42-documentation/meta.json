@@ -1,0 +1,15 @@
+{
+ "id": "0121ae11-c478-4ecc-bc14-3a90ebc57b5c",
+ "name": "arc42-documentation",
+ "namespace": "@melodic-software/claude-code-plugins/arc42-documentation",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/documentation-standards/skills/arc42-documentation",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/documentation-standards/skills/arc42-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

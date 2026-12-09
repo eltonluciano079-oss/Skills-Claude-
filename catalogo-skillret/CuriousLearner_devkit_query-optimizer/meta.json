@@ -1,0 +1,15 @@
+{
+ "id": "b070eb19-2eaa-4b4c-b470-708c3aa9f52a",
+ "name": "query-optimizer",
+ "namespace": "@CuriousLearner/devkit/query-optimizer",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/query-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/query-optimizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

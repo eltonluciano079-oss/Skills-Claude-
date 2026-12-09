@@ -1,0 +1,15 @@
+{
+ "id": "a0762c9d-264f-4489-b2b5-978859ec1597",
+ "name": "insightpulse-superset-platform-admin",
+ "namespace": "@jgtolentino/opex/insightpulse-superset-platform-admin",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/.claude/skills/insightpulse-superset-platform-admin",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/.claude/skills/insightpulse-superset-platform-admin/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "212d584f-8bbf-4093-8e16-e1f8af292c62",
+ "name": "lang-cpp-dev",
+ "namespace": "@majiayu000/claude-skill-registry/lang-cpp-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lang-cpp-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lang-cpp-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6863050b-6867-4631-81f0-d5d27a73ef3d",
+ "name": "ux-color-system",
+ "namespace": "@matthewharwood/fantasy-phonics/ux-color-system",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/ux-color-system",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/ux-color-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

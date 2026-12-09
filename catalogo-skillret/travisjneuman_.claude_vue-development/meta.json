@@ -1,0 +1,15 @@
+{
+ "id": "670c73d9-5476-4d2b-b1ba-3d6d4f5579b0",
+ "name": "vue-development",
+ "namespace": "@travisjneuman/.claude/vue-development",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/vue-development",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/vue-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

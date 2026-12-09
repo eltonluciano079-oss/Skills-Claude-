@@ -1,0 +1,15 @@
+{
+ "id": "8232a204-ca86-47c3-8ce8-7afabbbd98dc",
+ "name": "commit-messages",
+ "namespace": "@rockorager/skills/commit-messages",
+ "author": "rockorager",
+ "license": "mit",
+ "repo": "rockorager/skills",
+ "source_url": "https://github.com/rockorager/skills/tree/main/commit-messages",
+ "raw_url": "https://raw.githubusercontent.com/rockorager/skills/main/commit-messages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

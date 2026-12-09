@@ -1,0 +1,15 @@
+{
+ "id": "0bf270e3-44c4-41e8-9406-20cc1944f733",
+ "name": "alex-hormozi-pitch",
+ "namespace": "@danielmiessler/PAIPlugin/alex-hormozi-pitch",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/PAIPlugin",
+ "source_url": "https://github.com/danielmiessler/PAIPlugin/tree/main/skills/alex-hormozi-pitch",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/PAIPlugin/main/skills/alex-hormozi-pitch/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

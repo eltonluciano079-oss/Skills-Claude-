@@ -1,0 +1,15 @@
+{
+ "id": "8c96eeb8-3a40-41b4-ac9c-f0e8c3c7dc74",
+ "name": "gh",
+ "namespace": "@danielscholl/agent-harness/gh",
+ "author": "danielscholl",
+ "license": "mit",
+ "repo": "danielscholl/agent-harness",
+ "source_url": "https://github.com/danielscholl/agent-harness/tree/main/src/_bundled_skills/gh",
+ "raw_url": "https://raw.githubusercontent.com/danielscholl/agent-harness/main/src/_bundled_skills/gh/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d5780c5b-0755-43cf-8de4-153f022ad439",
+ "name": "web-research-documenter",
+ "namespace": "@majiayu000/claude-skill-registry/web-research-documenter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/web-research-documenter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/web-research-documenter/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

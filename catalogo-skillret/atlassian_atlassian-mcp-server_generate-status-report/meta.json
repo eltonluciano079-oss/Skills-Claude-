@@ -1,0 +1,15 @@
+{
+ "id": "0ed49b94-33be-4c38-b4f6-b98c8c662118",
+ "name": "generate-status-report",
+ "namespace": "@atlassian/atlassian-mcp-server/generate-status-report",
+ "author": "atlassian",
+ "license": "apache-2.0",
+ "repo": "atlassian/atlassian-mcp-server",
+ "source_url": "https://github.com/atlassian/atlassian-mcp-server/tree/main/skills/generate-status-report",
+ "raw_url": "https://raw.githubusercontent.com/atlassian/atlassian-mcp-server/main/skills/generate-status-report/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

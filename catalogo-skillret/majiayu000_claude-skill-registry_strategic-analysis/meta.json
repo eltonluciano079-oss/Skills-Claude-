@@ -1,0 +1,15 @@
+{
+ "id": "745a094a-5288-4e19-9fd1-85dced8c146a",
+ "name": "strategic-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/strategic-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/strategic-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/strategic-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

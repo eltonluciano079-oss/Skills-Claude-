@@ -1,0 +1,15 @@
+{
+ "id": "bd63fde7-d612-4592-baf9-ca794e0f008d",
+ "name": "page-and-route",
+ "namespace": "@majiayu000/claude-skill-registry/page-and-route",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/page-and-route",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/page-and-route/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

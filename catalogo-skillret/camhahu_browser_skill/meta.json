@@ -1,0 +1,15 @@
+{
+ "id": "8cb0acd4-6c96-46e9-b67c-f73c201d96a1",
+ "name": "browser",
+ "namespace": "@camhahu/browser/skill",
+ "author": "camhahu",
+ "license": "mit",
+ "repo": "camhahu/browser",
+ "source_url": "https://github.com/camhahu/browser/tree/main/packages/cli/skill",
+ "raw_url": "https://raw.githubusercontent.com/camhahu/browser/main/packages/cli/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

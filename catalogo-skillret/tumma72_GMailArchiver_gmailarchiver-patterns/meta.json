@@ -1,0 +1,15 @@
+{
+ "id": "f9e9a1ba-d036-4f45-b116-8edece151436",
+ "name": "gmailarchiver-patterns",
+ "namespace": "@tumma72/GMailArchiver/gmailarchiver-patterns",
+ "author": "tumma72",
+ "license": "apache-2.0",
+ "repo": "tumma72/GMailArchiver",
+ "source_url": "https://github.com/tumma72/GMailArchiver/tree/main/.claude/skills/gmailarchiver-patterns",
+ "raw_url": "https://raw.githubusercontent.com/tumma72/GMailArchiver/main/.claude/skills/gmailarchiver-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

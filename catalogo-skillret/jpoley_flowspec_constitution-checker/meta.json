@@ -1,0 +1,15 @@
+{
+ "id": "d071dfb0-9214-4604-8142-e8a966bc39f4",
+ "name": "constitution-checker",
+ "namespace": "@jpoley/flowspec/constitution-checker",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/src/flowspec_cli/templates/skills/constitution-checker",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/src/flowspec_cli/templates/skills/constitution-checker/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

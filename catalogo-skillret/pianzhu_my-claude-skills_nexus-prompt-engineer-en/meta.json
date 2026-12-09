@@ -1,0 +1,15 @@
+{
+ "id": "d82539f6-d8b7-488c-9c16-39bf1d495b47",
+ "name": "nexus-prompt-engineer",
+ "namespace": "@pianzhu/my-claude-skills/nexus-prompt-engineer-en",
+ "author": "pianzhu",
+ "license": "apache-2.0",
+ "repo": "pianzhu/my-claude-skills",
+ "source_url": "https://github.com/pianzhu/my-claude-skills/tree/main/nexus-prompt-engineer-en",
+ "raw_url": "https://raw.githubusercontent.com/pianzhu/my-claude-skills/main/nexus-prompt-engineer-en/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

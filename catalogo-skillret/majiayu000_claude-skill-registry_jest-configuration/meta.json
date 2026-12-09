@@ -1,0 +1,15 @@
+{
+ "id": "25aed3c8-8560-41bb-9813-77c141fbeed8",
+ "name": "jest-configuration",
+ "namespace": "@majiayu000/claude-skill-registry/jest-configuration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/jest-configuration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/jest-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

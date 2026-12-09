@@ -1,0 +1,15 @@
+{
+ "id": "6aafa02b-c1fa-4c22-975a-7eb22cac5987",
+ "name": "jj-workspace-experiments",
+ "namespace": "@thoughtpolice/a/jj-workspace-experiments",
+ "author": "thoughtpolice",
+ "license": "apache-2.0",
+ "repo": "thoughtpolice/a",
+ "source_url": "https://github.com/thoughtpolice/a/tree/canon/.claude/skills/jj-workspace-experiments",
+ "raw_url": "https://raw.githubusercontent.com/thoughtpolice/a/canon/.claude/skills/jj-workspace-experiments/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

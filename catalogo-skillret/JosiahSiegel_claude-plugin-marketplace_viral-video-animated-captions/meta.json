@@ -1,0 +1,15 @@
+{
+ "id": "7af7ba4c-63ae-4e4c-8b37-2b150f9a7cc3",
+ "name": "viral-video-animated-captions",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/viral-video-animated-captions",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/ffmpeg-master/skills/viral-video-animated-captions",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/ffmpeg-master/skills/viral-video-animated-captions/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

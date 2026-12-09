@@ -1,0 +1,15 @@
+{
+ "id": "e412cbf9-ed1b-4040-a116-21d6a5eab692",
+ "name": "authentication-authorization-vulnerabilities-ai-code",
+ "namespace": "@harperaa/secure-claude-skills/auth-vulnerabilities",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-awareness/auth-vulnerabilities",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-awareness/auth-vulnerabilities/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

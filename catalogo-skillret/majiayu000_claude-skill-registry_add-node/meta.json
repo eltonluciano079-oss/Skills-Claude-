@@ -1,0 +1,15 @@
+{
+ "id": "3219d366-7bb0-4ab0-9025-7eeb440306bf",
+ "name": "add-node",
+ "namespace": "@majiayu000/claude-skill-registry/add-node",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/add-node",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/add-node/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

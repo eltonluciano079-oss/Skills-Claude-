@@ -1,0 +1,15 @@
+{
+ "id": "ec940f9a-6df1-4df4-872a-76b1d26582ac",
+ "name": "reactive-programming",
+ "namespace": "@aj-geddes/useful-ai-prompts/reactive-programming",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/reactive-programming",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/reactive-programming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

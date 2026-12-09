@@ -1,0 +1,15 @@
+{
+ "id": "0b624b5b-d0c3-48fc-a8a4-38a972f1dc56",
+ "name": "dbt-transformation-patterns",
+ "namespace": "@wshobson/agents/dbt-transformation-patterns",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/data-engineering/skills/dbt-transformation-patterns",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

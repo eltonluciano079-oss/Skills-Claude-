@@ -1,0 +1,15 @@
+{
+ "id": "0491b4ad-5230-4226-83a0-5d02c1fc1e01",
+ "name": "core-api-reference",
+ "namespace": "@majiayu000/claude-skill-registry/core-api-reference",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/core-api-reference",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/core-api-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "database"
+}

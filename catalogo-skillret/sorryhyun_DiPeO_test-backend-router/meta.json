@@ -1,0 +1,15 @@
+{
+ "id": "df2243cd-e3b6-4dcf-9f84-248c5d5626ba",
+ "name": "test-backend-router",
+ "namespace": "@sorryhyun/DiPeO/test-backend-router",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/test-backend-router",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/test-backend-router/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

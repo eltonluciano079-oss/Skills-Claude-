@@ -1,0 +1,15 @@
+{
+ "id": "203c7b19-b954-47cf-9859-709945ec46c9",
+ "name": "equilibrium",
+ "namespace": "@plurigrid/asi/equilibrium",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/equilibrium",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/equilibrium/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

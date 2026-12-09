@@ -1,0 +1,15 @@
+{
+ "id": "4c307b8a-0969-46cc-89de-8e02335f9753",
+ "name": "index-at-creation",
+ "namespace": "@parcadei/Continuous-Claude-v3/index-at-creation",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/index-at-creation",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/index-at-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

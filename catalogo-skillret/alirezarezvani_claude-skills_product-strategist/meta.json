@@ -1,0 +1,15 @@
+{
+ "id": "958b8e7d-5206-479b-9212-066f12e19faa",
+ "name": "product-strategist",
+ "namespace": "@alirezarezvani/claude-skills/product-strategist",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/product-team/product-strategist",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/product-team/product-strategist/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

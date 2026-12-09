@@ -1,0 +1,15 @@
+{
+ "id": "64228ef9-3974-48a8-8135-854ce20df352",
+ "name": "shodan-vuln-scan",
+ "namespace": "@GangGreenTemperTatum/shodan-mcp-server/shodan-vuln-scan",
+ "author": "GangGreenTemperTatum",
+ "license": "apache-2.0",
+ "repo": "GangGreenTemperTatum/shodan-mcp-server",
+ "source_url": "https://github.com/GangGreenTemperTatum/shodan-mcp-server/tree/main/skills/shodan-vuln-scan",
+ "raw_url": "https://raw.githubusercontent.com/GangGreenTemperTatum/shodan-mcp-server/main/skills/shodan-vuln-scan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b8c59458-0dc5-45c9-b748-b5e088389e7f",
+ "name": "git-workflow",
+ "namespace": "@wonjangcloud9/claude-tree/git-workflow",
+ "author": "wonjangcloud9",
+ "license": "mit",
+ "repo": "wonjangcloud9/claude-tree",
+ "source_url": "https://github.com/wonjangcloud9/claude-tree/tree/develop/.claude/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/wonjangcloud9/claude-tree/develop/.claude/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

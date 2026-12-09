@@ -1,0 +1,15 @@
+{
+ "id": "b9facc89-417f-42e8-96c0-0d06db40c970",
+ "name": "full_auth",
+ "namespace": "@CheekyCodexConjurer/aera-chart-engine/full_auth",
+ "author": "CheekyCodexConjurer",
+ "license": "mit",
+ "repo": "CheekyCodexConjurer/aera-chart-engine",
+ "source_url": "https://github.com/CheekyCodexConjurer/aera-chart-engine/tree/main/.codex/skills/full_auth",
+ "raw_url": "https://raw.githubusercontent.com/CheekyCodexConjurer/aera-chart-engine/main/.codex/skills/full_auth/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

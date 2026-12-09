@@ -1,0 +1,15 @@
+{
+ "id": "15184a3d-b601-450e-9234-063d218ec73f",
+ "name": "fetch-stores",
+ "namespace": "@majiayu000/claude-skill-registry/fetch-stores",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/fetch-stores",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/fetch-stores/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9c2add52-ef19-4962-ba83-1756341f1410",
+ "name": "thinking-red-team",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-red-team",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-red-team",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-red-team/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4e4ca918-ab91-443c-b531-5d47fe1db105",
+ "name": "bazinga-db-workflow",
+ "namespace": "@mehdic/bazinga/bazinga-db-workflow",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/bazinga-db-workflow",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/bazinga-db-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

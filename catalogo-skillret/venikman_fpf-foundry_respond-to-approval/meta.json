@@ -1,0 +1,15 @@
+{
+ "id": "67ea5261-dca4-4e6b-9c73-bf544ea190b3",
+ "name": "workflow/respond-to-approval",
+ "namespace": "@venikman/fpf-foundry/respond-to-approval",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/design/skills/workflow/respond-to-approval",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/design/skills/workflow/respond-to-approval/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

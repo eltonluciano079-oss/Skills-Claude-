@@ -1,0 +1,15 @@
+{
+ "id": "2ba5a443-7188-457f-9d80-0498f93cc68d",
+ "name": "chrome-extension-development",
+ "namespace": "@SecurityRonin/ronin-marketplace/chrome-extension-development",
+ "author": "SecurityRonin",
+ "license": "mit",
+ "repo": "SecurityRonin/ronin-marketplace",
+ "source_url": "https://github.com/SecurityRonin/ronin-marketplace/tree/main/plugins/development-skills/skills/chrome-extension-development",
+ "raw_url": "https://raw.githubusercontent.com/SecurityRonin/ronin-marketplace/main/plugins/development-skills/skills/chrome-extension-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

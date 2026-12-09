@@ -1,0 +1,15 @@
+{
+ "id": "f4c77871-50c8-45a6-a055-96bb238be152",
+ "name": "user-persona-creation",
+ "namespace": "@aj-geddes/useful-ai-prompts/user-persona-creation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/user-persona-creation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/user-persona-creation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

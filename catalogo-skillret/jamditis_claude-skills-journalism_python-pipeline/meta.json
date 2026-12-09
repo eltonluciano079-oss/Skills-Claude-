@@ -1,0 +1,15 @@
+{
+ "id": "3674562d-d07c-471e-985d-4917f1ed351d",
+ "name": "python-pipeline",
+ "namespace": "@jamditis/claude-skills-journalism/python-pipeline",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/python-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/python-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

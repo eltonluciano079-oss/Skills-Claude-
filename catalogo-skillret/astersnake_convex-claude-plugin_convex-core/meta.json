@@ -1,0 +1,15 @@
+{
+ "id": "8ecbf348-0096-4384-b3e1-eb61304e16a8",
+ "name": "convex-core",
+ "namespace": "@astersnake/convex-claude-plugin/convex-core",
+ "author": "astersnake",
+ "license": "mit",
+ "repo": "astersnake/convex-claude-plugin",
+ "source_url": "https://github.com/astersnake/convex-claude-plugin/tree/main/skills/convex-core",
+ "raw_url": "https://raw.githubusercontent.com/astersnake/convex-claude-plugin/main/skills/convex-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

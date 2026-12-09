@@ -1,0 +1,15 @@
+{
+ "id": "d9070d4d-82d4-4e13-83a6-099e61f26f77",
+ "name": "python-development-python-scaffold",
+ "namespace": "@rmyndharis/antigravity-skills/python-development-python-scaffold",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/python-development-python-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/python-development-python-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

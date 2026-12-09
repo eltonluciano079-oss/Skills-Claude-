@@ -1,0 +1,15 @@
+{
+ "id": "98f3409c-6495-4b3b-bb79-5d36591f542f",
+ "name": "internet-deep-orchestrator",
+ "namespace": "@ahmedibrahim085/Multi-Agent-Research-System/internet-deep-orchestrator",
+ "author": "ahmedibrahim085",
+ "license": "mit",
+ "repo": "ahmedibrahim085/Multi-Agent-Research-System",
+ "source_url": "https://github.com/ahmedibrahim085/Multi-Agent-Research-System/tree/main/.claude/skills/internet-deep-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/ahmedibrahim085/Multi-Agent-Research-System/main/.claude/skills/internet-deep-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "15d6ac05-a3c8-4b89-aff6-d338c808ee14",
+ "name": "graphql-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/graphql-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/graphql-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/graphql-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

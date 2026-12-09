@@ -1,0 +1,15 @@
+{
+ "id": "bc5973c8-f358-4382-8f1f-8bf295880473",
+ "name": "sms-text-optimizer",
+ "namespace": "@OneWave-AI/claude-skills/sms-text-optimizer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/sms-text-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/sms-text-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

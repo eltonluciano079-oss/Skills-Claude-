@@ -1,0 +1,15 @@
+{
+ "id": "e0154285-8231-4693-8380-af83c9a1cfb3",
+ "name": "development",
+ "namespace": "@inocan-group/inferred-types/development",
+ "author": "inocan-group",
+ "license": "mit",
+ "repo": "inocan-group/inferred-types",
+ "source_url": "https://github.com/inocan-group/inferred-types/tree/main/.claude/skills/development",
+ "raw_url": "https://raw.githubusercontent.com/inocan-group/inferred-types/main/.claude/skills/development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

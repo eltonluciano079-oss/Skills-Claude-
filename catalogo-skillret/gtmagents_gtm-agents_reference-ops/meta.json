@@ -1,0 +1,15 @@
+{
+ "id": "83b7f8e5-ab5d-4ebb-a73a-197bc8d08be5",
+ "name": "reference-ops",
+ "namespace": "@gtmagents/gtm-agents/reference-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/customer-advocacy-orchestration/skills/reference-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/customer-advocacy-orchestration/skills/reference-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

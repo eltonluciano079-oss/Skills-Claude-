@@ -1,0 +1,15 @@
+{
+ "id": "453b226b-5d1c-4640-a639-49fc7a56f0e3",
+ "name": "hevy",
+ "namespace": "@clawdbot/skills/hevy",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/mjrussell/hevy",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/mjrussell/hevy/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "535e64a9-316f-415a-b32d-7d287cb0745a",
+ "name": "cui-javascript-project",
+ "namespace": "@cuioss/cui-llm-rules/cui-javascript-project",
+ "author": "cuioss",
+ "license": "apache-2.0",
+ "repo": "cuioss/cui-llm-rules",
+ "source_url": "https://github.com/cuioss/cui-llm-rules/tree/main/claude/marketplace/bundles/cui-frontend-expert/skills/cui-javascript-project",
+ "raw_url": "https://raw.githubusercontent.com/cuioss/cui-llm-rules/main/claude/marketplace/bundles/cui-frontend-expert/skills/cui-javascript-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

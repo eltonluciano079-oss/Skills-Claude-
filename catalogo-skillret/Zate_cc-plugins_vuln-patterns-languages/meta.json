@@ -1,0 +1,15 @@
+{
+ "id": "4b4faa57-7b06-4325-b24f-4ffc5e4da774",
+ "name": "vuln-patterns-languages",
+ "namespace": "@Zate/cc-plugins/vuln-patterns-languages",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/security/skills/vuln-patterns-languages",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/security/skills/vuln-patterns-languages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

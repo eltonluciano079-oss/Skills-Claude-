@@ -1,0 +1,15 @@
+{
+ "id": "bdc8b227-974b-40c2-b3a2-aa9ed1a27fed",
+ "name": "attractor",
+ "namespace": "@plurigrid/asi/attractor",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/attractor",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/attractor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

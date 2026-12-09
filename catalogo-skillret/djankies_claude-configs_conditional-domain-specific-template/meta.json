@@ -1,0 +1,15 @@
+{
+ "id": "8f3a746a-7749-4fef-b9b4-af1835a8751b",
+ "name": "conditional-domain-specific-template",
+ "namespace": "@djankies/claude-configs/conditional-domain-specific-template",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/plugin-template/skills/conditional-domain-specific-template",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/plugin-template/skills/conditional-domain-specific-template/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

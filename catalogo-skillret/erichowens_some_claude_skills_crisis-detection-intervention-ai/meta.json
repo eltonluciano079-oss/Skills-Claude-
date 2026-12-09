@@ -1,0 +1,15 @@
+{
+ "id": "ea814dd4-88bb-4d26-b2a4-2b52f75176a3",
+ "name": "crisis-detection-intervention-ai",
+ "namespace": "@erichowens/some_claude_skills/crisis-detection-intervention-ai",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/crisis-detection-intervention-ai",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/crisis-detection-intervention-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

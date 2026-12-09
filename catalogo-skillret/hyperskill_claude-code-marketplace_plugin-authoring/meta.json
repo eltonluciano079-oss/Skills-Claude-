@@ -1,0 +1,15 @@
+{
+ "id": "a801fdba-b1c7-44ec-b193-cb9a4a745110",
+ "name": "plugin-authoring",
+ "namespace": "@hyperskill/claude-code-marketplace/plugin-authoring",
+ "author": "hyperskill",
+ "license": "mit",
+ "repo": "hyperskill/claude-code-marketplace",
+ "source_url": "https://github.com/hyperskill/claude-code-marketplace/tree/main/plugins/plugin-development/skills/plugin-authoring",
+ "raw_url": "https://raw.githubusercontent.com/hyperskill/claude-code-marketplace/main/plugins/plugin-development/skills/plugin-authoring/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

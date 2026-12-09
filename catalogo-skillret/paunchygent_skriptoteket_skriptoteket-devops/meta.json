@@ -1,0 +1,15 @@
+{
+ "id": "d198610e-4354-4e8d-aa56-b0f9b2f234fc",
+ "name": "skriptoteket-devops",
+ "namespace": "@paunchygent/skriptoteket/skriptoteket-devops",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/skriptoteket-devops",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/skriptoteket-devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

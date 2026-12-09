@@ -1,0 +1,15 @@
+{
+ "id": "128dc0e8-78c5-4f3c-85b7-c07780dd0bd5",
+ "name": "sandbox-configurator",
+ "namespace": "@DNYoussef/ai-chrome-extension/sandbox-configurator",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/sandbox-configurator",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/sandbox-configurator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

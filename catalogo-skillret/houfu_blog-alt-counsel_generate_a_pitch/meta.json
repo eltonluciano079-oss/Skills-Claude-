@@ -1,0 +1,15 @@
+{
+ "id": "0f52c194-d1a0-45e7-ad38-a9e9983b3ad7",
+ "name": "Generate a pitch",
+ "namespace": "@houfu/blog-alt-counsel/generate_a_pitch",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/blog-alt-counsel",
+ "source_url": "https://github.com/houfu/blog-alt-counsel/tree/main/.claude/skills/generate_a_pitch",
+ "raw_url": "https://raw.githubusercontent.com/houfu/blog-alt-counsel/main/.claude/skills/generate_a_pitch/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

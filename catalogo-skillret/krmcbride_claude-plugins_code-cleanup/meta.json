@@ -1,0 +1,15 @@
+{
+ "id": "8fde553c-b5e4-42e4-bfb4-6c77a9676964",
+ "name": "code-cleanup",
+ "namespace": "@krmcbride/claude-plugins/code-cleanup",
+ "author": "krmcbride",
+ "license": "mit",
+ "repo": "krmcbride/claude-plugins",
+ "source_url": "https://github.com/krmcbride/claude-plugins/tree/master/essentials/skills/code-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/krmcbride/claude-plugins/master/essentials/skills/code-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

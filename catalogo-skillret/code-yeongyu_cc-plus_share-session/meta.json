@@ -1,0 +1,15 @@
+{
+ "id": "0e15eda9-3c5c-4a46-89c7-e01cbc1e7465",
+ "name": "share-session",
+ "namespace": "@code-yeongyu/cc-plus/share-session",
+ "author": "code-yeongyu",
+ "license": "mit",
+ "repo": "code-yeongyu/cc-plus",
+ "source_url": "https://github.com/code-yeongyu/cc-plus/tree/master/claude-code-plugins/cc-plus/skills/share-session",
+ "raw_url": "https://raw.githubusercontent.com/code-yeongyu/cc-plus/master/claude-code-plugins/cc-plus/skills/share-session/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

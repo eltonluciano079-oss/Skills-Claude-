@@ -1,0 +1,15 @@
+{
+ "id": "d35023ae-c5e8-4c9a-a7a4-25ca4c6b5634",
+ "name": "github",
+ "namespace": "@MassLab-SII/open-agent-skills/github",
+ "author": "MassLab-SII",
+ "license": "apache-2.0",
+ "repo": "MassLab-SII/open-agent-skills",
+ "source_url": "https://github.com/MassLab-SII/open-agent-skills/tree/main/portable-skills/github",
+ "raw_url": "https://raw.githubusercontent.com/MassLab-SII/open-agent-skills/main/portable-skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

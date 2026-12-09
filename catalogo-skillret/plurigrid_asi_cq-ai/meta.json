@@ -1,0 +1,15 @@
+{
+ "id": "5a22e81e-770f-4e48-8888-3d1d7886ec03",
+ "name": "CQ-AI: Deterministic Security Scanning with Ternary Polarity",
+ "namespace": "@plurigrid/asi/cq-ai",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.cursor/skills/cq-ai",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.cursor/skills/cq-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

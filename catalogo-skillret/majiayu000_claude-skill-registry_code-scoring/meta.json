@@ -1,0 +1,15 @@
+{
+ "id": "3e7841a9-a137-4c10-9cf0-be1aa0e8514e",
+ "name": "code-scoring",
+ "namespace": "@majiayu000/claude-skill-registry/code-scoring",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/code-scoring",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/code-scoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "970ebf04-171e-4185-830a-74773fd97975",
+ "name": "skill-specification",
+ "namespace": "@plurigrid/asi/skill-specification",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/skill-specification",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/skill-specification/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

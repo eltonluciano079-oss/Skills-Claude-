@@ -1,0 +1,15 @@
+{
+ "id": "1427467b-bb9c-4e94-8da1-ad912a8a4fbb",
+ "name": "rweq-proofs",
+ "namespace": "@majiayu000/claude-skill-registry/rweq-proofs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/rweq-proofs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/rweq-proofs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

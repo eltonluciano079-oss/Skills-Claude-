@@ -1,0 +1,15 @@
+{
+ "id": "f1d0c91b-b26c-4f2e-920d-95d86ece1591",
+ "name": "design-create",
+ "namespace": "@hscspring/create-vibe-app/design-create",
+ "author": "hscspring",
+ "license": "apache-2.0",
+ "repo": "hscspring/create-vibe-app",
+ "source_url": "https://github.com/hscspring/create-vibe-app/tree/main/src/create_vibe_app/templates/vibe-default/skill/design-create",
+ "raw_url": "https://raw.githubusercontent.com/hscspring/create-vibe-app/main/src/create_vibe_app/templates/vibe-default/skill/design-create/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

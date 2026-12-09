@@ -1,0 +1,15 @@
+{
+ "id": "fc8a3f1c-59bf-4a2b-a860-dcb9eede685e",
+ "name": "graphql",
+ "namespace": "@KubrickCode/workflow-toolkit/graphql",
+ "author": "KubrickCode",
+ "license": "mit",
+ "repo": "KubrickCode/workflow-toolkit",
+ "source_url": "https://github.com/KubrickCode/workflow-toolkit/tree/main/.claude/skills/graphql",
+ "raw_url": "https://raw.githubusercontent.com/KubrickCode/workflow-toolkit/main/.claude/skills/graphql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

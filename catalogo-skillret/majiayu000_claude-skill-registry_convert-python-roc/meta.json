@@ -1,0 +1,15 @@
+{
+ "id": "6d3e84d3-b891-469b-a7f3-75f4f66a8940",
+ "name": "convert-python-roc",
+ "namespace": "@majiayu000/claude-skill-registry/convert-python-roc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convert-python-roc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convert-python-roc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

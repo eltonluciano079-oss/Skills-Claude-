@@ -1,0 +1,15 @@
+{
+ "id": "c98f709c-0308-4e39-8202-5a67befa2db0",
+ "name": "cloudflare-vectorize",
+ "namespace": "@jackspace/ClaudeSkillz/cloudflare-vectorize",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/cloudflare-vectorize",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/cloudflare-vectorize/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

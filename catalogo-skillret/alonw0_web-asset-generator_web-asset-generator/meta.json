@@ -1,0 +1,15 @@
+{
+ "id": "ed8a8398-19b8-451d-997a-cc6e07886edf",
+ "name": "web-asset-generator",
+ "namespace": "@alonw0/web-asset-generator/web-asset-generator",
+ "author": "alonw0",
+ "license": "mit",
+ "repo": "alonw0/web-asset-generator",
+ "source_url": "https://github.com/alonw0/web-asset-generator/tree/main/skills/web-asset-generator",
+ "raw_url": "https://raw.githubusercontent.com/alonw0/web-asset-generator/main/skills/web-asset-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

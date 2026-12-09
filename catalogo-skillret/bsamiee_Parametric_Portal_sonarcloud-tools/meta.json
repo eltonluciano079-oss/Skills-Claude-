@@ -1,0 +1,15 @@
+{
+ "id": "84f3a0b9-1517-40b6-ab66-d912b0b537dd",
+ "name": "sonarcloud-tools",
+ "namespace": "@bsamiee/Parametric_Portal/sonarcloud-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/sonarcloud-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/sonarcloud-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

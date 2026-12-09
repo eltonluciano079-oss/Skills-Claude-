@@ -1,0 +1,15 @@
+{
+ "id": "363cc65e-bb2d-40f4-af27-36508c02e140",
+ "name": "fast-playwright",
+ "namespace": "@majiayu000/claude-skill-registry/fast-playwright",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/fast-playwright",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/fast-playwright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

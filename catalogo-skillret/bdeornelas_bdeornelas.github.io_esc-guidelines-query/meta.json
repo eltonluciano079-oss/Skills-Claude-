@@ -1,0 +1,15 @@
+{
+ "id": "841689e4-bf86-4084-bc7f-563d2899bd7e",
+ "name": "esc-guidelines-query",
+ "namespace": "@bdeornelas/bdeornelas.github.io/esc-guidelines-query",
+ "author": "bdeornelas",
+ "license": "mit",
+ "repo": "bdeornelas/bdeornelas.github.io",
+ "source_url": "https://github.com/bdeornelas/bdeornelas.github.io/tree/main/plugins/medical-guidelines/skills/esc-guidelines-query",
+ "raw_url": "https://raw.githubusercontent.com/bdeornelas/bdeornelas.github.io/main/plugins/medical-guidelines/skills/esc-guidelines-query/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

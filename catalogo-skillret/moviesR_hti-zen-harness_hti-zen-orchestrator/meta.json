@@ -1,0 +1,15 @@
+{
+ "id": "830f94de-e7c8-4000-830d-8f74868d4388",
+ "name": "hti-zen-orchestrator",
+ "namespace": "@moviesR/hti-zen-harness/hti-zen-orchestrator",
+ "author": "moviesR",
+ "license": "mit",
+ "repo": "moviesR/hti-zen-harness",
+ "source_url": "https://github.com/moviesR/hti-zen-harness/tree/main/.claude/skills/hti-zen-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/moviesR/hti-zen-harness/main/.claude/skills/hti-zen-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "18d028c1-3cab-402d-be1e-ce52770140b2",
+ "name": "dig",
+ "namespace": "@tomfordrumm/agent-skills/dig",
+ "author": "tomfordrumm",
+ "license": "mit",
+ "repo": "tomfordrumm/agent-skills",
+ "source_url": "https://github.com/tomfordrumm/agent-skills/tree/main/dig",
+ "raw_url": "https://raw.githubusercontent.com/tomfordrumm/agent-skills/main/dig/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1e8ca401-536c-42bf-b1ec-b5b1b8b69123",
+ "name": "Konveyor Rule Generator",
+ "namespace": "@tsanders-rh/analyzer-rule-generator/konveyor-rules",
+ "author": "tsanders-rh",
+ "license": "apache-2.0",
+ "repo": "tsanders-rh/analyzer-rule-generator",
+ "source_url": "https://github.com/tsanders-rh/analyzer-rule-generator/tree/main/.claude/skills/konveyor-rules",
+ "raw_url": "https://raw.githubusercontent.com/tsanders-rh/analyzer-rule-generator/main/.claude/skills/konveyor-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

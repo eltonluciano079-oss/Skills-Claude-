@@ -1,0 +1,15 @@
+{
+ "id": "43f17883-fe54-4976-8eae-b76d279f69ca",
+ "name": "learning-translation-quality",
+ "namespace": "@majiayu000/claude-skill-registry/learning-translation-quality",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/learning-translation-quality",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/learning-translation-quality/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

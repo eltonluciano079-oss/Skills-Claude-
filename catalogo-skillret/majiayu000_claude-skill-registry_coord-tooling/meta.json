@@ -1,0 +1,15 @@
+{
+ "id": "c522e9d7-fc05-4382-902a-835c8766a49f",
+ "name": "coord-tooling",
+ "namespace": "@majiayu000/claude-skill-registry/coord-tooling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/coord-tooling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/coord-tooling/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

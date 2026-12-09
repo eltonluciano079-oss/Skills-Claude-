@@ -1,0 +1,15 @@
+{
+ "id": "5961bce6-a77b-47bd-967c-bcd20828a216",
+ "name": "comprehensive-context-handover",
+ "namespace": "@ogprotege/Skills/comprehensive-context-handover",
+ "author": "ogprotege",
+ "license": "mit",
+ "repo": "ogprotege/Skills",
+ "source_url": "https://github.com/ogprotege/Skills/tree/main/Categories/Context/comprehensive-context-handover",
+ "raw_url": "https://raw.githubusercontent.com/ogprotege/Skills/main/Categories/Context/comprehensive-context-handover/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "abbeba37-1e4f-4e93-b47a-97030db6d0b5",
+ "name": "structural-design-principles",
+ "namespace": "@majiayu000/claude-skill-registry/structural-design-principles",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/structural-design-principles",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/structural-design-principles/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

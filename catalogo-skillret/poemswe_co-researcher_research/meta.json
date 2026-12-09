@@ -1,0 +1,15 @@
+{
+ "id": "c2ed0575-07c2-4cf5-947b-1c455ad5ab46",
+ "name": "research",
+ "namespace": "@poemswe/co-researcher/research",
+ "author": "poemswe",
+ "license": "mit",
+ "repo": "poemswe/co-researcher",
+ "source_url": "https://github.com/poemswe/co-researcher/tree/main/.codex/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/poemswe/co-researcher/main/.codex/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

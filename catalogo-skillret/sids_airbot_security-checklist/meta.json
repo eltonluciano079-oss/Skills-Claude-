@@ -1,0 +1,15 @@
+{
+ "id": "1ddd1259-4d71-4e9e-9eaf-92d5ede7fd58",
+ "name": "security-checklist",
+ "namespace": "@sids/airbot/security-checklist",
+ "author": "sids",
+ "license": "apache-2.0",
+ "repo": "sids/airbot",
+ "source_url": "https://github.com/sids/airbot/tree/main/plugins/airbot-security/skills/security-checklist",
+ "raw_url": "https://raw.githubusercontent.com/sids/airbot/main/plugins/airbot-security/skills/security-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

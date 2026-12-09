@@ -1,0 +1,15 @@
+{
+ "id": "1bcaedb9-00e2-4b17-b835-da88fb96e345",
+ "name": "bundle-performance",
+ "namespace": "@nexus-labs-automation/web-observability/bundle-performance",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/bundle-performance",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/bundle-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

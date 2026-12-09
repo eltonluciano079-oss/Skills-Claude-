@@ -1,0 +1,15 @@
+{
+ "id": "388da095-4975-4d29-a107-2342ee26fb9a",
+ "name": "comparing-branches",
+ "namespace": "@majiayu000/claude-skill-registry/comparing-branches",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/comparing-branches",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/comparing-branches/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

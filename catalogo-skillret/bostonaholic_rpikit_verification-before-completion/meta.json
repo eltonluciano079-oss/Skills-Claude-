@@ -1,0 +1,15 @@
+{
+ "id": "838e35d5-ab7f-4760-95c8-e1c5fb654a5c",
+ "name": "verification-before-completion",
+ "namespace": "@bostonaholic/rpikit/verification-before-completion",
+ "author": "bostonaholic",
+ "license": "mit",
+ "repo": "bostonaholic/rpikit",
+ "source_url": "https://github.com/bostonaholic/rpikit/tree/main/skills/verification-before-completion",
+ "raw_url": "https://raw.githubusercontent.com/bostonaholic/rpikit/main/skills/verification-before-completion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

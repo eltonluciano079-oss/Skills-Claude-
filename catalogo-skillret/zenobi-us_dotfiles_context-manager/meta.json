@@ -1,0 +1,15 @@
+{
+ "id": "0e79555a-31d2-4951-b881-7330318d145a",
+ "name": "context-manager",
+ "namespace": "@zenobi-us/dotfiles/context-manager",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/meta-orchestration/context-manager",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/meta-orchestration/context-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

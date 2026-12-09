@@ -1,0 +1,15 @@
+{
+ "id": "d401c0e2-9740-4779-8c8d-e75aad06485c",
+ "name": "aws-s3",
+ "namespace": "@majiayu000/claude-skill-registry/aws-s3",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/aws-s3",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/aws-s3/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

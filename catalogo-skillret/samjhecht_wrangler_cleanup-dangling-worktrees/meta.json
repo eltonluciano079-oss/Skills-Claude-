@@ -1,0 +1,15 @@
+{
+ "id": "413fdbec-0c3d-44dd-b92e-7a9ec159e667",
+ "name": "cleanup-dangling-worktrees",
+ "namespace": "@samjhecht/wrangler/cleanup-dangling-worktrees",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/cleanup-dangling-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/cleanup-dangling-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

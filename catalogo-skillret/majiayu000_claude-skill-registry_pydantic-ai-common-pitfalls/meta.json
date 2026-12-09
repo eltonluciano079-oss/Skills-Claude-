@@ -1,0 +1,15 @@
+{
+ "id": "8eef0ff3-4a24-4139-8418-ce4050ba813f",
+ "name": "pydantic-ai-common-pitfalls",
+ "namespace": "@majiayu000/claude-skill-registry/pydantic-ai-common-pitfalls",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pydantic-ai-common-pitfalls",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pydantic-ai-common-pitfalls/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

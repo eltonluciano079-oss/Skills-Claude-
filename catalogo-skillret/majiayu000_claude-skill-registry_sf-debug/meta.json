@@ -1,0 +1,15 @@
+{
+ "id": "6777915b-8c52-4b02-af27-2af7ceebbffd",
+ "name": "sf-debug",
+ "namespace": "@majiayu000/claude-skill-registry/sf-debug",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sf-debug",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sf-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

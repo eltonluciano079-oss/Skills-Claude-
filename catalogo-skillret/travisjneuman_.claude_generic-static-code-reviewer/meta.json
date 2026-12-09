@@ -1,0 +1,15 @@
+{
+ "id": "7a97a87a-9f39-48d7-9f68-4c1ed2e46087",
+ "name": "generic-static-code-reviewer",
+ "namespace": "@travisjneuman/.claude/generic-static-code-reviewer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-static-code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-static-code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "061cf817-1b82-48d7-850b-a7bd1f7fbeea",
+ "name": "test-staging-branch",
+ "namespace": "@different-ai/agent-bank/test-staging-branch",
+ "author": "different-ai",
+ "license": "mit",
+ "repo": "different-ai/agent-bank",
+ "source_url": "https://github.com/different-ai/agent-bank/tree/main/.opencode/skill/test-staging-branch",
+ "raw_url": "https://raw.githubusercontent.com/different-ai/agent-bank/main/.opencode/skill/test-staging-branch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

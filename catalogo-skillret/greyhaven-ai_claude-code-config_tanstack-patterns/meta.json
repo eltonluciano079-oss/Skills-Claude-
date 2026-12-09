@@ -1,0 +1,15 @@
+{
+ "id": "230ec0e6-ab11-4590-a5e0-676ad97fdd23",
+ "name": "grey-haven-tanstack-patterns",
+ "namespace": "@greyhaven-ai/claude-code-config/tanstack-patterns",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/research/skills/tanstack-patterns",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/research/skills/tanstack-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

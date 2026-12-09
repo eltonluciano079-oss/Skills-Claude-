@@ -1,0 +1,15 @@
+{
+ "id": "5b7e2535-0e5f-4035-8d0b-8040894fa403",
+ "name": "update-component-reference",
+ "namespace": "@NikiforovAll/claude-code-rules/update-component-reference",
+ "author": "NikiforovAll",
+ "license": "apache-2.0",
+ "repo": "NikiforovAll/claude-code-rules",
+ "source_url": "https://github.com/NikiforovAll/claude-code-rules/tree/main/.claude/skills/update-component-reference",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/claude-code-rules/main/.claude/skills/update-component-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

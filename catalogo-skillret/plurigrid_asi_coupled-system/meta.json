@@ -1,0 +1,15 @@
+{
+ "id": "6061e73b-805b-453a-b8ff-e0fc566d0ed3",
+ "name": "coupled-system",
+ "namespace": "@plurigrid/asi/coupled-system",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/coupled-system",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/coupled-system/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

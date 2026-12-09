@@ -1,0 +1,15 @@
+{
+ "id": "d6cbffdf-2c83-40ca-a98e-8206d08d6e2f",
+ "name": "developing-claude-code-plugins",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/developing-claude-code-plugins",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/plugins/installed/superpowers-developing-for-claude-code/skills/developing-claude-code-plugins",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/plugins/installed/superpowers-developing-for-claude-code/skills/developing-claude-code-plugins/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

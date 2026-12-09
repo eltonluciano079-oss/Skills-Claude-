@@ -1,0 +1,15 @@
+{
+ "id": "c831a398-2f08-4047-8233-dc162e4c5259",
+ "name": "perplexity",
+ "namespace": "@davila7/claude-code-templates/perplexity",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/perplexity",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/perplexity/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

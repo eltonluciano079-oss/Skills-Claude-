@@ -1,0 +1,15 @@
+{
+ "id": "dc39af24-e49d-40d0-bd7e-06c472526d8e",
+ "name": "seo-keyword-cluster-builder",
+ "namespace": "@secondsky/claude-skills/seo-keyword-cluster-builder",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/seo-keyword-cluster-builder/skills/seo-keyword-cluster-builder",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/seo-keyword-cluster-builder/skills/seo-keyword-cluster-builder/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

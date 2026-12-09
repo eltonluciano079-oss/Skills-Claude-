@@ -1,0 +1,15 @@
+{
+ "id": "8718974a-bdf5-4d9d-8363-24440bd3855d",
+ "name": "bulletproof-skill",
+ "namespace": "@athola/claude-night-market/bulletproof-skill.md",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/abstract/commands/bulletproof-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/abstract/commands/bulletproof-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a3b12bf9-0f8a-443e-9e9c-228c02c5032e",
+ "name": "sql-query-optimizer",
+ "namespace": "@patricio0312rev/skillset/sql-query-optimizer",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/db-management/sql-query-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/db-management/sql-query-optimizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

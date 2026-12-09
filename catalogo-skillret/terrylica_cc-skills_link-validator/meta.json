@@ -1,0 +1,15 @@
+{
+ "id": "02304d29-9c3e-45e3-b808-d6c68617a8f6",
+ "name": "link-validator",
+ "namespace": "@terrylica/cc-skills/link-validator",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/link-tools/skills/link-validator",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/link-tools/skills/link-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

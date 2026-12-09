@@ -1,0 +1,15 @@
+{
+ "id": "04de7a6a-d4f4-4331-a2f6-e1091058f654",
+ "name": "shipping-methodology",
+ "namespace": "@elb-pr/claudikins-kernel/shipping-methodology",
+ "author": "elb-pr",
+ "license": "mit",
+ "repo": "elb-pr/claudikins-kernel",
+ "source_url": "https://github.com/elb-pr/claudikins-kernel/tree/main/skills/shipping-methodology",
+ "raw_url": "https://raw.githubusercontent.com/elb-pr/claudikins-kernel/main/skills/shipping-methodology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

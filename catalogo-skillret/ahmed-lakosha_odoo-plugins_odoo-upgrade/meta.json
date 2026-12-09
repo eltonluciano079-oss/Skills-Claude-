@@ -1,0 +1,15 @@
+{
+ "id": "163dfd02-94dc-4295-9483-66c21b037c51",
+ "name": "odoo-upgrade",
+ "namespace": "@ahmed-lakosha/odoo-plugins/odoo-upgrade",
+ "author": "ahmed-lakosha",
+ "license": "mit",
+ "repo": "ahmed-lakosha/odoo-plugins",
+ "source_url": "https://github.com/ahmed-lakosha/odoo-plugins/tree/master/odoo-upgrade-plugin/odoo-upgrade",
+ "raw_url": "https://raw.githubusercontent.com/ahmed-lakosha/odoo-plugins/master/odoo-upgrade-plugin/odoo-upgrade/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "21fde00a-0a51-4e93-a61e-2a94f3608f54",
+ "name": "glossary",
+ "namespace": "@MetaMask/ocap-kernel/glossary",
+ "author": "MetaMask",
+ "license": "apache-2.0",
+ "repo": "MetaMask/ocap-kernel",
+ "source_url": "https://github.com/MetaMask/ocap-kernel/tree/main/.claude/skills/glossary",
+ "raw_url": "https://raw.githubusercontent.com/MetaMask/ocap-kernel/main/.claude/skills/glossary/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

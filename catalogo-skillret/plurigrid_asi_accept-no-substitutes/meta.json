@@ -1,0 +1,15 @@
+{
+ "id": "faa502b9-c716-4592-a3ce-24e5640a1f06",
+ "name": "accept-no-substitutes",
+ "namespace": "@plurigrid/asi/accept-no-substitutes",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/accept-no-substitutes",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/accept-no-substitutes/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

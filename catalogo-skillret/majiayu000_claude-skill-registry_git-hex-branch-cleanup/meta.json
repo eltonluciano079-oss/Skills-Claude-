@@ -1,0 +1,15 @@
+{
+ "id": "59125dd9-d203-44f7-8f31-3243ff1c9f9a",
+ "name": "git-hex-branch-cleanup",
+ "namespace": "@majiayu000/claude-skill-registry/git-hex-branch-cleanup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/git-hex-branch-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/git-hex-branch-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

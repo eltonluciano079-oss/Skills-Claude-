@@ -1,0 +1,15 @@
+{
+ "id": "65f119bb-61f7-4503-b9e2-166413862e52",
+ "name": "code-review",
+ "namespace": "@always-further/claude-extensions/code-review",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

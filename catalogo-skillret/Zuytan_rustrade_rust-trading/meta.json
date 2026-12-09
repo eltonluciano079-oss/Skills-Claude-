@@ -1,0 +1,15 @@
+{
+ "id": "e71648d5-c9cc-49fa-abd4-7a4954b0c5f8",
+ "name": "Rust Trading Development",
+ "namespace": "@Zuytan/rustrade/rust-trading",
+ "author": "Zuytan",
+ "license": "mit",
+ "repo": "Zuytan/rustrade",
+ "source_url": "https://github.com/Zuytan/rustrade/tree/main/.agent/skills/rust-trading",
+ "raw_url": "https://raw.githubusercontent.com/Zuytan/rustrade/main/.agent/skills/rust-trading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

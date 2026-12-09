@@ -1,0 +1,15 @@
+{
+ "id": "04543462-4da8-42d2-b551-8ce288e9d944",
+ "name": "dx-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/dx-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dx-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dx-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

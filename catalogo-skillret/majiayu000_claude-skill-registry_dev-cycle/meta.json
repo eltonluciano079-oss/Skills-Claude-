@@ -1,0 +1,15 @@
+{
+ "id": "c8f90f5d-4f3a-4895-ba84-afcffb3fbd34",
+ "name": "dev-cycle",
+ "namespace": "@majiayu000/claude-skill-registry/dev-cycle",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dev-cycle",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dev-cycle/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ca6e18dd-fd6d-4fe0-8d1c-2d910f7bab93",
+ "name": "proxmox",
+ "namespace": "@poindexter12/waypoint/proxmox",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/waypoint",
+ "source_url": "https://github.com/poindexter12/waypoint/tree/main/technologies/skills/proxmox",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/waypoint/main/technologies/skills/proxmox/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "38c60ee6-7752-4c05-a0a1-2ca26939f9d9",
+ "name": "notetaker-fundamentals",
+ "namespace": "@majiayu000/claude-skill-registry/note-taking-fundamentals",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/note-taking-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/note-taking-fundamentals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

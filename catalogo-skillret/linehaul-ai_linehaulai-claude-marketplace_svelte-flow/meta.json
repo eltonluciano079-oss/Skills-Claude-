@@ -1,0 +1,15 @@
+{
+ "id": "22d0b096-b677-4f9a-9b18-5c469f693e75",
+ "name": "svelte-flow",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/svelte-flow",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/svelte-flow/skills/svelte-flow",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/svelte-flow/skills/svelte-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

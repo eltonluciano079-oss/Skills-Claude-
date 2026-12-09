@@ -1,0 +1,15 @@
+{
+ "id": "fc6176ce-fe23-4dde-a5af-e7901dee6fbb",
+ "name": "scrum-event-sprint-retrospective",
+ "namespace": "@atusy/agentic-scrum/scrum-event-sprint-retrospective",
+ "author": "atusy",
+ "license": "mit",
+ "repo": "atusy/agentic-scrum",
+ "source_url": "https://github.com/atusy/agentic-scrum/tree/main/claude-plugins/agentic-scrum/skills/scrum-event-sprint-retrospective",
+ "raw_url": "https://raw.githubusercontent.com/atusy/agentic-scrum/main/claude-plugins/agentic-scrum/skills/scrum-event-sprint-retrospective/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

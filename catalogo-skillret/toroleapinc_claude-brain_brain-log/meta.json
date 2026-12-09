@@ -1,0 +1,15 @@
+{
+ "id": "5bbd4485-f239-44b2-a9d8-76a77f3720e3",
+ "name": "brain-log",
+ "namespace": "@toroleapinc/claude-brain/brain-log",
+ "author": "toroleapinc",
+ "license": "mit",
+ "repo": "toroleapinc/claude-brain",
+ "source_url": "https://github.com/toroleapinc/claude-brain/tree/main/skills/brain-log",
+ "raw_url": "https://raw.githubusercontent.com/toroleapinc/claude-brain/main/skills/brain-log/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

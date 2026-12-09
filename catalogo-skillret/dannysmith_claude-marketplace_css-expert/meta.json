@@ -1,0 +1,15 @@
+{
+ "id": "f0b4effe-a943-49e2-b4c4-f1dabda72b28",
+ "name": "css-expert",
+ "namespace": "@dannysmith/claude-marketplace/css-expert",
+ "author": "dannysmith",
+ "license": "mit",
+ "repo": "dannysmith/claude-marketplace",
+ "source_url": "https://github.com/dannysmith/claude-marketplace/tree/main/plugins/css-expert/skills/css-expert",
+ "raw_url": "https://raw.githubusercontent.com/dannysmith/claude-marketplace/main/plugins/css-expert/skills/css-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

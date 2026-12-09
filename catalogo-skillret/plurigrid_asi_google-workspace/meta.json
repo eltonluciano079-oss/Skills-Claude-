@@ -1,0 +1,15 @@
+{
+ "id": "42f8df7e-e113-4a5f-a1af-5869f92d6e76",
+ "name": "google-workspace",
+ "namespace": "@plurigrid/asi/google-workspace",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/google-workspace",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/google-workspace/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

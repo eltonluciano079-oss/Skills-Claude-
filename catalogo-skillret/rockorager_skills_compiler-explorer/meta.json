@@ -1,0 +1,15 @@
+{
+ "id": "d49efba3-2211-4d53-aaa7-ac1c639b0885",
+ "name": "compiler-explorer",
+ "namespace": "@rockorager/skills/compiler-explorer",
+ "author": "rockorager",
+ "license": "mit",
+ "repo": "rockorager/skills",
+ "source_url": "https://github.com/rockorager/skills/tree/main/compiler-explorer",
+ "raw_url": "https://raw.githubusercontent.com/rockorager/skills/main/compiler-explorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c93b33c8-1200-4abb-b5ab-66812cb918de",
+ "name": "yaml-jazz",
+ "namespace": "@SimHacker/moollm/yaml-jazz",
+ "author": "SimHacker",
+ "license": "mit",
+ "repo": "SimHacker/moollm",
+ "source_url": "https://github.com/SimHacker/moollm/tree/main/skills/yaml-jazz",
+ "raw_url": "https://raw.githubusercontent.com/SimHacker/moollm/main/skills/yaml-jazz/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

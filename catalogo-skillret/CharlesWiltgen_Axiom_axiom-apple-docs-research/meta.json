@@ -1,0 +1,15 @@
+{
+ "id": "245acaac-fff2-4ead-b76d-0dbb92de7d33",
+ "name": "axiom-apple-docs-research",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-apple-docs-research",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-apple-docs-research",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-apple-docs-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

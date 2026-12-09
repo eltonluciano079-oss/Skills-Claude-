@@ -1,0 +1,15 @@
+{
+ "id": "9343a173-4e87-4301-abc4-d1d7ee2c7a3b",
+ "name": "impactful-writing",
+ "namespace": "@majiayu000/claude-skill-registry/impactful-writing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/impactful-writing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/impactful-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

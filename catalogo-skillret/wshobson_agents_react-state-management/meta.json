@@ -1,0 +1,15 @@
+{
+ "id": "11a3faa5-58e1-4fd4-9d02-7d31b4bb174c",
+ "name": "react-state-management",
+ "namespace": "@wshobson/agents/react-state-management",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/frontend-mobile-development/skills/react-state-management",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/frontend-mobile-development/skills/react-state-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a4082941-ac40-4dba-a95c-3afdf364df51",
+ "name": "new-go-endpoint",
+ "namespace": "@adryanev/.dotfiles/new-go-endpoint",
+ "author": "adryanev",
+ "license": "mit",
+ "repo": "adryanev/.dotfiles",
+ "source_url": "https://github.com/adryanev/.dotfiles/tree/main/.claude/commands/new-go-endpoint",
+ "raw_url": "https://raw.githubusercontent.com/adryanev/.dotfiles/main/.claude/commands/new-go-endpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ca16b233-8bae-4012-828a-44aadd9da9b4",
+ "name": "issue-resolver",
+ "namespace": "@nahisaho/MUSUBI/issue-resolver",
+ "author": "nahisaho",
+ "license": "mit",
+ "repo": "nahisaho/MUSUBI",
+ "source_url": "https://github.com/nahisaho/MUSUBI/tree/main/src/templates/agents/claude-code/skills/issue-resolver",
+ "raw_url": "https://raw.githubusercontent.com/nahisaho/MUSUBI/main/src/templates/agents/claude-code/skills/issue-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

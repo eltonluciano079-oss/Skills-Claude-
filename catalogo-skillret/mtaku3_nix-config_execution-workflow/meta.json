@@ -1,0 +1,15 @@
+{
+ "id": "7a884798-638b-46ba-a0a5-83bc0cc0ba53",
+ "name": "Execution Workflow",
+ "namespace": "@mtaku3/nix-config/execution-workflow",
+ "author": "mtaku3",
+ "license": "mit",
+ "repo": "mtaku3/nix-config",
+ "source_url": "https://github.com/mtaku3/nix-config/tree/main/modules/home/app/dev/claude-code/skills/execution-workflow",
+ "raw_url": "https://raw.githubusercontent.com/mtaku3/nix-config/main/modules/home/app/dev/claude-code/skills/execution-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

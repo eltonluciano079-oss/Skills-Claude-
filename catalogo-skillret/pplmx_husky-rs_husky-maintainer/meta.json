@@ -1,0 +1,15 @@
+{
+ "id": "adcc7173-db1a-4054-b23a-170e89c01784",
+ "name": "Husky Maintainer",
+ "namespace": "@pplmx/husky-rs/husky-maintainer",
+ "author": "pplmx",
+ "license": "apache-2.0",
+ "repo": "pplmx/husky-rs",
+ "source_url": "https://github.com/pplmx/husky-rs/tree/main/.agent/skills/husky-maintainer",
+ "raw_url": "https://raw.githubusercontent.com/pplmx/husky-rs/main/.agent/skills/husky-maintainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

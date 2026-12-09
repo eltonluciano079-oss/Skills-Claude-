@@ -1,0 +1,15 @@
+{
+ "id": "9f3565bf-5491-4ca8-b00d-73c885db7f8e",
+ "name": "symfony:doctrine-batch-processing",
+ "namespace": "@MakFly/superpowers-symfony/doctrine-batch-processing",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/doctrine-batch-processing",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/doctrine-batch-processing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

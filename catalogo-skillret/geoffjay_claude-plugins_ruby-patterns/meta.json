@@ -1,0 +1,15 @@
+{
+ "id": "25327e14-cc57-4391-9360-1806bde93e56",
+ "name": "ruby-patterns",
+ "namespace": "@geoffjay/claude-plugins/ruby-patterns",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/ruby-sinatra-advanced/skills/ruby-patterns",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/ruby-sinatra-advanced/skills/ruby-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

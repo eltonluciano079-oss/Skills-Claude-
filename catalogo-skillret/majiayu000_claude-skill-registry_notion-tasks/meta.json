@@ -1,0 +1,15 @@
+{
+ "id": "269ab613-1d53-4359-8c2c-e200fa55240a",
+ "name": "notion-tasks",
+ "namespace": "@majiayu000/claude-skill-registry/notion-tasks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/notion-tasks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/notion-tasks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

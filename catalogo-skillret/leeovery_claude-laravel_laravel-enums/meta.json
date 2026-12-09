@@ -1,0 +1,15 @@
+{
+ "id": "d71c331a-35b9-4ad9-8e97-9834b6b96125",
+ "name": "laravel-enums",
+ "namespace": "@leeovery/claude-laravel/laravel-enums",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-enums",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-enums/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

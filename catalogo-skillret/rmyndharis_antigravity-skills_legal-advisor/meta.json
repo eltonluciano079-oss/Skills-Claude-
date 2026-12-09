@@ -1,0 +1,15 @@
+{
+ "id": "39f956e0-5156-4049-9684-c6baf43b9e64",
+ "name": "legal-advisor",
+ "namespace": "@rmyndharis/antigravity-skills/legal-advisor",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/legal-advisor",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/legal-advisor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

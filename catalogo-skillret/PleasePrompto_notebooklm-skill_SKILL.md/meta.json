@@ -1,0 +1,15 @@
+{
+ "id": "115f8d75-7e68-481b-b8af-df59e725d602",
+ "name": "notebooklm",
+ "namespace": "@PleasePrompto/notebooklm-skill/SKILL.md",
+ "author": "PleasePrompto",
+ "license": "mit",
+ "repo": "PleasePrompto/notebooklm-skill",
+ "source_url": "https://github.com/PleasePrompto/notebooklm-skill/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/PleasePrompto/notebooklm-skill/master/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2a11d386-d4af-43de-b06b-80667f0e5686",
+ "name": "Tyree-Akerman ADR Format",
+ "namespace": "@zircote/adr/adr-format-tyree-akerman",
+ "author": "zircote",
+ "license": "mit",
+ "repo": "zircote/adr",
+ "source_url": "https://github.com/zircote/adr/tree/main/skills/adr-format-tyree-akerman",
+ "raw_url": "https://raw.githubusercontent.com/zircote/adr/main/skills/adr-format-tyree-akerman/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

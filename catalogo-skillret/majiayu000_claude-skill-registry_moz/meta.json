@@ -1,0 +1,15 @@
+{
+ "id": "06fe1536-fea1-471a-8f05-e7ebec134570",
+ "name": "moz",
+ "namespace": "@majiayu000/claude-skill-registry/moz",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/moz",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/moz/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

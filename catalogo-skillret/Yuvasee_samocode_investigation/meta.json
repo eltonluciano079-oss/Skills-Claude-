@@ -1,0 +1,15 @@
+{
+ "id": "11d91fc6-5411-4c0f-a5de-5a9cf215cc50",
+ "name": "investigation",
+ "namespace": "@Yuvasee/samocode/investigation",
+ "author": "Yuvasee",
+ "license": "mit",
+ "repo": "Yuvasee/samocode",
+ "source_url": "https://github.com/Yuvasee/samocode/tree/master/skills/investigation",
+ "raw_url": "https://raw.githubusercontent.com/Yuvasee/samocode/master/skills/investigation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a727100f-68cb-4aae-83c7-c5b2489fec1f",
+ "name": "performance-optimization",
+ "namespace": "@majiayu000/claude-skill-registry/arch-performance-optimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/arch-performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/arch-performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

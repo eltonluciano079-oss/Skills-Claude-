@@ -1,0 +1,15 @@
+{
+ "id": "d5019d21-0ab3-45b3-97eb-b66dd9b73464",
+ "name": "modular-code",
+ "namespace": "@parcadei/Continuous-Claude-v3/modular-code",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/modular-code",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/modular-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

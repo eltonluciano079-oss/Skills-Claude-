@@ -1,0 +1,15 @@
+{
+ "id": "cfed0c76-4082-4d78-9ed8-28faef691b51",
+ "name": "troubleshooting-guide",
+ "namespace": "@aj-geddes/useful-ai-prompts/troubleshooting-guide",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/troubleshooting-guide",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/troubleshooting-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

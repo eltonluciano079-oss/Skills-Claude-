@@ -1,0 +1,15 @@
+{
+ "id": "5a35354e-ff40-40c5-a5c6-ff56b7183ca6",
+ "name": "tailwindcss-performance",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/tailwindcss-performance",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/tailwindcss-master/skills/tailwindcss-performance",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/tailwindcss-master/skills/tailwindcss-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cb369826-0775-427d-b8f7-442a806d3049",
+ "name": "nist",
+ "namespace": "@williamzujkowski/standards/nist",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/compliance/nist",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/compliance/nist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

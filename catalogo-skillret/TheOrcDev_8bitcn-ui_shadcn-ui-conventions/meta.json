@@ -1,0 +1,15 @@
+{
+ "id": "7ef97095-55f8-44fb-8c5d-e8ab490cf43b",
+ "name": "shadcn-ui-conventions",
+ "namespace": "@TheOrcDev/8bitcn-ui/shadcn-ui-conventions",
+ "author": "TheOrcDev",
+ "license": "mit",
+ "repo": "TheOrcDev/8bitcn-ui",
+ "source_url": "https://github.com/TheOrcDev/8bitcn-ui/tree/main/.claude/skills/shadcn-ui-conventions",
+ "raw_url": "https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/.claude/skills/shadcn-ui-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

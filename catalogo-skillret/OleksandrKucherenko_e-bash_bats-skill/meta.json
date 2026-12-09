@@ -1,0 +1,15 @@
+{
+ "id": "cd6efbd8-0cd8-463e-9373-6b0aa1722c6c",
+ "name": "bats",
+ "namespace": "@OleksandrKucherenko/e-bash/bats-skill",
+ "author": "OleksandrKucherenko",
+ "license": "mit",
+ "repo": "OleksandrKucherenko/e-bash",
+ "source_url": "https://github.com/OleksandrKucherenko/e-bash/tree/master/.claude/skills/bats-skill",
+ "raw_url": "https://raw.githubusercontent.com/OleksandrKucherenko/e-bash/master/.claude/skills/bats-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

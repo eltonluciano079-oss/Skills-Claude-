@@ -1,0 +1,15 @@
+{
+ "id": "ed8a3dad-6829-48f3-bde1-1c25dc65e6b0",
+ "name": "composable-step-design",
+ "namespace": "@melodic-software/claude-code-plugins/composable-step-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/composable-step-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/composable-step-design/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

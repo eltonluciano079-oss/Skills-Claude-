@@ -1,0 +1,15 @@
+{
+ "id": "88b3e9a7-6fcc-4076-8122-602b7f4af4c5",
+ "name": "prisma",
+ "namespace": "@blencorp/claude-code-kit/prisma",
+ "author": "blencorp",
+ "license": "mit",
+ "repo": "blencorp/claude-code-kit",
+ "source_url": "https://github.com/blencorp/claude-code-kit/tree/main/cli/kits/prisma/skills/prisma",
+ "raw_url": "https://raw.githubusercontent.com/blencorp/claude-code-kit/main/cli/kits/prisma/skills/prisma/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

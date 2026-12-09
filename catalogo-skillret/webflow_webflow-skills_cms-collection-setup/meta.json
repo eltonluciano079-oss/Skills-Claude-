@@ -1,0 +1,15 @@
+{
+ "id": "ad1afcf2-27bc-4cbc-b4b5-b8c0e8dc300f",
+ "name": "cms-collection-setup",
+ "namespace": "@webflow/webflow-skills/cms-collection-setup",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-skills/skills/cms-collection-setup",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-skills/skills/cms-collection-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

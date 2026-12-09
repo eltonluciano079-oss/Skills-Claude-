@@ -1,0 +1,15 @@
+{
+ "id": "21593326-c3e3-4a02-849e-318e09abbb93",
+ "name": "quality-reviewing",
+ "namespace": "@majiayu000/claude-skill-registry/quality-reviewing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/quality-reviewing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/quality-reviewing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

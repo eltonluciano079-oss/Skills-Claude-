@@ -1,0 +1,15 @@
+{
+ "id": "0668ddbb-5cdf-43cf-8429-553df98b7f49",
+ "name": "ecto-patterns",
+ "namespace": "@bobmatnyc/claude-mpm-skills/ecto-patterns",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/elixir/data/ecto-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/elixir/data/ecto-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "598f1bbf-543f-4884-8caf-d630b199fe6b",
+ "name": "nwb_conversion",
+ "namespace": "@Python-AI-Solutions/agentic-neurodata-conversion/nwb_conversion",
+ "author": "Python-AI-Solutions",
+ "license": "mit",
+ "repo": "Python-AI-Solutions/agentic-neurodata-conversion",
+ "source_url": "https://github.com/Python-AI-Solutions/agentic-neurodata-conversion/tree/main/skill_documentation/nwb_conversion",
+ "raw_url": "https://raw.githubusercontent.com/Python-AI-Solutions/agentic-neurodata-conversion/main/skill_documentation/nwb_conversion/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

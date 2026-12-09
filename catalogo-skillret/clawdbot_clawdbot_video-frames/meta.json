@@ -1,0 +1,15 @@
+{
+ "id": "5c1701dd-791c-4660-bce8-683ea8ee4e6e",
+ "name": "video-frames",
+ "namespace": "@clawdbot/clawdbot/video-frames",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/video-frames",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/video-frames/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

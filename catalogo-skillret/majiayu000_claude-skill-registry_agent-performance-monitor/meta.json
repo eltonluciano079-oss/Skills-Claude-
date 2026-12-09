@@ -1,0 +1,15 @@
+{
+ "id": "9b3ec2b7-2306-4160-af50-d60968843e5b",
+ "name": "agent-performance-monitor",
+ "namespace": "@majiayu000/claude-skill-registry/agent-performance-monitor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/agent-performance-monitor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/agent-performance-monitor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d4e40f46-e839-42f8-92db-fd2b339ba9cf",
+ "name": "Rust Pragmatist",
+ "namespace": "@ccustine/airjedi-desktop/rust-reviewer",
+ "author": "ccustine",
+ "license": "apache-2.0",
+ "repo": "ccustine/airjedi-desktop",
+ "source_url": "https://github.com/ccustine/airjedi-desktop/tree/main/.claude/skills/rust-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/ccustine/airjedi-desktop/main/.claude/skills/rust-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "17f60480-0cf9-4f7a-897e-cd4ccf57afc0",
+ "name": "rerender-memo",
+ "namespace": "@TheOrcDev/8bitcn-ui/rerender-memo",
+ "author": "TheOrcDev",
+ "license": "mit",
+ "repo": "TheOrcDev/8bitcn-ui",
+ "source_url": "https://github.com/TheOrcDev/8bitcn-ui/tree/main/.claude/skills/rerender-memo",
+ "raw_url": "https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/.claude/skills/rerender-memo/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "32d4706c-2b71-4dd9-99a2-d57dd821a729",
+ "name": "ast-grep",
+ "namespace": "@xdg/xdg-claude/ast-grep",
+ "author": "xdg",
+ "license": "apache-2.0",
+ "repo": "xdg/xdg-claude",
+ "source_url": "https://github.com/xdg/xdg-claude/tree/main/context-efficient-tools/skills/ast-grep",
+ "raw_url": "https://raw.githubusercontent.com/xdg/xdg-claude/main/context-efficient-tools/skills/ast-grep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

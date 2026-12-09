@@ -1,0 +1,15 @@
+{
+ "id": "b41ee574-bb55-464c-8542-a4898f3d372a",
+ "name": "adding-models",
+ "namespace": "@letta-ai/letta-code/adding-models",
+ "author": "letta-ai",
+ "license": "apache-2.0",
+ "repo": "letta-ai/letta-code",
+ "source_url": "https://github.com/letta-ai/letta-code/tree/main/.skills/adding-models",
+ "raw_url": "https://raw.githubusercontent.com/letta-ai/letta-code/main/.skills/adding-models/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

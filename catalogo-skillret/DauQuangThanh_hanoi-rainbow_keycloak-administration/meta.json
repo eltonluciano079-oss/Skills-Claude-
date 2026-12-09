@@ -1,0 +1,15 @@
+{
+ "id": "070d2695-9c92-4af1-bd83-4ab644dc4ce8",
+ "name": "keycloak-administration",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/keycloak-administration",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/keycloak-administration",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/keycloak-administration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dd8ee4a9-f663-4109-a837-a8c8c3c9bacc",
+ "name": "obsidian-daily",
+ "namespace": "@bastos/skills/obsidian-daily",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/skills",
+ "source_url": "https://github.com/bastos/skills/tree/main/obsidian-daily",
+ "raw_url": "https://raw.githubusercontent.com/bastos/skills/main/obsidian-daily/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

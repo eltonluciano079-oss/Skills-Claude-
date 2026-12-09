@@ -1,0 +1,15 @@
+{
+ "id": "e5c36960-4f53-4794-9186-48a7b59f66e3",
+ "name": "eptr2-consumption-data",
+ "namespace": "@Tideseed/eptr2/eptr2-consumption-data",
+ "author": "Tideseed",
+ "license": "apache-2.0",
+ "repo": "Tideseed/eptr2",
+ "source_url": "https://github.com/Tideseed/eptr2/tree/main/.claude/skills/eptr2-consumption-data",
+ "raw_url": "https://raw.githubusercontent.com/Tideseed/eptr2/main/.claude/skills/eptr2-consumption-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

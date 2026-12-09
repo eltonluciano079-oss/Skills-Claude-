@@ -1,0 +1,15 @@
+{
+ "id": "d18a42ad-37a0-475e-9c04-16f8351454ea",
+ "name": "test-coverage-boost",
+ "namespace": "@j0KZ/mcp-agents/test-coverage-boost",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/.claude/skills/test-coverage-boost",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/.claude/skills/test-coverage-boost/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

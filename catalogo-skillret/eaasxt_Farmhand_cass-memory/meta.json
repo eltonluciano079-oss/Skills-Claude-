@@ -1,0 +1,15 @@
+{
+ "id": "b93d1038-6371-42a0-9c98-90a8c88e0382",
+ "name": "cass-memory",
+ "namespace": "@eaasxt/Farmhand/cass-memory",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/cass-memory",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/cass-memory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

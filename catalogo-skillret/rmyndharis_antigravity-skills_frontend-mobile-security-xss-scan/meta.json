@@ -1,0 +1,15 @@
+{
+ "id": "0a60a744-a8ef-4377-9b52-f0b482e97172",
+ "name": "frontend-mobile-security-xss-scan",
+ "namespace": "@rmyndharis/antigravity-skills/frontend-mobile-security-xss-scan",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/frontend-mobile-security-xss-scan",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/frontend-mobile-security-xss-scan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

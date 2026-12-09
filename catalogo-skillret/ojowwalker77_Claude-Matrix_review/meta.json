@@ -1,0 +1,15 @@
+{
+ "id": "b6ce8805-4adb-4cb9-91ef-59ab9b968767",
+ "name": "Matrix Code Review",
+ "namespace": "@ojowwalker77/Claude-Matrix/review",
+ "author": "ojowwalker77",
+ "license": "mit",
+ "repo": "ojowwalker77/Claude-Matrix",
+ "source_url": "https://github.com/ojowwalker77/Claude-Matrix/tree/main/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/ojowwalker77/Claude-Matrix/main/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

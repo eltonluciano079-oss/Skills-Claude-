@@ -1,0 +1,15 @@
+{
+ "id": "5131fce2-db04-4aac-a33d-c81a554e4d11",
+ "name": "Unity UI Toolkit",
+ "namespace": "@Dev-GOM/claude-code-marketplace/unity-uitoolkit",
+ "author": "Dev-GOM",
+ "license": "apache-2.0",
+ "repo": "Dev-GOM/claude-code-marketplace",
+ "source_url": "https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/unity-dev-toolkit/skills/unity-uitoolkit",
+ "raw_url": "https://raw.githubusercontent.com/Dev-GOM/claude-code-marketplace/main/plugins/unity-dev-toolkit/skills/unity-uitoolkit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

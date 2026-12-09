@@ -1,0 +1,15 @@
+{
+ "id": "5a0af94c-7ccb-425c-a543-eef60d3abd2b",
+ "name": "gemini-exploration-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/gemini-exploration-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/gemini-exploration-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/gemini-exploration-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

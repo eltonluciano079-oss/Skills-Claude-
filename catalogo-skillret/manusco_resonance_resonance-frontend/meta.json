@@ -1,0 +1,15 @@
+{
+ "id": "6bb55ed4-4acc-40ef-b5c9-8445bed24276",
+ "name": "resonance-frontend",
+ "namespace": "@manusco/resonance/resonance-frontend",
+ "author": "manusco",
+ "license": "mit",
+ "repo": "manusco/resonance",
+ "source_url": "https://github.com/manusco/resonance/tree/main/.agent/skills/resonance-frontend",
+ "raw_url": "https://raw.githubusercontent.com/manusco/resonance/main/.agent/skills/resonance-frontend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

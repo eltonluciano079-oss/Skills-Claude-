@@ -1,0 +1,15 @@
+{
+ "id": "67717a7c-4e68-4726-983d-0065e8db2825",
+ "name": "generate-changeset",
+ "namespace": "@seanogdev/dotfiles/generate-changeset",
+ "author": "seanogdev",
+ "license": "mit",
+ "repo": "seanogdev/dotfiles",
+ "source_url": "https://github.com/seanogdev/dotfiles/tree/main/.claude/skills/generate-changeset",
+ "raw_url": "https://raw.githubusercontent.com/seanogdev/dotfiles/main/.claude/skills/generate-changeset/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

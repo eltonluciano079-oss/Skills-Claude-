@@ -1,0 +1,15 @@
+{
+ "id": "2156cc0d-db93-42cf-81b0-fe2356a0d35e",
+ "name": "gigadevice",
+ "namespace": "@Cantara/lib-electronic-components/gigadevice",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/gigadevice",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/gigadevice/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

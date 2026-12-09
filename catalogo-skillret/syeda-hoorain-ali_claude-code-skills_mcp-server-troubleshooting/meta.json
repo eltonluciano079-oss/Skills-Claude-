@@ -1,0 +1,15 @@
+{
+ "id": "3cd95f8a-f503-4940-835d-be32212cebbd",
+ "name": "mcp-server-troubleshooting",
+ "namespace": "@syeda-hoorain-ali/claude-code-skills/mcp-server-troubleshooting",
+ "author": "syeda-hoorain-ali",
+ "license": "mit",
+ "repo": "syeda-hoorain-ali/claude-code-skills",
+ "source_url": "https://github.com/syeda-hoorain-ali/claude-code-skills/tree/main/openai-agents-mcp-server/skills/mcp-server-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/syeda-hoorain-ali/claude-code-skills/main/openai-agents-mcp-server/skills/mcp-server-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

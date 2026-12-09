@@ -1,0 +1,15 @@
+{
+ "id": "7aecdeeb-f5f4-4811-aa16-d52839ddb811",
+ "name": "grey-haven-prompt-engineering",
+ "namespace": "@greyhaven-ai/claude-code-config/prompt-engineering",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/core/skills/prompt-engineering",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/core/skills/prompt-engineering/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

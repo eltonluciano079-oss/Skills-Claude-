@@ -1,0 +1,15 @@
+{
+ "id": "f8efe663-f86e-4656-b021-d627b26d464b",
+ "name": "apply-shadcn",
+ "namespace": "@otoshek/Claude-Code-Toolkit/apply-shadcn",
+ "author": "otoshek",
+ "license": "apache-2.0",
+ "repo": "otoshek/Claude-Code-Toolkit",
+ "source_url": "https://github.com/otoshek/Claude-Code-Toolkit/tree/main/skills/apply-shadcn",
+ "raw_url": "https://raw.githubusercontent.com/otoshek/Claude-Code-Toolkit/main/skills/apply-shadcn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

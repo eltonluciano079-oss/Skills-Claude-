@@ -1,0 +1,15 @@
+{
+ "id": "a20185ab-d153-4a03-85ed-e0120e6e3a70",
+ "name": "detecting-incorrect-memset",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-incorrect-memset",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-incorrect-memset",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-incorrect-memset/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

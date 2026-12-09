@@ -1,0 +1,15 @@
+{
+ "id": "f7e880f7-e7d9-4d63-a315-7277d320c6ee",
+ "name": "suggesting-tooling",
+ "namespace": "@majiayu000/claude-skill-registry/suggesting-tooling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/suggesting-tooling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/suggesting-tooling/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

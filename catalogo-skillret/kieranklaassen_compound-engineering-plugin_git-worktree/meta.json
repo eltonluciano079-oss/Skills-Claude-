@@ -1,0 +1,15 @@
+{
+ "id": "f4d12196-84a6-435e-9f95-617ce8a2610c",
+ "name": "git-worktree",
+ "namespace": "@kieranklaassen/compound-engineering-plugin/git-worktree",
+ "author": "kieranklaassen",
+ "license": "mit",
+ "repo": "kieranklaassen/compound-engineering-plugin",
+ "source_url": "https://github.com/kieranklaassen/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/git-worktree",
+ "raw_url": "https://raw.githubusercontent.com/kieranklaassen/compound-engineering-plugin/main/plugins/compound-engineering/skills/git-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

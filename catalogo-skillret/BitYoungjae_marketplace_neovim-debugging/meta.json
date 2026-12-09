@@ -1,0 +1,15 @@
+{
+ "id": "a53db61d-a996-432d-a50b-ba60432d4706",
+ "name": "neovim-debugging",
+ "namespace": "@BitYoungjae/marketplace/neovim-debugging",
+ "author": "BitYoungjae",
+ "license": "mit",
+ "repo": "BitYoungjae/marketplace",
+ "source_url": "https://github.com/BitYoungjae/marketplace/tree/main/plugins/nvim-doctor/skills/neovim-debugging",
+ "raw_url": "https://raw.githubusercontent.com/BitYoungjae/marketplace/main/plugins/nvim-doctor/skills/neovim-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

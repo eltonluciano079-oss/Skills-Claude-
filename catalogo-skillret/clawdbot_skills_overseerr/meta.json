@@ -1,0 +1,15 @@
+{
+ "id": "12dcd1ee-67af-4484-a20c-b50a1700c94c",
+ "name": "overseerr",
+ "namespace": "@clawdbot/skills/overseerr",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/j1philli/overseerr",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/j1philli/overseerr/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

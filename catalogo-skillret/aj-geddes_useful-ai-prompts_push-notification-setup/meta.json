@@ -1,0 +1,15 @@
+{
+ "id": "0d65cf95-31c8-4bcf-8cb6-bb20ef46de92",
+ "name": "push-notification-setup",
+ "namespace": "@aj-geddes/useful-ai-prompts/push-notification-setup",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/push-notification-setup",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/push-notification-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5024ff96-a9da-4962-86b0-d1421e6a32ce",
+ "name": "secops-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/secops-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/secops-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/secops-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

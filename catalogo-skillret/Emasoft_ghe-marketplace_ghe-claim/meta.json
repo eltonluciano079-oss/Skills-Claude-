@@ -1,0 +1,15 @@
+{
+ "id": "ad0dd48a-9181-4bcb-b37f-2e74f5894289",
+ "name": "ghe-claim",
+ "namespace": "@Emasoft/ghe-marketplace/ghe-claim",
+ "author": "Emasoft",
+ "license": "mit",
+ "repo": "Emasoft/ghe-marketplace",
+ "source_url": "https://github.com/Emasoft/ghe-marketplace/tree/main/plugins/ghe/skills/ghe-claim",
+ "raw_url": "https://raw.githubusercontent.com/Emasoft/ghe-marketplace/main/plugins/ghe/skills/ghe-claim/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

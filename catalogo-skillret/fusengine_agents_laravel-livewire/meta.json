@@ -1,0 +1,15 @@
+{
+ "id": "09e2cd25-86da-49d2-b3e8-6c3fdddea5b5",
+ "name": "laravel-livewire",
+ "namespace": "@fusengine/agents/laravel-livewire",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/laravel-expert/skills/laravel-livewire",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/laravel-expert/skills/laravel-livewire/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

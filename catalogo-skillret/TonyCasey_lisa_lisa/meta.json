@@ -1,0 +1,15 @@
+{
+ "id": "07c3ed3f-5b01-43bc-91d8-1b8fb2d916c5",
+ "name": "lisa",
+ "namespace": "@TonyCasey/lisa/lisa",
+ "author": "TonyCasey",
+ "license": "mit",
+ "repo": "TonyCasey/lisa",
+ "source_url": "https://github.com/TonyCasey/lisa/tree/main/src/project/.lisa/skills/lisa",
+ "raw_url": "https://raw.githubusercontent.com/TonyCasey/lisa/main/src/project/.lisa/skills/lisa/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

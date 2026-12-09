@@ -1,0 +1,15 @@
+{
+ "id": "4bd0f3bc-72c5-43ab-838a-04fd347fb6c6",
+ "name": "bracket-predictor",
+ "namespace": "@OneWave-AI/claude-skills/bracket-predictor",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/bracket-predictor",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/bracket-predictor/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

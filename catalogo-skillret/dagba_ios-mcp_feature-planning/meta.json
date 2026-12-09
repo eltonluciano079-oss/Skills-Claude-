@@ -1,0 +1,15 @@
+{
+ "id": "52a29ba4-186e-4b10-ba7e-2c9d9e571304",
+ "name": "feature-planning",
+ "namespace": "@dagba/ios-mcp/feature-planning",
+ "author": "dagba",
+ "license": "mit",
+ "repo": "dagba/ios-mcp",
+ "source_url": "https://github.com/dagba/ios-mcp/tree/main/skills/feature-planning",
+ "raw_url": "https://raw.githubusercontent.com/dagba/ios-mcp/main/skills/feature-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

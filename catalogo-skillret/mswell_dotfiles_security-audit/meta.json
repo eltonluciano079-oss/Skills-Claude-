@@ -1,0 +1,15 @@
+{
+ "id": "627c5acc-0cf0-4c8d-8e7b-9b6cfd95ba7c",
+ "name": "security-audit",
+ "namespace": "@mswell/dotfiles/security-audit",
+ "author": "mswell",
+ "license": "mit",
+ "repo": "mswell/dotfiles",
+ "source_url": "https://github.com/mswell/dotfiles/tree/master/setup/Skills/security-audit",
+ "raw_url": "https://raw.githubusercontent.com/mswell/dotfiles/master/setup/Skills/security-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

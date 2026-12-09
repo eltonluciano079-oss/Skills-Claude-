@@ -1,0 +1,15 @@
+{
+ "id": "bf2f5202-af36-4660-ac97-f670f3efa569",
+ "name": "pathml",
+ "namespace": "@lifangda/claude-plugins/pathml",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/other-packages/pathml",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/other-packages/pathml/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

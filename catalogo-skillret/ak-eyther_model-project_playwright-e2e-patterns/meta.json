@@ -1,0 +1,15 @@
+{
+ "id": "68d29c81-1ede-45b9-a73d-ac21ed4588a6",
+ "name": "playwright-e2e-patterns",
+ "namespace": "@ak-eyther/model-project/playwright-e2e-patterns",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/.claude/skills/playwright-e2e-patterns",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/.claude/skills/playwright-e2e-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

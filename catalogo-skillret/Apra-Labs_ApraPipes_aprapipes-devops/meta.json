@@ -1,0 +1,15 @@
+{
+ "id": "6b96b8b0-ef56-46ee-bb0f-d8a5f832de6b",
+ "name": "aprapipes-devops",
+ "namespace": "@Apra-Labs/ApraPipes/aprapipes-devops",
+ "author": "Apra-Labs",
+ "license": "mit",
+ "repo": "Apra-Labs/ApraPipes",
+ "source_url": "https://github.com/Apra-Labs/ApraPipes/tree/main/.claude/skills/aprapipes-devops",
+ "raw_url": "https://raw.githubusercontent.com/Apra-Labs/ApraPipes/main/.claude/skills/aprapipes-devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

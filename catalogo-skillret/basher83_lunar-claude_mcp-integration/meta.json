@@ -1,0 +1,15 @@
+{
+ "id": "41a7593c-3e74-43f5-a780-8092a3beeb5f",
+ "name": "mcp-integration",
+ "namespace": "@basher83/lunar-claude/mcp-integration",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/meta/plugin-dev/skills/mcp-integration",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/meta/plugin-dev/skills/mcp-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

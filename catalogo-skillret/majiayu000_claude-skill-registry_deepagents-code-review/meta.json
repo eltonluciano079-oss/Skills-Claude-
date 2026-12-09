@@ -1,0 +1,15 @@
+{
+ "id": "9edea67a-70d5-4b1d-aea5-d0cb6246bd55",
+ "name": "deepagents-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/deepagents-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/deepagents-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/deepagents-code-review/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

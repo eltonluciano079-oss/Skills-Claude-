@@ -1,0 +1,15 @@
+{
+ "id": "e6143bd7-9b8c-42e3-bf0d-efe2e731ac21",
+ "name": "design-assistant",
+ "namespace": "@campbellmcgregor/claude-skills-repo/design-assistant",
+ "author": "campbellmcgregor",
+ "license": "mit",
+ "repo": "campbellmcgregor/claude-skills-repo",
+ "source_url": "https://github.com/campbellmcgregor/claude-skills-repo/tree/main/design-assistant",
+ "raw_url": "https://raw.githubusercontent.com/campbellmcgregor/claude-skills-repo/main/design-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

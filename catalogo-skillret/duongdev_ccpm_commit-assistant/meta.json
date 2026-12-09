@@ -1,0 +1,15 @@
+{
+ "id": "48403a39-eb14-4457-a58a-5fb3ddb80ace",
+ "name": "commit-assistant",
+ "namespace": "@duongdev/ccpm/commit-assistant",
+ "author": "duongdev",
+ "license": "mit",
+ "repo": "duongdev/ccpm",
+ "source_url": "https://github.com/duongdev/ccpm/tree/main/skills/commit-assistant",
+ "raw_url": "https://raw.githubusercontent.com/duongdev/ccpm/main/skills/commit-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

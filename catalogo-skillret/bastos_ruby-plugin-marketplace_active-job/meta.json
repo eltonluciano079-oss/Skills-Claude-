@@ -1,0 +1,15 @@
+{
+ "id": "1e6d1467-2151-471e-a790-4019b4245c89",
+ "name": "active-job",
+ "namespace": "@bastos/ruby-plugin-marketplace/active-job",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/ruby-plugin-marketplace",
+ "source_url": "https://github.com/bastos/ruby-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/active-job",
+ "raw_url": "https://raw.githubusercontent.com/bastos/ruby-plugin-marketplace/main/plugins/ruby-on-rails/skills/active-job/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

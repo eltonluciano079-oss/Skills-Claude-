@@ -1,0 +1,15 @@
+{
+ "id": "6f2e134f-5ca3-4c7d-8d0c-37f36a10f99b",
+ "name": "ansible-automation",
+ "namespace": "@aj-geddes/useful-ai-prompts/ansible-automation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/ansible-automation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/ansible-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

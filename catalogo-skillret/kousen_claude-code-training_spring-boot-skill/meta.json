@@ -1,0 +1,15 @@
+{
+ "id": "5b62c087-aae2-4803-9fd8-a28300f5e0b8",
+ "name": "Spring Boot Best Practices",
+ "namespace": "@kousen/claude-code-training/spring-boot-skill",
+ "author": "kousen",
+ "license": "mit",
+ "repo": "kousen/claude-code-training",
+ "source_url": "https://github.com/kousen/claude-code-training/tree/main/skills-and-plugins/spring-boot-skill",
+ "raw_url": "https://raw.githubusercontent.com/kousen/claude-code-training/main/skills-and-plugins/spring-boot-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

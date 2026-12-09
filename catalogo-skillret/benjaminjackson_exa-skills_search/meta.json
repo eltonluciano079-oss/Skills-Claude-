@@ -1,0 +1,15 @@
+{
+ "id": "2099e321-b9c5-479e-b3d4-d97c4d085959",
+ "name": "exa-websets-search",
+ "namespace": "@benjaminjackson/exa-skills/search",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/exa-skills",
+ "source_url": "https://github.com/benjaminjackson/exa-skills/tree/main/exa-websets/skills/search",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/exa-skills/main/exa-websets/skills/search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

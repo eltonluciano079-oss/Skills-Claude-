@@ -1,0 +1,15 @@
+{
+ "id": "3d9effb2-1c97-4d0e-a202-a142b4d35673",
+ "name": "{project}-domain",
+ "namespace": "@Consiliency/treesitter-chunker/project-domain",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/stack-analyzer/templates/project-domain",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/stack-analyzer/templates/project-domain/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

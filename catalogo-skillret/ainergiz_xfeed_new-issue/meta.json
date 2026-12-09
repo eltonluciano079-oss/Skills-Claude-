@@ -1,0 +1,15 @@
+{
+ "id": "d37059fe-700d-441a-b136-807dddd8b342",
+ "name": "new-issue",
+ "namespace": "@ainergiz/xfeed/new-issue",
+ "author": "ainergiz",
+ "license": "mit",
+ "repo": "ainergiz/xfeed",
+ "source_url": "https://github.com/ainergiz/xfeed/tree/main/.claude/skills/new-issue",
+ "raw_url": "https://raw.githubusercontent.com/ainergiz/xfeed/main/.claude/skills/new-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

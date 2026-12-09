@@ -1,0 +1,15 @@
+{
+ "id": "ff58e994-429c-4cd3-b452-6dfc8f269eb9",
+ "name": "Psychological Stability Monitoring",
+ "namespace": "@majiayu000/claude-skill-registry/psychological-stability",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/psychological-stability",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/psychological-stability/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

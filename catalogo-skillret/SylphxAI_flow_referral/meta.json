@@ -1,0 +1,15 @@
+{
+ "id": "2c4a2d98-bb97-436b-a23d-ae4852d57872",
+ "name": "referral",
+ "namespace": "@SylphxAI/flow/referral",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/referral",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/referral/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

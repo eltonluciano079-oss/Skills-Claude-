@@ -1,0 +1,15 @@
+{
+ "id": "b98932af-0717-4bca-9b3f-8f85780d09f1",
+ "name": "api-patterns",
+ "namespace": "@xenitV1/Antigravity-Workflows/api-patterns",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/api-patterns",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/api-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

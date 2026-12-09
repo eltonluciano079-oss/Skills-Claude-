@@ -1,0 +1,15 @@
+{
+ "id": "efaa84d0-ca05-4467-a753-e158a6b9c0c3",
+ "name": "youtube-transcribe-skill",
+ "namespace": "@feiskyer/codex-settings/youtube-transcribe-skill",
+ "author": "feiskyer",
+ "license": "mit",
+ "repo": "feiskyer/codex-settings",
+ "source_url": "https://github.com/feiskyer/codex-settings/tree/main/skills/youtube-transcribe-skill",
+ "raw_url": "https://raw.githubusercontent.com/feiskyer/codex-settings/main/skills/youtube-transcribe-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

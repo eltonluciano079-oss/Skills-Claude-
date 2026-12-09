@@ -1,0 +1,15 @@
+{
+ "id": "072c70f4-801d-4793-b8ff-80878b47c1ba",
+ "name": "prompt-architect",
+ "namespace": "@DNYoussef/ai-chrome-extension/prompt-architect",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/prompt-architect",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/prompt-architect/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

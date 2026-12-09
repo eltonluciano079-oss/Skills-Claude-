@@ -1,0 +1,15 @@
+{
+ "id": "efd458d5-5a6f-4ca1-bed4-058beb355a62",
+ "name": "Bun Runtime",
+ "namespace": "@secondsky/claude-skills/bun-runtime",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-runtime",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-runtime/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

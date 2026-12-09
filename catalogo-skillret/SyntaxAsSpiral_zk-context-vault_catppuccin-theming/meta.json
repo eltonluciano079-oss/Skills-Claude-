@@ -1,0 +1,15 @@
+{
+ "id": "c0334327-11be-40e3-8af5-7fc4123dcd18",
+ "name": "catppuccin-theming",
+ "namespace": "@SyntaxAsSpiral/zk-context-vault/catppuccin-theming",
+ "author": "SyntaxAsSpiral",
+ "license": "mit",
+ "repo": "SyntaxAsSpiral/zk-context-vault",
+ "source_url": "https://github.com/SyntaxAsSpiral/zk-context-vault/tree/master/skills/catppuccin-theming",
+ "raw_url": "https://raw.githubusercontent.com/SyntaxAsSpiral/zk-context-vault/master/skills/catppuccin-theming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

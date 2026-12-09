@@ -1,0 +1,15 @@
+{
+ "id": "87c4927e-b325-4086-a23e-de92ab495335",
+ "name": "nx-monorepo-generator",
+ "namespace": "@majiayu000/claude-skill-registry/nx-monorepo-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/nx-monorepo-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/nx-monorepo-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

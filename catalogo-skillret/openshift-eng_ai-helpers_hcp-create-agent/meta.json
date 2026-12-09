@@ -1,0 +1,15 @@
+{
+ "id": "85379faf-7159-4b9c-a75b-fcf91e1721aa",
+ "name": "HyperShift Agent Provider",
+ "namespace": "@openshift-eng/ai-helpers/hcp-create-agent",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/hcp/skills/hcp-create-agent",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/hcp/skills/hcp-create-agent/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

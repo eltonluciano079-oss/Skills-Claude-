@@ -1,0 +1,15 @@
+{
+ "id": "f8e7c208-2f3d-4ab1-9511-f6030fff83a5",
+ "name": "tree-visualization",
+ "namespace": "@roeimed0/rrna-phylo/skill.md",
+ "author": "roeimed0",
+ "license": "mit",
+ "repo": "roeimed0/rrna-phylo",
+ "source_url": "https://github.com/roeimed0/rrna-phylo/tree/main/.claude/skills/tree-visualization/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/roeimed0/rrna-phylo/main/.claude/skills/tree-visualization/skill.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

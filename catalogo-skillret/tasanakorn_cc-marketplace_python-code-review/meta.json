@@ -1,0 +1,15 @@
+{
+ "id": "5b596f53-9843-45f9-9821-f4534edea480",
+ "name": "python-code-review",
+ "namespace": "@tasanakorn/cc-marketplace/python-code-review",
+ "author": "tasanakorn",
+ "license": "mit",
+ "repo": "tasanakorn/cc-marketplace",
+ "source_url": "https://github.com/tasanakorn/cc-marketplace/tree/main/plugins/python-dev/skills/python-code-review",
+ "raw_url": "https://raw.githubusercontent.com/tasanakorn/cc-marketplace/main/plugins/python-dev/skills/python-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

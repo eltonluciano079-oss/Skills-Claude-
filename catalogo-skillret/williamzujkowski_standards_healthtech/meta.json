@@ -1,0 +1,15 @@
+{
+ "id": "ccb3af44-ff73-43f3-b4cd-b6f1a59a3914",
+ "name": "healthtech-hipaa",
+ "namespace": "@williamzujkowski/standards/healthtech",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/compliance/healthtech",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/compliance/healthtech/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7971d8f9-c7ea-4301-a183-d93b73d531a8",
+ "name": "system-info",
+ "namespace": "@UKGovernmentBEIS/inspect_ai/system-info",
+ "author": "UKGovernmentBEIS",
+ "license": "mit",
+ "repo": "UKGovernmentBEIS/inspect_ai",
+ "source_url": "https://github.com/UKGovernmentBEIS/inspect_ai/tree/main/examples/skills/skills/system-info",
+ "raw_url": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_ai/main/examples/skills/skills/system-info/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

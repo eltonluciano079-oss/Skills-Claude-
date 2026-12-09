@@ -1,0 +1,15 @@
+{
+ "id": "93a4ae54-40f4-41e1-9e49-a3a58623bd88",
+ "name": "openspec-change-closure",
+ "namespace": "@bacoco/BMad-Skills/openspec-change-closure",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/openspec-change-closure",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/openspec-change-closure/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

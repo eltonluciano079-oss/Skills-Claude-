@@ -1,0 +1,15 @@
+{
+ "id": "1ab014f5-8137-44b3-8fe2-1b1d6e71149f",
+ "name": "war-room-ops",
+ "namespace": "@gtmagents/gtm-agents/war-room-ops",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/product-launch-orchestration/skills/war-room-ops",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/product-launch-orchestration/skills/war-room-ops/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "business_ops"
+}

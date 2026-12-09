@@ -1,0 +1,15 @@
+{
+ "id": "bdab6ff2-ac50-41ed-9dcd-01443129e931",
+ "name": "codebase-overview",
+ "namespace": "@lis186/SourceAtlas/codebase-overview",
+ "author": "lis186",
+ "license": "mit",
+ "repo": "lis186/SourceAtlas",
+ "source_url": "https://github.com/lis186/SourceAtlas/tree/main/plugin/skills/codebase-overview",
+ "raw_url": "https://raw.githubusercontent.com/lis186/SourceAtlas/main/plugin/skills/codebase-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

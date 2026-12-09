@@ -1,0 +1,15 @@
+{
+ "id": "df624592-0483-40a3-a22d-845370afa618",
+ "name": "Rigorous Scientific Debugging",
+ "namespace": "@majiayu000/claude-skill-registry/rigorous-scientific-debugging",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rigorous-scientific-debugging",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rigorous-scientific-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

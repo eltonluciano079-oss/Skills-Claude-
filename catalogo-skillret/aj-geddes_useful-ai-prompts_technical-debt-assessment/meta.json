@@ -1,0 +1,15 @@
+{
+ "id": "d7d50477-b98a-4024-8109-46b312ecfee7",
+ "name": "technical-debt-assessment",
+ "namespace": "@aj-geddes/useful-ai-prompts/technical-debt-assessment",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/technical-debt-assessment",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/technical-debt-assessment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

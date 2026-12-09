@@ -1,0 +1,15 @@
+{
+ "id": "6737e57c-c326-4af4-b5bf-09795ce95c6b",
+ "name": "gitlab-cicd-pipeline",
+ "namespace": "@aj-geddes/useful-ai-prompts/gitlab-cicd-pipeline",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/gitlab-cicd-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/gitlab-cicd-pipeline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9ff6b24c-961f-41b5-9be3-42afb7f333dc",
+ "name": "current-location-weather",
+ "namespace": "@DanielMax937/pocker/current-location-weather",
+ "author": "DanielMax937",
+ "license": "mit",
+ "repo": "DanielMax937/pocker",
+ "source_url": "https://github.com/DanielMax937/pocker/tree/main/current-location-weather",
+ "raw_url": "https://raw.githubusercontent.com/DanielMax937/pocker/main/current-location-weather/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

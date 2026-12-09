@@ -1,0 +1,15 @@
+{
+ "id": "e3e8347e-5a7e-4423-9fa8-df777778ac8e",
+ "name": "claude-design-pack",
+ "namespace": "@Peiiii/skild/claude-design-pack",
+ "author": "Peiiii",
+ "license": "mit",
+ "repo": "Peiiii/skild",
+ "source_url": "https://github.com/Peiiii/skild/tree/main/skillsets/claude-design-pack",
+ "raw_url": "https://raw.githubusercontent.com/Peiiii/skild/main/skillsets/claude-design-pack/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

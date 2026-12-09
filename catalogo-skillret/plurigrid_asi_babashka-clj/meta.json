@@ -1,0 +1,15 @@
+{
+ "id": "fa9499d0-f9f6-4985-9e50-7b7ec8e482d2",
+ "name": "babashka-clj",
+ "namespace": "@plurigrid/asi/babashka-clj",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/babashka-clj",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/babashka-clj/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

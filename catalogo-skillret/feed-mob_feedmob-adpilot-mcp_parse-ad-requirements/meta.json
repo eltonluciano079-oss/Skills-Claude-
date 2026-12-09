@@ -1,0 +1,15 @@
+{
+ "id": "5a8d2681-1f00-49d4-b21e-985f0a101fc4",
+ "name": "parse-ad-requirements",
+ "namespace": "@feed-mob/feedmob-adpilot-mcp/parse-ad-requirements",
+ "author": "feed-mob",
+ "license": "mit",
+ "repo": "feed-mob/feedmob-adpilot-mcp",
+ "source_url": "https://github.com/feed-mob/feedmob-adpilot-mcp/tree/master/src/plugins/parse-ad-requirements/skills/parse-ad-requirements",
+ "raw_url": "https://raw.githubusercontent.com/feed-mob/feedmob-adpilot-mcp/master/src/plugins/parse-ad-requirements/skills/parse-ad-requirements/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

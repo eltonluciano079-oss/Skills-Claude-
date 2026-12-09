@@ -1,0 +1,15 @@
+{
+ "id": "4d668ba9-9bf4-43c0-a771-a40df0a7c9e0",
+ "name": "convex-auth",
+ "namespace": "@astersnake/convex-claude-plugin/convex-auth",
+ "author": "astersnake",
+ "license": "mit",
+ "repo": "astersnake/convex-claude-plugin",
+ "source_url": "https://github.com/astersnake/convex-claude-plugin/tree/main/skills/convex-auth",
+ "raw_url": "https://raw.githubusercontent.com/astersnake/convex-claude-plugin/main/skills/convex-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

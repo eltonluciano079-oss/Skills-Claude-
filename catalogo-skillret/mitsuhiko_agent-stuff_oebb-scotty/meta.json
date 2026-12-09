@@ -1,0 +1,15 @@
+{
+ "id": "df7ea622-8b7e-4432-a1e7-87a32339c907",
+ "name": "oebb-scotty",
+ "namespace": "@mitsuhiko/agent-stuff/oebb-scotty",
+ "author": "mitsuhiko",
+ "license": "apache-2.0",
+ "repo": "mitsuhiko/agent-stuff",
+ "source_url": "https://github.com/mitsuhiko/agent-stuff/tree/main/skills/oebb-scotty",
+ "raw_url": "https://raw.githubusercontent.com/mitsuhiko/agent-stuff/main/skills/oebb-scotty/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "04cee9ac-5bfa-4979-b91d-d096fac95fc1",
+ "name": "translate-pdf",
+ "namespace": "@wshuyi/translate-pdf-skill/translate-pdf",
+ "author": "wshuyi",
+ "license": "mit",
+ "repo": "wshuyi/translate-pdf-skill",
+ "source_url": "https://github.com/wshuyi/translate-pdf-skill/tree/main/skills/translate-pdf",
+ "raw_url": "https://raw.githubusercontent.com/wshuyi/translate-pdf-skill/main/skills/translate-pdf/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c02eb3eb-89ea-4df3-8277-5c0a566d4b74",
+ "name": "reading-plan-designer",
+ "namespace": "@majiayu000/claude-skill-registry/reading-plan-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/reading-plan-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/reading-plan-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

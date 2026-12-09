@@ -1,0 +1,15 @@
+{
+ "id": "9e86f0e4-2fbc-4a0e-8029-ac846f696ca3",
+ "name": "competitor-analysis",
+ "namespace": "@aj-geddes/useful-ai-prompts/competitor-analysis",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/competitor-analysis",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/competitor-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

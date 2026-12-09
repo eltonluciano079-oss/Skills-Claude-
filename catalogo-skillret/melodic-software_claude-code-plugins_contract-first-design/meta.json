@@ -1,0 +1,15 @@
+{
+ "id": "4076f575-4400-450a-ae2f-4cf853edff66",
+ "name": "contract-first-design",
+ "namespace": "@melodic-software/claude-code-plugins/contract-first-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/spec-driven-development/skills/contract-first-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/spec-driven-development/skills/contract-first-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

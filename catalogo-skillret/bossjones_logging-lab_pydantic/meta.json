@@ -1,0 +1,15 @@
+{
+ "id": "37f2278e-f6ef-43e9-946d-f58d1008c6d9",
+ "name": "pydantic",
+ "namespace": "@bossjones/logging-lab/pydantic",
+ "author": "bossjones",
+ "license": "mit",
+ "repo": "bossjones/logging-lab",
+ "source_url": "https://github.com/bossjones/logging-lab/tree/main/.claude/skills/pydantic",
+ "raw_url": "https://raw.githubusercontent.com/bossjones/logging-lab/main/.claude/skills/pydantic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7278f464-033b-4c3c-b42a-30d19334bd0b",
+ "name": "commit",
+ "namespace": "@jmreicha/lazycfg/commit",
+ "author": "jmreicha",
+ "license": "mit",
+ "repo": "jmreicha/lazycfg",
+ "source_url": "https://github.com/jmreicha/lazycfg/tree/main/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/jmreicha/lazycfg/main/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

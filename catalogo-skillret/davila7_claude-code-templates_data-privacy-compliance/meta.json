@@ -1,0 +1,15 @@
+{
+ "id": "a9b9b09e-ac4d-452c-82d1-cd7504573896",
+ "name": "Data Privacy Compliance",
+ "namespace": "@davila7/claude-code-templates/data-privacy-compliance",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/enterprise-communication/data-privacy-compliance",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

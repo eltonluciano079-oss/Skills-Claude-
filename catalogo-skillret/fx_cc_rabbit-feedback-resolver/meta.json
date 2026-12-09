@@ -1,0 +1,15 @@
+{
+ "id": "a702d8ef-4b63-4ef7-b4de-b59e4cb04cb6",
+ "name": "rabbit-feedback-resolver",
+ "namespace": "@fx/cc/rabbit-feedback-resolver",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/rabbit-feedback-resolver",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/rabbit-feedback-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

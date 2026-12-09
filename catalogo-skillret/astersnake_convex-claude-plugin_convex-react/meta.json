@@ -1,0 +1,15 @@
+{
+ "id": "22b2d0df-0dc5-4b99-90f2-10dcfbb9491a",
+ "name": "convex-react",
+ "namespace": "@astersnake/convex-claude-plugin/convex-react",
+ "author": "astersnake",
+ "license": "mit",
+ "repo": "astersnake/convex-claude-plugin",
+ "source_url": "https://github.com/astersnake/convex-claude-plugin/tree/main/skills/convex-react",
+ "raw_url": "https://raw.githubusercontent.com/astersnake/convex-claude-plugin/main/skills/convex-react/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

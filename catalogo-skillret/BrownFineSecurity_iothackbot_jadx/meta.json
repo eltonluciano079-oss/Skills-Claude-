@@ -1,0 +1,15 @@
+{
+ "id": "1c97d2f3-d2a1-4722-97ce-e81045bd622c",
+ "name": "jadx",
+ "namespace": "@BrownFineSecurity/iothackbot/jadx",
+ "author": "BrownFineSecurity",
+ "license": "mit",
+ "repo": "BrownFineSecurity/iothackbot",
+ "source_url": "https://github.com/BrownFineSecurity/iothackbot/tree/master/skills/jadx",
+ "raw_url": "https://raw.githubusercontent.com/BrownFineSecurity/iothackbot/master/skills/jadx/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "security"
+}

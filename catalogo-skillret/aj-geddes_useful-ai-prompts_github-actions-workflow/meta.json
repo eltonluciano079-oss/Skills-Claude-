@@ -1,0 +1,15 @@
+{
+ "id": "a770b1ed-b753-446a-9555-63e7be17cbdf",
+ "name": "github-actions-workflow",
+ "namespace": "@aj-geddes/useful-ai-prompts/github-actions-workflow",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/github-actions-workflow",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/github-actions-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

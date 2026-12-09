@@ -1,0 +1,15 @@
+{
+ "id": "38ef5229-bcc4-4440-ba5c-e8e138b140a0",
+ "name": "ui-design",
+ "namespace": "@ckorhonen/claude-skills/ui-design",
+ "author": "ckorhonen",
+ "license": "mit",
+ "repo": "ckorhonen/claude-skills",
+ "source_url": "https://github.com/ckorhonen/claude-skills/tree/main/skills/ui-design",
+ "raw_url": "https://raw.githubusercontent.com/ckorhonen/claude-skills/main/skills/ui-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

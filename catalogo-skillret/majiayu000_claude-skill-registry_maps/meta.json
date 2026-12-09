@@ -1,0 +1,15 @@
+{
+ "id": "246a566a-c888-4f28-8f4f-316c3d1d9142",
+ "name": "maps",
+ "namespace": "@majiayu000/claude-skill-registry/maps",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/maps",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/maps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

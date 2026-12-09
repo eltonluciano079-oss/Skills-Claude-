@@ -1,0 +1,15 @@
+{
+ "id": "224e04d3-c542-4f2b-a12d-e09ff1e7aee3",
+ "name": "sandbox-architect",
+ "namespace": "@nathanonn/claude-skills-sandbox-architect/sandbox-architect",
+ "author": "nathanonn",
+ "license": "mit",
+ "repo": "nathanonn/claude-skills-sandbox-architect",
+ "source_url": "https://github.com/nathanonn/claude-skills-sandbox-architect/tree/main/.claude/skills/sandbox-architect",
+ "raw_url": "https://raw.githubusercontent.com/nathanonn/claude-skills-sandbox-architect/main/.claude/skills/sandbox-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

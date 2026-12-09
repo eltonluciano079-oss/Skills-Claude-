@@ -1,0 +1,15 @@
+{
+ "id": "d1b3449e-309f-4f5d-b0fe-ff9a52cdfffa",
+ "name": "symfony:doctrine-migrations",
+ "namespace": "@MakFly/superpowers-symfony/doctrine-migrations",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/doctrine-migrations",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/doctrine-migrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

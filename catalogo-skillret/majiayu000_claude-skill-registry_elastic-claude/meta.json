@@ -1,0 +1,15 @@
+{
+ "id": "845acd7a-4093-4968-b8f2-ebef18f6b794",
+ "name": "elastic-claude",
+ "namespace": "@majiayu000/claude-skill-registry/elastic-claude",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/elastic-claude",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/elastic-claude/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

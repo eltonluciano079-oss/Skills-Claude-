@@ -1,0 +1,15 @@
+{
+ "id": "7df184d5-bf53-4649-bd17-32d638400883",
+ "name": "github",
+ "namespace": "@TerminalSkills/skills/github",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

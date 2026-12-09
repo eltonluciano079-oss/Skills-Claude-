@@ -1,0 +1,15 @@
+{
+ "id": "32a56d04-e70f-404d-97f5-1d0b8aa19460",
+ "name": "uptime-monitoring",
+ "namespace": "@aj-geddes/useful-ai-prompts/uptime-monitoring",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/uptime-monitoring",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/uptime-monitoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

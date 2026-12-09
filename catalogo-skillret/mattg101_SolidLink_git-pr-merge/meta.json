@@ -1,0 +1,15 @@
+{
+ "id": "05013fc0-7f0d-43e6-8918-e4633d576b65",
+ "name": "git-pr-merge",
+ "namespace": "@mattg101/SolidLink/git-pr-merge",
+ "author": "mattg101",
+ "license": "mit",
+ "repo": "mattg101/SolidLink",
+ "source_url": "https://github.com/mattg101/SolidLink/tree/main/docs/dev/.agent/skills/git-pr-merge",
+ "raw_url": "https://raw.githubusercontent.com/mattg101/SolidLink/main/docs/dev/.agent/skills/git-pr-merge/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

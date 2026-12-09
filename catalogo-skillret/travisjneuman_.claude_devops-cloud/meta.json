@@ -1,0 +1,15 @@
+{
+ "id": "f03bb7bb-3ee5-4544-b721-08d38c39c418",
+ "name": "devops-cloud",
+ "namespace": "@travisjneuman/.claude/devops-cloud",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/devops-cloud",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/devops-cloud/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

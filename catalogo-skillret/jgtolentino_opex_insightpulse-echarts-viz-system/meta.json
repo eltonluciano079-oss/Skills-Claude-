@@ -1,0 +1,15 @@
+{
+ "id": "8a3627a2-1dc2-478a-b8bb-49e543094af3",
+ "name": "insightpulse-echarts-viz-system",
+ "namespace": "@jgtolentino/opex/insightpulse-echarts-viz-system",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/agents/skills/insightpulse-echarts-viz-system",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/agents/skills/insightpulse-echarts-viz-system/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

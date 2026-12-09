@@ -1,0 +1,15 @@
+{
+ "id": "67a250fa-a70a-483a-b5aa-584993ddab38",
+ "name": "convert-to-json",
+ "namespace": "@lucasrueda/ralph-opencode/convert-to-json",
+ "author": "lucasrueda",
+ "license": "mit",
+ "repo": "lucasrueda/ralph-opencode",
+ "source_url": "https://github.com/lucasrueda/ralph-opencode/tree/main/skills/convert-to-json",
+ "raw_url": "https://raw.githubusercontent.com/lucasrueda/ralph-opencode/main/skills/convert-to-json/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

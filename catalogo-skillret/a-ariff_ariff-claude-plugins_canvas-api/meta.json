@@ -1,0 +1,15 @@
+{
+ "id": "f80f130d-1c2c-4f42-9ffa-29dda3d03e27",
+ "name": "canvas-api",
+ "namespace": "@a-ariff/ariff-claude-plugins/canvas-api",
+ "author": "a-ariff",
+ "license": "mit",
+ "repo": "a-ariff/ariff-claude-plugins",
+ "source_url": "https://github.com/a-ariff/ariff-claude-plugins/tree/main/plugins/canvas-api/skills/canvas-api",
+ "raw_url": "https://raw.githubusercontent.com/a-ariff/ariff-claude-plugins/main/plugins/canvas-api/skills/canvas-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

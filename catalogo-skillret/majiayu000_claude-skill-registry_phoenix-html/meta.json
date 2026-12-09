@@ -1,0 +1,15 @@
+{
+ "id": "70649a08-7b43-451e-979d-13d7e2615c43",
+ "name": "phoenix-html",
+ "namespace": "@majiayu000/claude-skill-registry/phoenix-html",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/phoenix-html",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/phoenix-html/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a66b333c-b4db-4ea5-9552-50b7da0ffe36",
+ "name": "know:sync",
+ "namespace": "@conduit-ui/know-plugin/sync",
+ "author": "conduit-ui",
+ "license": "mit",
+ "repo": "conduit-ui/know-plugin",
+ "source_url": "https://github.com/conduit-ui/know-plugin/tree/main/skills/sync",
+ "raw_url": "https://raw.githubusercontent.com/conduit-ui/know-plugin/main/skills/sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

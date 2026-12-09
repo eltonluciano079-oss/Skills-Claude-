@@ -1,0 +1,15 @@
+{
+ "id": "5522bba9-1e15-4ba9-946f-5425cce41e13",
+ "name": "Marketplace Management Skill",
+ "namespace": "@randlee/synaptic-canvas/marketplace-management-skill.md",
+ "author": "randlee",
+ "license": "mit",
+ "repo": "randlee/synaptic-canvas",
+ "source_url": "https://github.com/randlee/synaptic-canvas/tree/main/.claude/agents/marketplace-management-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/randlee/synaptic-canvas/main/.claude/agents/marketplace-management-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

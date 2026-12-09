@@ -1,0 +1,15 @@
+{
+ "id": "9fadad06-a84c-4408-9062-a30522aca6f3",
+ "name": "type-hint-adder",
+ "namespace": "@omriwen/PRISM/type-hint-adder",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/type-hint-adder",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/type-hint-adder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

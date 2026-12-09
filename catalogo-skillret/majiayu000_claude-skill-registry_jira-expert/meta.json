@@ -1,0 +1,15 @@
+{
+ "id": "a8425ac3-3dd7-41b9-a49d-af9e9ed58a53",
+ "name": "jira-expert",
+ "namespace": "@majiayu000/claude-skill-registry/jira-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/jira-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/jira-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

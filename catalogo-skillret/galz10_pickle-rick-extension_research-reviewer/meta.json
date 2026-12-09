@@ -1,0 +1,15 @@
+{
+ "id": "a50849ba-952a-486f-abd2-01817a4224dd",
+ "name": "research-reviewer",
+ "namespace": "@galz10/pickle-rick-extension/research-reviewer",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/research-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/research-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

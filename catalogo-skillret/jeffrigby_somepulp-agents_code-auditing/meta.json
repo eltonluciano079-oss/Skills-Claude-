@@ -1,0 +1,15 @@
+{
+ "id": "2545807d-dd56-466f-bed0-989190215ce3",
+ "name": "code-auditing",
+ "namespace": "@jeffrigby/somepulp-agents/code-auditing",
+ "author": "jeffrigby",
+ "license": "mit",
+ "repo": "jeffrigby/somepulp-agents",
+ "source_url": "https://github.com/jeffrigby/somepulp-agents/tree/main/plugins/codebase-health/skills/code-auditing",
+ "raw_url": "https://raw.githubusercontent.com/jeffrigby/somepulp-agents/main/plugins/codebase-health/skills/code-auditing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2b981a77-f64a-4e06-b338-419aa0356757",
+ "name": "using-ops-team",
+ "namespace": "@majiayu000/claude-skill-registry/using-ops-team",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/using-ops-team",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/using-ops-team/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "devops_infra"
+}

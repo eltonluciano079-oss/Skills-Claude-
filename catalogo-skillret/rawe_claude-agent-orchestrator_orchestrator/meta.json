@@ -1,0 +1,15 @@
+{
+ "id": "83958a7a-4774-4682-aac2-39bb2a7852d3",
+ "name": "orchestrator",
+ "namespace": "@rawe/claude-agent-orchestrator/orchestrator",
+ "author": "rawe",
+ "license": "mit",
+ "repo": "rawe/claude-agent-orchestrator",
+ "source_url": "https://github.com/rawe/claude-agent-orchestrator/tree/main/plugins/orchestrator/skills/orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/rawe/claude-agent-orchestrator/main/plugins/orchestrator/skills/orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

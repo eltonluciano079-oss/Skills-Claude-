@@ -1,0 +1,15 @@
+{
+ "id": "42bd29f9-9277-4724-82f7-ea78aede4bea",
+ "name": "github-skill",
+ "namespace": "@kubiyabot/skill/github-skill",
+ "author": "kubiyabot",
+ "license": "apache-2.0",
+ "repo": "kubiyabot/skill",
+ "source_url": "https://github.com/kubiyabot/skill/tree/main/examples/wasm-skills/github-skill",
+ "raw_url": "https://raw.githubusercontent.com/kubiyabot/skill/main/examples/wasm-skills/github-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f38d5013-9e6a-456b-82e5-26bf2acd5e1f",
+ "name": "helix-interact",
+ "namespace": "@david-crespo/dotfiles/helix-interact",
+ "author": "david-crespo",
+ "license": "mit",
+ "repo": "david-crespo/dotfiles",
+ "source_url": "https://github.com/david-crespo/dotfiles/tree/main/claude/skills/helix-interact",
+ "raw_url": "https://raw.githubusercontent.com/david-crespo/dotfiles/main/claude/skills/helix-interact/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

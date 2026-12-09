@@ -1,0 +1,15 @@
+{
+ "id": "6af807d3-a09c-4141-bc10-42e326020c3c",
+ "name": "technical-writing",
+ "namespace": "@rsmdt/the-startup/technical-writing",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/development/technical-writing",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/development/technical-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

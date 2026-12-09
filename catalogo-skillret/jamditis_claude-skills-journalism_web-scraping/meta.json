@@ -1,0 +1,15 @@
+{
+ "id": "58d935ed-aa8b-4cd6-aad9-7f3feb22dd0c",
+ "name": "web-scraping",
+ "namespace": "@jamditis/claude-skills-journalism/web-scraping",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/web-scraping",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/web-scraping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

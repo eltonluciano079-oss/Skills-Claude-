@@ -1,0 +1,15 @@
+{
+ "id": "c334c6e8-d03a-4d32-8348-520fd04de3ee",
+ "name": "context-extractor",
+ "namespace": "@majiayu000/claude-skill-registry/context-extractor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/context-extractor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/context-extractor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

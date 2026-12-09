@@ -1,0 +1,15 @@
+{
+ "id": "baa952b1-9649-4f6d-b44e-6bd3f6ba63dc",
+ "name": "scum-score",
+ "namespace": "@plurigrid/asi/scum-score",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/scum-score",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/scum-score/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

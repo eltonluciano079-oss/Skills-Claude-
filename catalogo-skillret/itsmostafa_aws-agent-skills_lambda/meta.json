@@ -1,0 +1,15 @@
+{
+ "id": "5e9bcad2-656e-41f1-bd2c-34085b9eb118",
+ "name": "lambda",
+ "namespace": "@itsmostafa/aws-agent-skills/lambda",
+ "author": "itsmostafa",
+ "license": "mit",
+ "repo": "itsmostafa/aws-agent-skills",
+ "source_url": "https://github.com/itsmostafa/aws-agent-skills/tree/main/skills/lambda",
+ "raw_url": "https://raw.githubusercontent.com/itsmostafa/aws-agent-skills/main/skills/lambda/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

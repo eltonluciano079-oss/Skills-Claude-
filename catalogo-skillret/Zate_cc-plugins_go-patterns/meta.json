@@ -1,0 +1,15 @@
+{
+ "id": "805444dc-0c1d-40c0-8c3b-6bf30bab1678",
+ "name": "go-patterns",
+ "namespace": "@Zate/cc-plugins/go-patterns",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/go-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/go-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

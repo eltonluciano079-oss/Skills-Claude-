@@ -1,0 +1,15 @@
+{
+ "id": "bb672aef-1e4d-419c-818e-356b0ff3f22a",
+ "name": "visual-regression-tester",
+ "namespace": "@patricio0312rev/skills/visual-regression-tester",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/testing/visual-regression-tester",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/testing/visual-regression-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

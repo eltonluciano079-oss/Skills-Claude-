@@ -1,0 +1,15 @@
+{
+ "id": "a64f4711-58a7-45a0-a5da-99ad4494028c",
+ "name": "browser-history-acset",
+ "namespace": "@plurigrid/asi/browser-history-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/browser-history-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/browser-history-acset/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fbf8657f-4e22-47b8-b7e6-e93a9aa1d8c0",
+ "name": "Reviewing Llama Stack Code",
+ "namespace": "@bbrowning/bbrowning-claude-marketplace/llama-stack",
+ "author": "bbrowning",
+ "license": "apache-2.0",
+ "repo": "bbrowning/bbrowning-claude-marketplace",
+ "source_url": "https://github.com/bbrowning/bbrowning-claude-marketplace/tree/main/bbrowning-claude/skills/llama-stack",
+ "raw_url": "https://raw.githubusercontent.com/bbrowning/bbrowning-claude-marketplace/main/bbrowning-claude/skills/llama-stack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

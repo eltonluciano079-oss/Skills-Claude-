@@ -1,0 +1,15 @@
+{
+ "id": "d7967422-3d3c-451c-8e7a-8e04e891334c",
+ "name": "architecture-patterns",
+ "namespace": "@Zate/cc-plugins/architecture-patterns",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/architecture-patterns",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/architecture-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

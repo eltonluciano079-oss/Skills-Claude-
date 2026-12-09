@@ -1,0 +1,15 @@
+{
+ "id": "74299f5b-de5a-4110-8443-dfa731142369",
+ "name": "fosmvvm-viewmodel-generator",
+ "namespace": "@foscomputerservices/FOSUtilities/fosmvvm-viewmodel-generator",
+ "author": "foscomputerservices",
+ "license": "apache-2.0",
+ "repo": "foscomputerservices/FOSUtilities",
+ "source_url": "https://github.com/foscomputerservices/FOSUtilities/tree/main/.claude/skills/fosmvvm-viewmodel-generator",
+ "raw_url": "https://raw.githubusercontent.com/foscomputerservices/FOSUtilities/main/.claude/skills/fosmvvm-viewmodel-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

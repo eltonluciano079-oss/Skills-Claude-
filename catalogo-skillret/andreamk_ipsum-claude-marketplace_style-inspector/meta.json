@@ -1,0 +1,15 @@
+{
+ "id": "e898fbf5-904c-4110-942f-c3d8d357c91e",
+ "name": "Style Inspector",
+ "namespace": "@andreamk/ipsum-claude-marketplace/style-inspector",
+ "author": "andreamk",
+ "license": "mit",
+ "repo": "andreamk/ipsum-claude-marketplace",
+ "source_url": "https://github.com/andreamk/ipsum-claude-marketplace/tree/master/plugins/ipsum-web-inspector/skills/style-inspector",
+ "raw_url": "https://raw.githubusercontent.com/andreamk/ipsum-claude-marketplace/master/plugins/ipsum-web-inspector/skills/style-inspector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "22857084-960f-4df1-baf6-d14a2ca07480",
+ "name": "Bun Bundler",
+ "namespace": "@secondsky/claude-skills/bun-bundler",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-bundler",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-bundler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

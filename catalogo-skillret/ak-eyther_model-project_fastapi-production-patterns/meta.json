@@ -1,0 +1,15 @@
+{
+ "id": "7ffbb10c-2ae6-4e23-bbd2-9644ce8965fe",
+ "name": "fastapi-production-patterns",
+ "namespace": "@ak-eyther/model-project/fastapi-production-patterns",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/codex/skills/fastapi-production-patterns",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/codex/skills/fastapi-production-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

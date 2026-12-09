@@ -1,0 +1,15 @@
+{
+ "id": "e2ebb5bf-f3b2-470f-b00a-ceba9a4dde05",
+ "name": "resource-exhaustion-dos-ai-generated-code",
+ "namespace": "@harperaa/secure-claude-skills/resource-exhaustion",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-awareness/resource-exhaustion",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-awareness/resource-exhaustion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

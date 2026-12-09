@@ -1,0 +1,15 @@
+{
+ "id": "c29e8edb-e078-48a8-b22a-1b0aa72ed142",
+ "name": "iqd",
+ "namespace": "@Cantara/lib-electronic-components/iqd",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/iqd",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/iqd/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

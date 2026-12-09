@@ -1,0 +1,15 @@
+{
+ "id": "9cdd0676-84c8-435e-848b-79d7ea373758",
+ "name": "browser-use",
+ "namespace": "@browser-use/browser-use/browser-use",
+ "author": "browser-use",
+ "license": "mit",
+ "repo": "browser-use/browser-use",
+ "source_url": "https://github.com/browser-use/browser-use/tree/main/skills/browser-use",
+ "raw_url": "https://raw.githubusercontent.com/browser-use/browser-use/main/skills/browser-use/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

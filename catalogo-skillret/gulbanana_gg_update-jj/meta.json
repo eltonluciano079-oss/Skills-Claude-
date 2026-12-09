@@ -1,0 +1,15 @@
+{
+ "id": "d5ad70fa-1a5a-4e3b-8f17-a95db53b8bcc",
+ "name": "update-jj",
+ "namespace": "@gulbanana/gg/update-jj",
+ "author": "gulbanana",
+ "license": "apache-2.0",
+ "repo": "gulbanana/gg",
+ "source_url": "https://github.com/gulbanana/gg/tree/master/.claude/skills/update-jj",
+ "raw_url": "https://raw.githubusercontent.com/gulbanana/gg/master/.claude/skills/update-jj/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

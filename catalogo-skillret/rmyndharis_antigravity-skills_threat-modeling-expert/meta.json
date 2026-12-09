@@ -1,0 +1,15 @@
+{
+ "id": "9ab80095-9ad7-449d-904e-eacb0a7be462",
+ "name": "threat-modeling-expert",
+ "namespace": "@rmyndharis/antigravity-skills/threat-modeling-expert",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/threat-modeling-expert",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/threat-modeling-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

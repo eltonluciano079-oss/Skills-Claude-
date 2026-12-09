@@ -1,0 +1,15 @@
+{
+ "id": "e9b87fd0-9822-452f-a2de-5108d42666b3",
+ "name": "code-commenter",
+ "namespace": "@majiayu000/claude-skill-registry/code-commenter",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/code-commenter",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/code-commenter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

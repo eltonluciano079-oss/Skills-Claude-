@@ -1,0 +1,15 @@
+{
+ "id": "d81ec77c-6a80-4dc8-9cec-31cf9a6b970c",
+ "name": "worktree-manager",
+ "namespace": "@orient-bot/orient/worktree-manager",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/worktree-manager",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/worktree-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

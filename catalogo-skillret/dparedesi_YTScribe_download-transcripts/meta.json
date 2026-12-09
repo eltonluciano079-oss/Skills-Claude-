@@ -1,0 +1,15 @@
+{
+ "id": "36821ab8-48b3-469e-89a3-1ae7aafe86af",
+ "name": "download-transcripts",
+ "namespace": "@dparedesi/YTScribe/download-transcripts",
+ "author": "dparedesi",
+ "license": "mit",
+ "repo": "dparedesi/YTScribe",
+ "source_url": "https://github.com/dparedesi/YTScribe/tree/main/.agent/skills/download-transcripts",
+ "raw_url": "https://raw.githubusercontent.com/dparedesi/YTScribe/main/.agent/skills/download-transcripts/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

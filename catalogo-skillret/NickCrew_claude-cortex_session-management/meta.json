@@ -1,0 +1,15 @@
+{
+ "id": "c1e188e8-dad9-4fb2-b974-24d62e5fdb19",
+ "name": "session-management",
+ "namespace": "@NickCrew/claude-cortex/session-management",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/session-management",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/session-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

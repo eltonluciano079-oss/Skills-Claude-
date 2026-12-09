@@ -1,0 +1,15 @@
+{
+ "id": "172c3e18-a532-4eb6-b2ec-34d13fbcd6b8",
+ "name": "spec-verification",
+ "namespace": "@marcos-abreu/connect_kit/spec-verification",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/spec-verification",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/spec-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

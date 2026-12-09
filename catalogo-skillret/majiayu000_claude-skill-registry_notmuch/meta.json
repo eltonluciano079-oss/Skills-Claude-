@@ -1,0 +1,15 @@
+{
+ "id": "52fadb90-9f42-4ecb-b297-1eca3e9c3a98",
+ "name": "notmuch",
+ "namespace": "@majiayu000/claude-skill-registry/notmuch",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/notmuch",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/notmuch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

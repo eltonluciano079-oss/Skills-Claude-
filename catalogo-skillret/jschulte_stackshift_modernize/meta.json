@@ -1,0 +1,15 @@
+{
+ "id": "5d1b4ffc-96d7-4867-a762-22902d3780bd",
+ "name": "modernize",
+ "namespace": "@jschulte/stackshift/modernize",
+ "author": "jschulte",
+ "license": "mit",
+ "repo": "jschulte/stackshift",
+ "source_url": "https://github.com/jschulte/stackshift/tree/main/skills/modernize",
+ "raw_url": "https://raw.githubusercontent.com/jschulte/stackshift/main/skills/modernize/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

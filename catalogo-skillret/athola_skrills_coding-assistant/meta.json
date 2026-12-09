@@ -1,0 +1,15 @@
+{
+ "id": "7759c61a-b3cd-491f-9987-938545bedfba",
+ "name": "coding-assistant",
+ "namespace": "@athola/skrills/coding-assistant",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/skrills",
+ "source_url": "https://github.com/athola/skrills/tree/master/assets/demo-skills/coding-assistant",
+ "raw_url": "https://raw.githubusercontent.com/athola/skrills/master/assets/demo-skills/coding-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

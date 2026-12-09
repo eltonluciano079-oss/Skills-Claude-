@@ -1,0 +1,15 @@
+{
+ "id": "951077a5-7262-4018-ab85-56699ea63faf",
+ "name": "edge-computing-patterns",
+ "namespace": "@ArieGoldkin/ai-agent-hub/edge-computing-patterns",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/edge-computing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/edge-computing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c7b314e0-b0d4-4fdd-a94a-86c8acdd6695",
+ "name": "Testing with Vitest",
+ "namespace": "@doanchienthangdev/omgkit/vitest",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/testing/vitest",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/testing/vitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

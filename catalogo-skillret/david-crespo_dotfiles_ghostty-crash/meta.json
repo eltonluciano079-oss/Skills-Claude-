@@ -1,0 +1,15 @@
+{
+ "id": "073d15c6-ae60-4c41-b5d0-00ced9246d41",
+ "name": "ghostty-crash",
+ "namespace": "@david-crespo/dotfiles/ghostty-crash",
+ "author": "david-crespo",
+ "license": "mit",
+ "repo": "david-crespo/dotfiles",
+ "source_url": "https://github.com/david-crespo/dotfiles/tree/main/claude/skills/ghostty-crash",
+ "raw_url": "https://raw.githubusercontent.com/david-crespo/dotfiles/main/claude/skills/ghostty-crash/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

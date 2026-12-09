@@ -1,0 +1,15 @@
+{
+ "id": "1058580f-242e-4710-92ac-f0e8c4c45ea9",
+ "name": "faf-docs",
+ "namespace": "@Wolfe-Jam/faf-skills/faf-docs",
+ "author": "Wolfe-Jam",
+ "license": "mit",
+ "repo": "Wolfe-Jam/faf-skills",
+ "source_url": "https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/faf-docs",
+ "raw_url": "https://raw.githubusercontent.com/Wolfe-Jam/faf-skills/main/skills/faf-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

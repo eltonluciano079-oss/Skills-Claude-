@@ -1,0 +1,15 @@
+{
+ "id": "0528e514-a77c-4610-9d98-4939c0b01ab7",
+ "name": "target-matcher",
+ "namespace": "@majiayu000/claude-skill-registry/target-matcher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/target-matcher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/target-matcher/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

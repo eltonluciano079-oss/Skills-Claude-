@@ -1,0 +1,15 @@
+{
+ "id": "b3368f79-e402-4ec3-a722-5adfed57a92f",
+ "name": "claude-agent-sdk",
+ "namespace": "@neuro-synapse/network-topology-agent/claude-agent-sdk",
+ "author": "neuro-synapse",
+ "license": "mit",
+ "repo": "neuro-synapse/network-topology-agent",
+ "source_url": "https://github.com/neuro-synapse/network-topology-agent/tree/master/.claude/skills/claude-agent-sdk",
+ "raw_url": "https://raw.githubusercontent.com/neuro-synapse/network-topology-agent/master/.claude/skills/claude-agent-sdk/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

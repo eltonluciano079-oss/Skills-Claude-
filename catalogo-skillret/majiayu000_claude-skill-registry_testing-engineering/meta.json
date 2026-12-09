@@ -1,0 +1,15 @@
+{
+ "id": "70e89e65-d3b6-4091-84d0-4b83ee8b63ac",
+ "name": "testing-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/testing-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/testing-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/testing-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

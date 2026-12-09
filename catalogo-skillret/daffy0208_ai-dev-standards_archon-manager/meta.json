@@ -1,0 +1,15 @@
+{
+ "id": "1dd9332e-3aef-462b-802f-02908a1fea09",
+ "name": "Archon Manager",
+ "namespace": "@daffy0208/ai-dev-standards/archon-manager",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/archon-manager",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/archon-manager/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c66214e0-8f7e-4c94-85fc-cd3c349ee1a8",
+ "name": "professional-development-superskill",
+ "namespace": "@robertpelloni/workspace/SKILL.md",
+ "author": "robertpelloni",
+ "license": "mit",
+ "repo": "robertpelloni/workspace",
+ "source_url": "https://github.com/robertpelloni/workspace/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/robertpelloni/workspace/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

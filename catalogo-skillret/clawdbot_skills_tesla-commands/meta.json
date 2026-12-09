@@ -1,0 +1,15 @@
+{
+ "id": "f3060ace-f9f7-45a8-8809-b6ee0bb4ce63",
+ "name": "tesla-commands",
+ "namespace": "@clawdbot/skills/tesla-commands",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/ovaris/tesla-commands",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/ovaris/tesla-commands/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

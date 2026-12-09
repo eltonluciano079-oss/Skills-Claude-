@@ -1,0 +1,15 @@
+{
+ "id": "73483647-ce95-432e-85f8-2d496c50f348",
+ "name": "spotify-api",
+ "namespace": "@fabioc-aloha/spotify-skill/spotify-api",
+ "author": "fabioc-aloha",
+ "license": "apache-2.0",
+ "repo": "fabioc-aloha/spotify-skill",
+ "source_url": "https://github.com/fabioc-aloha/spotify-skill/tree/main/spotify-api",
+ "raw_url": "https://raw.githubusercontent.com/fabioc-aloha/spotify-skill/main/spotify-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

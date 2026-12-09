@@ -1,0 +1,15 @@
+{
+ "id": "6fa27f14-d5f8-4882-b7c5-4cfadc2f4b34",
+ "name": "internal-email-composer",
+ "namespace": "@OneWave-AI/claude-skills/internal-email-composer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/internal-email-composer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/internal-email-composer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

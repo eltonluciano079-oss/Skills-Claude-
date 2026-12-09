@@ -1,0 +1,15 @@
+{
+ "id": "d041f1d8-6843-4470-852c-c0968db94c79",
+ "name": "shader-sdf",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/shader-sdf",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/shader-sdf",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/shader-sdf/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

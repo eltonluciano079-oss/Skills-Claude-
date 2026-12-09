@@ -1,0 +1,15 @@
+{
+ "id": "0ad6e5c7-cd3e-49ef-86a4-1cb8bd049c88",
+ "name": "sql",
+ "namespace": "@kprsnt2/MyLocalCLI/sql",
+ "author": "kprsnt2",
+ "license": "mit",
+ "repo": "kprsnt2/MyLocalCLI",
+ "source_url": "https://github.com/kprsnt2/MyLocalCLI/tree/main/src/skills/builtin/sql",
+ "raw_url": "https://raw.githubusercontent.com/kprsnt2/MyLocalCLI/main/src/skills/builtin/sql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

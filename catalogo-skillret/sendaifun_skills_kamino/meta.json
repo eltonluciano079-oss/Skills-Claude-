@@ -1,0 +1,15 @@
+{
+ "id": "8b91ef21-fb25-4806-85d0-eb4e819ce61c",
+ "name": "kamino",
+ "namespace": "@sendaifun/skills/kamino",
+ "author": "sendaifun",
+ "license": "apache-2.0",
+ "repo": "sendaifun/skills",
+ "source_url": "https://github.com/sendaifun/skills/tree/main/skills/kamino",
+ "raw_url": "https://raw.githubusercontent.com/sendaifun/skills/main/skills/kamino/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

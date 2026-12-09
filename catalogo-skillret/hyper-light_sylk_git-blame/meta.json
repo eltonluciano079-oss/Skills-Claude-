@@ -1,0 +1,15 @@
+{
+ "id": "e2aea62d-0265-43b2-9be0-09bbffdf5462",
+ "name": "git-blame",
+ "namespace": "@hyper-light/sylk/git-blame",
+ "author": "hyper-light",
+ "license": "mit",
+ "repo": "hyper-light/sylk",
+ "source_url": "https://github.com/hyper-light/sylk/tree/main/skills/git-blame",
+ "raw_url": "https://raw.githubusercontent.com/hyper-light/sylk/main/skills/git-blame/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

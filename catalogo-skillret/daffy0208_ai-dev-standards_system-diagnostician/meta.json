@@ -1,0 +1,15 @@
+{
+ "id": "1152f79b-f0df-489f-93c4-2802fbfd19bf",
+ "name": "System Diagnostician",
+ "namespace": "@daffy0208/ai-dev-standards/system-diagnostician",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/system-diagnostician",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/system-diagnostician/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

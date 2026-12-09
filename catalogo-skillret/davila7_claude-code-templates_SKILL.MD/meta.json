@@ -1,0 +1,15 @@
+{
+ "id": "f5f7b8ba-425f-498b-9505-3efa11660d7e",
+ "name": "postgres-schema-design",
+ "namespace": "@davila7/claude-code-templates/SKILL.MD",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/database/postgres-schema-design/SKILL.MD",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/database/postgres-schema-design/SKILL.MD",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

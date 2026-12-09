@@ -1,0 +1,15 @@
+{
+ "id": "9c0f2d4a-138b-4fec-9aab-78df372dfd7b",
+ "name": "sql-dao",
+ "namespace": "@sids/airbot/sql-dao",
+ "author": "sids",
+ "license": "apache-2.0",
+ "repo": "sids/airbot",
+ "source_url": "https://github.com/sids/airbot/tree/main/plugins/airbot-backend/skills/sql-dao",
+ "raw_url": "https://raw.githubusercontent.com/sids/airbot/main/plugins/airbot-backend/skills/sql-dao/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

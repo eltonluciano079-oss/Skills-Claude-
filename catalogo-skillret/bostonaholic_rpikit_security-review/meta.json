@@ -1,0 +1,15 @@
+{
+ "id": "80ddaf89-287b-4415-a769-fd4b0ad5618d",
+ "name": "security-review",
+ "namespace": "@bostonaholic/rpikit/security-review",
+ "author": "bostonaholic",
+ "license": "mit",
+ "repo": "bostonaholic/rpikit",
+ "source_url": "https://github.com/bostonaholic/rpikit/tree/main/skills/security-review",
+ "raw_url": "https://raw.githubusercontent.com/bostonaholic/rpikit/main/skills/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

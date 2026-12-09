@@ -1,0 +1,15 @@
+{
+ "id": "681f23b4-b4d5-4ec1-8a72-6f1014bb89fe",
+ "name": "technical-specification",
+ "namespace": "@aj-geddes/useful-ai-prompts/technical-specification",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/technical-specification",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/technical-specification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

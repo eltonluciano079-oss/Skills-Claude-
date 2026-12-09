@@ -1,0 +1,15 @@
+{
+ "id": "054cde67-a51f-4714-bf82-b37a2158690a",
+ "name": "concise-output",
+ "namespace": "@jagreehal/jagreehal-claude-skills/concise-output",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/concise-output",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/concise-output/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

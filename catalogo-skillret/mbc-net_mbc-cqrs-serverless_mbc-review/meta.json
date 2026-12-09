@@ -1,0 +1,15 @@
+{
+ "id": "1ab2c79f-a243-48f1-8c3e-30f71b2a0599",
+ "name": "mbc-review",
+ "namespace": "@mbc-net/mbc-cqrs-serverless/mbc-review",
+ "author": "mbc-net",
+ "license": "mit",
+ "repo": "mbc-net/mbc-cqrs-serverless",
+ "source_url": "https://github.com/mbc-net/mbc-cqrs-serverless/tree/develop/packages/mcp-server/skills/mbc-review",
+ "raw_url": "https://raw.githubusercontent.com/mbc-net/mbc-cqrs-serverless/develop/packages/mcp-server/skills/mbc-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

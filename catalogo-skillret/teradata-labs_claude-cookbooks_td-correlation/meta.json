@@ -1,0 +1,15 @@
+{
+ "id": "d4ac41a2-b36d-45c6-87b9-fb01519a0fc0",
+ "name": "td-correlation",
+ "namespace": "@teradata-labs/claude-cookbooks/td-correlation",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-correlation",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-correlation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

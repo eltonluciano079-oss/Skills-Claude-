@@ -1,0 +1,15 @@
+{
+ "id": "6a68885d-7fcd-4641-88dc-32feaa62c309",
+ "name": "dokploy-health-patterns",
+ "namespace": "@enuno/dokploy/dokploy-health-patterns",
+ "author": "enuno",
+ "license": "apache-2.0",
+ "repo": "enuno/dokploy",
+ "source_url": "https://github.com/enuno/dokploy/tree/main/.claude/skills/dokploy-health-patterns",
+ "raw_url": "https://raw.githubusercontent.com/enuno/dokploy/main/.claude/skills/dokploy-health-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a6cf3c9d-5962-4092-8b77-bb47ffc59daf",
+ "name": "state-management",
+ "namespace": "@dansasser/claude-code-marketplace/state-management",
+ "author": "dansasser",
+ "license": "mit",
+ "repo": "dansasser/claude-code-marketplace",
+ "source_url": "https://github.com/dansasser/claude-code-marketplace/tree/main/plugins/preflight/skills/state-management",
+ "raw_url": "https://raw.githubusercontent.com/dansasser/claude-code-marketplace/main/plugins/preflight/skills/state-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c3bceecf-4b60-4f99-83eb-c3a920ef73c4",
+ "name": "automation-build-flow",
+ "namespace": "@MacroMan5/AutomationHelper_plugins/automation-build-flow",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/AutomationHelper_plugins",
+ "source_url": "https://github.com/MacroMan5/AutomationHelper_plugins/tree/main/.claude/skills/automation-build-flow",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/AutomationHelper_plugins/main/.claude/skills/automation-build-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

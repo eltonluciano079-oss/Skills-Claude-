@@ -1,0 +1,15 @@
+{
+ "id": "7ce92f7d-c62a-40a8-8e2a-60dd4c7180ac",
+ "name": "commit-helper",
+ "namespace": "@CuriousLearner/devkit/commit-helper",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/commit-helper",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/commit-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

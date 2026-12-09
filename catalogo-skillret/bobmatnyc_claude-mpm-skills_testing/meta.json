@@ -1,0 +1,15 @@
+{
+ "id": "0e9590f1-b5ed-4abb-9e0b-ccbeabbce3bd",
+ "name": "golang-testing-strategies",
+ "namespace": "@bobmatnyc/claude-mpm-skills/testing",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/golang/testing",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/golang/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

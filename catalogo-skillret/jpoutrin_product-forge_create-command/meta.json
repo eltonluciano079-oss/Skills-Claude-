@@ -1,0 +1,15 @@
+{
+ "id": "f7b0d1cf-1a54-425d-94ab-08d66467acb4",
+ "name": "create-command",
+ "namespace": "@jpoutrin/product-forge/create-command",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/claude-code-dev/skills/create-command",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/claude-code-dev/skills/create-command/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

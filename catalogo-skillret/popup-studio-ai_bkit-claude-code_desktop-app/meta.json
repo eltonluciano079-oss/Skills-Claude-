@@ -1,0 +1,15 @@
+{
+ "id": "51a7d2cd-1965-4c3f-9109-9a559fa2ead5",
+ "name": "desktop-app",
+ "namespace": "@popup-studio-ai/bkit-claude-code/desktop-app",
+ "author": "popup-studio-ai",
+ "license": "apache-2.0",
+ "repo": "popup-studio-ai/bkit-claude-code",
+ "source_url": "https://github.com/popup-studio-ai/bkit-claude-code/tree/main/skills/desktop-app",
+ "raw_url": "https://raw.githubusercontent.com/popup-studio-ai/bkit-claude-code/main/skills/desktop-app/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "845048a0-05c0-4bfa-8d02-88e15e38eaf3",
+ "name": "effect-streams-pipelines",
+ "namespace": "@mepuka/crate/effect-streams-pipelines",
+ "author": "mepuka",
+ "license": "mit",
+ "repo": "mepuka/crate",
+ "source_url": "https://github.com/mepuka/crate/tree/adjunct_new/.claude/skills/effect-streams-pipelines",
+ "raw_url": "https://raw.githubusercontent.com/mepuka/crate/adjunct_new/.claude/skills/effect-streams-pipelines/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

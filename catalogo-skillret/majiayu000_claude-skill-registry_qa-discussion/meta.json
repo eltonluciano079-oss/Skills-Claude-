@@ -1,0 +1,15 @@
+{
+ "id": "2c7c4663-e063-4252-809f-526ecb66d3c2",
+ "name": "qa-discussion",
+ "namespace": "@majiayu000/claude-skill-registry/qa-discussion",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/qa-discussion",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/qa-discussion/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

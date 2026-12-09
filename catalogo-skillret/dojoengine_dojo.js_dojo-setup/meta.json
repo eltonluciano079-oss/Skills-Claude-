@@ -1,0 +1,15 @@
+{
+ "id": "09f3be9f-3eb6-4909-924b-fe641b4f43d3",
+ "name": "dojo-setup",
+ "namespace": "@dojoengine/dojo.js/dojo-setup",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/dojo.js",
+ "source_url": "https://github.com/dojoengine/dojo.js/tree/main/.claude/skills/dojo-setup",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/dojo.js/main/.claude/skills/dojo-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

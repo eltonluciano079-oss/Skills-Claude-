@@ -1,0 +1,15 @@
+{
+ "id": "40f5272f-8c33-4bcf-bd73-deefa678f1be",
+ "name": "tier-management",
+ "namespace": "@pollinations/pollinations/tier-management",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/tier-management",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/tier-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

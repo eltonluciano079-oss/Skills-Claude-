@@ -1,0 +1,15 @@
+{
+ "id": "7f1d4f43-111c-46b7-bb52-d38b1c95914a",
+ "name": "refuse-mediocrity",
+ "namespace": "@plurigrid/asi/refuse-mediocrity",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/refuse-mediocrity",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/refuse-mediocrity/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

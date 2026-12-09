@@ -1,0 +1,15 @@
+{
+ "id": "7307bb31-a336-4b82-be9e-878c86c321b1",
+ "name": "agentic-layer-assessment",
+ "namespace": "@melodic-software/claude-code-plugins/agentic-layer-assessment",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/tac/skills/agentic-layer-assessment",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/tac/skills/agentic-layer-assessment/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "711862a2-b0e8-41e6-b1cf-619e56dfe2b8",
+ "name": "CORE",
+ "namespace": "@matt-fell-ai/PAI/CORE",
+ "author": "matt-fell-ai",
+ "license": "mit",
+ "repo": "matt-fell-ai/PAI",
+ "source_url": "https://github.com/matt-fell-ai/PAI/tree/main/skills/CORE",
+ "raw_url": "https://raw.githubusercontent.com/matt-fell-ai/PAI/main/skills/CORE/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

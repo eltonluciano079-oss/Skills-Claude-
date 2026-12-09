@@ -1,0 +1,15 @@
+{
+ "id": "a77c166f-669b-47fe-99ad-4d4fbb6e7e21",
+ "name": "docx",
+ "namespace": "@SherifEldeeb/agentskills/docx",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/baseline/docx",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/baseline/docx/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

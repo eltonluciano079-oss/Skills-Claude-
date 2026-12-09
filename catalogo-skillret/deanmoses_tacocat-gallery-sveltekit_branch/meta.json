@@ -1,0 +1,15 @@
+{
+ "id": "31f571d1-0cb0-47cb-a310-5ad71f6d2fc4",
+ "name": "branch",
+ "namespace": "@deanmoses/tacocat-gallery-sveltekit/branch",
+ "author": "deanmoses",
+ "license": "mit",
+ "repo": "deanmoses/tacocat-gallery-sveltekit",
+ "source_url": "https://github.com/deanmoses/tacocat-gallery-sveltekit/tree/main/.claude/skills/branch",
+ "raw_url": "https://raw.githubusercontent.com/deanmoses/tacocat-gallery-sveltekit/main/.claude/skills/branch/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

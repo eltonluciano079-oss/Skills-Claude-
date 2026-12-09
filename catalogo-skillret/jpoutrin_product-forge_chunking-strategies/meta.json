@@ -1,0 +1,15 @@
+{
+ "id": "daca3106-24d0-40bf-b170-71ea88e8688c",
+ "name": "chunking-strategies",
+ "namespace": "@jpoutrin/product-forge/chunking-strategies",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/rag-cag/skills/chunking-strategies",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/rag-cag/skills/chunking-strategies/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

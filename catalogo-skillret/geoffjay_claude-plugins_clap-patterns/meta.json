@@ -1,0 +1,15 @@
+{
+ "id": "491e5795-1bd8-46a5-b0d6-d5d99fcca9a3",
+ "name": "clap-patterns",
+ "namespace": "@geoffjay/claude-plugins/clap-patterns",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/rust-cli-developer/skills/clap-patterns",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/rust-cli-developer/skills/clap-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0eb98ad8-e430-4595-8529-1ac76328ffb1",
+ "name": "moai-platform-supabase",
+ "namespace": "@yarang/fastapi-error-code/moai-platform-supabase",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-platform-supabase",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-platform-supabase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c11e6d0b-56af-4e36-a66b-17c69f102894",
+ "name": "forging-skills",
+ "namespace": "@CodeTonight-SA/skill-forge/skill",
+ "author": "CodeTonight-SA",
+ "license": "mit",
+ "repo": "CodeTonight-SA/skill-forge",
+ "source_url": "https://github.com/CodeTonight-SA/skill-forge/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/CodeTonight-SA/skill-forge/main/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

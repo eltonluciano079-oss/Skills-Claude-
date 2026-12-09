@@ -1,0 +1,15 @@
+{
+ "id": "effa13f4-e31c-4231-af10-27c4d26ad65c",
+ "name": "raycast-extension-updater",
+ "namespace": "@j3lte/claude-skills/raycast-extension-updater",
+ "author": "j3lte",
+ "license": "mit",
+ "repo": "j3lte/claude-skills",
+ "source_url": "https://github.com/j3lte/claude-skills/tree/main/raycast-extension-updater",
+ "raw_url": "https://raw.githubusercontent.com/j3lte/claude-skills/main/raycast-extension-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

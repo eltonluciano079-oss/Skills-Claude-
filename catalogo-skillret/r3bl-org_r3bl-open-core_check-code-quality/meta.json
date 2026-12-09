@@ -1,0 +1,15 @@
+{
+ "id": "8cbe69f3-12e8-48a1-91c0-f3cafa13e3f4",
+ "name": "check-code-quality",
+ "namespace": "@r3bl-org/r3bl-open-core/check-code-quality",
+ "author": "r3bl-org",
+ "license": "apache-2.0",
+ "repo": "r3bl-org/r3bl-open-core",
+ "source_url": "https://github.com/r3bl-org/r3bl-open-core/tree/main/.claude/skills/check-code-quality",
+ "raw_url": "https://raw.githubusercontent.com/r3bl-org/r3bl-open-core/main/.claude/skills/check-code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

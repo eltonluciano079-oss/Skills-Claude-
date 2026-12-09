@@ -1,0 +1,15 @@
+{
+ "id": "19ceface-5769-4104-acd7-02d29698231f",
+ "name": "api-engineering",
+ "namespace": "@majiayu000/claude-skill-registry/api-engineering",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/api-engineering",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/api-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

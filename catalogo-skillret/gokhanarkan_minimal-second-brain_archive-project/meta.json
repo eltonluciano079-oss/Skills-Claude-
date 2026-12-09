@@ -1,0 +1,15 @@
+{
+ "id": "5779409d-2123-4cbc-a88f-9fc5d16b75d9",
+ "name": "archive-project",
+ "namespace": "@gokhanarkan/minimal-second-brain/archive-project",
+ "author": "gokhanarkan",
+ "license": "mit",
+ "repo": "gokhanarkan/minimal-second-brain",
+ "source_url": "https://github.com/gokhanarkan/minimal-second-brain/tree/main/.claude/skills/archive-project",
+ "raw_url": "https://raw.githubusercontent.com/gokhanarkan/minimal-second-brain/main/.claude/skills/archive-project/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

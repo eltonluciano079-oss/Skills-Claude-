@@ -1,0 +1,15 @@
+{
+ "id": "b4072bc2-1a79-4546-93a2-6dc437ad3767",
+ "name": "interpolation",
+ "namespace": "@parcadei/Continuous-Claude-v3/interpolation",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/numerical-methods/interpolation",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/numerical-methods/interpolation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

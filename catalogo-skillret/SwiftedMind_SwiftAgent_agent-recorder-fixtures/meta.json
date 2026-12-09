@@ -1,0 +1,15 @@
+{
+ "id": "24fcccd2-7c83-4706-9c0b-2960af0fa13a",
+ "name": "agent-recorder-fixtures",
+ "namespace": "@SwiftedMind/SwiftAgent/agent-recorder-fixtures",
+ "author": "SwiftedMind",
+ "license": "mit",
+ "repo": "SwiftedMind/SwiftAgent",
+ "source_url": "https://github.com/SwiftedMind/SwiftAgent/tree/main/.codex/skills/agent-recorder-fixtures",
+ "raw_url": "https://raw.githubusercontent.com/SwiftedMind/SwiftAgent/main/.codex/skills/agent-recorder-fixtures/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

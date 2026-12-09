@@ -1,0 +1,15 @@
+{
+ "id": "e1f7364a-b104-4225-92f1-7277a288425e",
+ "name": "pr-quality-checklist",
+ "namespace": "@bobmatnyc/claude-mpm-skills/quality",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/universal/pr/quality",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/universal/pr/quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

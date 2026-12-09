@@ -1,0 +1,15 @@
+{
+ "id": "cbd8f56b-c245-4279-85a8-59990202b98c",
+ "name": "aar",
+ "namespace": "@neurofoo/agent-skills/aar",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/aar",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/aar/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

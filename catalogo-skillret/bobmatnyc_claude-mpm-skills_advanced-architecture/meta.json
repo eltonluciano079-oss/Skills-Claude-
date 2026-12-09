@@ -1,0 +1,15 @@
+{
+ "id": "801cdadf-5acd-4e42-beaf-f599cd956ab6",
+ "name": "wordpress-advanced-architecture",
+ "namespace": "@bobmatnyc/claude-mpm-skills/advanced-architecture",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/php/frameworks/wordpress/advanced-architecture",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/php/frameworks/wordpress/advanced-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

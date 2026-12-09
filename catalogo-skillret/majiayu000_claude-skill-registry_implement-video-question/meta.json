@@ -1,0 +1,15 @@
+{
+ "id": "739f00da-cfa0-486a-9947-bcc45234061c",
+ "name": "Implement Video Question",
+ "namespace": "@majiayu000/claude-skill-registry/implement-video-question",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/marketing/implement-video-question",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/marketing/implement-video-question/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

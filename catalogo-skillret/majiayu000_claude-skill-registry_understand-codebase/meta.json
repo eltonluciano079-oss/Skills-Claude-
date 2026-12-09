@@ -1,0 +1,15 @@
+{
+ "id": "4902ee94-6659-47e1-87b7-a350e6d3b8cf",
+ "name": "understand-codebase",
+ "namespace": "@majiayu000/claude-skill-registry/understand-codebase",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/understand-codebase",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/understand-codebase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

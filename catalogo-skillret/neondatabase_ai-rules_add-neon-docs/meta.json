@@ -1,0 +1,15 @@
+{
+ "id": "e752f314-7c0a-49ec-8156-d9cd4932eed0",
+ "name": "add-neon-docs",
+ "namespace": "@neondatabase/ai-rules/add-neon-docs",
+ "author": "neondatabase",
+ "license": "mit",
+ "repo": "neondatabase/ai-rules",
+ "source_url": "https://github.com/neondatabase/ai-rules/tree/main/neon-plugin/skills/add-neon-docs",
+ "raw_url": "https://raw.githubusercontent.com/neondatabase/ai-rules/main/neon-plugin/skills/add-neon-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7509f05e-9f59-4be2-8be9-12cd66c00750",
+ "name": "tailwindcss-mobile-first",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/tailwindcss-mobile-first",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/tailwindcss-master/skills/tailwindcss-mobile-first",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/tailwindcss-master/skills/tailwindcss-mobile-first/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

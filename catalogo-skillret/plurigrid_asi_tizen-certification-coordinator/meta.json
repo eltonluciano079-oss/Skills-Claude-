@@ -1,0 +1,15 @@
+{
+ "id": "6696ed2d-da8b-48c4-bd9d-a78ae956641c",
+ "name": "tizen-certification-coordinator",
+ "namespace": "@plurigrid/asi/tizen-certification-coordinator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/tizen-certification-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/tizen-certification-coordinator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

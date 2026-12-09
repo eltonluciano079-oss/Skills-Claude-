@@ -1,0 +1,15 @@
+{
+ "id": "21909ce0-fbc9-4721-984e-49009ed09343",
+ "name": "executing-plans",
+ "namespace": "@obra/superpowers/executing-plans",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers",
+ "source_url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/executing-plans/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

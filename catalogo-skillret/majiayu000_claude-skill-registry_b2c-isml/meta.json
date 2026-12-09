@@ -1,0 +1,15 @@
+{
+ "id": "980e3177-1629-4380-b58e-3f0f14e14612",
+ "name": "b2c-isml",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-isml",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-isml",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-isml/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

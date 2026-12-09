@@ -1,0 +1,15 @@
+{
+ "id": "90c298ee-a610-419b-a6a7-51131cc1c044",
+ "name": "yatl-tasks",
+ "namespace": "@brianm/yatl/yatl",
+ "author": "brianm",
+ "license": "apache-2.0",
+ "repo": "brianm/yatl",
+ "source_url": "https://github.com/brianm/yatl/tree/main/claude/yatl",
+ "raw_url": "https://raw.githubusercontent.com/brianm/yatl/main/claude/yatl/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

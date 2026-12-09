@@ -1,0 +1,15 @@
+{
+ "id": "83293c0f-45d4-41db-bc67-9ac3be867b3c",
+ "name": "claude-speak",
+ "namespace": "@leegonzales/AISkills/claude-speak",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/ClaudeSpeak/claude-speak",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/ClaudeSpeak/claude-speak/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

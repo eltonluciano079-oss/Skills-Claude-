@@ -1,0 +1,15 @@
+{
+ "id": "a0d9724c-6389-42a5-bb52-72c1c5de5a53",
+ "name": "llm-application-dev-ai-assistant",
+ "namespace": "@rmyndharis/antigravity-skills/llm-application-dev-ai-assistant",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/llm-application-dev-ai-assistant",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/llm-application-dev-ai-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

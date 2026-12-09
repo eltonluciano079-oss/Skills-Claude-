@@ -1,0 +1,15 @@
+{
+ "id": "3639038a-62bd-47a9-bd37-f2b390d17057",
+ "name": "swiftdata-architecture",
+ "namespace": "@rshankras/claude-code-apple-skills/skill.md",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/macos/swiftdata-architecture/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/macos/swiftdata-architecture/skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "mobile"
+}

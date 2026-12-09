@@ -1,0 +1,15 @@
+{
+ "id": "867d6e47-35b9-4571-9759-036c708087b6",
+ "name": "ring:regulatory-templates-gate3",
+ "namespace": "@LerianStudio/ring/regulatory-templates-gate3",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/finops-team/skills/regulatory-templates-gate3",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/finops-team/skills/regulatory-templates-gate3/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

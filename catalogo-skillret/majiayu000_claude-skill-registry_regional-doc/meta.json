@@ -1,0 +1,15 @@
+{
+ "id": "330ace2f-efa6-4a47-9e3e-65344ac57ce4",
+ "name": "regional-doc",
+ "namespace": "@majiayu000/claude-skill-registry/regional-doc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/regional-doc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/regional-doc/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

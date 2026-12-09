@@ -1,0 +1,15 @@
+{
+ "id": "23d243fd-9e9b-446d-8a34-75bf0700a895",
+ "name": "plantuml",
+ "namespace": "@masayannuu/agent-toybox/plantuml",
+ "author": "masayannuu",
+ "license": "mit",
+ "repo": "masayannuu/agent-toybox",
+ "source_url": "https://github.com/masayannuu/agent-toybox/tree/main/skills/plantuml",
+ "raw_url": "https://raw.githubusercontent.com/masayannuu/agent-toybox/main/skills/plantuml/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3136a36b-d4db-4cd5-a6cd-129572d8d78e",
+ "name": "aksel-spacing",
+ "namespace": "@navikt/copilot/aksel-spacing",
+ "author": "navikt",
+ "license": "mit",
+ "repo": "navikt/copilot",
+ "source_url": "https://github.com/navikt/copilot/tree/main/.github/skills/aksel-spacing",
+ "raw_url": "https://raw.githubusercontent.com/navikt/copilot/main/.github/skills/aksel-spacing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

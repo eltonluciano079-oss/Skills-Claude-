@@ -1,0 +1,15 @@
+{
+ "id": "a801bac9-2d31-4588-93ab-5b570e5df2bb",
+ "name": "crucible-writer",
+ "namespace": "@forsonny/The-Crucible-Writing-System-For-Claude/crucible-writer",
+ "author": "forsonny",
+ "license": "mit",
+ "repo": "forsonny/The-Crucible-Writing-System-For-Claude",
+ "source_url": "https://github.com/forsonny/The-Crucible-Writing-System-For-Claude/tree/main/skills/crucible-writer",
+ "raw_url": "https://raw.githubusercontent.com/forsonny/The-Crucible-Writing-System-For-Claude/main/skills/crucible-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

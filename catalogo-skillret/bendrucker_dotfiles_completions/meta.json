@@ -1,0 +1,15 @@
+{
+ "id": "06075bf6-d751-4eae-9ba2-84aa01c62fa2",
+ "name": "completions",
+ "namespace": "@bendrucker/dotfiles/completions",
+ "author": "bendrucker",
+ "license": "mit",
+ "repo": "bendrucker/dotfiles",
+ "source_url": "https://github.com/bendrucker/dotfiles/tree/main/.claude/skills/completions",
+ "raw_url": "https://raw.githubusercontent.com/bendrucker/dotfiles/main/.claude/skills/completions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

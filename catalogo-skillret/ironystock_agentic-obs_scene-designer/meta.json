@@ -1,0 +1,15 @@
+{
+ "id": "b193e2b4-75c6-4cf8-86ee-f9ed85e48a74",
+ "name": "scene-designer",
+ "namespace": "@ironystock/agentic-obs/scene-designer",
+ "author": "ironystock",
+ "license": "mit",
+ "repo": "ironystock/agentic-obs",
+ "source_url": "https://github.com/ironystock/agentic-obs/tree/main/skills/scene-designer",
+ "raw_url": "https://raw.githubusercontent.com/ironystock/agentic-obs/main/skills/scene-designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

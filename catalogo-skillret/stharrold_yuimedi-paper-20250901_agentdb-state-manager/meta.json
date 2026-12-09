@@ -1,0 +1,15 @@
+{
+ "id": "d2732e57-e278-4af6-91a0-5708622e428d",
+ "name": "agentdb-state-manager",
+ "namespace": "@stharrold/yuimedi-paper-20250901/agentdb-state-manager",
+ "author": "stharrold",
+ "license": "apache-2.0",
+ "repo": "stharrold/yuimedi-paper-20250901",
+ "source_url": "https://github.com/stharrold/yuimedi-paper-20250901/tree/main/.gemini/skills/agentdb-state-manager",
+ "raw_url": "https://raw.githubusercontent.com/stharrold/yuimedi-paper-20250901/main/.gemini/skills/agentdb-state-manager/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

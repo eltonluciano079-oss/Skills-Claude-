@@ -1,0 +1,15 @@
+{
+ "id": "f6a41725-7e73-42ff-aa74-0138696f43d8",
+ "name": "API Development",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/api-development-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/api-development-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/api-development-skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

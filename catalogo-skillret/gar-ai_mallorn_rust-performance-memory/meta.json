@@ -1,0 +1,15 @@
+{
+ "id": "03afed6d-e955-4428-84bf-db90f91e5c78",
+ "name": "rust-memory",
+ "namespace": "@gar-ai/mallorn/rust-performance-memory",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-performance-memory",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-performance-memory/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

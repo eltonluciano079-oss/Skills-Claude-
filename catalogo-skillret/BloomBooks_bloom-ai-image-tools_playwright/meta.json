@@ -1,0 +1,15 @@
+{
+ "id": "dea526ee-3fe5-477d-8439-2c6a9c03fe4a",
+ "name": "playwright",
+ "namespace": "@BloomBooks/bloom-ai-image-tools/playwright",
+ "author": "BloomBooks",
+ "license": "mit",
+ "repo": "BloomBooks/bloom-ai-image-tools",
+ "source_url": "https://github.com/BloomBooks/bloom-ai-image-tools/tree/master/.github/skills/playwright",
+ "raw_url": "https://raw.githubusercontent.com/BloomBooks/bloom-ai-image-tools/master/.github/skills/playwright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

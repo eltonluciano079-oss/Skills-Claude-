@@ -1,0 +1,15 @@
+{
+ "id": "9b3da2c9-a010-407f-a656-ec078de20773",
+ "name": "pagination-helper",
+ "namespace": "@majiayu000/claude-skill-registry/pagination-helper",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pagination-helper",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pagination-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

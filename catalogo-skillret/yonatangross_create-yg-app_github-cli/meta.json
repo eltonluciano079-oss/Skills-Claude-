@@ -1,0 +1,15 @@
+{
+ "id": "c4aee4da-254f-4d80-b6f1-f35eb772d55c",
+ "name": "github-cli",
+ "namespace": "@yonatangross/create-yg-app/github-cli",
+ "author": "yonatangross",
+ "license": "mit",
+ "repo": "yonatangross/create-yg-app",
+ "source_url": "https://github.com/yonatangross/create-yg-app/tree/main/.claude/skills/github-cli",
+ "raw_url": "https://raw.githubusercontent.com/yonatangross/create-yg-app/main/.claude/skills/github-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

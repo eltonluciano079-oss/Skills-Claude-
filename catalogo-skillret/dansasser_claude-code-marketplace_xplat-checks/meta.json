@@ -1,0 +1,15 @@
+{
+ "id": "5fa4735b-11d4-4cc2-807d-c24590e7078d",
+ "name": "xplat-checks",
+ "namespace": "@dansasser/claude-code-marketplace/xplat-checks",
+ "author": "dansasser",
+ "license": "mit",
+ "repo": "dansasser/claude-code-marketplace",
+ "source_url": "https://github.com/dansasser/claude-code-marketplace/tree/main/plugins/preflight/skills/xplat-checks",
+ "raw_url": "https://raw.githubusercontent.com/dansasser/claude-code-marketplace/main/plugins/preflight/skills/xplat-checks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

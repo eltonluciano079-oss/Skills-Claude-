@@ -1,0 +1,15 @@
+{
+ "id": "892a8d00-930c-4445-b4d4-8767bdd24cb0",
+ "name": "ci-cd-devops",
+ "namespace": "@Vasallo94/ObsidianRAG/ci-cd-devops",
+ "author": "Vasallo94",
+ "license": "mit",
+ "repo": "Vasallo94/ObsidianRAG",
+ "source_url": "https://github.com/Vasallo94/ObsidianRAG/tree/main/.agent/skills/ci-cd-devops",
+ "raw_url": "https://raw.githubusercontent.com/Vasallo94/ObsidianRAG/main/.agent/skills/ci-cd-devops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

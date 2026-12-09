@@ -1,0 +1,15 @@
+{
+ "id": "6a6d44f6-206a-4c83-950d-5ee38e816e34",
+ "name": "dev-cmake",
+ "namespace": "@pproenca/node-webcodecs/dev-cmake",
+ "author": "pproenca",
+ "license": "mit",
+ "repo": "pproenca/node-webcodecs",
+ "source_url": "https://github.com/pproenca/node-webcodecs/tree/master/.claude/skills/dev-cmake",
+ "raw_url": "https://raw.githubusercontent.com/pproenca/node-webcodecs/master/.claude/skills/dev-cmake/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1f02b1be-6795-4910-98d8-625c8435267e",
+ "name": "threat-modeling",
+ "namespace": "@bobmatnyc/claude-mpm-skills/threat-modeling",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/security/threat-modeling",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/security/threat-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

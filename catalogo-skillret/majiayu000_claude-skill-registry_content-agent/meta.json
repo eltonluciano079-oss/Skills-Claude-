@@ -1,0 +1,15 @@
+{
+ "id": "91ae4f2d-0004-4528-80eb-2e22443fe9bb",
+ "name": "content-agent",
+ "namespace": "@majiayu000/claude-skill-registry/content-agent",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/content-agent",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/content-agent/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

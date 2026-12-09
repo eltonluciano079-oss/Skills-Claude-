@@ -1,0 +1,15 @@
+{
+ "id": "9a791876-ccb7-464e-b93f-755c0ae0b002",
+ "name": "td-attribution",
+ "namespace": "@teradata-labs/claude-cookbooks/td-attribution",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-attribution",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-attribution/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

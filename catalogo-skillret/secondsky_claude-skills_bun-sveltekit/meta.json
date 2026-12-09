@@ -1,0 +1,15 @@
+{
+ "id": "d65257be-1626-4d89-982a-d482dd80c8c7",
+ "name": "Bun SvelteKit",
+ "namespace": "@secondsky/claude-skills/bun-sveltekit",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-sveltekit",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-sveltekit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

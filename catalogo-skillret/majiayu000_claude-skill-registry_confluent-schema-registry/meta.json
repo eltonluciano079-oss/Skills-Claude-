@@ -1,0 +1,15 @@
+{
+ "id": "e57d165b-5e42-4fc9-bd85-f683b78fd820",
+ "name": "confluent-schema-registry",
+ "namespace": "@majiayu000/claude-skill-registry/confluent-schema-registry",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/confluent-schema-registry",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/confluent-schema-registry/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

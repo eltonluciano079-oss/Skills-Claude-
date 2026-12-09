@@ -1,0 +1,15 @@
+{
+ "id": "1c5f5e1d-035e-44e7-af20-e32c039b0d6e",
+ "name": "privacy-policy-generate",
+ "namespace": "@hitoshura25/claude-devtools/privacy-policy-generate",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/privacy-policy-generate",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/privacy-policy-generate/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "mobile"
+}

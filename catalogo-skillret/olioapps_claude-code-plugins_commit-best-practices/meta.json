@@ -1,0 +1,15 @@
+{
+ "id": "52c876a8-05c3-45df-bdf6-1ae85767a683",
+ "name": "commit-best-practices",
+ "namespace": "@olioapps/claude-code-plugins/commit-best-practices",
+ "author": "olioapps",
+ "license": "mit",
+ "repo": "olioapps/claude-code-plugins",
+ "source_url": "https://github.com/olioapps/claude-code-plugins/tree/main/git-actions/skills/commit-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/olioapps/claude-code-plugins/main/git-actions/skills/commit-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

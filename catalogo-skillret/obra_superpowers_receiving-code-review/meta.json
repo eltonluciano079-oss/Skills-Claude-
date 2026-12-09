@@ -1,0 +1,15 @@
+{
+ "id": "73bf2820-be28-472e-ac89-6b91d43a3c1d",
+ "name": "receiving-code-review",
+ "namespace": "@obra/superpowers/receiving-code-review",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers",
+ "source_url": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers/main/skills/receiving-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

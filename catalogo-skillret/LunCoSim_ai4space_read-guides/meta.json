@@ -1,0 +1,15 @@
+{
+ "id": "f9635838-a1c4-462b-9089-57cb6fd9ad05",
+ "name": "read-guides",
+ "namespace": "@LunCoSim/ai4space/read-guides",
+ "author": "LunCoSim",
+ "license": "mit",
+ "repo": "LunCoSim/ai4space",
+ "source_url": "https://github.com/LunCoSim/ai4space/tree/main/skills/read-guides",
+ "raw_url": "https://raw.githubusercontent.com/LunCoSim/ai4space/main/skills/read-guides/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

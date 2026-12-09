@@ -1,0 +1,15 @@
+{
+ "id": "7faa2735-021c-44a6-8012-cab770065b90",
+ "name": "accessibility-checker",
+ "namespace": "@matteocervelli/llms/accessibility-checker",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/accessibility-checker",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/accessibility-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

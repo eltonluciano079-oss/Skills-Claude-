@@ -1,0 +1,15 @@
+{
+ "id": "d9b8052a-2e7e-46ba-8252-dad93e5886b1",
+ "name": "dag-permission-validator",
+ "namespace": "@majiayu000/claude-skill-registry/dag-permission-validator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dag-permission-validator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dag-permission-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "ai_agents"
+}

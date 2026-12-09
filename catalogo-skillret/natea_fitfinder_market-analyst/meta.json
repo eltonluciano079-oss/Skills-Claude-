@@ -1,0 +1,15 @@
+{
+ "id": "4ce273ee-b513-4c9b-9b71-ad77620741c0",
+ "name": "market-analyst",
+ "namespace": "@natea/fitfinder/market-analyst",
+ "author": "natea",
+ "license": "mit",
+ "repo": "natea/fitfinder",
+ "source_url": "https://github.com/natea/fitfinder/tree/main/.claude/skills/market-analyst",
+ "raw_url": "https://raw.githubusercontent.com/natea/fitfinder/main/.claude/skills/market-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8e9a7d29-fb3a-401b-a473-12df872c9d10",
+ "name": "excalidraw-diagram",
+ "namespace": "@majiayu000/claude-skill-registry/excalidraw-diagram",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/excalidraw-diagram",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/excalidraw-diagram/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

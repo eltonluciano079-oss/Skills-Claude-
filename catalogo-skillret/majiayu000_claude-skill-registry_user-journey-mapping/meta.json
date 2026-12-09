@@ -1,0 +1,15 @@
+{
+ "id": "5ecd9dfa-832b-496b-a73a-488e21de7cfe",
+ "name": "user-journey-mapping",
+ "namespace": "@majiayu000/claude-skill-registry/user-journey-mapping",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/user-journey-mapping",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/user-journey-mapping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

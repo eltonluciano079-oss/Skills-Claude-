@@ -1,0 +1,15 @@
+{
+ "id": "5a82babf-dba3-4f6d-8122-6c7dff998f61",
+ "name": "reviewing-code",
+ "namespace": "@julianobarbosa/claude-code-skills/reviewing-code-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/reviewing-code-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/reviewing-code-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

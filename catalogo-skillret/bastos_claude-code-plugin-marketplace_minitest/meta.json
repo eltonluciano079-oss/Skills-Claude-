@@ -1,0 +1,15 @@
+{
+ "id": "d4a52710-5abc-48af-acef-c3a0cf0272be",
+ "name": "minitest",
+ "namespace": "@bastos/claude-code-plugin-marketplace/minitest",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/claude-code-plugin-marketplace",
+ "source_url": "https://github.com/bastos/claude-code-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/minitest",
+ "raw_url": "https://raw.githubusercontent.com/bastos/claude-code-plugin-marketplace/main/plugins/ruby-on-rails/skills/minitest/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

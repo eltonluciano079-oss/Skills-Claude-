@@ -1,0 +1,15 @@
+{
+ "id": "d56476a2-9e4b-470b-9a69-b21aed944bb1",
+ "name": "osdu",
+ "namespace": "@danielscholl/agent-skills/osdu",
+ "author": "danielscholl",
+ "license": "mit",
+ "repo": "danielscholl/agent-skills",
+ "source_url": "https://github.com/danielscholl/agent-skills/tree/main/plugins/osdu/skills/osdu",
+ "raw_url": "https://raw.githubusercontent.com/danielscholl/agent-skills/main/plugins/osdu/skills/osdu/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

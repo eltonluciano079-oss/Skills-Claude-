@@ -1,0 +1,15 @@
+{
+ "id": "d2939610-5905-4743-9ae0-65dc0ddc9e84",
+ "name": "file-operations",
+ "namespace": "@ruanzx/devcontainer-templates/example-skill",
+ "author": "ruanzx",
+ "license": "apache-2.0",
+ "repo": "ruanzx/devcontainer-templates",
+ "source_url": "https://github.com/ruanzx/devcontainer-templates/tree/main/examples/skills-ref-in-docker/example-skill",
+ "raw_url": "https://raw.githubusercontent.com/ruanzx/devcontainer-templates/main/examples/skills-ref-in-docker/example-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

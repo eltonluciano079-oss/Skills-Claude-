@@ -1,0 +1,15 @@
+{
+ "id": "a786b5e1-e355-4b0d-a8ec-da543d48e294",
+ "name": "fastify-typebox-apis",
+ "namespace": "@martinffx/claude-code/fastify-typebox-apis",
+ "author": "martinffx",
+ "license": "mit",
+ "repo": "martinffx/claude-code",
+ "source_url": "https://github.com/martinffx/claude-code/tree/main/skills/fastify-typebox-apis",
+ "raw_url": "https://raw.githubusercontent.com/martinffx/claude-code/main/skills/fastify-typebox-apis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

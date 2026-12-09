@@ -1,0 +1,15 @@
+{
+ "id": "11154175-3b26-4ea1-9022-61d236fe2955",
+ "name": "eaem-create-assets-package-from-page-skill",
+ "namespace": "@schoudry/eaem-dev-eds/eaem-create-assets-package-from-page-skill",
+ "author": "schoudry",
+ "license": "apache-2.0",
+ "repo": "schoudry/eaem-dev-eds",
+ "source_url": "https://github.com/schoudry/eaem-dev-eds/tree/main/.claude/skills/eaem-create-assets-package-from-page-skill",
+ "raw_url": "https://raw.githubusercontent.com/schoudry/eaem-dev-eds/main/.claude/skills/eaem-create-assets-package-from-page-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

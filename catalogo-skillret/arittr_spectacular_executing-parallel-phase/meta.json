@@ -1,0 +1,15 @@
+{
+ "id": "6c7b38e7-fa21-431c-9fbc-7ae19bce3a51",
+ "name": "executing-parallel-phase",
+ "namespace": "@arittr/spectacular/executing-parallel-phase",
+ "author": "arittr",
+ "license": "mit",
+ "repo": "arittr/spectacular",
+ "source_url": "https://github.com/arittr/spectacular/tree/main/skills/executing-parallel-phase",
+ "raw_url": "https://raw.githubusercontent.com/arittr/spectacular/main/skills/executing-parallel-phase/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

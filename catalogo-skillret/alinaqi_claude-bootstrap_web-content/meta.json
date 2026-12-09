@@ -1,0 +1,15 @@
+{
+ "id": "db5363e1-6cf8-4db2-8341-91ccee03c15d",
+ "name": "web-content",
+ "namespace": "@alinaqi/claude-bootstrap/web-content",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/web-content",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/web-content/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

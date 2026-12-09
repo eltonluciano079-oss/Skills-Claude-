@@ -1,0 +1,15 @@
+{
+ "id": "24f7e2e0-5aa7-4117-b67b-c52baaf6e307",
+ "name": "comment-creator",
+ "namespace": "@majiayu000/claude-skill-registry/comment-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/comment-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/comment-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

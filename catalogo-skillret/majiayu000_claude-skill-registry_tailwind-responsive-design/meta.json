@@ -1,0 +1,15 @@
+{
+ "id": "d601ece1-350a-4547-b791-3003febed74d",
+ "name": "tailwind-responsive-design",
+ "namespace": "@majiayu000/claude-skill-registry/tailwind-responsive-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/tailwind-responsive-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/tailwind-responsive-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "34e96061-b2ff-41dd-97b5-ba48a04bf5ba",
+ "name": "conductor-status",
+ "namespace": "@rmyndharis/antigravity-skills/conductor-status",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/conductor-status",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/conductor-status/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

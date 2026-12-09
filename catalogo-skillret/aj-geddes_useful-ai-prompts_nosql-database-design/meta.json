@@ -1,0 +1,15 @@
+{
+ "id": "52911e60-4107-4a80-bec2-2091a2d45ed9",
+ "name": "nosql-database-design",
+ "namespace": "@aj-geddes/useful-ai-prompts/nosql-database-design",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/nosql-database-design",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/nosql-database-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

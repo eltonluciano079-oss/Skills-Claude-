@@ -1,0 +1,15 @@
+{
+ "id": "19acdd41-f5de-4e63-9589-d8344dc6b5b1",
+ "name": "openapi-generator",
+ "namespace": "@CuriousLearner/devkit/openapi-generator",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/openapi-generator",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/openapi-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

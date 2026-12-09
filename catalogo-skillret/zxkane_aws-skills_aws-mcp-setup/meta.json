@@ -1,0 +1,15 @@
+{
+ "id": "08c08531-0e31-4c1c-ac52-9792a7a583d7",
+ "name": "aws-mcp-setup",
+ "namespace": "@zxkane/aws-skills/aws-mcp-setup",
+ "author": "zxkane",
+ "license": "mit",
+ "repo": "zxkane/aws-skills",
+ "source_url": "https://github.com/zxkane/aws-skills/tree/main/plugins/aws-common/skills/aws-mcp-setup",
+ "raw_url": "https://raw.githubusercontent.com/zxkane/aws-skills/main/plugins/aws-common/skills/aws-mcp-setup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

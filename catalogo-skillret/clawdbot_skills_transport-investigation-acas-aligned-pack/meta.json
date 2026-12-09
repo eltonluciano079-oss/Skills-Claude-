@@ -1,0 +1,15 @@
+{
+ "id": "06c3efe6-eb21-4030-bf68-330b62101ee5",
+ "name": "transport-investigation-acas-aligned-pack",
+ "namespace": "@clawdbot/skills/transport-investigation-acas-aligned-pack",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/kowl64/transport-investigation-acas-aligned-pack",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/kowl64/transport-investigation-acas-aligned-pack/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

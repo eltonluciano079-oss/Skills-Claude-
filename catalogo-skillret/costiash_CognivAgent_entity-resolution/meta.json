@@ -1,0 +1,15 @@
+{
+ "id": "293e1383-077a-49a9-a1aa-cbde5ae2375c",
+ "name": "entity-resolution",
+ "namespace": "@costiash/CognivAgent/entity-resolution",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/app/agent/resources/.claude/skills/entity-resolution",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/app/agent/resources/.claude/skills/entity-resolution/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

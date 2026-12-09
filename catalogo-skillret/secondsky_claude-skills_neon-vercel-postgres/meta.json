@@ -1,0 +1,15 @@
+{
+ "id": "9e360a2e-f04f-4607-8e94-f2538087d748",
+ "name": "neon-vercel-postgres",
+ "namespace": "@secondsky/claude-skills/neon-vercel-postgres",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/neon-vercel-postgres/skills/neon-vercel-postgres",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/neon-vercel-postgres/skills/neon-vercel-postgres/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

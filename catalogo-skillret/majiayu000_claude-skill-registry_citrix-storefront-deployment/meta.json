@@ -1,0 +1,15 @@
+{
+ "id": "5f84d6f9-fb60-4d4c-b58b-dccb31b12be9",
+ "name": "citrix-storefront-deployment",
+ "namespace": "@majiayu000/claude-skill-registry/citrix-storefront-deployment",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/citrix-storefront-deployment",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/citrix-storefront-deployment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

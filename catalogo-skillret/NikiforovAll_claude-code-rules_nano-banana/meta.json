@@ -1,0 +1,15 @@
+{
+ "id": "cf76b7c2-d2a4-4046-a36e-6b23971beac8",
+ "name": "nano-banana",
+ "namespace": "@NikiforovAll/claude-code-rules/nano-banana",
+ "author": "NikiforovAll",
+ "license": "apache-2.0",
+ "repo": "NikiforovAll/claude-code-rules",
+ "source_url": "https://github.com/NikiforovAll/claude-code-rules/tree/main/plugins/handbook-nano-banana/skills/nano-banana",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/claude-code-rules/main/plugins/handbook-nano-banana/skills/nano-banana/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

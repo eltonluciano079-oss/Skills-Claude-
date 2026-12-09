@@ -1,0 +1,15 @@
+{
+ "id": "9802f41b-0a4e-475b-b96b-3ca9466da83d",
+ "name": "patterns/opaque-pointer",
+ "namespace": "@majiayu000/claude-skill-registry/opaque-pointer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/opaque-pointer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/opaque-pointer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "systems"
+}

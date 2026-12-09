@@ -1,0 +1,15 @@
+{
+ "id": "8f9e3954-c287-47d5-aedd-3155035983c2",
+ "name": "use-oadp-cli",
+ "namespace": "@mpryc/ai-agents-and-skills/use-oadp-cli",
+ "author": "mpryc",
+ "license": "mit",
+ "repo": "mpryc/ai-agents-and-skills",
+ "source_url": "https://github.com/mpryc/ai-agents-and-skills/tree/master/claude/oadp-operator/skills/operations/use-oadp-cli",
+ "raw_url": "https://raw.githubusercontent.com/mpryc/ai-agents-and-skills/master/claude/oadp-operator/skills/operations/use-oadp-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e61f6ec7-bd3b-49fb-9e76-ed4b256d123a",
+ "name": "mobile-responsive",
+ "namespace": "@osocode/code-tools-bootstrap/mobile-responsive",
+ "author": "osocode",
+ "license": "mit",
+ "repo": "osocode/code-tools-bootstrap",
+ "source_url": "https://github.com/osocode/code-tools-bootstrap/tree/main/skills/generated/claude-code/mobile-responsive",
+ "raw_url": "https://raw.githubusercontent.com/osocode/code-tools-bootstrap/main/skills/generated/claude-code/mobile-responsive/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

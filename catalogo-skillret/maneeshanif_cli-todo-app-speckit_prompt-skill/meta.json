@@ -1,0 +1,15 @@
+{
+ "id": "f0fa078e-f47b-4415-9d37-1f1d646bb456",
+ "name": "prompt-skill",
+ "namespace": "@maneeshanif/cli-todo-app-speckit/prompt-skill",
+ "author": "maneeshanif",
+ "license": "mit",
+ "repo": "maneeshanif/cli-todo-app-speckit",
+ "source_url": "https://github.com/maneeshanif/cli-todo-app-speckit/tree/main/.claude/skills/prompt-skill",
+ "raw_url": "https://raw.githubusercontent.com/maneeshanif/cli-todo-app-speckit/main/.claude/skills/prompt-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d37256b1-fd26-4cb8-a3ad-4af9451ebcce",
+ "name": "nextjs",
+ "namespace": "@jackspace/ClaudeSkillz/nextjs",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/nextjs",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/nextjs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

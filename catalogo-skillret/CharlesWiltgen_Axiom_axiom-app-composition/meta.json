@@ -1,0 +1,15 @@
+{
+ "id": "0a529008-2e83-4374-8a6c-d809b7cf89b1",
+ "name": "axiom-app-composition",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-app-composition",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-app-composition",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-app-composition/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "mobile"
+}

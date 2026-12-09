@@ -1,0 +1,15 @@
+{
+ "id": "9d748a91-7e2e-4013-901b-18dd298f75a3",
+ "name": "decision-graph",
+ "namespace": "@gaearon/woodshed/original-1.5",
+ "author": "gaearon",
+ "license": "mit",
+ "repo": "gaearon/woodshed",
+ "source_url": "https://github.com/gaearon/woodshed/tree/main/example/skills/decision-graph/original-1.5",
+ "raw_url": "https://raw.githubusercontent.com/gaearon/woodshed/main/example/skills/decision-graph/original-1.5/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

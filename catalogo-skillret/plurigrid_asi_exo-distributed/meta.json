@@ -1,0 +1,15 @@
+{
+ "id": "e925d551-9368-4037-b73f-700af7dfb544",
+ "name": "exo-distributed",
+ "namespace": "@plurigrid/asi/exo-distributed",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/exo-distributed",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/exo-distributed/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

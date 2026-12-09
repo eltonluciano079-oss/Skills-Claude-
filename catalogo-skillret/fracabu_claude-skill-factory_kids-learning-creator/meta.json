@@ -1,0 +1,15 @@
+{
+ "id": "1198f7c9-fd0e-43bb-906b-b050928cf627",
+ "name": "kids-learning-creator",
+ "namespace": "@fracabu/claude-skill-factory/kids-learning-creator",
+ "author": "fracabu",
+ "license": "mit",
+ "repo": "fracabu/claude-skill-factory",
+ "source_url": "https://github.com/fracabu/claude-skill-factory/tree/main/generated_skills/kids-learning-creator",
+ "raw_url": "https://raw.githubusercontent.com/fracabu/claude-skill-factory/main/generated_skills/kids-learning-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

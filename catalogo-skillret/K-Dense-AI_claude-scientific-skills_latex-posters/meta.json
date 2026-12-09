@@ -1,0 +1,15 @@
+{
+ "id": "33fe3b82-d803-42c1-bbc8-a4e74f31b50b",
+ "name": "latex-posters",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/latex-posters",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/latex-posters",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/latex-posters/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "01fafc7a-64b1-45c6-a930-369c20919480",
+ "name": "preview-phase",
+ "namespace": "@oxie/portfolio-cms-project/preview-phase",
+ "author": "oxie",
+ "license": "mit",
+ "repo": "oxie/portfolio-cms-project",
+ "source_url": "https://github.com/oxie/portfolio-cms-project/tree/main/.claude/skills/preview-phase",
+ "raw_url": "https://raw.githubusercontent.com/oxie/portfolio-cms-project/main/.claude/skills/preview-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "36e0b43e-84de-4806-9c8c-9bddf46542d8",
+ "name": "database-schema-design",
+ "namespace": "@autohandai/community-skills/database-schema-design",
+ "author": "autohandai",
+ "license": "apache-2.0",
+ "repo": "autohandai/community-skills",
+ "source_url": "https://github.com/autohandai/community-skills/tree/main/database-schema-design",
+ "raw_url": "https://raw.githubusercontent.com/autohandai/community-skills/main/database-schema-design/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

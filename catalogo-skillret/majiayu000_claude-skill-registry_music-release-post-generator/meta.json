@@ -1,0 +1,15 @@
+{
+ "id": "39c5ede4-e0d2-454e-b867-984ad2ec8f49",
+ "name": "music-release-post-generator",
+ "namespace": "@majiayu000/claude-skill-registry/music-release-post-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/music-release-post-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/music-release-post-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

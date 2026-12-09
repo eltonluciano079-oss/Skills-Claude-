@@ -1,0 +1,15 @@
+{
+ "id": "c5d02bb3-a768-4712-9e60-397505b9f85f",
+ "name": "package-upgrade",
+ "namespace": "@duc01226/EasyPlatform/package-upgrade",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/package-upgrade",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/package-upgrade/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

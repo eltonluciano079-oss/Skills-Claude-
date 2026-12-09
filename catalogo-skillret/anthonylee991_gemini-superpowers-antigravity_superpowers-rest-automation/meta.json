@@ -1,0 +1,15 @@
+{
+ "id": "e85b9808-45a2-48f1-aa5a-925acdc21d02",
+ "name": "superpowers-rest-automation",
+ "namespace": "@anthonylee991/gemini-superpowers-antigravity/superpowers-rest-automation",
+ "author": "anthonylee991",
+ "license": "mit",
+ "repo": "anthonylee991/gemini-superpowers-antigravity",
+ "source_url": "https://github.com/anthonylee991/gemini-superpowers-antigravity/tree/main/.agent/skills/superpowers-rest-automation",
+ "raw_url": "https://raw.githubusercontent.com/anthonylee991/gemini-superpowers-antigravity/main/.agent/skills/superpowers-rest-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e4607be0-e5ac-4b7e-92e8-50c2a329d060",
+ "name": "grey-haven-react-tanstack-testing",
+ "namespace": "@greyhaven-ai/claude-code-config/react-tanstack-testing",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/testing/skills/react-tanstack-testing",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/testing/skills/react-tanstack-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccf2cfbe-aaea-4f44-bdac-a84dda9f5979",
+ "name": "validating-type-assertions",
+ "namespace": "@djankies/claude-configs/validating-type-assertions",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/validating-type-assertions",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/validating-type-assertions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

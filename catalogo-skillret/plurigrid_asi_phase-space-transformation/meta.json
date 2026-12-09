@@ -1,0 +1,15 @@
+{
+ "id": "bd4dc70b-db87-41a6-a755-3b7e094611ba",
+ "name": "phase-space-transformation",
+ "namespace": "@plurigrid/asi/phase-space-transformation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/phase-space-transformation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/phase-space-transformation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

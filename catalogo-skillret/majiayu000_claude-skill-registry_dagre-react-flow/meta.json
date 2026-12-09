@@ -1,0 +1,15 @@
+{
+ "id": "042f3643-500a-476a-8f54-85fe469a9714",
+ "name": "dagre-react-flow",
+ "namespace": "@majiayu000/claude-skill-registry/dagre-react-flow",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dagre-react-flow",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dagre-react-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

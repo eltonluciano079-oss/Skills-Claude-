@@ -1,0 +1,15 @@
+{
+ "id": "42f65e68-4d2b-4866-add3-07e9e0877b8c",
+ "name": "sketch-upload-pipeline",
+ "namespace": "@joelklabo/markdowntown-cli/sketch-upload-pipeline",
+ "author": "joelklabo",
+ "license": "mit",
+ "repo": "joelklabo/markdowntown-cli",
+ "source_url": "https://github.com/joelklabo/markdowntown-cli/tree/main/codex/skills/sketch-upload-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/joelklabo/markdowntown-cli/main/codex/skills/sketch-upload-pipeline/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

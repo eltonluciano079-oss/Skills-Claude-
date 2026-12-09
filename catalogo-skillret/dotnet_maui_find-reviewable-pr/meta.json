@@ -1,0 +1,15 @@
+{
+ "id": "ef71f785-8d11-4301-a8e5-4330e42a4351",
+ "name": "find-reviewable-pr",
+ "namespace": "@dotnet/maui/find-reviewable-pr",
+ "author": "dotnet",
+ "license": "mit",
+ "repo": "dotnet/maui",
+ "source_url": "https://github.com/dotnet/maui/tree/main/.github/skills/find-reviewable-pr",
+ "raw_url": "https://raw.githubusercontent.com/dotnet/maui/main/.github/skills/find-reviewable-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

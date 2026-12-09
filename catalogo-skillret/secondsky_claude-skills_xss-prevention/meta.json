@@ -1,0 +1,15 @@
+{
+ "id": "e8526d44-f3c6-478d-9c11-cb07a5c0b23a",
+ "name": "xss-prevention",
+ "namespace": "@secondsky/claude-skills/xss-prevention",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/xss-prevention/skills/xss-prevention",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/xss-prevention/skills/xss-prevention/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7608e970-7aeb-4a5f-bdd1-9a42d788e260",
+ "name": "Global Coding Style",
+ "namespace": "@dpietersz/n8n-nodes-pleo/global-coding-style",
+ "author": "dpietersz",
+ "license": "mit",
+ "repo": "dpietersz/n8n-nodes-pleo",
+ "source_url": "https://github.com/dpietersz/n8n-nodes-pleo/tree/main/.claude/skills/global-coding-style",
+ "raw_url": "https://raw.githubusercontent.com/dpietersz/n8n-nodes-pleo/main/.claude/skills/global-coding-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "854faf02-dfcc-4059-a785-35439b2d88b7",
+ "name": "add-opencode-model",
+ "namespace": "@majiayu000/claude-skill-registry/add-opencode-model",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/add-opencode-model",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/add-opencode-model/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

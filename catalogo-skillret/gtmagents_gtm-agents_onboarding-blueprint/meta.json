@@ -1,0 +1,15 @@
+{
+ "id": "d180b1ad-f969-4716-a0ce-7d7239cf6f01",
+ "name": "onboarding-blueprint",
+ "namespace": "@gtmagents/gtm-agents/onboarding-blueprint",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/product-led-growth/skills/onboarding-blueprint",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/product-led-growth/skills/onboarding-blueprint/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

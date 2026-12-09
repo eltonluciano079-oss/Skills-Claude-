@@ -1,0 +1,15 @@
+{
+ "id": "6872f238-0759-43e9-a8b1-a5a840dd53a7",
+ "name": "slack-client-fundamentals",
+ "namespace": "@linehaul-ai/linehaulai-claude-marketplace/slack-client-fundamentals",
+ "author": "linehaul-ai",
+ "license": "mit",
+ "repo": "linehaul-ai/linehaulai-claude-marketplace",
+ "source_url": "https://github.com/linehaul-ai/linehaulai-claude-marketplace/tree/main/plugins/slack-go-sdk/skills/slack-client-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/linehaul-ai/linehaulai-claude-marketplace/main/plugins/slack-go-sdk/skills/slack-client-fundamentals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fdb39a77-6121-446a-9dd4-7de07f4dea23",
+ "name": "grc",
+ "namespace": "@SherifEldeeb/agentskills/grc",
+ "author": "SherifEldeeb",
+ "license": "apache-2.0",
+ "repo": "SherifEldeeb/agentskills",
+ "source_url": "https://github.com/SherifEldeeb/agentskills/tree/main/skills/cybersecurity/grc",
+ "raw_url": "https://raw.githubusercontent.com/SherifEldeeb/agentskills/main/skills/cybersecurity/grc/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "security"
+}

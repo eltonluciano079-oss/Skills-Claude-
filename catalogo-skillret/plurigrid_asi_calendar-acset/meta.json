@@ -1,0 +1,15 @@
+{
+ "id": "4e4137ab-7a96-4091-9cb8-ef89ec1daedd",
+ "name": "calendar-acset",
+ "namespace": "@plurigrid/asi/calendar-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/calendar-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/calendar-acset/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

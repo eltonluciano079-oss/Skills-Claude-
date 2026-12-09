@@ -1,0 +1,15 @@
+{
+ "id": "ec32132a-c43d-4e31-a267-674a7ee29e38",
+ "name": "instrumentation-planning",
+ "namespace": "@nexus-labs-automation/web-observability/instrumentation-planning",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/instrumentation-planning",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/instrumentation-planning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

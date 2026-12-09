@@ -1,0 +1,15 @@
+{
+ "id": "88e909d2-0e36-4e50-9ce0-9cf24a798f96",
+ "name": "vhs-recording",
+ "namespace": "@athola/claude-night-market/vhs-recording",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/scry/skills/vhs-recording",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/scry/skills/vhs-recording/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

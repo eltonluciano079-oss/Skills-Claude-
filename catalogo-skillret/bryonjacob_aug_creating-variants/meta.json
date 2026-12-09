@@ -1,0 +1,15 @@
+{
+ "id": "71185814-4141-4686-a098-dd06413c4848",
+ "name": "creating-variants",
+ "namespace": "@bryonjacob/aug/creating-variants",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-core/skills/creating-variants",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-core/skills/creating-variants/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

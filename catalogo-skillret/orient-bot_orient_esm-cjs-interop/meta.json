@@ -1,0 +1,15 @@
+{
+ "id": "cf361e01-0f6d-4edf-8fa1-35c4e805b7b1",
+ "name": "esm-cjs-interop",
+ "namespace": "@orient-bot/orient/esm-cjs-interop",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/esm-cjs-interop",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/esm-cjs-interop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

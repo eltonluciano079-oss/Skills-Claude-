@@ -1,0 +1,15 @@
+{
+ "id": "d2d413fe-0da1-4bb6-9f91-5f431b468acb",
+ "name": "refresh-json-data",
+ "namespace": "@rajbos/github-copilot-token-usage/refresh-json-data",
+ "author": "rajbos",
+ "license": "mit",
+ "repo": "rajbos/github-copilot-token-usage",
+ "source_url": "https://github.com/rajbos/github-copilot-token-usage/tree/main/.github/skills/refresh-json-data",
+ "raw_url": "https://raw.githubusercontent.com/rajbos/github-copilot-token-usage/main/.github/skills/refresh-json-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

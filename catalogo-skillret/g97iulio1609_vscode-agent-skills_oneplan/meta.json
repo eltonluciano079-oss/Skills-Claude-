@@ -1,0 +1,15 @@
+{
+ "id": "0eccdab4-ff0b-401f-b249-eb2f67793818",
+ "name": "oneplan",
+ "namespace": "@g97iulio1609/vscode-agent-skills/oneplan",
+ "author": "g97iulio1609",
+ "license": "mit",
+ "repo": "g97iulio1609/vscode-agent-skills",
+ "source_url": "https://github.com/g97iulio1609/vscode-agent-skills/tree/main/skills/oneplan",
+ "raw_url": "https://raw.githubusercontent.com/g97iulio1609/vscode-agent-skills/main/skills/oneplan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

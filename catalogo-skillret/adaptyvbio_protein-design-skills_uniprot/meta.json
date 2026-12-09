@@ -1,0 +1,15 @@
+{
+ "id": "1ac5c42d-7f6c-4ea0-896f-ec164f574bc0",
+ "name": "uniprot",
+ "namespace": "@adaptyvbio/protein-design-skills/uniprot",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/uniprot",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/uniprot/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

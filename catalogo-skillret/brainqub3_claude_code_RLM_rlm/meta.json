@@ -1,0 +1,15 @@
+{
+ "id": "1c96fc58-cbd9-4646-82d7-2213aa0adc74",
+ "name": "rlm",
+ "namespace": "@brainqub3/claude_code_RLM/rlm",
+ "author": "brainqub3",
+ "license": "mit",
+ "repo": "brainqub3/claude_code_RLM",
+ "source_url": "https://github.com/brainqub3/claude_code_RLM/tree/main/.claude/skills/rlm",
+ "raw_url": "https://raw.githubusercontent.com/brainqub3/claude_code_RLM/main/.claude/skills/rlm/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

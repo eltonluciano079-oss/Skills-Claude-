@@ -1,0 +1,15 @@
+{
+ "id": "c68f5c8b-a6b0-4ce1-b52f-6aa84343d3c7",
+ "name": "pytest-coverage",
+ "namespace": "@zzuse/SafeFamily/pytest-coverage",
+ "author": "zzuse",
+ "license": "mit",
+ "repo": "zzuse/SafeFamily",
+ "source_url": "https://github.com/zzuse/SafeFamily/tree/main/skills/pytest-coverage",
+ "raw_url": "https://raw.githubusercontent.com/zzuse/SafeFamily/main/skills/pytest-coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

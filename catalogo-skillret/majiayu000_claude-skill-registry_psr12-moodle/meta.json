@@ -1,0 +1,15 @@
+{
+ "id": "3cb8e034-3403-4d8b-8683-6b827cbce0ff",
+ "name": "psr12-moodle",
+ "namespace": "@majiayu000/claude-skill-registry/psr12-moodle",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/psr12-moodle",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/psr12-moodle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

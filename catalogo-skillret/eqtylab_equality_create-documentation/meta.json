@@ -1,0 +1,15 @@
+{
+ "id": "b9889711-8d2f-44de-acd2-1fb463de6622",
+ "name": "create-documentation",
+ "namespace": "@eqtylab/equality/create-documentation",
+ "author": "eqtylab",
+ "license": "apache-2.0",
+ "repo": "eqtylab/equality",
+ "source_url": "https://github.com/eqtylab/equality/tree/main/.claude/skills/create-documentation",
+ "raw_url": "https://raw.githubusercontent.com/eqtylab/equality/main/.claude/skills/create-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

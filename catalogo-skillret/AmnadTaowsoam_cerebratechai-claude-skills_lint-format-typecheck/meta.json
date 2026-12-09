@@ -1,0 +1,15 @@
+{
+ "id": "c2d01af7-e5f2-4bd0-a5c9-9133cec69393",
+ "name": "Lint, Format, and Type Check",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/lint-format-typecheck",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/45-developer-experience/lint-format-typecheck",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/45-developer-experience/lint-format-typecheck/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

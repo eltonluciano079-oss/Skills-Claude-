@@ -1,0 +1,15 @@
+{
+ "id": "a3a3351a-79af-4fec-aa12-dd1e6e8c59e7",
+ "name": "pester",
+ "namespace": "@OleksandrKucherenko/e-bash/pester",
+ "author": "OleksandrKucherenko",
+ "license": "mit",
+ "repo": "OleksandrKucherenko/e-bash",
+ "source_url": "https://github.com/OleksandrKucherenko/e-bash/tree/master/.claude/skills/pester",
+ "raw_url": "https://raw.githubusercontent.com/OleksandrKucherenko/e-bash/master/.claude/skills/pester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

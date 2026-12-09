@@ -1,0 +1,15 @@
+{
+ "id": "e6859688-24d4-4b6c-a352-b6baf94f3c50",
+ "name": "color-theory-palette-harmony-expert",
+ "namespace": "@erichowens/some_claude_skills/color-theory-palette-harmony-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/color-theory-palette-harmony-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/color-theory-palette-harmony-expert/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

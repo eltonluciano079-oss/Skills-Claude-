@@ -1,0 +1,15 @@
+{
+ "id": "b3501086-63c3-43c8-9911-df17a4bd949c",
+ "name": "beam-tracking-ml",
+ "namespace": "@thc1006/beam_tracking_ric_xapp_skeleton/beam-tracking-ml",
+ "author": "thc1006",
+ "license": "apache-2.0",
+ "repo": "thc1006/beam_tracking_ric_xapp_skeleton",
+ "source_url": "https://github.com/thc1006/beam_tracking_ric_xapp_skeleton/tree/main/.claude/skills/beam-tracking-ml",
+ "raw_url": "https://raw.githubusercontent.com/thc1006/beam_tracking_ric_xapp_skeleton/main/.claude/skills/beam-tracking-ml/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

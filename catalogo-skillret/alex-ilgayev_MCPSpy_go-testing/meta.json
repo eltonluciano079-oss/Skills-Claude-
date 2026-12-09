@@ -1,0 +1,15 @@
+{
+ "id": "bd112de6-b647-4101-b3b6-1778cf65bcf8",
+ "name": "go-testing",
+ "namespace": "@alex-ilgayev/MCPSpy/go-testing",
+ "author": "alex-ilgayev",
+ "license": "apache-2.0",
+ "repo": "alex-ilgayev/MCPSpy",
+ "source_url": "https://github.com/alex-ilgayev/MCPSpy/tree/main/.claude/skills/go-testing",
+ "raw_url": "https://raw.githubusercontent.com/alex-ilgayev/MCPSpy/main/.claude/skills/go-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "backend_api"
+}

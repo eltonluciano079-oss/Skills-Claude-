@@ -1,0 +1,15 @@
+{
+ "id": "a90792c0-53ce-41fc-90a5-d2ee7d5e1025",
+ "name": "influence-propagation",
+ "namespace": "@plurigrid/asi/influence-propagation",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.agents/skills/influence-propagation",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.agents/skills/influence-propagation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "eb22a606-5dc2-42c7-9d7e-a521029355fa",
+ "name": "zero-to-hero",
+ "namespace": "@j0KZ/mcp-agents/zero-to-hero",
+ "author": "j0KZ",
+ "license": "mit",
+ "repo": "j0KZ/mcp-agents",
+ "source_url": "https://github.com/j0KZ/mcp-agents/tree/main/starter-kit/.claude/skills/zero-to-hero",
+ "raw_url": "https://raw.githubusercontent.com/j0KZ/mcp-agents/main/starter-kit/.claude/skills/zero-to-hero/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

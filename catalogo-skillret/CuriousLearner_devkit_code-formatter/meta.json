@@ -1,0 +1,15 @@
+{
+ "id": "4cffc695-9e30-49aa-a431-186a4e01d473",
+ "name": "code-formatter",
+ "namespace": "@CuriousLearner/devkit/code-formatter",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/code-formatter",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/code-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

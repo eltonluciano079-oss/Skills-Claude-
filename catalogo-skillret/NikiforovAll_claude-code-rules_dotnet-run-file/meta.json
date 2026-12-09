@@ -1,0 +1,15 @@
+{
+ "id": "338c881a-6c5d-463e-a230-fd7e24d8a6c7",
+ "name": "dotnet-run-file",
+ "namespace": "@NikiforovAll/claude-code-rules/dotnet-run-file",
+ "author": "NikiforovAll",
+ "license": "apache-2.0",
+ "repo": "NikiforovAll/claude-code-rules",
+ "source_url": "https://github.com/NikiforovAll/claude-code-rules/tree/main/plugins/handbook-dotnet/skills/dotnet-run-file",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/claude-code-rules/main/plugins/handbook-dotnet/skills/dotnet-run-file/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

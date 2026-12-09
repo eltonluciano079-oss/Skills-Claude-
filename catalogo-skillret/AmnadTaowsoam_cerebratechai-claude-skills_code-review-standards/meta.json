@@ -1,0 +1,15 @@
+{
+ "id": "912360ee-ce81-4f49-affc-74148a819636",
+ "name": "Code Review Standards",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/code-review-standards",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/45-developer-experience/code-review-standards",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/45-developer-experience/code-review-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

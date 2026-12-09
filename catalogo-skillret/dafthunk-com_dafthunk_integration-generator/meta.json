@@ -1,0 +1,15 @@
+{
+ "id": "64bfbaf4-e1a4-46ca-a7fb-4dfe0b4772c2",
+ "name": "integration-generator",
+ "namespace": "@dafthunk-com/dafthunk/integration-generator",
+ "author": "dafthunk-com",
+ "license": "mit",
+ "repo": "dafthunk-com/dafthunk",
+ "source_url": "https://github.com/dafthunk-com/dafthunk/tree/main/.claude/skills/integration-generator",
+ "raw_url": "https://raw.githubusercontent.com/dafthunk-com/dafthunk/main/.claude/skills/integration-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

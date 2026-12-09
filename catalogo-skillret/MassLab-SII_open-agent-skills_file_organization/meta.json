@@ -1,0 +1,15 @@
+{
+ "id": "f9a6d35b-e307-4832-b195-126fd659f926",
+ "name": "file_organization",
+ "namespace": "@MassLab-SII/open-agent-skills/file_organization",
+ "author": "MassLab-SII",
+ "license": "apache-2.0",
+ "repo": "MassLab-SII/open-agent-skills",
+ "source_url": "https://github.com/MassLab-SII/open-agent-skills/tree/main/portable-skills/file_organization",
+ "raw_url": "https://raw.githubusercontent.com/MassLab-SII/open-agent-skills/main/portable-skills/file_organization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

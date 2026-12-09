@@ -1,0 +1,15 @@
+{
+ "id": "0a74bca8-5a1c-4006-90cc-85fa0383462b",
+ "name": "ocaml",
+ "namespace": "@plurigrid/asi/ocaml",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ocaml",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ocaml/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4f74483c-f6ce-47b5-91af-0a8cbe2b97fe",
+ "name": "claude-skills",
+ "namespace": "@2025Emma/vibe-coding-cn/claude-skills",
+ "author": "2025Emma",
+ "license": "mit",
+ "repo": "2025Emma/vibe-coding-cn",
+ "source_url": "https://github.com/2025Emma/vibe-coding-cn/tree/main/i18n/zh/skills/claude-skills",
+ "raw_url": "https://raw.githubusercontent.com/2025Emma/vibe-coding-cn/main/i18n/zh/skills/claude-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

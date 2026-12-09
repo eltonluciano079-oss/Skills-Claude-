@@ -1,0 +1,15 @@
+{
+ "id": "448a5abe-0a85-4b5e-88a4-10989d8b6397",
+ "name": "sub-agents",
+ "namespace": "@parcadei/Continuous-Claude-v3/sub-agents",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/sub-agents",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/sub-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

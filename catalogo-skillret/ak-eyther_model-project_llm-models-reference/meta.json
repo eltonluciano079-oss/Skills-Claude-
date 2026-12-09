@@ -1,0 +1,15 @@
+{
+ "id": "4ebc9af7-4e8b-4b55-a194-dfe5d997f4e7",
+ "name": "llm-models-reference",
+ "namespace": "@ak-eyther/model-project/llm-models-reference",
+ "author": "ak-eyther",
+ "license": "mit",
+ "repo": "ak-eyther/model-project",
+ "source_url": "https://github.com/ak-eyther/model-project/tree/master/codex/skills/llm-models-reference",
+ "raw_url": "https://raw.githubusercontent.com/ak-eyther/model-project/master/codex/skills/llm-models-reference/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

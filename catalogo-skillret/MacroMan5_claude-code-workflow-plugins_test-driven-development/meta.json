@@ -1,0 +1,15 @@
+{
+ "id": "2856cf0c-8687-4d8a-9702-c5d81e5fc146",
+ "name": "test-driven-development",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/test-driven-development",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/test-driven-development",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/test-driven-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

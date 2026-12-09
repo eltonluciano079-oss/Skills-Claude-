@@ -1,0 +1,15 @@
+{
+ "id": "5f9caeb7-935d-459d-bf1c-243fc6d423a3",
+ "name": "bash-linux",
+ "namespace": "@xenitV1/Antigravity-Workflows/bash-linux",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/bash-linux",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/bash-linux/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

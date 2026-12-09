@@ -1,0 +1,15 @@
+{
+ "id": "9f659eb8-54a5-48a7-b7a9-48a0f8fa81fa",
+ "name": "skill-gemini-google-search-tool",
+ "namespace": "@dnvriend/gemini-google-search-tool/gemini-google-search-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/gemini-google-search-tool",
+ "source_url": "https://github.com/dnvriend/gemini-google-search-tool/tree/main/plugins/gemini-google-search-tool/skills/gemini-google-search-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/gemini-google-search-tool/main/plugins/gemini-google-search-tool/skills/gemini-google-search-tool/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

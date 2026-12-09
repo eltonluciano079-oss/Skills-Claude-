@@ -1,0 +1,15 @@
+{
+ "id": "6004fed4-acc2-4244-97d1-94fd0b8bd4cc",
+ "name": "conductor",
+ "namespace": "@NguyenSiTrung/Conductor-Beads/conductor",
+ "author": "NguyenSiTrung",
+ "license": "apache-2.0",
+ "repo": "NguyenSiTrung/Conductor-Beads",
+ "source_url": "https://github.com/NguyenSiTrung/Conductor-Beads/tree/main/.claude/skills/conductor",
+ "raw_url": "https://raw.githubusercontent.com/NguyenSiTrung/Conductor-Beads/main/.claude/skills/conductor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

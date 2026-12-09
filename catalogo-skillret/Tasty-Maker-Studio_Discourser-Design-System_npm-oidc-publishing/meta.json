@@ -1,0 +1,15 @@
+{
+ "id": "06d52d7f-87b6-44e0-b492-d1a8d1f43d31",
+ "name": "npm-oidc-publishing",
+ "namespace": "@Tasty-Maker-Studio/Discourser-Design-System/npm-oidc-publishing",
+ "author": "Tasty-Maker-Studio",
+ "license": "mit",
+ "repo": "Tasty-Maker-Studio/Discourser-Design-System",
+ "source_url": "https://github.com/Tasty-Maker-Studio/Discourser-Design-System/tree/main/.claude/skills/npm-oidc-publishing",
+ "raw_url": "https://raw.githubusercontent.com/Tasty-Maker-Studio/Discourser-Design-System/main/.claude/skills/npm-oidc-publishing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

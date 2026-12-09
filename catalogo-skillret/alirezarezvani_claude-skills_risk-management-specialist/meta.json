@@ -1,0 +1,15 @@
+{
+ "id": "8eea172c-9ecb-42b8-91c8-c2835156a933",
+ "name": "risk-management-specialist",
+ "namespace": "@alirezarezvani/claude-skills/risk-management-specialist",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/risk-management-specialist",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/risk-management-specialist/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2155d061-1f2f-4beb-b38c-4de2204c39f1",
+ "name": "synthesis-matrix",
+ "namespace": "@majiayu000/claude-skill-registry/synthesis-matrix",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/synthesis-matrix",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/synthesis-matrix/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

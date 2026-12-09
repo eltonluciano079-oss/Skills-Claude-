@@ -1,0 +1,15 @@
+{
+ "id": "f14f0a11-0b72-44cc-86e8-97a6c04dacf4",
+ "name": "onboard",
+ "namespace": "@ballred/obsidian-claude-pkm/onboard",
+ "author": "ballred",
+ "license": "mit",
+ "repo": "ballred/obsidian-claude-pkm",
+ "source_url": "https://github.com/ballred/obsidian-claude-pkm/tree/main/vault-template/.claude/skills/onboard",
+ "raw_url": "https://raw.githubusercontent.com/ballred/obsidian-claude-pkm/main/vault-template/.claude/skills/onboard/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

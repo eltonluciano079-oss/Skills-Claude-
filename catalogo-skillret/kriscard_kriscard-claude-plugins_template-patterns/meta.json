@@ -1,0 +1,15 @@
+{
+ "id": "4ce739f5-7f69-4e81-80fb-a645b9ad1675",
+ "name": "Template Usage & Application Patterns",
+ "namespace": "@kriscard/kriscard-claude-plugins/template-patterns",
+ "author": "kriscard",
+ "license": "mit",
+ "repo": "kriscard/kriscard-claude-plugins",
+ "source_url": "https://github.com/kriscard/kriscard-claude-plugins/tree/main/plugins/obsidian-second-brain/skills/template-patterns",
+ "raw_url": "https://raw.githubusercontent.com/kriscard/kriscard-claude-plugins/main/plugins/obsidian-second-brain/skills/template-patterns/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

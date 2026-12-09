@@ -1,0 +1,15 @@
+{
+ "id": "e01609ab-9afa-4fda-9487-d330bb49e69f",
+ "name": "identifying-technical-debt",
+ "namespace": "@tachyon-beep/hamlet/identifying-technical-debt",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-architect/skills/identifying-technical-debt",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-architect/skills/identifying-technical-debt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

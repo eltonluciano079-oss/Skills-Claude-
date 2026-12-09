@@ -1,0 +1,15 @@
+{
+ "id": "9affd908-9551-4f15-bb05-21d3a90351be",
+ "name": "Dependency Health",
+ "namespace": "@majiayu000/claude-skill-registry/dependency-health",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/dependency-health",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/dependency-health/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e494d66f-3869-4305-85cd-1fa6d41e87f8",
+ "name": "nuxt-config",
+ "namespace": "@leeovery/claude-nuxt/nuxt-config",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-nuxt",
+ "source_url": "https://github.com/leeovery/claude-nuxt/tree/main/skills/nuxt-config",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-nuxt/main/skills/nuxt-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

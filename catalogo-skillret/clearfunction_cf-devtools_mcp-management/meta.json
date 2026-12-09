@@ -1,0 +1,15 @@
+{
+ "id": "48e6c036-d5f0-4f2f-bfca-723547ac1331",
+ "name": "mcp-management",
+ "namespace": "@clearfunction/cf-devtools/mcp-management",
+ "author": "clearfunction",
+ "license": "apache-2.0",
+ "repo": "clearfunction/cf-devtools",
+ "source_url": "https://github.com/clearfunction/cf-devtools/tree/main/skills/mcp-management",
+ "raw_url": "https://raw.githubusercontent.com/clearfunction/cf-devtools/main/skills/mcp-management/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

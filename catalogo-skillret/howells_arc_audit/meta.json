@@ -1,0 +1,15 @@
+{
+ "id": "1a299d78-0943-4723-8a06-53362409d1cd",
+ "name": "audit",
+ "namespace": "@howells/arc/audit",
+ "author": "howells",
+ "license": "mit",
+ "repo": "howells/arc",
+ "source_url": "https://github.com/howells/arc/tree/main/skills/audit",
+ "raw_url": "https://raw.githubusercontent.com/howells/arc/main/skills/audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "security"
+}

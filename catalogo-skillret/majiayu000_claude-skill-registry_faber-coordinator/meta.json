@@ -1,0 +1,15 @@
+{
+ "id": "52aff5e8-8267-4366-b709-adad67d61417",
+ "name": "faber-coordinator",
+ "namespace": "@majiayu000/claude-skill-registry/faber-coordinator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/faber-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/faber-coordinator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "orchestrate",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

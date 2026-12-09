@@ -1,0 +1,15 @@
+{
+ "id": "d106b380-f60c-49b7-a56a-82d9571d4273",
+ "name": "plugin-development",
+ "namespace": "@andisab/swe-marketplace/plugin-development",
+ "author": "andisab",
+ "license": "mit",
+ "repo": "andisab/swe-marketplace",
+ "source_url": "https://github.com/andisab/swe-marketplace/tree/main/plugins/context-engineering/skills/plugin-development",
+ "raw_url": "https://raw.githubusercontent.com/andisab/swe-marketplace/main/plugins/context-engineering/skills/plugin-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e063517e-4c29-4e22-b87a-b6b1f2b1c8dd",
+ "name": "web-audio",
+ "namespace": "@matthewharwood/fantasy-phonics/web-audio",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/web-audio",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/web-audio/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

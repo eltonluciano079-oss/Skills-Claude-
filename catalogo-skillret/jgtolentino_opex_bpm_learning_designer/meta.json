@@ -1,0 +1,15 @@
+{
+ "id": "3c64a3c5-8917-4f1f-9952-b657391be79c",
+ "name": "BPM Learning Designer",
+ "namespace": "@jgtolentino/opex/bpm_learning_designer",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/agents/skills/bpm_learning_designer",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/agents/skills/bpm_learning_designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "82c586e1-79a8-414f-bc4f-4371336fdab8",
+ "name": "api-design-fundamentals",
+ "namespace": "@melodic-software/claude-code-plugins/api-design-fundamentals",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/api-design-fundamentals",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/api-design-fundamentals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

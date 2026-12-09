@@ -1,0 +1,15 @@
+{
+ "id": "82d4fbcc-99fe-4c34-804c-90b94498722d",
+ "name": "athlete-social-media-manager",
+ "namespace": "@OneWave-AI/claude-skills/athlete-social-media-manager",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/athlete-social-media-manager",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/athlete-social-media-manager/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

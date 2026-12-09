@@ -1,0 +1,15 @@
+{
+ "id": "eed40914-5d40-4b58-8153-975d17a03828",
+ "name": "Add Admin API Endpoint",
+ "namespace": "@TryGhost/Ghost/add-admin-api-endpoint",
+ "author": "TryGhost",
+ "license": "mit",
+ "repo": "TryGhost/Ghost",
+ "source_url": "https://github.com/TryGhost/Ghost/tree/main/.claude/skills/add-admin-api-endpoint",
+ "raw_url": "https://raw.githubusercontent.com/TryGhost/Ghost/main/.claude/skills/add-admin-api-endpoint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

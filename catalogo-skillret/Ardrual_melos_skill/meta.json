@@ -1,0 +1,15 @@
+{
+ "id": "f1672534-07ff-47d8-99ec-ddd2a0b1ac8e",
+ "name": "compose",
+ "namespace": "@Ardrual/melos/skill",
+ "author": "Ardrual",
+ "license": "mit",
+ "repo": "Ardrual/melos",
+ "source_url": "https://github.com/Ardrual/melos/tree/main/skill",
+ "raw_url": "https://raw.githubusercontent.com/Ardrual/melos/main/skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

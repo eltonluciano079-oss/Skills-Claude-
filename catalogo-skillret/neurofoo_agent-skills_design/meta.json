@@ -1,0 +1,15 @@
+{
+ "id": "9154fc2a-ac46-4ff8-a8f1-cc3bd7611402",
+ "name": "design",
+ "namespace": "@neurofoo/agent-skills/design",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/design",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/design/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "product_design"
+}

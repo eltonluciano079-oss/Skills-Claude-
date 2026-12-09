@@ -1,0 +1,15 @@
+{
+ "id": "b91c7e13-cc47-4636-bbf8-f975e3050806",
+ "name": "reverse-engineering-quick",
+ "namespace": "@majiayu000/claude-skill-registry/reverse-engineering-quick",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/reverse-engineering-quick",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/reverse-engineering-quick/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

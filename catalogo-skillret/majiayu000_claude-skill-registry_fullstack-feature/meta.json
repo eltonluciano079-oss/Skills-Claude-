@@ -1,0 +1,15 @@
+{
+ "id": "f4a6b142-ccaf-4ffe-961f-42179fde4a14",
+ "name": "fullstack-feature",
+ "namespace": "@majiayu000/claude-skill-registry/fullstack-feature",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/fullstack-feature",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/fullstack-feature/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

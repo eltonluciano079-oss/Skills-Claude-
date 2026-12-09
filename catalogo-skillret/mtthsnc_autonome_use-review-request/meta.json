@@ -1,0 +1,15 @@
+{
+ "id": "c26555e5-c4a0-4c16-adb0-540a325c6517",
+ "name": "use-review-request",
+ "namespace": "@mtthsnc/autonome/use-review-request",
+ "author": "mtthsnc",
+ "license": "mit",
+ "repo": "mtthsnc/autonome",
+ "source_url": "https://github.com/mtthsnc/autonome/tree/main/skills/use-review-request",
+ "raw_url": "https://raw.githubusercontent.com/mtthsnc/autonome/main/skills/use-review-request/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

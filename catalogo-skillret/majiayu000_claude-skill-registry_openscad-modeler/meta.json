@@ -1,0 +1,15 @@
+{
+ "id": "01a0130c-7224-4e3a-bbc8-e2d3df6d44ea",
+ "name": "openscad-modeler",
+ "namespace": "@majiayu000/claude-skill-registry/openscad-modeler",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/openscad-modeler",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/openscad-modeler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

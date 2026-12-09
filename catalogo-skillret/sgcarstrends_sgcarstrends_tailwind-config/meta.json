@@ -1,0 +1,15 @@
+{
+ "id": "16192789-1f80-48e1-9a4c-1fa8fb941381",
+ "name": "tailwind-config",
+ "namespace": "@sgcarstrends/sgcarstrends/tailwind-config",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/tailwind-config",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/tailwind-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

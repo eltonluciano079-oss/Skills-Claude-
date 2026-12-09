@@ -1,0 +1,15 @@
+{
+ "id": "13355c7e-db12-4749-8af2-24b9509742fd",
+ "name": "grey-haven-ontological-documentation",
+ "namespace": "@greyhaven-ai/claude-code-config/ontological-documentation",
+ "author": "greyhaven-ai",
+ "license": "mit",
+ "repo": "greyhaven-ai/claude-code-config",
+ "source_url": "https://github.com/greyhaven-ai/claude-code-config/tree/main/grey-haven-plugins/developer-experience/skills/ontological-documentation",
+ "raw_url": "https://raw.githubusercontent.com/greyhaven-ai/claude-code-config/main/grey-haven-plugins/developer-experience/skills/ontological-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

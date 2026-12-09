@@ -1,0 +1,15 @@
+{
+ "id": "1c5d843a-c01d-41b0-8080-3b13697d43b5",
+ "name": "solid-php",
+ "namespace": "@fusengine/agents/solid-php",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/laravel-expert/skills/solid-php",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/laravel-expert/skills/solid-php/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

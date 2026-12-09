@@ -1,0 +1,15 @@
+{
+ "id": "7d52e2f9-3de6-4571-94b5-9380d5cf254e",
+ "name": "boundary-validator",
+ "namespace": "@roottool/safe-formdata/boundary-validator",
+ "author": "roottool",
+ "license": "mit",
+ "repo": "roottool/safe-formdata",
+ "source_url": "https://github.com/roottool/safe-formdata/tree/main/skills/boundary-validator",
+ "raw_url": "https://raw.githubusercontent.com/roottool/safe-formdata/main/skills/boundary-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

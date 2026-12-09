@@ -1,0 +1,15 @@
+{
+ "id": "06e585a5-84ef-46d5-8c5e-f94b0f3cee0e",
+ "name": "resource-optimizer",
+ "namespace": "@lexicalninja/my-little-scrum-team/resource-optimizer",
+ "author": "lexicalninja",
+ "license": "mit",
+ "repo": "lexicalninja/my-little-scrum-team",
+ "source_url": "https://github.com/lexicalninja/my-little-scrum-team/tree/main/skills/resource-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/lexicalninja/my-little-scrum-team/main/skills/resource-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

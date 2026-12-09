@@ -1,0 +1,15 @@
+{
+ "id": "c9d0f6dd-6804-47de-8c2f-3feddc84882a",
+ "name": "tailwindcss-transforms",
+ "namespace": "@fusengine/agents/tailwindcss-transforms",
+ "author": "fusengine",
+ "license": "mit",
+ "repo": "fusengine/agents",
+ "source_url": "https://github.com/fusengine/agents/tree/main/plugins/tailwindcss/skills/tailwindcss-transforms",
+ "raw_url": "https://raw.githubusercontent.com/fusengine/agents/main/plugins/tailwindcss/skills/tailwindcss-transforms/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

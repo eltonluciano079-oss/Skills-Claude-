@@ -1,0 +1,15 @@
+{
+ "id": "21cd2b2f-3a96-4910-ad85-da742a0596c9",
+ "name": "axiom-ios-performance",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-performance",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-performance",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "mobile"
+}

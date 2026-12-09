@@ -1,0 +1,15 @@
+{
+ "id": "aca6505e-d86e-4b27-b3dc-88125c172102",
+ "name": "app-review",
+ "namespace": "@pollinations/pollinations/app-review",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/app-review",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/app-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

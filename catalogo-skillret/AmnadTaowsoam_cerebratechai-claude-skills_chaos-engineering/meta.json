@@ -1,0 +1,15 @@
+{
+ "id": "27680014-599f-457e-9fab-fb904b7e80fd",
+ "name": "Chaos Engineering",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/chaos-engineering",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/40-system-resilience/chaos-engineering",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/40-system-resilience/chaos-engineering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

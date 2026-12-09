@@ -1,0 +1,15 @@
+{
+ "id": "26255dc4-e6f2-46b6-beed-49df2cf3c07b",
+ "name": "android-release-build-setup",
+ "namespace": "@hitoshura25/claude-devtools/android-release-build-setup",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-release-build-setup",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-release-build-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

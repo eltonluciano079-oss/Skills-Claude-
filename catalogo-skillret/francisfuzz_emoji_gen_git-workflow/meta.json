@@ -1,0 +1,15 @@
+{
+ "id": "bd78b8e8-f7ea-4c0f-a390-722d0de66918",
+ "name": "git-workflow",
+ "namespace": "@francisfuzz/emoji_gen/git-workflow",
+ "author": "francisfuzz",
+ "license": "mit",
+ "repo": "francisfuzz/emoji_gen",
+ "source_url": "https://github.com/francisfuzz/emoji_gen/tree/main/.claude/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/francisfuzz/emoji_gen/main/.claude/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "eaa3e367-3b2d-46c7-b2fb-2cb9a70c1257",
+ "name": "typescript-development",
+ "namespace": "@hiromaily/go-crypto-wallet/typescript-development",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/typescript-development",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/typescript-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b0b47baa-5486-4fc1-afdd-f3e4d2035457",
+ "name": "csv-data-summary",
+ "namespace": "@JetSquirrel/oh-my-skills/csv-data-summary",
+ "author": "JetSquirrel",
+ "license": "mit",
+ "repo": "JetSquirrel/oh-my-skills",
+ "source_url": "https://github.com/JetSquirrel/oh-my-skills/tree/main/skills/csv-data-summary",
+ "raw_url": "https://raw.githubusercontent.com/JetSquirrel/oh-my-skills/main/skills/csv-data-summary/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

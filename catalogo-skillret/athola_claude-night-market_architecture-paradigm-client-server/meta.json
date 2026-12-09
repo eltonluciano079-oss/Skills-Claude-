@@ -1,0 +1,15 @@
+{
+ "id": "f445cf96-ebd4-4c86-bef5-9b10584ef228",
+ "name": "architecture-paradigm-client-server",
+ "namespace": "@athola/claude-night-market/architecture-paradigm-client-server",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/archetypes/skills/architecture-paradigm-client-server",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/archetypes/skills/architecture-paradigm-client-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

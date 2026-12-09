@@ -1,0 +1,15 @@
+{
+ "id": "83978db9-00d9-4180-9dc6-b20d109f0a40",
+ "name": "kubit-expanding-skeleton",
+ "namespace": "@aniftyco/kubit/kubit-expanding-skeleton",
+ "author": "aniftyco",
+ "license": "mit",
+ "repo": "aniftyco/kubit",
+ "source_url": "https://github.com/aniftyco/kubit/tree/master/.claude/skills/kubit-expanding-skeleton",
+ "raw_url": "https://raw.githubusercontent.com/aniftyco/kubit/master/.claude/skills/kubit-expanding-skeleton/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

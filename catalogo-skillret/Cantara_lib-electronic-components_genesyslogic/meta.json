@@ -1,0 +1,15 @@
+{
+ "id": "4f85a33e-b423-4db3-a318-20f5b129b886",
+ "name": "genesyslogic",
+ "namespace": "@Cantara/lib-electronic-components/genesyslogic",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/genesyslogic",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/genesyslogic/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

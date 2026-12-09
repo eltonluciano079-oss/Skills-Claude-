@@ -1,0 +1,15 @@
+{
+ "id": "9b6b1d15-4ee2-47a9-8b92-a8b515b7ade2",
+ "name": "openspec-daem0n-bridge",
+ "namespace": "@DasBluEyedDevil/Daem0n-MCP/openspec-daem0n-bridge",
+ "author": "DasBluEyedDevil",
+ "license": "mit",
+ "repo": "DasBluEyedDevil/Daem0n-MCP",
+ "source_url": "https://github.com/DasBluEyedDevil/Daem0n-MCP/tree/main/.claude/skills/openspec-daem0n-bridge",
+ "raw_url": "https://raw.githubusercontent.com/DasBluEyedDevil/Daem0n-MCP/main/.claude/skills/openspec-daem0n-bridge/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

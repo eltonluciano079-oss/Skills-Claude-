@@ -1,0 +1,15 @@
+{
+ "id": "97f078f1-5e3e-4492-bd61-cf2f4155ceac",
+ "name": "axiom-ios-testing",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-ios-testing",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-ios-testing",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-ios-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "mobile"
+}

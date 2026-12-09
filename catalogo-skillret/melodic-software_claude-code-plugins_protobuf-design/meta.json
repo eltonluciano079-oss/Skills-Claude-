@@ -1,0 +1,15 @@
+{
+ "id": "f9f7c09e-9797-4bbf-86d3-1c6e864ab0fc",
+ "name": "protobuf-design",
+ "namespace": "@melodic-software/claude-code-plugins/protobuf-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/formal-specification/skills/protobuf-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/formal-specification/skills/protobuf-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

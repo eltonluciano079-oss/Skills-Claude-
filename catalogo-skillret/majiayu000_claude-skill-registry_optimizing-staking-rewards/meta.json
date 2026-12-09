@@ -1,0 +1,15 @@
+{
+ "id": "d71d4104-1498-4bee-ae78-77e3b7e763dd",
+ "name": "optimizing-staking-rewards",
+ "namespace": "@majiayu000/claude-skill-registry/optimizing-staking-rewards",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/optimizing-staking-rewards",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/optimizing-staking-rewards/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

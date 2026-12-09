@@ -1,0 +1,15 @@
+{
+ "id": "0e547cca-0918-4a5b-b567-0daf23e28737",
+ "name": "atomic-bead-filing",
+ "namespace": "@delightful-ai/beads-rs/atomic-bead-filing",
+ "author": "delightful-ai",
+ "license": "mit",
+ "repo": "delightful-ai/beads-rs",
+ "source_url": "https://github.com/delightful-ai/beads-rs/tree/main/.claude/skills/atomic-bead-filing",
+ "raw_url": "https://raw.githubusercontent.com/delightful-ai/beads-rs/main/.claude/skills/atomic-bead-filing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

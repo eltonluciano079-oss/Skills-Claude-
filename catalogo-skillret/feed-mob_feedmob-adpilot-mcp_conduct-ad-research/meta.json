@@ -1,0 +1,15 @@
+{
+ "id": "a5add051-95fb-4f8c-9412-39545f5f179f",
+ "name": "conduct-ad-research",
+ "namespace": "@feed-mob/feedmob-adpilot-mcp/conduct-ad-research",
+ "author": "feed-mob",
+ "license": "mit",
+ "repo": "feed-mob/feedmob-adpilot-mcp",
+ "source_url": "https://github.com/feed-mob/feedmob-adpilot-mcp/tree/master/src/plugins/conduct-ad-research/skills/conduct-ad-research",
+ "raw_url": "https://raw.githubusercontent.com/feed-mob/feedmob-adpilot-mcp/master/src/plugins/conduct-ad-research/skills/conduct-ad-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

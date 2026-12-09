@@ -1,0 +1,15 @@
+{
+ "id": "c063853b-bbbb-4314-9401-6e6bf842a8ed",
+ "name": "dspy-miprov2-optimizer",
+ "namespace": "@OmidZamani/dspy-skills/dspy-miprov2-optimizer",
+ "author": "OmidZamani",
+ "license": "mit",
+ "repo": "OmidZamani/dspy-skills",
+ "source_url": "https://github.com/OmidZamani/dspy-skills/tree/master/skills/dspy-miprov2-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/OmidZamani/dspy-skills/master/skills/dspy-miprov2-optimizer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

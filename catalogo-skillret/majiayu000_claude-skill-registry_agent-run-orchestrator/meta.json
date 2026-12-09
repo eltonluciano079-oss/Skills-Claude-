@@ -1,0 +1,15 @@
+{
+ "id": "ba8f3ffb-4d5f-43a4-b75b-edc7faacfb1c",
+ "name": "agent-run-orchestrator",
+ "namespace": "@majiayu000/claude-skill-registry/agent-run-orchestrator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/agent-run-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/agent-run-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

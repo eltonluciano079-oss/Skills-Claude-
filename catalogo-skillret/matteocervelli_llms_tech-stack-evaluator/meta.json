@@ -1,0 +1,15 @@
+{
+ "id": "4d0dcad7-0c8a-4d1d-ab79-8e11f838d0c6",
+ "name": "tech-stack-evaluator",
+ "namespace": "@matteocervelli/llms/tech-stack-evaluator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/tech-stack-evaluator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/tech-stack-evaluator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ebf47fd2-4fbc-41fd-8f35-81413fbbda74",
+ "name": "sfh-gen",
+ "namespace": "@majiayu000/claude-skill-registry/sfh-gen",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/sfh-gen",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/sfh-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

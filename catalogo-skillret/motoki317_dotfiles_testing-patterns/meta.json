@@ -1,0 +1,15 @@
+{
+ "id": "76551792-1cc5-4a47-8f41-296d15ce0e5f",
+ "name": "Testing Patterns",
+ "namespace": "@motoki317/dotfiles/testing-patterns",
+ "author": "motoki317",
+ "license": "mit",
+ "repo": "motoki317/dotfiles",
+ "source_url": "https://github.com/motoki317/dotfiles/tree/main/.claude/skills/testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/motoki317/dotfiles/main/.claude/skills/testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

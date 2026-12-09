@@ -1,0 +1,15 @@
+{
+ "id": "d39940ba-0f2a-4b5d-bbdf-1205751ef282",
+ "name": "advanced-oscal-validator",
+ "namespace": "@euCann/OSCAL-GRC-SKILLS/advanced-oscal-validator",
+ "author": "euCann",
+ "license": "mit",
+ "repo": "euCann/OSCAL-GRC-SKILLS",
+ "source_url": "https://github.com/euCann/OSCAL-GRC-SKILLS/tree/main/skills/advanced-oscal-validator",
+ "raw_url": "https://raw.githubusercontent.com/euCann/OSCAL-GRC-SKILLS/main/skills/advanced-oscal-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "security"
+}

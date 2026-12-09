@@ -1,0 +1,15 @@
+{
+ "id": "943b5148-20c5-48dc-9a58-ef290c81fe70",
+ "name": "preview-json",
+ "namespace": "@veelenga/preview-skills/preview-json",
+ "author": "veelenga",
+ "license": "mit",
+ "repo": "veelenga/preview-skills",
+ "source_url": "https://github.com/veelenga/preview-skills/tree/main/skills/preview-json",
+ "raw_url": "https://raw.githubusercontent.com/veelenga/preview-skills/main/skills/preview-json/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

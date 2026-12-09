@@ -1,0 +1,15 @@
+{
+ "id": "3fa2a543-5187-4ffc-90a9-adc252b747f6",
+ "name": "tailwind-patterns",
+ "namespace": "@xenitV1/Antigravity-Workflows/tailwind-patterns",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/tailwind-patterns",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/tailwind-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

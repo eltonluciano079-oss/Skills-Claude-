@@ -1,0 +1,15 @@
+{
+ "id": "d7284afe-50fa-424b-9a75-fdcf458783c1",
+ "name": "transcribe-audio-to-text",
+ "namespace": "@MacHu-GWU/sanhe-claude-code-plugins/transcribe-audio-to-text",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/sanhe-claude-code-plugins",
+ "source_url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins/tree/main/plugins/social-media-network/youtube/skills/transcribe-audio-to-text",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/sanhe-claude-code-plugins/main/plugins/social-media-network/youtube/skills/transcribe-audio-to-text/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8d799b62-2dc9-415a-b28c-5da0fe910c6e",
+ "name": "kuramoto-model",
+ "namespace": "@plurigrid/asi/kuramoto-model",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/kuramoto-model",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/kuramoto-model/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ab663266-95a8-4cad-b613-9250c198c3d0",
+ "name": "pyramid-principle",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/pyramid-principle",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/examples/writing/skills/pyramid-principle",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/examples/writing/skills/pyramid-principle/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

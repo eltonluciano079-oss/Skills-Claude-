@@ -1,0 +1,15 @@
+{
+ "id": "9a95b94f-152f-4dd2-a2e0-283b7d8011ce",
+ "name": "community-insight-taxonomy",
+ "namespace": "@gtmagents/gtm-agents/community-insight-taxonomy",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/community-building/skills/community-insight-taxonomy",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/community-building/skills/community-insight-taxonomy/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

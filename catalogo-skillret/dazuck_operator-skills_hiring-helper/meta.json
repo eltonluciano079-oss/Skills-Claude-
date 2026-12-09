@@ -1,0 +1,15 @@
+{
+ "id": "6f2bd6f1-0a7f-48f8-b48b-a00b0642c4ce",
+ "name": "hiring-helper",
+ "namespace": "@dazuck/operator-skills/hiring-helper",
+ "author": "dazuck",
+ "license": "mit",
+ "repo": "dazuck/operator-skills",
+ "source_url": "https://github.com/dazuck/operator-skills/tree/main/skills/hiring-helper",
+ "raw_url": "https://raw.githubusercontent.com/dazuck/operator-skills/main/skills/hiring-helper/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "74accd62-ac98-44fd-a1ca-1421761ca378",
+ "name": "jira-search-jql",
+ "namespace": "@grandcamel/JIRA-Assistant-Skills/jira-search",
+ "author": "grandcamel",
+ "license": "mit",
+ "repo": "grandcamel/JIRA-Assistant-Skills",
+ "source_url": "https://github.com/grandcamel/JIRA-Assistant-Skills/tree/main/skills/jira-search",
+ "raw_url": "https://raw.githubusercontent.com/grandcamel/JIRA-Assistant-Skills/main/skills/jira-search/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

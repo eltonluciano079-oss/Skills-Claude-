@@ -1,0 +1,15 @@
+{
+ "id": "a3bdea80-8477-4ebb-a786-0abe6ef016e4",
+ "name": "when-to-query",
+ "namespace": "@blueraai/bluera-knowledge/when-to-query",
+ "author": "blueraai",
+ "license": "mit",
+ "repo": "blueraai/bluera-knowledge",
+ "source_url": "https://github.com/blueraai/bluera-knowledge/tree/main/skills/when-to-query",
+ "raw_url": "https://raw.githubusercontent.com/blueraai/bluera-knowledge/main/skills/when-to-query/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

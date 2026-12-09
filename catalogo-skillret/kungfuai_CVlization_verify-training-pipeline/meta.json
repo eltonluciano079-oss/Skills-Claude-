@@ -1,0 +1,15 @@
+{
+ "id": "51429b26-9d4e-476f-890a-de801297d336",
+ "name": "verify-training-pipeline",
+ "namespace": "@kungfuai/CVlization/verify-training-pipeline",
+ "author": "kungfuai",
+ "license": "mit",
+ "repo": "kungfuai/CVlization",
+ "source_url": "https://github.com/kungfuai/CVlization/tree/main/.claude/skills/verify-training-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/kungfuai/CVlization/main/.claude/skills/verify-training-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

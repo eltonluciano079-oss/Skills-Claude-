@@ -1,0 +1,15 @@
+{
+ "id": "75898fec-98f3-4db8-b59a-5084df09864a",
+ "name": "narsil",
+ "namespace": "@postrv/narsil-mcp/narsil",
+ "author": "postrv",
+ "license": "apache-2.0",
+ "repo": "postrv/narsil-mcp",
+ "source_url": "https://github.com/postrv/narsil-mcp/tree/main/narsil-plugin/skills/narsil",
+ "raw_url": "https://raw.githubusercontent.com/postrv/narsil-mcp/main/narsil-plugin/skills/narsil/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

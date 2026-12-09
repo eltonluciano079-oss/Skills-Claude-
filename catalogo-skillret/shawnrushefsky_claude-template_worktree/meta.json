@@ -1,0 +1,15 @@
+{
+ "id": "e2b8f8db-f179-4df3-81e2-4329b402236a",
+ "name": "worktree",
+ "namespace": "@shawnrushefsky/claude-template/worktree",
+ "author": "shawnrushefsky",
+ "license": "mit",
+ "repo": "shawnrushefsky/claude-template",
+ "source_url": "https://github.com/shawnrushefsky/claude-template/tree/main/.claude/skills/worktree",
+ "raw_url": "https://raw.githubusercontent.com/shawnrushefsky/claude-template/main/.claude/skills/worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

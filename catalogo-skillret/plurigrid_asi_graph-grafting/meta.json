@@ -1,0 +1,15 @@
+{
+ "id": "ae4f45e2-e0fa-46fa-ac82-e0c03a56285f",
+ "name": "graph-grafting",
+ "namespace": "@plurigrid/asi/graph-grafting",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/graph-grafting",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/graph-grafting/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

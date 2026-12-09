@@ -1,0 +1,15 @@
+{
+ "id": "1e59d0d5-03af-4830-b57d-d5314e9f3e63",
+ "name": "Data Intelligence & Fabric",
+ "namespace": "@TheHaywire/titan-trading-system/data_intelligence",
+ "author": "TheHaywire",
+ "license": "mit",
+ "repo": "TheHaywire/titan-trading-system",
+ "source_url": "https://github.com/TheHaywire/titan-trading-system/tree/main/.agent/skills/data_intelligence",
+ "raw_url": "https://raw.githubusercontent.com/TheHaywire/titan-trading-system/main/.agent/skills/data_intelligence/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

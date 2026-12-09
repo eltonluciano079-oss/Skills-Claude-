@@ -1,0 +1,15 @@
+{
+ "id": "2c194f90-dee9-4410-9cd4-736d35111c46",
+ "name": "teams-channel-post-writer",
+ "namespace": "@daymade/claude-code-skills/teams-channel-post-writer",
+ "author": "daymade",
+ "license": "mit",
+ "repo": "daymade/claude-code-skills",
+ "source_url": "https://github.com/daymade/claude-code-skills/tree/main/teams-channel-post-writer",
+ "raw_url": "https://raw.githubusercontent.com/daymade/claude-code-skills/main/teams-channel-post-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

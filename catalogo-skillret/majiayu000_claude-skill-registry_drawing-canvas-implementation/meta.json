@@ -1,0 +1,15 @@
+{
+ "id": "7c03523a-e599-4c8e-8389-d347353f75bd",
+ "name": "drawing-canvas-implementation",
+ "namespace": "@majiayu000/claude-skill-registry/drawing-canvas-implementation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/drawing-canvas-implementation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/drawing-canvas-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

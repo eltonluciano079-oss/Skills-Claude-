@@ -1,0 +1,15 @@
+{
+ "id": "9e4d5778-a852-4cfc-9385-3911700067aa",
+ "name": "simpo-training",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/simpo",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/06-post-training/simpo",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/06-post-training/simpo/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

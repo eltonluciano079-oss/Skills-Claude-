@@ -1,0 +1,15 @@
+{
+ "id": "99967852-b8b8-4ce6-8f3c-d8dd446dbc34",
+ "name": "file-permission-test",
+ "namespace": "@matteocervelli/llms/file-permission-test",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/file-permission-test",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/file-permission-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "security",
+ "domain": "testing_qa"
+}

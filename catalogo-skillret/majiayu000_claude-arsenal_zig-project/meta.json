@@ -1,0 +1,15 @@
+{
+ "id": "0826860b-9296-4650-9216-e2b3be1e3a59",
+ "name": "zig-project",
+ "namespace": "@majiayu000/claude-arsenal/zig-project",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-arsenal",
+ "source_url": "https://github.com/majiayu000/claude-arsenal/tree/main/skills/zig-project",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-arsenal/main/skills/zig-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "systems"
+}

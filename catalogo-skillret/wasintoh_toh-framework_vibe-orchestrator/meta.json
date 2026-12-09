@@ -1,0 +1,15 @@
+{
+ "id": "df20cfe1-2dd4-46aa-be10-e26950ef2449",
+ "name": "vibe-orchestrator",
+ "namespace": "@wasintoh/toh-framework/vibe-orchestrator",
+ "author": "wasintoh",
+ "license": "mit",
+ "repo": "wasintoh/toh-framework",
+ "source_url": "https://github.com/wasintoh/toh-framework/tree/main/src/skills/vibe-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/wasintoh/toh-framework/main/src/skills/vibe-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

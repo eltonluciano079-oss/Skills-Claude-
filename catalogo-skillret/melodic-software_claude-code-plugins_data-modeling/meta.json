@@ -1,0 +1,15 @@
+{
+ "id": "c0345f3e-aac7-4e50-8485-65379fbdf2a9",
+ "name": "data-modeling",
+ "namespace": "@melodic-software/claude-code-plugins/data-modeling",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/business-analysis/skills/data-modeling",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/business-analysis/skills/data-modeling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ff97bad6-6aba-49fe-80c6-eab9b0e6adef",
+ "name": "denote-org",
+ "namespace": "@majiayu000/claude-skill-registry/denote-org",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/denote-org",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/denote-org/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bbb77d4b-3d66-4a5a-a589-bc63b1a13b5a",
+ "name": "brand-voice-editor",
+ "namespace": "@jlov7/SKILLCHECK/brand-voice-editor",
+ "author": "jlov7",
+ "license": "apache-2.0",
+ "repo": "jlov7/SKILLCHECK",
+ "source_url": "https://github.com/jlov7/SKILLCHECK/tree/master/examples/brand-voice-editor",
+ "raw_url": "https://raw.githubusercontent.com/jlov7/SKILLCHECK/master/examples/brand-voice-editor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

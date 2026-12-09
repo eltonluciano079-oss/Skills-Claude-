@@ -1,0 +1,15 @@
+{
+ "id": "ac160aa4-79e1-48c2-9983-b78dd03fb001",
+ "name": "oe-workflow-triage",
+ "namespace": "@majiayu000/claude-skill-registry/oe-workflow-triage",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/oe-workflow-triage",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/oe-workflow-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

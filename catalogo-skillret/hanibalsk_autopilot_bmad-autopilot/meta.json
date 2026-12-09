@@ -1,0 +1,15 @@
+{
+ "id": "f058158e-bf48-495e-a335-b48f82d5a96a",
+ "name": "bmad-autopilot-skill",
+ "namespace": "@hanibalsk/autopilot/bmad-autopilot",
+ "author": "hanibalsk",
+ "license": "mit",
+ "repo": "hanibalsk/autopilot",
+ "source_url": "https://github.com/hanibalsk/autopilot/tree/main/skills/bmad-autopilot",
+ "raw_url": "https://raw.githubusercontent.com/hanibalsk/autopilot/main/skills/bmad-autopilot/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

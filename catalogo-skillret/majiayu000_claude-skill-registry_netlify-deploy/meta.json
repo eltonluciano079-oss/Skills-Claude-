@@ -1,0 +1,15 @@
+{
+ "id": "322476fe-de6f-49f8-a8dc-bcaccb621803",
+ "name": "netlify-deploy",
+ "namespace": "@majiayu000/claude-skill-registry/netlify-deploy",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/netlify-deploy",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/netlify-deploy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

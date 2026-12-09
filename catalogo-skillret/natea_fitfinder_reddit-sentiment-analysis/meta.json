@@ -1,0 +1,15 @@
+{
+ "id": "cc816dfd-0e8e-41c0-b1c0-ac2296807cb0",
+ "name": "reddit-sentiment-analysis",
+ "namespace": "@natea/fitfinder/reddit-sentiment-analysis",
+ "author": "natea",
+ "license": "mit",
+ "repo": "natea/fitfinder",
+ "source_url": "https://github.com/natea/fitfinder/tree/main/.claude/skills/reddit-sentiment-analysis",
+ "raw_url": "https://raw.githubusercontent.com/natea/fitfinder/main/.claude/skills/reddit-sentiment-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

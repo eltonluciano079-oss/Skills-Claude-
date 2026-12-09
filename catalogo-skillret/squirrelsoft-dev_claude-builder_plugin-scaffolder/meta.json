@@ -1,0 +1,15 @@
+{
+ "id": "c9fb04fb-8f85-4e83-992a-1eced287acdb",
+ "name": "plugin-scaffolder",
+ "namespace": "@squirrelsoft-dev/claude-builder/plugin-scaffolder",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/skills/plugin-scaffolder",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/skills/plugin-scaffolder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

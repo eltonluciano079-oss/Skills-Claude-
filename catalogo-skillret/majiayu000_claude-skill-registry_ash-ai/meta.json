@@ -1,0 +1,15 @@
+{
+ "id": "876f44ce-d7c2-464b-9f2e-c172276a6a4b",
+ "name": "ash-ai",
+ "namespace": "@majiayu000/claude-skill-registry/ash-ai",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/ash-ai",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/ash-ai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a383379f-aa5f-4a10-9a47-81e843060a16",
+ "name": "juju",
+ "namespace": "@tonyandrewmeyer/beszel-k8s-operator/juju",
+ "author": "tonyandrewmeyer",
+ "license": "apache-2.0",
+ "repo": "tonyandrewmeyer/beszel-k8s-operator",
+ "source_url": "https://github.com/tonyandrewmeyer/beszel-k8s-operator/tree/main/.claude/skills/juju",
+ "raw_url": "https://raw.githubusercontent.com/tonyandrewmeyer/beszel-k8s-operator/main/.claude/skills/juju/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

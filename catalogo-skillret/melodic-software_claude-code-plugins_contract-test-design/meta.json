@@ -1,0 +1,15 @@
+{
+ "id": "7493a26e-deb3-4d06-a057-7c88d9ac4e54",
+ "name": "contract-test-design",
+ "namespace": "@melodic-software/claude-code-plugins/contract-test-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/test-strategy/skills/contract-test-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/test-strategy/skills/contract-test-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

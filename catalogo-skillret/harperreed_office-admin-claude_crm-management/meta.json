@@ -1,0 +1,15 @@
+{
+ "id": "540fa03f-ce1a-4a8e-88ab-f831a6acb5ef",
+ "name": "office:crm-management",
+ "namespace": "@harperreed/office-admin-claude/crm-management",
+ "author": "harperreed",
+ "license": "mit",
+ "repo": "harperreed/office-admin-claude",
+ "source_url": "https://github.com/harperreed/office-admin-claude/tree/main/skills/crm-management",
+ "raw_url": "https://raw.githubusercontent.com/harperreed/office-admin-claude/main/skills/crm-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

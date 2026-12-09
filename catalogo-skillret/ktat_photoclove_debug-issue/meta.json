@@ -1,0 +1,15 @@
+{
+ "id": "755a3929-7928-46f8-bfb1-121083b84492",
+ "name": "debug-issue",
+ "namespace": "@ktat/photoclove/debug-issue",
+ "author": "ktat",
+ "license": "mit",
+ "repo": "ktat/photoclove",
+ "source_url": "https://github.com/ktat/photoclove/tree/main/.claude/skills/debug-issue",
+ "raw_url": "https://raw.githubusercontent.com/ktat/photoclove/main/.claude/skills/debug-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

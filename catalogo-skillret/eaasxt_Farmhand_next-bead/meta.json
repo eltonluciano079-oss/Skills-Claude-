@@ -1,0 +1,15 @@
+{
+ "id": "1b9dae18-c19e-498b-8fda-b7a1d6895a73",
+ "name": "next-bead",
+ "namespace": "@eaasxt/Farmhand/next-bead",
+ "author": "eaasxt",
+ "license": "mit",
+ "repo": "eaasxt/Farmhand",
+ "source_url": "https://github.com/eaasxt/Farmhand/tree/main/config/skills/next-bead",
+ "raw_url": "https://raw.githubusercontent.com/eaasxt/Farmhand/main/config/skills/next-bead/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

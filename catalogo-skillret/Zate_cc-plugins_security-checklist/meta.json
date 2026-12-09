@@ -1,0 +1,15 @@
+{
+ "id": "b544dbe0-2fd5-4ca1-ad35-925878480c4b",
+ "name": "security-checklist",
+ "namespace": "@Zate/cc-plugins/security-checklist",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/security-checklist",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/security-checklist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

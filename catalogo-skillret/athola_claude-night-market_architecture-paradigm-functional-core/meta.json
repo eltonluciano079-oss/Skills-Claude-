@@ -1,0 +1,15 @@
+{
+ "id": "20b3d220-fe31-4988-8cdf-12cd19a9b633",
+ "name": "architecture-paradigm-functional-core",
+ "namespace": "@athola/claude-night-market/architecture-paradigm-functional-core",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/archetypes/skills/architecture-paradigm-functional-core",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/archetypes/skills/architecture-paradigm-functional-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "7267534a-0960-403c-9cb2-a37d7dcf4bc9",
+ "name": "agents-md-generator",
+ "namespace": "@asadullah48/hackathon-superpowers/agents-md-generator",
+ "author": "asadullah48",
+ "license": "mit",
+ "repo": "asadullah48/hackathon-superpowers",
+ "source_url": "https://github.com/asadullah48/hackathon-superpowers/tree/main/skills/agents-md-generator",
+ "raw_url": "https://raw.githubusercontent.com/asadullah48/hackathon-superpowers/main/skills/agents-md-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

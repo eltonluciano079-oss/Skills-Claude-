@@ -1,0 +1,15 @@
+{
+ "id": "2485d57b-708f-4744-bbe9-1afa35875646",
+ "name": "manage-react-component-tests",
+ "namespace": "@talbenmoshe/zdr-tools/manage-react-component-tests",
+ "author": "talbenmoshe",
+ "license": "mit",
+ "repo": "talbenmoshe/zdr-tools",
+ "source_url": "https://github.com/talbenmoshe/zdr-tools/tree/master/.claude/skills/manage-react-component-tests",
+ "raw_url": "https://raw.githubusercontent.com/talbenmoshe/zdr-tools/master/.claude/skills/manage-react-component-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "web_frontend"
+}

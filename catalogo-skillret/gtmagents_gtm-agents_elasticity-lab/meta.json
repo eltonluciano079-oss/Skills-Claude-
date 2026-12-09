@@ -1,0 +1,15 @@
+{
+ "id": "b2743cf3-6b68-48c5-96b8-f72f7e5b4561",
+ "name": "elasticity-lab",
+ "namespace": "@gtmagents/gtm-agents/elasticity-lab",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/pricing-strategy/skills/elasticity-lab",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/pricing-strategy/skills/elasticity-lab/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

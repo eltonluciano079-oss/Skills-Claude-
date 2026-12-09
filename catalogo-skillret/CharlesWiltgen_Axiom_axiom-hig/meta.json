@@ -1,0 +1,15 @@
+{
+ "id": "28337240-d4b4-4934-909b-26fa3f7813b3",
+ "name": "axiom-hig",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-hig",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-hig",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-hig/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

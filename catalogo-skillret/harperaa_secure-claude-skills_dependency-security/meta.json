@@ -1,0 +1,15 @@
+{
+ "id": "2f3db22c-50f9-491d-a8c4-e4ab733a2ff3",
+ "name": "dependency-supply-chain-security",
+ "namespace": "@harperaa/secure-claude-skills/dependency-security",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/dependency-security",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/dependency-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cbdd17e0-b56f-4d5a-8e95-9c157e5ec6c4",
+ "name": "paper-to-code",
+ "namespace": "@aryateja2106/nested-learning/paper-to-code",
+ "author": "aryateja2106",
+ "license": "apache-2.0",
+ "repo": "aryateja2106/nested-learning",
+ "source_url": "https://github.com/aryateja2106/nested-learning/tree/main/.claude/skills/paper-to-code",
+ "raw_url": "https://raw.githubusercontent.com/aryateja2106/nested-learning/main/.claude/skills/paper-to-code/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

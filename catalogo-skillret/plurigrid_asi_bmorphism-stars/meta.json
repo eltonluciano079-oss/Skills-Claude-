@@ -1,0 +1,15 @@
+{
+ "id": "3fdc53b1-f0df-4826-81d7-37e923eb9dfe",
+ "name": "bmorphism-stars",
+ "namespace": "@plurigrid/asi/bmorphism-stars",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/ies/music-topos/.ruler/skills/bmorphism-stars",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/ies/music-topos/.ruler/skills/bmorphism-stars/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

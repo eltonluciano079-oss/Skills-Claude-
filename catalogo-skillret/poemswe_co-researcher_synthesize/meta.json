@@ -1,0 +1,15 @@
+{
+ "id": "875a7740-7ac4-4608-b04e-436171c7bb32",
+ "name": "synthesize",
+ "namespace": "@poemswe/co-researcher/synthesize",
+ "author": "poemswe",
+ "license": "mit",
+ "repo": "poemswe/co-researcher",
+ "source_url": "https://github.com/poemswe/co-researcher/tree/main/.codex/skills/synthesize",
+ "raw_url": "https://raw.githubusercontent.com/poemswe/co-researcher/main/.codex/skills/synthesize/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

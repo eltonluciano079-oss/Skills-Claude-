@@ -1,0 +1,15 @@
+{
+ "id": "56fee6bb-30b8-4d95-bf47-fc97d836adca",
+ "name": "test-processing-guide",
+ "namespace": "@zhenxiay/langgraph_dev_server/text_processing",
+ "author": "zhenxiay",
+ "license": "mit",
+ "repo": "zhenxiay/langgraph_dev_server",
+ "source_url": "https://github.com/zhenxiay/langgraph_dev_server/tree/main/.claude/skills/text_processing",
+ "raw_url": "https://raw.githubusercontent.com/zhenxiay/langgraph_dev_server/main/.claude/skills/text_processing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

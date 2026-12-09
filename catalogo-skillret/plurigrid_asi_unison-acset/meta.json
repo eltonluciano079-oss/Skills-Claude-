@@ -1,0 +1,15 @@
+{
+ "id": "94f9d7ed-1fc9-4a35-841b-5b28e19609ce",
+ "name": "unison-acset",
+ "namespace": "@plurigrid/asi/unison-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/unison-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/unison-acset/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

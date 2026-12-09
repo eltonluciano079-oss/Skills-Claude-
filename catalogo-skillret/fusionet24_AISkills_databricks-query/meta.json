@@ -1,0 +1,15 @@
+{
+ "id": "13623154-f4a3-43c5-a50e-d49432c7158a",
+ "name": "databricks-query",
+ "namespace": "@fusionet24/AISkills/databricks-query",
+ "author": "fusionet24",
+ "license": "mit",
+ "repo": "fusionet24/AISkills",
+ "source_url": "https://github.com/fusionet24/AISkills/tree/main/skills/databricks-query",
+ "raw_url": "https://raw.githubusercontent.com/fusionet24/AISkills/main/skills/databricks-query/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

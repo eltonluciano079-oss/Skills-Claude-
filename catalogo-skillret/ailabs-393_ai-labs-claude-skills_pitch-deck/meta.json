@@ -1,0 +1,15 @@
+{
+ "id": "2be5f036-280f-4802-8ca5-ab3cfe886ff3",
+ "name": "pitch-deck",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/pitch-deck",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/pitch-deck",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/pitch-deck/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

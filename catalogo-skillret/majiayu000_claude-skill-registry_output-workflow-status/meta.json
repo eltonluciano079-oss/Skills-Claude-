@@ -1,0 +1,15 @@
+{
+ "id": "f4157fb2-0339-4e9c-bc9f-fbba8406d4f8",
+ "name": "output-workflow-status",
+ "namespace": "@majiayu000/claude-skill-registry/output-workflow-status",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/output-workflow-status",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/output-workflow-status/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

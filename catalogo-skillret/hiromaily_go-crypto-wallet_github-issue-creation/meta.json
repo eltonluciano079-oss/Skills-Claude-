@@ -1,0 +1,15 @@
+{
+ "id": "f10cf111-033c-4da4-ba2b-c1a8d78fda12",
+ "name": "github-issue-creation",
+ "namespace": "@hiromaily/go-crypto-wallet/github-issue-creation",
+ "author": "hiromaily",
+ "license": "mit",
+ "repo": "hiromaily/go-crypto-wallet",
+ "source_url": "https://github.com/hiromaily/go-crypto-wallet/tree/main/.claude/skills/github-issue-creation",
+ "raw_url": "https://raw.githubusercontent.com/hiromaily/go-crypto-wallet/main/.claude/skills/github-issue-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

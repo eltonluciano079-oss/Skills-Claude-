@@ -1,0 +1,15 @@
+{
+ "id": "fe1ddf0c-4617-42fa-b74a-6244574b3bb5",
+ "name": "mnemonics",
+ "namespace": "@majiayu000/claude-skill-registry/mnemonics",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/mnemonics",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/mnemonics/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4e443d5e-c4c1-4970-a9ec-70222ef20732",
+ "name": "data-model",
+ "namespace": "@thoreinstein/opencode-config/data-model",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/data-model",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/data-model/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "database",
+ "domain": "database"
+}

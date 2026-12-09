@@ -1,0 +1,15 @@
+{
+ "id": "c83f9c73-8237-42da-a5e2-df620a857103",
+ "name": "openspec-change-proposal",
+ "namespace": "@bacoco/BMad-Skills/openspec-change-proposal",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/openspec-change-proposal",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/openspec-change-proposal/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

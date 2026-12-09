@@ -1,0 +1,15 @@
+{
+ "id": "bbcf199c-71c3-437f-8226-10621c374973",
+ "name": "nuxt-content",
+ "namespace": "@colinmollenhour/dotfiles/nuxt-content",
+ "author": "colinmollenhour",
+ "license": "apache-2.0",
+ "repo": "colinmollenhour/dotfiles",
+ "source_url": "https://github.com/colinmollenhour/dotfiles/tree/main/.claude/skills/nuxt-content",
+ "raw_url": "https://raw.githubusercontent.com/colinmollenhour/dotfiles/main/.claude/skills/nuxt-content/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

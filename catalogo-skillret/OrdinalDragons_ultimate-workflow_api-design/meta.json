@@ -1,0 +1,15 @@
+{
+ "id": "98f318cb-e241-4ae5-ade3-4a29e11efe31",
+ "name": "api-design",
+ "namespace": "@OrdinalDragons/ultimate-workflow/api-design",
+ "author": "OrdinalDragons",
+ "license": "mit",
+ "repo": "OrdinalDragons/ultimate-workflow",
+ "source_url": "https://github.com/OrdinalDragons/ultimate-workflow/tree/main/skills/api-design",
+ "raw_url": "https://raw.githubusercontent.com/OrdinalDragons/ultimate-workflow/main/skills/api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "85dfc3d0-58ed-4ecc-bc5e-6f6d7343b147",
+ "name": "cqrs-implementation",
+ "namespace": "@wshobson/agents/cqrs-implementation",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/cqrs-implementation",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/backend-development/skills/cqrs-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a1a7cfc0-e278-4946-82d1-b5875961cae4",
+ "name": "site-architecture",
+ "namespace": "@alinaqi/claude-bootstrap/site-architecture",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/site-architecture",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/site-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "web_frontend"
+}

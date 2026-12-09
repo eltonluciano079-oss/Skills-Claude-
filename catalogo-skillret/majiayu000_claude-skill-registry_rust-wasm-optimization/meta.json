@@ -1,0 +1,15 @@
+{
+ "id": "b5c99387-eef1-46d9-8889-80dbc7e8a577",
+ "name": "rust-wasm-optimization",
+ "namespace": "@majiayu000/claude-skill-registry/rust-wasm-optimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rust-wasm-optimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rust-wasm-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

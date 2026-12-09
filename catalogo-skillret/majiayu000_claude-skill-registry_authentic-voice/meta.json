@@ -1,0 +1,15 @@
+{
+ "id": "c92d0ef3-cf8f-4161-95f3-ca2d2bb64bf4",
+ "name": "authentic-voice",
+ "namespace": "@majiayu000/claude-skill-registry/authentic-voice",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/authentic-voice",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/authentic-voice/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

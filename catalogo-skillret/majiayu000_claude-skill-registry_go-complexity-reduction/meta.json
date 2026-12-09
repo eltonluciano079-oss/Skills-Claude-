@@ -1,0 +1,15 @@
+{
+ "id": "e69ad74b-304d-4ae9-8fc4-c63b1ca85278",
+ "name": "Go Complexity Reduction",
+ "namespace": "@majiayu000/claude-skill-registry/go-complexity-reduction",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/go-complexity-reduction",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/go-complexity-reduction/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "dcc7e72f-ef87-4b23-9ee4-73136d649ac3",
+ "name": "venue-templates",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/venue-templates",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/venue-templates",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/venue-templates/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

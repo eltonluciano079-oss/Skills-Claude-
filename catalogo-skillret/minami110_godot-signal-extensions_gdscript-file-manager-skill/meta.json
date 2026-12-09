@@ -1,0 +1,15 @@
+{
+ "id": "907524fc-e140-4787-b846-8a14745b8591",
+ "name": "GDScript File Manager",
+ "namespace": "@minami110/godot-signal-extensions/gdscript-file-manager-skill",
+ "author": "minami110",
+ "license": "mit",
+ "repo": "minami110/godot-signal-extensions",
+ "source_url": "https://github.com/minami110/godot-signal-extensions/tree/main/.claude/skills/gdscript-file-manager-skill",
+ "raw_url": "https://raw.githubusercontent.com/minami110/godot-signal-extensions/main/.claude/skills/gdscript-file-manager-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

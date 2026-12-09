@@ -1,0 +1,15 @@
+{
+ "id": "a30ffeda-a30b-40b0-ad28-f7ec2b0c3516",
+ "name": "performance-reporter",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/performance-reporter",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/monitor/performance-reporter",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/monitor/performance-reporter/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

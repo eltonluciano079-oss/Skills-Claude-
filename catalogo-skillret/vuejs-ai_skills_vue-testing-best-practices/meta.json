@@ -1,0 +1,15 @@
+{
+ "id": "a445f1fa-cedf-4944-8e2f-f0c29589c4ed",
+ "name": "vue-testing-best-practices",
+ "namespace": "@vuejs-ai/skills/vue-testing-best-practices",
+ "author": "vuejs-ai",
+ "license": "mit",
+ "repo": "vuejs-ai/skills",
+ "source_url": "https://github.com/vuejs-ai/skills/tree/main/skills/vue-testing-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/vuejs-ai/skills/main/skills/vue-testing-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

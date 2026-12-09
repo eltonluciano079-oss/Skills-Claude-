@@ -1,0 +1,15 @@
+{
+ "id": "eedf1624-9d09-4e3c-9810-1f401d3b8b84",
+ "name": "managing-sc-packages",
+ "namespace": "@randlee/synaptic-canvas/managing-sc-packages",
+ "author": "randlee",
+ "license": "mit",
+ "repo": "randlee/synaptic-canvas",
+ "source_url": "https://github.com/randlee/synaptic-canvas/tree/main/packages/sc-manage/skills/managing-sc-packages",
+ "raw_url": "https://raw.githubusercontent.com/randlee/synaptic-canvas/main/packages/sc-manage/skills/managing-sc-packages/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

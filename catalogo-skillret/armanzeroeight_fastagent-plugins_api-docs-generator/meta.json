@@ -1,0 +1,15 @@
+{
+ "id": "5516c6b5-605f-4b50-9095-c80a9e1faa08",
+ "name": "api-docs-generator",
+ "namespace": "@armanzeroeight/fastagent-plugins/api-docs-generator",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/documentation-toolkit/skills/api-docs-generator",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/documentation-toolkit/skills/api-docs-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

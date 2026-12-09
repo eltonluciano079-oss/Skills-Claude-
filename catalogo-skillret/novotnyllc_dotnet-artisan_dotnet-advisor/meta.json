@@ -1,0 +1,15 @@
+{
+ "id": "c6cc828d-e054-4e0f-b792-df400542c995",
+ "name": "dotnet-advisor",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-advisor",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/skills/dotnet-advisor",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/skills/dotnet-advisor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "backend_api"
+}

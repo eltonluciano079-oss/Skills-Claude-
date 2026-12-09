@@ -1,0 +1,15 @@
+{
+ "id": "0ed13a4b-8575-4c84-9927-dd962613b5d3",
+ "name": "example-data-processor",
+ "namespace": "@fkesheh/skill-mcp/example-skill",
+ "author": "fkesheh",
+ "license": "mit",
+ "repo": "fkesheh/skill-mcp",
+ "source_url": "https://github.com/fkesheh/skill-mcp/tree/main/example-skill",
+ "raw_url": "https://raw.githubusercontent.com/fkesheh/skill-mcp/main/example-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

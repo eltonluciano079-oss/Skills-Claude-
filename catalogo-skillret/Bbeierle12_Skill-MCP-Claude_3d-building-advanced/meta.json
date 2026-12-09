@@ -1,0 +1,15 @@
+{
+ "id": "edac9bff-76d3-4e1c-8994-3b9810251694",
+ "name": "building-mechanics",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/3d-building-advanced",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/3d-building-advanced",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/3d-building-advanced/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

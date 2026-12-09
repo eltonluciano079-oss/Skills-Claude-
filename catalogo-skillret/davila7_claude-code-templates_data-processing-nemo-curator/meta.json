@@ -1,0 +1,15 @@
+{
+ "id": "6ffc18d1-1d15-4454-bb5f-adf54ea237e5",
+ "name": "nemo-curator",
+ "namespace": "@davila7/claude-code-templates/data-processing-nemo-curator",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/data-processing-nemo-curator",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/data-processing-nemo-curator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

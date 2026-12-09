@@ -1,0 +1,15 @@
+{
+ "id": "fa155a59-9645-4172-a812-d03553b0f958",
+ "name": "dokploy-template-validation",
+ "namespace": "@enuno/dokploy/dokploy-template-validation",
+ "author": "enuno",
+ "license": "apache-2.0",
+ "repo": "enuno/dokploy",
+ "source_url": "https://github.com/enuno/dokploy/tree/main/.claude/skills/dokploy-template-validation",
+ "raw_url": "https://raw.githubusercontent.com/enuno/dokploy/main/.claude/skills/dokploy-template-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8562edfe-286f-4b23-bb7d-d5491e6428a8",
+ "name": "dependency-auditor",
+ "namespace": "@CuriousLearner/devkit/dependency-auditor",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/dependency-auditor",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/dependency-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

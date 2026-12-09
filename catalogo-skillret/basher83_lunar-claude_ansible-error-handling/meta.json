@@ -1,0 +1,15 @@
+{
+ "id": "318dc113-2bf7-4496-b073-7f08e58779e9",
+ "name": "ansible-error-handling",
+ "namespace": "@basher83/lunar-claude/ansible-error-handling",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/lunar-claude",
+ "source_url": "https://github.com/basher83/lunar-claude/tree/main/plugins/infrastructure/ansible-workflows/skills/ansible-error-handling",
+ "raw_url": "https://raw.githubusercontent.com/basher83/lunar-claude/main/plugins/infrastructure/ansible-workflows/skills/ansible-error-handling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

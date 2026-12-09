@@ -1,0 +1,15 @@
+{
+ "id": "fff4fddf-0141-473a-9369-fe3dc944b069",
+ "name": "trend-analyst",
+ "namespace": "@majiayu000/claude-skill-registry/trend-analyst",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/trend-analyst",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/trend-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e5815090-135c-46db-a1ff-0bc3c8a766ee",
+ "name": "minion-polish",
+ "namespace": "@felixmanojh/minions/minion-polish",
+ "author": "felixmanojh",
+ "license": "mit",
+ "repo": "felixmanojh/minions",
+ "source_url": "https://github.com/felixmanojh/minions/tree/main/skills/minion-polish",
+ "raw_url": "https://raw.githubusercontent.com/felixmanojh/minions/main/skills/minion-polish/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

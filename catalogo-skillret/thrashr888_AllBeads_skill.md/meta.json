@@ -1,0 +1,15 @@
+{
+ "id": "1a8a8a80-6182-4b55-a3af-89bcd6cc748c",
+ "name": "allbeads",
+ "namespace": "@thrashr888/AllBeads/skill.md",
+ "author": "thrashr888",
+ "license": "mit",
+ "repo": "thrashr888/AllBeads",
+ "source_url": "https://github.com/thrashr888/AllBeads/tree/main/claude-plugin/skills/allbeads/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/thrashr888/AllBeads/main/claude-plugin/skills/allbeads/skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

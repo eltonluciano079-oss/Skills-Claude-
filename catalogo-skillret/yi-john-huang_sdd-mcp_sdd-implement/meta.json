@@ -1,0 +1,15 @@
+{
+ "id": "68f056ac-69ed-440a-a3c9-0253bb7c7417",
+ "name": "sdd-implement",
+ "namespace": "@yi-john-huang/sdd-mcp/sdd-implement",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/sdd-implement",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/sdd-implement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f886c86f-2085-4fd4-b952-5b06240b2069",
+ "name": "dagu-webui",
+ "namespace": "@majiayu000/claude-skill-registry/dagu-webui",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/dagu-webui",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/dagu-webui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

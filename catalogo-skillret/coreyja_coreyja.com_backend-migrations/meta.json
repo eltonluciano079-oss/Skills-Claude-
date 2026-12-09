@@ -1,0 +1,15 @@
+{
+ "id": "979e22cb-0521-42d9-b362-d55e128bd61f",
+ "name": "Backend Migrations",
+ "namespace": "@coreyja/coreyja.com/backend-migrations",
+ "author": "coreyja",
+ "license": "apache-2.0",
+ "repo": "coreyja/coreyja.com",
+ "source_url": "https://github.com/coreyja/coreyja.com/tree/main/.claude/skills/backend-migrations",
+ "raw_url": "https://raw.githubusercontent.com/coreyja/coreyja.com/main/.claude/skills/backend-migrations/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d7e9c8aa-d73f-41b8-8ff8-9c497bca9d28",
+ "name": "use-architect",
+ "namespace": "@mtthsnc/autonome/use-architect",
+ "author": "mtthsnc",
+ "license": "mit",
+ "repo": "mtthsnc/autonome",
+ "source_url": "https://github.com/mtthsnc/autonome/tree/main/skills/use-architect",
+ "raw_url": "https://raw.githubusercontent.com/mtthsnc/autonome/main/skills/use-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

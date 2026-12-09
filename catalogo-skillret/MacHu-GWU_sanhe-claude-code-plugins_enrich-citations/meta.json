@@ -1,0 +1,15 @@
+{
+ "id": "c79e1c7c-84b5-42fe-af01-7534385e5c23",
+ "name": "enrich-citations",
+ "namespace": "@MacHu-GWU/sanhe-claude-code-plugins/enrich-citations",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/sanhe-claude-code-plugins",
+ "source_url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins/tree/main/plugins/social-media-network/youtube/skills/enrich-citations",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/sanhe-claude-code-plugins/main/plugins/social-media-network/youtube/skills/enrich-citations/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

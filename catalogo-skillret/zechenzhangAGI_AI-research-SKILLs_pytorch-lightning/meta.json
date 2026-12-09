@@ -1,0 +1,15 @@
+{
+ "id": "80eecf20-e544-4898-9c79-c79351901b19",
+ "name": "pytorch-lightning",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/pytorch-lightning",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/08-distributed-training/pytorch-lightning",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/08-distributed-training/pytorch-lightning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

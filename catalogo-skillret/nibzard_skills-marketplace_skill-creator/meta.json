@@ -1,0 +1,15 @@
+{
+ "id": "47f5450c-1d93-4cea-af3f-816758459ff6",
+ "name": "skill-creator",
+ "namespace": "@nibzard/skills-marketplace/skill-creator",
+ "author": "nibzard",
+ "license": "mit",
+ "repo": "nibzard/skills-marketplace",
+ "source_url": "https://github.com/nibzard/skills-marketplace/tree/main/skills/skill-creator",
+ "raw_url": "https://raw.githubusercontent.com/nibzard/skills-marketplace/main/skills/skill-creator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

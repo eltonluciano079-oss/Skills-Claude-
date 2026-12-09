@@ -1,0 +1,15 @@
+{
+ "id": "eb2fd3a2-2f55-4a4c-bb6e-222e0d853681",
+ "name": "forking-worktree",
+ "namespace": "@tilmon-engineering/claude-skills/forking-worktree",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/autonomy/skills/forking-worktree",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/autonomy/skills/forking-worktree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

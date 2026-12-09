@@ -1,0 +1,15 @@
+{
+ "id": "4413090c-0805-411b-a68d-530bb6386348",
+ "name": "issue",
+ "namespace": "@skilluse/skilluse/issue",
+ "author": "skilluse",
+ "license": "mit",
+ "repo": "skilluse/skilluse",
+ "source_url": "https://github.com/skilluse/skilluse/tree/main/.claude/skills/issue",
+ "raw_url": "https://raw.githubusercontent.com/skilluse/skilluse/main/.claude/skills/issue/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

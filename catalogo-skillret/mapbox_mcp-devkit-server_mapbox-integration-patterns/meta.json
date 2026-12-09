@@ -1,0 +1,15 @@
+{
+ "id": "7c4e38c0-06c8-4d35-b9ee-eb2709afb18b",
+ "name": "mapbox-integration-patterns",
+ "namespace": "@mapbox/mcp-devkit-server/mapbox-integration-patterns",
+ "author": "mapbox",
+ "license": "mit",
+ "repo": "mapbox/mcp-devkit-server",
+ "source_url": "https://github.com/mapbox/mcp-devkit-server/tree/main/skills/mapbox-integration-patterns",
+ "raw_url": "https://raw.githubusercontent.com/mapbox/mcp-devkit-server/main/skills/mapbox-integration-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

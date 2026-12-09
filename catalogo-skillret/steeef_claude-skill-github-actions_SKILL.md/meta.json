@@ -1,0 +1,15 @@
+{
+ "id": "435a28ea-cb9e-49ff-a509-1f9421d07933",
+ "name": "GitHub Actions",
+ "namespace": "@steeef/claude-skill-github-actions/SKILL.md",
+ "author": "steeef",
+ "license": "mit",
+ "repo": "steeef/claude-skill-github-actions",
+ "source_url": "https://github.com/steeef/claude-skill-github-actions/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/steeef/claude-skill-github-actions/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

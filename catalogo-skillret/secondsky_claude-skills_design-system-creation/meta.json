@@ -1,0 +1,15 @@
+{
+ "id": "a043bb76-e5d6-46b0-b349-d9c9326e01f5",
+ "name": "design-system-creation",
+ "namespace": "@secondsky/claude-skills/design-system-creation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/design-system-creation/skills/design-system-creation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/design-system-creation/skills/design-system-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

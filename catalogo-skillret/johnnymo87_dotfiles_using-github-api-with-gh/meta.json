@@ -1,0 +1,15 @@
+{
+ "id": "015ad7c0-9384-4c47-9607-24f163d05aec",
+ "name": "Using GitHub API with gh CLI",
+ "namespace": "@johnnymo87/dotfiles/using-github-api-with-gh",
+ "author": "johnnymo87",
+ "license": "mit",
+ "repo": "johnnymo87/dotfiles",
+ "source_url": "https://github.com/johnnymo87/dotfiles/tree/main/.claude/skills/using-github-api-with-gh",
+ "raw_url": "https://raw.githubusercontent.com/johnnymo87/dotfiles/main/.claude/skills/using-github-api-with-gh/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

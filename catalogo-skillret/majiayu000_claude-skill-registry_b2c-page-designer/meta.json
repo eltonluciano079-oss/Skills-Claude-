@@ -1,0 +1,15 @@
+{
+ "id": "d5c6c9f3-274f-42d6-be5e-92b4d5077a6e",
+ "name": "b2c-page-designer",
+ "namespace": "@majiayu000/claude-skill-registry/b2c-page-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/b2c-page-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/b2c-page-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "79149912-f074-4ba5-a1fe-eee51b44d7a3",
+ "name": "react-native-app",
+ "namespace": "@aj-geddes/useful-ai-prompts/react-native-app",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/react-native-app",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/react-native-app/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

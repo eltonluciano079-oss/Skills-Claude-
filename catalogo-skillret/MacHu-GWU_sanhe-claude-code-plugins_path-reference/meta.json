@@ -1,0 +1,15 @@
+{
+ "id": "09378203-af36-4ca6-87f0-8167c4e61e21",
+ "name": "path-reference",
+ "namespace": "@MacHu-GWU/sanhe-claude-code-plugins/path-reference",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/sanhe-claude-code-plugins",
+ "source_url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins/tree/main/plugins/python/sanhe-py-best-practices/skills/path-reference",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/sanhe-claude-code-plugins/main/plugins/python/sanhe-py-best-practices/skills/path-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

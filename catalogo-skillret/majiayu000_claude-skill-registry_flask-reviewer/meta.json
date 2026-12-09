@@ -1,0 +1,15 @@
+{
+ "id": "b6da9fe3-5091-488d-a7b2-5ef2699f07a6",
+ "name": "flask-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/flask-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/flask-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/flask-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

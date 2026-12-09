@@ -1,0 +1,15 @@
+{
+ "id": "bd5f8fce-36e1-4098-98ca-57ede42838e4",
+ "name": "scope",
+ "namespace": "@technicalpickles/pickled-claude-plugins/working-with-scope",
+ "author": "technicalpickles",
+ "license": "mit",
+ "repo": "technicalpickles/pickled-claude-plugins",
+ "source_url": "https://github.com/technicalpickles/pickled-claude-plugins/tree/main/plugins/dev-tools/skills/working-with-scope",
+ "raw_url": "https://raw.githubusercontent.com/technicalpickles/pickled-claude-plugins/main/plugins/dev-tools/skills/working-with-scope/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

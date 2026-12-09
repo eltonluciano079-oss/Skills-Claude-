@@ -1,0 +1,15 @@
+{
+ "id": "20e9f6cf-adf8-4824-a062-8392a96cc736",
+ "name": "gap-analysis",
+ "namespace": "@jschulte/stackshift/gap-analysis",
+ "author": "jschulte",
+ "license": "mit",
+ "repo": "jschulte/stackshift",
+ "source_url": "https://github.com/jschulte/stackshift/tree/main/skills/gap-analysis",
+ "raw_url": "https://raw.githubusercontent.com/jschulte/stackshift/main/skills/gap-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

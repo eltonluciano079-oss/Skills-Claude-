@@ -1,0 +1,15 @@
+{
+ "id": "58602efd-a417-49b8-bb96-414e44353ede",
+ "name": "mockup-extraction",
+ "namespace": "@marcusgoll/Spec-Flow/mockup-extraction",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.claude/skills/mockup-extraction",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.claude/skills/mockup-extraction/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

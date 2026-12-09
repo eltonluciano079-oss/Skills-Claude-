@@ -1,0 +1,15 @@
+{
+ "id": "3670c401-9b58-4437-bfcc-c5745c544504",
+ "name": "branch-comparison",
+ "namespace": "@duc01226/EasyPlatform/branch-comparison",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/branch-comparison",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/branch-comparison/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

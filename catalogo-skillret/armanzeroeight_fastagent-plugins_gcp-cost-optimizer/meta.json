@@ -1,0 +1,15 @@
+{
+ "id": "2b04570e-6453-4d77-bb12-eb6a9a26db40",
+ "name": "gcp-cost-optimizer",
+ "namespace": "@armanzeroeight/fastagent-plugins/gcp-cost-optimizer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/gcp-toolkit/skills/gcp-cost-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/gcp-toolkit/skills/gcp-cost-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

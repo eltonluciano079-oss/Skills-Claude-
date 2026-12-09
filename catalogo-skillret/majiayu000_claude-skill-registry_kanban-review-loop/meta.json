@@ -1,0 +1,15 @@
+{
+ "id": "096c2375-e8e9-40d2-be05-1f95f27d6e64",
+ "name": "kanban-review-loop",
+ "namespace": "@majiayu000/claude-skill-registry/kanban-review-loop",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/product/kanban-review-loop",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/product/kanban-review-loop/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

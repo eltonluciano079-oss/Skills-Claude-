@@ -1,0 +1,15 @@
+{
+ "id": "61cfb27b-8ca0-4916-9723-a344f3764d9c",
+ "name": "skill-development",
+ "namespace": "@dwmkerr/claude-toolkit/skill-development",
+ "author": "dwmkerr",
+ "license": "mit",
+ "repo": "dwmkerr/claude-toolkit",
+ "source_url": "https://github.com/dwmkerr/claude-toolkit/tree/main/plugins/toolkit/skills/skill-development",
+ "raw_url": "https://raw.githubusercontent.com/dwmkerr/claude-toolkit/main/plugins/toolkit/skills/skill-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

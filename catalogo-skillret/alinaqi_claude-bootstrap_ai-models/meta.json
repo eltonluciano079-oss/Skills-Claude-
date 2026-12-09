@@ -1,0 +1,15 @@
+{
+ "id": "faa5d59f-5c29-4493-ad4d-13cb77ec8241",
+ "name": "ai-models",
+ "namespace": "@alinaqi/claude-bootstrap/ai-models",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/ai-models",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/ai-models/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

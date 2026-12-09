@@ -1,0 +1,15 @@
+{
+ "id": "c7732da3-a795-48a8-833c-a7a5b3f5874b",
+ "name": "research-web",
+ "namespace": "@richardgill/nix/research-web",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/nix",
+ "source_url": "https://github.com/richardgill/nix/tree/main/built/ai-agents/codex/skills/research-web",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/nix/main/built/ai-agents/codex/skills/research-web/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

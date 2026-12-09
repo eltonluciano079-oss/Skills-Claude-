@@ -1,0 +1,15 @@
+{
+ "id": "5833e1fb-ab38-4e32-afa9-02a5dd2054e4",
+ "name": "frontend-design-html",
+ "namespace": "@matteocervelli/llms/frontend-design-html",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/frontend-design-system/skills/_archive/frontend-design-html",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/frontend-design-system/skills/_archive/frontend-design-html/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

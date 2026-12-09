@@ -1,0 +1,15 @@
+{
+ "id": "415a499f-4acc-4252-a289-8a7c9411f5f6",
+ "name": "Metasploit Framework",
+ "namespace": "@zebbern/claude-code-guide/metasploit-framework",
+ "author": "zebbern",
+ "license": "mit",
+ "repo": "zebbern/claude-code-guide",
+ "source_url": "https://github.com/zebbern/claude-code-guide/tree/main/skills/metasploit-framework",
+ "raw_url": "https://raw.githubusercontent.com/zebbern/claude-code-guide/main/skills/metasploit-framework/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

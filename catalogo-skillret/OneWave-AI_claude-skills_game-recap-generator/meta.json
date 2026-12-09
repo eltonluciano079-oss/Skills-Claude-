@@ -1,0 +1,15 @@
+{
+ "id": "e6c54522-5169-4449-9d44-7e9b0661320c",
+ "name": "game-recap-generator",
+ "namespace": "@OneWave-AI/claude-skills/game-recap-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/game-recap-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/game-recap-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

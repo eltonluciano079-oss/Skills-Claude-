@@ -1,0 +1,15 @@
+{
+ "id": "d92cd87a-9124-41ed-94a8-66263cc5fa1e",
+ "name": "prometheus-go-code-review",
+ "namespace": "@majiayu000/claude-skill-registry/prometheus-go-code-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/prometheus-go-code-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/prometheus-go-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

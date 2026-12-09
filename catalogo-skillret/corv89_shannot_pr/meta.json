@@ -1,0 +1,15 @@
+{
+ "id": "90af4379-3750-4f9c-b0f4-925d5d9908ad",
+ "name": "pr",
+ "namespace": "@corv89/shannot/pr",
+ "author": "corv89",
+ "license": "apache-2.0",
+ "repo": "corv89/shannot",
+ "source_url": "https://github.com/corv89/shannot/tree/main/.claude/skills/pr",
+ "raw_url": "https://raw.githubusercontent.com/corv89/shannot/main/.claude/skills/pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

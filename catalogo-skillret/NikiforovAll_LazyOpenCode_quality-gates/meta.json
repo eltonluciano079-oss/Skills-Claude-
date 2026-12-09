@@ -1,0 +1,15 @@
+{
+ "id": "f12df9df-4242-4363-934c-6a2be456b8ef",
+ "name": "quality-gates",
+ "namespace": "@NikiforovAll/LazyOpenCode/quality-gates",
+ "author": "NikiforovAll",
+ "license": "mit",
+ "repo": "NikiforovAll/LazyOpenCode",
+ "source_url": "https://github.com/NikiforovAll/LazyOpenCode/tree/main/.opencode/skill/quality-gates",
+ "raw_url": "https://raw.githubusercontent.com/NikiforovAll/LazyOpenCode/main/.opencode/skill/quality-gates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

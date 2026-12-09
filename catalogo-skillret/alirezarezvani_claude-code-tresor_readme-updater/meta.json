@@ -1,0 +1,15 @@
+{
+ "id": "69dcd0a6-653f-4332-be1f-30339ea692b7",
+ "name": "readme-updater",
+ "namespace": "@alirezarezvani/claude-code-tresor/readme-updater",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-tresor",
+ "source_url": "https://github.com/alirezarezvani/claude-code-tresor/tree/main/skills/documentation/readme-updater",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-tresor/main/skills/documentation/readme-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

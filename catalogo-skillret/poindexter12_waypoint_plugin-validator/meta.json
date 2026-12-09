@@ -1,0 +1,15 @@
+{
+ "id": "4099a6fa-e170-4966-a071-e140425f14ca",
+ "name": "plugin-validator",
+ "namespace": "@poindexter12/waypoint/plugin-validator",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/waypoint",
+ "source_url": "https://github.com/poindexter12/waypoint/tree/main/claire/skills/plugin-validator",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/waypoint/main/claire/skills/plugin-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

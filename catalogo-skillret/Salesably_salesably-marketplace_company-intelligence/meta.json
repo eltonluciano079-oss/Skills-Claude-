@@ -1,0 +1,15 @@
+{
+ "id": "21eb0b33-31d9-4582-b054-e35ba9ef9474",
+ "name": "company-intelligence",
+ "namespace": "@Salesably/salesably-marketplace/company-intelligence",
+ "author": "Salesably",
+ "license": "mit",
+ "repo": "Salesably/salesably-marketplace",
+ "source_url": "https://github.com/Salesably/salesably-marketplace/tree/main/sales-skills/skills/company-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/Salesably/salesably-marketplace/main/sales-skills/skills/company-intelligence/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

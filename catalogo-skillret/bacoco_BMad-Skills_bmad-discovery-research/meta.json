@@ -1,0 +1,15 @@
+{
+ "id": "af3f05c7-4eb4-46ab-9673-c79b42c52a72",
+ "name": "bmad-discovery-research",
+ "namespace": "@bacoco/BMad-Skills/bmad-discovery-research",
+ "author": "bacoco",
+ "license": "mit",
+ "repo": "bacoco/BMad-Skills",
+ "source_url": "https://github.com/bacoco/BMad-Skills/tree/main/.claude/skills/bmad-discovery-research",
+ "raw_url": "https://raw.githubusercontent.com/bacoco/BMad-Skills/main/.claude/skills/bmad-discovery-research/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

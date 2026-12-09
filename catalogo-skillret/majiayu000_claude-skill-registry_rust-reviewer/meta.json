@@ -1,0 +1,15 @@
+{
+ "id": "37821712-6292-4f5e-a905-ff850d18a210",
+ "name": "rust-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/rust-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rust-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rust-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9626b02b-819b-48ca-83ef-cabc5a687b86",
+ "name": "rt.safety.auditor",
+ "namespace": "@chrislyons/orpheus-sdk/rt-safety-auditor",
+ "author": "chrislyons",
+ "license": "mit",
+ "repo": "chrislyons/orpheus-sdk",
+ "source_url": "https://github.com/chrislyons/orpheus-sdk/tree/main/.claude/skills/project/rt-safety-auditor",
+ "raw_url": "https://raw.githubusercontent.com/chrislyons/orpheus-sdk/main/.claude/skills/project/rt-safety-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

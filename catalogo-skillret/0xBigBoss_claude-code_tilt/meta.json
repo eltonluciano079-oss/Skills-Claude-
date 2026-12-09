@@ -1,0 +1,15 @@
+{
+ "id": "eba2efe4-3f4e-44a2-9510-f8d51fa73e0b",
+ "name": "tilt",
+ "namespace": "@0xBigBoss/claude-code/tilt",
+ "author": "0xBigBoss",
+ "license": "apache-2.0",
+ "repo": "0xBigBoss/claude-code",
+ "source_url": "https://github.com/0xBigBoss/claude-code/tree/main/.claude/skills/tilt",
+ "raw_url": "https://raw.githubusercontent.com/0xBigBoss/claude-code/main/.claude/skills/tilt/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

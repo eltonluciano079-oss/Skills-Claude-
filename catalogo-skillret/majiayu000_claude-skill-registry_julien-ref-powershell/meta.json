@@ -1,0 +1,15 @@
+{
+ "id": "8ee68d6a-4316-4732-87eb-32c590e08746",
+ "name": "julien-ref-powershell",
+ "namespace": "@majiayu000/claude-skill-registry/julien-ref-powershell",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/julien-ref-powershell",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/julien-ref-powershell/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

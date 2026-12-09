@@ -1,0 +1,15 @@
+{
+ "id": "ecd278ef-daf6-48d8-bab4-49222e666fd3",
+ "name": "code-patterns",
+ "namespace": "@bryonjacob/aug/code-patterns",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-core/skills/code-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-core/skills/code-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

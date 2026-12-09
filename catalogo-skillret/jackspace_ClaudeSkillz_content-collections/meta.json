@@ -1,0 +1,15 @@
+{
+ "id": "603f3f73-b16a-4b3c-b665-a7e197398828",
+ "name": "content-collections",
+ "namespace": "@jackspace/ClaudeSkillz/content-collections",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/content-collections",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/content-collections/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

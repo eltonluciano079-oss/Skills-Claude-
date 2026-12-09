@@ -1,0 +1,15 @@
+{
+ "id": "42d3f7d1-e8fe-4ccc-80cf-53ccbe6ed435",
+ "name": "ai-sdk-ui",
+ "namespace": "@jackspace/ClaudeSkillz/ai-sdk-ui",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/ai-sdk-ui",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/ai-sdk-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

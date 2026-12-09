@@ -1,0 +1,15 @@
+{
+ "id": "183c8a04-ec70-41f9-8a80-cf55a5e01e48",
+ "name": "cold-email-sequence-generator",
+ "namespace": "@OneWave-AI/claude-skills/cold-email-sequence-generator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/cold-email-sequence-generator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/cold-email-sequence-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

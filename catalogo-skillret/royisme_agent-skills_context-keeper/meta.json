@@ -1,0 +1,15 @@
+{
+ "id": "2e46b295-8b11-4ab7-9440-79eda2802223",
+ "name": "context-keeper",
+ "namespace": "@royisme/agent-skills/context-keeper",
+ "author": "royisme",
+ "license": "apache-2.0",
+ "repo": "royisme/agent-skills",
+ "source_url": "https://github.com/royisme/agent-skills/tree/main/plugins/context-keeper/skill/context-keeper",
+ "raw_url": "https://raw.githubusercontent.com/royisme/agent-skills/main/plugins/context-keeper/skill/context-keeper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

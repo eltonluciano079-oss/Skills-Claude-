@@ -1,0 +1,15 @@
+{
+ "id": "ea4d7b01-0d9c-4351-9670-cd763209b26f",
+ "name": "building-router",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/building-router",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/building-router",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/building-router/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

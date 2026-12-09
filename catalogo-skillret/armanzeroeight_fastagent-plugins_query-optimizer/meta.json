@@ -1,0 +1,15 @@
+{
+ "id": "a986ed33-56f6-486b-a5db-4c72ce715055",
+ "name": "query-optimizer",
+ "namespace": "@armanzeroeight/fastagent-plugins/query-optimizer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/database-toolkit/skills/query-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/database-toolkit/skills/query-optimizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "51637086-06e0-42d3-b160-491a83cf0a40",
+ "name": "testing-components",
+ "namespace": "@pixu1980/karaoke-tracker/testing-components",
+ "author": "pixu1980",
+ "license": "mit",
+ "repo": "pixu1980/karaoke-tracker",
+ "source_url": "https://github.com/pixu1980/karaoke-tracker/tree/master/.ai/skills/testing-components",
+ "raw_url": "https://raw.githubusercontent.com/pixu1980/karaoke-tracker/master/.ai/skills/testing-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

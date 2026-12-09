@@ -1,0 +1,15 @@
+{
+ "id": "bd6deed8-668e-425d-a845-ce3a557235b4",
+ "name": "engineering-standards",
+ "namespace": "@groupzer0/vs-code-agents/engineering-standards",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/engineering-standards",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/engineering-standards/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bdf0b955-663b-4936-b0a1-6d870d4b9dee",
+ "name": "langfuse-strands",
+ "namespace": "@charlesmsiegel/claude-tooling/langfuse-strands",
+ "author": "charlesmsiegel",
+ "license": "mit",
+ "repo": "charlesmsiegel/claude-tooling",
+ "source_url": "https://github.com/charlesmsiegel/claude-tooling/tree/main/skills/langfuse-strands",
+ "raw_url": "https://raw.githubusercontent.com/charlesmsiegel/claude-tooling/main/skills/langfuse-strands/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

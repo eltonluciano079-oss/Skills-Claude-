@@ -1,0 +1,15 @@
+{
+ "id": "ebd0fcd6-5bbc-4aa7-b017-cc0b98f9cbdb",
+ "name": "ln-220-story-coordinator",
+ "namespace": "@majiayu000/claude-skill-registry/ln-220-story-coordinator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-220-story-coordinator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-220-story-coordinator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

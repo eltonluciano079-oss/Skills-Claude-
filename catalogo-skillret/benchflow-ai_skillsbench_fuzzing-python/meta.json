@@ -1,0 +1,15 @@
+{
+ "id": "0f8227af-c11b-4489-b8ef-3c16525d2842",
+ "name": "fuzzing-python",
+ "namespace": "@benchflow-ai/skillsbench/fuzzing-python",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/setup-fuzzing-py/environment/skills/fuzzing-python",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/setup-fuzzing-py/environment/skills/fuzzing-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

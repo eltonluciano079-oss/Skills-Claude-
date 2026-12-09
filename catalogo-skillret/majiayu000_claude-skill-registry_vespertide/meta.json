@@ -1,0 +1,15 @@
+{
+ "id": "94c2c8ca-563c-4cf5-b02c-9164152b2004",
+ "name": "vespertide",
+ "namespace": "@majiayu000/claude-skill-registry/vespertide",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/vespertide",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/vespertide/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "18c9017e-204d-4db5-a572-c6f10ecfd5b9",
+ "name": "modern-drug-rehab-computer",
+ "namespace": "@erichowens/some_claude_skills/modern-drug-rehab-computer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/modern-drug-rehab-computer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/modern-drug-rehab-computer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

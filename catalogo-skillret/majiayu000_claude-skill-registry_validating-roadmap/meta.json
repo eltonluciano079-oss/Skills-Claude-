@@ -1,0 +1,15 @@
+{
+ "id": "6e2ae2fe-ecd8-4e2d-99de-a4810a4ba05a",
+ "name": "validating-roadmap",
+ "namespace": "@majiayu000/claude-skill-registry/validating-roadmap",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/validating-roadmap",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/validating-roadmap/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

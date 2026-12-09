@@ -1,0 +1,15 @@
+{
+ "id": "ad8142b4-4619-43ce-9c1b-8d5430b33c4c",
+ "name": "status",
+ "namespace": "@arttttt/CMIDCABot/status",
+ "author": "arttttt",
+ "license": "apache-2.0",
+ "repo": "arttttt/CMIDCABot",
+ "source_url": "https://github.com/arttttt/CMIDCABot/tree/main/.codex/skills/status",
+ "raw_url": "https://raw.githubusercontent.com/arttttt/CMIDCABot/main/.codex/skills/status/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

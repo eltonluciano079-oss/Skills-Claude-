@@ -1,0 +1,15 @@
+{
+ "id": "28c32639-3769-46d2-8237-43066244558e",
+ "name": "api-design-patterns",
+ "namespace": "@bobmatnyc/claude-mpm-skills/api-design-patterns",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/web/api-design-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/web/api-design-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

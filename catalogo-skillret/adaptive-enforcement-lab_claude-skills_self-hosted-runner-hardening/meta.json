@@ -1,0 +1,15 @@
+{
+ "id": "9b9d2873-8773-4530-ab51-b93bc7265e36",
+ "name": "self-hosted-runner-hardening",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/self-hosted-runner-hardening",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/self-hosted-runner-hardening",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/self-hosted-runner-hardening/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

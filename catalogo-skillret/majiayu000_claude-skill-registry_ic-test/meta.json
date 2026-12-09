@@ -1,0 +1,15 @@
+{
+ "id": "3a249dd4-710d-48be-9773-79284861cc4a",
+ "name": "ic-test",
+ "namespace": "@majiayu000/claude-skill-registry/ic-test",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ic-test",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ic-test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

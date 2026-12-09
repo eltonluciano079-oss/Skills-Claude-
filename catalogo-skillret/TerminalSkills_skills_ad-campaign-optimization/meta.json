@@ -1,0 +1,15 @@
+{
+ "id": "8b27cb87-1a65-4a46-92b1-03673553b018",
+ "name": "ad-campaign-optimization",
+ "namespace": "@TerminalSkills/skills/ad-campaign-optimization",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/ad-campaign-optimization",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/ad-campaign-optimization/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

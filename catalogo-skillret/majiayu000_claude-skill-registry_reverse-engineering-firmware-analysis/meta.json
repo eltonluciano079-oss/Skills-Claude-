@@ -1,0 +1,15 @@
+{
+ "id": "bca9ea32-87be-4247-b25c-39d69ba2abd7",
+ "name": "reverse-engineering-firmware-analysis",
+ "namespace": "@majiayu000/claude-skill-registry/reverse-engineering-firmware-analysis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/reverse-engineering-firmware-analysis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/reverse-engineering-firmware-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d014b09a-9c74-4b77-b10d-311916ed9f81",
+ "name": "business-analyst",
+ "namespace": "@rmyndharis/antigravity-skills/business-analyst",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/business-analyst",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/business-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

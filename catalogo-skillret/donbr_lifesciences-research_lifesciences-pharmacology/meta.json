@@ -1,0 +1,15 @@
+{
+ "id": "58206628-70e2-4410-9bbb-ec4176905c99",
+ "name": "lifesciences-pharmacology",
+ "namespace": "@donbr/lifesciences-research/lifesciences-pharmacology",
+ "author": "donbr",
+ "license": "mit",
+ "repo": "donbr/lifesciences-research",
+ "source_url": "https://github.com/donbr/lifesciences-research/tree/main/.claude/skills/lifesciences-pharmacology",
+ "raw_url": "https://raw.githubusercontent.com/donbr/lifesciences-research/main/.claude/skills/lifesciences-pharmacology/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "data_ml"
+}

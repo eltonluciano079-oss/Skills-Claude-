@@ -1,0 +1,15 @@
+{
+ "id": "9ff15401-716a-4da6-a897-04f9b114df36",
+ "name": "a11y-specialist",
+ "namespace": "@majiayu000/claude-skill-registry/a11y-specialist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/a11y-specialist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/a11y-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

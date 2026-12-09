@@ -1,0 +1,15 @@
+{
+ "id": "0588690d-75d2-4e6a-909e-2d24e5c6e6d6",
+ "name": "scientific-workflows",
+ "namespace": "@jkitchin/skillz/scientific-workflows",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/research/scientific-workflows",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/research/scientific-workflows/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

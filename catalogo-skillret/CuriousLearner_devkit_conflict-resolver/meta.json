@@ -1,0 +1,15 @@
+{
+ "id": "8f8482e8-c659-487e-9a86-079915978a30",
+ "name": "conflict-resolver",
+ "namespace": "@CuriousLearner/devkit/conflict-resolver",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/conflict-resolver",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/conflict-resolver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ccdd70a0-8b86-4d9d-9958-4e284bcf821a",
+ "name": "Incident Triage",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/incident-triage",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/41-incident-management/incident-triage",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/41-incident-management/incident-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

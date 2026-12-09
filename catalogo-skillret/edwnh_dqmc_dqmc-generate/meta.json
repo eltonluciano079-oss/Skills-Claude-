@@ -1,0 +1,15 @@
+{
+ "id": "6f950167-29ce-4890-9be6-78a5ae6864c3",
+ "name": "dqmc-generate",
+ "namespace": "@edwnh/dqmc/dqmc-generate",
+ "author": "edwnh",
+ "license": "mit",
+ "repo": "edwnh/dqmc",
+ "source_url": "https://github.com/edwnh/dqmc/tree/master/.claude/skills/dqmc-generate",
+ "raw_url": "https://raw.githubusercontent.com/edwnh/dqmc/master/.claude/skills/dqmc-generate/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

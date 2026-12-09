@@ -1,0 +1,15 @@
+{
+ "id": "4edd3520-b3bc-491b-8b14-a525d2ef58ed",
+ "name": "agent-orchestration-planner",
+ "namespace": "@patricio0312rev/skillset/agent-orchestration-planner",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/ai-engineering/agent-orchestration-planner",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/ai-engineering/agent-orchestration-planner/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

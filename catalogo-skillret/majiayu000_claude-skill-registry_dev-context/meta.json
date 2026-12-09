@@ -1,0 +1,15 @@
+{
+ "id": "4a2d0a6c-ebbe-4fd3-b583-206a470872bb",
+ "name": "dev-context",
+ "namespace": "@majiayu000/claude-skill-registry/dev-context",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/dev-context",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/dev-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

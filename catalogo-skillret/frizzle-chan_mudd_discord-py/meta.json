@@ -1,0 +1,15 @@
+{
+ "id": "377f34b1-ce00-4104-b8b8-ef46c9362f5e",
+ "name": "discord-py",
+ "namespace": "@frizzle-chan/mudd/discord-py",
+ "author": "frizzle-chan",
+ "license": "mit",
+ "repo": "frizzle-chan/mudd",
+ "source_url": "https://github.com/frizzle-chan/mudd/tree/master/.claude/skills/discord-py",
+ "raw_url": "https://raw.githubusercontent.com/frizzle-chan/mudd/master/.claude/skills/discord-py/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

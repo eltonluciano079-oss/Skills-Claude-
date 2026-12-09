@@ -1,0 +1,15 @@
+{
+ "id": "f2023598-bbab-49af-9985-a032fb845401",
+ "name": "Data Lineage",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/data-lineage",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/43-data-reliability/data-lineage",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/43-data-reliability/data-lineage/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

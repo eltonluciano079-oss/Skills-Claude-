@@ -1,0 +1,15 @@
+{
+ "id": "674ab921-d218-4d73-b941-0ed43297f9ba",
+ "name": "Code Review and Standards (Bedriftsgrafen Lead Architect)",
+ "namespace": "@Bedriftsgrafen/bedriftsgrafen.no/code_review_process",
+ "author": "Bedriftsgrafen",
+ "license": "mit",
+ "repo": "Bedriftsgrafen/bedriftsgrafen.no",
+ "source_url": "https://github.com/Bedriftsgrafen/bedriftsgrafen.no/tree/main/.agent/skills/code_review_process",
+ "raw_url": "https://raw.githubusercontent.com/Bedriftsgrafen/bedriftsgrafen.no/main/.agent/skills/code_review_process/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

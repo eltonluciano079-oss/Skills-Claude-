@@ -1,0 +1,15 @@
+{
+ "id": "3723225f-145a-4d87-9075-a4785cb3f0ff",
+ "name": "fork-terminal",
+ "namespace": "@ThrownLemon/claude-code-plugins/fork-terminal",
+ "author": "ThrownLemon",
+ "license": "mit",
+ "repo": "ThrownLemon/claude-code-plugins",
+ "source_url": "https://github.com/ThrownLemon/claude-code-plugins/tree/main/plugins/fork-terminal/skills/fork-terminal",
+ "raw_url": "https://raw.githubusercontent.com/ThrownLemon/claude-code-plugins/main/plugins/fork-terminal/skills/fork-terminal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

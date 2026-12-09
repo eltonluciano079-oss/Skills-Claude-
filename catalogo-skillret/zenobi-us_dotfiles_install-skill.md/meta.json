@@ -1,0 +1,15 @@
+{
+ "id": "e94db2ee-1ed9-4143-820a-3344fb825d5f",
+ "name": "install-skill",
+ "namespace": "@zenobi-us/dotfiles/install-skill.md",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/commands/install-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/commands/install-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

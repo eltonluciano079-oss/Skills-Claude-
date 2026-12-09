@@ -1,0 +1,15 @@
+{
+ "id": "ac2d5d9a-a5ae-40a0-9462-eb0a7cc5ed65",
+ "name": "vscode-extension-dev",
+ "namespace": "@involvex/vscode-npm-package-manager/vscode-extension-dev",
+ "author": "involvex",
+ "license": "mit",
+ "repo": "involvex/vscode-npm-package-manager",
+ "source_url": "https://github.com/involvex/vscode-npm-package-manager/tree/main/.gemini/skills/vscode-extension-dev",
+ "raw_url": "https://raw.githubusercontent.com/involvex/vscode-npm-package-manager/main/.gemini/skills/vscode-extension-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

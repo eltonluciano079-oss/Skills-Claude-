@@ -1,0 +1,15 @@
+{
+ "id": "1c84ce48-ca06-44c3-b8d4-d7170e210dc3",
+ "name": "api-tools",
+ "namespace": "@majiayu000/claude-skill-registry/api-tools",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/api-tools",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/api-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

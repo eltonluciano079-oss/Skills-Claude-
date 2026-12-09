@@ -1,0 +1,15 @@
+{
+ "id": "b8219cf4-0ff1-433a-9242-f1de0639adf1",
+ "name": "code-review",
+ "namespace": "@kyegomez/swarms/code-review",
+ "author": "kyegomez",
+ "license": "apache-2.0",
+ "repo": "kyegomez/swarms",
+ "source_url": "https://github.com/kyegomez/swarms/tree/master/examples/single_agent/agent_skill_examples/code-review",
+ "raw_url": "https://raw.githubusercontent.com/kyegomez/swarms/master/examples/single_agent/agent_skill_examples/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1a63f42d-5bf4-49e6-9e54-021533a9505a",
+ "name": "write-markdown",
+ "namespace": "@majiayu000/claude-skill-registry/write-markdown",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/write-markdown",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/write-markdown/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

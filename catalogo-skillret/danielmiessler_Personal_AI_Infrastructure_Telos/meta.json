@@ -1,0 +1,15 @@
+{
+ "id": "a5329870-85e2-4226-8c9f-dc47589ef80a",
+ "name": "Telos",
+ "namespace": "@danielmiessler/Personal_AI_Infrastructure/Telos",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/Personal_AI_Infrastructure",
+ "source_url": "https://github.com/danielmiessler/Personal_AI_Infrastructure/tree/main/Releases/v2.3/.claude/skills/Telos",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/Personal_AI_Infrastructure/main/Releases/v2.3/.claude/skills/Telos/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

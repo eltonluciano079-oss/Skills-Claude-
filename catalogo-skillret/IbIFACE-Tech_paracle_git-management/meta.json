@@ -1,0 +1,15 @@
+{
+ "id": "f52dd3e4-0dd3-4b00-b44d-e78ea75b92a4",
+ "name": "git-management",
+ "namespace": "@IbIFACE-Tech/paracle/git-management",
+ "author": "IbIFACE-Tech",
+ "license": "apache-2.0",
+ "repo": "IbIFACE-Tech/paracle",
+ "source_url": "https://github.com/IbIFACE-Tech/paracle/tree/main/.parac/agents/skills/git-management",
+ "raw_url": "https://raw.githubusercontent.com/IbIFACE-Tech/paracle/main/.parac/agents/skills/git-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

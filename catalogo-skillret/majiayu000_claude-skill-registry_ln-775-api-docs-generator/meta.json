@@ -1,0 +1,15 @@
+{
+ "id": "bcddbaef-6c14-4547-9fe6-defb883609f7",
+ "name": "ln-775-api-docs-generator",
+ "namespace": "@majiayu000/claude-skill-registry/ln-775-api-docs-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-775-api-docs-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-775-api-docs-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

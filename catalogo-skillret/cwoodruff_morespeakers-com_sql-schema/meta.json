@@ -1,0 +1,15 @@
+{
+ "id": "18a6d795-1f44-4da5-880e-ea4e43531590",
+ "name": "sql-schema",
+ "namespace": "@cwoodruff/morespeakers-com/sql-schema",
+ "author": "cwoodruff",
+ "license": "mit",
+ "repo": "cwoodruff/morespeakers-com",
+ "source_url": "https://github.com/cwoodruff/morespeakers-com/tree/main/.claude/skills/sql-schema",
+ "raw_url": "https://raw.githubusercontent.com/cwoodruff/morespeakers-com/main/.claude/skills/sql-schema/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

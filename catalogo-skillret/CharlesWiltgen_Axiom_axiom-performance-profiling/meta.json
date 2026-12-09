@@ -1,0 +1,15 @@
+{
+ "id": "211f2792-3278-42b1-883d-5566dfbd7c3b",
+ "name": "axiom-performance-profiling",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-performance-profiling",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-performance-profiling",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-performance-profiling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "mobile"
+}

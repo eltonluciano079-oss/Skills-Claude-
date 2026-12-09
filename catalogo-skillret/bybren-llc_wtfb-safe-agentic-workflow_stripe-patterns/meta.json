@@ -1,0 +1,15 @@
+{
+ "id": "df256f1c-7f33-4a4f-8442-1291e48c4e03",
+ "name": "stripe-patterns",
+ "namespace": "@bybren-llc/wtfb-safe-agentic-workflow/stripe-patterns",
+ "author": "bybren-llc",
+ "license": "mit",
+ "repo": "bybren-llc/wtfb-safe-agentic-workflow",
+ "source_url": "https://github.com/bybren-llc/wtfb-safe-agentic-workflow/tree/main/.claude/skills/stripe-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bybren-llc/wtfb-safe-agentic-workflow/main/.claude/skills/stripe-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

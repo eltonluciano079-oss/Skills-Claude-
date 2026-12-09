@@ -1,0 +1,15 @@
+{
+ "id": "961e02a6-53a7-4481-803d-6880fe6fe1be",
+ "name": "steering-matcher",
+ "namespace": "@rjmurillo/ai-agents/steering-matcher",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/steering-matcher",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/steering-matcher/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

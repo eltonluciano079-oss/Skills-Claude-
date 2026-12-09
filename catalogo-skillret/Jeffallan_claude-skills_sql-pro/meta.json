@@ -1,0 +1,15 @@
+{
+ "id": "353f319b-51de-4869-831a-f8d0d5e2516b",
+ "name": "sql-pro",
+ "namespace": "@Jeffallan/claude-skills/sql-pro",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/sql-pro",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/sql-pro/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

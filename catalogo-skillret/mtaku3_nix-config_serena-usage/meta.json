@@ -1,0 +1,15 @@
+{
+ "id": "ddd21c47-99fa-403e-abd4-7deecc41294c",
+ "name": "Serena Usage",
+ "namespace": "@mtaku3/nix-config/serena-usage",
+ "author": "mtaku3",
+ "license": "mit",
+ "repo": "mtaku3/nix-config",
+ "source_url": "https://github.com/mtaku3/nix-config/tree/main/modules/home/app/dev/claude-code/skills/serena-usage",
+ "raw_url": "https://raw.githubusercontent.com/mtaku3/nix-config/main/modules/home/app/dev/claude-code/skills/serena-usage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

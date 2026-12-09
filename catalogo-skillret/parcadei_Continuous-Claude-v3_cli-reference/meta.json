@@ -1,0 +1,15 @@
+{
+ "id": "2b49830c-0270-4489-b9e9-75619efdc97c",
+ "name": "cli-reference",
+ "namespace": "@parcadei/Continuous-Claude-v3/cli-reference",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/cli-reference",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/cli-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f611b39c-1bfa-4ecb-a689-e9c3e0a4b6cd",
+ "name": "axiom-camera-capture-diag",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-camera-capture-diag",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-camera-capture-diag",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-camera-capture-diag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

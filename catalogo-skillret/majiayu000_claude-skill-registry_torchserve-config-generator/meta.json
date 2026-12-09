@@ -1,0 +1,15 @@
+{
+ "id": "921098bd-c121-49fd-b062-7d2324098716",
+ "name": "torchserve-config-generator",
+ "namespace": "@majiayu000/claude-skill-registry/torchserve-config-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/torchserve-config-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/torchserve-config-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "infrastructure",
+ "domain": "data_ml"
+}

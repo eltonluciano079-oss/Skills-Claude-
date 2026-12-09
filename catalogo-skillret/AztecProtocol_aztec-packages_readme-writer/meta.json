@@ -1,0 +1,15 @@
+{
+ "id": "bc6964c8-89fd-4308-babf-dcf3ff2ab777",
+ "name": "readme-writer",
+ "namespace": "@AztecProtocol/aztec-packages/readme-writer",
+ "author": "AztecProtocol",
+ "license": "apache-2.0",
+ "repo": "AztecProtocol/aztec-packages",
+ "source_url": "https://github.com/AztecProtocol/aztec-packages/tree/next/yarn-project/.claude/skills/readme-writer",
+ "raw_url": "https://raw.githubusercontent.com/AztecProtocol/aztec-packages/next/yarn-project/.claude/skills/readme-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

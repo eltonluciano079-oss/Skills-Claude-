@@ -1,0 +1,15 @@
+{
+ "id": "fff680b9-e3d0-4f8b-b0b8-265d8386ee4d",
+ "name": "pptx-press",
+ "namespace": "@elenaviter/kdcube-ai-app/pptx-press",
+ "author": "elenaviter",
+ "license": "mit",
+ "repo": "elenaviter/kdcube-ai-app",
+ "source_url": "https://github.com/elenaviter/kdcube-ai-app/tree/main/app/ai-app/services/kdcube-ai-app/kdcube_ai_app/apps/chat/sdk/skills/skills/public/pptx-press",
+ "raw_url": "https://raw.githubusercontent.com/elenaviter/kdcube-ai-app/main/app/ai-app/services/kdcube-ai-app/kdcube_ai_app/apps/chat/sdk/skills/skills/public/pptx-press/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

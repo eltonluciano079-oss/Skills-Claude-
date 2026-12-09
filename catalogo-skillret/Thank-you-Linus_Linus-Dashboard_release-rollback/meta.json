@@ -1,0 +1,15 @@
+{
+ "id": "394f4304-6f65-49de-b354-f9026d97f9b8",
+ "name": "release-rollback",
+ "namespace": "@Thank-you-Linus/Linus-Dashboard/release-rollback",
+ "author": "Thank-you-Linus",
+ "license": "mit",
+ "repo": "Thank-you-Linus/Linus-Dashboard",
+ "source_url": "https://github.com/Thank-you-Linus/Linus-Dashboard/tree/main/.claude/skills/release-rollback",
+ "raw_url": "https://raw.githubusercontent.com/Thank-you-Linus/Linus-Dashboard/main/.claude/skills/release-rollback/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

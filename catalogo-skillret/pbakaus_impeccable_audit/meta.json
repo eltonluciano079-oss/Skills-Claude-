@@ -1,0 +1,15 @@
+{
+ "id": "d1f0a57d-c173-435a-977a-5f1a37882188",
+ "name": "audit",
+ "namespace": "@pbakaus/impeccable/audit",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.claude/skills/audit",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.claude/skills/audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

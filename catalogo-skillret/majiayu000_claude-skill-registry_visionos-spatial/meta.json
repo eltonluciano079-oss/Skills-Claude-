@@ -1,0 +1,15 @@
+{
+ "id": "acfe4bdc-a53a-43b7-a6e2-d3a528ac78ae",
+ "name": "visionos-spatial",
+ "namespace": "@majiayu000/claude-skill-registry/visionos-spatial",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/visionos-spatial",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/visionos-spatial/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

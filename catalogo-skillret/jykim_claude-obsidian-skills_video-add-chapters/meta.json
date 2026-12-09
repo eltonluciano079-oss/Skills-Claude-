@@ -1,0 +1,15 @@
+{
+ "id": "c019702c-848b-4964-ae7b-13a89f954033",
+ "name": "video-add-chapters",
+ "namespace": "@jykim/claude-obsidian-skills/video-add-chapters",
+ "author": "jykim",
+ "license": "mit",
+ "repo": "jykim/claude-obsidian-skills",
+ "source_url": "https://github.com/jykim/claude-obsidian-skills/tree/main/video-add-chapters",
+ "raw_url": "https://raw.githubusercontent.com/jykim/claude-obsidian-skills/main/video-add-chapters/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

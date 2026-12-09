@@ -1,0 +1,15 @@
+{
+ "id": "47b89433-ac89-46c1-bf32-c95d7fc8d69b",
+ "name": "eos-composition",
+ "namespace": "@neurofoo/agent-skills/eos-composition",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/eos-composition",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/eos-composition/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

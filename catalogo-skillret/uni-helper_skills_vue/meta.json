@@ -1,0 +1,15 @@
+{
+ "id": "83fbf772-8b8f-4b65-ab3d-25c47b738e11",
+ "name": "vue",
+ "namespace": "@uni-helper/skills/vue",
+ "author": "uni-helper",
+ "license": "mit",
+ "repo": "uni-helper/skills",
+ "source_url": "https://github.com/uni-helper/skills/tree/main/skills/vue",
+ "raw_url": "https://raw.githubusercontent.com/uni-helper/skills/main/skills/vue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

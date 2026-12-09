@@ -1,0 +1,15 @@
+{
+ "id": "a6005323-ccba-4f69-b5ed-d87fb2a9df40",
+ "name": "pr-review",
+ "namespace": "@david-crespo/dotfiles/pr-review",
+ "author": "david-crespo",
+ "license": "mit",
+ "repo": "david-crespo/dotfiles",
+ "source_url": "https://github.com/david-crespo/dotfiles/tree/main/claude/skills/pr-review",
+ "raw_url": "https://raw.githubusercontent.com/david-crespo/dotfiles/main/claude/skills/pr-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

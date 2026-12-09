@@ -1,0 +1,15 @@
+{
+ "id": "7a4f6579-5dc1-4415-a777-51c52f050802",
+ "name": "Matrix Reindex",
+ "namespace": "@ojowwalker77/Claude-Matrix/reindex",
+ "author": "ojowwalker77",
+ "license": "mit",
+ "repo": "ojowwalker77/Claude-Matrix",
+ "source_url": "https://github.com/ojowwalker77/Claude-Matrix/tree/main/skills/reindex",
+ "raw_url": "https://raw.githubusercontent.com/ojowwalker77/Claude-Matrix/main/skills/reindex/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

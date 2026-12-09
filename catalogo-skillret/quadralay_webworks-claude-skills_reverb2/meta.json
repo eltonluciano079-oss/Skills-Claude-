@@ -1,0 +1,15 @@
+{
+ "id": "0bdf8ddf-85fa-434a-9c88-f98131673ebc",
+ "name": "reverb2",
+ "namespace": "@quadralay/webworks-claude-skills/reverb2",
+ "author": "quadralay",
+ "license": "mit",
+ "repo": "quadralay/webworks-claude-skills",
+ "source_url": "https://github.com/quadralay/webworks-claude-skills/tree/main/plugins/webworks-claude-skills/skills/reverb2",
+ "raw_url": "https://raw.githubusercontent.com/quadralay/webworks-claude-skills/main/plugins/webworks-claude-skills/skills/reverb2/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "test",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

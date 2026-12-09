@@ -1,0 +1,15 @@
+{
+ "id": "2bfe0ae9-556b-44b9-a3d6-15b57820baee",
+ "name": "usage-to-value-map",
+ "namespace": "@gtmagents/gtm-agents/usage-to-value-map",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/b2b-saas/skills/usage-to-value-map",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/b2b-saas/skills/usage-to-value-map/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

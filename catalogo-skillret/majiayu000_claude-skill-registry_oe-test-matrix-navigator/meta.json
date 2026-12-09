@@ -1,0 +1,15 @@
+{
+ "id": "113e14ef-5e76-431b-a534-23e2736c6467",
+ "name": "oe-test-matrix-navigator",
+ "namespace": "@majiayu000/claude-skill-registry/oe-test-matrix-navigator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/oe-test-matrix-navigator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/oe-test-matrix-navigator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3c46ff00-b59d-475b-82a2-faa84ae223b4",
+ "name": "protoc",
+ "namespace": "@wham/kaja/protoc",
+ "author": "wham",
+ "license": "mit",
+ "repo": "wham/kaja",
+ "source_url": "https://github.com/wham/kaja/tree/main/.claude/skills/protoc",
+ "raw_url": "https://raw.githubusercontent.com/wham/kaja/main/.claude/skills/protoc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bfbe2a2a-7580-4fef-9322-81bdf0c1b615",
+ "name": "git-workflow",
+ "namespace": "@elb-pr/claudikins-kernel/git-workflow",
+ "author": "elb-pr",
+ "license": "mit",
+ "repo": "elb-pr/claudikins-kernel",
+ "source_url": "https://github.com/elb-pr/claudikins-kernel/tree/main/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/elb-pr/claudikins-kernel/main/skills/git-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

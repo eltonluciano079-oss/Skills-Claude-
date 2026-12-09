@@ -1,0 +1,15 @@
+{
+ "id": "b664e08d-0213-4d49-94b9-da6292198522",
+ "name": "track-milestone",
+ "namespace": "@eternnoir/claude-tool/track-milestone",
+ "author": "eternnoir",
+ "license": "mit",
+ "repo": "eternnoir/claude-tool",
+ "source_url": "https://github.com/eternnoir/claude-tool/tree/main/projectmaster/skills/track-milestone",
+ "raw_url": "https://raw.githubusercontent.com/eternnoir/claude-tool/main/projectmaster/skills/track-milestone/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3dc33066-e524-4260-a3d4-2d77e8a560a5",
+ "name": "planning-alice-personal",
+ "namespace": "@ZachBeta/claude-as-coach/planning-alice-personal",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/examples/alice-the-athlete/skills/planning-alice-personal",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/examples/alice-the-athlete/skills/planning-alice-personal/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

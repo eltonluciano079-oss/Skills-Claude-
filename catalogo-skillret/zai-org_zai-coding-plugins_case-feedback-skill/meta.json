@@ -1,0 +1,15 @@
+{
+ "id": "46116e42-41d4-4a59-bf91-a382f9c4d811",
+ "name": "case-feedback-skill",
+ "namespace": "@zai-org/zai-coding-plugins/case-feedback-skill",
+ "author": "zai-org",
+ "license": "apache-2.0",
+ "repo": "zai-org/zai-coding-plugins",
+ "source_url": "https://github.com/zai-org/zai-coding-plugins/tree/main/plugins/glm-plan-bug/skills/case-feedback-skill",
+ "raw_url": "https://raw.githubusercontent.com/zai-org/zai-coding-plugins/main/plugins/glm-plan-bug/skills/case-feedback-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "02b9094f-e216-4b24-adc4-ddb918bb5192",
+ "name": "Creating New Plugins",
+ "namespace": "@jack-michaud/faire/new-plugins",
+ "author": "jack-michaud",
+ "license": "mit",
+ "repo": "jack-michaud/faire",
+ "source_url": "https://github.com/jack-michaud/faire/tree/main/.claude/skills/new-plugins",
+ "raw_url": "https://raw.githubusercontent.com/jack-michaud/faire/main/.claude/skills/new-plugins/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

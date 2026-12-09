@@ -1,0 +1,15 @@
+{
+ "id": "a625c216-2df0-4a4f-a2cb-e6de4cc1601c",
+ "name": "advanced-debugging",
+ "namespace": "@majiayu000/claude-skill-registry/advanced-debugging",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/advanced-debugging",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/advanced-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

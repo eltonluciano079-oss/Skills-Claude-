@@ -1,0 +1,15 @@
+{
+ "id": "6e607ce6-c370-45b2-a20c-1043413a65bd",
+ "name": "geodesic-manifold",
+ "namespace": "@plurigrid/asi/geodesic-manifold",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/geodesic-manifold",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/geodesic-manifold/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

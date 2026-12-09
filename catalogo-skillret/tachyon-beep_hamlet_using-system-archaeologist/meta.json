@@ -1,0 +1,15 @@
+{
+ "id": "11767785-4975-4e92-b06a-c3a3a0995ecf",
+ "name": "using-system-archaeologist",
+ "namespace": "@tachyon-beep/hamlet/using-system-archaeologist",
+ "author": "tachyon-beep",
+ "license": "mit",
+ "repo": "tachyon-beep/hamlet",
+ "source_url": "https://github.com/tachyon-beep/hamlet/tree/main/.claude/skills/axiom-system-archaeologist/skills/using-system-archaeologist",
+ "raw_url": "https://raw.githubusercontent.com/tachyon-beep/hamlet/main/.claude/skills/axiom-system-archaeologist/skills/using-system-archaeologist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

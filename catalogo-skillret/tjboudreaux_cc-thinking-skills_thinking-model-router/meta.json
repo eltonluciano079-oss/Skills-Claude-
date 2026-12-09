@@ -1,0 +1,15 @@
+{
+ "id": "ad0de187-b54a-43cb-b992-a333e34b4eec",
+ "name": "thinking-model-router",
+ "namespace": "@tjboudreaux/cc-thinking-skills/thinking-model-router",
+ "author": "tjboudreaux",
+ "license": "mit",
+ "repo": "tjboudreaux/cc-thinking-skills",
+ "source_url": "https://github.com/tjboudreaux/cc-thinking-skills/tree/main/skills/thinking-model-router",
+ "raw_url": "https://raw.githubusercontent.com/tjboudreaux/cc-thinking-skills/main/skills/thinking-model-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

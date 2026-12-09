@@ -1,0 +1,15 @@
+{
+ "id": "815ef5d0-9e9a-4f80-8aab-05f9f7dcb636",
+ "name": "channel-roadmap-kit",
+ "namespace": "@gtmagents/gtm-agents/channel-roadmap-kit",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/social-media-marketing/skills/channel-roadmap-kit",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/social-media-marketing/skills/channel-roadmap-kit/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

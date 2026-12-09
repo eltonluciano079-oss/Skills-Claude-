@@ -1,0 +1,15 @@
+{
+ "id": "d014dc1a-e711-4657-b2d8-8d239130150b",
+ "name": "accli",
+ "namespace": "@clawdbot/skills/accli",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/joargp/accli",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/joargp/accli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

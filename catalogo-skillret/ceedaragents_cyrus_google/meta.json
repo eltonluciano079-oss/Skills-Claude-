@@ -1,0 +1,15 @@
+{
+ "id": "2edf93aa-84c3-4090-a116-a1340c19748f",
+ "name": "google",
+ "namespace": "@ceedaragents/cyrus/google",
+ "author": "ceedaragents",
+ "license": "apache-2.0",
+ "repo": "ceedaragents/cyrus",
+ "source_url": "https://github.com/ceedaragents/cyrus/tree/main/.claude/skills/google",
+ "raw_url": "https://raw.githubusercontent.com/ceedaragents/cyrus/main/.claude/skills/google/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

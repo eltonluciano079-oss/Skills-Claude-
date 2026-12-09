@@ -1,0 +1,15 @@
+{
+ "id": "cf38831c-8eb1-4ef7-b087-dbc9dacff741",
+ "name": "tweakpane-visual-debugger",
+ "namespace": "@amir-arad/tweakpane-table/tweakpane-visual-debugger",
+ "author": "amir-arad",
+ "license": "mit",
+ "repo": "amir-arad/tweakpane-table",
+ "source_url": "https://github.com/amir-arad/tweakpane-table/tree/main/.claude/skills/tweakpane-visual-debugger",
+ "raw_url": "https://raw.githubusercontent.com/amir-arad/tweakpane-table/main/.claude/skills/tweakpane-visual-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

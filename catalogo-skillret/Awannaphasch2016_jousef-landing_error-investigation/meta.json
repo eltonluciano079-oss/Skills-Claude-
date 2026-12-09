@@ -1,0 +1,15 @@
+{
+ "id": "5738f58c-8b57-4277-a882-3dfc6b304ffe",
+ "name": "error-investigation",
+ "namespace": "@Awannaphasch2016/jousef-landing/error-investigation",
+ "author": "Awannaphasch2016",
+ "license": "mit",
+ "repo": "Awannaphasch2016/jousef-landing",
+ "source_url": "https://github.com/Awannaphasch2016/jousef-landing/tree/main/.claude/skills/error-investigation",
+ "raw_url": "https://raw.githubusercontent.com/Awannaphasch2016/jousef-landing/main/.claude/skills/error-investigation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

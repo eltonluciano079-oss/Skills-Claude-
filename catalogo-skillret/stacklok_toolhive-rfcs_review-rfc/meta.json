@@ -1,0 +1,15 @@
+{
+ "id": "ecf121ae-5ff6-407c-85fb-2685a80c5dea",
+ "name": "review-rfc",
+ "namespace": "@stacklok/toolhive-rfcs/review-rfc",
+ "author": "stacklok",
+ "license": "apache-2.0",
+ "repo": "stacklok/toolhive-rfcs",
+ "source_url": "https://github.com/stacklok/toolhive-rfcs/tree/main/.claude/skills/review-rfc",
+ "raw_url": "https://raw.githubusercontent.com/stacklok/toolhive-rfcs/main/.claude/skills/review-rfc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

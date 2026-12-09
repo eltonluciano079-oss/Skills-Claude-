@@ -1,0 +1,15 @@
+{
+ "id": "c1e7223b-8111-49e0-84f4-956d678c05ef",
+ "name": "requirements-engineer",
+ "namespace": "@majiayu000/claude-skill-registry/requirements-engineer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/requirements-engineer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/requirements-engineer/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

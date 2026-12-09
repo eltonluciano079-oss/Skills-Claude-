@@ -1,0 +1,15 @@
+{
+ "id": "366adf20-aef1-4247-832d-1099f553e8c7",
+ "name": "checkpoint-workflow",
+ "namespace": "@BootstrapAI-mgmt/Literature-Review/checkpoint-workflow",
+ "author": "BootstrapAI-mgmt",
+ "license": "mit",
+ "repo": "BootstrapAI-mgmt/Literature-Review",
+ "source_url": "https://github.com/BootstrapAI-mgmt/Literature-Review/tree/main/docs/claude-integration/skills/checkpoint-workflow",
+ "raw_url": "https://raw.githubusercontent.com/BootstrapAI-mgmt/Literature-Review/main/docs/claude-integration/skills/checkpoint-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

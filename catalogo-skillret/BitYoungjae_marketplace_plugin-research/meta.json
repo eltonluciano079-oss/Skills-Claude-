@@ -1,0 +1,15 @@
+{
+ "id": "aabee7b4-83b1-4923-89de-b16fab0df244",
+ "name": "plugin-research",
+ "namespace": "@BitYoungjae/marketplace/plugin-research",
+ "author": "BitYoungjae",
+ "license": "mit",
+ "repo": "BitYoungjae/marketplace",
+ "source_url": "https://github.com/BitYoungjae/marketplace/tree/main/plugins/nvim-doctor/skills/plugin-research",
+ "raw_url": "https://raw.githubusercontent.com/BitYoungjae/marketplace/main/plugins/nvim-doctor/skills/plugin-research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

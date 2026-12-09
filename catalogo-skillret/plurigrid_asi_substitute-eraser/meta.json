@@ -1,0 +1,15 @@
+{
+ "id": "4f77d3b9-8518-4a29-8aa7-df7a518a2bb2",
+ "name": "substitute-eraser",
+ "namespace": "@plurigrid/asi/substitute-eraser",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/substitute-eraser",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/substitute-eraser/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c70d9d88-f37b-4b2d-b24a-3e93ab1705ce",
+ "name": "cfn-node-heap-sizer",
+ "namespace": "@majiayu000/claude-skill-registry/cfn-node-heap-sizer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cfn-node-heap-sizer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cfn-node-heap-sizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

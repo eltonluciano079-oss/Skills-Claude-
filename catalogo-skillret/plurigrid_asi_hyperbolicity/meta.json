@@ -1,0 +1,15 @@
+{
+ "id": "fe58b18e-3596-42ff-99d0-3f0f6d5d93a9",
+ "name": "hyperbolicity",
+ "namespace": "@plurigrid/asi/hyperbolicity",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/hyperbolicity",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/hyperbolicity/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

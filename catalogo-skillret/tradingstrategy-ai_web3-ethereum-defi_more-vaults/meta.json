@@ -1,0 +1,15 @@
+{
+ "id": "9149ac01-22fc-41be-b243-e87ad7f406a2",
+ "name": "more-vaults",
+ "namespace": "@tradingstrategy-ai/web3-ethereum-defi/more-vaults",
+ "author": "tradingstrategy-ai",
+ "license": "mit",
+ "repo": "tradingstrategy-ai/web3-ethereum-defi",
+ "source_url": "https://github.com/tradingstrategy-ai/web3-ethereum-defi/tree/master/.claude/skills/more-vaults",
+ "raw_url": "https://raw.githubusercontent.com/tradingstrategy-ai/web3-ethereum-defi/master/.claude/skills/more-vaults/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "19831e08-54c5-4336-8b1d-229c8f9cc4bb",
+ "name": "json-formatter",
+ "namespace": "@thomasholknielsen/claude-code-config/json-formatter",
+ "author": "thomasholknielsen",
+ "license": "mit",
+ "repo": "thomasholknielsen/claude-code-config",
+ "source_url": "https://github.com/thomasholknielsen/claude-code-config/tree/master/skills/json-formatter",
+ "raw_url": "https://raw.githubusercontent.com/thomasholknielsen/claude-code-config/master/skills/json-formatter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

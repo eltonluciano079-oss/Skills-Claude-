@@ -1,0 +1,15 @@
+{
+ "id": "4f597a6f-3cfc-44d2-bba1-2e494720e503",
+ "name": "Unity UI System Selector",
+ "namespace": "@Dev-GOM/claude-code-marketplace/unity-ui-selector",
+ "author": "Dev-GOM",
+ "license": "apache-2.0",
+ "repo": "Dev-GOM/claude-code-marketplace",
+ "source_url": "https://github.com/Dev-GOM/claude-code-marketplace/tree/main/plugins/unity-dev-toolkit/skills/unity-ui-selector",
+ "raw_url": "https://raw.githubusercontent.com/Dev-GOM/claude-code-marketplace/main/plugins/unity-dev-toolkit/skills/unity-ui-selector/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

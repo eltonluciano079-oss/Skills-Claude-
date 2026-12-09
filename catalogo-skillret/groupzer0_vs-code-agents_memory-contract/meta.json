@@ -1,0 +1,15 @@
+{
+ "id": "231a9044-56f0-47ed-a775-17a202971f13",
+ "name": "memory-contract",
+ "namespace": "@groupzer0/vs-code-agents/memory-contract",
+ "author": "groupzer0",
+ "license": "mit",
+ "repo": "groupzer0/vs-code-agents",
+ "source_url": "https://github.com/groupzer0/vs-code-agents/tree/main/vs-code-agents/skills/memory-contract",
+ "raw_url": "https://raw.githubusercontent.com/groupzer0/vs-code-agents/main/vs-code-agents/skills/memory-contract/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "91fc329b-2d07-4f01-85e1-5452f429a60b",
+ "name": "dhh-writing",
+ "namespace": "@robertguss/claude-code-toolkit/dhh-writing",
+ "author": "robertguss",
+ "license": "mit",
+ "repo": "robertguss/claude-code-toolkit",
+ "source_url": "https://github.com/robertguss/claude-code-toolkit/tree/main/plugins/compound-writing/skills/dhh-writing",
+ "raw_url": "https://raw.githubusercontent.com/robertguss/claude-code-toolkit/main/plugins/compound-writing/skills/dhh-writing/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

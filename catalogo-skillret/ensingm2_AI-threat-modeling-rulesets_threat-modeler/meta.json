@@ -1,0 +1,15 @@
+{
+ "id": "701579b5-3335-439d-a012-22c0dede7e9c",
+ "name": "threat-modeler",
+ "namespace": "@ensingm2/AI-threat-modeling-rulesets/threat-modeler",
+ "author": "ensingm2",
+ "license": "mit",
+ "repo": "ensingm2/AI-threat-modeling-rulesets",
+ "source_url": "https://github.com/ensingm2/AI-threat-modeling-rulesets/tree/main/.ai-instructions/skills/threat-modeler",
+ "raw_url": "https://raw.githubusercontent.com/ensingm2/AI-threat-modeling-rulesets/main/.ai-instructions/skills/threat-modeler/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

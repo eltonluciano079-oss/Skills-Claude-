@@ -1,0 +1,15 @@
+{
+ "id": "407b9f2c-da66-4cbc-9d88-7a576f5f3893",
+ "name": "delight",
+ "namespace": "@pbakaus/impeccable/delight",
+ "author": "pbakaus",
+ "license": "apache-2.0",
+ "repo": "pbakaus/impeccable",
+ "source_url": "https://github.com/pbakaus/impeccable/tree/main/.agents/skills/delight",
+ "raw_url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/.agents/skills/delight/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

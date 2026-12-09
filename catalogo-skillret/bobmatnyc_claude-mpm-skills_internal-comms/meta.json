@@ -1,0 +1,15 @@
+{
+ "id": "1cd396df-4ad1-4369-9ffc-0fe47628f7e4",
+ "name": "internal-comms-3p-updates",
+ "namespace": "@bobmatnyc/claude-mpm-skills/internal-comms",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/universal/main/internal-comms",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/universal/main/internal-comms/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3c0eba5a-5b5b-463e-aec3-1061ca1e6cfa",
+ "name": "process-book",
+ "namespace": "@jackzampolin/shelf/process-book",
+ "author": "jackzampolin",
+ "license": "mit",
+ "repo": "jackzampolin/shelf",
+ "source_url": "https://github.com/jackzampolin/shelf/tree/main/.claude/skills/process-book",
+ "raw_url": "https://raw.githubusercontent.com/jackzampolin/shelf/main/.claude/skills/process-book/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

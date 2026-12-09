@@ -1,0 +1,15 @@
+{
+ "id": "8561d079-b650-4d79-9998-da3bf728f2e6",
+ "name": "common-mistakes",
+ "namespace": "@juanre/pgdbm/common-mistakes",
+ "author": "juanre",
+ "license": "mit",
+ "repo": "juanre/pgdbm",
+ "source_url": "https://github.com/juanre/pgdbm/tree/main/skills/common-mistakes",
+ "raw_url": "https://raw.githubusercontent.com/juanre/pgdbm/main/skills/common-mistakes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "database"
+}

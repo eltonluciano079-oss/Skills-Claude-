@@ -1,0 +1,15 @@
+{
+ "id": "382f68f7-c467-426c-919c-6b782eeccad2",
+ "name": "skill-generator",
+ "namespace": "@squirrelsoft-dev/claude-builder/skill-generator",
+ "author": "squirrelsoft-dev",
+ "license": "mit",
+ "repo": "squirrelsoft-dev/claude-builder",
+ "source_url": "https://github.com/squirrelsoft-dev/claude-builder/tree/main/skills/skill-generator",
+ "raw_url": "https://raw.githubusercontent.com/squirrelsoft-dev/claude-builder/main/skills/skill-generator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

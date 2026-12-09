@@ -1,0 +1,15 @@
+{
+ "id": "682adbc1-28f9-46d6-9cc1-bb4268552be0",
+ "name": "schema-alignment",
+ "namespace": "@Consiliency/treesitter-chunker/schema-alignment",
+ "author": "Consiliency",
+ "license": "mit",
+ "repo": "Consiliency/treesitter-chunker",
+ "source_url": "https://github.com/Consiliency/treesitter-chunker/tree/main/.ai-dev-kit/skills/schema-alignment",
+ "raw_url": "https://raw.githubusercontent.com/Consiliency/treesitter-chunker/main/.ai-dev-kit/skills/schema-alignment/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

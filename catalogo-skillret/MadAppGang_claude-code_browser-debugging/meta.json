@@ -1,0 +1,15 @@
+{
+ "id": "7dac35c9-c5a8-4ac0-b36f-04a49bc86fe7",
+ "name": "browser-debugging",
+ "namespace": "@MadAppGang/claude-code/browser-debugging",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/dev/skills/frontend/browser-debugging",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/dev/skills/frontend/browser-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

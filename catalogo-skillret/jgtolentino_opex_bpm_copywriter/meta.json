@@ -1,0 +1,15 @@
+{
+ "id": "d3d7bac5-2899-4953-95d7-4ce5a0d5f499",
+ "name": "BPM Copywriter",
+ "namespace": "@jgtolentino/opex/bpm_copywriter",
+ "author": "jgtolentino",
+ "license": "mit",
+ "repo": "jgtolentino/opex",
+ "source_url": "https://github.com/jgtolentino/opex/tree/main/.claude/skills/bpm_copywriter",
+ "raw_url": "https://raw.githubusercontent.com/jgtolentino/opex/main/.claude/skills/bpm_copywriter/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

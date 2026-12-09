@@ -1,0 +1,15 @@
+{
+ "id": "eef232f6-e382-41ad-851e-367b1b0ac798",
+ "name": "lint",
+ "namespace": "@y3owk1n/neru/lint",
+ "author": "y3owk1n",
+ "license": "mit",
+ "repo": "y3owk1n/neru",
+ "source_url": "https://github.com/y3owk1n/neru/tree/main/.opencode/skills/lint",
+ "raw_url": "https://raw.githubusercontent.com/y3owk1n/neru/main/.opencode/skills/lint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

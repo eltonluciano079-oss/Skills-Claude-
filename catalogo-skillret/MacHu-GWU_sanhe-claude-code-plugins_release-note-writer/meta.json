@@ -1,0 +1,15 @@
+{
+ "id": "2a7bb896-c380-48e9-9f1b-e892b6d28095",
+ "name": "release-note-writer",
+ "namespace": "@MacHu-GWU/sanhe-claude-code-plugins/release-note-writer",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/sanhe-claude-code-plugins",
+ "source_url": "https://github.com/MacHu-GWU/sanhe-claude-code-plugins/tree/main/.claude/skills/release-note-writer",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/sanhe-claude-code-plugins/main/.claude/skills/release-note-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

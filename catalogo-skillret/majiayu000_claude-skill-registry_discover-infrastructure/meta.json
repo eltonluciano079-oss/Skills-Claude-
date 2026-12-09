@@ -1,0 +1,15 @@
+{
+ "id": "7d769049-b56c-4c5c-ab76-6cb3b9d5c79a",
+ "name": "discover-infrastructure",
+ "namespace": "@majiayu000/claude-skill-registry/discover-infrastructure",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/discover-infrastructure",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/discover-infrastructure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

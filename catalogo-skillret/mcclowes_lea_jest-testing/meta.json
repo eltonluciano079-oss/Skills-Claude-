@@ -1,0 +1,15 @@
+{
+ "id": "e7d26672-53e4-44f1-a889-c86b44ee0350",
+ "name": "jest-testing",
+ "namespace": "@mcclowes/lea/jest-testing",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/lea",
+ "source_url": "https://github.com/mcclowes/lea/tree/main/.claude/skills/jest-testing",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/lea/main/.claude/skills/jest-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

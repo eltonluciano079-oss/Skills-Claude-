@@ -1,0 +1,15 @@
+{
+ "id": "efa7d9aa-692f-4e07-8609-921893c0296e",
+ "name": "swiftdata-migration",
+ "namespace": "@majiayu000/claude-skill-registry/swiftdata-migration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/swiftdata-migration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/swiftdata-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

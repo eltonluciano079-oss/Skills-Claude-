@@ -1,0 +1,15 @@
+{
+ "id": "13f0ad44-c6c4-42f6-8012-340de6218763",
+ "name": "git-helper",
+ "namespace": "@maxvaega/skillkit/git-helper",
+ "author": "maxvaega",
+ "license": "mit",
+ "repo": "maxvaega/skillkit",
+ "source_url": "https://github.com/maxvaega/skillkit/tree/main/examples/skills/git-helper",
+ "raw_url": "https://raw.githubusercontent.com/maxvaega/skillkit/main/examples/skills/git-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

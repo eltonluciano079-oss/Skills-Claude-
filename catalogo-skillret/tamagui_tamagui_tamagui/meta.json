@@ -1,0 +1,15 @@
+{
+ "id": "8a7f8550-1ac2-4ea2-84de-bddfc62371fe",
+ "name": "tamagui",
+ "namespace": "@tamagui/tamagui/tamagui",
+ "author": "tamagui",
+ "license": "mit",
+ "repo": "tamagui/tamagui",
+ "source_url": "https://github.com/tamagui/tamagui/tree/main/plans/tamagui-skill/skills/tamagui",
+ "raw_url": "https://raw.githubusercontent.com/tamagui/tamagui/main/plans/tamagui-skill/skills/tamagui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

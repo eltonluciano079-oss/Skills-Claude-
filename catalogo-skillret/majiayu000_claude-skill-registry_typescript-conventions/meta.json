@@ -1,0 +1,15 @@
+{
+ "id": "01b20c68-18bf-4f33-9f37-82ea71750dbd",
+ "name": "TypeScript Conventions",
+ "namespace": "@majiayu000/claude-skill-registry/typescript-conventions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/typescript-conventions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/typescript-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e5782b20-ec21-4996-b949-4f06d0ea3708",
+ "name": "gpui-patterns",
+ "namespace": "@geoffjay/claude-plugins/gpui-patterns",
+ "author": "geoffjay",
+ "license": "mit",
+ "repo": "geoffjay/claude-plugins",
+ "source_url": "https://github.com/geoffjay/claude-plugins/tree/main/plugins/rust-gpui-developer/skills/gpui-patterns",
+ "raw_url": "https://raw.githubusercontent.com/geoffjay/claude-plugins/main/plugins/rust-gpui-developer/skills/gpui-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

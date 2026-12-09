@@ -1,0 +1,15 @@
+{
+ "id": "8df4fb8d-9644-4773-81be-95e27b6b2a4c",
+ "name": "cloudflare-d1",
+ "namespace": "@secondsky/claude-skills/cloudflare-d1",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-d1/skills/cloudflare-d1",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-d1/skills/cloudflare-d1/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

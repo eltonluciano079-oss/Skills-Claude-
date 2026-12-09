@@ -1,0 +1,15 @@
+{
+ "id": "c2ef27eb-138b-4f9c-a513-4200d313711f",
+ "name": "helm-development",
+ "namespace": "@Lobbi-Docs/claude/helm-development",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/aws-eks-helm-keycloak/skills/helm-development",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/aws-eks-helm-keycloak/skills/helm-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

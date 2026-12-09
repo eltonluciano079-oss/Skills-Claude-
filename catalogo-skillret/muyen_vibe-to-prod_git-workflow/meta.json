@@ -1,0 +1,15 @@
+{
+ "id": "d64f36b8-7964-4ea6-89ba-8fd7c801ccfe",
+ "name": "git-workflow",
+ "namespace": "@muyen/vibe-to-prod/git-workflow",
+ "author": "muyen",
+ "license": "mit",
+ "repo": "muyen/vibe-to-prod",
+ "source_url": "https://github.com/muyen/vibe-to-prod/tree/main/.claude/skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/muyen/vibe-to-prod/main/.claude/skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

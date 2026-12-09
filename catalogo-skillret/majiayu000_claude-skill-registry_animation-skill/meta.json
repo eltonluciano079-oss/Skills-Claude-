@@ -1,0 +1,15 @@
+{
+ "id": "0c74f387-d151-4252-ba1c-539c3cf2aaf8",
+ "name": "animation-skill",
+ "namespace": "@majiayu000/claude-skill-registry/animation-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/animation-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/animation-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d71476e6-9ca8-4bec-81c6-4ca1fc4ef39c",
+ "name": "Frontend Builder",
+ "namespace": "@daffy0208/ai-dev-standards/frontend-builder",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/frontend-builder",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/frontend-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

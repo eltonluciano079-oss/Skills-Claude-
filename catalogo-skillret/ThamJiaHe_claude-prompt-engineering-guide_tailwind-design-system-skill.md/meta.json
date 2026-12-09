@@ -1,0 +1,15 @@
+{
+ "id": "200f849c-d217-4c52-b8b2-7a744cd76374",
+ "name": "Tailwind CSS Design System",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/tailwind-design-system-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/tailwind-design-system-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/tailwind-design-system-skill.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fe615edc-4674-41b4-ad48-530063fe4e0f",
+ "name": "axiom-photo-library",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-photo-library",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-photo-library",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-photo-library/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "mobile"
+}

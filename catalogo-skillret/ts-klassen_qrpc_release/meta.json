@@ -1,0 +1,15 @@
+{
+ "id": "f3d6f539-bcc2-4b99-be18-03ee67d398cd",
+ "name": "release",
+ "namespace": "@ts-klassen/qrpc/release",
+ "author": "ts-klassen",
+ "license": "apache-2.0",
+ "repo": "ts-klassen/qrpc",
+ "source_url": "https://github.com/ts-klassen/qrpc/tree/main/.codex/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/ts-klassen/qrpc/main/.codex/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

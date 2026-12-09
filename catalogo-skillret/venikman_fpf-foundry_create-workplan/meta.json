@@ -1,0 +1,15 @@
+{
+ "id": "32f00d9f-fcc4-4146-a833-3b496a706f41",
+ "name": "planning/create-workplan",
+ "namespace": "@venikman/fpf-foundry/create-workplan",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/design/skills/planning/create-workplan",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/design/skills/planning/create-workplan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

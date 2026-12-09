@@ -1,0 +1,15 @@
+{
+ "id": "96aa193e-64e7-4ec8-b76e-678e770d21a6",
+ "name": "signalpilot-design-system",
+ "namespace": "@SignalPilot-Labs/docs/signalpilot-design-system",
+ "author": "SignalPilot-Labs",
+ "license": "mit",
+ "repo": "SignalPilot-Labs/docs",
+ "source_url": "https://github.com/SignalPilot-Labs/docs/tree/main/.claude/skills/signalpilot-design-system",
+ "raw_url": "https://raw.githubusercontent.com/SignalPilot-Labs/docs/main/.claude/skills/signalpilot-design-system/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

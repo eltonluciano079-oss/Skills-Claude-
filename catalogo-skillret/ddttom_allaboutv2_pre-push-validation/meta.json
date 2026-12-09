@@ -1,0 +1,15 @@
+{
+ "id": "c62f5b6e-ea0b-4f7d-b03e-6f4fc3c17a71",
+ "name": "pre-push-validation",
+ "namespace": "@ddttom/allaboutv2/pre-push-validation",
+ "author": "ddttom",
+ "license": "apache-2.0",
+ "repo": "ddttom/allaboutv2",
+ "source_url": "https://github.com/ddttom/allaboutv2/tree/main/.claude/skills/pre-push-validation",
+ "raw_url": "https://raw.githubusercontent.com/ddttom/allaboutv2/main/.claude/skills/pre-push-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

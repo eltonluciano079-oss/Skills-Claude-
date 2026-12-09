@@ -1,0 +1,15 @@
+{
+ "id": "f48f23a2-759a-4658-863a-9d174d2e1253",
+ "name": "context-saver",
+ "namespace": "@majiayu000/claude-skill-registry/context-saver",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/context-saver",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/context-saver/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

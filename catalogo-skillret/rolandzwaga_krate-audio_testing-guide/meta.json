@@ -1,0 +1,15 @@
+{
+ "id": "f439d99d-ac53-4594-b3f9-013521957153",
+ "name": "testing-guide",
+ "namespace": "@rolandzwaga/krate-audio/testing-guide",
+ "author": "rolandzwaga",
+ "license": "mit",
+ "repo": "rolandzwaga/krate-audio",
+ "source_url": "https://github.com/rolandzwaga/krate-audio/tree/main/.claude/skills/testing-guide",
+ "raw_url": "https://raw.githubusercontent.com/rolandzwaga/krate-audio/main/.claude/skills/testing-guide/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

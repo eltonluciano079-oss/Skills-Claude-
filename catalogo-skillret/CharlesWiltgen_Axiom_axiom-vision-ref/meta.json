@@ -1,0 +1,15 @@
+{
+ "id": "2ada86a8-b354-45c2-9608-6027954ede98",
+ "name": "axiom-vision-ref",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-vision-ref",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-vision-ref",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-vision-ref/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "mobile"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f949db13-8733-41fd-83c1-8fdc51f790dd",
+ "name": "first-order-odes",
+ "namespace": "@parcadei/Continuous-Claude-v3/first-order-odes",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/odes-pdes/first-order-odes",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/odes-pdes/first-order-odes/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

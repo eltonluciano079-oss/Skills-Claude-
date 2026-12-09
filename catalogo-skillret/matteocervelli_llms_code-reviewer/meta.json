@@ -1,0 +1,15 @@
+{
+ "id": "2f489a9f-8f57-4fe9-9c8f-f29a443ff92f",
+ "name": "code-reviewer",
+ "namespace": "@matteocervelli/llms/code-reviewer",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

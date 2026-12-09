@@ -1,0 +1,15 @@
+{
+ "id": "d50193e8-a47c-4938-8142-c126bfe86a73",
+ "name": "typo3-docs",
+ "namespace": "@majiayu000/claude-skill-registry/typo3-docs",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/typo3-docs",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/typo3-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

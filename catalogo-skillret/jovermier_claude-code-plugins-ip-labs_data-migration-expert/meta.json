@@ -1,0 +1,15 @@
+{
+ "id": "1329f412-783a-4ebb-8cb9-bb32eec3a1e4",
+ "name": "data-migration-expert",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/data-migration-expert",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/agents/review/data-migration-expert",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/agents/review/data-migration-expert/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

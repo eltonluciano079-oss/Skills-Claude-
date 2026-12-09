@@ -1,0 +1,15 @@
+{
+ "id": "066c3fcc-4a7e-4b66-907c-b931ccc00baa",
+ "name": "search-copilot-chats",
+ "namespace": "@Arithmomaniac/copilot-session-tools/search-copilot-chats",
+ "author": "Arithmomaniac",
+ "license": "mit",
+ "repo": "Arithmomaniac/copilot-session-tools",
+ "source_url": "https://github.com/Arithmomaniac/copilot-session-tools/tree/main/.claude/skills/search-copilot-chats",
+ "raw_url": "https://raw.githubusercontent.com/Arithmomaniac/copilot-session-tools/main/.claude/skills/search-copilot-chats/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

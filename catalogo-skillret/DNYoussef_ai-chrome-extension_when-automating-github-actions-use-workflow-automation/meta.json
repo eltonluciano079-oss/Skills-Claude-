@@ -1,0 +1,15 @@
+{
+ "id": "d7c42f2a-dfe2-410b-9f28-0e51968e1975",
+ "name": "when-automating-github-actions-use-workflow-automation",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-automating-github-actions-use-workflow-automation",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/github-integration/when-automating-github-actions-use-workflow-automation",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/github-integration/when-automating-github-actions-use-workflow-automation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ee20b11-1b93-45dc-bf82-529e189810ce",
+ "name": "Global Documentation",
+ "namespace": "@jaypaulb/CanvusAPI-LLMDemo/global-documentation",
+ "author": "jaypaulb",
+ "license": "mit",
+ "repo": "jaypaulb/CanvusAPI-LLMDemo",
+ "source_url": "https://github.com/jaypaulb/CanvusAPI-LLMDemo/tree/main/.claude/skills/global-documentation",
+ "raw_url": "https://raw.githubusercontent.com/jaypaulb/CanvusAPI-LLMDemo/main/.claude/skills/global-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

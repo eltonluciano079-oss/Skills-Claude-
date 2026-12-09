@@ -1,0 +1,15 @@
+{
+ "id": "c3944fd9-0f77-47b7-8f96-7c846b1694a4",
+ "name": "SDLC Develop",
+ "namespace": "@joaquimscosta/arkhe-claude-plugins/sdlc-develop",
+ "author": "joaquimscosta",
+ "license": "mit",
+ "repo": "joaquimscosta/arkhe-claude-plugins",
+ "source_url": "https://github.com/joaquimscosta/arkhe-claude-plugins/tree/main/plugins/core/skills/sdlc-develop",
+ "raw_url": "https://raw.githubusercontent.com/joaquimscosta/arkhe-claude-plugins/main/plugins/core/skills/sdlc-develop/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

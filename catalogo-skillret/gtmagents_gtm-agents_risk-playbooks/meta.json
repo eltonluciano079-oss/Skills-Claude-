@@ -1,0 +1,15 @@
+{
+ "id": "33200512-bac7-42d0-b12a-d7cb0cc9026c",
+ "name": "risk-playbooks",
+ "namespace": "@gtmagents/gtm-agents/risk-playbooks",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/product-launch-orchestration/skills/risk-playbooks",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/product-launch-orchestration/skills/risk-playbooks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

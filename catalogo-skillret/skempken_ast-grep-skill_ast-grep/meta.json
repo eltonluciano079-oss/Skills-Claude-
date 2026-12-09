@@ -1,0 +1,15 @@
+{
+ "id": "12faef97-efcb-4838-af07-d622d80ce7ba",
+ "name": "ast-grep",
+ "namespace": "@skempken/ast-grep-skill/ast-grep",
+ "author": "skempken",
+ "license": "mit",
+ "repo": "skempken/ast-grep-skill",
+ "source_url": "https://github.com/skempken/ast-grep-skill/tree/main/.claude/skills/ast-grep",
+ "raw_url": "https://raw.githubusercontent.com/skempken/ast-grep-skill/main/.claude/skills/ast-grep/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

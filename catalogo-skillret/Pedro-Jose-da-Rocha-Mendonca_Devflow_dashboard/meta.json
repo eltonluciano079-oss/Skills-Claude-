@@ -1,0 +1,15 @@
+{
+ "id": "69c15a42-74df-4d75-888b-1517f6806aa6",
+ "name": "dashboard",
+ "namespace": "@Pedro-Jose-da-Rocha-Mendonca/Devflow/dashboard",
+ "author": "Pedro-Jose-da-Rocha-Mendonca",
+ "license": "mit",
+ "repo": "Pedro-Jose-da-Rocha-Mendonca/Devflow",
+ "source_url": "https://github.com/Pedro-Jose-da-Rocha-Mendonca/Devflow/tree/main/.claude/skills/dashboard",
+ "raw_url": "https://raw.githubusercontent.com/Pedro-Jose-da-Rocha-Mendonca/Devflow/main/.claude/skills/dashboard/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

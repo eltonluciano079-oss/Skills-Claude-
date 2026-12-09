@@ -1,0 +1,15 @@
+{
+ "id": "21907e9d-fbf7-4fdf-bbc0-8fc11747b56b",
+ "name": "open-source-maintainer",
+ "namespace": "@numman-ali/n-skills/open-source-maintainer",
+ "author": "numman-ali",
+ "license": "apache-2.0",
+ "repo": "numman-ali/n-skills",
+ "source_url": "https://github.com/numman-ali/n-skills/tree/main/skills/workflow/open-source-maintainer/skills/open-source-maintainer",
+ "raw_url": "https://raw.githubusercontent.com/numman-ali/n-skills/main/skills/workflow/open-source-maintainer/skills/open-source-maintainer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

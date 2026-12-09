@@ -1,0 +1,15 @@
+{
+ "id": "4e8e8a0c-974f-44b2-838a-35cc99756a85",
+ "name": "research-voids",
+ "namespace": "@southgateai/theunfinishablemap/research-voids",
+ "author": "southgateai",
+ "license": "mit",
+ "repo": "southgateai/theunfinishablemap",
+ "source_url": "https://github.com/southgateai/theunfinishablemap/tree/main/.claude/skills/research-voids",
+ "raw_url": "https://raw.githubusercontent.com/southgateai/theunfinishablemap/main/.claude/skills/research-voids/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

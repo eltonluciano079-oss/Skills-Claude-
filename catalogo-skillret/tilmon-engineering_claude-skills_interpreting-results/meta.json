@@ -1,0 +1,15 @@
+{
+ "id": "4ffe234f-0f41-44a8-ae50-40b97c456e34",
+ "name": "interpreting-results",
+ "namespace": "@tilmon-engineering/claude-skills/interpreting-results",
+ "author": "tilmon-engineering",
+ "license": "mit",
+ "repo": "tilmon-engineering/claude-skills",
+ "source_url": "https://github.com/tilmon-engineering/claude-skills/tree/main/plugins/datapeeker/skills/interpreting-results",
+ "raw_url": "https://raw.githubusercontent.com/tilmon-engineering/claude-skills/main/plugins/datapeeker/skills/interpreting-results/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

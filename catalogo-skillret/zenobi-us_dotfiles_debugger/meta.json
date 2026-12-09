@@ -1,0 +1,15 @@
+{
+ "id": "f0e0de70-bb02-410b-852c-19066217d164",
+ "name": "debugger",
+ "namespace": "@zenobi-us/dotfiles/debugger",
+ "author": "zenobi-us",
+ "license": "mit",
+ "repo": "zenobi-us/dotfiles",
+ "source_url": "https://github.com/zenobi-us/dotfiles/tree/master/ai/files/skills/experts/quality-security/debugger",
+ "raw_url": "https://raw.githubusercontent.com/zenobi-us/dotfiles/master/ai/files/skills/experts/quality-security/debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

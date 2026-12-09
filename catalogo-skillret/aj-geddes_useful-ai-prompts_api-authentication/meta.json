@@ -1,0 +1,15 @@
+{
+ "id": "09d64ac7-3b60-4344-9772-abeb9cdb4d5b",
+ "name": "api-authentication",
+ "namespace": "@aj-geddes/useful-ai-prompts/api-authentication",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/api-authentication",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/api-authentication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "86ec2577-440f-4df6-9c67-fd0cf14d6962",
+ "name": "e2e-test-plan",
+ "namespace": "@majiayu000/claude-skill-registry/e2e-test-plan",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/e2e-test-plan",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/e2e-test-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "design",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

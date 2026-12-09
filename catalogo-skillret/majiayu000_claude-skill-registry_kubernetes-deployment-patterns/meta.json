@@ -1,0 +1,15 @@
+{
+ "id": "613509aa-16fa-4bbf-9acd-c37a8cf99460",
+ "name": "kubernetes-deployment-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/kubernetes-deployment-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/kubernetes-deployment-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/kubernetes-deployment-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

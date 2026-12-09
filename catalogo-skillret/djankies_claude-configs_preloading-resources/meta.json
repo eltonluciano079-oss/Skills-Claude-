@@ -1,0 +1,15 @@
+{
+ "id": "1ddd8883-dfe5-4f9c-ac8e-357916b85316",
+ "name": "preloading-resources",
+ "namespace": "@djankies/claude-configs/preloading-resources",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/preloading-resources",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/preloading-resources/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

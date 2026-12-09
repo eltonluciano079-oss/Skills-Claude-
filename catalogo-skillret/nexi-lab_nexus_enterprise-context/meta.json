@@ -1,0 +1,15 @@
+{
+ "id": "7c268425-4b99-4031-8d90-90e90be80e48",
+ "name": "herb-enterprise-context",
+ "namespace": "@nexi-lab/nexus/enterprise-context",
+ "author": "nexi-lab",
+ "license": "apache-2.0",
+ "repo": "nexi-lab/nexus",
+ "source_url": "https://github.com/nexi-lab/nexus/tree/main/benchmarks/herb/enterprise-context",
+ "raw_url": "https://raw.githubusercontent.com/nexi-lab/nexus/main/benchmarks/herb/enterprise-context/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ebc8a0f4-b268-462a-bffc-01abc84f88a7",
+ "name": "firecrawl-scraper",
+ "namespace": "@secondsky/claude-skills/firecrawl-scraper",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/firecrawl-scraper/skills/firecrawl-scraper",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/firecrawl-scraper/skills/firecrawl-scraper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

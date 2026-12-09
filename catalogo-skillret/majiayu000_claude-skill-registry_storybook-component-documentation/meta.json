@@ -1,0 +1,15 @@
+{
+ "id": "a99f0b7e-96b7-466f-8dee-6d17377814ef",
+ "name": "storybook-component-documentation",
+ "namespace": "@majiayu000/claude-skill-registry/storybook-component-documentation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/storybook-component-documentation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/storybook-component-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

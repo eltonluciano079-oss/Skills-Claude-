@@ -1,0 +1,15 @@
+{
+ "id": "b4018c97-4998-4207-8682-f1d8c6656f3d",
+ "name": "add-test-coverage",
+ "namespace": "@thoreinstein/opencode-config/add-test-coverage",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/add-test-coverage",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/add-test-coverage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

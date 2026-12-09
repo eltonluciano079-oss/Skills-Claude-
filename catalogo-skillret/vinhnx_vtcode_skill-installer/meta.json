@@ -1,0 +1,15 @@
+{
+ "id": "3d4e8c8f-3ecc-4928-b899-47e0ec46ed02",
+ "name": "skill-installer",
+ "namespace": "@vinhnx/vtcode/skill-installer",
+ "author": "vinhnx",
+ "license": "mit",
+ "repo": "vinhnx/vtcode",
+ "source_url": "https://github.com/vinhnx/vtcode/tree/main/vtcode-core/src/skills/assets/samples/skill-installer",
+ "raw_url": "https://raw.githubusercontent.com/vinhnx/vtcode/main/vtcode-core/src/skills/assets/samples/skill-installer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

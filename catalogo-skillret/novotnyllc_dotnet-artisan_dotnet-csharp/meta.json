@@ -1,0 +1,15 @@
+{
+ "id": "47ac48ad-c5a8-4cc4-b270-1f7b84f03d70",
+ "name": "dotnet-csharp",
+ "namespace": "@novotnyllc/dotnet-artisan/dotnet-csharp",
+ "author": "novotnyllc",
+ "license": "mit",
+ "repo": "novotnyllc/dotnet-artisan",
+ "source_url": "https://github.com/novotnyllc/dotnet-artisan/tree/main/skills/dotnet-csharp",
+ "raw_url": "https://raw.githubusercontent.com/novotnyllc/dotnet-artisan/main/skills/dotnet-csharp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

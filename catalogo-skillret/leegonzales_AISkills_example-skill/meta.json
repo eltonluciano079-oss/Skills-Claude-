@@ -1,0 +1,15 @@
+{
+ "id": "9f740033-c7ea-48cc-aa6e-23b016af1e12",
+ "name": "text-statistics",
+ "namespace": "@leegonzales/AISkills/example-skill",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/SkillTemplate/example-skill",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/SkillTemplate/example-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

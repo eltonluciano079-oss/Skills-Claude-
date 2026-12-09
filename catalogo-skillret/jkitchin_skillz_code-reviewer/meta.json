@@ -1,0 +1,15 @@
+{
+ "id": "6cd9c4d6-a965-44a9-85e0-863ca258622a",
+ "name": "code-reviewer",
+ "namespace": "@jkitchin/skillz/code-reviewer",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/development/code-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/development/code-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

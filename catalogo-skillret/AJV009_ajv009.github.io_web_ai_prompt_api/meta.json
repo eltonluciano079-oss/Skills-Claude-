@@ -1,0 +1,15 @@
+{
+ "id": "ceb32ab2-ca4c-4125-ae1e-ce84b8510c99",
+ "name": "web-ai-prompt-api",
+ "namespace": "@AJV009/ajv009.github.io/web_ai_prompt_api",
+ "author": "AJV009",
+ "license": "mit",
+ "repo": "AJV009/ajv009.github.io",
+ "source_url": "https://github.com/AJV009/ajv009.github.io/tree/main/.claude/skills/web_ai_prompt_api",
+ "raw_url": "https://raw.githubusercontent.com/AJV009/ajv009.github.io/main/.claude/skills/web_ai_prompt_api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

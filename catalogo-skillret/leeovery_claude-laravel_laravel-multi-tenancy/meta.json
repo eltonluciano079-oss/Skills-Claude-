@@ -1,0 +1,15 @@
+{
+ "id": "3f216436-e56a-4708-bd38-314d6748853e",
+ "name": "laravel-multi-tenancy",
+ "namespace": "@leeovery/claude-laravel/laravel-multi-tenancy",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-multi-tenancy",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-multi-tenancy/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "backend_api"
+}

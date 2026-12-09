@@ -1,0 +1,15 @@
+{
+ "id": "beffdbda-66d0-4f36-8271-8ced7f9524d6",
+ "name": "codex-code-review",
+ "namespace": "@iiitong/bootcamp-ai/codex-code-review",
+ "author": "iiitong",
+ "license": "mit",
+ "repo": "iiitong/bootcamp-ai",
+ "source_url": "https://github.com/iiitong/bootcamp-ai/tree/main/.claude/skills/codex-code-review",
+ "raw_url": "https://raw.githubusercontent.com/iiitong/bootcamp-ai/main/.claude/skills/codex-code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

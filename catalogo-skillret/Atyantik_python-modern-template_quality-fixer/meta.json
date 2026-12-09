@@ -1,0 +1,15 @@
+{
+ "id": "22891f6c-2063-4d99-ae2c-1c39880adf64",
+ "name": "quality-fixer",
+ "namespace": "@Atyantik/python-modern-template/quality-fixer",
+ "author": "Atyantik",
+ "license": "mit",
+ "repo": "Atyantik/python-modern-template",
+ "source_url": "https://github.com/Atyantik/python-modern-template/tree/main/.claude/skills/quality-fixer",
+ "raw_url": "https://raw.githubusercontent.com/Atyantik/python-modern-template/main/.claude/skills/quality-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

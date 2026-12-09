@@ -1,0 +1,15 @@
+{
+ "id": "2ce59feb-f189-4cd8-86a6-203e63fe729b",
+ "name": "content-optimizer",
+ "namespace": "@MadAppGang/claude-code/content-optimizer",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/seo/skills/content-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/seo/skills/content-optimizer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

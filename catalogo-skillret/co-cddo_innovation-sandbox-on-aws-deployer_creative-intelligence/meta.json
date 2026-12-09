@@ -1,0 +1,15 @@
+{
+ "id": "c8648457-21d1-4fde-ba3e-27dcfb1efe6c",
+ "name": "Creative Intelligence",
+ "namespace": "@co-cddo/innovation-sandbox-on-aws-deployer/creative-intelligence",
+ "author": "co-cddo",
+ "license": "mit",
+ "repo": "co-cddo/innovation-sandbox-on-aws-deployer",
+ "source_url": "https://github.com/co-cddo/innovation-sandbox-on-aws-deployer/tree/main/.claude/skills/bmad/cis/creative-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/co-cddo/innovation-sandbox-on-aws-deployer/main/.claude/skills/bmad/cis/creative-intelligence/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

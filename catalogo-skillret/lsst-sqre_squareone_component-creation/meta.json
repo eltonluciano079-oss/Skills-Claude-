@@ -1,0 +1,15 @@
+{
+ "id": "74592c91-f3c2-4c3f-b426-f1fcbb563747",
+ "name": "component-creation",
+ "namespace": "@lsst-sqre/squareone/component-creation",
+ "author": "lsst-sqre",
+ "license": "mit",
+ "repo": "lsst-sqre/squareone",
+ "source_url": "https://github.com/lsst-sqre/squareone/tree/main/.claude/skills/component-creation",
+ "raw_url": "https://raw.githubusercontent.com/lsst-sqre/squareone/main/.claude/skills/component-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

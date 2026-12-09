@@ -1,0 +1,15 @@
+{
+ "id": "b2b32ab7-7ad1-4a0a-a55e-1f5f66861a3e",
+ "name": "Dependency Updater",
+ "namespace": "@alienfast/claude/dependency-updater",
+ "author": "alienfast",
+ "license": "mit",
+ "repo": "alienfast/claude",
+ "source_url": "https://github.com/alienfast/claude/tree/main/skills/dependency-updater",
+ "raw_url": "https://raw.githubusercontent.com/alienfast/claude/main/skills/dependency-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

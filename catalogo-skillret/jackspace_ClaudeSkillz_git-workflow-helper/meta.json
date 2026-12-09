@@ -1,0 +1,15 @@
+{
+ "id": "d06c6e82-66c8-47f8-82d6-69c57d334336",
+ "name": "git-workflow-helper",
+ "namespace": "@jackspace/ClaudeSkillz/git-workflow-helper",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/git-workflow-helper",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/git-workflow-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "06499776-c5f1-4c17-8738-33cb9fb5c4f9",
+ "name": "python-fastapi-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/python-fastapi-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/python-fastapi-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/python-fastapi-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

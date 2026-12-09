@@ -1,0 +1,15 @@
+{
+ "id": "b6c3cc69-6d26-4a06-925e-77d6d62fc129",
+ "name": "direct-spend-visualizer",
+ "namespace": "@majiayu000/claude-skill-registry/direct-spend-visualizer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/direct-spend-visualizer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/direct-spend-visualizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

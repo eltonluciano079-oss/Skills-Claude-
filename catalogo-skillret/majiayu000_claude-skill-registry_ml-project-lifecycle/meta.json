@@ -1,0 +1,15 @@
+{
+ "id": "01fbd4c5-edad-40e9-a011-b7f8f9307dc0",
+ "name": "ml-project-lifecycle",
+ "namespace": "@majiayu000/claude-skill-registry/ml-project-lifecycle",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ml-project-lifecycle",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ml-project-lifecycle/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "data_ml"
+}

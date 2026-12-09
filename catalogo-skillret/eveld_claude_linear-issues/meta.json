@@ -1,0 +1,15 @@
+{
+ "id": "2a4f56aa-0ed1-48ab-9a4f-39cc106ecadd",
+ "name": "linear-issues",
+ "namespace": "@eveld/claude/linear-issues",
+ "author": "eveld",
+ "license": "mit",
+ "repo": "eveld/claude",
+ "source_url": "https://github.com/eveld/claude/tree/main/skills/linear-issues",
+ "raw_url": "https://raw.githubusercontent.com/eveld/claude/main/skills/linear-issues/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "be7b250b-58c4-47da-9f87-f15e1b37ae25",
+ "name": "elicitation-methodology",
+ "namespace": "@melodic-software/claude-code-plugins/elicitation-methodology",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/requirements-elicitation/skills/elicitation-methodology",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/requirements-elicitation/skills/elicitation-methodology/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

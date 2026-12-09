@@ -1,0 +1,15 @@
+{
+ "id": "c0b3d966-5f23-47de-94aa-bdb24293e9c2",
+ "name": "color-palette-extractor",
+ "namespace": "@OneWave-AI/claude-skills/color-palette-extractor",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/color-palette-extractor",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/color-palette-extractor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

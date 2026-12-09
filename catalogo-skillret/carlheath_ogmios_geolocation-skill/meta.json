@@ -1,0 +1,15 @@
+{
+ "id": "fce42bc9-0eb7-407b-b49a-10271f62f932",
+ "name": "geolocation-skill",
+ "namespace": "@carlheath/ogmios/geolocation-skill",
+ "author": "carlheath",
+ "license": "mit",
+ "repo": "carlheath/ogmios",
+ "source_url": "https://github.com/carlheath/ogmios/tree/main/.claude/skills/geolocation-skill",
+ "raw_url": "https://raw.githubusercontent.com/carlheath/ogmios/main/.claude/skills/geolocation-skill/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

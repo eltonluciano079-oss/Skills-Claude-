@@ -1,0 +1,15 @@
+{
+ "id": "4f4e1793-01c7-4e97-acad-51272413b63a",
+ "name": "statistical-analysis",
+ "namespace": "@x-cmd/skill/statistical-analysis",
+ "author": "x-cmd",
+ "license": "apache-2.0",
+ "repo": "x-cmd/skill",
+ "source_url": "https://github.com/x-cmd/skill/tree/main/data/k-dense-ai/statistical-analysis",
+ "raw_url": "https://raw.githubusercontent.com/x-cmd/skill/main/data/k-dense-ai/statistical-analysis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

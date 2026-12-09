@@ -1,0 +1,15 @@
+{
+ "id": "4184ae32-06c9-4963-b054-e2fa8910de4d",
+ "name": "transmissions-processor",
+ "namespace": "@danja/transmissions/transmissions-processor",
+ "author": "danja",
+ "license": "mit",
+ "repo": "danja/transmissions",
+ "source_url": "https://github.com/danja/transmissions/tree/main/.claude/skills/transmissions-processor",
+ "raw_url": "https://raw.githubusercontent.com/danja/transmissions/main/.claude/skills/transmissions-processor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

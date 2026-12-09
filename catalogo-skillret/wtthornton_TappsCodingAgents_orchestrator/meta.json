@@ -1,0 +1,15 @@
+{
+ "id": "96890105-1845-477a-9af3-943c13690eb3",
+ "name": "orchestrator",
+ "namespace": "@wtthornton/TappsCodingAgents/orchestrator",
+ "author": "wtthornton",
+ "license": "mit",
+ "repo": "wtthornton/TappsCodingAgents",
+ "source_url": "https://github.com/wtthornton/TappsCodingAgents/tree/main/.claude/skills/orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/wtthornton/TappsCodingAgents/main/.claude/skills/orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

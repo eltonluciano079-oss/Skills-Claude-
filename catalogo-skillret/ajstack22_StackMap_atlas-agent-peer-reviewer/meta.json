@@ -1,0 +1,15 @@
+{
+ "id": "9191ece1-2dae-46c0-9b8c-bcf9a766beb3",
+ "name": "atlas-agent-peer-reviewer",
+ "namespace": "@ajstack22/StackMap/atlas-agent-peer-reviewer",
+ "author": "ajstack22",
+ "license": "mit",
+ "repo": "ajstack22/StackMap",
+ "source_url": "https://github.com/ajstack22/StackMap/tree/main/atlas-skills/atlas-agent-peer-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/ajstack22/StackMap/main/atlas-skills/atlas-agent-peer-reviewer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

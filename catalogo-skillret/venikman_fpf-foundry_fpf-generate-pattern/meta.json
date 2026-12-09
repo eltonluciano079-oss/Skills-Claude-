@@ -1,0 +1,15 @@
+{
+ "id": "a9a1d0fa-2896-46c1-9c9b-0e7b0137fd31",
+ "name": "fpf-generate-pattern",
+ "namespace": "@venikman/fpf-foundry/fpf-generate-pattern",
+ "author": "venikman",
+ "license": "mit",
+ "repo": "venikman/fpf-foundry",
+ "source_url": "https://github.com/venikman/fpf-foundry/tree/main/design/skills/tools/fpf-generate-pattern",
+ "raw_url": "https://raw.githubusercontent.com/venikman/fpf-foundry/main/design/skills/tools/fpf-generate-pattern/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

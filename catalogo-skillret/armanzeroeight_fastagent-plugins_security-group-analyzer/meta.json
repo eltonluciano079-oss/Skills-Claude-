@@ -1,0 +1,15 @@
+{
+ "id": "85e77c15-fe4b-45f7-811a-f3c3fb77c6bd",
+ "name": "security-group-analyzer",
+ "namespace": "@armanzeroeight/fastagent-plugins/security-group-analyzer",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/aws-toolkit/skills/security-group-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/aws-toolkit/skills/security-group-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

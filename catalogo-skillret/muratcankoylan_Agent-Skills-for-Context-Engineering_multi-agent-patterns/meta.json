@@ -1,0 +1,15 @@
+{
+ "id": "68b0f604-5ae2-4532-bf03-02f8a858cf12",
+ "name": "multi-agent-patterns",
+ "namespace": "@muratcankoylan/Agent-Skills-for-Context-Engineering/multi-agent-patterns",
+ "author": "muratcankoylan",
+ "license": "mit",
+ "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+ "source_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/multi-agent-patterns",
+ "raw_url": "https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/multi-agent-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

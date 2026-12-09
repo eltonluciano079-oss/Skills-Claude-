@@ -1,0 +1,15 @@
+{
+ "id": "56f07790-8978-493e-bba7-e3696f45604f",
+ "name": "mcp-code-execution",
+ "namespace": "@athola/claude-night-market/mcp-code-execution",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/conserve/skills/mcp-code-execution",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/conserve/skills/mcp-code-execution/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

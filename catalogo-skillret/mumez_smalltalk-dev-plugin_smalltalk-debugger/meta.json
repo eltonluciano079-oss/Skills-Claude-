@@ -1,0 +1,15 @@
+{
+ "id": "760db3a8-adce-48e4-a888-8ea17677e451",
+ "name": "smalltalk-debugger",
+ "namespace": "@mumez/smalltalk-dev-plugin/smalltalk-debugger",
+ "author": "mumez",
+ "license": "mit",
+ "repo": "mumez/smalltalk-dev-plugin",
+ "source_url": "https://github.com/mumez/smalltalk-dev-plugin/tree/develop/skills/smalltalk-debugger",
+ "raw_url": "https://raw.githubusercontent.com/mumez/smalltalk-dev-plugin/develop/skills/smalltalk-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

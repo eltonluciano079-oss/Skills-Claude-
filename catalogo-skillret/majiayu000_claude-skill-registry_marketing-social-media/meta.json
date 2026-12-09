@@ -1,0 +1,15 @@
+{
+ "id": "0839ff09-6f62-46db-8d98-fc53ccf2f937",
+ "name": "marketing-social-media",
+ "namespace": "@majiayu000/claude-skill-registry/marketing-social-media",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/marketing-social-media",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/marketing-social-media/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f155aa6c-2472-4a96-9ea8-55e72bab90dd",
+ "name": "mermaid",
+ "namespace": "@rp1-run/rp1/mermaid",
+ "author": "rp1-run",
+ "license": "apache-2.0",
+ "repo": "rp1-run/rp1",
+ "source_url": "https://github.com/rp1-run/rp1/tree/main/plugins/base/skills/mermaid",
+ "raw_url": "https://raw.githubusercontent.com/rp1-run/rp1/main/plugins/base/skills/mermaid/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

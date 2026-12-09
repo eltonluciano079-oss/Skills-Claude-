@@ -1,0 +1,15 @@
+{
+ "id": "8ae6f80a-40b4-4437-b812-0064d5a3b1a3",
+ "name": "token-cost-tracking",
+ "namespace": "@nexus-labs-automation/agent-observability/token-cost-tracking",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/token-cost-tracking",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/token-cost-tracking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

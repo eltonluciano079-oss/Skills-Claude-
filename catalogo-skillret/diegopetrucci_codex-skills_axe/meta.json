@@ -1,0 +1,15 @@
+{
+ "id": "40550edc-50ac-42a0-86c3-380b4268324d",
+ "name": "axe",
+ "namespace": "@diegopetrucci/codex-skills/axe",
+ "author": "diegopetrucci",
+ "license": "mit",
+ "repo": "diegopetrucci/codex-skills",
+ "source_url": "https://github.com/diegopetrucci/codex-skills/tree/main/.codex/skills/axe",
+ "raw_url": "https://raw.githubusercontent.com/diegopetrucci/codex-skills/main/.codex/skills/axe/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

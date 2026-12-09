@@ -1,0 +1,15 @@
+{
+ "id": "13c27f8c-edae-4b44-82a1-3682f8caa1a8",
+ "name": "content-workflow",
+ "namespace": "@melodic-software/claude-code-plugins/content-workflow",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/content-management-system/skills/content-workflow",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/content-management-system/skills/content-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

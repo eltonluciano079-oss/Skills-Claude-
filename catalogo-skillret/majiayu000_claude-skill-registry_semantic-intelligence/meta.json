@@ -1,0 +1,15 @@
+{
+ "id": "6d42759a-0a00-4720-b47e-fc92b6529272",
+ "name": "semantic-intelligence",
+ "namespace": "@majiayu000/claude-skill-registry/semantic-intelligence",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/semantic-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/semantic-intelligence/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

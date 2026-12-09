@@ -1,0 +1,15 @@
+{
+ "id": "fb0a53d2-e6e5-4bbe-b735-5a5c2e14071c",
+ "name": "trust-certificate-authentication",
+ "namespace": "@co-labs-co/context-harness-skills/trust-certificate-authentication",
+ "author": "co-labs-co",
+ "license": "mit",
+ "repo": "co-labs-co/context-harness-skills",
+ "source_url": "https://github.com/co-labs-co/context-harness-skills/tree/main/skill/trust-certificate-authentication",
+ "raw_url": "https://raw.githubusercontent.com/co-labs-co/context-harness-skills/main/skill/trust-certificate-authentication/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "mobile"
+}

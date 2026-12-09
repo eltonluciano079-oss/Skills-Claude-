@@ -1,0 +1,15 @@
+{
+ "id": "14acc3c5-5b20-4a05-a2d1-cf29b83cf488",
+ "name": "coinbase-trading",
+ "namespace": "@visusnet/coinbase-mcp-server/coinbase-trading",
+ "author": "visusnet",
+ "license": "mit",
+ "repo": "visusnet/coinbase-mcp-server",
+ "source_url": "https://github.com/visusnet/coinbase-mcp-server/tree/main/.claude/skills/coinbase-trading",
+ "raw_url": "https://raw.githubusercontent.com/visusnet/coinbase-mcp-server/main/.claude/skills/coinbase-trading/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

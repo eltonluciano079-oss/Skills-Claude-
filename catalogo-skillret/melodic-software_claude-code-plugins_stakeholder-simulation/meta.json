@@ -1,0 +1,15 @@
+{
+ "id": "7ccdc443-f739-4bb2-94ee-70cf524ba474",
+ "name": "stakeholder-simulation",
+ "namespace": "@melodic-software/claude-code-plugins/stakeholder-simulation",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/requirements-elicitation/skills/stakeholder-simulation",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/requirements-elicitation/skills/stakeholder-simulation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

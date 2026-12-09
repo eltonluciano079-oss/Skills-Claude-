@@ -1,0 +1,15 @@
+{
+ "id": "972adcf1-130f-478f-9674-d97664e88a8a",
+ "name": "architecture-auditor",
+ "namespace": "@marcioaltoe/claude-craftkit/architecture-auditor",
+ "author": "marcioaltoe",
+ "license": "mit",
+ "repo": "marcioaltoe/claude-craftkit",
+ "source_url": "https://github.com/marcioaltoe/claude-craftkit/tree/main/plugins/architecture-design/skills/architecture-auditor",
+ "raw_url": "https://raw.githubusercontent.com/marcioaltoe/claude-craftkit/main/plugins/architecture-design/skills/architecture-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

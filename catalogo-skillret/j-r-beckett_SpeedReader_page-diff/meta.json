@@ -1,0 +1,15 @@
+{
+ "id": "5322c053-7a26-4986-8a59-847d22a6a4b2",
+ "name": "page-diff",
+ "namespace": "@j-r-beckett/SpeedReader/page-diff",
+ "author": "j-r-beckett",
+ "license": "apache-2.0",
+ "repo": "j-r-beckett/SpeedReader",
+ "source_url": "https://github.com/j-r-beckett/SpeedReader/tree/main/.claude/skills/page-diff",
+ "raw_url": "https://raw.githubusercontent.com/j-r-beckett/SpeedReader/main/.claude/skills/page-diff/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fbf21c1d-96b0-475d-8d21-862ff3b81173",
+ "name": "docgen",
+ "namespace": "@majiayu000/claude-skill-registry/docgen",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/docgen",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/docgen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

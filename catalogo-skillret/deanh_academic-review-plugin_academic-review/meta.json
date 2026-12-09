@@ -1,0 +1,15 @@
+{
+ "id": "7923526e-be18-4831-981a-aaf37a6d663d",
+ "name": "academic-review",
+ "namespace": "@deanh/academic-review-plugin/academic-review",
+ "author": "deanh",
+ "license": "mit",
+ "repo": "deanh/academic-review-plugin",
+ "source_url": "https://github.com/deanh/academic-review-plugin/tree/main/.claude/skills/academic-review",
+ "raw_url": "https://raw.githubusercontent.com/deanh/academic-review-plugin/main/.claude/skills/academic-review/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

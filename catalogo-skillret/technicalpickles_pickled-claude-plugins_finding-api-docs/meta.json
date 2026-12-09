@@ -1,0 +1,15 @@
+{
+ "id": "fd66d49d-dc50-40e7-8886-2910687db7fe",
+ "name": "api-documentation-discovery",
+ "namespace": "@technicalpickles/pickled-claude-plugins/finding-api-docs",
+ "author": "technicalpickles",
+ "license": "mit",
+ "repo": "technicalpickles/pickled-claude-plugins",
+ "source_url": "https://github.com/technicalpickles/pickled-claude-plugins/tree/main/plugins/dev-tools/skills/finding-api-docs",
+ "raw_url": "https://raw.githubusercontent.com/technicalpickles/pickled-claude-plugins/main/plugins/dev-tools/skills/finding-api-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

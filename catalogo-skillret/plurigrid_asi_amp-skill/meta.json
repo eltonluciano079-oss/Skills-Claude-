@@ -1,0 +1,15 @@
+{
+ "id": "ef3d6ec9-17ef-4f1a-b3c6-637bdf44b9af",
+ "name": "amp-skill",
+ "namespace": "@plurigrid/asi/amp-skill",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/amp-skill",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/amp-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

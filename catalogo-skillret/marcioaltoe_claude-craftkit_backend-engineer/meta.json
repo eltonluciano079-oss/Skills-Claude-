@@ -1,0 +1,15 @@
+{
+ "id": "f272a063-e602-4e37-880e-f88cb2a41b94",
+ "name": "backend-engineer",
+ "namespace": "@marcioaltoe/claude-craftkit/backend-engineer",
+ "author": "marcioaltoe",
+ "license": "mit",
+ "repo": "marcioaltoe/claude-craftkit",
+ "source_url": "https://github.com/marcioaltoe/claude-craftkit/tree/main/plugins/architecture-design/skills/backend-engineer",
+ "raw_url": "https://raw.githubusercontent.com/marcioaltoe/claude-craftkit/main/plugins/architecture-design/skills/backend-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

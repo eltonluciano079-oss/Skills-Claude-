@@ -1,0 +1,15 @@
+{
+ "id": "79c8eaca-599a-4fdc-8bbc-f0378dbbb4c6",
+ "name": "sragent",
+ "namespace": "@ArcInstitute/SRAgent/claude-skill",
+ "author": "ArcInstitute",
+ "license": "mit",
+ "repo": "ArcInstitute/SRAgent",
+ "source_url": "https://github.com/ArcInstitute/SRAgent/tree/main/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/ArcInstitute/SRAgent/main/claude-skill/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

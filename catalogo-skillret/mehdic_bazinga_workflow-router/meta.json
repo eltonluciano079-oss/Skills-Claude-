@@ -1,0 +1,15 @@
+{
+ "id": "14270fa4-67a9-45a2-8362-e90858ffd85f",
+ "name": "workflow-router",
+ "namespace": "@mehdic/bazinga/workflow-router",
+ "author": "mehdic",
+ "license": "mit",
+ "repo": "mehdic/bazinga",
+ "source_url": "https://github.com/mehdic/bazinga/tree/main/.claude/skills/workflow-router",
+ "raw_url": "https://raw.githubusercontent.com/mehdic/bazinga/main/.claude/skills/workflow-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

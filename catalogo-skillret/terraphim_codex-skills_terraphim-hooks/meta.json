@@ -1,0 +1,15 @@
+{
+ "id": "c19b8473-86d9-4b2e-96b1-a715a683c5b6",
+ "name": "terraphim-hooks",
+ "namespace": "@terraphim/codex-skills/terraphim-hooks",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/codex-skills",
+ "source_url": "https://github.com/terraphim/codex-skills/tree/main/skills/terraphim-hooks",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/codex-skills/main/skills/terraphim-hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

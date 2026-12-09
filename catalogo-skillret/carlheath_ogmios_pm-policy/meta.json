@@ -1,0 +1,15 @@
+{
+ "id": "82a7103f-0d83-4894-b486-24ce93a1da83",
+ "name": "pm-policy",
+ "namespace": "@carlheath/ogmios/pm-policy",
+ "author": "carlheath",
+ "license": "mit",
+ "repo": "carlheath/ogmios",
+ "source_url": "https://github.com/carlheath/ogmios/tree/main/.claude/skills/pm-policy",
+ "raw_url": "https://raw.githubusercontent.com/carlheath/ogmios/main/.claude/skills/pm-policy/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "463cf40e-1d23-45b9-b4b7-4d4f2cbf5683",
+ "name": "creating-mcp-servers",
+ "namespace": "@oaustegard/claude-skills/creating-mcp-servers",
+ "author": "oaustegard",
+ "license": "mit",
+ "repo": "oaustegard/claude-skills",
+ "source_url": "https://github.com/oaustegard/claude-skills/tree/main/creating-mcp-servers",
+ "raw_url": "https://raw.githubusercontent.com/oaustegard/claude-skills/main/creating-mcp-servers/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

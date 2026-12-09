@@ -1,0 +1,15 @@
+{
+ "id": "00c0d4ff-fd45-42ec-919d-01a89c8b7f79",
+ "name": "local-skills-mcp-usage",
+ "namespace": "@moscaverd/local-skills-mcp/local-skills-mcp-usage",
+ "author": "moscaverd",
+ "license": "mit",
+ "repo": "moscaverd/local-skills-mcp",
+ "source_url": "https://github.com/moscaverd/local-skills-mcp/tree/main/skills/local-skills-mcp-usage",
+ "raw_url": "https://raw.githubusercontent.com/moscaverd/local-skills-mcp/main/skills/local-skills-mcp-usage/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f3bc7a7e-1c2e-4d9f-9ed2-a57f5d4df3ff",
+ "name": "test-data-generator",
+ "namespace": "@armanzeroeight/fastagent-plugins/test-data-generator",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/testing-toolkit/skills/test-data-generator",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/testing-toolkit/skills/test-data-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

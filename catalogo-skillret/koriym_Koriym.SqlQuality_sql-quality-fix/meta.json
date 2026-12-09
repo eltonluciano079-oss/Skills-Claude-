@@ -1,0 +1,15 @@
+{
+ "id": "712c8a0d-db89-4914-b0b7-4ca8dd6b157a",
+ "name": "sql-quality-fix",
+ "namespace": "@koriym/Koriym.SqlQuality/sql-quality-fix",
+ "author": "koriym",
+ "license": "mit",
+ "repo": "koriym/Koriym.SqlQuality",
+ "source_url": "https://github.com/koriym/Koriym.SqlQuality/tree/1.x/skills/sql-quality-fix",
+ "raw_url": "https://raw.githubusercontent.com/koriym/Koriym.SqlQuality/1.x/skills/sql-quality-fix/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "debug",
+ "primary_object": "database",
+ "domain": "database"
+}

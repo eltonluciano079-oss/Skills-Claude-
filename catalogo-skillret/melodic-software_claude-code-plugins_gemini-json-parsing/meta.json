@@ -1,0 +1,15 @@
+{
+ "id": "35c59ed5-6ef4-4847-9e78-6cac0f7b5b92",
+ "name": "gemini-json-parsing",
+ "namespace": "@melodic-software/claude-code-plugins/gemini-json-parsing",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/google-ecosystem/skills/gemini-json-parsing",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/google-ecosystem/skills/gemini-json-parsing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

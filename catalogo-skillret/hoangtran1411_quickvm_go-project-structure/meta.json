@@ -1,0 +1,15 @@
+{
+ "id": "376eea16-5027-4924-a0ab-2f5ff59b7e64",
+ "name": "Go Project Structure",
+ "namespace": "@hoangtran1411/quickvm/go-project-structure",
+ "author": "hoangtran1411",
+ "license": "mit",
+ "repo": "hoangtran1411/quickvm",
+ "source_url": "https://github.com/hoangtran1411/quickvm/tree/main/.agent/skills/go-project-structure",
+ "raw_url": "https://raw.githubusercontent.com/hoangtran1411/quickvm/main/.agent/skills/go-project-structure/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

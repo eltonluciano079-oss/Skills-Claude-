@@ -1,0 +1,15 @@
+{
+ "id": "ef6887c7-6091-41c6-95ad-8f4622ac4a6f",
+ "name": "orchestrating-swarms",
+ "namespace": "@EveryInc/compound-engineering-plugin/orchestrating-swarms",
+ "author": "EveryInc",
+ "license": "mit",
+ "repo": "EveryInc/compound-engineering-plugin",
+ "source_url": "https://github.com/EveryInc/compound-engineering-plugin/tree/main/plugins/compound-engineering/skills/orchestrating-swarms",
+ "raw_url": "https://raw.githubusercontent.com/EveryInc/compound-engineering-plugin/main/plugins/compound-engineering/skills/orchestrating-swarms/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

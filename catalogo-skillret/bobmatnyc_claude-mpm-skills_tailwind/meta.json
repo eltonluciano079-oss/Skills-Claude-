@@ -1,0 +1,15 @@
+{
+ "id": "9d9ca82c-f048-47d3-abaa-3df8c12f1d53",
+ "name": "tailwind-css",
+ "namespace": "@bobmatnyc/claude-mpm-skills/tailwind",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/ui/styling/tailwind",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/ui/styling/tailwind/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4a20532a-447f-45a8-b3b6-721350a9b93e",
+ "name": "rust-mocking",
+ "namespace": "@gar-ai/mallorn/rust-testing-mocking",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-testing-mocking",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-testing-mocking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

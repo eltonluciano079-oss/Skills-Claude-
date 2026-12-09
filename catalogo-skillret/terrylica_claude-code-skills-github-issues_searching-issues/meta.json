@@ -1,0 +1,15 @@
+{
+ "id": "0a3e382c-d734-486f-b8cc-17900dfe5d2c",
+ "name": "searching-issues",
+ "namespace": "@terrylica/claude-code-skills-github-issues/searching-issues",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/claude-code-skills-github-issues",
+ "source_url": "https://github.com/terrylica/claude-code-skills-github-issues/tree/main/skills/github-issues/searching-issues",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/claude-code-skills-github-issues/main/skills/github-issues/searching-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

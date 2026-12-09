@@ -1,0 +1,15 @@
+{
+ "id": "919a4f14-c4eb-47cd-ab29-b20244f97b6e",
+ "name": "sdd-design",
+ "namespace": "@yi-john-huang/sdd-mcp/sdd-design",
+ "author": "yi-john-huang",
+ "license": "mit",
+ "repo": "yi-john-huang/sdd-mcp",
+ "source_url": "https://github.com/yi-john-huang/sdd-mcp/tree/master/.claude/skills/sdd-design",
+ "raw_url": "https://raw.githubusercontent.com/yi-john-huang/sdd-mcp/master/.claude/skills/sdd-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

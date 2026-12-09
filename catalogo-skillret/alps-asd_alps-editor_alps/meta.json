@@ -1,0 +1,15 @@
+{
+ "id": "b3458b62-6b3e-4cf4-a549-381c642e0b5d",
+ "name": "alps",
+ "namespace": "@alps-asd/alps-editor/alps",
+ "author": "alps-asd",
+ "license": "mit",
+ "repo": "alps-asd/alps-editor",
+ "source_url": "https://github.com/alps-asd/alps-editor/tree/master/.claude/skills/alps",
+ "raw_url": "https://raw.githubusercontent.com/alps-asd/alps-editor/master/.claude/skills/alps/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

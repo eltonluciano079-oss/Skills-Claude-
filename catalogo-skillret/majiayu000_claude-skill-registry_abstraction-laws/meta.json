@@ -1,0 +1,15 @@
+{
+ "id": "b3fccc86-09d8-4df0-84a7-bd8dfb764a27",
+ "name": "abstraction-laws",
+ "namespace": "@majiayu000/claude-skill-registry/abstraction-laws",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/abstraction-laws",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/abstraction-laws/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

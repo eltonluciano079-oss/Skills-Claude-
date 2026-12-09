@@ -1,0 +1,15 @@
+{
+ "id": "d33d51d5-ad4b-41ee-a419-bbb81f3aeccc",
+ "name": "ios-development",
+ "namespace": "@rshankras/claude-code-apple-skills/ios",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/ios",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/ios/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

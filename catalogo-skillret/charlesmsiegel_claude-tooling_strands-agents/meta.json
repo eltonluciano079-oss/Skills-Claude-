@@ -1,0 +1,15 @@
+{
+ "id": "f4242bca-6d41-4315-a742-c5f0337ef21c",
+ "name": "strands-agents",
+ "namespace": "@charlesmsiegel/claude-tooling/strands-agents",
+ "author": "charlesmsiegel",
+ "license": "mit",
+ "repo": "charlesmsiegel/claude-tooling",
+ "source_url": "https://github.com/charlesmsiegel/claude-tooling/tree/main/skills/strands-agents",
+ "raw_url": "https://raw.githubusercontent.com/charlesmsiegel/claude-tooling/main/skills/strands-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

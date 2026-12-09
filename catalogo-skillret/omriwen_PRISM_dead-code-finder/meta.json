@@ -1,0 +1,15 @@
+{
+ "id": "3f5ef49b-2e89-422e-9e35-23653c949d90",
+ "name": "dead-code-finder",
+ "namespace": "@omriwen/PRISM/dead-code-finder",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/dead-code-finder",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/dead-code-finder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "95226d14-4ac6-446c-9000-1a3d62abde33",
+ "name": "ideation",
+ "namespace": "@nicknisi/claude-plugins/ideation",
+ "author": "nicknisi",
+ "license": "mit",
+ "repo": "nicknisi/claude-plugins",
+ "source_url": "https://github.com/nicknisi/claude-plugins/tree/main/plugins/ideation/skills/ideation",
+ "raw_url": "https://raw.githubusercontent.com/nicknisi/claude-plugins/main/plugins/ideation/skills/ideation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

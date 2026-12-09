@@ -1,0 +1,15 @@
+{
+ "id": "70ac0b8b-9b7f-4d99-b217-81b549556870",
+ "name": "codebase-cleanup",
+ "namespace": "@HakAl/team_skills/codebase-cleanup",
+ "author": "HakAl",
+ "license": "mit",
+ "repo": "HakAl/team_skills",
+ "source_url": "https://github.com/HakAl/team_skills/tree/master/codebase-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/HakAl/team_skills/master/codebase-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

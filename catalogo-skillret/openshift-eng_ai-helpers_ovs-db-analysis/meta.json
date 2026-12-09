@@ -1,0 +1,15 @@
+{
+ "id": "1e5103ad-033a-4619-a8b7-84ec695801e4",
+ "name": "OVS Database and Flow Analysis",
+ "namespace": "@openshift-eng/ai-helpers/ovs-db-analysis",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/sosreport/skills/ovs-db-analysis",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/sosreport/skills/ovs-db-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

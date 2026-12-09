@@ -1,0 +1,15 @@
+{
+ "id": "1658a5fe-2144-4286-b7fc-a5f9fc6b4507",
+ "name": "exec-dashboard-blueprint",
+ "namespace": "@gtmagents/gtm-agents/exec-dashboard-blueprint",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/marketing-analytics/skills/exec-dashboard-blueprint",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/marketing-analytics/skills/exec-dashboard-blueprint/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

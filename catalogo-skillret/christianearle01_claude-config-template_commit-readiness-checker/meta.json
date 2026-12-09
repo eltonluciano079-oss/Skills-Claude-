@@ -1,0 +1,15 @@
+{
+ "id": "02b5297b-2b10-4074-a195-68bee25c58c0",
+ "name": "commit-readiness-checker",
+ "namespace": "@christianearle01/claude-config-template/commit-readiness-checker",
+ "author": "christianearle01",
+ "license": "mit",
+ "repo": "christianearle01/claude-config-template",
+ "source_url": "https://github.com/christianearle01/claude-config-template/tree/main/.claude/skills/commit-readiness-checker",
+ "raw_url": "https://raw.githubusercontent.com/christianearle01/claude-config-template/main/.claude/skills/commit-readiness-checker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

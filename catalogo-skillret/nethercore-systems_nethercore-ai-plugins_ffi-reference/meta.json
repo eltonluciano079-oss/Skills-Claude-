@@ -1,0 +1,15 @@
+{
+ "id": "0ac293cf-4d22-4724-8fcd-cde58c51dbb2",
+ "name": "ZX FFI Reference",
+ "namespace": "@nethercore-systems/nethercore-ai-plugins/ffi-reference",
+ "author": "nethercore-systems",
+ "license": "apache-2.0",
+ "repo": "nethercore-systems/nethercore-ai-plugins",
+ "source_url": "https://github.com/nethercore-systems/nethercore-ai-plugins/tree/main/zx/skills/ffi-reference",
+ "raw_url": "https://raw.githubusercontent.com/nethercore-systems/nethercore-ai-plugins/main/zx/skills/ffi-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

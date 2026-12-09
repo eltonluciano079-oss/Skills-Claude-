@@ -1,0 +1,15 @@
+{
+ "id": "cde5d2bd-b621-4a3c-8c27-1872a6b1043a",
+ "name": "honeypot-investigation",
+ "namespace": "@SCStelz/security-investigator/honeypot-investigation",
+ "author": "SCStelz",
+ "license": "mit",
+ "repo": "SCStelz/security-investigator",
+ "source_url": "https://github.com/SCStelz/security-investigator/tree/main/.github/skills/honeypot-investigation",
+ "raw_url": "https://raw.githubusercontent.com/SCStelz/security-investigator/main/.github/skills/honeypot-investigation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

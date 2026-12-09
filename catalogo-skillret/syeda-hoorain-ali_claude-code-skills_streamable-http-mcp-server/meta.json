@@ -1,0 +1,15 @@
+{
+ "id": "a6451727-ae64-4dda-b633-e2c3724909c0",
+ "name": "streamable-http-mcp-server",
+ "namespace": "@syeda-hoorain-ali/claude-code-skills/streamable-http-mcp-server",
+ "author": "syeda-hoorain-ali",
+ "license": "mit",
+ "repo": "syeda-hoorain-ali/claude-code-skills",
+ "source_url": "https://github.com/syeda-hoorain-ali/claude-code-skills/tree/main/openai-agents-mcp-server/skills/streamable-http-mcp-server",
+ "raw_url": "https://raw.githubusercontent.com/syeda-hoorain-ali/claude-code-skills/main/openai-agents-mcp-server/skills/streamable-http-mcp-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

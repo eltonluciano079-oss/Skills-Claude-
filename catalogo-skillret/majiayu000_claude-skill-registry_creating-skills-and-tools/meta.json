@@ -1,0 +1,15 @@
+{
+ "id": "6107c792-5a94-4c58-ac67-bf7c5fc3aa53",
+ "name": "creating-skills-and-tools",
+ "namespace": "@majiayu000/claude-skill-registry/creating-skills-and-tools",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/creating-skills-and-tools",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/creating-skills-and-tools/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

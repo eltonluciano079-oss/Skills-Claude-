@@ -1,0 +1,15 @@
+{
+ "id": "88efe97d-2c17-4340-8a68-d31ff6e2276a",
+ "name": "self-hosted-runner-security-overview",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/self-hosted-runner-security-overview",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/self-hosted-runner-security-overview",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/self-hosted-runner-security-overview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

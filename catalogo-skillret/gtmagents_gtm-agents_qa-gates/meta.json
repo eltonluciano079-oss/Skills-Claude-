@@ -1,0 +1,15 @@
+{
+ "id": "b37fa456-0745-4ae2-abed-1bff3a658b9a",
+ "name": "qa-gates",
+ "namespace": "@gtmagents/gtm-agents/qa-gates",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/email-sequence-orchestration/skills/qa-gates",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/email-sequence-orchestration/skills/qa-gates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "pipeline",
+ "domain": "testing_qa"
+}

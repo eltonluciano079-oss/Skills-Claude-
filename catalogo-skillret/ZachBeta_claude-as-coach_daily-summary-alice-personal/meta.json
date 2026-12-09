@@ -1,0 +1,15 @@
+{
+ "id": "6cf20301-88e4-4977-8da9-171f0fd05920",
+ "name": "daily-summary-alice-personal",
+ "namespace": "@ZachBeta/claude-as-coach/daily-summary-alice-personal",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/examples/alice-the-athlete/skills/daily-summary-alice-personal",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/examples/alice-the-athlete/skills/daily-summary-alice-personal/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e8ed5de3-5159-49fc-8607-69c76bdd2e0a",
+ "name": "book-report",
+ "namespace": "@tswicegood/claude-skills/book-report",
+ "author": "tswicegood",
+ "license": "apache-2.0",
+ "repo": "tswicegood/claude-skills",
+ "source_url": "https://github.com/tswicegood/claude-skills/tree/main/book-report",
+ "raw_url": "https://raw.githubusercontent.com/tswicegood/claude-skills/main/book-report/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

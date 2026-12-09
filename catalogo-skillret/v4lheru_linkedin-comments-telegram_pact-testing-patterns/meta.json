@@ -1,0 +1,15 @@
+{
+ "id": "f26cd611-ce7c-4b06-ac68-91ed30f34100",
+ "name": "pact-testing-patterns",
+ "namespace": "@v4lheru/linkedin-comments-telegram/pact-testing-patterns",
+ "author": "v4lheru",
+ "license": "mit",
+ "repo": "v4lheru/linkedin-comments-telegram",
+ "source_url": "https://github.com/v4lheru/linkedin-comments-telegram/tree/main/.claude/skills/pact-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/v4lheru/linkedin-comments-telegram/main/.claude/skills/pact-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

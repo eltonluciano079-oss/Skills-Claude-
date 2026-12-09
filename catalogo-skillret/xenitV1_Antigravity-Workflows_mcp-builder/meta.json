@@ -1,0 +1,15 @@
+{
+ "id": "12374820-64cf-4cdd-8692-060741aa7c2f",
+ "name": "mcp-builder",
+ "namespace": "@xenitV1/Antigravity-Workflows/mcp-builder",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/mcp-builder",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/mcp-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

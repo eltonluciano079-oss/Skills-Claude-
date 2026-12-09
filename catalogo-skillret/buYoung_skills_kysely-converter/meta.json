@@ -1,0 +1,15 @@
+{
+ "id": "cf053155-d749-4b02-bfbf-843f3ed25491",
+ "name": "kysely-converter",
+ "namespace": "@buYoung/skills/kysely-converter",
+ "author": "buYoung",
+ "license": "mit",
+ "repo": "buYoung/skills",
+ "source_url": "https://github.com/buYoung/skills/tree/main/skills/kysely-converter",
+ "raw_url": "https://raw.githubusercontent.com/buYoung/skills/main/skills/kysely-converter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "database",
+ "domain": "database"
+}

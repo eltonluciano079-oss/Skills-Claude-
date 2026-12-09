@@ -1,0 +1,15 @@
+{
+ "id": "ea518346-4fbe-4dd2-a761-a54df40a7625",
+ "name": "r2-glacier-migration",
+ "namespace": "@pollinations/pollinations/r2-glacier-migration",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/r2-glacier-migration",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/r2-glacier-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

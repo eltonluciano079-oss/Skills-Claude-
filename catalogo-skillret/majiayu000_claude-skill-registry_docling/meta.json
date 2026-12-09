@@ -1,0 +1,15 @@
+{
+ "id": "8b25c077-7beb-4d2a-9354-baf573354913",
+ "name": "docling",
+ "namespace": "@majiayu000/claude-skill-registry/docling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/docling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/docling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

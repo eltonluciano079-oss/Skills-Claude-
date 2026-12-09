@@ -1,0 +1,15 @@
+{
+ "id": "88559d04-52ba-4a95-a02d-198c6de3a5cb",
+ "name": "roi-benchmark-library",
+ "namespace": "@gtmagents/gtm-agents/roi-benchmark-library",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/marketing-analytics/skills/roi-benchmark-library",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/marketing-analytics/skills/roi-benchmark-library/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

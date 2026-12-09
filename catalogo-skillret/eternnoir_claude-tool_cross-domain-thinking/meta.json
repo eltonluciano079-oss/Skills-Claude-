@@ -1,0 +1,15 @@
+{
+ "id": "5accb427-ea0d-438d-ac17-0e9109a304a4",
+ "name": "cross-domain-thinking",
+ "namespace": "@eternnoir/claude-tool/cross-domain-thinking",
+ "author": "eternnoir",
+ "license": "mit",
+ "repo": "eternnoir/claude-tool",
+ "source_url": "https://github.com/eternnoir/claude-tool/tree/main/akashicrecords/skills/cross-domain-thinking",
+ "raw_url": "https://raw.githubusercontent.com/eternnoir/claude-tool/main/akashicrecords/skills/cross-domain-thinking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

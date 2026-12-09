@@ -1,0 +1,15 @@
+{
+ "id": "5adb67fc-e28f-418a-9c43-fb777f4128d4",
+ "name": "runtime-deployment-admission-control-with-kyverno",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/runtime-deployment-admission-control-with-kyverno",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/enforce/skills/runtime-deployment-admission-control-with-kyverno",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/enforce/skills/runtime-deployment-admission-control-with-kyverno/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

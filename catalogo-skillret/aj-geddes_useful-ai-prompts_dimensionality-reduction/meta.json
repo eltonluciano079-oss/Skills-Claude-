@@ -1,0 +1,15 @@
+{
+ "id": "3a780c2e-99bf-435c-b404-a121209f4a4f",
+ "name": "Dimensionality Reduction",
+ "namespace": "@aj-geddes/useful-ai-prompts/dimensionality-reduction",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/dimensionality-reduction",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/dimensionality-reduction/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

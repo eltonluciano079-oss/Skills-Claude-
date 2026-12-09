@@ -1,0 +1,15 @@
+{
+ "id": "b7f60d71-f915-4f90-8249-81c26f20d7f9",
+ "name": "homeassistant-config",
+ "namespace": "@ESJavadex/claude-homeassistant-plugins/homeassistant-config",
+ "author": "ESJavadex",
+ "license": "mit",
+ "repo": "ESJavadex/claude-homeassistant-plugins",
+ "source_url": "https://github.com/ESJavadex/claude-homeassistant-plugins/tree/main/homeassistant-config/skills/homeassistant-config",
+ "raw_url": "https://raw.githubusercontent.com/ESJavadex/claude-homeassistant-plugins/main/homeassistant-config/skills/homeassistant-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

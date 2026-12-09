@@ -1,0 +1,15 @@
+{
+ "id": "95646709-1b73-4242-90c9-1e3446e33240",
+ "name": "database-assistant",
+ "namespace": "@always-further/claude-extensions/database-assistant",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/database-assistant",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/database-assistant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

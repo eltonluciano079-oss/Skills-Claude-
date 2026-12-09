@@ -1,0 +1,15 @@
+{
+ "id": "b823dd34-3d6d-49bc-9702-b34056c4925f",
+ "name": "angular-architect",
+ "namespace": "@Jeffallan/claude-skills/angular-architect",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/angular-architect",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/angular-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

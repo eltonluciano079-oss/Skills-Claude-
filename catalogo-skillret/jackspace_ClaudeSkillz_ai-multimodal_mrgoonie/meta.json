@@ -1,0 +1,15 @@
+{
+ "id": "b385114a-797d-4d35-97bf-c53cde9144a9",
+ "name": "ai-multimodal",
+ "namespace": "@jackspace/ClaudeSkillz/ai-multimodal_mrgoonie",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/ai-multimodal_mrgoonie",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/ai-multimodal_mrgoonie/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

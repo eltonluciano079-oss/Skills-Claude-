@@ -1,0 +1,15 @@
+{
+ "id": "3deb2496-19a4-4838-acbf-ce00f2f5831b",
+ "name": "infrastructure-monitoring",
+ "namespace": "@aj-geddes/useful-ai-prompts/infrastructure-monitoring",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/infrastructure-monitoring",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/infrastructure-monitoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

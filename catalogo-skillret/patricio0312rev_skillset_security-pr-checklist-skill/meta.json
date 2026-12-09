@@ -1,0 +1,15 @@
+{
+ "id": "fb8cf5d2-7c1c-483e-8c56-0b87956b84f5",
+ "name": "security-pr-checklist-skill",
+ "namespace": "@patricio0312rev/skillset/security-pr-checklist-skill",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skillset",
+ "source_url": "https://github.com/patricio0312rev/skillset/tree/main/templates/security/security-pr-checklist-skill",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skillset/main/templates/security/security-pr-checklist-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

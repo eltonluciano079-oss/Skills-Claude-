@@ -1,0 +1,15 @@
+{
+ "id": "80b4f67d-c352-4cc9-ae4d-d7b58067f8e4",
+ "name": "feature-forge",
+ "namespace": "@Jeffallan/claude-skills/feature-forge",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/feature-forge",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/feature-forge/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

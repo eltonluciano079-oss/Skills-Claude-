@@ -1,0 +1,15 @@
+{
+ "id": "b958e125-0423-489c-bee1-b99c5340ca0a",
+ "name": "weaviate-data-ingestion",
+ "namespace": "@saskinosie/weaviate-claude-skills/weaviate-data-ingestion",
+ "author": "saskinosie",
+ "license": "mit",
+ "repo": "saskinosie/weaviate-claude-skills",
+ "source_url": "https://github.com/saskinosie/weaviate-claude-skills/tree/main/weaviate-data-ingestion",
+ "raw_url": "https://raw.githubusercontent.com/saskinosie/weaviate-claude-skills/main/weaviate-data-ingestion/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

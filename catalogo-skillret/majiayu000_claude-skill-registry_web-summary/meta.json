@@ -1,0 +1,15 @@
+{
+ "id": "4f0ff2f6-39de-4d7f-93dd-3dbd1d21c053",
+ "name": "web-summary",
+ "namespace": "@majiayu000/claude-skill-registry/web-summary",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/web-summary",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/web-summary/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

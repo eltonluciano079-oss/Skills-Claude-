@@ -1,0 +1,15 @@
+{
+ "id": "a1729285-073e-4767-a45b-1cff867c8483",
+ "name": "source-coding",
+ "namespace": "@parcadei/Continuous-Claude-v3/source-coding",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/information-theory/source-coding",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/information-theory/source-coding/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

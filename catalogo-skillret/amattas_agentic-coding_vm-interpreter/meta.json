@@ -1,0 +1,15 @@
+{
+ "id": "66401c53-7985-4f64-b8f1-a652306f3da1",
+ "name": "vm-interpreter",
+ "namespace": "@amattas/agentic-coding/vm-interpreter",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/vm-interpreter",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/vm-interpreter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

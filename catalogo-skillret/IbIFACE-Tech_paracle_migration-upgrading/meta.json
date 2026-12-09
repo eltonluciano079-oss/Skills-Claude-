@@ -1,0 +1,15 @@
+{
+ "id": "9d9bef86-a8d2-410f-a23f-6f7b9e84b32e",
+ "name": "migration-upgrading",
+ "namespace": "@IbIFACE-Tech/paracle/migration-upgrading",
+ "author": "IbIFACE-Tech",
+ "license": "apache-2.0",
+ "repo": "IbIFACE-Tech/paracle",
+ "source_url": "https://github.com/IbIFACE-Tech/paracle/tree/main/.claude/skills/migration-upgrading",
+ "raw_url": "https://raw.githubusercontent.com/IbIFACE-Tech/paracle/main/.claude/skills/migration-upgrading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

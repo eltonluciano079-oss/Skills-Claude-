@@ -1,0 +1,15 @@
+{
+ "id": "a251ba6d-5e54-4de3-ab23-9bea152068cf",
+ "name": "PR Title and Description Generator",
+ "namespace": "@alienfast/claude/pr-update",
+ "author": "alienfast",
+ "license": "mit",
+ "repo": "alienfast/claude",
+ "source_url": "https://github.com/alienfast/claude/tree/main/skills/pr-update",
+ "raw_url": "https://raw.githubusercontent.com/alienfast/claude/main/skills/pr-update/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0c5ec36d-f43c-4734-8cc2-98e6214f3783",
+ "name": "prism-syntax",
+ "namespace": "@mcclowes/vague/prism-syntax",
+ "author": "mcclowes",
+ "license": "mit",
+ "repo": "mcclowes/vague",
+ "source_url": "https://github.com/mcclowes/vague/tree/main/.claude/skills/prism-syntax",
+ "raw_url": "https://raw.githubusercontent.com/mcclowes/vague/main/.claude/skills/prism-syntax/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

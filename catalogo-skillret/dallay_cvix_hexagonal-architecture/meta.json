@@ -1,0 +1,15 @@
+{
+ "id": "ecf1d9b0-371c-4152-b2c8-4c1dc06c7b89",
+ "name": "hexagonal-architecture",
+ "namespace": "@dallay/cvix/hexagonal-architecture",
+ "author": "dallay",
+ "license": "mit",
+ "repo": "dallay/cvix",
+ "source_url": "https://github.com/dallay/cvix/tree/main/.agents/skills/hexagonal-architecture",
+ "raw_url": "https://raw.githubusercontent.com/dallay/cvix/main/.agents/skills/hexagonal-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

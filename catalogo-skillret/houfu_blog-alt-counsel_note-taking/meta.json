@@ -1,0 +1,15 @@
+{
+ "id": "dd3ab950-c82f-47e6-98f3-8590df4eb1c7",
+ "name": "Note Taking",
+ "namespace": "@houfu/blog-alt-counsel/note-taking",
+ "author": "houfu",
+ "license": "mit",
+ "repo": "houfu/blog-alt-counsel",
+ "source_url": "https://github.com/houfu/blog-alt-counsel/tree/main/.claude/skills/note-taking",
+ "raw_url": "https://raw.githubusercontent.com/houfu/blog-alt-counsel/main/.claude/skills/note-taking/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

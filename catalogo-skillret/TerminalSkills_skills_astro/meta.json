@@ -1,0 +1,15 @@
+{
+ "id": "9c445f8a-6b2c-4703-8381-dd9b382257e2",
+ "name": "astro",
+ "namespace": "@TerminalSkills/skills/astro",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/astro",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/astro/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

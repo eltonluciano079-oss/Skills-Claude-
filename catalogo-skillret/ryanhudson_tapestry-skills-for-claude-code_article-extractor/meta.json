@@ -1,0 +1,15 @@
+{
+ "id": "29d10aa4-e599-4762-b5bf-1e07b0c73763",
+ "name": "article-extractor",
+ "namespace": "@ryanhudson/tapestry-skills-for-claude-code/article-extractor",
+ "author": "ryanhudson",
+ "license": "mit",
+ "repo": "ryanhudson/tapestry-skills-for-claude-code",
+ "source_url": "https://github.com/ryanhudson/tapestry-skills-for-claude-code/tree/main/skills/article-extractor",
+ "raw_url": "https://raw.githubusercontent.com/ryanhudson/tapestry-skills-for-claude-code/main/skills/article-extractor/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "backend_api"
+}

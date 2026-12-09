@@ -1,0 +1,15 @@
+{
+ "id": "b223af25-7976-45a6-8453-de075fe8f9b6",
+ "name": "sc-workflow",
+ "namespace": "@Tony363/SuperClaude/sc-workflow",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/sc-workflow",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/sc-workflow/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

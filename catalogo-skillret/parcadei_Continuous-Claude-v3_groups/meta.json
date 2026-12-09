@@ -1,0 +1,15 @@
+{
+ "id": "c520029a-626e-43e0-aff2-de0089e344da",
+ "name": "groups",
+ "namespace": "@parcadei/Continuous-Claude-v3/groups",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/abstract-algebra/groups",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/abstract-algebra/groups/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9fa0b140-7a14-4558-9528-4464e8aaf811",
+ "name": "balkan-family-tree",
+ "namespace": "@ViaScopi/balkan-family-tree-plugin/balkan-family-tree",
+ "author": "ViaScopi",
+ "license": "mit",
+ "repo": "ViaScopi/balkan-family-tree-plugin",
+ "source_url": "https://github.com/ViaScopi/balkan-family-tree-plugin/tree/main/plugins/balkan-family-tree",
+ "raw_url": "https://raw.githubusercontent.com/ViaScopi/balkan-family-tree-plugin/main/plugins/balkan-family-tree/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

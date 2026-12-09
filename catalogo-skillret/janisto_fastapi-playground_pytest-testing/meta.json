@@ -1,0 +1,15 @@
+{
+ "id": "cded1baf-7783-4ee6-b64d-4ea5fa17465b",
+ "name": "pytest-testing",
+ "namespace": "@janisto/fastapi-playground/pytest-testing",
+ "author": "janisto",
+ "license": "mit",
+ "repo": "janisto/fastapi-playground",
+ "source_url": "https://github.com/janisto/fastapi-playground/tree/main/.github/skills/pytest-testing",
+ "raw_url": "https://raw.githubusercontent.com/janisto/fastapi-playground/main/.github/skills/pytest-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

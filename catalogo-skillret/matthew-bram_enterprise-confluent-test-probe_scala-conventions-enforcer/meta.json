@@ -1,0 +1,15 @@
+{
+ "id": "1b43ae83-8b4f-4afd-9fc4-ec1a64a12da8",
+ "name": "scala-conventions-enforcer",
+ "namespace": "@matthew-bram/enterprise-confluent-test-probe/scala-conventions-enforcer",
+ "author": "matthew-bram",
+ "license": "apache-2.0",
+ "repo": "matthew-bram/enterprise-confluent-test-probe",
+ "source_url": "https://github.com/matthew-bram/enterprise-confluent-test-probe/tree/main/.claude/skills/scala-conventions-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/matthew-bram/enterprise-confluent-test-probe/main/.claude/skills/scala-conventions-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

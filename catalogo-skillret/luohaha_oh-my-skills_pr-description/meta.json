@@ -1,0 +1,15 @@
+{
+ "id": "1339be3d-b9b8-493e-9bf9-9d0e240710bc",
+ "name": "pr-description",
+ "namespace": "@luohaha/oh-my-skills/pr-description",
+ "author": "luohaha",
+ "license": "mit",
+ "repo": "luohaha/oh-my-skills",
+ "source_url": "https://github.com/luohaha/oh-my-skills/tree/main/skills/pr-description",
+ "raw_url": "https://raw.githubusercontent.com/luohaha/oh-my-skills/main/skills/pr-description/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

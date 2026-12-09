@@ -1,0 +1,15 @@
+{
+ "id": "44d0c3e4-2e95-4633-b468-4a274153e19b",
+ "name": "debug-tauri",
+ "namespace": "@8beeeaaat/tauri-plugin-debug-tools/debug-tauri",
+ "author": "8beeeaaat",
+ "license": "mit",
+ "repo": "8beeeaaat/tauri-plugin-debug-tools",
+ "source_url": "https://github.com/8beeeaaat/tauri-plugin-debug-tools/tree/main/skills/debug-tauri",
+ "raw_url": "https://raw.githubusercontent.com/8beeeaaat/tauri-plugin-debug-tools/main/skills/debug-tauri/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

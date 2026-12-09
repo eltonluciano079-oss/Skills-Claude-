@@ -1,0 +1,15 @@
+{
+ "id": "2041dbb5-c28d-4b0e-84f9-d2ecee926dc3",
+ "name": "local-finetune",
+ "namespace": "@plurigrid/asi/local-finetune",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/local-finetune",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/local-finetune/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

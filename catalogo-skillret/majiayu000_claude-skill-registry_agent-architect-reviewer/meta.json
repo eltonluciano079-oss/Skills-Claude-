@@ -1,0 +1,15 @@
+{
+ "id": "5db9751b-2b7d-42a6-ac9b-ec63af95757e",
+ "name": "agent-architect-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/agent-architect-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/agent-architect-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/agent-architect-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

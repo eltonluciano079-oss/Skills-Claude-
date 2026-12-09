@@ -1,0 +1,15 @@
+{
+ "id": "4e192509-e8cb-45e4-8e98-e6c60bf94dd5",
+ "name": "infrastructure-cost-optimization",
+ "namespace": "@aj-geddes/useful-ai-prompts/infrastructure-cost-optimization",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/infrastructure-cost-optimization",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/infrastructure-cost-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

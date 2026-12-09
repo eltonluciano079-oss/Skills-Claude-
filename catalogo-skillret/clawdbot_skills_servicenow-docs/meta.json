@@ -1,0 +1,15 @@
+{
+ "id": "1079cde9-8a9e-454b-9cf4-bf6b5ae22537",
+ "name": "servicenow-docs",
+ "namespace": "@clawdbot/skills/servicenow-docs",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/thesethrose/servicenow-docs",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/thesethrose/servicenow-docs/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

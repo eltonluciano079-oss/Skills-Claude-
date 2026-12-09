@@ -1,0 +1,15 @@
+{
+ "id": "26ce4380-7b94-419e-84f4-86c64f88f7f0",
+ "name": "exploring-knowledge-graph",
+ "namespace": "@ScottRBK/forgetful/exploring-knowledge-graph",
+ "author": "ScottRBK",
+ "license": "mit",
+ "repo": "ScottRBK/forgetful",
+ "source_url": "https://github.com/ScottRBK/forgetful/tree/main/docs/opencode/skills/exploring-knowledge-graph",
+ "raw_url": "https://raw.githubusercontent.com/ScottRBK/forgetful/main/docs/opencode/skills/exploring-knowledge-graph/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

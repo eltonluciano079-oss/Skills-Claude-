@@ -1,0 +1,15 @@
+{
+ "id": "1b14678e-36ff-4a61-a9c6-d8a32594b039",
+ "name": "Code Quality",
+ "namespace": "@Lobbi-Docs/claude/code-quality",
+ "author": "Lobbi-Docs",
+ "license": "mit",
+ "repo": "Lobbi-Docs/claude",
+ "source_url": "https://github.com/Lobbi-Docs/claude/tree/main/plugins/team-accelerator/skills/code-quality",
+ "raw_url": "https://raw.githubusercontent.com/Lobbi-Docs/claude/main/plugins/team-accelerator/skills/code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

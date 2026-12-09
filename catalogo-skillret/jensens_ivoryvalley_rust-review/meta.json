@@ -1,0 +1,15 @@
+{
+ "id": "b761f87f-7504-4346-8c1f-7419ad0a150b",
+ "name": "rust-review",
+ "namespace": "@jensens/ivoryvalley/rust-review",
+ "author": "jensens",
+ "license": "mit",
+ "repo": "jensens/ivoryvalley",
+ "source_url": "https://github.com/jensens/ivoryvalley/tree/main/.claude/skills/rust-review",
+ "raw_url": "https://raw.githubusercontent.com/jensens/ivoryvalley/main/.claude/skills/rust-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

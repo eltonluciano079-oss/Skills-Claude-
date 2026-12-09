@@ -1,0 +1,15 @@
+{
+ "id": "183e8290-4f7d-428b-b0db-686fe776c205",
+ "name": "sleeptrack-be",
+ "namespace": "@majiayu000/claude-skill-registry/sleeptrack-be",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/sleeptrack-be",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/sleeptrack-be/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

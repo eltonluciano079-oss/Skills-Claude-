@@ -1,0 +1,15 @@
+{
+ "id": "f12fe040-2ce4-4b44-9f58-e6e80bbbce92",
+ "name": "analyzing-frontend-layer",
+ "namespace": "@cliftonc/unwind/analyzing-frontend-layer",
+ "author": "cliftonc",
+ "license": "mit",
+ "repo": "cliftonc/unwind",
+ "source_url": "https://github.com/cliftonc/unwind/tree/main/skills/analyzing-frontend-layer",
+ "raw_url": "https://raw.githubusercontent.com/cliftonc/unwind/main/skills/analyzing-frontend-layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

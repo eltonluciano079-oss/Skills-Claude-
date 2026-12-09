@@ -1,0 +1,15 @@
+{
+ "id": "1211811e-d7f0-43d3-bea5-032d8dd0587c",
+ "name": "prototype-to-production",
+ "namespace": "@ArieGoldkin/ai-agent-hub/prototype-to-production",
+ "author": "ArieGoldkin",
+ "license": "mit",
+ "repo": "ArieGoldkin/ai-agent-hub",
+ "source_url": "https://github.com/ArieGoldkin/ai-agent-hub/tree/main/skills/prototype-to-production",
+ "raw_url": "https://raw.githubusercontent.com/ArieGoldkin/ai-agent-hub/main/skills/prototype-to-production/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

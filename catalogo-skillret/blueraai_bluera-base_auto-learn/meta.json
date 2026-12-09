@@ -1,0 +1,15 @@
+{
+ "id": "88b23240-62f0-4b15-9cc2-6583c47ccdd5",
+ "name": "auto-learn",
+ "namespace": "@blueraai/bluera-base/auto-learn",
+ "author": "blueraai",
+ "license": "mit",
+ "repo": "blueraai/bluera-base",
+ "source_url": "https://github.com/blueraai/bluera-base/tree/main/skills/auto-learn",
+ "raw_url": "https://raw.githubusercontent.com/blueraai/bluera-base/main/skills/auto-learn/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

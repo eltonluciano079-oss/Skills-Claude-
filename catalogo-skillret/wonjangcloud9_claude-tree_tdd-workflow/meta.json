@@ -1,0 +1,15 @@
+{
+ "id": "787dc958-3b5d-45bf-8da6-e91b424ce34c",
+ "name": "tdd-workflow",
+ "namespace": "@wonjangcloud9/claude-tree/tdd-workflow",
+ "author": "wonjangcloud9",
+ "license": "mit",
+ "repo": "wonjangcloud9/claude-tree",
+ "source_url": "https://github.com/wonjangcloud9/claude-tree/tree/develop/.claude/skills/tdd-workflow",
+ "raw_url": "https://raw.githubusercontent.com/wonjangcloud9/claude-tree/develop/.claude/skills/tdd-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

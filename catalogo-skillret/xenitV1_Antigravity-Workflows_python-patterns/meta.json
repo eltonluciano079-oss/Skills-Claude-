@@ -1,0 +1,15 @@
+{
+ "id": "443c5e75-fb3f-4f91-b565-7352f32f0e64",
+ "name": "python-patterns",
+ "namespace": "@xenitV1/Antigravity-Workflows/python-patterns",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/Antigravity-Workflows",
+ "source_url": "https://github.com/xenitV1/Antigravity-Workflows/tree/main/skills/python-patterns",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/Antigravity-Workflows/main/skills/python-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

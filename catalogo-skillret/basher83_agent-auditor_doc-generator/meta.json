@@ -1,0 +1,15 @@
+{
+ "id": "e3e59111-031a-4730-b18e-ba98d8c87297",
+ "name": "doc-generator",
+ "namespace": "@basher83/agent-auditor/doc-generator",
+ "author": "basher83",
+ "license": "mit",
+ "repo": "basher83/agent-auditor",
+ "source_url": "https://github.com/basher83/agent-auditor/tree/main/.claude/skills/doc-generator",
+ "raw_url": "https://raw.githubusercontent.com/basher83/agent-auditor/main/.claude/skills/doc-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "054fae12-bd25-4473-939f-934c3e93f13c",
+ "name": "ascii-art",
+ "namespace": "@weakincentives/weakincentives/ascii-art",
+ "author": "weakincentives",
+ "license": "apache-2.0",
+ "repo": "weakincentives/weakincentives",
+ "source_url": "https://github.com/weakincentives/weakincentives/tree/main/demo-skills/ascii-art",
+ "raw_url": "https://raw.githubusercontent.com/weakincentives/weakincentives/main/demo-skills/ascii-art/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "95c1c448-b840-4b31-a150-9b6c4ee04625",
+ "name": "embedding-strategy",
+ "namespace": "@homecity/langchain-forum/embedding-strategy-SKILL.md",
+ "author": "homecity",
+ "license": "mit",
+ "repo": "homecity/langchain-forum",
+ "source_url": "https://github.com/homecity/langchain-forum/tree/main/skills/rag-specific/embedding-strategy-SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/homecity/langchain-forum/main/skills/rag-specific/embedding-strategy-SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

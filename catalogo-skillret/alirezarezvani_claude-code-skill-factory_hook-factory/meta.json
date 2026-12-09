@@ -1,0 +1,15 @@
+{
+ "id": "77fc83c9-28cf-4ae3-a089-20cb142be2ab",
+ "name": "hook-factory",
+ "namespace": "@alirezarezvani/claude-code-skill-factory/hook-factory",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-code-skill-factory",
+ "source_url": "https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills/hook-factory",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-code-skill-factory/dev/generated-skills/hook-factory/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5dc1a07d-199f-4d13-8cb2-34760c4a9774",
+ "name": "resonance-reviewer",
+ "namespace": "@manusco/resonance/resonance-reviewer",
+ "author": "manusco",
+ "license": "mit",
+ "repo": "manusco/resonance",
+ "source_url": "https://github.com/manusco/resonance/tree/main/.agent/skills/resonance-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/manusco/resonance/main/.agent/skills/resonance-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

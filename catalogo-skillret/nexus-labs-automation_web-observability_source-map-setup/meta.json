@@ -1,0 +1,15 @@
+{
+ "id": "849fa50b-13d8-4f9f-b0d0-d8213dfc127c",
+ "name": "source-map-setup",
+ "namespace": "@nexus-labs-automation/web-observability/source-map-setup",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/source-map-setup",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/source-map-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

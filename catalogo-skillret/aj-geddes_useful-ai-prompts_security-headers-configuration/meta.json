@@ -1,0 +1,15 @@
+{
+ "id": "86bf2539-2245-44c8-85f9-187a3296ef24",
+ "name": "security-headers-configuration",
+ "namespace": "@aj-geddes/useful-ai-prompts/security-headers-configuration",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/security-headers-configuration",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/security-headers-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

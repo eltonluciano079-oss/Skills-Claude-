@@ -1,0 +1,15 @@
+{
+ "id": "8eb1eb30-b7cb-4d14-9fdf-7d22466b5774",
+ "name": "migrating-to-vitest-4",
+ "namespace": "@djankies/claude-configs/migrating-to-vitest-4",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/vitest-4/skills/migrating-to-vitest-4",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/vitest-4/skills/migrating-to-vitest-4/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "testing_qa"
+}

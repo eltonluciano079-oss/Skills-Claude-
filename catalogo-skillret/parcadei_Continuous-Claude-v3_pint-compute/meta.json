@@ -1,0 +1,15 @@
+{
+ "id": "e1dbc150-b4ed-4e1e-81a8-9f5a4ac893b3",
+ "name": "pint-compute",
+ "namespace": "@parcadei/Continuous-Claude-v3/pint-compute",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/pint-compute",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/pint-compute/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

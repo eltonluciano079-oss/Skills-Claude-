@@ -1,0 +1,15 @@
+{
+ "id": "a061b7c3-5689-41ae-99b7-3db32c5cbb30",
+ "name": "memories",
+ "namespace": "@proompteng/lab/memories",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/memories",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/memories/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

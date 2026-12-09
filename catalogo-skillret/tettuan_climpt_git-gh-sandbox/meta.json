@@ -1,0 +1,15 @@
+{
+ "id": "3d669800-3d41-4e09-896d-e2bf926ba66d",
+ "name": "git-gh-sandbox",
+ "namespace": "@tettuan/climpt/git-gh-sandbox",
+ "author": "tettuan",
+ "license": "mit",
+ "repo": "tettuan/climpt",
+ "source_url": "https://github.com/tettuan/climpt/tree/main/.claude/skills/git-gh-sandbox",
+ "raw_url": "https://raw.githubusercontent.com/tettuan/climpt/main/.claude/skills/git-gh-sandbox/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

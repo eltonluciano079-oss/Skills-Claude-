@@ -1,0 +1,15 @@
+{
+ "id": "cfdd7d2b-5d82-4c48-9cf0-0debc4e6d578",
+ "name": "planning-base",
+ "namespace": "@ZachBeta/claude-as-coach/planning-base",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/skills/planning-base",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/skills/planning-base/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

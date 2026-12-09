@@ -1,0 +1,15 @@
+{
+ "id": "9403231b-45b2-4f1f-9443-ac8b830f355c",
+ "name": "asciinema-analyzer",
+ "namespace": "@terrylica/cc-skills/asciinema-analyzer",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/cc-skills",
+ "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/asciinema-tools/skills/asciinema-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/cc-skills/main/plugins/asciinema-tools/skills/asciinema-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

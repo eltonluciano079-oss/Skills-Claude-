@@ -1,0 +1,15 @@
+{
+ "id": "73008c7f-b271-4cbf-89d0-380f6989a0bd",
+ "name": "iterm2-driver",
+ "namespace": "@indrasvat/claude-code-skills/iterm2-driver",
+ "author": "indrasvat",
+ "license": "mit",
+ "repo": "indrasvat/claude-code-skills",
+ "source_url": "https://github.com/indrasvat/claude-code-skills/tree/main/skills/iterm2-driver",
+ "raw_url": "https://raw.githubusercontent.com/indrasvat/claude-code-skills/main/skills/iterm2-driver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

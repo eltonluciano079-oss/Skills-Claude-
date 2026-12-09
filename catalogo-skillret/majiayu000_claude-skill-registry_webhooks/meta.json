@@ -1,0 +1,15 @@
+{
+ "id": "f2e0d0dc-0089-47fb-8145-be92b17d7295",
+ "name": "webhooks",
+ "namespace": "@majiayu000/claude-skill-registry/webhooks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/security/webhooks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/security/webhooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

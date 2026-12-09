@@ -1,0 +1,15 @@
+{
+ "id": "845efc02-0cc6-4516-866f-8cadb81ad53b",
+ "name": "React & shadcn/ui Components",
+ "namespace": "@majiayu000/claude-skill-registry/react-shadcnui-components",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/react-shadcnui-components",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/react-shadcnui-components/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

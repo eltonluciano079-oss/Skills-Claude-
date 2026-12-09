@@ -1,0 +1,15 @@
+{
+ "id": "f88a2d6f-7f7a-42bf-83d4-f40f4103f488",
+ "name": "code-debug-skill",
+ "namespace": "@abekdwight/code-debug-skills/code-debug-skill",
+ "author": "abekdwight",
+ "license": "mit",
+ "repo": "abekdwight/code-debug-skills",
+ "source_url": "https://github.com/abekdwight/code-debug-skills/tree/main/plugins/code-debug-skill-plugin/skills/code-debug-skill",
+ "raw_url": "https://raw.githubusercontent.com/abekdwight/code-debug-skills/main/plugins/code-debug-skill-plugin/skills/code-debug-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

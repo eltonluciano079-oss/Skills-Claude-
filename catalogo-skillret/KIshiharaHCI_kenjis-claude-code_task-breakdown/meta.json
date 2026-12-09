@@ -1,0 +1,15 @@
+{
+ "id": "977a2e32-ac58-400c-9cbe-606ee9733117",
+ "name": "task-breakdown",
+ "namespace": "@KIshiharaHCI/kenjis-claude-code/task-breakdown",
+ "author": "KIshiharaHCI",
+ "license": "mit",
+ "repo": "KIshiharaHCI/kenjis-claude-code",
+ "source_url": "https://github.com/KIshiharaHCI/kenjis-claude-code/tree/main/skills/task-breakdown",
+ "raw_url": "https://raw.githubusercontent.com/KIshiharaHCI/kenjis-claude-code/main/skills/task-breakdown/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

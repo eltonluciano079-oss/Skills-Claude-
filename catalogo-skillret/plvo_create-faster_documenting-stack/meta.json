@@ -1,0 +1,15 @@
+{
+ "id": "844246ab-b476-4e62-8ef5-5df94deb1eb7",
+ "name": "documenting-stack",
+ "namespace": "@plvo/create-faster/documenting-stack",
+ "author": "plvo",
+ "license": "mit",
+ "repo": "plvo/create-faster",
+ "source_url": "https://github.com/plvo/create-faster/tree/main/.claude/skills/documenting-stack",
+ "raw_url": "https://raw.githubusercontent.com/plvo/create-faster/main/.claude/skills/documenting-stack/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

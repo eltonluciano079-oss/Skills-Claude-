@@ -1,0 +1,15 @@
+{
+ "id": "76e1f5a1-a86b-4f3d-a220-12f3bd47aae6",
+ "name": "test",
+ "namespace": "@Xantibody/dotfiles/test",
+ "author": "Xantibody",
+ "license": "mit",
+ "repo": "Xantibody/dotfiles",
+ "source_url": "https://github.com/Xantibody/dotfiles/tree/main/configs/claude/skills/test",
+ "raw_url": "https://raw.githubusercontent.com/Xantibody/dotfiles/main/configs/claude/skills/test/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

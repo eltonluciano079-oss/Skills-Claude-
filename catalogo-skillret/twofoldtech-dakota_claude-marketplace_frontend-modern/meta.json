@@ -1,0 +1,15 @@
+{
+ "id": "a63d0e62-9e88-4420-bbe9-8933aa17d735",
+ "name": "frontend-modern",
+ "namespace": "@twofoldtech-dakota/claude-marketplace/frontend-modern",
+ "author": "twofoldtech-dakota",
+ "license": "mit",
+ "repo": "twofoldtech-dakota/claude-marketplace",
+ "source_url": "https://github.com/twofoldtech-dakota/claude-marketplace/tree/main/plugins/umbraco-analyzer/skills/frontend-modern",
+ "raw_url": "https://raw.githubusercontent.com/twofoldtech-dakota/claude-marketplace/main/plugins/umbraco-analyzer/skills/frontend-modern/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

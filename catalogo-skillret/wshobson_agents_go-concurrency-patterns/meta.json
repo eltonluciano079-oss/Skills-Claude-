@@ -1,0 +1,15 @@
+{
+ "id": "275eaba9-04ce-40b0-9dd7-29088454b1e1",
+ "name": "go-concurrency-patterns",
+ "namespace": "@wshobson/agents/go-concurrency-patterns",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/systems-programming/skills/go-concurrency-patterns",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

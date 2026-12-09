@@ -1,0 +1,15 @@
+{
+ "id": "b2075398-42a9-490a-b9d7-a92e49f4534d",
+ "name": "Acorn Installation",
+ "namespace": "@acornprover/acornlib/acorn-installation",
+ "author": "acornprover",
+ "license": "apache-2.0",
+ "repo": "acornprover/acornlib",
+ "source_url": "https://github.com/acornprover/acornlib/tree/master/.claude/skills/acorn-installation",
+ "raw_url": "https://raw.githubusercontent.com/acornprover/acornlib/master/.claude/skills/acorn-installation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ecdf3e39-10a7-442a-9560-9553c1a23c54",
+ "name": "ctf-solver",
+ "namespace": "@HacktronAI/skills/ctf-solver",
+ "author": "HacktronAI",
+ "license": "mit",
+ "repo": "HacktronAI/skills",
+ "source_url": "https://github.com/HacktronAI/skills/tree/main/ctf-solver",
+ "raw_url": "https://raw.githubusercontent.com/HacktronAI/skills/main/ctf-solver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "cef61047-871c-488f-ba68-caff684c97be",
+ "name": "rails-analyst",
+ "namespace": "@majiayu000/claude-skill-registry/rails-analyst",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/rails-analyst",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/rails-analyst/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

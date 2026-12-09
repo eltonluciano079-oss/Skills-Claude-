@@ -1,0 +1,15 @@
+{
+ "id": "bc1ca579-126d-4577-9004-5cbb55c18841",
+ "name": "eslint",
+ "namespace": "@el-feo/ai-context/eslint",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/js-ts/skills/eslint",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/js-ts/skills/eslint/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

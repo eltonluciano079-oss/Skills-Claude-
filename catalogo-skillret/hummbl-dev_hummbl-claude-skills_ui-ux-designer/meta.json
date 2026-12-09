@@ -1,0 +1,15 @@
+{
+ "id": "e6ccec3d-6087-49e4-8783-2486a7b90f43",
+ "name": "ui-ux-designer",
+ "namespace": "@hummbl-dev/hummbl-claude-skills/ui-ux-designer",
+ "author": "hummbl-dev",
+ "license": "mit",
+ "repo": "hummbl-dev/hummbl-claude-skills",
+ "source_url": "https://github.com/hummbl-dev/hummbl-claude-skills/tree/main/ui-ux-designer",
+ "raw_url": "https://raw.githubusercontent.com/hummbl-dev/hummbl-claude-skills/main/ui-ux-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

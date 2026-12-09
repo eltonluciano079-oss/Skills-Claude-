@@ -1,0 +1,15 @@
+{
+ "id": "93740b4d-3b9a-4334-8c2a-3b49dd617e6d",
+ "name": "gh-search-issues",
+ "namespace": "@aaddrick/gh-cli-search/gh-search-issues",
+ "author": "aaddrick",
+ "license": "mit",
+ "repo": "aaddrick/gh-cli-search",
+ "source_url": "https://github.com/aaddrick/gh-cli-search/tree/main/skills/gh-search-issues",
+ "raw_url": "https://raw.githubusercontent.com/aaddrick/gh-cli-search/main/skills/gh-search-issues/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

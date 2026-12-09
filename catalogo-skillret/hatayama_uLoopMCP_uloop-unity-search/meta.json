@@ -1,0 +1,15 @@
+{
+ "id": "70b3a294-8015-4e46-9849-100d67ccd5a7",
+ "name": "uloop-unity-search",
+ "namespace": "@hatayama/uLoopMCP/uloop-unity-search",
+ "author": "hatayama",
+ "license": "mit",
+ "repo": "hatayama/uLoopMCP",
+ "source_url": "https://github.com/hatayama/uLoopMCP/tree/main/.claude/skills/uloop-unity-search",
+ "raw_url": "https://raw.githubusercontent.com/hatayama/uLoopMCP/main/.claude/skills/uloop-unity-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

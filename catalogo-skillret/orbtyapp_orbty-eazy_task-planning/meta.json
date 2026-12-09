@@ -1,0 +1,15 @@
+{
+ "id": "bc6b13ea-0647-4292-ad67-cb7b3990824d",
+ "name": "task-planning",
+ "namespace": "@orbtyapp/orbty-eazy/task-planning",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/task-planning",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/task-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

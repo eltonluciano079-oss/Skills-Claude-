@@ -1,0 +1,15 @@
+{
+ "id": "11c43f82-572f-4dd5-81c7-62bc0a2191fd",
+ "name": "agent-builder",
+ "namespace": "@mike-coulbourn/claude-vibes/agent-builder",
+ "author": "mike-coulbourn",
+ "license": "mit",
+ "repo": "mike-coulbourn/claude-vibes",
+ "source_url": "https://github.com/mike-coulbourn/claude-vibes/tree/main/plugins/vibes/skills/agent-builder",
+ "raw_url": "https://raw.githubusercontent.com/mike-coulbourn/claude-vibes/main/plugins/vibes/skills/agent-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

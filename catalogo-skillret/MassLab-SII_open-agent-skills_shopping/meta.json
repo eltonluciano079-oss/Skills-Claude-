@@ -1,0 +1,15 @@
+{
+ "id": "73d546bc-0754-4a50-a825-a849cb0efe32",
+ "name": "shopping-browser-automation",
+ "namespace": "@MassLab-SII/open-agent-skills/shopping",
+ "author": "MassLab-SII",
+ "license": "apache-2.0",
+ "repo": "MassLab-SII/open-agent-skills",
+ "source_url": "https://github.com/MassLab-SII/open-agent-skills/tree/main/skills/shopping",
+ "raw_url": "https://raw.githubusercontent.com/MassLab-SII/open-agent-skills/main/skills/shopping/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

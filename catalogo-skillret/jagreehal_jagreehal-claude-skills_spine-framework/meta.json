@@ -1,0 +1,15 @@
+{
+ "id": "9f600f58-c166-4e27-97a6-ab6bf65c2b3e",
+ "name": "spine-framework",
+ "namespace": "@jagreehal/jagreehal-claude-skills/spine-framework",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/spine-framework",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/spine-framework/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

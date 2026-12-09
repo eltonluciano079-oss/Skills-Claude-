@@ -1,0 +1,15 @@
+{
+ "id": "6b1a7b0f-36fc-4d71-93a1-1684f218aaa2",
+ "name": "api-contract-change-end-to-end",
+ "namespace": "@majiayu000/claude-skill-registry/api-contract-change-end-to-end",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/api-contract-change-end-to-end",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/api-contract-change-end-to-end/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

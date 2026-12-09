@@ -1,0 +1,15 @@
+{
+ "id": "93dc4e93-80fa-46ae-bf23-eeba1722aaa7",
+ "name": "obsidian",
+ "namespace": "@balloneij/obsidian-skill/obsidian",
+ "author": "balloneij",
+ "license": "mit",
+ "repo": "balloneij/obsidian-skill",
+ "source_url": "https://github.com/balloneij/obsidian-skill/tree/master/skills/obsidian",
+ "raw_url": "https://raw.githubusercontent.com/balloneij/obsidian-skill/master/skills/obsidian/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

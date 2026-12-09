@@ -1,0 +1,15 @@
+{
+ "id": "80bbefd4-c6d4-4e9f-8b5a-47f2cb3d67cc",
+ "name": "microsim-p5",
+ "namespace": "@majiayu000/claude-skill-registry/microsim-p5",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/microsim-p5",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/microsim-p5/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "db90b16c-aaf0-402f-a6c6-c84b4a288bf1",
+ "name": "drive-acset",
+ "namespace": "@plurigrid/asi/drive-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/drive-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/drive-acset/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

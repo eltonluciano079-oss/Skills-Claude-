@@ -1,0 +1,15 @@
+{
+ "id": "43a7228f-b398-4042-b5ba-69abeb6b72fa",
+ "name": "test-automator",
+ "namespace": "@rmyndharis/antigravity-skills/test-automator",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/test-automator",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/test-automator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

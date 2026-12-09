@@ -1,0 +1,15 @@
+{
+ "id": "49d04da4-2b5b-4287-b2bd-1488ecf90f2d",
+ "name": "m4-api",
+ "namespace": "@majiayu000/claude-skill-registry/m4-api",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/m4-api",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/m4-api/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

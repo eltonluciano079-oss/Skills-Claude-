@@ -1,0 +1,15 @@
+{
+ "id": "ef63f9c8-ccb9-4d58-a115-d6eadebf6744",
+ "name": "sms-adapters",
+ "namespace": "@Rytass/Utils/sms-adapters",
+ "author": "Rytass",
+ "license": "mit",
+ "repo": "Rytass/Utils",
+ "source_url": "https://github.com/Rytass/Utils/tree/main/.claude/skills/sms-adapters",
+ "raw_url": "https://raw.githubusercontent.com/Rytass/Utils/main/.claude/skills/sms-adapters/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

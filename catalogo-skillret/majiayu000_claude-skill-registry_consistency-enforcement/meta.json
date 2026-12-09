@@ -1,0 +1,15 @@
+{
+ "id": "8b06a635-0563-4956-b65b-c5b73dbed9c7",
+ "name": "consistency-enforcement",
+ "namespace": "@majiayu000/claude-skill-registry/consistency-enforcement",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/consistency-enforcement",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/consistency-enforcement/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

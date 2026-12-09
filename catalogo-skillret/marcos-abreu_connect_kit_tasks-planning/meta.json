@@ -1,0 +1,15 @@
+{
+ "id": "fef15bcd-9925-4162-b54e-a1866742a546",
+ "name": "tasks-planning",
+ "namespace": "@marcos-abreu/connect_kit/tasks-planning",
+ "author": "marcos-abreu",
+ "license": "mit",
+ "repo": "marcos-abreu/connect_kit",
+ "source_url": "https://github.com/marcos-abreu/connect_kit/tree/main/.claude/skills/tasks-planning",
+ "raw_url": "https://raw.githubusercontent.com/marcos-abreu/connect_kit/main/.claude/skills/tasks-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

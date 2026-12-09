@@ -1,0 +1,15 @@
+{
+ "id": "31ec464e-2b91-4b3d-be31-8251f124923c",
+ "name": "design-with-tailwind-plus",
+ "namespace": "@brianfoshee/dotfiles/design-with-tailwind-plus",
+ "author": "brianfoshee",
+ "license": "mit",
+ "repo": "brianfoshee/dotfiles",
+ "source_url": "https://github.com/brianfoshee/dotfiles/tree/main/claude/skills/design-with-tailwind-plus",
+ "raw_url": "https://raw.githubusercontent.com/brianfoshee/dotfiles/main/claude/skills/design-with-tailwind-plus/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

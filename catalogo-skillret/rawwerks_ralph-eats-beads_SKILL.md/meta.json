@@ -1,0 +1,15 @@
+{
+ "id": "18b2caef-d4bd-495f-9dc5-7ede61c4f492",
+ "name": "ralph-eats-beads",
+ "namespace": "@rawwerks/ralph-eats-beads/SKILL.md",
+ "author": "rawwerks",
+ "license": "mit",
+ "repo": "rawwerks/ralph-eats-beads",
+ "source_url": "https://github.com/rawwerks/ralph-eats-beads/tree/master/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/rawwerks/ralph-eats-beads/master/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

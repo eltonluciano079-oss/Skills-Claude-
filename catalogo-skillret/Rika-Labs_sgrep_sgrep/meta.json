@@ -1,0 +1,15 @@
+{
+ "id": "b1f450db-7c48-4644-99d8-6aed1b07a31f",
+ "name": "sgrep",
+ "namespace": "@Rika-Labs/sgrep/sgrep",
+ "author": "Rika-Labs",
+ "license": "apache-2.0",
+ "repo": "Rika-Labs/sgrep",
+ "source_url": "https://github.com/Rika-Labs/sgrep/tree/main/.factory/skills/sgrep",
+ "raw_url": "https://raw.githubusercontent.com/Rika-Labs/sgrep/main/.factory/skills/sgrep/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5779bf01-5edc-4458-8a41-f62a357e0bf4",
+ "name": "member-insights",
+ "namespace": "@gtmagents/gtm-agents/member-insights",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/loyalty-lifecycle-orchestration/skills/member-insights",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/loyalty-lifecycle-orchestration/skills/member-insights/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

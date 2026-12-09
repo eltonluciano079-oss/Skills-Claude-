@@ -1,0 +1,15 @@
+{
+ "id": "67c45d18-2c3a-4e71-847c-8dc43f33d473",
+ "name": "fosmvvm-serverrequest-generator",
+ "namespace": "@foscomputerservices/FOSUtilities/fosmvvm-serverrequest-generator",
+ "author": "foscomputerservices",
+ "license": "apache-2.0",
+ "repo": "foscomputerservices/FOSUtilities",
+ "source_url": "https://github.com/foscomputerservices/FOSUtilities/tree/main/.claude/skills/fosmvvm-serverrequest-generator",
+ "raw_url": "https://raw.githubusercontent.com/foscomputerservices/FOSUtilities/main/.claude/skills/fosmvvm-serverrequest-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

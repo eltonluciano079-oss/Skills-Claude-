@@ -1,0 +1,15 @@
+{
+ "id": "9d90ca49-b771-4b0f-a3fe-00815e704b5f",
+ "name": "kpi-dashboard-design",
+ "namespace": "@aj-geddes/useful-ai-prompts/kpi-dashboard-design",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/kpi-dashboard-design",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/kpi-dashboard-design/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

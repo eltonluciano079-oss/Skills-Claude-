@@ -1,0 +1,15 @@
+{
+ "id": "3a1388d9-ab76-4583-bb90-b64ac35ee6e3",
+ "name": "remembering-conversations",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/remembering-conversations",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/plugins/installed/episodic-memory/skills/remembering-conversations",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/plugins/installed/episodic-memory/skills/remembering-conversations/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

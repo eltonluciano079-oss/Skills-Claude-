@@ -1,0 +1,15 @@
+{
+ "id": "c504ccd6-4bf8-404b-a421-abe0556a5ce8",
+ "name": "bigquery-patent-search",
+ "namespace": "@RobThePCGuy/Claude-Patent-Creator/bigquery-patent-search",
+ "author": "RobThePCGuy",
+ "license": "mit",
+ "repo": "RobThePCGuy/Claude-Patent-Creator",
+ "source_url": "https://github.com/RobThePCGuy/Claude-Patent-Creator/tree/main/skills/bigquery-patent-search",
+ "raw_url": "https://raw.githubusercontent.com/RobThePCGuy/Claude-Patent-Creator/main/skills/bigquery-patent-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

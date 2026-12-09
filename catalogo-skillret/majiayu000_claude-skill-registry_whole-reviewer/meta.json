@@ -1,0 +1,15 @@
+{
+ "id": "978aa920-be71-423f-9fff-46a2fc3800a9",
+ "name": "whole-reviewer",
+ "namespace": "@majiayu000/claude-skill-registry/whole-reviewer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/whole-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/whole-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

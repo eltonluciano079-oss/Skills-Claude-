@@ -1,0 +1,15 @@
+{
+ "id": "e7a201a8-d67e-41c9-818e-d718e59612e9",
+ "name": "workers-runtime-apis",
+ "namespace": "@secondsky/claude-skills/cloudflare-workers-runtime-apis",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/cloudflare-workers/skills/cloudflare-workers-runtime-apis",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/cloudflare-workers/skills/cloudflare-workers-runtime-apis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "77a00c49-ef57-4bc6-929b-815a929b4d9e",
+ "name": "messaging-framework",
+ "namespace": "@gtmagents/gtm-agents/messaging-framework",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-enablement/skills/messaging-framework",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-enablement/skills/messaging-framework/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

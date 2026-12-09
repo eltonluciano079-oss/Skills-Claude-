@@ -1,0 +1,15 @@
+{
+ "id": "e0a5fb60-cfb0-41b6-be83-97b926c799af",
+ "name": "secops-triage",
+ "namespace": "@google/mcp-security/triage",
+ "author": "google",
+ "license": "apache-2.0",
+ "repo": "google/mcp-security",
+ "source_url": "https://github.com/google/mcp-security/tree/main/extensions/google-secops/skills/triage",
+ "raw_url": "https://raw.githubusercontent.com/google/mcp-security/main/extensions/google-secops/skills/triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

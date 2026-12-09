@@ -1,0 +1,15 @@
+{
+ "id": "fe3e2266-5242-4a8d-a325-95677a128fae",
+ "name": "bulk-operations",
+ "namespace": "@JoshuaRamirez/ms-ado-az-claude-code-plugin/bulk-operations",
+ "author": "JoshuaRamirez",
+ "license": "mit",
+ "repo": "JoshuaRamirez/ms-ado-az-claude-code-plugin",
+ "source_url": "https://github.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/tree/master/skills/bulk-operations",
+ "raw_url": "https://raw.githubusercontent.com/JoshuaRamirez/ms-ado-az-claude-code-plugin/master/skills/bulk-operations/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "devops_infra"
+}

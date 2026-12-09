@@ -1,0 +1,15 @@
+{
+ "id": "a484c50f-4a80-41b3-b202-55a9457c770d",
+ "name": "Fluxwing Component Viewer",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-component-viewer",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-component-viewer",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-component-viewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

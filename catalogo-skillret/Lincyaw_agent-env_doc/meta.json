@@ -1,0 +1,15 @@
+{
+ "id": "c8cb5bdd-b23c-49cf-97d5-dda47b15252b",
+ "name": "doc",
+ "namespace": "@Lincyaw/agent-env/doc",
+ "author": "Lincyaw",
+ "license": "apache-2.0",
+ "repo": "Lincyaw/agent-env",
+ "source_url": "https://github.com/Lincyaw/agent-env/tree/main/.github/skills/doc",
+ "raw_url": "https://raw.githubusercontent.com/Lincyaw/agent-env/main/.github/skills/doc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

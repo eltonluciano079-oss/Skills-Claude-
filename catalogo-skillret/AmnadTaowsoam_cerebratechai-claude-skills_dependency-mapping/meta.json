@@ -1,0 +1,15 @@
+{
+ "id": "1e937cf6-2aed-406f-bbc8-31fa6eb0a82f",
+ "name": "Dependency Mapping",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/dependency-mapping",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/49-portfolio-management/dependency-mapping",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/49-portfolio-management/dependency-mapping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

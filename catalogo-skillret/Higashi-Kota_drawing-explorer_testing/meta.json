@@ -1,0 +1,15 @@
+{
+ "id": "3df32bf6-4a6b-40c7-b73b-bff32c22fa62",
+ "name": "testing",
+ "namespace": "@Higashi-Kota/drawing-explorer/testing",
+ "author": "Higashi-Kota",
+ "license": "mit",
+ "repo": "Higashi-Kota/drawing-explorer",
+ "source_url": "https://github.com/Higashi-Kota/drawing-explorer/tree/main/.claude/skills/testing",
+ "raw_url": "https://raw.githubusercontent.com/Higashi-Kota/drawing-explorer/main/.claude/skills/testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

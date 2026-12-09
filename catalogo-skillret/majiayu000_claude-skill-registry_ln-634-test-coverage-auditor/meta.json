@@ -1,0 +1,15 @@
+{
+ "id": "7ddfe4a9-bd4b-4ea3-9176-e0d6260226d2",
+ "name": "ln-634-test-coverage-auditor",
+ "namespace": "@majiayu000/claude-skill-registry/ln-634-test-coverage-auditor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-634-test-coverage-auditor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-634-test-coverage-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3768b3bc-f798-404d-824b-fa70c8783005",
+ "name": "repo-scanning",
+ "namespace": "@amattas/agentic-coding/repo-scanning",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/repo-scanning",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/repo-scanning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

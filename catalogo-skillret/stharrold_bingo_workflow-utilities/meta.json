@@ -1,0 +1,15 @@
+{
+ "id": "61b4704e-7007-458d-ac69-e6e5e0472195",
+ "name": "workflow-utilities",
+ "namespace": "@stharrold/bingo/workflow-utilities",
+ "author": "stharrold",
+ "license": "apache-2.0",
+ "repo": "stharrold/bingo",
+ "source_url": "https://github.com/stharrold/bingo/tree/main/.agents/workflow-utilities",
+ "raw_url": "https://raw.githubusercontent.com/stharrold/bingo/main/.agents/workflow-utilities/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

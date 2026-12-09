@@ -1,0 +1,15 @@
+{
+ "id": "b23a19d5-fe49-4f3e-a6dc-28bb9b605d6f",
+ "name": "debug",
+ "namespace": "@iciakky/cc-general-skills/debug",
+ "author": "iciakky",
+ "license": "mit",
+ "repo": "iciakky/cc-general-skills",
+ "source_url": "https://github.com/iciakky/cc-general-skills/tree/master/skills/debug",
+ "raw_url": "https://raw.githubusercontent.com/iciakky/cc-general-skills/master/skills/debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

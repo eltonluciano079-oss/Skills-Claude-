@@ -1,0 +1,15 @@
+{
+ "id": "34556d7c-ba29-4b35-84a1-cd42ea656f21",
+ "name": "test-quality-enforcer",
+ "namespace": "@matthew-bram/enterprise-confluent-test-probe/test-quality-enforcer",
+ "author": "matthew-bram",
+ "license": "apache-2.0",
+ "repo": "matthew-bram/enterprise-confluent-test-probe",
+ "source_url": "https://github.com/matthew-bram/enterprise-confluent-test-probe/tree/main/.claude/skills/test-quality-enforcer",
+ "raw_url": "https://raw.githubusercontent.com/matthew-bram/enterprise-confluent-test-probe/main/.claude/skills/test-quality-enforcer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

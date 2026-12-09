@@ -1,0 +1,15 @@
+{
+ "id": "d7833b72-725a-4754-934a-e0cff67eace5",
+ "name": "doc-keeper",
+ "namespace": "@shvydak/yshvydak-test-dashboard/doc-keeper",
+ "author": "shvydak",
+ "license": "mit",
+ "repo": "shvydak/yshvydak-test-dashboard",
+ "source_url": "https://github.com/shvydak/yshvydak-test-dashboard/tree/main/.gemini/skills/doc-keeper",
+ "raw_url": "https://raw.githubusercontent.com/shvydak/yshvydak-test-dashboard/main/.gemini/skills/doc-keeper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

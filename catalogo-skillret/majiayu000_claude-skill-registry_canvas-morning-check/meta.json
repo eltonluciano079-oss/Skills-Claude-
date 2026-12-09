@@ -1,0 +1,15 @@
+{
+ "id": "6842b380-d3b2-4167-80c9-9fd2ddb5c7c7",
+ "name": "canvas-morning-check",
+ "namespace": "@majiayu000/claude-skill-registry/canvas-morning-check",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/canvas-morning-check",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/canvas-morning-check/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

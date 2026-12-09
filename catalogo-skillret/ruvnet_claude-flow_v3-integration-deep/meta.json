@@ -1,0 +1,15 @@
+{
+ "id": "59f4a86f-666e-497d-9343-54df0b280747",
+ "name": "V3 Deep Integration",
+ "namespace": "@ruvnet/claude-flow/v3-integration-deep",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/cli/.claude/skills/v3-integration-deep",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/cli/.claude/skills/v3-integration-deep/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

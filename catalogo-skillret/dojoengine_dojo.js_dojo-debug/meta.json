@@ -1,0 +1,15 @@
+{
+ "id": "d280b05a-7193-4ac6-a4ca-9f5fd02cd83d",
+ "name": "dojo-debug",
+ "namespace": "@dojoengine/dojo.js/dojo-debug",
+ "author": "dojoengine",
+ "license": "mit",
+ "repo": "dojoengine/dojo.js",
+ "source_url": "https://github.com/dojoengine/dojo.js/tree/main/.claude/skills/dojo-debug",
+ "raw_url": "https://raw.githubusercontent.com/dojoengine/dojo.js/main/.claude/skills/dojo-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

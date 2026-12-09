@@ -1,0 +1,15 @@
+{
+ "id": "0db9abf5-6a80-4d4a-9ede-e0c48b6fb6ec",
+ "name": "auth-security-validator",
+ "namespace": "@hirefrank/hirefrank-marketplace/auth-security-validator",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/auth-security-validator",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/auth-security-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

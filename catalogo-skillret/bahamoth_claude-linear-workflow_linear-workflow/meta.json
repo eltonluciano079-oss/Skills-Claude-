@@ -1,0 +1,15 @@
+{
+ "id": "2071a647-4f05-4cd7-b439-562095136509",
+ "name": "linear-workflow",
+ "namespace": "@bahamoth/claude-linear-workflow/linear-workflow",
+ "author": "bahamoth",
+ "license": "mit",
+ "repo": "bahamoth/claude-linear-workflow",
+ "source_url": "https://github.com/bahamoth/claude-linear-workflow/tree/main/skills/linear-workflow",
+ "raw_url": "https://raw.githubusercontent.com/bahamoth/claude-linear-workflow/main/skills/linear-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

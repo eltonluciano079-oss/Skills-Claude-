@@ -1,0 +1,15 @@
+{
+ "id": "284a6199-dda6-4346-83d9-8c4439df7724",
+ "name": "skill-aws-transcribe-tool",
+ "namespace": "@dnvriend/aws-transcribe-tool/aws-transcribe-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/aws-transcribe-tool",
+ "source_url": "https://github.com/dnvriend/aws-transcribe-tool/tree/main/plugins/aws-transcribe-tool/skills/aws-transcribe-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/aws-transcribe-tool/main/plugins/aws-transcribe-tool/skills/aws-transcribe-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bfe1db69-4d6c-4718-acbc-aa56fc79ac18",
+ "name": "security-headers",
+ "namespace": "@harperaa/secure-claude-skills/security-headers",
+ "author": "harperaa",
+ "license": "mit",
+ "repo": "harperaa/secure-claude-skills",
+ "source_url": "https://github.com/harperaa/secure-claude-skills/tree/main/security-headers",
+ "raw_url": "https://raw.githubusercontent.com/harperaa/secure-claude-skills/main/security-headers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

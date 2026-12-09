@@ -1,0 +1,15 @@
+{
+ "id": "4f387276-1d5f-4823-894c-dee8dfe82925",
+ "name": "git-worktree-guide",
+ "namespace": "@trounceabout/skills-workshop/git-worktree-tool",
+ "author": "trounceabout",
+ "license": "mit",
+ "repo": "trounceabout/skills-workshop",
+ "source_url": "https://github.com/trounceabout/skills-workshop/tree/main/git-worktree-tool",
+ "raw_url": "https://raw.githubusercontent.com/trounceabout/skills-workshop/main/git-worktree-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9bac1466-fa74-4939-b144-afb12de3d63a",
+ "name": "ctf-pwn",
+ "namespace": "@cyberkaida/reverse-engineering-assistant/ctf-pwn",
+ "author": "cyberkaida",
+ "license": "apache-2.0",
+ "repo": "cyberkaida/reverse-engineering-assistant",
+ "source_url": "https://github.com/cyberkaida/reverse-engineering-assistant/tree/main/ReVa/skills/ctf-pwn",
+ "raw_url": "https://raw.githubusercontent.com/cyberkaida/reverse-engineering-assistant/main/ReVa/skills/ctf-pwn/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

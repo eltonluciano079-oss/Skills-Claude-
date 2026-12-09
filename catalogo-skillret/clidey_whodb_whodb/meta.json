@@ -1,0 +1,15 @@
+{
+ "id": "45c6e879-8750-47f2-a8db-ff7981362855",
+ "name": "whodb",
+ "namespace": "@clidey/whodb/whodb",
+ "author": "clidey",
+ "license": "apache-2.0",
+ "repo": "clidey/whodb",
+ "source_url": "https://github.com/clidey/whodb/tree/main/cli/external-plugin/whodb/skills/whodb",
+ "raw_url": "https://raw.githubusercontent.com/clidey/whodb/main/cli/external-plugin/whodb/skills/whodb/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "544a1a39-f0fd-4b60-97fd-0ecb77989002",
+ "name": "clarify",
+ "namespace": "@ArvorCo/Relentless/clarify",
+ "author": "ArvorCo",
+ "license": "mit",
+ "repo": "ArvorCo/Relentless",
+ "source_url": "https://github.com/ArvorCo/Relentless/tree/main/.claude/skills/clarify",
+ "raw_url": "https://raw.githubusercontent.com/ArvorCo/Relentless/main/.claude/skills/clarify/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b029e0e4-852f-42ce-8232-bf555e9cb5f0",
+ "name": "klondike-agent-workflow",
+ "namespace": "@ThomasRohde/klondike-spec-cli/klondike-agent-workflow",
+ "author": "ThomasRohde",
+ "license": "mit",
+ "repo": "ThomasRohde/klondike-spec-cli",
+ "source_url": "https://github.com/ThomasRohde/klondike-spec-cli/tree/master/.github/skills/klondike-agent-workflow",
+ "raw_url": "https://raw.githubusercontent.com/ThomasRohde/klondike-spec-cli/master/.github/skills/klondike-agent-workflow/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "597da8ac-4193-4842-b522-1c8b3f99dd5e",
+ "name": "plotting",
+ "namespace": "@yallup/claude-skills/plotting",
+ "author": "yallup",
+ "license": "mit",
+ "repo": "yallup/claude-skills",
+ "source_url": "https://github.com/yallup/claude-skills/tree/main/plugins/claude-skills/skills/plotting",
+ "raw_url": "https://raw.githubusercontent.com/yallup/claude-skills/main/plugins/claude-skills/skills/plotting/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

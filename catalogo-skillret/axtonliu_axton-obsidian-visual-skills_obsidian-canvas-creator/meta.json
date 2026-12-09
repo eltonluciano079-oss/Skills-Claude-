@@ -1,0 +1,15 @@
+{
+ "id": "63093469-dc1a-41ef-8885-b23811de7282",
+ "name": "obsidian-canvas-creator",
+ "namespace": "@axtonliu/axton-obsidian-visual-skills/obsidian-canvas-creator",
+ "author": "axtonliu",
+ "license": "mit",
+ "repo": "axtonliu/axton-obsidian-visual-skills",
+ "source_url": "https://github.com/axtonliu/axton-obsidian-visual-skills/tree/main/obsidian-canvas-creator",
+ "raw_url": "https://raw.githubusercontent.com/axtonliu/axton-obsidian-visual-skills/main/obsidian-canvas-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

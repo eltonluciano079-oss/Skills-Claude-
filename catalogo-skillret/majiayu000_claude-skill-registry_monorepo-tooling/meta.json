@@ -1,0 +1,15 @@
+{
+ "id": "33f7c438-8c16-4644-9a2d-69bf1b142a44",
+ "name": "monorepo-tooling",
+ "namespace": "@majiayu000/claude-skill-registry/monorepo-tooling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/monorepo-tooling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/monorepo-tooling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3292ac3d-6485-4493-932b-97669be73133",
+ "name": "information-security-manager-iso27001",
+ "namespace": "@alirezarezvani/claude-skills/information-security-manager-iso27001",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-skills",
+ "source_url": "https://github.com/alirezarezvani/claude-skills/tree/main/ra-qm-team/information-security-manager-iso27001",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-skills/main/ra-qm-team/information-security-manager-iso27001/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "security"
+}

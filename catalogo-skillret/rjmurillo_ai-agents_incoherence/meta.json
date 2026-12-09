@@ -1,0 +1,15 @@
+{
+ "id": "bc7ce408-d32c-40c6-9041-b5b3ad86bb1e",
+ "name": "incoherence",
+ "namespace": "@rjmurillo/ai-agents/incoherence",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/incoherence",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/incoherence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

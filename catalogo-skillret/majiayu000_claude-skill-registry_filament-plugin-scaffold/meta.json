@@ -1,0 +1,15 @@
+{
+ "id": "f662c2a9-6c67-441b-8f67-75e2063349de",
+ "name": "filament-plugin-scaffold",
+ "namespace": "@majiayu000/claude-skill-registry/filament-plugin-scaffold",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/filament-plugin-scaffold",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/filament-plugin-scaffold/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

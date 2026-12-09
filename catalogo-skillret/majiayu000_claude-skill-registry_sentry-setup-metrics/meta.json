@@ -1,0 +1,15 @@
+{
+ "id": "01fc5da6-c2b9-47dc-bb69-c177bfa24cc2",
+ "name": "sentry-setup-metrics",
+ "namespace": "@majiayu000/claude-skill-registry/sentry-setup-metrics",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/sentry-setup-metrics",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/sentry-setup-metrics/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

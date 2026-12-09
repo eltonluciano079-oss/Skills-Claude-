@@ -1,0 +1,15 @@
+{
+ "id": "34c8002c-8e76-4916-ba70-64d203950736",
+ "name": "google-workspace",
+ "namespace": "@andmarios/google-workspace-skill/SKILL.md",
+ "author": "andmarios",
+ "license": "mit",
+ "repo": "andmarios/google-workspace-skill",
+ "source_url": "https://github.com/andmarios/google-workspace-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/andmarios/google-workspace-skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "business_ops"
+}

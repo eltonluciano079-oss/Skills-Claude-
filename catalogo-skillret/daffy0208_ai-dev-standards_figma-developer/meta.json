@@ -1,0 +1,15 @@
+{
+ "id": "24206aad-ea33-4bd1-a590-c97c765773e0",
+ "name": "Figma Developer",
+ "namespace": "@daffy0208/ai-dev-standards/figma-developer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/figma-developer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/figma-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

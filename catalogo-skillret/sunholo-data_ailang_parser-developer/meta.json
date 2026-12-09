@@ -1,0 +1,15 @@
+{
+ "id": "17e82116-a65d-463f-b32b-3896a7d9c61c",
+ "name": "Parser Developer",
+ "namespace": "@sunholo-data/ailang/parser-developer",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/parser-developer",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/parser-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

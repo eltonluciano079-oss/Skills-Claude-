@@ -1,0 +1,15 @@
+{
+ "id": "af0aa9d7-8829-47d7-acc4-6b134371b66d",
+ "name": "dhh-rails-reviewer",
+ "namespace": "@i3ringit/antigravity-cortex/dhh-rails-reviewer",
+ "author": "i3ringit",
+ "license": "mit",
+ "repo": "i3ringit/antigravity-cortex",
+ "source_url": "https://github.com/i3ringit/antigravity-cortex/tree/main/.agent/skills/dhh-rails-reviewer",
+ "raw_url": "https://raw.githubusercontent.com/i3ringit/antigravity-cortex/main/.agent/skills/dhh-rails-reviewer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

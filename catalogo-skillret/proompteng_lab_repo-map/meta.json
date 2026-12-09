@@ -1,0 +1,15 @@
+{
+ "id": "e261c741-e6f6-4d6c-bf82-3b12d32aaf11",
+ "name": "repo-map",
+ "namespace": "@proompteng/lab/repo-map",
+ "author": "proompteng",
+ "license": "mit",
+ "repo": "proompteng/lab",
+ "source_url": "https://github.com/proompteng/lab/tree/main/skills/repo-map",
+ "raw_url": "https://raw.githubusercontent.com/proompteng/lab/main/skills/repo-map/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

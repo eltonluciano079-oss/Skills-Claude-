@@ -1,0 +1,15 @@
+{
+ "id": "47de1630-b317-4e4f-895e-405cc1ec8507",
+ "name": "Create Jira Bug",
+ "namespace": "@openshift-eng/ai-helpers/create-bug",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/jira/skills/create-bug",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/jira/skills/create-bug/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

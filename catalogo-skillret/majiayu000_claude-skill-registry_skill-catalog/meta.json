@@ -1,0 +1,15 @@
+{
+ "id": "b12abf84-98e8-40fc-af11-6008b20c7466",
+ "name": "skill-catalog",
+ "namespace": "@majiayu000/claude-skill-registry/skill-catalog",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/skill-catalog",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/skill-catalog/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

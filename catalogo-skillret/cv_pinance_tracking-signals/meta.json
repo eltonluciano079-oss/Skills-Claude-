@@ -1,0 +1,15 @@
+{
+ "id": "fa985700-f678-41ae-aede-545013c289fa",
+ "name": "tracking-signals",
+ "namespace": "@cv/pinance/tracking-signals",
+ "author": "cv",
+ "license": "mit",
+ "repo": "cv/pinance",
+ "source_url": "https://github.com/cv/pinance/tree/main/.pi/skills/tracking-signals",
+ "raw_url": "https://raw.githubusercontent.com/cv/pinance/main/.pi/skills/tracking-signals/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a47662a7-0143-4068-b1b2-dab194dc1ed8",
+ "name": "backend-development-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/backend-development-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/backend-development-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/backend-development-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

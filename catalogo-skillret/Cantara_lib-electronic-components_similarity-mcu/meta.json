@@ -1,0 +1,15 @@
+{
+ "id": "1ca34086-2bcc-47c6-92b0-477b118f9c07",
+ "name": "similarity-mcu",
+ "namespace": "@Cantara/lib-electronic-components/similarity-mcu",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/similarity-mcu",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/similarity-mcu/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f979e183-04e0-490f-96f2-d3303e6a0ce0",
+ "name": "fullstack-debugger",
+ "namespace": "@erichowens/some_claude_skills/fullstack-debugger",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/fullstack-debugger",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/fullstack-debugger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

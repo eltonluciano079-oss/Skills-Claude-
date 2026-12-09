@@ -1,0 +1,15 @@
+{
+ "id": "5e98be4f-f98b-4c91-925a-c2e19a83cd53",
+ "name": "git-worktrees",
+ "namespace": "@jagreehal/jagreehal-claude-skills/git-worktrees",
+ "author": "jagreehal",
+ "license": "mit",
+ "repo": "jagreehal/jagreehal-claude-skills",
+ "source_url": "https://github.com/jagreehal/jagreehal-claude-skills/tree/main/skills/git-worktrees",
+ "raw_url": "https://raw.githubusercontent.com/jagreehal/jagreehal-claude-skills/main/skills/git-worktrees/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

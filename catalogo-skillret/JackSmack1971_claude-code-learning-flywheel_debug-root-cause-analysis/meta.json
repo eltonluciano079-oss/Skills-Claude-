@@ -1,0 +1,15 @@
+{
+ "id": "4b8263d5-e46a-4852-a4cf-a7fd51a9f121",
+ "name": "debug-root-cause-analysis",
+ "namespace": "@JackSmack1971/claude-code-learning-flywheel/debug-root-cause-analysis",
+ "author": "JackSmack1971",
+ "license": "mit",
+ "repo": "JackSmack1971/claude-code-learning-flywheel",
+ "source_url": "https://github.com/JackSmack1971/claude-code-learning-flywheel/tree/claude/create-project-scaffold-wiVqZ/.claude/skills/debug-root-cause-analysis",
+ "raw_url": "https://raw.githubusercontent.com/JackSmack1971/claude-code-learning-flywheel/claude/create-project-scaffold-wiVqZ/.claude/skills/debug-root-cause-analysis/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "39b4f1d2-763a-4776-b20c-214a4bf9cd79",
+ "name": "rails-ai:security",
+ "namespace": "@zerobearing2/rails-ai/security",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/security",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

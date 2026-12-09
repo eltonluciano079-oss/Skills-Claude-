@@ -1,0 +1,15 @@
+{
+ "id": "9cce96b3-b996-4044-9cda-d9b1a0a25d5a",
+ "name": "schema-design",
+ "namespace": "@majiayu000/claude-skill-registry/schema-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/schema-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/schema-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

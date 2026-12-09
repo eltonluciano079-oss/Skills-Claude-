@@ -1,0 +1,15 @@
+{
+ "id": "eb86e21f-e017-413f-8cd3-b8dded0747ae",
+ "name": "refactor",
+ "namespace": "@pproenca/dot-skills/refactor",
+ "author": "pproenca",
+ "license": "mit",
+ "repo": "pproenca/dot-skills",
+ "source_url": "https://github.com/pproenca/dot-skills/tree/master/skills/.curated/refactor",
+ "raw_url": "https://raw.githubusercontent.com/pproenca/dot-skills/master/skills/.curated/refactor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

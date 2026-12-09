@@ -1,0 +1,15 @@
+{
+ "id": "43bb5312-7b14-4141-9894-4fd0605a38e8",
+ "name": "persona-intel",
+ "namespace": "@gtmagents/gtm-agents/persona-intel",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-calls/skills/persona-intel",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-calls/skills/persona-intel/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

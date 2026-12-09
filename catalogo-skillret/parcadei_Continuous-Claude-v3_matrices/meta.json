@@ -1,0 +1,15 @@
+{
+ "id": "672ebf45-36e0-4f6f-82ac-351b923e60c8",
+ "name": "matrices",
+ "namespace": "@parcadei/Continuous-Claude-v3/matrices",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/linear-algebra/matrices",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/linear-algebra/matrices/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

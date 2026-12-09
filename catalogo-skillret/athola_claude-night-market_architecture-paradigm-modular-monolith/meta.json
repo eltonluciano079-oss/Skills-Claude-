@@ -1,0 +1,15 @@
+{
+ "id": "79dfcba3-2e94-40de-922a-d82497ede579",
+ "name": "architecture-paradigm-modular-monolith",
+ "namespace": "@athola/claude-night-market/architecture-paradigm-modular-monolith",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/archetypes/skills/architecture-paradigm-modular-monolith",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/archetypes/skills/architecture-paradigm-modular-monolith/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

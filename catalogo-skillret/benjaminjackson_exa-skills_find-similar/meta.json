@@ -1,0 +1,15 @@
+{
+ "id": "0bd4923d-dbe6-4095-b34f-ceef02bb9af7",
+ "name": "exa-find-similar",
+ "namespace": "@benjaminjackson/exa-skills/find-similar",
+ "author": "benjaminjackson",
+ "license": "mit",
+ "repo": "benjaminjackson/exa-skills",
+ "source_url": "https://github.com/benjaminjackson/exa-skills/tree/main/exa-core/skills/find-similar",
+ "raw_url": "https://raw.githubusercontent.com/benjaminjackson/exa-skills/main/exa-core/skills/find-similar/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

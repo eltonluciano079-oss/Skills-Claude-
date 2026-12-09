@@ -1,0 +1,15 @@
+{
+ "id": "7d220246-9ef6-41f5-b0a0-5fa79aa33dbc",
+ "name": "agent-performance-engineer",
+ "namespace": "@Tony363/SuperClaude/agent-performance-engineer",
+ "author": "Tony363",
+ "license": "mit",
+ "repo": "Tony363/SuperClaude",
+ "source_url": "https://github.com/Tony363/SuperClaude/tree/main/.claude/skills/agent-performance-engineer",
+ "raw_url": "https://raw.githubusercontent.com/Tony363/SuperClaude/main/.claude/skills/agent-performance-engineer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

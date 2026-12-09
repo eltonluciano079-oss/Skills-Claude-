@@ -1,0 +1,15 @@
+{
+ "id": "a2bced61-d25c-4e6d-8715-ea89d3c416f9",
+ "name": "rendering-hoist-jsx",
+ "namespace": "@TheOrcDev/8bitcn-ui/rendering-hoist-jsx",
+ "author": "TheOrcDev",
+ "license": "mit",
+ "repo": "TheOrcDev/8bitcn-ui",
+ "source_url": "https://github.com/TheOrcDev/8bitcn-ui/tree/main/.claude/skills/rendering-hoist-jsx",
+ "raw_url": "https://raw.githubusercontent.com/TheOrcDev/8bitcn-ui/main/.claude/skills/rendering-hoist-jsx/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

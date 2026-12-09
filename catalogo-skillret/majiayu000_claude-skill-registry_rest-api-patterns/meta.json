@@ -1,0 +1,15 @@
+{
+ "id": "f55a349b-03a0-44c6-b7c6-b2ebe1ed4bc3",
+ "name": "rest-api-patterns",
+ "namespace": "@majiayu000/claude-skill-registry/rest-api-patterns",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/rest-api-patterns",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/rest-api-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

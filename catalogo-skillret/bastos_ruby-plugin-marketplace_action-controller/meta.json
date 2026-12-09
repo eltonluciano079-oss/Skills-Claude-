@@ -1,0 +1,15 @@
+{
+ "id": "f6153c17-4387-42f3-8e94-3ad0582a63e7",
+ "name": "action-controller",
+ "namespace": "@bastos/ruby-plugin-marketplace/action-controller",
+ "author": "bastos",
+ "license": "mit",
+ "repo": "bastos/ruby-plugin-marketplace",
+ "source_url": "https://github.com/bastos/ruby-plugin-marketplace/tree/main/plugins/ruby-on-rails/skills/action-controller",
+ "raw_url": "https://raw.githubusercontent.com/bastos/ruby-plugin-marketplace/main/plugins/ruby-on-rails/skills/action-controller/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

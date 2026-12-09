@@ -1,0 +1,15 @@
+{
+ "id": "cc9cf217-bb06-4cca-a62b-d009197c9ce7",
+ "name": "datadog-cli",
+ "namespace": "@majiayu000/claude-skill-registry/datadog-cli",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/datadog-cli",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/datadog-cli/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

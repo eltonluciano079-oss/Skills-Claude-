@@ -1,0 +1,15 @@
+{
+ "id": "e8e4b5d9-630f-47b4-a039-b4dc06994789",
+ "name": "security-audit",
+ "namespace": "@TheDecipherist/claude-code-mastery/security-audit",
+ "author": "TheDecipherist",
+ "license": "mit",
+ "repo": "TheDecipherist/claude-code-mastery",
+ "source_url": "https://github.com/TheDecipherist/claude-code-mastery/tree/main/skills/security-audit",
+ "raw_url": "https://raw.githubusercontent.com/TheDecipherist/claude-code-mastery/main/skills/security-audit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

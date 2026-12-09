@@ -1,0 +1,15 @@
+{
+ "id": "8777a8b8-e24f-46d1-beff-cfcbab079832",
+ "name": "PR-and-check",
+ "namespace": "@klaushofrichter/een-oauth-proxy/PR-and-check",
+ "author": "klaushofrichter",
+ "license": "mit",
+ "repo": "klaushofrichter/een-oauth-proxy",
+ "source_url": "https://github.com/klaushofrichter/een-oauth-proxy/tree/develop/.claude/skills/PR-and-check",
+ "raw_url": "https://raw.githubusercontent.com/klaushofrichter/een-oauth-proxy/develop/.claude/skills/PR-and-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

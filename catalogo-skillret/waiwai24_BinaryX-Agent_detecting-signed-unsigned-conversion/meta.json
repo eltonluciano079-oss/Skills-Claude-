@@ -1,0 +1,15 @@
+{
+ "id": "6169ca35-6328-4abc-b9f7-8647f3069432",
+ "name": "detecting-signed-unsigned-conversion",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-signed-unsigned-conversion",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-signed-unsigned-conversion",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-signed-unsigned-conversion/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

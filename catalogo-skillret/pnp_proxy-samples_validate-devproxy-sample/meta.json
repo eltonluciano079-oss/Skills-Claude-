@@ -1,0 +1,15 @@
+{
+ "id": "6a09e346-95bc-419e-be04-89e859990505",
+ "name": "validate-devproxy-sample",
+ "namespace": "@pnp/proxy-samples/validate-devproxy-sample",
+ "author": "pnp",
+ "license": "mit",
+ "repo": "pnp/proxy-samples",
+ "source_url": "https://github.com/pnp/proxy-samples/tree/main/.github/skills/validate-devproxy-sample",
+ "raw_url": "https://raw.githubusercontent.com/pnp/proxy-samples/main/.github/skills/validate-devproxy-sample/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

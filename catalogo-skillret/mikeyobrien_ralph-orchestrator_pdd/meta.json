@@ -1,0 +1,15 @@
+{
+ "id": "134dfd55-c627-4016-b8e8-d33ec066246e",
+ "name": "pdd",
+ "namespace": "@mikeyobrien/ralph-orchestrator/pdd",
+ "author": "mikeyobrien",
+ "license": "mit",
+ "repo": "mikeyobrien/ralph-orchestrator",
+ "source_url": "https://github.com/mikeyobrien/ralph-orchestrator/tree/main/.claude/skills/pdd",
+ "raw_url": "https://raw.githubusercontent.com/mikeyobrien/ralph-orchestrator/main/.claude/skills/pdd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

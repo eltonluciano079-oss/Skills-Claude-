@@ -1,0 +1,15 @@
+{
+ "id": "a521c3de-71b3-4d95-9279-0644d08b339f",
+ "name": "Snippet Generator",
+ "namespace": "@cyperx84/claude-code-plugin-examples/snippet-generator",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/01-beginner/code-snippets-plugin/skills/snippet-generator",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/01-beginner/code-snippets-plugin/skills/snippet-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

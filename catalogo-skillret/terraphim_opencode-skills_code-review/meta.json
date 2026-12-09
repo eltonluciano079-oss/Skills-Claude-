@@ -1,0 +1,15 @@
+{
+ "id": "8c4ac179-8ffb-427b-adb6-29c17ca4b4b9",
+ "name": "code-review",
+ "namespace": "@terraphim/opencode-skills/code-review",
+ "author": "terraphim",
+ "license": "apache-2.0",
+ "repo": "terraphim/opencode-skills",
+ "source_url": "https://github.com/terraphim/opencode-skills/tree/main/skill/code-review",
+ "raw_url": "https://raw.githubusercontent.com/terraphim/opencode-skills/main/skill/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

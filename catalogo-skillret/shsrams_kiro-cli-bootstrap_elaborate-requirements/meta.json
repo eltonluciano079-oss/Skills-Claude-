@@ -1,0 +1,15 @@
+{
+ "id": "4e55d8e4-d5f9-42bb-bfaa-40e9aae4ca2c",
+ "name": "Elaborate Requirements Skill",
+ "namespace": "@shsrams/kiro-cli-bootstrap/elaborate-requirements",
+ "author": "shsrams",
+ "license": "apache-2.0",
+ "repo": "shsrams/kiro-cli-bootstrap",
+ "source_url": "https://github.com/shsrams/kiro-cli-bootstrap/tree/main/skills/elaborate-requirements",
+ "raw_url": "https://raw.githubusercontent.com/shsrams/kiro-cli-bootstrap/main/skills/elaborate-requirements/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

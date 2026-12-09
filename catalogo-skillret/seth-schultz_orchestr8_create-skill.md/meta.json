@@ -1,0 +1,15 @@
+{
+ "id": "f183fa80-12bc-40e3-bdeb-6d35285d0612",
+ "name": "create-skill",
+ "namespace": "@seth-schultz/orchestr8/create-skill.md",
+ "author": "seth-schultz",
+ "license": "mit",
+ "repo": "seth-schultz/orchestr8",
+ "source_url": "https://github.com/seth-schultz/orchestr8/tree/main/plugins/orchestr8/prompts/create-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/seth-schultz/orchestr8/main/plugins/orchestr8/prompts/create-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3f627eae-8ce7-461d-981d-4c3fe1b5f85c",
+ "name": "opentrons-gripper",
+ "namespace": "@jkitchin/skillz/opentrons-gripper",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/laboratory/opentrons-gripper",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/laboratory/opentrons-gripper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

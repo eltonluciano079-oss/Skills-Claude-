@@ -1,0 +1,15 @@
+{
+ "id": "4a163359-a25b-4216-a645-b174c2fd5118",
+ "name": "generate-image",
+ "namespace": "@TomekGancarczyk/kata-workshop-cc/generate-image",
+ "author": "TomekGancarczyk",
+ "license": "mit",
+ "repo": "TomekGancarczyk/kata-workshop-cc",
+ "source_url": "https://github.com/TomekGancarczyk/kata-workshop-cc/tree/main/.claude/skills/generate-image",
+ "raw_url": "https://raw.githubusercontent.com/TomekGancarczyk/kata-workshop-cc/main/.claude/skills/generate-image/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "data_ml"
+}

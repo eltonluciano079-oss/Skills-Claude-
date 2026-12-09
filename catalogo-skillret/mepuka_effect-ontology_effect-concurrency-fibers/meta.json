@@ -1,0 +1,15 @@
+{
+ "id": "78b9702c-2723-4fc0-bb3b-e9e62acc235e",
+ "name": "effect-concurrency-fibers",
+ "namespace": "@mepuka/effect-ontology/effect-concurrency-fibers",
+ "author": "mepuka",
+ "license": "mit",
+ "repo": "mepuka/effect-ontology",
+ "source_url": "https://github.com/mepuka/effect-ontology/tree/main/.claude/skills/effect-concurrency-fibers",
+ "raw_url": "https://raw.githubusercontent.com/mepuka/effect-ontology/main/.claude/skills/effect-concurrency-fibers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

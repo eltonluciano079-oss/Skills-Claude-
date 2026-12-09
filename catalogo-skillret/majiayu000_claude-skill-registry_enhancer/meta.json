@@ -1,0 +1,15 @@
+{
+ "id": "d5899559-d74a-43f0-bae9-63f0e6f67fc8",
+ "name": "enhancer",
+ "namespace": "@majiayu000/claude-skill-registry/enhancer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/enhancer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/enhancer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

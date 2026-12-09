@@ -1,0 +1,15 @@
+{
+ "id": "cf99ec3b-e59a-4a0d-99f6-93ead45ee1dc",
+ "name": "worktree-manager",
+ "namespace": "@Michael0520/milo-claudekit/worktree-manager",
+ "author": "Michael0520",
+ "license": "mit",
+ "repo": "Michael0520/milo-claudekit",
+ "source_url": "https://github.com/Michael0520/milo-claudekit/tree/main/plugins/worktree-manager/skills/worktree-manager",
+ "raw_url": "https://raw.githubusercontent.com/Michael0520/milo-claudekit/main/plugins/worktree-manager/skills/worktree-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ac96de91-ed7b-4211-97ef-a4e563529212",
+ "name": "install-precommit",
+ "namespace": "@zbruhnke/claude-code-starter/install-precommit",
+ "author": "zbruhnke",
+ "license": "mit",
+ "repo": "zbruhnke/claude-code-starter",
+ "source_url": "https://github.com/zbruhnke/claude-code-starter/tree/main/.claude/skills/install-precommit",
+ "raw_url": "https://raw.githubusercontent.com/zbruhnke/claude-code-starter/main/.claude/skills/install-precommit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

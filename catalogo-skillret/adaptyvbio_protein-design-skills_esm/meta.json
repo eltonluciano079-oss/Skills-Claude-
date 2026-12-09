@@ -1,0 +1,15 @@
+{
+ "id": "0fe69da7-ebe6-449a-ad22-a024b8f3f3e1",
+ "name": "esm",
+ "namespace": "@adaptyvbio/protein-design-skills/esm",
+ "author": "adaptyvbio",
+ "license": "mit",
+ "repo": "adaptyvbio/protein-design-skills",
+ "source_url": "https://github.com/adaptyvbio/protein-design-skills/tree/main/skills/esm",
+ "raw_url": "https://raw.githubusercontent.com/adaptyvbio/protein-design-skills/main/skills/esm/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

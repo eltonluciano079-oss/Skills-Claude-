@@ -1,0 +1,15 @@
+{
+ "id": "e9ad8456-0bf7-4a0f-a69a-6b6f46fb8107",
+ "name": "story-planning",
+ "namespace": "@orbtyapp/orbty-eazy/story-planning",
+ "author": "orbtyapp",
+ "license": "mit",
+ "repo": "orbtyapp/orbty-eazy",
+ "source_url": "https://github.com/orbtyapp/orbty-eazy/tree/main/skills/story-planning",
+ "raw_url": "https://raw.githubusercontent.com/orbtyapp/orbty-eazy/main/skills/story-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

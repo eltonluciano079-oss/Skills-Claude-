@@ -1,0 +1,15 @@
+{
+ "id": "5ce236d9-e9e7-48c0-a71d-4cc92a2225f5",
+ "name": "docker-helper",
+ "namespace": "@jackspace/ClaudeSkillz/docker-helper",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/docker-helper",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/docker-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

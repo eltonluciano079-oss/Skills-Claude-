@@ -1,0 +1,15 @@
+{
+ "id": "aeca326f-c3e2-4a8c-a3a3-40936ccce334",
+ "name": "tanstack-table",
+ "namespace": "@secondsky/claude-skills/tanstack-table",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/tanstack-table/skills/tanstack-table",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/tanstack-table/skills/tanstack-table/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

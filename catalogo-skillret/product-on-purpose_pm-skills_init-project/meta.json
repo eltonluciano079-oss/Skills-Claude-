@@ -1,0 +1,15 @@
+{
+ "id": "317ee8b6-0bbe-44f4-86b9-fa8fdaa73429",
+ "name": "init-project",
+ "namespace": "@product-on-purpose/pm-skills/init-project",
+ "author": "product-on-purpose",
+ "license": "apache-2.0",
+ "repo": "product-on-purpose/pm-skills",
+ "source_url": "https://github.com/product-on-purpose/pm-skills/tree/main/.claude/skills/init-project",
+ "raw_url": "https://raw.githubusercontent.com/product-on-purpose/pm-skills/main/.claude/skills/init-project/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

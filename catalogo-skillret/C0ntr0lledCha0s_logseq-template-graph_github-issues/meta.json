@@ -1,0 +1,15 @@
+{
+ "id": "84e3f9de-2dcf-47ea-92bd-35c5e5406ece",
+ "name": "github-issues",
+ "namespace": "@C0ntr0lledCha0s/logseq-template-graph/github-issues",
+ "author": "C0ntr0lledCha0s",
+ "license": "mit",
+ "repo": "C0ntr0lledCha0s/logseq-template-graph",
+ "source_url": "https://github.com/C0ntr0lledCha0s/logseq-template-graph/tree/main/.claude/skills/github-issues",
+ "raw_url": "https://raw.githubusercontent.com/C0ntr0lledCha0s/logseq-template-graph/main/.claude/skills/github-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

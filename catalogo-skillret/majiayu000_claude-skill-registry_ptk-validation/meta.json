@@ -1,0 +1,15 @@
+{
+ "id": "62a9d968-48d4-41eb-a2f8-a26943916d07",
+ "name": "ptk-validation",
+ "namespace": "@majiayu000/claude-skill-registry/ptk-validation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/ptk-validation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/ptk-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

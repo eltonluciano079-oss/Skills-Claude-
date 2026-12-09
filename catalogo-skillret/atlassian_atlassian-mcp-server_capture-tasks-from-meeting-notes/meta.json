@@ -1,0 +1,15 @@
+{
+ "id": "45044931-3b4d-4463-b857-9f27998b4873",
+ "name": "capture-tasks-from-meeting-notes",
+ "namespace": "@atlassian/atlassian-mcp-server/capture-tasks-from-meeting-notes",
+ "author": "atlassian",
+ "license": "apache-2.0",
+ "repo": "atlassian/atlassian-mcp-server",
+ "source_url": "https://github.com/atlassian/atlassian-mcp-server/tree/main/skills/capture-tasks-from-meeting-notes",
+ "raw_url": "https://raw.githubusercontent.com/atlassian/atlassian-mcp-server/main/skills/capture-tasks-from-meeting-notes/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

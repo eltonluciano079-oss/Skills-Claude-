@@ -1,0 +1,15 @@
+{
+ "id": "8da4ac5b-1c79-457e-bff0-9da2353120ed",
+ "name": "ai-writing-assistant",
+ "namespace": "@melodic-software/claude-code-plugins/ai-writing-assistant",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/soft-skills/skills/ai-writing-assistant",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/soft-skills/skills/ai-writing-assistant/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

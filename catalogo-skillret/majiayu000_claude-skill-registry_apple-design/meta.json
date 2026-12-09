@@ -1,0 +1,15 @@
+{
+ "id": "e088e728-21a1-41b3-9adc-a9950579d93a",
+ "name": "apple-design",
+ "namespace": "@majiayu000/claude-skill-registry/apple-design",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/apple-design",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/apple-design/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

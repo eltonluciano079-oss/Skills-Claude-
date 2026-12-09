@@ -1,0 +1,15 @@
+{
+ "id": "fb8b90b2-5520-44d2-b0c1-a9c0bfd0ef4f",
+ "name": "analyze_repo_capabilities",
+ "namespace": "@CheekyCodexConjurer/aera-chart-engine/analyze_repo_capabilities",
+ "author": "CheekyCodexConjurer",
+ "license": "mit",
+ "repo": "CheekyCodexConjurer/aera-chart-engine",
+ "source_url": "https://github.com/CheekyCodexConjurer/aera-chart-engine/tree/main/.codex/skills/analyze_repo_capabilities",
+ "raw_url": "https://raw.githubusercontent.com/CheekyCodexConjurer/aera-chart-engine/main/.codex/skills/analyze_repo_capabilities/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

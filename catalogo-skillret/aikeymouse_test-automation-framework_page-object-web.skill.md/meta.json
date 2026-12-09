@@ -1,0 +1,15 @@
+{
+ "id": "b3760128-04b9-4c9a-ae50-9ff50045026d",
+ "name": "Web Page Object Generator",
+ "namespace": "@aikeymouse/test-automation-framework/page-object-web.skill.md",
+ "author": "aikeymouse",
+ "license": "mit",
+ "repo": "aikeymouse/test-automation-framework",
+ "source_url": "https://github.com/aikeymouse/test-automation-framework/tree/main/AIKeyMouse.CodeGen.CLI/Skills/PageObjects/page-object-web.skill.md",
+ "raw_url": "https://raw.githubusercontent.com/aikeymouse/test-automation-framework/main/AIKeyMouse.CodeGen.CLI/Skills/PageObjects/page-object-web.skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

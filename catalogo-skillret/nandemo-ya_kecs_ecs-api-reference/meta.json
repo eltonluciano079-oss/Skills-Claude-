@@ -1,0 +1,15 @@
+{
+ "id": "1ba2aced-e8a8-45cc-abe1-7a96502689dd",
+ "name": "ecs-api-reference",
+ "namespace": "@nandemo-ya/kecs/ecs-api-reference",
+ "author": "nandemo-ya",
+ "license": "apache-2.0",
+ "repo": "nandemo-ya/kecs",
+ "source_url": "https://github.com/nandemo-ya/kecs/tree/main/.claude/skills/ecs-api-reference",
+ "raw_url": "https://raw.githubusercontent.com/nandemo-ya/kecs/main/.claude/skills/ecs-api-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

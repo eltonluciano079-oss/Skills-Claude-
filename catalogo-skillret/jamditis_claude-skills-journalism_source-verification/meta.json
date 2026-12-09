@@ -1,0 +1,15 @@
+{
+ "id": "0e00f943-d201-4010-a475-d53d67d311e3",
+ "name": "source-verification",
+ "namespace": "@jamditis/claude-skills-journalism/source-verification",
+ "author": "jamditis",
+ "license": "mit",
+ "repo": "jamditis/claude-skills-journalism",
+ "source_url": "https://github.com/jamditis/claude-skills-journalism/tree/master/source-verification",
+ "raw_url": "https://raw.githubusercontent.com/jamditis/claude-skills-journalism/master/source-verification/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

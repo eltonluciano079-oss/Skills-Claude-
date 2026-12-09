@@ -1,0 +1,15 @@
+{
+ "id": "3ca55c06-e3fb-4ca5-8a73-aae1778ddb32",
+ "name": "create-issues",
+ "namespace": "@silver2dream/ai-workflow-kit/create-issues",
+ "author": "silver2dream",
+ "license": "apache-2.0",
+ "repo": "silver2dream/ai-workflow-kit",
+ "source_url": "https://github.com/silver2dream/ai-workflow-kit/tree/main/.ai/skills/create-issues",
+ "raw_url": "https://raw.githubusercontent.com/silver2dream/ai-workflow-kit/main/.ai/skills/create-issues/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

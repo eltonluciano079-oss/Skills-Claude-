@@ -1,0 +1,15 @@
+{
+ "id": "cb5528c5-5244-4827-97d2-22ec24da3794",
+ "name": "update-docs",
+ "namespace": "@rhofkens/ai-coding-starter-template/update-docs",
+ "author": "rhofkens",
+ "license": "mit",
+ "repo": "rhofkens/ai-coding-starter-template",
+ "source_url": "https://github.com/rhofkens/ai-coding-starter-template/tree/main/.claude/skills/update-docs",
+ "raw_url": "https://raw.githubusercontent.com/rhofkens/ai-coding-starter-template/main/.claude/skills/update-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

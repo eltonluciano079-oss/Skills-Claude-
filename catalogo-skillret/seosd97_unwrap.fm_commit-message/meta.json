@@ -1,0 +1,15 @@
+{
+ "id": "29746ad4-2db0-41a7-ad7d-1bc8e4016c48",
+ "name": "commit-message",
+ "namespace": "@seosd97/unwrap.fm/commit-message",
+ "author": "seosd97",
+ "license": "mit",
+ "repo": "seosd97/unwrap.fm",
+ "source_url": "https://github.com/seosd97/unwrap.fm/tree/main/.claude/skills/commit-message",
+ "raw_url": "https://raw.githubusercontent.com/seosd97/unwrap.fm/main/.claude/skills/commit-message/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

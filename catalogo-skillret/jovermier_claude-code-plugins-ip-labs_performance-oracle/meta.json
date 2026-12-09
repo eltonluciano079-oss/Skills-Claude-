@@ -1,0 +1,15 @@
+{
+ "id": "74c06779-8629-44bc-afb8-ac6748018015",
+ "name": "performance-oracle",
+ "namespace": "@jovermier/claude-code-plugins-ip-labs/performance-oracle",
+ "author": "jovermier",
+ "license": "mit",
+ "repo": "jovermier/claude-code-plugins-ip-labs",
+ "source_url": "https://github.com/jovermier/claude-code-plugins-ip-labs/tree/main/plugins/dev/agents/review/performance-oracle",
+ "raw_url": "https://raw.githubusercontent.com/jovermier/claude-code-plugins-ip-labs/main/plugins/dev/agents/review/performance-oracle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

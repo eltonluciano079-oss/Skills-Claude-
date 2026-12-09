@@ -1,0 +1,15 @@
+{
+ "id": "cbd313e6-f46a-4546-8100-5f3c5a659d17",
+ "name": "uimatch-suite",
+ "namespace": "@kosaki08/uimatch/uimatch-suite",
+ "author": "kosaki08",
+ "license": "mit",
+ "repo": "kosaki08/uimatch",
+ "source_url": "https://github.com/kosaki08/uimatch/tree/main/experiments/skills/uimatch-suite",
+ "raw_url": "https://raw.githubusercontent.com/kosaki08/uimatch/main/experiments/skills/uimatch-suite/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "ui_component",
+ "domain": "testing_qa"
+}

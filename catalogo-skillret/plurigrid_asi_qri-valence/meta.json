@@ -1,0 +1,15 @@
+{
+ "id": "65bc6f5a-08b0-47b5-acf8-8362afaebf0f",
+ "name": "qri-valence",
+ "namespace": "@plurigrid/asi/qri-valence",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/qri-valence",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/qri-valence/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

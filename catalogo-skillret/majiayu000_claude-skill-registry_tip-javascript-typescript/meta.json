@@ -1,0 +1,15 @@
+{
+ "id": "0771fddc-665f-42fc-ab08-a03722096121",
+ "name": "tip-javascript-typescript",
+ "namespace": "@majiayu000/claude-skill-registry/tip-javascript-typescript",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/tip-javascript-typescript",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/tip-javascript-typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

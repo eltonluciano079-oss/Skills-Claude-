@@ -1,0 +1,15 @@
+{
+ "id": "2a2fbec7-e359-42c7-bad3-0db2905efe08",
+ "name": "terway-troubleshooting",
+ "namespace": "@AliyunContainerService/terway/terway-troubleshooting",
+ "author": "AliyunContainerService",
+ "license": "apache-2.0",
+ "repo": "AliyunContainerService/terway",
+ "source_url": "https://github.com/AliyunContainerService/terway/tree/main/.claude/skills/terway-troubleshooting",
+ "raw_url": "https://raw.githubusercontent.com/AliyunContainerService/terway/main/.claude/skills/terway-troubleshooting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

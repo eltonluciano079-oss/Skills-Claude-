@@ -1,0 +1,15 @@
+{
+ "id": "6cf78793-71e5-411e-a137-4a64a9c15d69",
+ "name": "pdm-migration-specialist",
+ "namespace": "@paunchygent/skriptoteket/pdm",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/pdm",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/pdm/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

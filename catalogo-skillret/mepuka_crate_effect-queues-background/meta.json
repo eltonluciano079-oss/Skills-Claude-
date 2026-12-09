@@ -1,0 +1,15 @@
+{
+ "id": "03765146-41b7-4a0e-812e-9a1ead4543fb",
+ "name": "effect-queues-background",
+ "namespace": "@mepuka/crate/effect-queues-background",
+ "author": "mepuka",
+ "license": "mit",
+ "repo": "mepuka/crate",
+ "source_url": "https://github.com/mepuka/crate/tree/adjunct_new/.claude/skills/effect-queues-background",
+ "raw_url": "https://raw.githubusercontent.com/mepuka/crate/adjunct_new/.claude/skills/effect-queues-background/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

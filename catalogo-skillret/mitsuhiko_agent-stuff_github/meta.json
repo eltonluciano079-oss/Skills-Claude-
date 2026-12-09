@@ -1,0 +1,15 @@
+{
+ "id": "b26359a7-1097-4d26-a03d-25f45d0453e5",
+ "name": "github",
+ "namespace": "@mitsuhiko/agent-stuff/github",
+ "author": "mitsuhiko",
+ "license": "apache-2.0",
+ "repo": "mitsuhiko/agent-stuff",
+ "source_url": "https://github.com/mitsuhiko/agent-stuff/tree/main/skills/github",
+ "raw_url": "https://raw.githubusercontent.com/mitsuhiko/agent-stuff/main/skills/github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

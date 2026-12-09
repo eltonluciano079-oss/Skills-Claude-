@@ -1,0 +1,15 @@
+{
+ "id": "c86984b3-d83e-45d6-a083-3f6def3567b4",
+ "name": "ml-cv-specialist",
+ "namespace": "@alirezarezvani/claude-cto-team/ml-cv-specialist",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/ml-cv-specialist",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/ml-cv-specialist/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

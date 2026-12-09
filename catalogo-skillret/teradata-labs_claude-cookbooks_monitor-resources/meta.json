@@ -1,0 +1,15 @@
+{
+ "id": "bb23613b-b7cf-4f7b-af10-240e39553c5d",
+ "name": "monitor-resources",
+ "namespace": "@teradata-labs/claude-cookbooks/monitor-resources",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/operations/workloadmanagement/monitoring/monitor-resources",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/operations/workloadmanagement/monitoring/monitor-resources/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "93d2a631-7b62-4725-aa95-18e55edb6a98",
+ "name": "building-django-apps",
+ "namespace": "@doanchienthangdev/omgkit/django",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frameworks/django",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frameworks/django/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

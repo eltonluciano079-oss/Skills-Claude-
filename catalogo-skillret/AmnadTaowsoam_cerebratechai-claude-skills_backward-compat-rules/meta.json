@@ -1,0 +1,15 @@
+{
+ "id": "33a6810b-6298-476a-a640-e0e53ae44e7d",
+ "name": "Backward Compatibility Rules",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/backward-compat-rules",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/51-contracts-governance/backward-compat-rules",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/51-contracts-governance/backward-compat-rules/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

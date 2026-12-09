@@ -1,0 +1,15 @@
+{
+ "id": "3fc011fd-adf7-4e90-a344-7178dae3d7b7",
+ "name": "crisis-playbooks",
+ "namespace": "@gtmagents/gtm-agents/crisis-playbooks",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/pr-communications/skills/crisis-playbooks",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/pr-communications/skills/crisis-playbooks/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

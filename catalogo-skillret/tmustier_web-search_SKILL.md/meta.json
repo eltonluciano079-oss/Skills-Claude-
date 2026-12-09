@@ -1,0 +1,15 @@
+{
+ "id": "350284ff-cf70-42d1-a607-9148c568545a",
+ "name": "web-search",
+ "namespace": "@tmustier/web-search/SKILL.md",
+ "author": "tmustier",
+ "license": "mit",
+ "repo": "tmustier/web-search",
+ "source_url": "https://github.com/tmustier/web-search/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/tmustier/web-search/main/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

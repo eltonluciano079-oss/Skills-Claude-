@@ -1,0 +1,15 @@
+{
+ "id": "1b5b6107-e77b-4e52-ad8d-4c0abfb2f0fb",
+ "name": "fullstack-app",
+ "namespace": "@djliden/devrel-claude-code-plugin/fullstack-app",
+ "author": "djliden",
+ "license": "mit",
+ "repo": "djliden/devrel-claude-code-plugin",
+ "source_url": "https://github.com/djliden/devrel-claude-code-plugin/tree/main/devrel-autonomy/skills/fullstack-app",
+ "raw_url": "https://raw.githubusercontent.com/djliden/devrel-claude-code-plugin/main/devrel-autonomy/skills/fullstack-app/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "web_frontend"
+}

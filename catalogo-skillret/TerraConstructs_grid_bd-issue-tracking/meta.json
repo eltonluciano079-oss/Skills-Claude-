@@ -1,0 +1,15 @@
+{
+ "id": "9fd057cb-6b70-4f75-93c3-f3a9c637cc7f",
+ "name": "bd-issue-tracking",
+ "namespace": "@TerraConstructs/grid/bd-issue-tracking",
+ "author": "TerraConstructs",
+ "license": "apache-2.0",
+ "repo": "TerraConstructs/grid",
+ "source_url": "https://github.com/TerraConstructs/grid/tree/main/.claude/skills/bd-issue-tracking",
+ "raw_url": "https://raw.githubusercontent.com/TerraConstructs/grid/main/.claude/skills/bd-issue-tracking/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

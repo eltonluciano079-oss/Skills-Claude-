@@ -1,0 +1,15 @@
+{
+ "id": "0aaf6173-8c2c-4aff-8d67-539af7d778c0",
+ "name": "spatial-swiftui-developer",
+ "namespace": "@tomkrikorian/visionOSAgents/spatial-swiftui-developer",
+ "author": "tomkrikorian",
+ "license": "mit",
+ "repo": "tomkrikorian/visionOSAgents",
+ "source_url": "https://github.com/tomkrikorian/visionOSAgents/tree/main/skills/spatial-swiftui-developer",
+ "raw_url": "https://raw.githubusercontent.com/tomkrikorian/visionOSAgents/main/skills/spatial-swiftui-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

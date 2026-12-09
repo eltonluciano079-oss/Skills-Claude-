@@ -1,0 +1,15 @@
+{
+ "id": "ab7a5baf-8f45-4da6-ae3d-964b5b32a7bc",
+ "name": "model-provider-setup",
+ "namespace": "@aicodingstack/aicodingstack.io/model-provider-setup",
+ "author": "aicodingstack",
+ "license": "apache-2.0",
+ "repo": "aicodingstack/aicodingstack.io",
+ "source_url": "https://github.com/aicodingstack/aicodingstack.io/tree/main/.claude/skills/model-provider-setup",
+ "raw_url": "https://raw.githubusercontent.com/aicodingstack/aicodingstack.io/main/.claude/skills/model-provider-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

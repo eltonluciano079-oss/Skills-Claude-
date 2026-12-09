@@ -1,0 +1,15 @@
+{
+ "id": "eee7dbd8-519c-4323-9fdd-c201e0ad247c",
+ "name": "e2e",
+ "namespace": "@Higashi-Kota/drawing-explorer/e2e",
+ "author": "Higashi-Kota",
+ "license": "mit",
+ "repo": "Higashi-Kota/drawing-explorer",
+ "source_url": "https://github.com/Higashi-Kota/drawing-explorer/tree/main/.claude/skills/e2e",
+ "raw_url": "https://raw.githubusercontent.com/Higashi-Kota/drawing-explorer/main/.claude/skills/e2e/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bfc1417e-a99c-484b-aa80-46542c1c6342",
+ "name": "ghm-gate-check",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/ghm-gate-check",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/ghm-gate-check",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/ghm-gate-check/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

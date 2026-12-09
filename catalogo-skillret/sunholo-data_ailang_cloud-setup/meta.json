@@ -1,0 +1,15 @@
+{
+ "id": "6c358f26-d595-4320-8baf-b90083ee407b",
+ "name": "Cloud Environment Setup",
+ "namespace": "@sunholo-data/ailang/cloud-setup",
+ "author": "sunholo-data",
+ "license": "apache-2.0",
+ "repo": "sunholo-data/ailang",
+ "source_url": "https://github.com/sunholo-data/ailang/tree/dev/.claude/skills/cloud-setup",
+ "raw_url": "https://raw.githubusercontent.com/sunholo-data/ailang/dev/.claude/skills/cloud-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

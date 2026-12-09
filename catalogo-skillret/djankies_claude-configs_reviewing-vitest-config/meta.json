@@ -1,0 +1,15 @@
+{
+ "id": "f8adc409-5c33-40e5-aaf4-1fa3cdd7cd6a",
+ "name": "reviewing-vitest-config",
+ "namespace": "@djankies/claude-configs/reviewing-vitest-config",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/vitest-4/skills/reviewing-vitest-config",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/vitest-4/skills/reviewing-vitest-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

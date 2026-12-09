@@ -1,0 +1,15 @@
+{
+ "id": "74b1e856-dddc-4473-8273-fa2bde926ab9",
+ "name": "handler-source-control-bitbucket",
+ "namespace": "@majiayu000/claude-skill-registry/handler-source-control-bitbucket",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/handler-source-control-bitbucket",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/handler-source-control-bitbucket/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

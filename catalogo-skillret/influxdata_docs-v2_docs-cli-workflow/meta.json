@@ -1,0 +1,15 @@
+{
+ "id": "f946bd6b-9baf-4d7a-a180-c472b0c394a3",
+ "name": "docs-cli-workflow",
+ "namespace": "@influxdata/docs-v2/docs-cli-workflow",
+ "author": "influxdata",
+ "license": "mit",
+ "repo": "influxdata/docs-v2",
+ "source_url": "https://github.com/influxdata/docs-v2/tree/master/.claude/skills/docs-cli-workflow",
+ "raw_url": "https://raw.githubusercontent.com/influxdata/docs-v2/master/.claude/skills/docs-cli-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

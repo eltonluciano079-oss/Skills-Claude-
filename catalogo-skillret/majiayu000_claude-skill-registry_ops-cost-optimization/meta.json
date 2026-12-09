@@ -1,0 +1,15 @@
+{
+ "id": "36d7504e-caf5-4942-89f1-2d289fed4a57",
+ "name": "ops-cost-optimization",
+ "namespace": "@majiayu000/claude-skill-registry/ops-cost-optimization",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/ops-cost-optimization",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/ops-cost-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

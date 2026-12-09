@@ -1,0 +1,15 @@
+{
+ "id": "3bf63cbe-4ce4-497d-b892-6244e19a894c",
+ "name": "badminton-cli",
+ "namespace": "@pmatos/badminton-cli/badminton-cli",
+ "author": "pmatos",
+ "license": "mit",
+ "repo": "pmatos/badminton-cli",
+ "source_url": "https://github.com/pmatos/badminton-cli/tree/main/plugin/skills/badminton-cli",
+ "raw_url": "https://raw.githubusercontent.com/pmatos/badminton-cli/main/plugin/skills/badminton-cli/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "00568d35-fb00-4a96-a1b1-a8e3873b1bd5",
+ "name": "stimulus",
+ "namespace": "@sandnap/easy_notes/stimulus",
+ "author": "sandnap",
+ "license": "mit",
+ "repo": "sandnap/easy_notes",
+ "source_url": "https://github.com/sandnap/easy_notes/tree/main/.claude/skills/stimulus",
+ "raw_url": "https://raw.githubusercontent.com/sandnap/easy_notes/main/.claude/skills/stimulus/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

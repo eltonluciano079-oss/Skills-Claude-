@@ -1,0 +1,15 @@
+{
+ "id": "5ec4f219-56b2-4571-8dd0-fbe143a5487b",
+ "name": "gh-issue-triage",
+ "namespace": "@poindexter12/waypoint/gh-issue-triage",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/waypoint",
+ "source_url": "https://github.com/poindexter12/waypoint/tree/main/workflows/skills/gh-issue-triage",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/waypoint/main/workflows/skills/gh-issue-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

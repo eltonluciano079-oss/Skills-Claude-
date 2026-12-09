@@ -1,0 +1,15 @@
+{
+ "id": "468a6059-dc5e-4235-adcf-7bba6db4a5bf",
+ "name": "detecting-integer-overflow",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-integer-overflow",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-integer-overflow",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-integer-overflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

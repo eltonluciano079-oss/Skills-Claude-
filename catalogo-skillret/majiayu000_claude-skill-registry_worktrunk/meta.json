@@ -1,0 +1,15 @@
+{
+ "id": "6c7912ae-309c-499d-9957-8bb69ba33896",
+ "name": "worktrunk",
+ "namespace": "@majiayu000/claude-skill-registry/worktrunk",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/worktrunk",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/worktrunk/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

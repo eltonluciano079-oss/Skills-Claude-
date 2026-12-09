@@ -1,0 +1,15 @@
+{
+ "id": "7f799a34-ebeb-40cf-a21b-16e3e6a07b97",
+ "name": "vscode-workspace-setup",
+ "namespace": "@patricio0312rev/skills/vscode-workspace-setup",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/foundation/vscode-workspace-setup",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/foundation/vscode-workspace-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

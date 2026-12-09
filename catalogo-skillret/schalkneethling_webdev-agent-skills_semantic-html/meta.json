@@ -1,0 +1,15 @@
+{
+ "id": "23acc74c-bc1b-473e-92a6-b6161b46a32f",
+ "name": "semantic-html",
+ "namespace": "@schalkneethling/webdev-agent-skills/semantic-html",
+ "author": "schalkneethling",
+ "license": "mit",
+ "repo": "schalkneethling/webdev-agent-skills",
+ "source_url": "https://github.com/schalkneethling/webdev-agent-skills/tree/main/semantic-html",
+ "raw_url": "https://raw.githubusercontent.com/schalkneethling/webdev-agent-skills/main/semantic-html/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

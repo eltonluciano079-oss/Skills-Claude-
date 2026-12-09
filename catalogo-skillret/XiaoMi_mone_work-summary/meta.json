@@ -1,0 +1,15 @@
+{
+ "id": "e738a508-b0a5-435f-abc1-027677ee8ff7",
+ "name": "work-summary",
+ "namespace": "@XiaoMi/mone/work-summary",
+ "author": "XiaoMi",
+ "license": "apache-2.0",
+ "repo": "XiaoMi/mone",
+ "source_url": "https://github.com/XiaoMi/mone/tree/master/jcommon/skills/work-summary",
+ "raw_url": "https://raw.githubusercontent.com/XiaoMi/mone/master/jcommon/skills/work-summary/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

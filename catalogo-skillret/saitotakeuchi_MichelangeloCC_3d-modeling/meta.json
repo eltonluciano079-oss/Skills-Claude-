@@ -1,0 +1,15 @@
+{
+ "id": "a4e689a7-675a-431b-8412-69100bb43f80",
+ "name": "3d-modeling",
+ "namespace": "@saitotakeuchi/MichelangeloCC/3d-modeling",
+ "author": "saitotakeuchi",
+ "license": "mit",
+ "repo": "saitotakeuchi/MichelangeloCC",
+ "source_url": "https://github.com/saitotakeuchi/MichelangeloCC/tree/main/.claude/skills/3d-modeling",
+ "raw_url": "https://raw.githubusercontent.com/saitotakeuchi/MichelangeloCC/main/.claude/skills/3d-modeling/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

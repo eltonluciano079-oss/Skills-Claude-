@@ -1,0 +1,15 @@
+{
+ "id": "bbc71820-4080-40c5-9b53-acff7808b7f3",
+ "name": "dspy-bootstrap-fewshot",
+ "namespace": "@OmidZamani/dspy-skills/dspy-bootstrap-fewshot",
+ "author": "OmidZamani",
+ "license": "mit",
+ "repo": "OmidZamani/dspy-skills",
+ "source_url": "https://github.com/OmidZamani/dspy-skills/tree/master/skills/dspy-bootstrap-fewshot",
+ "raw_url": "https://raw.githubusercontent.com/OmidZamani/dspy-skills/master/skills/dspy-bootstrap-fewshot/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b52cc8f4-cffa-4524-b1c2-f9de8ccb78bf",
+ "name": "creating-kiro-agents",
+ "namespace": "@pr-pm/prpm/creating-kiro-agents",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/creating-kiro-agents",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/creating-kiro-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

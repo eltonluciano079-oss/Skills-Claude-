@@ -1,0 +1,15 @@
+{
+ "id": "6f82ea06-01ee-44f3-b11e-2790b5bc9293",
+ "name": "commit",
+ "namespace": "@aviatesk/JETLS.jl/commit",
+ "author": "aviatesk",
+ "license": "mit",
+ "repo": "aviatesk/JETLS.jl",
+ "source_url": "https://github.com/aviatesk/JETLS.jl/tree/master/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/aviatesk/JETLS.jl/master/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

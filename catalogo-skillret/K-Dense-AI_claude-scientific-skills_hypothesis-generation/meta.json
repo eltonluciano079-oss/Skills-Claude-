@@ -1,0 +1,15 @@
+{
+ "id": "2551bf51-e565-4014-9599-cef2b0d131f1",
+ "name": "hypothesis-generation",
+ "namespace": "@K-Dense-AI/claude-scientific-skills/hypothesis-generation",
+ "author": "K-Dense-AI",
+ "license": "mit",
+ "repo": "K-Dense-AI/claude-scientific-skills",
+ "source_url": "https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/scientific-skills/hypothesis-generation",
+ "raw_url": "https://raw.githubusercontent.com/K-Dense-AI/claude-scientific-skills/main/scientific-skills/hypothesis-generation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

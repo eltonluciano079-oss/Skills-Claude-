@@ -1,0 +1,15 @@
+{
+ "id": "4cdceca4-7ef3-4578-b6f3-a917c621ae24",
+ "name": "metrics",
+ "namespace": "@rjmurillo/ai-agents/metrics",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/metrics",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/metrics/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

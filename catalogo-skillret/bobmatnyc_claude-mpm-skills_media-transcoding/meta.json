@@ -1,0 +1,15 @@
+{
+ "id": "ece515c4-f4b8-4333-bfb9-2f762de11d03",
+ "name": "media-transcoding",
+ "namespace": "@bobmatnyc/claude-mpm-skills/media-transcoding",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/universal/infrastructure/media-transcoding",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/universal/infrastructure/media-transcoding/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

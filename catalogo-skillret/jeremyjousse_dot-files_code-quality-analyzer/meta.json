@@ -1,0 +1,15 @@
+{
+ "id": "ac4d467d-5c09-44f4-acc1-6681cd9de4bd",
+ "name": "code quality analyzer",
+ "namespace": "@jeremyjousse/dot-files/code-quality-analyzer",
+ "author": "jeremyjousse",
+ "license": "mit",
+ "repo": "jeremyjousse/dot-files",
+ "source_url": "https://github.com/jeremyjousse/dot-files/tree/main/ai/skills/code-quality-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/jeremyjousse/dot-files/main/ai/skills/code-quality-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

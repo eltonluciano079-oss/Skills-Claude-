@@ -1,0 +1,15 @@
+{
+ "id": "ec78d3e3-787b-4e1a-a59e-9f5b7873664c",
+ "name": "healthsim-networksim",
+ "namespace": "@mark64oswald/healthsim-workspace/networksim",
+ "author": "mark64oswald",
+ "license": "apache-2.0",
+ "repo": "mark64oswald/healthsim-workspace",
+ "source_url": "https://github.com/mark64oswald/healthsim-workspace/tree/main/skills/networksim",
+ "raw_url": "https://raw.githubusercontent.com/mark64oswald/healthsim-workspace/main/skills/networksim/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "559d48f3-6ab2-46ae-a397-67d4553bdb40",
+ "name": "security-fixer",
+ "namespace": "@jpoley/flowspec/security-fixer",
+ "author": "jpoley",
+ "license": "apache-2.0",
+ "repo": "jpoley/flowspec",
+ "source_url": "https://github.com/jpoley/flowspec/tree/main/src/flowspec_cli/templates/skills/security-fixer",
+ "raw_url": "https://raw.githubusercontent.com/jpoley/flowspec/main/src/flowspec_cli/templates/skills/security-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

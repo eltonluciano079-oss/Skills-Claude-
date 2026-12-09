@@ -1,0 +1,15 @@
+{
+ "id": "5b40e9df-e4ff-4fb6-a23c-5b2bb271069a",
+ "name": "adding-markdown-highlighted-comments",
+ "namespace": "@majiayu000/claude-skill-registry/adding-markdown-highlighted-comments",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/adding-markdown-highlighted-comments",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/adding-markdown-highlighted-comments/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

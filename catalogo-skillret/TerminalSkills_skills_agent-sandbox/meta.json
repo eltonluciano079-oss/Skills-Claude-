@@ -1,0 +1,15 @@
+{
+ "id": "a95f71bc-137a-4db4-9379-727e189de96b",
+ "name": "agent-sandbox",
+ "namespace": "@TerminalSkills/skills/agent-sandbox",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/agent-sandbox",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/agent-sandbox/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

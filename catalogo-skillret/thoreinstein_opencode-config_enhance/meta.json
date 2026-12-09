@@ -1,0 +1,15 @@
+{
+ "id": "f06137d0-e585-45fc-8f86-dbda08d74daf",
+ "name": "enhance",
+ "namespace": "@thoreinstein/opencode-config/enhance",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/enhance",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/enhance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

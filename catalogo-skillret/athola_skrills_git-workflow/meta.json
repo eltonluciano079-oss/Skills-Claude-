@@ -1,0 +1,15 @@
+{
+ "id": "dd2ab05a-c126-40aa-8d87-824ba912315b",
+ "name": "git-workflow",
+ "namespace": "@athola/skrills/git-workflow",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/skrills",
+ "source_url": "https://github.com/athola/skrills/tree/master/assets/demo-skills/git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/athola/skrills/master/assets/demo-skills/git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

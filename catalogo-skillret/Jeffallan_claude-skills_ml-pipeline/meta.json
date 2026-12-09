@@ -1,0 +1,15 @@
+{
+ "id": "f81edbb6-f579-45ee-a2c5-b5ba84b32194",
+ "name": "ml-pipeline",
+ "namespace": "@Jeffallan/claude-skills/ml-pipeline",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/ml-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/ml-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

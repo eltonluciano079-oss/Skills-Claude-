@@ -1,0 +1,15 @@
+{
+ "id": "702eb28e-b8e7-4c88-8629-475125c6f1c5",
+ "name": "pwa-development",
+ "namespace": "@travisjneuman/.claude/pwa-development",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/pwa-development",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/pwa-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

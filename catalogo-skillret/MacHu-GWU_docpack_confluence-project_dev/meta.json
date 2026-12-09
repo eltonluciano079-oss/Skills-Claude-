@@ -1,0 +1,15 @@
+{
+ "id": "f54e73f9-d4d4-4f5a-b8ab-49ffd30e4da4",
+ "name": "dev",
+ "namespace": "@MacHu-GWU/docpack_confluence-project/dev",
+ "author": "MacHu-GWU",
+ "license": "mit",
+ "repo": "MacHu-GWU/docpack_confluence-project",
+ "source_url": "https://github.com/MacHu-GWU/docpack_confluence-project/tree/main/.claude/skills/dev",
+ "raw_url": "https://raw.githubusercontent.com/MacHu-GWU/docpack_confluence-project/main/.claude/skills/dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

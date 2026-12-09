@@ -1,0 +1,15 @@
+{
+ "id": "4189108c-aeca-40d7-981f-5c8bb6d37cc0",
+ "name": "performance-optimizer",
+ "namespace": "@always-further/claude-extensions/performance-optimizer",
+ "author": "always-further",
+ "license": "mit",
+ "repo": "always-further/claude-extensions",
+ "source_url": "https://github.com/always-further/claude-extensions/tree/main/skills/performance-optimizer",
+ "raw_url": "https://raw.githubusercontent.com/always-further/claude-extensions/main/skills/performance-optimizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

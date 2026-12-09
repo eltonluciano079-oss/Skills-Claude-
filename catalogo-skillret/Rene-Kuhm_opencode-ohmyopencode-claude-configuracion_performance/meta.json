@@ -1,0 +1,15 @@
+{
+ "id": "090ad7a3-2b9c-4cf0-8a50-4ab92f804295",
+ "name": "performance",
+ "namespace": "@Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/performance",
+ "author": "Rene-Kuhm",
+ "license": "mit",
+ "repo": "Rene-Kuhm/opencode-ohmyopencode-claude-configuracion",
+ "source_url": "https://github.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/tree/main/skills/performance",
+ "raw_url": "https://raw.githubusercontent.com/Rene-Kuhm/opencode-ohmyopencode-claude-configuracion/main/skills/performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1b22f644-2c42-4f20-bf8a-1fdbcbd7fccc",
+ "name": "brain-sync",
+ "namespace": "@toroleapinc/claude-brain/brain-sync",
+ "author": "toroleapinc",
+ "license": "mit",
+ "repo": "toroleapinc/claude-brain",
+ "source_url": "https://github.com/toroleapinc/claude-brain/tree/main/skills/brain-sync",
+ "raw_url": "https://raw.githubusercontent.com/toroleapinc/claude-brain/main/skills/brain-sync/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

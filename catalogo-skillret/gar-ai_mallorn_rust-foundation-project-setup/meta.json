@@ -1,0 +1,15 @@
+{
+ "id": "d993b6c5-e034-45fc-b48e-6b225dfe607b",
+ "name": "rust-project-setup",
+ "namespace": "@gar-ai/mallorn/rust-foundation-project-setup",
+ "author": "gar-ai",
+ "license": "apache-2.0",
+ "repo": "gar-ai/mallorn",
+ "source_url": "https://github.com/gar-ai/mallorn/tree/main/.claude/skills/rust-foundation-project-setup",
+ "raw_url": "https://raw.githubusercontent.com/gar-ai/mallorn/main/.claude/skills/rust-foundation-project-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

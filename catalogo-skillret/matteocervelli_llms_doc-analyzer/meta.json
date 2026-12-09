@@ -1,0 +1,15 @@
+{
+ "id": "516db321-45e5-4471-9958-db825b692835",
+ "name": "doc-analyzer",
+ "namespace": "@matteocervelli/llms/doc-analyzer",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/.claude/skills/doc-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/.claude/skills/doc-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

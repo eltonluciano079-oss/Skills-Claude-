@@ -1,0 +1,15 @@
+{
+ "id": "992887bc-977f-4ce4-9df2-72e03a07a69b",
+ "name": "building-fastapi-apis",
+ "namespace": "@doanchienthangdev/omgkit/fastapi",
+ "author": "doanchienthangdev",
+ "license": "mit",
+ "repo": "doanchienthangdev/omgkit",
+ "source_url": "https://github.com/doanchienthangdev/omgkit/tree/main/plugin/skills/frameworks/fastapi",
+ "raw_url": "https://raw.githubusercontent.com/doanchienthangdev/omgkit/main/plugin/skills/frameworks/fastapi/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

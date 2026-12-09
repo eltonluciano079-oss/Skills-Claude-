@@ -1,0 +1,15 @@
+{
+ "id": "98db4e6a-2d5f-484d-a05a-655742f2d3cc",
+ "name": "slidev",
+ "namespace": "@kaovilai/k8s-cbt-s3mover-demo/slidev",
+ "author": "kaovilai",
+ "license": "mit",
+ "repo": "kaovilai/k8s-cbt-s3mover-demo",
+ "source_url": "https://github.com/kaovilai/k8s-cbt-s3mover-demo/tree/main/.claude/skills/slidev",
+ "raw_url": "https://raw.githubusercontent.com/kaovilai/k8s-cbt-s3mover-demo/main/.claude/skills/slidev/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "79a64940-9ecf-463e-817f-13baacba3dc7",
+ "name": "google-genai",
+ "namespace": "@yharuto0917/GoogleGenAI-AgentSkills-Python/google-genai",
+ "author": "yharuto0917",
+ "license": "mit",
+ "repo": "yharuto0917/GoogleGenAI-AgentSkills-Python",
+ "source_url": "https://github.com/yharuto0917/GoogleGenAI-AgentSkills-Python/tree/main/skills/google-genai",
+ "raw_url": "https://raw.githubusercontent.com/yharuto0917/GoogleGenAI-AgentSkills-Python/main/skills/google-genai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9761e909-705e-4cc7-b9cd-f489104e93dc",
+ "name": "commit",
+ "namespace": "@Codename-11/Stash-Downloader/commit",
+ "author": "Codename-11",
+ "license": "mit",
+ "repo": "Codename-11/Stash-Downloader",
+ "source_url": "https://github.com/Codename-11/Stash-Downloader/tree/main/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/Codename-11/Stash-Downloader/main/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

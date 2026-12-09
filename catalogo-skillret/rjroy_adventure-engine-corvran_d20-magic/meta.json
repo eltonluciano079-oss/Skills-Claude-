@@ -1,0 +1,15 @@
+{
+ "id": "03175732-4eca-4701-8c14-914eede2b48b",
+ "name": "d20-magic",
+ "namespace": "@rjroy/adventure-engine-corvran/d20-magic",
+ "author": "rjroy",
+ "license": "mit",
+ "repo": "rjroy/adventure-engine-corvran",
+ "source_url": "https://github.com/rjroy/adventure-engine-corvran/tree/master/d20-system/skills/d20-magic",
+ "raw_url": "https://raw.githubusercontent.com/rjroy/adventure-engine-corvran/master/d20-system/skills/d20-magic/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

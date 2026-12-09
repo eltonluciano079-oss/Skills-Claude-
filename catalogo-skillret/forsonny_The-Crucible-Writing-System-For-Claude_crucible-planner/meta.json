@@ -1,0 +1,15 @@
+{
+ "id": "7fb8f6a0-31ef-46dd-882f-c86d9948cc61",
+ "name": "crucible-planner",
+ "namespace": "@forsonny/The-Crucible-Writing-System-For-Claude/crucible-planner",
+ "author": "forsonny",
+ "license": "mit",
+ "repo": "forsonny/The-Crucible-Writing-System-For-Claude",
+ "source_url": "https://github.com/forsonny/The-Crucible-Writing-System-For-Claude/tree/main/skills/crucible-planner",
+ "raw_url": "https://raw.githubusercontent.com/forsonny/The-Crucible-Writing-System-For-Claude/main/skills/crucible-planner/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "product_design"
+}

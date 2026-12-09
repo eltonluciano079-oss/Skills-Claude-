@@ -1,0 +1,15 @@
+{
+ "id": "270f63b2-67c8-478d-b317-2284805f0594",
+ "name": "cinema-booking",
+ "namespace": "@majiayu000/claude-skill-registry/cinema-booking",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/cinema-booking",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/cinema-booking/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

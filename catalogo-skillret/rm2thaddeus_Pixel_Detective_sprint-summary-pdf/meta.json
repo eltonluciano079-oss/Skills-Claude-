@@ -1,0 +1,15 @@
+{
+ "id": "18d07c78-6372-4a0d-b991-8bcbea877ff9",
+ "name": "sprint-summary-pdf",
+ "namespace": "@rm2thaddeus/Pixel_Detective/sprint-summary-pdf",
+ "author": "rm2thaddeus",
+ "license": "mit",
+ "repo": "rm2thaddeus/Pixel_Detective",
+ "source_url": "https://github.com/rm2thaddeus/Pixel_Detective/tree/main/skills/sprint-summary-pdf",
+ "raw_url": "https://raw.githubusercontent.com/rm2thaddeus/Pixel_Detective/main/skills/sprint-summary-pdf/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

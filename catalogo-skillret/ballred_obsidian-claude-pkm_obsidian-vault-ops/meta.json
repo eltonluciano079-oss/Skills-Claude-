@@ -1,0 +1,15 @@
+{
+ "id": "c56f7ca3-9112-414c-99a4-62eac7b3b319",
+ "name": "obsidian-vault-ops",
+ "namespace": "@ballred/obsidian-claude-pkm/obsidian-vault-ops",
+ "author": "ballred",
+ "license": "mit",
+ "repo": "ballred/obsidian-claude-pkm",
+ "source_url": "https://github.com/ballred/obsidian-claude-pkm/tree/main/vault-template/.claude/skills/obsidian-vault-ops",
+ "raw_url": "https://raw.githubusercontent.com/ballred/obsidian-claude-pkm/main/vault-template/.claude/skills/obsidian-vault-ops/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

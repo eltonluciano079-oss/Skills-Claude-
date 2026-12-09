@@ -1,0 +1,15 @@
+{
+ "id": "330c0f57-4565-403a-b0a4-e947fbab375e",
+ "name": "shape-up",
+ "namespace": "@majiayu000/claude-skill-registry/shape-up",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/shape-up",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/shape-up/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "product_design"
+}

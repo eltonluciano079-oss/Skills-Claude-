@@ -1,0 +1,15 @@
+{
+ "id": "0e74b312-88d6-4e72-8060-7bfb90540142",
+ "name": "graphql-performance",
+ "namespace": "@majiayu000/claude-skill-registry/graphql-performance",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/graphql-performance",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/graphql-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

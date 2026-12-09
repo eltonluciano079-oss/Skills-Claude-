@@ -1,0 +1,15 @@
+{
+ "id": "697fb131-0b57-4267-b95d-25035c4a9d21",
+ "name": "github-access",
+ "namespace": "@majiayu000/claude-skill-registry/github-access",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/github-access",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/github-access/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

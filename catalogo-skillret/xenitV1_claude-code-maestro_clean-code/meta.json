@@ -1,0 +1,15 @@
+{
+ "id": "f6a2b60f-47f3-4973-a5fd-921014562c17",
+ "name": "clean-code",
+ "namespace": "@xenitV1/claude-code-maestro/clean-code",
+ "author": "xenitV1",
+ "license": "mit",
+ "repo": "xenitV1/claude-code-maestro",
+ "source_url": "https://github.com/xenitV1/claude-code-maestro/tree/main/skills/clean-code",
+ "raw_url": "https://raw.githubusercontent.com/xenitV1/claude-code-maestro/main/skills/clean-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

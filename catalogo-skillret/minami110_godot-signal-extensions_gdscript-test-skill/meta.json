@@ -1,0 +1,15 @@
+{
+ "id": "88f6bbd7-0a74-44b8-848d-9785914eb8d4",
+ "name": "GDScript Test",
+ "namespace": "@minami110/godot-signal-extensions/gdscript-test-skill",
+ "author": "minami110",
+ "license": "mit",
+ "repo": "minami110/godot-signal-extensions",
+ "source_url": "https://github.com/minami110/godot-signal-extensions/tree/main/.claude/skills/gdscript-test-skill",
+ "raw_url": "https://raw.githubusercontent.com/minami110/godot-signal-extensions/main/.claude/skills/gdscript-test-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

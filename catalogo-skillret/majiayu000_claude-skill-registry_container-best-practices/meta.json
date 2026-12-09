@@ -1,0 +1,15 @@
+{
+ "id": "ee51c482-5e16-4289-a730-6c2e69d15d79",
+ "name": "Container Best Practices",
+ "namespace": "@majiayu000/claude-skill-registry/container-best-practices",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/container-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/container-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

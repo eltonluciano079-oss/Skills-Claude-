@@ -1,0 +1,15 @@
+{
+ "id": "5eaa879d-b30b-4698-916c-5a2411d8a1ee",
+ "name": "aws-cloud",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/aws-cloud",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/aws-cloud",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/aws-cloud/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

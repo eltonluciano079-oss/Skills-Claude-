@@ -1,0 +1,15 @@
+{
+ "id": "29457957-d9d4-4660-91c8-3bdaded3f006",
+ "name": "Identity & Authentication",
+ "namespace": "@FlexNetOS/ripple-env/identity-auth",
+ "author": "FlexNetOS",
+ "license": "mit",
+ "repo": "FlexNetOS/ripple-env",
+ "source_url": "https://github.com/FlexNetOS/ripple-env/tree/main/.claude/skills/identity-auth",
+ "raw_url": "https://raw.githubusercontent.com/FlexNetOS/ripple-env/main/.claude/skills/identity-auth/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "269f3a8c-31df-44db-9002-59851f93da79",
+ "name": "react-router-setup",
+ "namespace": "@orient-bot/orient/react-router-setup",
+ "author": "orient-bot",
+ "license": "mit",
+ "repo": "orient-bot/orient",
+ "source_url": "https://github.com/orient-bot/orient/tree/main/.claude/skills/react-router-setup",
+ "raw_url": "https://raw.githubusercontent.com/orient-bot/orient/main/.claude/skills/react-router-setup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

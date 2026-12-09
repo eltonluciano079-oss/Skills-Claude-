@@ -1,0 +1,15 @@
+{
+ "id": "1e9b69a2-9bcb-426d-b7a6-2048dd378676",
+ "name": "csv-data-summarizer",
+ "namespace": "@leegonzales/AISkills/csv-data-summarizer",
+ "author": "leegonzales",
+ "license": "mit",
+ "repo": "leegonzales/AISkills",
+ "source_url": "https://github.com/leegonzales/AISkills/tree/main/CSVDataSummarizer/csv-data-summarizer",
+ "raw_url": "https://raw.githubusercontent.com/leegonzales/AISkills/main/CSVDataSummarizer/csv-data-summarizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

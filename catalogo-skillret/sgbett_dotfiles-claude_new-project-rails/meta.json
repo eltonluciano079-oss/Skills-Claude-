@@ -1,0 +1,15 @@
+{
+ "id": "811e9335-4d34-4bfa-b02c-065e1985e4b6",
+ "name": "new-project-rails",
+ "namespace": "@sgbett/dotfiles-claude/new-project-rails",
+ "author": "sgbett",
+ "license": "mit",
+ "repo": "sgbett/dotfiles-claude",
+ "source_url": "https://github.com/sgbett/dotfiles-claude/tree/master/skills/new-project-rails",
+ "raw_url": "https://raw.githubusercontent.com/sgbett/dotfiles-claude/master/skills/new-project-rails/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

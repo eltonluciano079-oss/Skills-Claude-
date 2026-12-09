@@ -1,0 +1,15 @@
+{
+ "id": "b4fb265b-12bf-48d2-a769-d6a1360b086c",
+ "name": "detecting-suspicious-assert",
+ "namespace": "@waiwai24/BinaryX-Agent/detecting-suspicious-assert",
+ "author": "waiwai24",
+ "license": "mit",
+ "repo": "waiwai24/BinaryX-Agent",
+ "source_url": "https://github.com/waiwai24/BinaryX-Agent/tree/main/.claude/skills/detecting-suspicious-assert",
+ "raw_url": "https://raw.githubusercontent.com/waiwai24/BinaryX-Agent/main/.claude/skills/detecting-suspicious-assert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

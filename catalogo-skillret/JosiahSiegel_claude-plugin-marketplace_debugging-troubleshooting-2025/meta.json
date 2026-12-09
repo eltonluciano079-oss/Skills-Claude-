@@ -1,0 +1,15 @@
+{
+ "id": "863b7260-7c97-4560-b893-24c90a7c2361",
+ "name": "debugging-troubleshooting-2025",
+ "namespace": "@JosiahSiegel/claude-plugin-marketplace/debugging-troubleshooting-2025",
+ "author": "JosiahSiegel",
+ "license": "mit",
+ "repo": "JosiahSiegel/claude-plugin-marketplace",
+ "source_url": "https://github.com/JosiahSiegel/claude-plugin-marketplace/tree/main/plugins/bash-master/skills/debugging-troubleshooting-2025",
+ "raw_url": "https://raw.githubusercontent.com/JosiahSiegel/claude-plugin-marketplace/main/plugins/bash-master/skills/debugging-troubleshooting-2025/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

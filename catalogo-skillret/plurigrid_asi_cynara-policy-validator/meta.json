@@ -1,0 +1,15 @@
+{
+ "id": "e5c4c3b1-24a0-45a4-bfba-f13de72149b1",
+ "name": "cynara-policy-validator",
+ "namespace": "@plurigrid/asi/cynara-policy-validator",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/cynara-policy-validator",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/cynara-policy-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

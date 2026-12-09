@@ -1,0 +1,15 @@
+{
+ "id": "916de129-4d9a-497c-87a9-35fe3deb3e4d",
+ "name": "code-reviewer",
+ "namespace": "@antonbelev/claude-owl/example-skill.md",
+ "author": "antonbelev",
+ "license": "mit",
+ "repo": "antonbelev/claude-owl",
+ "source_url": "https://github.com/antonbelev/claude-owl/tree/develop/project-docs/example-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/antonbelev/claude-owl/develop/project-docs/example-skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

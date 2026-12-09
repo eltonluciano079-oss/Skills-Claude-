@@ -1,0 +1,15 @@
+{
+ "id": "da6dffaa-240f-4e8f-b1f6-c503f21a88f0",
+ "name": "spec-manager",
+ "namespace": "@hiroshi75/ccplugins/spec-manager",
+ "author": "hiroshi75",
+ "license": "mit",
+ "repo": "hiroshi75/ccplugins",
+ "source_url": "https://github.com/hiroshi75/ccplugins/tree/main/spec-manager-plugin/skills/spec-manager",
+ "raw_url": "https://raw.githubusercontent.com/hiroshi75/ccplugins/main/spec-manager-plugin/skills/spec-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

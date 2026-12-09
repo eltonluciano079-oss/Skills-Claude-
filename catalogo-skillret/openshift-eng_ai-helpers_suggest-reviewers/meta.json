@@ -1,0 +1,15 @@
+{
+ "id": "0bfb1876-f2aa-4e34-82da-d9283d0537e2",
+ "name": "Suggest Reviewers Helper",
+ "namespace": "@openshift-eng/ai-helpers/suggest-reviewers",
+ "author": "openshift-eng",
+ "license": "apache-2.0",
+ "repo": "openshift-eng/ai-helpers",
+ "source_url": "https://github.com/openshift-eng/ai-helpers/tree/main/plugins/git/skills/suggest-reviewers",
+ "raw_url": "https://raw.githubusercontent.com/openshift-eng/ai-helpers/main/plugins/git/skills/suggest-reviewers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

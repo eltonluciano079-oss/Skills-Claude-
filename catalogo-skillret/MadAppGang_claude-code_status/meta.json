@@ -1,0 +1,15 @@
+{
+ "id": "5658ef27-ba35-4286-ac30-f56f8dab6682",
+ "name": "status",
+ "namespace": "@MadAppGang/claude-code/status",
+ "author": "MadAppGang",
+ "license": "mit",
+ "repo": "MadAppGang/claude-code",
+ "source_url": "https://github.com/MadAppGang/claude-code/tree/main/plugins/conductor/skills/status",
+ "raw_url": "https://raw.githubusercontent.com/MadAppGang/claude-code/main/plugins/conductor/skills/status/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

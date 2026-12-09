@@ -1,0 +1,15 @@
+{
+ "id": "7441990e-567c-428e-85b6-a30f288e9f98",
+ "name": "experiment-report",
+ "namespace": "@majiayu000/claude-skill-registry/experiment-report",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/experiment-report",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/experiment-report/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

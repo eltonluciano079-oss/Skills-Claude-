@@ -1,0 +1,15 @@
+{
+ "id": "bb47fa3b-d6a4-4021-abc1-ed7a17f2ace5",
+ "name": "names-check",
+ "namespace": "@hereinthehive/gotrino-inclusion/names-check",
+ "author": "hereinthehive",
+ "license": "mit",
+ "repo": "hereinthehive/gotrino-inclusion",
+ "source_url": "https://github.com/hereinthehive/gotrino-inclusion/tree/main/skills/names-check",
+ "raw_url": "https://raw.githubusercontent.com/hereinthehive/gotrino-inclusion/main/skills/names-check/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "data",
+ "domain": "testing_qa"
+}

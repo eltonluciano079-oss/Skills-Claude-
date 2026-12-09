@@ -1,0 +1,15 @@
+{
+ "id": "25c78760-39bb-4485-9bbb-99bc301cacdc",
+ "name": "sequential-thinking",
+ "namespace": "@Shavakan/claude-marketplace/sequential-thinking",
+ "author": "Shavakan",
+ "license": "mit",
+ "repo": "Shavakan/claude-marketplace",
+ "source_url": "https://github.com/Shavakan/claude-marketplace/tree/main/skills/sequential-thinking",
+ "raw_url": "https://raw.githubusercontent.com/Shavakan/claude-marketplace/main/skills/sequential-thinking/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

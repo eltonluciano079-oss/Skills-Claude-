@@ -1,0 +1,15 @@
+{
+ "id": "1c4dd2dd-2f8b-4638-8b41-f656408eb3bd",
+ "name": "when-using-advanced-swarm-use-swarm-advanced",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-using-advanced-swarm-use-swarm-advanced",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/workflow/when-using-advanced-swarm-use-swarm-advanced",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/workflow/when-using-advanced-swarm-use-swarm-advanced/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

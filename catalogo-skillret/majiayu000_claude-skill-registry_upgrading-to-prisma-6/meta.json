@@ -1,0 +1,15 @@
+{
+ "id": "0310de1f-9f1a-43e1-bace-1cf38f1c46a5",
+ "name": "upgrading-to-prisma-6",
+ "namespace": "@majiayu000/claude-skill-registry/upgrading-to-prisma-6",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/upgrading-to-prisma-6",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/upgrading-to-prisma-6/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

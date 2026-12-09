@@ -1,0 +1,15 @@
+{
+ "id": "0be35a7a-952c-407d-aa0a-8fe33c8ed99a",
+ "name": "idse-developer-agent",
+ "namespace": "@tjpilant/idse-developer-agent/claude-skill",
+ "author": "tjpilant",
+ "license": "mit",
+ "repo": "tjpilant/idse-developer-agent",
+ "source_url": "https://github.com/tjpilant/idse-developer-agent/tree/main/integrations/claude-skill",
+ "raw_url": "https://raw.githubusercontent.com/tjpilant/idse-developer-agent/main/integrations/claude-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ba1013aa-c45e-4428-ad91-3df01f6fdba3",
+ "name": "Git Workflow",
+ "namespace": "@ThamJiaHe/claude-prompt-engineering-guide/git-workflow-skill.md",
+ "author": "ThamJiaHe",
+ "license": "mit",
+ "repo": "ThamJiaHe/claude-prompt-engineering-guide",
+ "source_url": "https://github.com/ThamJiaHe/claude-prompt-engineering-guide/tree/main/skills/examples/git-workflow-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/ThamJiaHe/claude-prompt-engineering-guide/main/skills/examples/git-workflow-skill.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

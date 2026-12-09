@@ -1,0 +1,15 @@
+{
+ "id": "a66fe526-3a95-46fc-a0bb-ca0c14123392",
+ "name": "tla-specification",
+ "namespace": "@melodic-software/claude-code-plugins/tla-specification",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/formal-specification/skills/tla-specification",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/formal-specification/skills/tla-specification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "systems"
+}

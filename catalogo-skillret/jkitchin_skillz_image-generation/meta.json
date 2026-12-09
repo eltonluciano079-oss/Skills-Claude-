@@ -1,0 +1,15 @@
+{
+ "id": "41764c0c-56fa-4100-b62d-04f4e2c909a7",
+ "name": "image-generation",
+ "namespace": "@jkitchin/skillz/image-generation",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/creative/image-generation",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/creative/image-generation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

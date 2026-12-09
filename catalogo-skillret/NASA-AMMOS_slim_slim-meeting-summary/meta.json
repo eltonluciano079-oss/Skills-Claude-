@@ -1,0 +1,15 @@
+{
+ "id": "204e381d-b749-41f9-8227-79c43ce2dc3e",
+ "name": "slim-meeting-summary",
+ "namespace": "@NASA-AMMOS/slim/slim-meeting-summary",
+ "author": "NASA-AMMOS",
+ "license": "apache-2.0",
+ "repo": "NASA-AMMOS/slim",
+ "source_url": "https://github.com/NASA-AMMOS/slim/tree/main/static/marketplace/skills/slim-meeting-summary",
+ "raw_url": "https://raw.githubusercontent.com/NASA-AMMOS/slim/main/static/marketplace/skills/slim-meeting-summary/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

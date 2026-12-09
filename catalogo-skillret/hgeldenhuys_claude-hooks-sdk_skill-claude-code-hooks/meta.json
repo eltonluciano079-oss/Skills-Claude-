@@ -1,0 +1,15 @@
+{
+ "id": "31f1d793-b2f3-45da-a586-a79ce0c0c1be",
+ "name": "claude-code-hooks",
+ "namespace": "@hgeldenhuys/claude-hooks-sdk/skill-claude-code-hooks",
+ "author": "hgeldenhuys",
+ "license": "mit",
+ "repo": "hgeldenhuys/claude-hooks-sdk",
+ "source_url": "https://github.com/hgeldenhuys/claude-hooks-sdk/tree/main/.claude-plugin/plugins/skill-claude-code-hooks",
+ "raw_url": "https://raw.githubusercontent.com/hgeldenhuys/claude-hooks-sdk/main/.claude-plugin/plugins/skill-claude-code-hooks/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

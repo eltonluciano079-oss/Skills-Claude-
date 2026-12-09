@@ -1,0 +1,15 @@
+{
+ "id": "0596f9aa-f871-4ca3-985a-279934626b51",
+ "name": "updating-op-secrets",
+ "namespace": "@leefowlercu/agent-kit/op-secrets-updater",
+ "author": "leefowlercu",
+ "license": "mit",
+ "repo": "leefowlercu/agent-kit",
+ "source_url": "https://github.com/leefowlercu/agent-kit/tree/master/plugins/op-secrets-manager/skills/op-secrets-updater",
+ "raw_url": "https://raw.githubusercontent.com/leefowlercu/agent-kit/master/plugins/op-secrets-manager/skills/op-secrets-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "af81fd4c-a74e-4f34-b8e3-2165b57519e9",
+ "name": "error-tracking",
+ "namespace": "@aj-geddes/useful-ai-prompts/error-tracking",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/error-tracking",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/error-tracking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

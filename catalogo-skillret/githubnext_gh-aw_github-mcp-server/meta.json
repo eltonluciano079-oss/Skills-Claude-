@@ -1,0 +1,15 @@
+{
+ "id": "d841206c-f5a8-46e0-bb61-51f3a8fe6e87",
+ "name": "github-mcp-server",
+ "namespace": "@githubnext/gh-aw/github-mcp-server",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/github-mcp-server",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/github-mcp-server/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "api",
+ "domain": "developer_tools"
+}

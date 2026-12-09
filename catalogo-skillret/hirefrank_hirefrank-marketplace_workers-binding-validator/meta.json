@@ -1,0 +1,15 @@
+{
+ "id": "700006f0-1b1a-4160-95ce-ada8884c6534",
+ "name": "workers-binding-validator",
+ "namespace": "@hirefrank/hirefrank-marketplace/workers-binding-validator",
+ "author": "hirefrank",
+ "license": "mit",
+ "repo": "hirefrank/hirefrank-marketplace",
+ "source_url": "https://github.com/hirefrank/hirefrank-marketplace/tree/main/plugins/edge-stack/skills/workers-binding-validator",
+ "raw_url": "https://raw.githubusercontent.com/hirefrank/hirefrank-marketplace/main/plugins/edge-stack/skills/workers-binding-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

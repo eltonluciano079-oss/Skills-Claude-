@@ -1,0 +1,15 @@
+{
+ "id": "4a617456-574c-4afa-8d7b-251e15f73f6b",
+ "name": "workflow-composer",
+ "namespace": "@Lordjiggy/claude-code-marketplace/workflow-composer",
+ "author": "Lordjiggy",
+ "license": "apache-2.0",
+ "repo": "Lordjiggy/claude-code-marketplace",
+ "source_url": "https://github.com/Lordjiggy/claude-code-marketplace/tree/main/skills/automation/workflow-composer",
+ "raw_url": "https://raw.githubusercontent.com/Lordjiggy/claude-code-marketplace/main/skills/automation/workflow-composer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

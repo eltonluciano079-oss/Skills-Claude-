@@ -1,0 +1,15 @@
+{
+ "id": "a4743cb0-00a7-4255-ba0d-ad56c3047442",
+ "name": "second-order-odes",
+ "namespace": "@parcadei/Continuous-Claude-v3/second-order-odes",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/odes-pdes/second-order-odes",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/odes-pdes/second-order-odes/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

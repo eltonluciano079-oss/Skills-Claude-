@@ -1,0 +1,15 @@
+{
+ "id": "1e8bf8de-bfcb-4b4d-8b04-6ec04056a24c",
+ "name": "azure-openai",
+ "namespace": "@TerminalSkills/skills/azure-openai",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/azure-openai",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/azure-openai/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

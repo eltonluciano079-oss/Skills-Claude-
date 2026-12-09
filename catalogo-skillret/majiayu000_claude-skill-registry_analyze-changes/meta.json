@@ -1,0 +1,15 @@
+{
+ "id": "7b590f38-c29d-464b-9cdb-fda0b52290cf",
+ "name": "analyze-changes",
+ "namespace": "@majiayu000/claude-skill-registry/analyze-changes",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/analyze-changes",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/analyze-changes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

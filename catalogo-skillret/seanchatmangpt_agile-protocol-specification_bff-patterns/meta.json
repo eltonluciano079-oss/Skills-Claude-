@@ -1,0 +1,15 @@
+{
+ "id": "81b60a81-d322-4202-bf6d-9df47df4b76f",
+ "name": "bff-patterns",
+ "namespace": "@seanchatmangpt/agile-protocol-specification/bff-patterns",
+ "author": "seanchatmangpt",
+ "license": "mit",
+ "repo": "seanchatmangpt/agile-protocol-specification",
+ "source_url": "https://github.com/seanchatmangpt/agile-protocol-specification/tree/main/.claude/skills/bff-patterns",
+ "raw_url": "https://raw.githubusercontent.com/seanchatmangpt/agile-protocol-specification/main/.claude/skills/bff-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "35624232-4738-45b0-a31a-75e0f898f3e3",
+ "name": "release-guide-info",
+ "namespace": "@LerianStudio/ring/release-guide-info",
+ "author": "LerianStudio",
+ "license": "apache-2.0",
+ "repo": "LerianStudio/ring",
+ "source_url": "https://github.com/LerianStudio/ring/tree/main/default/skills/release-guide-info",
+ "raw_url": "https://raw.githubusercontent.com/LerianStudio/ring/main/default/skills/release-guide-info/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

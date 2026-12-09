@@ -1,0 +1,15 @@
+{
+ "id": "190c1533-45bb-4a81-ac52-e07f8826108b",
+ "name": "spec-management",
+ "namespace": "@melodic-software/claude-code-plugins/spec-management",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/spec-driven-development/skills/spec-management",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/spec-driven-development/skills/spec-management/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

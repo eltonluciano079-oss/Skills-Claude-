@@ -1,0 +1,15 @@
+{
+ "id": "7f450c4d-c019-40ff-9524-b67db1c07981",
+ "name": "Wheels Model Generator",
+ "namespace": "@wheels-dev/wheels/wheels-model-generator",
+ "author": "wheels-dev",
+ "license": "apache-2.0",
+ "repo": "wheels-dev/wheels",
+ "source_url": "https://github.com/wheels-dev/wheels/tree/develop/examples/tweet/.claude/skills/wheels-model-generator",
+ "raw_url": "https://raw.githubusercontent.com/wheels-dev/wheels/develop/examples/tweet/.claude/skills/wheels-model-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

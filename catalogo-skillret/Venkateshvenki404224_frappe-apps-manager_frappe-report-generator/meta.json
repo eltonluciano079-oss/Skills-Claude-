@@ -1,0 +1,15 @@
+{
+ "id": "5d992fde-335e-41e1-b216-d0cd8b11c4e7",
+ "name": "frappe-report-generator",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-report-generator",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-report-generator",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-report-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ddfbdc07-b7df-4dd7-9678-ff807a281376",
+ "name": "fetching-github-prs-to-review",
+ "namespace": "@majiayu000/claude-skill-registry/fetching-github-prs-to-review",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/fetching-github-prs-to-review",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/fetching-github-prs-to-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

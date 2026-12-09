@@ -1,0 +1,15 @@
+{
+ "id": "2db1e16f-bab8-4da1-8785-b4257098faa8",
+ "name": "prisma-diagram",
+ "namespace": "@majiayu000/claude-skill-registry/prisma-diagram",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/prisma-diagram",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/prisma-diagram/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

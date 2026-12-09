@@ -1,0 +1,15 @@
+{
+ "id": "6468a836-6eb4-464b-8599-66380eeecfb0",
+ "name": "blockbench-modeling",
+ "namespace": "@jasonjgardner/blockbench-mcp-project/blockbench-modeling",
+ "author": "jasonjgardner",
+ "license": "apache-2.0",
+ "repo": "jasonjgardner/blockbench-mcp-project",
+ "source_url": "https://github.com/jasonjgardner/blockbench-mcp-project/tree/main/skills/blockbench-modeling",
+ "raw_url": "https://raw.githubusercontent.com/jasonjgardner/blockbench-mcp-project/main/skills/blockbench-modeling/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

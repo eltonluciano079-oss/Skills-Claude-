@@ -1,0 +1,15 @@
+{
+ "id": "f05a0e75-61de-4734-9157-6e88d7a01e4a",
+ "name": "ctx:parallel-expert",
+ "namespace": "@Shakes-tzd/contextune/parallel-development-expert",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/skills/parallel-development-expert",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/skills/parallel-development-expert/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

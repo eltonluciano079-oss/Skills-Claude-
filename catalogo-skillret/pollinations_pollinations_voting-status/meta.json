@@ -1,0 +1,15 @@
+{
+ "id": "eb4654c7-1abd-4628-8c50-dd5e755f9a97",
+ "name": "voting-status",
+ "namespace": "@pollinations/pollinations/voting-status",
+ "author": "pollinations",
+ "license": "mit",
+ "repo": "pollinations/pollinations",
+ "source_url": "https://github.com/pollinations/pollinations/tree/main/.claude/skills/voting-status",
+ "raw_url": "https://raw.githubusercontent.com/pollinations/pollinations/main/.claude/skills/voting-status/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

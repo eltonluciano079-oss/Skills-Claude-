@@ -1,0 +1,15 @@
+{
+ "id": "cb648449-5f2b-4eca-a060-d766a6e236da",
+ "name": "exploiting-cloud-platforms",
+ "namespace": "@trilwu/secskills/cloud-security",
+ "author": "trilwu",
+ "license": "mit",
+ "repo": "trilwu/secskills",
+ "source_url": "https://github.com/trilwu/secskills/tree/main/secskills/skills/cloud-security",
+ "raw_url": "https://raw.githubusercontent.com/trilwu/secskills/main/secskills/skills/cloud-security/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "security"
+}

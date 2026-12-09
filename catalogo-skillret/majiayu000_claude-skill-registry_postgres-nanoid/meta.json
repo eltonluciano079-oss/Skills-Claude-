@@ -1,0 +1,15 @@
+{
+ "id": "cde75024-f6fc-47e2-a299-edb957333e10",
+ "name": "postgres-nanoid",
+ "namespace": "@majiayu000/claude-skill-registry/postgres-nanoid",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/postgres-nanoid",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/postgres-nanoid/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

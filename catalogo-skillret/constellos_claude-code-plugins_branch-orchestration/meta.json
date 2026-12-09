@@ -1,0 +1,15 @@
+{
+ "id": "b5e4aa98-69cb-4775-9f66-9ebc4abd809e",
+ "name": "Branch Orchestration",
+ "namespace": "@constellos/claude-code-plugins/branch-orchestration",
+ "author": "constellos",
+ "license": "mit",
+ "repo": "constellos/claude-code-plugins",
+ "source_url": "https://github.com/constellos/claude-code-plugins/tree/main/plugins/github-orchestration/skills/branch-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/constellos/claude-code-plugins/main/plugins/github-orchestration/skills/branch-orchestration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

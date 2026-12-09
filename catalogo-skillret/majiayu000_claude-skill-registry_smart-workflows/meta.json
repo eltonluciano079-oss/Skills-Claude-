@@ -1,0 +1,15 @@
+{
+ "id": "b8d08d6f-a699-4894-9acf-b881933181b6",
+ "name": "smart-workflows",
+ "namespace": "@majiayu000/claude-skill-registry/smart-workflows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/smart-workflows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/smart-workflows/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

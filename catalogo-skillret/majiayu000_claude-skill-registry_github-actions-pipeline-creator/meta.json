@@ -1,0 +1,15 @@
+{
+ "id": "94ad1436-78e6-4ccd-aba1-33df986fcfb7",
+ "name": "github-actions-pipeline-creator",
+ "namespace": "@majiayu000/claude-skill-registry/github-actions-pipeline-creator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/github-actions-pipeline-creator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/github-actions-pipeline-creator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

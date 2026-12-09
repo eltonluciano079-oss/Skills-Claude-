@@ -1,0 +1,15 @@
+{
+ "id": "0f3a025f-0d4c-4fcc-9fc2-099bfb2a67e0",
+ "name": "Cassandra SSTable Format Parsing",
+ "namespace": "@pmcfadin/cqlite/sstable-parsing",
+ "author": "pmcfadin",
+ "license": "apache-2.0",
+ "repo": "pmcfadin/cqlite",
+ "source_url": "https://github.com/pmcfadin/cqlite/tree/main/.claude/skills/sstable-parsing",
+ "raw_url": "https://raw.githubusercontent.com/pmcfadin/cqlite/main/.claude/skills/sstable-parsing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "database"
+}

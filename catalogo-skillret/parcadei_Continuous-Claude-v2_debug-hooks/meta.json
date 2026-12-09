@@ -1,0 +1,15 @@
+{
+ "id": "dcdf6c61-52ef-4b74-912a-446c87ac7829",
+ "name": "debug-hooks",
+ "namespace": "@parcadei/Continuous-Claude-v2/debug-hooks",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v2",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v2/tree/main/.claude/skills/debug-hooks",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v2/main/.claude/skills/debug-hooks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

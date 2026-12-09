@@ -1,0 +1,15 @@
+{
+ "id": "dd95b1a6-51ca-4abe-a0b3-7ae837676d6d",
+ "name": "project-context",
+ "namespace": "@NaoyaTakashima/claude-code-template/project-context",
+ "author": "NaoyaTakashima",
+ "license": "mit",
+ "repo": "NaoyaTakashima/claude-code-template",
+ "source_url": "https://github.com/NaoyaTakashima/claude-code-template/tree/main/.claude/skills/project-context",
+ "raw_url": "https://raw.githubusercontent.com/NaoyaTakashima/claude-code-template/main/.claude/skills/project-context/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

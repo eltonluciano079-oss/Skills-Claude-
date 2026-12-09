@@ -1,0 +1,15 @@
+{
+ "id": "a68e3e1f-21cd-4e7c-b231-6fcde5d50214",
+ "name": "initialize-repository",
+ "namespace": "@stharrold/yuimedi-paper-20250901/initialize-repository",
+ "author": "stharrold",
+ "license": "apache-2.0",
+ "repo": "stharrold/yuimedi-paper-20250901",
+ "source_url": "https://github.com/stharrold/yuimedi-paper-20250901/tree/main/.gemini/skills/initialize-repository",
+ "raw_url": "https://raw.githubusercontent.com/stharrold/yuimedi-paper-20250901/main/.gemini/skills/initialize-repository/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

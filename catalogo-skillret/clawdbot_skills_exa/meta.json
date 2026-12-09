@@ -1,0 +1,15 @@
+{
+ "id": "6f9c7183-edf8-406f-adda-69d57ddaa990",
+ "name": "exa",
+ "namespace": "@clawdbot/skills/exa",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/fardeenxyz/exa",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/fardeenxyz/exa/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

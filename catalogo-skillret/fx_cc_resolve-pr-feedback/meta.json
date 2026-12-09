@@ -1,0 +1,15 @@
+{
+ "id": "18529c04-7add-4912-b808-3600b23bf3ca",
+ "name": "resolve-pr-feedback",
+ "namespace": "@fx/cc/resolve-pr-feedback",
+ "author": "fx",
+ "license": "mit",
+ "repo": "fx/cc",
+ "source_url": "https://github.com/fx/cc/tree/main/plugins/fx-dev/skills/resolve-pr-feedback",
+ "raw_url": "https://raw.githubusercontent.com/fx/cc/main/plugins/fx-dev/skills/resolve-pr-feedback/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9c1c0ca4-e9cd-484e-b737-81f6e155b26d",
+ "name": "refactoring",
+ "namespace": "@duc01226/EasyPlatform/refactoring",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/refactoring",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

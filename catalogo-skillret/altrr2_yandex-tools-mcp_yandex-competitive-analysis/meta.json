@@ -1,0 +1,15 @@
+{
+ "id": "229dca97-d4f7-4421-9071-7e0222d840f3",
+ "name": "yandex-competitive-analysis",
+ "namespace": "@altrr2/yandex-tools-mcp/yandex-competitive-analysis",
+ "author": "altrr2",
+ "license": "mit",
+ "repo": "altrr2/yandex-tools-mcp",
+ "source_url": "https://github.com/altrr2/yandex-tools-mcp/tree/main/.claude/skills/yandex-competitive-analysis",
+ "raw_url": "https://raw.githubusercontent.com/altrr2/yandex-tools-mcp/main/.claude/skills/yandex-competitive-analysis/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

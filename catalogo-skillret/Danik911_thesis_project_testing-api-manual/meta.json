@@ -1,0 +1,15 @@
+{
+ "id": "de12d23f-f806-4497-a64a-1ee9873fae0f",
+ "name": "testing-api-manual",
+ "namespace": "@Danik911/thesis_project/testing-api-manual",
+ "author": "Danik911",
+ "license": "apache-2.0",
+ "repo": "Danik911/thesis_project",
+ "source_url": "https://github.com/Danik911/thesis_project/tree/main/.claude/skills/testing-api-manual",
+ "raw_url": "https://raw.githubusercontent.com/Danik911/thesis_project/main/.claude/skills/testing-api-manual/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

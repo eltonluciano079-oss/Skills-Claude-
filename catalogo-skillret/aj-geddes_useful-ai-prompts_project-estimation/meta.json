@@ -1,0 +1,15 @@
+{
+ "id": "94848154-c0d1-4a1d-b694-d5f8b6075e8a",
+ "name": "project-estimation",
+ "namespace": "@aj-geddes/useful-ai-prompts/project-estimation",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/project-estimation",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/project-estimation/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

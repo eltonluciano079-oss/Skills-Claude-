@@ -1,0 +1,15 @@
+{
+ "id": "5098526a-5cb9-4bc5-967b-9a586c470083",
+ "name": "data-visualizer",
+ "namespace": "@daffy0208/ai-dev-standards/data-visualizer",
+ "author": "daffy0208",
+ "license": "mit",
+ "repo": "daffy0208/ai-dev-standards",
+ "source_url": "https://github.com/daffy0208/ai-dev-standards/tree/main/skills/data-visualizer",
+ "raw_url": "https://raw.githubusercontent.com/daffy0208/ai-dev-standards/main/skills/data-visualizer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "data_ml"
+}

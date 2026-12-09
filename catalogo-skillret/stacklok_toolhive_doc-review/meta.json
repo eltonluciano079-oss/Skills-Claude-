@@ -1,0 +1,15 @@
+{
+ "id": "57ba9b2a-0ab5-4c62-a5f7-54edf228221e",
+ "name": "doc-review",
+ "namespace": "@stacklok/toolhive/doc-review",
+ "author": "stacklok",
+ "license": "apache-2.0",
+ "repo": "stacklok/toolhive",
+ "source_url": "https://github.com/stacklok/toolhive/tree/main/.claude/skills/doc-review",
+ "raw_url": "https://raw.githubusercontent.com/stacklok/toolhive/main/.claude/skills/doc-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

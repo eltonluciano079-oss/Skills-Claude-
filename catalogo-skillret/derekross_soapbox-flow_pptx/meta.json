@@ -1,0 +1,15 @@
+{
+ "id": "04d06f57-4bc1-4b06-a66c-98f47b470f7c",
+ "name": "pptx",
+ "namespace": "@derekross/soapbox-flow/pptx",
+ "author": "derekross",
+ "license": "mit",
+ "repo": "derekross/soapbox-flow",
+ "source_url": "https://github.com/derekross/soapbox-flow/tree/main/skills/pptx",
+ "raw_url": "https://raw.githubusercontent.com/derekross/soapbox-flow/main/skills/pptx/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

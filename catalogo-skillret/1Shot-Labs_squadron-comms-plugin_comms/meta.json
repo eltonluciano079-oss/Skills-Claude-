@@ -1,0 +1,15 @@
+{
+ "id": "85c95e61-93f9-4f20-84a2-860d24007841",
+ "name": "comms",
+ "namespace": "@1Shot-Labs/squadron-comms-plugin/comms",
+ "author": "1Shot-Labs",
+ "license": "mit",
+ "repo": "1Shot-Labs/squadron-comms-plugin",
+ "source_url": "https://github.com/1Shot-Labs/squadron-comms-plugin/tree/main/skills/comms",
+ "raw_url": "https://raw.githubusercontent.com/1Shot-Labs/squadron-comms-plugin/main/skills/comms/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

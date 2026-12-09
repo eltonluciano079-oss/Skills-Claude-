@@ -1,0 +1,15 @@
+{
+ "id": "63c7c567-1c9d-4489-b4a6-b7d74119248d",
+ "name": "metaskill-naming",
+ "namespace": "@gigaverse-app/skillet/metaskill-naming",
+ "author": "gigaverse-app",
+ "license": "mit",
+ "repo": "gigaverse-app/skillet",
+ "source_url": "https://github.com/gigaverse-app/skillet/tree/main/metaskill/skills/metaskill-naming",
+ "raw_url": "https://raw.githubusercontent.com/gigaverse-app/skillet/main/metaskill/skills/metaskill-naming/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "generate",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

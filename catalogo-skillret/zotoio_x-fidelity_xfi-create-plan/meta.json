@@ -1,0 +1,15 @@
+{
+ "id": "e37fe822-9871-416e-9e2a-e50ca1f592c0",
+ "name": "xfi-create-plan",
+ "namespace": "@zotoio/x-fidelity/xfi-create-plan",
+ "author": "zotoio",
+ "license": "mit",
+ "repo": "zotoio/x-fidelity",
+ "source_url": "https://github.com/zotoio/x-fidelity/tree/master/.cursor/skills/xfi-create-plan",
+ "raw_url": "https://raw.githubusercontent.com/zotoio/x-fidelity/master/.cursor/skills/xfi-create-plan/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

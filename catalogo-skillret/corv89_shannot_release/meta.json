@@ -1,0 +1,15 @@
+{
+ "id": "c2d1be74-ffb2-40e4-b80c-3cceedb82bfe",
+ "name": "release",
+ "namespace": "@corv89/shannot/release",
+ "author": "corv89",
+ "license": "apache-2.0",
+ "repo": "corv89/shannot",
+ "source_url": "https://github.com/corv89/shannot/tree/main/.claude/skills/release",
+ "raw_url": "https://raw.githubusercontent.com/corv89/shannot/main/.claude/skills/release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

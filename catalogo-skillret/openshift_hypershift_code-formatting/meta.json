@@ -1,0 +1,15 @@
+{
+ "id": "079c6d5e-899b-4fd3-97ae-580b87743754",
+ "name": "Code Formatting",
+ "namespace": "@openshift/hypershift/code-formatting",
+ "author": "openshift",
+ "license": "apache-2.0",
+ "repo": "openshift/hypershift",
+ "source_url": "https://github.com/openshift/hypershift/tree/main/.claude/skills/code-formatting",
+ "raw_url": "https://raw.githubusercontent.com/openshift/hypershift/main/.claude/skills/code-formatting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

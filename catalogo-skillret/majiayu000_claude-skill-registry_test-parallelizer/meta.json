@@ -1,0 +1,15 @@
+{
+ "id": "921f7b58-7177-4ca6-99c6-c36f39b361c4",
+ "name": "test-parallelizer",
+ "namespace": "@majiayu000/claude-skill-registry/test-parallelizer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/test-parallelizer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/test-parallelizer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

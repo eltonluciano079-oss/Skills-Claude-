@@ -1,0 +1,15 @@
+{
+ "id": "0e421dfc-bcfd-4bc8-8c75-819751dc5ed2",
+ "name": "dem-pipeline",
+ "namespace": "@majiayu000/claude-skill-registry/dem-pipeline",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dem-pipeline",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dem-pipeline/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1d2d3c4d-0ef8-4e2c-9dbc-115a9a5dcf58",
+ "name": "android-debug",
+ "namespace": "@cmwen/min-android-app-template/android-debug",
+ "author": "cmwen",
+ "license": "mit",
+ "repo": "cmwen/min-android-app-template",
+ "source_url": "https://github.com/cmwen/min-android-app-template/tree/main/.github/skills/android-debug",
+ "raw_url": "https://raw.githubusercontent.com/cmwen/min-android-app-template/main/.github/skills/android-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "mobile"
+}

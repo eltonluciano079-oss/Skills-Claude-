@@ -1,0 +1,15 @@
+{
+ "id": "1933fb55-716b-41b1-90e1-11902e38cf49",
+ "name": "checking-files-with-lsp",
+ "namespace": "@majiayu000/claude-skill-registry/checking-files-with-lsp",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/checking-files-with-lsp",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/checking-files-with-lsp/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

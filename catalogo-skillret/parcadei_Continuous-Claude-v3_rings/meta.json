@@ -1,0 +1,15 @@
+{
+ "id": "df8c268e-f26b-4871-9015-af8c47f752ae",
+ "name": "rings",
+ "namespace": "@parcadei/Continuous-Claude-v3/rings",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/abstract-algebra/rings",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/abstract-algebra/rings/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

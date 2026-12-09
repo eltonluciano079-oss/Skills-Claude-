@@ -1,0 +1,15 @@
+{
+ "id": "13809cca-f0a5-45f2-8ceb-168b10982d42",
+ "name": "claudy-orchestration",
+ "namespace": "@Jhvictor4/claudy/claudy-orchestration",
+ "author": "Jhvictor4",
+ "license": "mit",
+ "repo": "Jhvictor4/claudy",
+ "source_url": "https://github.com/Jhvictor4/claudy/tree/main/.claude/skills/claudy-orchestration",
+ "raw_url": "https://raw.githubusercontent.com/Jhvictor4/claudy/main/.claude/skills/claudy-orchestration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

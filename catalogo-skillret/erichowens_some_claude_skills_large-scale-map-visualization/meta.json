@@ -1,0 +1,15 @@
+{
+ "id": "f225da97-fd63-4f48-847f-2116836e491b",
+ "name": "large-scale-map-visualization",
+ "namespace": "@erichowens/some_claude_skills/large-scale-map-visualization",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/large-scale-map-visualization",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/large-scale-map-visualization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

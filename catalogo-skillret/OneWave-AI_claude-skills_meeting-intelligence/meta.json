@@ -1,0 +1,15 @@
+{
+ "id": "96b5441b-a5f2-4e77-af6f-bf2d04eb4a73",
+ "name": "meeting-intelligence-system",
+ "namespace": "@OneWave-AI/claude-skills/meeting-intelligence",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/meeting-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/meeting-intelligence/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

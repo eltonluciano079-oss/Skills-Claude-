@@ -1,0 +1,15 @@
+{
+ "id": "94ba3250-db12-4495-9c50-82f122ee4384",
+ "name": "smack-policy-auditor",
+ "namespace": "@plurigrid/asi/smack-policy-auditor",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/smack-policy-auditor",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/smack-policy-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

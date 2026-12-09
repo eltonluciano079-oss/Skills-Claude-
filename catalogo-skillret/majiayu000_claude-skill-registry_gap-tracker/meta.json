@@ -1,0 +1,15 @@
+{
+ "id": "75d35d04-be81-433b-bd81-8ef5228aac3a",
+ "name": "gap-tracker",
+ "namespace": "@majiayu000/claude-skill-registry/gap-tracker",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/gap-tracker",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/gap-tracker/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

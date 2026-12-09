@@ -1,0 +1,15 @@
+{
+ "id": "96d6ec42-6e51-4ef2-8849-bf0b757cd982",
+ "name": "capture-content",
+ "namespace": "@imehr/skills/content-capture",
+ "author": "imehr",
+ "license": "mit",
+ "repo": "imehr/skills",
+ "source_url": "https://github.com/imehr/skills/tree/main/skills/workflows/content-capture",
+ "raw_url": "https://raw.githubusercontent.com/imehr/skills/main/skills/workflows/content-capture/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

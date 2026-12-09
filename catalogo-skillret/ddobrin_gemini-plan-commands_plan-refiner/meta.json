@@ -1,0 +1,15 @@
+{
+ "id": "7b371937-1620-419d-803f-5210726c6f3c",
+ "name": "plan-refiner",
+ "namespace": "@ddobrin/gemini-plan-commands/plan-refiner",
+ "author": "ddobrin",
+ "license": "apache-2.0",
+ "repo": "ddobrin/gemini-plan-commands",
+ "source_url": "https://github.com/ddobrin/gemini-plan-commands/tree/main/skills/plan-refiner",
+ "raw_url": "https://raw.githubusercontent.com/ddobrin/gemini-plan-commands/main/skills/plan-refiner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ce153c5c-90a1-4e63-b6b0-64eb9320eba0",
+ "name": "frontend-patterns",
+ "namespace": "@webdevtodayjason/titanium-plugins/frontend-patterns",
+ "author": "webdevtodayjason",
+ "license": "mit",
+ "repo": "webdevtodayjason/titanium-plugins",
+ "source_url": "https://github.com/webdevtodayjason/titanium-plugins/tree/main/plugins/titanium-toolkit/skills/frontend-patterns",
+ "raw_url": "https://raw.githubusercontent.com/webdevtodayjason/titanium-plugins/main/plugins/titanium-toolkit/skills/frontend-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

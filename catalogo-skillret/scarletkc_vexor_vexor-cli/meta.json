@@ -1,0 +1,15 @@
+{
+ "id": "8233a4cd-aff2-44cd-b44d-f7e25f9f4b75",
+ "name": "vexor-cli",
+ "namespace": "@scarletkc/vexor/vexor-cli",
+ "author": "scarletkc",
+ "license": "mit",
+ "repo": "scarletkc/vexor",
+ "source_url": "https://github.com/scarletkc/vexor/tree/main/plugins/vexor/skills/vexor-cli",
+ "raw_url": "https://raw.githubusercontent.com/scarletkc/vexor/main/plugins/vexor/skills/vexor-cli/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "67877b22-3b82-4129-8b1f-b8cea750cb90",
+ "name": "tower-visuals",
+ "namespace": "@majiayu000/claude-skill-registry/tower-visuals",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/tower-visuals",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/tower-visuals/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

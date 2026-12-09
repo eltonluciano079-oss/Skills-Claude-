@@ -1,0 +1,15 @@
+{
+ "id": "52c7aea6-5b40-4f7e-86b8-839d7ab2616d",
+ "name": "memex-docs",
+ "namespace": "@johnpsasser/memex/memex-docs",
+ "author": "johnpsasser",
+ "license": "mit",
+ "repo": "johnpsasser/memex",
+ "source_url": "https://github.com/johnpsasser/memex/tree/main/.claude/skills/memex-docs",
+ "raw_url": "https://raw.githubusercontent.com/johnpsasser/memex/main/.claude/skills/memex-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

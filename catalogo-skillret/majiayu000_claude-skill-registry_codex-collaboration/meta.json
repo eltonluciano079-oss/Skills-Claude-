@@ -1,0 +1,15 @@
+{
+ "id": "aeddb8a9-715a-4a4f-9b81-81cadfeddc19",
+ "name": "codex-collaboration",
+ "namespace": "@majiayu000/claude-skill-registry/codex-collaboration",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/codex-collaboration",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/codex-collaboration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "1de2e399-bb14-4a28-b11f-9f3b0eced841",
+ "name": "refactoring-inline-types",
+ "namespace": "@djankies/claude-configs/refactoring-inline-types",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/typescript/skills/refactoring-inline-types",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/typescript/skills/refactoring-inline-types/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

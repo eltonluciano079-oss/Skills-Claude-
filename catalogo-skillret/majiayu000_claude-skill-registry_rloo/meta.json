@@ -1,0 +1,15 @@
+{
+ "id": "be067f09-8cf7-4ed9-a2d9-d2bf7c6a3a4d",
+ "name": "rloo",
+ "namespace": "@majiayu000/claude-skill-registry/rloo",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/rloo",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/rloo/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "85b92627-5c59-4db9-abf3-7ef2695342d4",
+ "name": "reclassify-tests",
+ "namespace": "@SprocketLab/slop-code-bench/reclassify-tests",
+ "author": "SprocketLab",
+ "license": "mit",
+ "repo": "SprocketLab/slop-code-bench",
+ "source_url": "https://github.com/SprocketLab/slop-code-bench/tree/main/.claude/skills/reclassify-tests",
+ "raw_url": "https://raw.githubusercontent.com/SprocketLab/slop-code-bench/main/.claude/skills/reclassify-tests/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

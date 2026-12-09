@@ -1,0 +1,15 @@
+{
+ "id": "925eaa8e-9fc8-47cb-a63a-faa4afc73a08",
+ "name": "incident-runbook-templates",
+ "namespace": "@wshobson/agents/incident-runbook-templates",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/incident-response/skills/incident-runbook-templates",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

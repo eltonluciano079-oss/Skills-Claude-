@@ -1,0 +1,15 @@
+{
+ "id": "44eea554-11b6-4447-9043-bb758f15a4b0",
+ "name": "top-down-learning",
+ "namespace": "@majiayu000/claude-skill-registry/top-down-learning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/top-down-learning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/top-down-learning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

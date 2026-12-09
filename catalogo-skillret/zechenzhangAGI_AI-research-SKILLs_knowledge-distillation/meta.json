@@ -1,0 +1,15 @@
+{
+ "id": "7e486696-2bc1-45b7-bafa-8ff5b0df1b5c",
+ "name": "knowledge-distillation",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/knowledge-distillation",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/19-emerging-techniques/knowledge-distillation",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/19-emerging-techniques/knowledge-distillation/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

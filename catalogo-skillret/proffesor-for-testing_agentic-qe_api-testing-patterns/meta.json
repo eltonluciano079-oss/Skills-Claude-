@@ -1,0 +1,15 @@
+{
+ "id": "61a20cf8-7188-4cc7-9118-9a503e027fc2",
+ "name": "api-testing-patterns",
+ "namespace": "@proffesor-for-testing/agentic-qe/api-testing-patterns",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/api-testing-patterns",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/api-testing-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

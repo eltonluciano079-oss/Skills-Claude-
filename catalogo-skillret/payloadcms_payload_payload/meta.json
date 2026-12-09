@@ -1,0 +1,15 @@
+{
+ "id": "9c50291c-09c5-4d9f-b1c8-50ed8a3c52be",
+ "name": "payload",
+ "namespace": "@payloadcms/payload/payload",
+ "author": "payloadcms",
+ "license": "mit",
+ "repo": "payloadcms/payload",
+ "source_url": "https://github.com/payloadcms/payload/tree/main/tools/claude-plugin/skills/payload",
+ "raw_url": "https://raw.githubusercontent.com/payloadcms/payload/main/tools/claude-plugin/skills/payload/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

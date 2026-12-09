@@ -1,0 +1,15 @@
+{
+ "id": "a46360e0-9183-4033-8e50-36dbbaaf1d42",
+ "name": "security-writeup",
+ "namespace": "@amattas/agentic-coding/security-writeup",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/security/.claude/skills/security-writeup",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/security/.claude/skills/security-writeup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "document",
+ "primary_object": "security",
+ "domain": "security"
+}

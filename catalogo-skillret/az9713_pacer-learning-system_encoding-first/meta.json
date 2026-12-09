@@ -1,0 +1,15 @@
+{
+ "id": "59e89197-df8c-4939-94e6-d8e9640fc482",
+ "name": "encoding-first",
+ "namespace": "@az9713/pacer-learning-system/encoding-first",
+ "author": "az9713",
+ "license": "mit",
+ "repo": "az9713/pacer-learning-system",
+ "source_url": "https://github.com/az9713/pacer-learning-system/tree/main/.claude/skills/encoding-first",
+ "raw_url": "https://raw.githubusercontent.com/az9713/pacer-learning-system/main/.claude/skills/encoding-first/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

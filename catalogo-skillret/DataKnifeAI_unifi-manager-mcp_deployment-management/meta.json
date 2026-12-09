@@ -1,0 +1,15 @@
+{
+ "id": "25b17018-3e83-4f7d-b700-ae94091f4eae",
+ "name": "deployment-management",
+ "namespace": "@DataKnifeAI/unifi-manager-mcp/deployment-management",
+ "author": "DataKnifeAI",
+ "license": "mit",
+ "repo": "DataKnifeAI/unifi-manager-mcp",
+ "source_url": "https://github.com/DataKnifeAI/unifi-manager-mcp/tree/main/.github/skills/deployment-management",
+ "raw_url": "https://raw.githubusercontent.com/DataKnifeAI/unifi-manager-mcp/main/.github/skills/deployment-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

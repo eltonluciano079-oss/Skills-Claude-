@@ -1,0 +1,15 @@
+{
+ "id": "a766cb6e-afd7-479a-b955-c430b8b27769",
+ "name": "cw-router",
+ "namespace": "@haowjy/creative-writing-skills/cw-router",
+ "author": "haowjy",
+ "license": "apache-2.0",
+ "repo": "haowjy/creative-writing-skills",
+ "source_url": "https://github.com/haowjy/creative-writing-skills/tree/main/creative-writing-skills/cw-router",
+ "raw_url": "https://raw.githubusercontent.com/haowjy/creative-writing-skills/main/creative-writing-skills/cw-router/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

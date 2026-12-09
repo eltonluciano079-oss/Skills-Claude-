@@ -1,0 +1,15 @@
+{
+ "id": "04e6d00c-9fd8-4774-ab20-3bbbb62c1ae5",
+ "name": "hono-cloudflare",
+ "namespace": "@bobmatnyc/claude-mpm-skills/cloudflare",
+ "author": "bobmatnyc",
+ "license": "mit",
+ "repo": "bobmatnyc/claude-mpm-skills",
+ "source_url": "https://github.com/bobmatnyc/claude-mpm-skills/tree/main/toolchains/javascript/frameworks/hono/cloudflare",
+ "raw_url": "https://raw.githubusercontent.com/bobmatnyc/claude-mpm-skills/main/toolchains/javascript/frameworks/hono/cloudflare/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "af9c09d8-9a2e-4f0c-b9f2-06d42c165bad",
+ "name": "student-database",
+ "namespace": "@MassLab-SII/open-agent-skills/student_database",
+ "author": "MassLab-SII",
+ "license": "apache-2.0",
+ "repo": "MassLab-SII/open-agent-skills",
+ "source_url": "https://github.com/MassLab-SII/open-agent-skills/tree/main/portable-skills/student_database",
+ "raw_url": "https://raw.githubusercontent.com/MassLab-SII/open-agent-skills/main/portable-skills/student_database/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

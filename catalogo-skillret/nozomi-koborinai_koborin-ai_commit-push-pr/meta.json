@@ -1,0 +1,15 @@
+{
+ "id": "ff604dbb-23cc-411e-b7ca-4c8d6dc2d496",
+ "name": "commit-push-pr",
+ "namespace": "@nozomi-koborinai/koborin-ai/commit-push-pr",
+ "author": "nozomi-koborinai",
+ "license": "mit",
+ "repo": "nozomi-koborinai/koborin-ai",
+ "source_url": "https://github.com/nozomi-koborinai/koborin-ai/tree/main/.claude/skills/commit-push-pr",
+ "raw_url": "https://raw.githubusercontent.com/nozomi-koborinai/koborin-ai/main/.claude/skills/commit-push-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

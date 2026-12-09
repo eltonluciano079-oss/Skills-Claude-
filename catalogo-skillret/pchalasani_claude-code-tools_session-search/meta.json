@@ -1,0 +1,15 @@
+{
+ "id": "14ab3b41-6ee1-4549-b738-bcec60ca9238",
+ "name": "session-search",
+ "namespace": "@pchalasani/claude-code-tools/session-search",
+ "author": "pchalasani",
+ "license": "mit",
+ "repo": "pchalasani/claude-code-tools",
+ "source_url": "https://github.com/pchalasani/claude-code-tools/tree/main/plugins/aichat/skills/session-search",
+ "raw_url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/plugins/aichat/skills/session-search/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

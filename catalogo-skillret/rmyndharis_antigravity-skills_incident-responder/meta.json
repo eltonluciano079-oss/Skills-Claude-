@@ -1,0 +1,15 @@
+{
+ "id": "17280965-6938-4afb-b8f1-117699340e1f",
+ "name": "incident-responder",
+ "namespace": "@rmyndharis/antigravity-skills/incident-responder",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/incident-responder",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/incident-responder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

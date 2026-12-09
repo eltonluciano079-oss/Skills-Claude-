@@ -1,0 +1,15 @@
+{
+ "id": "0da702ab-d40f-4e63-ab61-a94697cb76b0",
+ "name": "mind-clone",
+ "namespace": "@yzfly/Mind-Cloning-Engineering/mind-clone",
+ "author": "yzfly",
+ "license": "apache-2.0",
+ "repo": "yzfly/Mind-Cloning-Engineering",
+ "source_url": "https://github.com/yzfly/Mind-Cloning-Engineering/tree/main/skills/mind-clone",
+ "raw_url": "https://raw.githubusercontent.com/yzfly/Mind-Cloning-Engineering/main/skills/mind-clone/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

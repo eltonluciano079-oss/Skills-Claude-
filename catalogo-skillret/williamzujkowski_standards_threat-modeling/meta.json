@@ -1,0 +1,15 @@
+{
+ "id": "b5177879-f668-436d-a25f-81fbdb5e722c",
+ "name": "threat-modeling",
+ "namespace": "@williamzujkowski/standards/threat-modeling",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/security/threat-modeling",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/security/threat-modeling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

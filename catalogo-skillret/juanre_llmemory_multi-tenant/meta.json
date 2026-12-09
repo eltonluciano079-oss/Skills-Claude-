@@ -1,0 +1,15 @@
+{
+ "id": "61894878-8425-4626-a6f7-774e0963f571",
+ "name": "multi-tenant",
+ "namespace": "@juanre/llmemory/multi-tenant",
+ "author": "juanre",
+ "license": "mit",
+ "repo": "juanre/llmemory",
+ "source_url": "https://github.com/juanre/llmemory/tree/main/skills/multi-tenant",
+ "raw_url": "https://raw.githubusercontent.com/juanre/llmemory/main/skills/multi-tenant/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

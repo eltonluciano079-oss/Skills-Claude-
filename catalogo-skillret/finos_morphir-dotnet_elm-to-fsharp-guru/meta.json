@@ -1,0 +1,15 @@
+{
+ "id": "4d21486a-c647-4634-a79a-e45f8adf792c",
+ "name": "elm-to-fsharp-guru",
+ "namespace": "@finos/morphir-dotnet/elm-to-fsharp-guru",
+ "author": "finos",
+ "license": "apache-2.0",
+ "repo": "finos/morphir-dotnet",
+ "source_url": "https://github.com/finos/morphir-dotnet/tree/main/.claude/skills/elm-to-fsharp-guru",
+ "raw_url": "https://raw.githubusercontent.com/finos/morphir-dotnet/main/.claude/skills/elm-to-fsharp-guru/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8839a9bd-7993-49f0-98f9-91c4047aee67",
+ "name": "search-flights",
+ "namespace": "@benchflow-ai/skillsbench/search-flights",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/tasks/travel-planning/environment/skills/search-flights",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/tasks/travel-planning/environment/skills/search-flights/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

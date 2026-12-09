@@ -1,0 +1,15 @@
+{
+ "id": "5a893c47-ce43-43de-a536-9e218e2198b2",
+ "name": "chrome-dev-protocol",
+ "namespace": "@douglascamata/dotfiles/chrome-dev-protocol",
+ "author": "douglascamata",
+ "license": "mit",
+ "repo": "douglascamata/dotfiles",
+ "source_url": "https://github.com/douglascamata/dotfiles/tree/main/home/dot_claude/skills/chrome-dev-protocol",
+ "raw_url": "https://raw.githubusercontent.com/douglascamata/dotfiles/main/home/dot_claude/skills/chrome-dev-protocol/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

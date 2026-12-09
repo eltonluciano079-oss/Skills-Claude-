@@ -1,0 +1,15 @@
+{
+ "id": "cf56af98-9e21-429e-9aba-45b83fda488c",
+ "name": "axiom",
+ "namespace": "@TerminalSkills/skills/axiom",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/axiom",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/axiom/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

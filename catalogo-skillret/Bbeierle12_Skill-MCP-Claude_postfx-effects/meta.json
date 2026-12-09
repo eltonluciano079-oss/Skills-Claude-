@@ -1,0 +1,15 @@
+{
+ "id": "87883e01-d816-485d-a54e-5709881aa6e5",
+ "name": "postfx-effects",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/postfx-effects",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/postfx-effects",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/postfx-effects/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

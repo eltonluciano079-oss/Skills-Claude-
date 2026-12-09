@@ -1,0 +1,15 @@
+{
+ "id": "0c911f1b-e30d-40ac-992e-bad34b5f6f98",
+ "name": "tutopanda-documentary-producer",
+ "namespace": "@majiayu000/claude-skill-registry/documentary-producer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/documentary-producer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/documentary-producer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

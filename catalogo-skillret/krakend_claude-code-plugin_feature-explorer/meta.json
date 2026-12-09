@@ -1,0 +1,15 @@
+{
+ "id": "9c73cbe4-0894-4e95-82a5-c566e84f4168",
+ "name": "feature-explorer",
+ "namespace": "@krakend/claude-code-plugin/feature-explorer",
+ "author": "krakend",
+ "license": "apache-2.0",
+ "repo": "krakend/claude-code-plugin",
+ "source_url": "https://github.com/krakend/claude-code-plugin/tree/main/skills/feature-explorer",
+ "raw_url": "https://raw.githubusercontent.com/krakend/claude-code-plugin/main/skills/feature-explorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

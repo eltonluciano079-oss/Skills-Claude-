@@ -1,0 +1,15 @@
+{
+ "id": "e7c1d11c-caef-4df8-8871-6269308e5f5a",
+ "name": "code-change-verification",
+ "namespace": "@zaziedlm/openai-agents-python/code-change-verification",
+ "author": "zaziedlm",
+ "license": "mit",
+ "repo": "zaziedlm/openai-agents-python",
+ "source_url": "https://github.com/zaziedlm/openai-agents-python/tree/main/.codex/skills/code-change-verification",
+ "raw_url": "https://raw.githubusercontent.com/zaziedlm/openai-agents-python/main/.codex/skills/code-change-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "437a2cec-2eae-45ee-88ed-41d9d500eb6b",
+ "name": "axiom-sqlitedata-migration",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-sqlitedata-migration",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-sqlitedata-migration",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-sqlitedata-migration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "mobile"
+}

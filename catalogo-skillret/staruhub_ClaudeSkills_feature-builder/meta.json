@@ -1,0 +1,15 @@
+{
+ "id": "e2722841-7f51-432e-a554-d9bd7e3191e8",
+ "name": "feature-builder",
+ "namespace": "@staruhub/ClaudeSkills/feature-builder",
+ "author": "staruhub",
+ "license": "mit",
+ "repo": "staruhub/ClaudeSkills",
+ "source_url": "https://github.com/staruhub/ClaudeSkills/tree/main/skills/feature-builder",
+ "raw_url": "https://raw.githubusercontent.com/staruhub/ClaudeSkills/main/skills/feature-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

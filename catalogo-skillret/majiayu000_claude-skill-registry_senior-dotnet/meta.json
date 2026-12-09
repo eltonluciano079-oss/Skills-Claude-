@@ -1,0 +1,15 @@
+{
+ "id": "60000a4a-b3d7-42c4-ad35-8d42b0f9ffff",
+ "name": "senior-dotnet",
+ "namespace": "@majiayu000/claude-skill-registry/senior-dotnet",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/senior-dotnet",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/senior-dotnet/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

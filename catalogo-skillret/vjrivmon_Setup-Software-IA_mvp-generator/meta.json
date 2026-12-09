@@ -1,0 +1,15 @@
+{
+ "id": "5928d9d9-b803-4030-be2b-98ed2bdd3d14",
+ "name": "mvp-generator",
+ "namespace": "@vjrivmon/Setup-Software-IA/mvp-generator",
+ "author": "vjrivmon",
+ "license": "mit",
+ "repo": "vjrivmon/Setup-Software-IA",
+ "source_url": "https://github.com/vjrivmon/Setup-Software-IA/tree/main/.claude/skills/mvp-generator",
+ "raw_url": "https://raw.githubusercontent.com/vjrivmon/Setup-Software-IA/main/.claude/skills/mvp-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

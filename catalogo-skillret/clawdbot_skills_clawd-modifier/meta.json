@@ -1,0 +1,15 @@
+{
+ "id": "1b07ff9f-c16c-4c74-bd03-52cdc3029cc6",
+ "name": "clawd-modifier",
+ "namespace": "@clawdbot/skills/clawd-modifier",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/masonc15/clawd-modifier",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/masonc15/clawd-modifier/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8ad7a16e-aaa2-4563-a2fe-77a4dcacd8d1",
+ "name": "greycat",
+ "namespace": "@datathings/marketplace/greycat",
+ "author": "datathings",
+ "license": "apache-2.0",
+ "repo": "datathings/marketplace",
+ "source_url": "https://github.com/datathings/marketplace/tree/main/plugins/greycat/skills/greycat",
+ "raw_url": "https://raw.githubusercontent.com/datathings/marketplace/main/plugins/greycat/skills/greycat/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

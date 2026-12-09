@@ -1,0 +1,15 @@
+{
+ "id": "67801dfe-97bc-4a67-93c6-6d7c45f38385",
+ "name": "check-secrets",
+ "namespace": "@nozomi-koborinai/koborin-ai/check-secrets",
+ "author": "nozomi-koborinai",
+ "license": "mit",
+ "repo": "nozomi-koborinai/koborin-ai",
+ "source_url": "https://github.com/nozomi-koborinai/koborin-ai/tree/main/.claude/skills/check-secrets",
+ "raw_url": "https://raw.githubusercontent.com/nozomi-koborinai/koborin-ai/main/.claude/skills/check-secrets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

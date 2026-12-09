@@ -1,0 +1,15 @@
+{
+ "id": "5e726463-fa86-43dc-be3b-53e1810cdc98",
+ "name": "creating-cursor-commands",
+ "namespace": "@pr-pm/prpm/creating-cursor-commands",
+ "author": "pr-pm",
+ "license": "mit",
+ "repo": "pr-pm/prpm",
+ "source_url": "https://github.com/pr-pm/prpm/tree/main/.claude/skills/creating-cursor-commands",
+ "raw_url": "https://raw.githubusercontent.com/pr-pm/prpm/main/.claude/skills/creating-cursor-commands/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

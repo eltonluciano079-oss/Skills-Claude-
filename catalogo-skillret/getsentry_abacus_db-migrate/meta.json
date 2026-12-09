@@ -1,0 +1,15 @@
+{
+ "id": "b3c7ef57-1102-472a-93b8-6270fa212644",
+ "name": "db-migrate",
+ "namespace": "@getsentry/abacus/db-migrate",
+ "author": "getsentry",
+ "license": "apache-2.0",
+ "repo": "getsentry/abacus",
+ "source_url": "https://github.com/getsentry/abacus/tree/main/.claude/skills/db-migrate",
+ "raw_url": "https://raw.githubusercontent.com/getsentry/abacus/main/.claude/skills/db-migrate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

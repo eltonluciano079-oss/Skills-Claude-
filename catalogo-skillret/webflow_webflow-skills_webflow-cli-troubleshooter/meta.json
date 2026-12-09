@@ -1,0 +1,15 @@
+{
+ "id": "d25290d3-97f3-4a2d-a16f-ad62f7e419b0",
+ "name": "webflow-cli:troubleshooter",
+ "namespace": "@webflow/webflow-skills/webflow-cli-troubleshooter",
+ "author": "webflow",
+ "license": "mit",
+ "repo": "webflow/webflow-skills",
+ "source_url": "https://github.com/webflow/webflow-skills/tree/main/plugins/webflow-cli-skills/skills/webflow-cli-troubleshooter",
+ "raw_url": "https://raw.githubusercontent.com/webflow/webflow-skills/main/plugins/webflow-cli-skills/skills/webflow-cli-troubleshooter/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

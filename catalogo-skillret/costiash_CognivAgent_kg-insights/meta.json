@@ -1,0 +1,15 @@
+{
+ "id": "6ec1f2ce-54b4-4179-bcec-9d68e6538fb5",
+ "name": "kg-insights",
+ "namespace": "@costiash/CognivAgent/kg-insights",
+ "author": "costiash",
+ "license": "apache-2.0",
+ "repo": "costiash/CognivAgent",
+ "source_url": "https://github.com/costiash/CognivAgent/tree/main/app/agent/resources/.claude/skills/kg-insights",
+ "raw_url": "https://raw.githubusercontent.com/costiash/CognivAgent/main/app/agent/resources/.claude/skills/kg-insights/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

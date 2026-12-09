@@ -1,0 +1,15 @@
+{
+ "id": "bd5f06b8-4851-4f1b-b51d-4a655a8797d7",
+ "name": "security-review",
+ "namespace": "@LangConfig/langconfig/security-review",
+ "author": "LangConfig",
+ "license": "mit",
+ "repo": "LangConfig/langconfig",
+ "source_url": "https://github.com/LangConfig/langconfig/tree/main/backend/skills/builtin/security-review",
+ "raw_url": "https://raw.githubusercontent.com/LangConfig/langconfig/main/backend/skills/builtin/security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

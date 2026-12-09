@@ -1,0 +1,15 @@
+{
+ "id": "ac3e1eba-f646-4bdf-a297-86222a2d82d0",
+ "name": "dbc-schema",
+ "namespace": "@majiayu000/claude-skill-registry/dbc-schema",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/dbc-schema",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/dbc-schema/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

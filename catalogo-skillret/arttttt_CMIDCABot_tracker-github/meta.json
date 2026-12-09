@@ -1,0 +1,15 @@
+{
+ "id": "ec2a7c8d-84b1-4bce-8b5f-c24cf9c38e25",
+ "name": "tracker-github",
+ "namespace": "@arttttt/CMIDCABot/tracker-github",
+ "author": "arttttt",
+ "license": "apache-2.0",
+ "repo": "arttttt/CMIDCABot",
+ "source_url": "https://github.com/arttttt/CMIDCABot/tree/main/.claude/archive/skills/tracker-github",
+ "raw_url": "https://raw.githubusercontent.com/arttttt/CMIDCABot/main/.claude/archive/skills/tracker-github/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

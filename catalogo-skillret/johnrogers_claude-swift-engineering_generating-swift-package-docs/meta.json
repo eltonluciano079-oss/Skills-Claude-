@@ -1,0 +1,15 @@
+{
+ "id": "277b4df2-ae93-40c8-b7f6-2a685d2892f8",
+ "name": "generating-swift-package-docs",
+ "namespace": "@johnrogers/claude-swift-engineering/generating-swift-package-docs",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/generating-swift-package-docs",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/generating-swift-package-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

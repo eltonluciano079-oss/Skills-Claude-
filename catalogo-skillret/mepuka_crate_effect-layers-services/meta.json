@@ -1,0 +1,15 @@
+{
+ "id": "6b94bae0-6139-4e2d-b1bd-79264421bb25",
+ "name": "effect-layers-services",
+ "namespace": "@mepuka/crate/effect-layers-services",
+ "author": "mepuka",
+ "license": "mit",
+ "repo": "mepuka/crate",
+ "source_url": "https://github.com/mepuka/crate/tree/adjunct_new/.claude/skills/effect-layers-services",
+ "raw_url": "https://raw.githubusercontent.com/mepuka/crate/adjunct_new/.claude/skills/effect-layers-services/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "88ed919c-2a63-461d-a041-4845ee848b04",
+ "name": "spec-ui-component",
+ "namespace": "@austinjan/aaagent-rs/spec-ui-component",
+ "author": "austinjan",
+ "license": "mit",
+ "repo": "austinjan/aaagent-rs",
+ "source_url": "https://github.com/austinjan/aaagent-rs/tree/master/.claude/skills/spec-ui-component",
+ "raw_url": "https://raw.githubusercontent.com/austinjan/aaagent-rs/master/.claude/skills/spec-ui-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

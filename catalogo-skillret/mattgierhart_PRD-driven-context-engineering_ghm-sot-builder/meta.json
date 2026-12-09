@@ -1,0 +1,15 @@
+{
+ "id": "dc77522d-4984-4ae1-81de-969ee077b509",
+ "name": "ghm-sot-builder",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/ghm-sot-builder",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/ghm-sot-builder",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/ghm-sot-builder/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b47c1d95-a215-469d-a200-9e70fbe7a7a5",
+ "name": "plantuml-manipulator",
+ "namespace": "@skempken/plantuml-manipulator/skill",
+ "author": "skempken",
+ "license": "mit",
+ "repo": "skempken/plantuml-manipulator",
+ "source_url": "https://github.com/skempken/plantuml-manipulator/tree/main/docs/skill",
+ "raw_url": "https://raw.githubusercontent.com/skempken/plantuml-manipulator/main/docs/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

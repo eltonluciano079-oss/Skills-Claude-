@@ -1,0 +1,15 @@
+{
+ "id": "54db93c7-38aa-4e4a-afcb-03fe1c4bf7dc",
+ "name": "feature-docs",
+ "namespace": "@duc01226/EasyPlatform/feature-docs",
+ "author": "duc01226",
+ "license": "mit",
+ "repo": "duc01226/EasyPlatform",
+ "source_url": "https://github.com/duc01226/EasyPlatform/tree/main/.claude/skills/feature-docs",
+ "raw_url": "https://raw.githubusercontent.com/duc01226/EasyPlatform/main/.claude/skills/feature-docs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

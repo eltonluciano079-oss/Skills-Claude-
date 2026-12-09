@@ -1,0 +1,15 @@
+{
+ "id": "fcf99fcd-3607-4676-a9ea-fa9290c35c6f",
+ "name": "rca-copilot-agent",
+ "namespace": "@Kart-rc/dataobservability-agents/rca-copilot-agent",
+ "author": "Kart-rc",
+ "license": "mit",
+ "repo": "Kart-rc/dataobservability-agents",
+ "source_url": "https://github.com/Kart-rc/dataobservability-agents/tree/main/docs/autopilot-agent-expert/skills/rca-copilot-agent",
+ "raw_url": "https://raw.githubusercontent.com/Kart-rc/dataobservability-agents/main/docs/autopilot-agent-expert/skills/rca-copilot-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "52e696d9-dc89-41a2-90fa-c236d93b44ba",
+ "name": "build-insights-logger",
+ "namespace": "@nathanonn/claude-skill-build-insights-logger/build-insights-logger",
+ "author": "nathanonn",
+ "license": "mit",
+ "repo": "nathanonn/claude-skill-build-insights-logger",
+ "source_url": "https://github.com/nathanonn/claude-skill-build-insights-logger/tree/main/.claude/skills/build-insights-logger",
+ "raw_url": "https://raw.githubusercontent.com/nathanonn/claude-skill-build-insights-logger/main/.claude/skills/build-insights-logger/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

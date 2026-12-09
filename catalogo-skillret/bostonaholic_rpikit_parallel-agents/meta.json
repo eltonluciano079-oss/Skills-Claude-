@@ -1,0 +1,15 @@
+{
+ "id": "d8474e97-d4ac-4700-b997-b05c7716a31d",
+ "name": "parallel-agents",
+ "namespace": "@bostonaholic/rpikit/parallel-agents",
+ "author": "bostonaholic",
+ "license": "mit",
+ "repo": "bostonaholic/rpikit",
+ "source_url": "https://github.com/bostonaholic/rpikit/tree/main/skills/parallel-agents",
+ "raw_url": "https://raw.githubusercontent.com/bostonaholic/rpikit/main/skills/parallel-agents/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

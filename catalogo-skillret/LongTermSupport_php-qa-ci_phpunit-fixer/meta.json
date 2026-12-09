@@ -1,0 +1,15 @@
+{
+ "id": "1b811a14-c784-4aaf-903d-af7c4a9e0ffe",
+ "name": "phpunit-fixer",
+ "namespace": "@LongTermSupport/php-qa-ci/phpunit-fixer",
+ "author": "LongTermSupport",
+ "license": "mit",
+ "repo": "LongTermSupport/php-qa-ci",
+ "source_url": "https://github.com/LongTermSupport/php-qa-ci/tree/php8.4/.claude/skills/phpunit-fixer",
+ "raw_url": "https://raw.githubusercontent.com/LongTermSupport/php-qa-ci/php8.4/.claude/skills/phpunit-fixer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

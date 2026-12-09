@@ -1,0 +1,15 @@
+{
+ "id": "c5cbe49e-02be-4bfd-b64e-40df7838876d",
+ "name": "ciso-coach",
+ "namespace": "@campbellmcgregor/claude-skills-repo/ciso-coach",
+ "author": "campbellmcgregor",
+ "license": "mit",
+ "repo": "campbellmcgregor/claude-skills-repo",
+ "source_url": "https://github.com/campbellmcgregor/claude-skills-repo/tree/main/ciso-coach",
+ "raw_url": "https://raw.githubusercontent.com/campbellmcgregor/claude-skills-repo/main/ciso-coach/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "security"
+}

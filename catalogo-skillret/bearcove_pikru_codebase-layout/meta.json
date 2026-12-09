@@ -1,0 +1,15 @@
+{
+ "id": "73330ce7-c2e4-4345-bbdf-727f9c191c62",
+ "name": "codebase-layout",
+ "namespace": "@bearcove/pikru/codebase-layout",
+ "author": "bearcove",
+ "license": "apache-2.0",
+ "repo": "bearcove/pikru",
+ "source_url": "https://github.com/bearcove/pikru/tree/main/.claude/skills/codebase-layout",
+ "raw_url": "https://raw.githubusercontent.com/bearcove/pikru/main/.claude/skills/codebase-layout/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

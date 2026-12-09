@@ -1,0 +1,15 @@
+{
+ "id": "7ad18462-ea98-4179-922c-47cb3ae42faa",
+ "name": "move-smith-fuzzer",
+ "namespace": "@plurigrid/asi/move-smith-fuzzer",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/move-smith-fuzzer",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/move-smith-fuzzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

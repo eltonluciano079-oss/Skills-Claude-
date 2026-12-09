@@ -1,0 +1,15 @@
+{
+ "id": "1f2e0bd4-2143-40b8-8853-0dfb77256959",
+ "name": "chuukese-language-processing",
+ "namespace": "@findinfinitelabs/chuuk/chuukese-language-processing",
+ "author": "findinfinitelabs",
+ "license": "mit",
+ "repo": "findinfinitelabs/chuuk",
+ "source_url": "https://github.com/findinfinitelabs/chuuk/tree/main/.claude/skills/chuukese-language-processing",
+ "raw_url": "https://raw.githubusercontent.com/findinfinitelabs/chuuk/main/.claude/skills/chuukese-language-processing/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

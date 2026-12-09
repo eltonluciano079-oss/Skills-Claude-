@@ -1,0 +1,15 @@
+{
+ "id": "9f29e9a1-ad31-4b8b-b88d-8428e23d00b3",
+ "name": "kip-cognitive-nexus",
+ "namespace": "@ldclabs/KIP/kip-cognitive-nexus",
+ "author": "ldclabs",
+ "license": "apache-2.0",
+ "repo": "ldclabs/KIP",
+ "source_url": "https://github.com/ldclabs/KIP/tree/main/skill/kip-cognitive-nexus",
+ "raw_url": "https://raw.githubusercontent.com/ldclabs/KIP/main/skill/kip-cognitive-nexus/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

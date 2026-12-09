@@ -1,0 +1,15 @@
+{
+ "id": "c5425188-612a-4670-a349-f6bcfaeb765b",
+ "name": "tzurot-git-workflow",
+ "namespace": "@lbds137/tzurot/tzurot-git-workflow",
+ "author": "lbds137",
+ "license": "mit",
+ "repo": "lbds137/tzurot",
+ "source_url": "https://github.com/lbds137/tzurot/tree/main/.claude/skills/tzurot-git-workflow",
+ "raw_url": "https://raw.githubusercontent.com/lbds137/tzurot/main/.claude/skills/tzurot-git-workflow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

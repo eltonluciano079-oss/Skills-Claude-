@@ -1,0 +1,15 @@
+{
+ "id": "26ad38fa-5d68-4e54-bdea-09661de747ab",
+ "name": "code-review",
+ "namespace": "@richardgill/nix/code-review",
+ "author": "richardgill",
+ "license": "mit",
+ "repo": "richardgill/nix",
+ "source_url": "https://github.com/richardgill/nix/tree/main/built/ai-agents/codex/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/richardgill/nix/main/built/ai-agents/codex/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

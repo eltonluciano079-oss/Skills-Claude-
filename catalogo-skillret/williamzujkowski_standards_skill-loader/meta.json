@@ -1,0 +1,15 @@
+{
+ "id": "ec9b14e2-0040-4ba4-9f6f-69d503c039c9",
+ "name": "skill-loader",
+ "namespace": "@williamzujkowski/standards/skill-loader",
+ "author": "williamzujkowski",
+ "license": "mit",
+ "repo": "williamzujkowski/standards",
+ "source_url": "https://github.com/williamzujkowski/standards/tree/master/skills/skill-loader",
+ "raw_url": "https://raw.githubusercontent.com/williamzujkowski/standards/master/skills/skill-loader/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

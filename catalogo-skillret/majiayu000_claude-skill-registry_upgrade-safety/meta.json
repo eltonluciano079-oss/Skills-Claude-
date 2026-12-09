@@ -1,0 +1,15 @@
+{
+ "id": "1ded6d3a-c88a-4afc-8d1d-04a489803f97",
+ "name": "upgrade-safety",
+ "namespace": "@majiayu000/claude-skill-registry/upgrade-safety",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/upgrade-safety",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/upgrade-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "deploy",
+ "primary_object": "security",
+ "domain": "security"
+}

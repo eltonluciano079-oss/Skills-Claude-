@@ -1,0 +1,15 @@
+{
+ "id": "635e7d77-4252-4e52-8007-25d7b158f461",
+ "name": "ai-agent-orchestrator",
+ "namespace": "@patricio0312rev/skills/ai-agent-orchestrator",
+ "author": "patricio0312rev",
+ "license": "mit",
+ "repo": "patricio0312rev/skills",
+ "source_url": "https://github.com/patricio0312rev/skills/tree/main/ai-engineering/ai-agent-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/patricio0312rev/skills/main/ai-engineering/ai-agent-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

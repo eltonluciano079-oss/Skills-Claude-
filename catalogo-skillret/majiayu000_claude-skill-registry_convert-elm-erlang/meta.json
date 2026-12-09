@@ -1,0 +1,15 @@
+{
+ "id": "2a452dce-a6ac-4d41-8403-678d1d899118",
+ "name": "convert-elm-erlang",
+ "namespace": "@majiayu000/claude-skill-registry/convert-elm-erlang",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/convert-elm-erlang",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/convert-elm-erlang/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

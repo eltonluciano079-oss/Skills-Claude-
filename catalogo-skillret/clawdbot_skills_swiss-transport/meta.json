@@ -1,0 +1,15 @@
+{
+ "id": "de8b2065-6cb7-4bba-b031-161dfe1dc053",
+ "name": "swiss-transport",
+ "namespace": "@clawdbot/skills/swiss-transport",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/xenofex7/swiss-transport",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/xenofex7/swiss-transport/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2955af26-d148-4f4d-9d9d-8ef67e14de94",
+ "name": "asymptotic-theory",
+ "namespace": "@Data-Wise/claude-plugins/asymptotic-theory",
+ "author": "Data-Wise",
+ "license": "mit",
+ "repo": "Data-Wise/claude-plugins",
+ "source_url": "https://github.com/Data-Wise/claude-plugins/tree/main/statistical-research/skills/mathematical/asymptotic-theory",
+ "raw_url": "https://raw.githubusercontent.com/Data-Wise/claude-plugins/main/statistical-research/skills/mathematical/asymptotic-theory/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

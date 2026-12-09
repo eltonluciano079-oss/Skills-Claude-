@@ -1,0 +1,15 @@
+{
+ "id": "bec2dee7-f1d0-45c9-9c22-f147facc5e0f",
+ "name": "Motivation Generator",
+ "namespace": "@cyperx84/claude-code-plugin-examples/motivation-generator",
+ "author": "cyperx84",
+ "license": "mit",
+ "repo": "cyperx84/claude-code-plugin-examples",
+ "source_url": "https://github.com/cyperx84/claude-code-plugin-examples/tree/main/examples/01-beginner/hello-plugin/skills/motivation-generator",
+ "raw_url": "https://raw.githubusercontent.com/cyperx84/claude-code-plugin-examples/main/examples/01-beginner/hello-plugin/skills/motivation-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "developer_tools"
+}

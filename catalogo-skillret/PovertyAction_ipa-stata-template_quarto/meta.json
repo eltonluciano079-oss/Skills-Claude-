@@ -1,0 +1,15 @@
+{
+ "id": "2d7f6503-7636-4b92-8f35-cb951f8d45bd",
+ "name": "quarto",
+ "namespace": "@PovertyAction/ipa-stata-template/quarto",
+ "author": "PovertyAction",
+ "license": "mit",
+ "repo": "PovertyAction/ipa-stata-template",
+ "source_url": "https://github.com/PovertyAction/ipa-stata-template/tree/main/.claude/skills/quarto",
+ "raw_url": "https://raw.githubusercontent.com/PovertyAction/ipa-stata-template/main/.claude/skills/quarto/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

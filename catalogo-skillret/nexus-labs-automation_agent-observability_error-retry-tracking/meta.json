@@ -1,0 +1,15 @@
+{
+ "id": "c6328699-3381-4db3-9883-a1225416f539",
+ "name": "error-retry-tracking",
+ "namespace": "@nexus-labs-automation/agent-observability/error-retry-tracking",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/agent-observability",
+ "source_url": "https://github.com/nexus-labs-automation/agent-observability/tree/main/skills/error-retry-tracking",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/agent-observability/main/skills/error-retry-tracking/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

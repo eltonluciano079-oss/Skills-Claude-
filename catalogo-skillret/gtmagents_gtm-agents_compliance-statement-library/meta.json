@@ -1,0 +1,15 @@
+{
+ "id": "f60927c2-f2f3-4eb1-8ceb-1a139aec0309",
+ "name": "compliance-statement-library",
+ "namespace": "@gtmagents/gtm-agents/compliance-statement-library",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/financial-services/skills/compliance-statement-library",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/financial-services/skills/compliance-statement-library/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

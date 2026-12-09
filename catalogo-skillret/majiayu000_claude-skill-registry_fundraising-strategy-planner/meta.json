@@ -1,0 +1,15 @@
+{
+ "id": "41e2f3d6-3827-45c8-ae71-981c00bf9f81",
+ "name": "fundraising-strategy-planner",
+ "namespace": "@majiayu000/claude-skill-registry/fundraising-strategy-planner",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/fundraising-strategy-planner",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/fundraising-strategy-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

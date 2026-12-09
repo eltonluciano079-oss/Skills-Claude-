@@ -1,0 +1,15 @@
+{
+ "id": "551aee26-8119-4f0c-83a4-a6a83c3540d9",
+ "name": "review",
+ "namespace": "@Thank-you-Linus/Linus-Dashboard/review",
+ "author": "Thank-you-Linus",
+ "license": "mit",
+ "repo": "Thank-you-Linus/Linus-Dashboard",
+ "source_url": "https://github.com/Thank-you-Linus/Linus-Dashboard/tree/main/.claude/skills/review",
+ "raw_url": "https://raw.githubusercontent.com/Thank-you-Linus/Linus-Dashboard/main/.claude/skills/review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

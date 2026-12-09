@@ -1,0 +1,15 @@
+{
+ "id": "9ce9d87d-a2de-4d5a-90a9-2014cb839a81",
+ "name": "docs-maintenance",
+ "namespace": "@doraemonkeys/sloc-guard/docs-maintenance",
+ "author": "doraemonkeys",
+ "license": "apache-2.0",
+ "repo": "doraemonkeys/sloc-guard",
+ "source_url": "https://github.com/doraemonkeys/sloc-guard/tree/master/.claude/skills/docs-maintenance",
+ "raw_url": "https://raw.githubusercontent.com/doraemonkeys/sloc-guard/master/.claude/skills/docs-maintenance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

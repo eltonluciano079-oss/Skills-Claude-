@@ -1,0 +1,15 @@
+{
+ "id": "fd1cbe12-1185-4299-b27e-ce91f4c9294d",
+ "name": "Test Generation",
+ "namespace": "@imsaif/aiex/test-gen",
+ "author": "imsaif",
+ "license": "mit",
+ "repo": "imsaif/aiex",
+ "source_url": "https://github.com/imsaif/aiex/tree/master/.claude/skills/test-gen",
+ "raw_url": "https://raw.githubusercontent.com/imsaif/aiex/master/.claude/skills/test-gen/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "generate",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

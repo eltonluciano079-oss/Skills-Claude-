@@ -1,0 +1,15 @@
+{
+ "id": "5ba70350-4c01-437e-9ef8-0a16015e04b1",
+ "name": "knowledge-worker-salaries",
+ "namespace": "@danielmiessler/Substrate/Knowledge-Worker-Global-Salaries",
+ "author": "danielmiessler",
+ "license": "mit",
+ "repo": "danielmiessler/Substrate",
+ "source_url": "https://github.com/danielmiessler/Substrate/tree/main/Data/Knowledge-Worker-Global-Salaries",
+ "raw_url": "https://raw.githubusercontent.com/danielmiessler/Substrate/main/Data/Knowledge-Worker-Global-Salaries/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

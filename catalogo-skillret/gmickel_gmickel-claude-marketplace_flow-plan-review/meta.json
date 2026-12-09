@@ -1,0 +1,15 @@
+{
+ "id": "05456c79-15fa-4967-ba9d-3d1e30962687",
+ "name": "flow-plan-review",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-plan-review",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/flow-plan-review",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/flow-plan-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

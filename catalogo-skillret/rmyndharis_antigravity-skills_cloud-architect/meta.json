@@ -1,0 +1,15 @@
+{
+ "id": "84c2d816-4e50-4c03-9726-27d7164bb4cf",
+ "name": "cloud-architect",
+ "namespace": "@rmyndharis/antigravity-skills/cloud-architect",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/cloud-architect",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/cloud-architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

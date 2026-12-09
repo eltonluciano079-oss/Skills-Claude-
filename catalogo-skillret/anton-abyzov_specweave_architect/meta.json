@@ -1,0 +1,15 @@
+{
+ "id": "e69de40b-ed3b-45bf-ad9a-8915b66fec38",
+ "name": "architect",
+ "namespace": "@anton-abyzov/specweave/architect",
+ "author": "anton-abyzov",
+ "license": "mit",
+ "repo": "anton-abyzov/specweave",
+ "source_url": "https://github.com/anton-abyzov/specweave/tree/develop/plugins/specweave/skills/architect",
+ "raw_url": "https://raw.githubusercontent.com/anton-abyzov/specweave/develop/plugins/specweave/skills/architect/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

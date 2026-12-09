@@ -1,0 +1,15 @@
+{
+ "id": "33ecf883-dab2-4a4c-9cb6-2959e8130b8e",
+ "name": "runbook",
+ "namespace": "@thoreinstein/opencode-config/runbook",
+ "author": "thoreinstein",
+ "license": "mit",
+ "repo": "thoreinstein/opencode-config",
+ "source_url": "https://github.com/thoreinstein/opencode-config/tree/main/skill/runbook",
+ "raw_url": "https://raw.githubusercontent.com/thoreinstein/opencode-config/main/skill/runbook/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

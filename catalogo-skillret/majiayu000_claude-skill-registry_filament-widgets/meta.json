@@ -1,0 +1,15 @@
+{
+ "id": "b6500ae7-6460-4375-9c60-f294d838f312",
+ "name": "filament-widgets",
+ "namespace": "@majiayu000/claude-skill-registry/filament-widgets",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/filament-widgets",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/filament-widgets/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

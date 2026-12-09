@@ -1,0 +1,15 @@
+{
+ "id": "caa68d23-af36-4668-ac00-7c794fa72504",
+ "name": "modern-web-design",
+ "namespace": "@kuse-ai/kuse-skills/modern-web-design",
+ "author": "kuse-ai",
+ "license": "mit",
+ "repo": "kuse-ai/kuse-skills",
+ "source_url": "https://github.com/kuse-ai/kuse-skills/tree/main/modern-web-design",
+ "raw_url": "https://raw.githubusercontent.com/kuse-ai/kuse-skills/main/modern-web-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

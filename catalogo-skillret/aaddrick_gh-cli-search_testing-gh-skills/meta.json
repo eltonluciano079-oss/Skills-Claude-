@@ -1,0 +1,15 @@
+{
+ "id": "cce8aaa1-cb7b-41c7-9abd-f67ee072f3a9",
+ "name": "testing-gh-skills",
+ "namespace": "@aaddrick/gh-cli-search/testing-gh-skills",
+ "author": "aaddrick",
+ "license": "mit",
+ "repo": "aaddrick/gh-cli-search",
+ "source_url": "https://github.com/aaddrick/gh-cli-search/tree/main/skills/testing-gh-skills",
+ "raw_url": "https://raw.githubusercontent.com/aaddrick/gh-cli-search/main/skills/testing-gh-skills/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

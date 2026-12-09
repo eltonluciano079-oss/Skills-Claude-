@@ -1,0 +1,15 @@
+{
+ "id": "74d9a567-b7bb-4d8c-a9e8-52774ef829c0",
+ "name": "i18n-manager",
+ "namespace": "@majiayu000/claude-skill-registry/i18n-manager",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/i18n-manager",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/i18n-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

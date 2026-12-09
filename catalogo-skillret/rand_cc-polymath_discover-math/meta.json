@@ -1,0 +1,15 @@
+{
+ "id": "a8eae41d-ace8-4b88-93ed-9e50b2c244c9",
+ "name": "discover-math",
+ "namespace": "@rand/cc-polymath/discover-math",
+ "author": "rand",
+ "license": "mit",
+ "repo": "rand/cc-polymath",
+ "source_url": "https://github.com/rand/cc-polymath/tree/main/skills/discover-math",
+ "raw_url": "https://raw.githubusercontent.com/rand/cc-polymath/main/skills/discover-math/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

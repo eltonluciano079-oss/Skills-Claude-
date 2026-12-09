@@ -1,0 +1,15 @@
+{
+ "id": "610995b1-f35f-46d9-b562-70da8a063251",
+ "name": "mermaid-master",
+ "namespace": "@ThomasRohde/strands-cli/mermaid-master",
+ "author": "ThomasRohde",
+ "license": "apache-2.0",
+ "repo": "ThomasRohde/strands-cli",
+ "source_url": "https://github.com/ThomasRohde/strands-cli/tree/master/examples/skills/mermaid-master",
+ "raw_url": "https://raw.githubusercontent.com/ThomasRohde/strands-cli/master/examples/skills/mermaid-master/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b1f14aad-0a96-4e67-a407-fbeecc697183",
+ "name": "flow-work",
+ "namespace": "@gmickel/gmickel-claude-marketplace/flow-work",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/flow-work",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/flow-work/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

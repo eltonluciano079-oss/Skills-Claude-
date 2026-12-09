@@ -1,0 +1,15 @@
+{
+ "id": "7555e0ac-8f91-4c49-a02c-d097d67b2992",
+ "name": "accessibility-auditor",
+ "namespace": "@TerminalSkills/skills/accessibility-auditor",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/accessibility-auditor",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/accessibility-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

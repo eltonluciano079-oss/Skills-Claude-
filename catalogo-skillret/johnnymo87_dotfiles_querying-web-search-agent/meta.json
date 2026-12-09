@@ -1,0 +1,15 @@
+{
+ "id": "f799551a-6751-4b07-bfad-2b8c76894418",
+ "name": "Querying Web Search Agent",
+ "namespace": "@johnnymo87/dotfiles/querying-web-search-agent",
+ "author": "johnnymo87",
+ "license": "mit",
+ "repo": "johnnymo87/dotfiles",
+ "source_url": "https://github.com/johnnymo87/dotfiles/tree/main/.claude/skills/querying-web-search-agent",
+ "raw_url": "https://raw.githubusercontent.com/johnnymo87/dotfiles/main/.claude/skills/querying-web-search-agent/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8085b3f0-c575-432e-b02d-7cea85aef565",
+ "name": "using-the-use-hook",
+ "namespace": "@djankies/claude-configs/using-the-use-hook",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/using-the-use-hook",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/using-the-use-hook/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

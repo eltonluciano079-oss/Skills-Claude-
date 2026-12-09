@@ -1,0 +1,15 @@
+{
+ "id": "f8c02610-741a-4522-93ad-a3ef4e65be94",
+ "name": "deployment-generator",
+ "namespace": "@Cryptoytb/chronostash/deployment-generator",
+ "author": "Cryptoytb",
+ "license": "mit",
+ "repo": "Cryptoytb/chronostash",
+ "source_url": "https://github.com/Cryptoytb/chronostash/tree/main/.claude/skills/deployment-generator",
+ "raw_url": "https://raw.githubusercontent.com/Cryptoytb/chronostash/main/.claude/skills/deployment-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "generate",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

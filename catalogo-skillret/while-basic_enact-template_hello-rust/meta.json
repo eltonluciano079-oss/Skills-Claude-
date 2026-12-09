@@ -1,0 +1,15 @@
+{
+ "id": "ab54fa93-a86d-446e-9d83-0ddfb7a81eb0",
+ "name": "enact/hello-rust",
+ "namespace": "@while-basic/enact-template/hello-rust",
+ "author": "while-basic",
+ "license": "apache-2.0",
+ "repo": "while-basic/enact-template",
+ "source_url": "https://github.com/while-basic/enact-template/tree/main/examples/hello-rust",
+ "raw_url": "https://raw.githubusercontent.com/while-basic/enact-template/main/examples/hello-rust/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

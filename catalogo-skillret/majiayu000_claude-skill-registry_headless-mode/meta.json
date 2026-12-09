@@ -1,0 +1,15 @@
+{
+ "id": "23041d7f-0df5-4d01-9318-083d4a4114b4",
+ "name": "headless-mode",
+ "namespace": "@majiayu000/claude-skill-registry/headless-mode",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/headless-mode",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/headless-mode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "60a418fb-5c1b-406e-b8fb-c4d7a45ce3e5",
+ "name": "ReasoningBank Intelligence",
+ "namespace": "@ruvnet/ruvector/reasoningbank-intelligence",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/ruvector",
+ "source_url": "https://github.com/ruvnet/ruvector/tree/main/.claude/skills/reasoningbank-intelligence",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/ruvector/main/.claude/skills/reasoningbank-intelligence/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

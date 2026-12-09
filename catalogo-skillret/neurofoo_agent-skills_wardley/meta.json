@@ -1,0 +1,15 @@
+{
+ "id": "b5ea5fa6-3d4d-42b0-814f-313f320c29e7",
+ "name": "wardley",
+ "namespace": "@neurofoo/agent-skills/wardley",
+ "author": "neurofoo",
+ "license": "mit",
+ "repo": "neurofoo/agent-skills",
+ "source_url": "https://github.com/neurofoo/agent-skills/tree/main/wardley",
+ "raw_url": "https://raw.githubusercontent.com/neurofoo/agent-skills/main/wardley/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

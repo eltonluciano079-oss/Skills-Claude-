@@ -1,0 +1,15 @@
+{
+ "id": "99d79833-53a8-494e-b885-252685a6f51e",
+ "name": "ci-debug",
+ "namespace": "@cmwen/min-android-app-template/ci-debug",
+ "author": "cmwen",
+ "license": "mit",
+ "repo": "cmwen/min-android-app-template",
+ "source_url": "https://github.com/cmwen/min-android-app-template/tree/main/.github/skills/ci-debug",
+ "raw_url": "https://raw.githubusercontent.com/cmwen/min-android-app-template/main/.github/skills/ci-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "debug",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

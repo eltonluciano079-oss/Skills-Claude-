@@ -1,0 +1,15 @@
+{
+ "id": "1dc2130e-029a-490b-b560-4116eb0bcf31",
+ "name": "housekeeping",
+ "namespace": "@samjhecht/wrangler/housekeeping",
+ "author": "samjhecht",
+ "license": "mit",
+ "repo": "samjhecht/wrangler",
+ "source_url": "https://github.com/samjhecht/wrangler/tree/main/skills/housekeeping",
+ "raw_url": "https://raw.githubusercontent.com/samjhecht/wrangler/main/skills/housekeeping/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

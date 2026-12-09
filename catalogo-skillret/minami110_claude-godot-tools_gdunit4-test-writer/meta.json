@@ -1,0 +1,15 @@
+{
+ "id": "24c2319c-3de5-48a9-82bc-59462a9d3c2d",
+ "name": "gdUnit4 Test Writer",
+ "namespace": "@minami110/claude-godot-tools/gdunit4-test-writer",
+ "author": "minami110",
+ "license": "mit",
+ "repo": "minami110/claude-godot-tools",
+ "source_url": "https://github.com/minami110/claude-godot-tools/tree/main/gdunit4-toolkit/skills/gdunit4-test-writer",
+ "raw_url": "https://raw.githubusercontent.com/minami110/claude-godot-tools/main/gdunit4-toolkit/skills/gdunit4-test-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

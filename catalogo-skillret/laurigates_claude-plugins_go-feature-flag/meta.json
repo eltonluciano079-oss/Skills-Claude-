@@ -1,0 +1,15 @@
+{
+ "id": "48b704a3-35fb-41e5-b119-a9e5e38f5511",
+ "name": "go-feature-flag",
+ "namespace": "@laurigates/claude-plugins/go-feature-flag",
+ "author": "laurigates",
+ "license": "mit",
+ "repo": "laurigates/claude-plugins",
+ "source_url": "https://github.com/laurigates/claude-plugins/tree/main/configure-plugin/skills/go-feature-flag",
+ "raw_url": "https://raw.githubusercontent.com/laurigates/claude-plugins/main/configure-plugin/skills/go-feature-flag/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

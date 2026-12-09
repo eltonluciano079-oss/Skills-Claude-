@@ -1,0 +1,15 @@
+{
+ "id": "ac562577-461c-4ffd-a6e1-bc239955cc45",
+ "name": "patterns/context-struct",
+ "namespace": "@majiayu000/claude-skill-registry/context-struct",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/context-struct",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/context-struct/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "systems"
+}

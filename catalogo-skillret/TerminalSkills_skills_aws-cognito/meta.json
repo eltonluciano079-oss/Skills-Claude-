@@ -1,0 +1,15 @@
+{
+ "id": "ce9dadc8-291d-4b27-8d8d-ab075732e39e",
+ "name": "aws-cognito",
+ "namespace": "@TerminalSkills/skills/aws-cognito",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/aws-cognito",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/aws-cognito/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "implement",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

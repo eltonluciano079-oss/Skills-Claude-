@@ -1,0 +1,15 @@
+{
+ "id": "6985d6a6-2552-4ac1-bd22-bbf2c4927e2f",
+ "name": "rspec",
+ "namespace": "@el-feo/ai-context/rspec",
+ "author": "el-feo",
+ "license": "mit",
+ "repo": "el-feo/ai-context",
+ "source_url": "https://github.com/el-feo/ai-context/tree/main/plugins/ruby-rails/skills/rspec",
+ "raw_url": "https://raw.githubusercontent.com/el-feo/ai-context/main/plugins/ruby-rails/skills/rspec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

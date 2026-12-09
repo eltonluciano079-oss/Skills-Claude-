@@ -1,0 +1,15 @@
+{
+ "id": "767250b5-4acd-4f20-b726-c99c09ff7dce",
+ "name": "webhook-tester",
+ "namespace": "@CuriousLearner/devkit/webhook-tester",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/webhook-tester",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/webhook-tester/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

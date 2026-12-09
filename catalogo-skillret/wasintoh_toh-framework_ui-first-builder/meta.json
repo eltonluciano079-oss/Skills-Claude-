@@ -1,0 +1,15 @@
+{
+ "id": "9f859aa7-cbae-409e-9a05-b350f107a29f",
+ "name": "ui-first-builder",
+ "namespace": "@wasintoh/toh-framework/ui-first-builder",
+ "author": "wasintoh",
+ "license": "mit",
+ "repo": "wasintoh/toh-framework",
+ "source_url": "https://github.com/wasintoh/toh-framework/tree/main/src/skills/ui-first-builder",
+ "raw_url": "https://raw.githubusercontent.com/wasintoh/toh-framework/main/src/skills/ui-first-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

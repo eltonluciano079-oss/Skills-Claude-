@@ -1,0 +1,15 @@
+{
+ "id": "6be5fbd6-ea94-45b8-ae4d-ee9148ab419a",
+ "name": "team-collaboration-issue",
+ "namespace": "@rmyndharis/antigravity-skill-vault/team-collaboration-issue",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skill-vault",
+ "source_url": "https://github.com/rmyndharis/antigravity-skill-vault/tree/main/skills/team-collaboration-issue",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skill-vault/main/skills/team-collaboration-issue/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

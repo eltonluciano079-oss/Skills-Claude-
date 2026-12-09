@@ -1,0 +1,15 @@
+{
+ "id": "72b8cd64-6334-4e8c-bbc1-dca9db965f4b",
+ "name": "code-security-review",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/code-security-review",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/code-security-review",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/code-security-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "review",
+ "primary_object": "security",
+ "domain": "security"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "8e54aa9f-50f6-455b-98fc-b563ea70a36d",
+ "name": "ml-system-design",
+ "namespace": "@melodic-software/claude-code-plugins/ml-system-design",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/ml-system-design",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/ml-system-design/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

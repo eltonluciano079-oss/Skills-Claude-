@@ -1,0 +1,15 @@
+{
+ "id": "fed9c150-4730-4aef-ae18-c271ec28f507",
+ "name": "research-synthesis",
+ "namespace": "@majiayu000/claude-skill-registry/research-synthesis",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/research-synthesis",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/research-synthesis/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

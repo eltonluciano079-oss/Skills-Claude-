@@ -1,0 +1,15 @@
+{
+ "id": "00d1f0e5-ccd0-4795-8776-d30f4fca159a",
+ "name": "git-worktree",
+ "namespace": "@julianobarbosa/claude-code-skills/git-worktree-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/git-worktree-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/git-worktree-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

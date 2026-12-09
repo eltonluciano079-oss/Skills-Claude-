@@ -1,0 +1,15 @@
+{
+ "id": "479df549-8e03-4e74-81f0-7dde50620061",
+ "name": "alert-manager",
+ "namespace": "@aaron-he-zhu/seo-geo-claude-skills/alert-manager",
+ "author": "aaron-he-zhu",
+ "license": "apache-2.0",
+ "repo": "aaron-he-zhu/seo-geo-claude-skills",
+ "source_url": "https://github.com/aaron-he-zhu/seo-geo-claude-skills/tree/main/monitor/alert-manager",
+ "raw_url": "https://raw.githubusercontent.com/aaron-he-zhu/seo-geo-claude-skills/main/monitor/alert-manager/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

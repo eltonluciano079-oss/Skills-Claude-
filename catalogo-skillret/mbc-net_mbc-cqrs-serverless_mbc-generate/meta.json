@@ -1,0 +1,15 @@
+{
+ "id": "813e1f19-cec5-474e-86b2-a6bf9b2bba68",
+ "name": "mbc-generate",
+ "namespace": "@mbc-net/mbc-cqrs-serverless/mbc-generate",
+ "author": "mbc-net",
+ "license": "mit",
+ "repo": "mbc-net/mbc-cqrs-serverless",
+ "source_url": "https://github.com/mbc-net/mbc-cqrs-serverless/tree/develop/packages/mcp-server/skills/mbc-generate",
+ "raw_url": "https://raw.githubusercontent.com/mbc-net/mbc-cqrs-serverless/develop/packages/mcp-server/skills/mbc-generate/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

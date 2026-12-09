@@ -1,0 +1,15 @@
+{
+ "id": "5098ec69-3dd6-4029-9a44-547e68d241e7",
+ "name": "Mermaid Diagramming",
+ "namespace": "@seanspiesman/Agents-and-Workflows/mermaid-diagramming",
+ "author": "seanspiesman",
+ "license": "mit",
+ "repo": "seanspiesman/Agents-and-Workflows",
+ "source_url": "https://github.com/seanspiesman/Agents-and-Workflows/tree/main/custom-agents/skills/mermaid-diagramming",
+ "raw_url": "https://raw.githubusercontent.com/seanspiesman/Agents-and-Workflows/main/custom-agents/skills/mermaid-diagramming/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

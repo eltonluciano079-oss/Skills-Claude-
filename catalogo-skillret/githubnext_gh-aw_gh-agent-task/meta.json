@@ -1,0 +1,15 @@
+{
+ "id": "29198e21-cf37-4764-ad1c-9ee734afbe8c",
+ "name": "gh-agent-task",
+ "namespace": "@githubnext/gh-aw/gh-agent-task",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/gh-agent-task",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/gh-agent-task/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

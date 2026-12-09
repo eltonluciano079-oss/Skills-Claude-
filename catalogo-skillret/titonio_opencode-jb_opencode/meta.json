@@ -1,0 +1,15 @@
+{
+ "id": "eabaaeac-83f5-4c9a-94de-6759d8d78b0e",
+ "name": "opencode",
+ "namespace": "@titonio/opencode-jb/opencode",
+ "author": "titonio",
+ "license": "mit",
+ "repo": "titonio/opencode-jb",
+ "source_url": "https://github.com/titonio/opencode-jb/tree/main/.opencode/skill/opencode",
+ "raw_url": "https://raw.githubusercontent.com/titonio/opencode-jb/main/.opencode/skill/opencode/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

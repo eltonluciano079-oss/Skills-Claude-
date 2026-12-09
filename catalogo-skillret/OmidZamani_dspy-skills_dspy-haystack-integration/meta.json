@@ -1,0 +1,15 @@
+{
+ "id": "3441b471-d101-4865-8219-c5335a326b4d",
+ "name": "dspy-haystack-integration",
+ "namespace": "@OmidZamani/dspy-skills/dspy-haystack-integration",
+ "author": "OmidZamani",
+ "license": "mit",
+ "repo": "OmidZamani/dspy-skills",
+ "source_url": "https://github.com/OmidZamani/dspy-skills/tree/master/skills/dspy-haystack-integration",
+ "raw_url": "https://raw.githubusercontent.com/OmidZamani/dspy-skills/master/skills/dspy-haystack-integration/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "fbf69263-d564-4679-ab98-92a019c8705f",
+ "name": "Issue Triage",
+ "namespace": "@iyulab/plugins/issue-triage",
+ "author": "iyulab",
+ "license": "mit",
+ "repo": "iyulab/plugins",
+ "source_url": "https://github.com/iyulab/plugins/tree/main/plugins/iyu/skills/issue-triage",
+ "raw_url": "https://raw.githubusercontent.com/iyulab/plugins/main/plugins/iyu/skills/issue-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

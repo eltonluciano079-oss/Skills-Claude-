@@ -1,0 +1,15 @@
+{
+ "id": "766dcce0-836e-4f36-ad8c-0c972ed429a6",
+ "name": "paren-debug",
+ "namespace": "@osoleve/the-fold/paren-debug",
+ "author": "osoleve",
+ "license": "apache-2.0",
+ "repo": "osoleve/the-fold",
+ "source_url": "https://github.com/osoleve/the-fold/tree/main/.claude/skills/paren-debug",
+ "raw_url": "https://raw.githubusercontent.com/osoleve/the-fold/main/.claude/skills/paren-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

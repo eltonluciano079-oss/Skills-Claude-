@@ -1,0 +1,15 @@
+{
+ "id": "516edb9d-48d9-4d01-bb12-0f17f704c569",
+ "name": "test-coverage-improver",
+ "namespace": "@zaziedlm/openai-agents-python/test-coverage-improver",
+ "author": "zaziedlm",
+ "license": "mit",
+ "repo": "zaziedlm/openai-agents-python",
+ "source_url": "https://github.com/zaziedlm/openai-agents-python/tree/main/.codex/skills/test-coverage-improver",
+ "raw_url": "https://raw.githubusercontent.com/zaziedlm/openai-agents-python/main/.codex/skills/test-coverage-improver/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "88dee406-4f1b-4ffe-9646-d87cbfbdebd1",
+ "name": "offer-to-lease-expert",
+ "namespace": "@reggiechan74/vp-real-estate/offer-to-lease-expert",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/offer-to-lease-expert",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/offer-to-lease-expert/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "84af280a-5a9a-4033-9e57-823c64104b1a",
+ "name": "roblox",
+ "namespace": "@majiayu000/claude-skill-registry/roblox",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/roblox",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/roblox/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "web_frontend"
+}

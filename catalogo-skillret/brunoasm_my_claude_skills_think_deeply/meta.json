@@ -1,0 +1,15 @@
+{
+ "id": "99aaf079-b519-4428-b9ba-17dbb18911f9",
+ "name": "thinking-deeply",
+ "namespace": "@brunoasm/my_claude_skills/think_deeply",
+ "author": "brunoasm",
+ "license": "apache-2.0",
+ "repo": "brunoasm/my_claude_skills",
+ "source_url": "https://github.com/brunoasm/my_claude_skills/tree/main/think_deeply",
+ "raw_url": "https://raw.githubusercontent.com/brunoasm/my_claude_skills/main/think_deeply/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

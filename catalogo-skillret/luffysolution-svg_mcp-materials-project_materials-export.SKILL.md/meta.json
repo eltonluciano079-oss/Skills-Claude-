@@ -1,0 +1,15 @@
+{
+ "id": "db9d6528-232a-4f83-b00c-624e40f8d97d",
+ "name": "materials-export",
+ "namespace": "@luffysolution-svg/mcp-materials-project/materials-export.SKILL.md",
+ "author": "luffysolution-svg",
+ "license": "mit",
+ "repo": "luffysolution-svg/mcp-materials-project",
+ "source_url": "https://github.com/luffysolution-svg/mcp-materials-project/tree/main/skills/skill-definitions/materials-export.SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/luffysolution-svg/mcp-materials-project/main/skills/skill-definitions/materials-export.SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

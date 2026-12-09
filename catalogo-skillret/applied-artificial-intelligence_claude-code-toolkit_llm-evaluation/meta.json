@@ -1,0 +1,15 @@
+{
+ "id": "bc367259-2e3a-4b0e-99e5-07d3b56829e7",
+ "name": "llm-evaluation",
+ "namespace": "@applied-artificial-intelligence/claude-code-toolkit/llm-evaluation",
+ "author": "applied-artificial-intelligence",
+ "license": "mit",
+ "repo": "applied-artificial-intelligence/claude-code-toolkit",
+ "source_url": "https://github.com/applied-artificial-intelligence/claude-code-toolkit/tree/main/skills/llm-evaluation",
+ "raw_url": "https://raw.githubusercontent.com/applied-artificial-intelligence/claude-code-toolkit/main/skills/llm-evaluation/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "test",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

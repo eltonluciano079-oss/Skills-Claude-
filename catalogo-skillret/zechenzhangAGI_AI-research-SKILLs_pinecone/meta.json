@@ -1,0 +1,15 @@
+{
+ "id": "70a8b1da-278f-49d0-92d9-5eb0b939fe81",
+ "name": "pinecone",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/pinecone",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/15-rag/pinecone",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/15-rag/pinecone/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "ai_agents"
+}

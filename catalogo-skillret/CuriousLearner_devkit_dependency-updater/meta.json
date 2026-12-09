@@ -1,0 +1,15 @@
+{
+ "id": "426a7702-b414-448e-beb9-20453acb2da3",
+ "name": "dependency-updater",
+ "namespace": "@CuriousLearner/devkit/dependency-updater",
+ "author": "CuriousLearner",
+ "license": "mit",
+ "repo": "CuriousLearner/devkit",
+ "source_url": "https://github.com/CuriousLearner/devkit/tree/main/skills/dependency-updater",
+ "raw_url": "https://raw.githubusercontent.com/CuriousLearner/devkit/main/skills/dependency-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

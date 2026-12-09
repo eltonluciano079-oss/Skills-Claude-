@@ -1,0 +1,15 @@
+{
+ "id": "07aaadbc-ffc3-4476-9f5d-798269ff8f22",
+ "name": "is-website-safe",
+ "namespace": "@majiayu000/claude-skill-registry/is-website-safe",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/is-website-safe",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/is-website-safe/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

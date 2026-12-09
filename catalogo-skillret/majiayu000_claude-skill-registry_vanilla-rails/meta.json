@@ -1,0 +1,15 @@
+{
+ "id": "b91a4f02-c8c4-4004-a38f-e8a55675665c",
+ "name": "vanilla-rails",
+ "namespace": "@majiayu000/claude-skill-registry/vanilla-rails",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/vanilla-rails",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/vanilla-rails/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

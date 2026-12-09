@@ -1,0 +1,15 @@
+{
+ "id": "3737920e-e770-45d4-ab8c-b063100e6bf2",
+ "name": "senior-pm",
+ "namespace": "@majiayu000/claude-skill-registry/senior-pm",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/senior-pm",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/senior-pm/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

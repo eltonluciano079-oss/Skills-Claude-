@@ -1,0 +1,15 @@
+{
+ "id": "92c4bb3a-d61b-4f52-aa67-2ccf7aa6c808",
+ "name": "oxygen-component",
+ "namespace": "@wso2/oxygen-ui/oxygen-component",
+ "author": "wso2",
+ "license": "apache-2.0",
+ "repo": "wso2/oxygen-ui",
+ "source_url": "https://github.com/wso2/oxygen-ui/tree/main/packages/oxygen-ui/.claude/skills/oxygen-component",
+ "raw_url": "https://raw.githubusercontent.com/wso2/oxygen-ui/main/packages/oxygen-ui/.claude/skills/oxygen-component/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

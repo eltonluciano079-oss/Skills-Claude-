@@ -1,0 +1,15 @@
+{
+ "id": "02dacfee-7506-4c01-9f87-09896b2295f6",
+ "name": "api-gateway-configuration",
+ "namespace": "@secondsky/claude-skills/api-gateway-configuration",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/api-gateway-configuration/skills/api-gateway-configuration",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/api-gateway-configuration/skills/api-gateway-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

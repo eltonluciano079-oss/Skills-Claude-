@@ -1,0 +1,15 @@
+{
+ "id": "0b1d8ff4-9326-48aa-8853-b905de59fb2b",
+ "name": "context-packer",
+ "namespace": "@MacroMan5/claude-code-workflow-plugins/context-packer",
+ "author": "MacroMan5",
+ "license": "mit",
+ "repo": "MacroMan5/claude-code-workflow-plugins",
+ "source_url": "https://github.com/MacroMan5/claude-code-workflow-plugins/tree/main/.claude/skills/context-packer",
+ "raw_url": "https://raw.githubusercontent.com/MacroMan5/claude-code-workflow-plugins/main/.claude/skills/context-packer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

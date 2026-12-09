@@ -1,0 +1,15 @@
+{
+ "id": "4bda2f9d-a687-4b72-b75d-f108d28ecb66",
+ "name": "implementation-guidance-generator",
+ "namespace": "@majiayu000/claude-skill-registry/implementation-guidance-generator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/implementation-guidance-generator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/implementation-guidance-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

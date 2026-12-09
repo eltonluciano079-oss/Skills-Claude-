@@ -1,0 +1,15 @@
+{
+ "id": "cce80717-5ecf-420a-9261-ca5f34eae4cb",
+ "name": "policyengine-writing",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-writing-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/documentation/policyengine-writing-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/documentation/policyengine-writing-skill/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

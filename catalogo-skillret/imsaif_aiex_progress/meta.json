@@ -1,0 +1,15 @@
+{
+ "id": "07435066-5067-493e-a4f4-260deebcc519",
+ "name": "Progress Dashboard",
+ "namespace": "@imsaif/aiex/progress",
+ "author": "imsaif",
+ "license": "mit",
+ "repo": "imsaif/aiex",
+ "source_url": "https://github.com/imsaif/aiex/tree/master/.claude/skills/progress",
+ "raw_url": "https://raw.githubusercontent.com/imsaif/aiex/master/.claude/skills/progress/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

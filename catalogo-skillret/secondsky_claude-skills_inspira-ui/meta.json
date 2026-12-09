@@ -1,0 +1,15 @@
+{
+ "id": "39496db8-ab00-40f8-9e3f-a85819b22fbb",
+ "name": "inspira-ui",
+ "namespace": "@secondsky/claude-skills/inspira-ui",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/inspira-ui/skills/inspira-ui",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/inspira-ui/skills/inspira-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

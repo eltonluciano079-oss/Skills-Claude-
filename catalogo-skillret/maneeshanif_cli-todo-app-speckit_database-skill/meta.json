@@ -1,0 +1,15 @@
+{
+ "id": "9b3c7139-9f52-44c3-be99-81bf7c1bf716",
+ "name": "database-skill",
+ "namespace": "@maneeshanif/cli-todo-app-speckit/database-skill",
+ "author": "maneeshanif",
+ "license": "mit",
+ "repo": "maneeshanif/cli-todo-app-speckit",
+ "source_url": "https://github.com/maneeshanif/cli-todo-app-speckit/tree/main/.claude/skills/database-skill",
+ "raw_url": "https://raw.githubusercontent.com/maneeshanif/cli-todo-app-speckit/main/.claude/skills/database-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "database",
+ "domain": "database"
+}

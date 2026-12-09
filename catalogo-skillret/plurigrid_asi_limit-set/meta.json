@@ -1,0 +1,15 @@
+{
+ "id": "dc05a9a8-28f3-48b6-9d57-4251725c27e8",
+ "name": "limit-set",
+ "namespace": "@plurigrid/asi/limit-set",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/limit-set",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/limit-set/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "systems"
+}

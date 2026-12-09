@@ -1,0 +1,15 @@
+{
+ "id": "86b2579a-d4b8-47f1-9982-2c154daea732",
+ "name": "changelog-maintenance",
+ "namespace": "@aj-geddes/useful-ai-prompts/changelog-maintenance",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/changelog-maintenance",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/changelog-maintenance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

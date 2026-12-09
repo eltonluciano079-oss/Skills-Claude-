@@ -1,0 +1,15 @@
+{
+ "id": "503cd805-a622-4426-bb88-51938f782626",
+ "name": "Org Ecosystem",
+ "namespace": "@majiayu000/claude-skill-registry/org-ecosystem",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/org-ecosystem",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/org-ecosystem/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

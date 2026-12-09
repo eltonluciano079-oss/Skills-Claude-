@@ -1,0 +1,15 @@
+{
+ "id": "ea6ba1a9-e186-4f66-9aca-9e807fdf2932",
+ "name": "hrv-alexithymia-expert",
+ "namespace": "@erichowens/some_claude_skills/hrv-alexithymia-expert",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/hrv-alexithymia-expert",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/hrv-alexithymia-expert/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

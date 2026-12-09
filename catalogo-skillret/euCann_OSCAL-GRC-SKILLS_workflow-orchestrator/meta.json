@@ -1,0 +1,15 @@
+{
+ "id": "f87c4240-08e2-4462-819c-9ee05a24f6cb",
+ "name": "workflow-orchestrator",
+ "namespace": "@euCann/OSCAL-GRC-SKILLS/workflow-orchestrator",
+ "author": "euCann",
+ "license": "mit",
+ "repo": "euCann/OSCAL-GRC-SKILLS",
+ "source_url": "https://github.com/euCann/OSCAL-GRC-SKILLS/tree/main/skills/workflow-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/euCann/OSCAL-GRC-SKILLS/main/skills/workflow-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

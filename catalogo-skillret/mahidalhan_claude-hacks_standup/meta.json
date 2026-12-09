@@ -1,0 +1,15 @@
+{
+ "id": "5e179125-c26f-41cd-829a-541f8bf34d27",
+ "name": "standup",
+ "namespace": "@mahidalhan/claude-hacks/standup",
+ "author": "mahidalhan",
+ "license": "mit",
+ "repo": "mahidalhan/claude-hacks",
+ "source_url": "https://github.com/mahidalhan/claude-hacks/tree/master/skills/standup/skills/standup",
+ "raw_url": "https://raw.githubusercontent.com/mahidalhan/claude-hacks/master/skills/standup/skills/standup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

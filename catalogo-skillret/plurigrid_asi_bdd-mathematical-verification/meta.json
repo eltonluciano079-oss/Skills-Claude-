@@ -1,0 +1,15 @@
+{
+ "id": "805b6afe-5353-4b88-8ed0-c9dc85f866b3",
+ "name": "bdd-mathematical-verification",
+ "namespace": "@plurigrid/asi/bdd-mathematical-verification",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/bdd-mathematical-verification",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/bdd-mathematical-verification/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

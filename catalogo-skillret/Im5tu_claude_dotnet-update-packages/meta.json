@@ -1,0 +1,15 @@
+{
+ "id": "1d16bd93-abcf-4098-b700-5276e5a05be5",
+ "name": "dotnet-update-packages",
+ "namespace": "@Im5tu/claude/dotnet-update-packages",
+ "author": "Im5tu",
+ "license": "mit",
+ "repo": "Im5tu/claude",
+ "source_url": "https://github.com/Im5tu/claude/tree/main/skills/dotnet-update-packages",
+ "raw_url": "https://raw.githubusercontent.com/Im5tu/claude/main/skills/dotnet-update-packages/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "dependency",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0f6dad3b-754e-4656-87dc-2066a65d03dd",
+ "name": "secret-scanning-integration",
+ "namespace": "@adaptive-enforcement-lab/claude-skills/secret-scanning-integration",
+ "author": "adaptive-enforcement-lab",
+ "license": "mit",
+ "repo": "adaptive-enforcement-lab/claude-skills",
+ "source_url": "https://github.com/adaptive-enforcement-lab/claude-skills/tree/main/plugins/secure/skills/secret-scanning-integration",
+ "raw_url": "https://raw.githubusercontent.com/adaptive-enforcement-lab/claude-skills/main/plugins/secure/skills/secret-scanning-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "security",
+ "domain": "security"
+}

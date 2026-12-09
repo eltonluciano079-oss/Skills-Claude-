@@ -1,0 +1,15 @@
+{
+ "id": "dc20054d-8e1c-49ca-a127-7c32f043c545",
+ "name": "default-and-remedies-advisor",
+ "namespace": "@reggiechan74/vp-real-estate/default-and-remedies-advisor",
+ "author": "reggiechan74",
+ "license": "apache-2.0",
+ "repo": "reggiechan74/vp-real-estate",
+ "source_url": "https://github.com/reggiechan74/vp-real-estate/tree/main/.claude/skills/default-and-remedies-advisor",
+ "raw_url": "https://raw.githubusercontent.com/reggiechan74/vp-real-estate/main/.claude/skills/default-and-remedies-advisor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

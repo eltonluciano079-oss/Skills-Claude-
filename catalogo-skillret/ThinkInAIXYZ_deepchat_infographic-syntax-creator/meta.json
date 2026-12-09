@@ -1,0 +1,15 @@
+{
+ "id": "6ebbb46f-8693-4f06-b567-8a63ccd5ea1d",
+ "name": "infographic-syntax-creator",
+ "namespace": "@ThinkInAIXYZ/deepchat/infographic-syntax-creator",
+ "author": "ThinkInAIXYZ",
+ "license": "apache-2.0",
+ "repo": "ThinkInAIXYZ/deepchat",
+ "source_url": "https://github.com/ThinkInAIXYZ/deepchat/tree/dev/resources/skills/infographic-syntax-creator",
+ "raw_url": "https://raw.githubusercontent.com/ThinkInAIXYZ/deepchat/dev/resources/skills/infographic-syntax-creator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

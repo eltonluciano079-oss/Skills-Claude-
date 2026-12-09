@@ -1,0 +1,15 @@
+{
+ "id": "ba87349a-cad3-4d73-86e8-67e9314ce9e5",
+ "name": "agent-sdk-builder",
+ "namespace": "@OpenHands/skills/agent-sdk-builder",
+ "author": "OpenHands",
+ "license": "mit",
+ "repo": "OpenHands/skills",
+ "source_url": "https://github.com/OpenHands/skills/tree/main/skills/agent-sdk-builder",
+ "raw_url": "https://raw.githubusercontent.com/OpenHands/skills/main/skills/agent-sdk-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

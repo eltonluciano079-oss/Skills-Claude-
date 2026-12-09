@@ -1,0 +1,15 @@
+{
+ "id": "83b78065-a487-4fc3-a7c8-f36335a8983f",
+ "name": "gitignore-builder",
+ "namespace": "@VdustR/vp-claude-code-marketplace/gitignore-builder",
+ "author": "VdustR",
+ "license": "mit",
+ "repo": "VdustR/vp-claude-code-marketplace",
+ "source_url": "https://github.com/VdustR/vp-claude-code-marketplace/tree/main/plugins/vp-gitignore-builder/skills/gitignore-builder",
+ "raw_url": "https://raw.githubusercontent.com/VdustR/vp-claude-code-marketplace/main/plugins/vp-gitignore-builder/skills/gitignore-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

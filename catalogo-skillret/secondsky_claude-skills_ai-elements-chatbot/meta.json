@@ -1,0 +1,15 @@
+{
+ "id": "3ef4523e-3264-44b6-bdb4-93ff399c5010",
+ "name": "ai-elements-chatbot",
+ "namespace": "@secondsky/claude-skills/ai-elements-chatbot",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/ai-elements-chatbot/skills/ai-elements-chatbot",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/ai-elements-chatbot/skills/ai-elements-chatbot/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

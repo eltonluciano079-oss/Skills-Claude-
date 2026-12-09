@@ -1,0 +1,15 @@
+{
+ "id": "86b2b3c6-30fc-4556-b60a-24853f8f7c07",
+ "name": "tech-debt-analyzer",
+ "namespace": "@ailabs-393/ai-labs-claude-skills/tech-debt-analyzer",
+ "author": "ailabs-393",
+ "license": "mit",
+ "repo": "ailabs-393/ai-labs-claude-skills",
+ "source_url": "https://github.com/ailabs-393/ai-labs-claude-skills/tree/main/packages/skills/tech-debt-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/ailabs-393/ai-labs-claude-skills/main/packages/skills/tech-debt-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

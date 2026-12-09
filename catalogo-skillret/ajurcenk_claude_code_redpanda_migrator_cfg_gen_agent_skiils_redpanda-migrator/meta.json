@@ -1,0 +1,15 @@
+{
+ "id": "bb31a989-fbd1-492a-92cb-20628d610215",
+ "name": "redpanda-migrator",
+ "namespace": "@ajurcenk/claude_code_redpanda_migrator_cfg_gen_agent_skiils/redpanda-migrator",
+ "author": "ajurcenk",
+ "license": "apache-2.0",
+ "repo": "ajurcenk/claude_code_redpanda_migrator_cfg_gen_agent_skiils",
+ "source_url": "https://github.com/ajurcenk/claude_code_redpanda_migrator_cfg_gen_agent_skiils/tree/main/redpanda-migrator",
+ "raw_url": "https://raw.githubusercontent.com/ajurcenk/claude_code_redpanda_migrator_cfg_gen_agent_skiils/main/redpanda-migrator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "generate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

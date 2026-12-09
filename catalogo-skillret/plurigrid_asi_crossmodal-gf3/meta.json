@@ -1,0 +1,15 @@
+{
+ "id": "7d33159c-7e08-412e-8e94-7e55c40f8ace",
+ "name": "crossmodal-gf3",
+ "namespace": "@plurigrid/asi/crossmodal-gf3",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/crossmodal-gf3",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/crossmodal-gf3/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

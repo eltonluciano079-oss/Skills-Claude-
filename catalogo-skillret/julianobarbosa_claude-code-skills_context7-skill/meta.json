@@ -1,0 +1,15 @@
+{
+ "id": "e3a1c9e5-08b8-409c-834a-d7f7056a0a2c",
+ "name": "Context7",
+ "namespace": "@julianobarbosa/claude-code-skills/context7-skill",
+ "author": "julianobarbosa",
+ "license": "mit",
+ "repo": "julianobarbosa/claude-code-skills",
+ "source_url": "https://github.com/julianobarbosa/claude-code-skills/tree/main/skills/context7-skill",
+ "raw_url": "https://raw.githubusercontent.com/julianobarbosa/claude-code-skills/main/skills/context7-skill/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "82f33f83-b088-425b-8123-83ffebd87c9f",
+ "name": "dipeo-backend",
+ "namespace": "@sorryhyun/DiPeO/dipeo-backend",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/dipeo-backend",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/dipeo-backend/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "3d6c063a-3537-4fe3-ba23-4881596cd5f9",
+ "name": "justfile-quality-patterns",
+ "namespace": "@bryonjacob/aug/justfile-quality-patterns",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-just/skills/justfile-quality-patterns",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-just/skills/justfile-quality-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

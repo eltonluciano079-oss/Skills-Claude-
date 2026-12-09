@@ -1,0 +1,15 @@
+{
+ "id": "65336424-9e68-49ba-a8e5-7929dd594d99",
+ "name": "symfony:e2e-panther-playwright",
+ "namespace": "@MakFly/superpowers-symfony/e2e-panther-playwright",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/e2e-panther-playwright",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/e2e-panther-playwright/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

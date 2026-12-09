@@ -1,0 +1,15 @@
+{
+ "id": "19d8532d-6c5f-4033-844e-ce02da06cde0",
+ "name": "crucible-outliner",
+ "namespace": "@forsonny/The-Crucible-Writing-System-For-Claude/crucible-outliner",
+ "author": "forsonny",
+ "license": "mit",
+ "repo": "forsonny/The-Crucible-Writing-System-For-Claude",
+ "source_url": "https://github.com/forsonny/The-Crucible-Writing-System-For-Claude/tree/main/skills/crucible-outliner",
+ "raw_url": "https://raw.githubusercontent.com/forsonny/The-Crucible-Writing-System-For-Claude/main/skills/crucible-outliner/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

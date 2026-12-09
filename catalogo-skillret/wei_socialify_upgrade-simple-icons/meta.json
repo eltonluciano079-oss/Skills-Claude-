@@ -1,0 +1,15 @@
+{
+ "id": "89f7e3e4-9666-4a9a-8ce4-18ec255e86dc",
+ "name": "upgrade-simple-icons",
+ "namespace": "@wei/socialify/upgrade-simple-icons",
+ "author": "wei",
+ "license": "mit",
+ "repo": "wei/socialify",
+ "source_url": "https://github.com/wei/socialify/tree/master/.github/skills/upgrade-simple-icons",
+ "raw_url": "https://raw.githubusercontent.com/wei/socialify/master/.github/skills/upgrade-simple-icons/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "web_frontend"
+}

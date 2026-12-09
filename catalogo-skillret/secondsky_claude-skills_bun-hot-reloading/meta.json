@@ -1,0 +1,15 @@
+{
+ "id": "56be5077-a17d-4f6e-8ec0-0f66809c2b37",
+ "name": "Bun Hot Reloading",
+ "namespace": "@secondsky/claude-skills/bun-hot-reloading",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/bun/skills/bun-hot-reloading",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/bun/skills/bun-hot-reloading/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

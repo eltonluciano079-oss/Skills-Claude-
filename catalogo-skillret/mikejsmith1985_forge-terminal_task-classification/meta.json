@@ -1,0 +1,15 @@
+{
+ "id": "f3d63a1e-b75d-4b69-aa5d-e685dd60411e",
+ "name": "task-classification",
+ "namespace": "@mikejsmith1985/forge-terminal/task-classification",
+ "author": "mikejsmith1985",
+ "license": "mit",
+ "repo": "mikejsmith1985/forge-terminal",
+ "source_url": "https://github.com/mikejsmith1985/forge-terminal/tree/main/.github/skills/task-classification",
+ "raw_url": "https://raw.githubusercontent.com/mikejsmith1985/forge-terminal/main/.github/skills/task-classification/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

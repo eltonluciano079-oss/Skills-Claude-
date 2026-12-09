@@ -1,0 +1,15 @@
+{
+ "id": "d232f02c-2b38-4164-972a-9662983f86da",
+ "name": "automem-search",
+ "namespace": "@majiayu000/claude-skill-registry/automem-search",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/automem-search",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/automem-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

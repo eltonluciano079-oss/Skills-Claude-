@@ -1,0 +1,15 @@
+{
+ "id": "add5f6ca-af75-495a-a4c5-3a302339fc7c",
+ "name": "windows-3-1-web-designer",
+ "namespace": "@erichowens/some_claude_skills/windows-3-1-web-designer",
+ "author": "erichowens",
+ "license": "mit",
+ "repo": "erichowens/some_claude_skills",
+ "source_url": "https://github.com/erichowens/some_claude_skills/tree/main/.claude/skills/windows-3-1-web-designer",
+ "raw_url": "https://raw.githubusercontent.com/erichowens/some_claude_skills/main/.claude/skills/windows-3-1-web-designer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

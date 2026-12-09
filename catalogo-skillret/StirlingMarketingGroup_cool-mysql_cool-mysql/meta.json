@@ -1,0 +1,15 @@
+{
+ "id": "726d67d9-6dbf-4989-9579-22465d399c84",
+ "name": "cool-mysql",
+ "namespace": "@StirlingMarketingGroup/cool-mysql/cool-mysql",
+ "author": "StirlingMarketingGroup",
+ "license": "mit",
+ "repo": "StirlingMarketingGroup/cool-mysql",
+ "source_url": "https://github.com/StirlingMarketingGroup/cool-mysql/tree/master/.claude/skills/cool-mysql",
+ "raw_url": "https://raw.githubusercontent.com/StirlingMarketingGroup/cool-mysql/master/.claude/skills/cool-mysql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

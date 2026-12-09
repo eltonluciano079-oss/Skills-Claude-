@@ -1,0 +1,15 @@
+{
+ "id": "824846cc-9b13-49c4-af15-2bd344576ad1",
+ "name": "language-agnostic-puzzle-designer",
+ "namespace": "@majiayu000/claude-skill-registry/language-agnostic-puzzle-designer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/language-agnostic-puzzle-designer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/language-agnostic-puzzle-designer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "design",
+ "primary_object": "content",
+ "domain": "product_design"
+}

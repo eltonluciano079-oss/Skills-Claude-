@@ -1,0 +1,15 @@
+{
+ "id": "7ddc88c4-47d8-4cc2-9263-94f08dced4f8",
+ "name": "prompt-engineering-patterns",
+ "namespace": "@wshobson/agents/prompt-engineering-patterns",
+ "author": "wshobson",
+ "license": "mit",
+ "repo": "wshobson/agents",
+ "source_url": "https://github.com/wshobson/agents/tree/main/plugins/llm-application-dev/skills/prompt-engineering-patterns",
+ "raw_url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "design",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

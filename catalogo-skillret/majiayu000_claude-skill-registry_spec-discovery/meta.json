@@ -1,0 +1,15 @@
+{
+ "id": "15e72b68-8f7b-4ef5-8cef-3b91396c8385",
+ "name": "spec-discovery",
+ "namespace": "@majiayu000/claude-skill-registry/spec-discovery",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/spec-discovery",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/spec-discovery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

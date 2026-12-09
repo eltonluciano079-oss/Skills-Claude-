@@ -1,0 +1,15 @@
+{
+ "id": "d640be4d-8f42-4a50-aea6-82bbf99019ce",
+ "name": "dust-temporal",
+ "namespace": "@dust-tt/dust/dust-temporal",
+ "author": "dust-tt",
+ "license": "mit",
+ "repo": "dust-tt/dust",
+ "source_url": "https://github.com/dust-tt/dust/tree/main/.claude/skills/dust-temporal",
+ "raw_url": "https://raw.githubusercontent.com/dust-tt/dust/main/.claude/skills/dust-temporal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

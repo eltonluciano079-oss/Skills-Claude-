@@ -1,0 +1,15 @@
+{
+ "id": "17343d29-a391-4669-86d6-a65fc7e715a5",
+ "name": "VOICEVOX Narration System",
+ "namespace": "@ShunsukeHayashi/Miyabi/voicevox",
+ "author": "ShunsukeHayashi",
+ "license": "apache-2.0",
+ "repo": "ShunsukeHayashi/Miyabi",
+ "source_url": "https://github.com/ShunsukeHayashi/Miyabi/tree/main/packages/mcp-bundle/claude-plugins/miyabi-skills/skills/voicevox",
+ "raw_url": "https://raw.githubusercontent.com/ShunsukeHayashi/Miyabi/main/packages/mcp-bundle/claude-plugins/miyabi-skills/skills/voicevox/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

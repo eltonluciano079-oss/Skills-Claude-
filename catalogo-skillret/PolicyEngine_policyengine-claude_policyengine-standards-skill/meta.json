@@ -1,0 +1,15 @@
+{
+ "id": "0ca028a0-f223-4bef-aee8-a6ce2b77185f",
+ "name": "policyengine-standards",
+ "namespace": "@PolicyEngine/policyengine-claude/policyengine-standards-skill",
+ "author": "PolicyEngine",
+ "license": "mit",
+ "repo": "PolicyEngine/policyengine-claude",
+ "source_url": "https://github.com/PolicyEngine/policyengine-claude/tree/main/skills/documentation/policyengine-standards-skill",
+ "raw_url": "https://raw.githubusercontent.com/PolicyEngine/policyengine-claude/main/skills/documentation/policyengine-standards-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5802772f-bdb8-4b1b-9bc3-2f1ef85fb655",
+ "name": "network-inspection",
+ "namespace": "@jpoutrin/product-forge/network-inspection",
+ "author": "jpoutrin",
+ "license": "mit",
+ "repo": "jpoutrin/product-forge",
+ "source_url": "https://github.com/jpoutrin/product-forge/tree/main/plugins/product-design/skills/network-inspection",
+ "raw_url": "https://raw.githubusercontent.com/jpoutrin/product-forge/main/plugins/product-design/skills/network-inspection/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

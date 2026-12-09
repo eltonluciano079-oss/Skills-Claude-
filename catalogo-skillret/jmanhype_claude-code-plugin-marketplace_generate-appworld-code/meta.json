@@ -1,0 +1,15 @@
+{
+ "id": "cb88d3d4-184d-46d8-a85c-19aecbc647f3",
+ "name": "generate-appworld-code",
+ "namespace": "@jmanhype/claude-code-plugin-marketplace/generate-appworld-code",
+ "author": "jmanhype",
+ "license": "mit",
+ "repo": "jmanhype/claude-code-plugin-marketplace",
+ "source_url": "https://github.com/jmanhype/claude-code-plugin-marketplace/tree/main/plugins/ace-context-engineering/skills/generate-appworld-code",
+ "raw_url": "https://raw.githubusercontent.com/jmanhype/claude-code-plugin-marketplace/main/plugins/ace-context-engineering/skills/generate-appworld-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "ai_agents"
+}

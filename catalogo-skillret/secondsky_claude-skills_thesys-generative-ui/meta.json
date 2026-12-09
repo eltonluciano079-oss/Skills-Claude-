@@ -1,0 +1,15 @@
+{
+ "id": "26aef575-2ef1-4453-bfe5-99163eabc31b",
+ "name": "thesys-generative-ui",
+ "namespace": "@secondsky/claude-skills/thesys-generative-ui",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/thesys-generative-ui/skills/thesys-generative-ui",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/thesys-generative-ui/skills/thesys-generative-ui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

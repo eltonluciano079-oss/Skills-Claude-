@@ -1,0 +1,15 @@
+{
+ "id": "5964f735-c226-41f4-b631-a4fd4a48c4a2",
+ "name": "loki-logql-query-specialist",
+ "namespace": "@paunchygent/skriptoteket/loki-logql",
+ "author": "paunchygent",
+ "license": "apache-2.0",
+ "repo": "paunchygent/skriptoteket",
+ "source_url": "https://github.com/paunchygent/skriptoteket/tree/main/.claude/skills/loki-logql",
+ "raw_url": "https://raw.githubusercontent.com/paunchygent/skriptoteket/main/.claude/skills/loki-logql/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

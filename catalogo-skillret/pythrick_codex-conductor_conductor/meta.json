@@ -1,0 +1,15 @@
+{
+ "id": "0b9da506-0b83-420c-8ff8-d20fef939349",
+ "name": "conductor",
+ "namespace": "@pythrick/codex-conductor/conductor",
+ "author": "pythrick",
+ "license": "apache-2.0",
+ "repo": "pythrick/codex-conductor",
+ "source_url": "https://github.com/pythrick/codex-conductor/tree/main/.codex/skills/conductor",
+ "raw_url": "https://raw.githubusercontent.com/pythrick/codex-conductor/main/.codex/skills/conductor/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

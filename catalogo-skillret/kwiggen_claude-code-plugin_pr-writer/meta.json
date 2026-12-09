@@ -1,0 +1,15 @@
+{
+ "id": "eaca4444-a1cf-474a-8977-aa7bf419ff31",
+ "name": "pr-writer",
+ "namespace": "@kwiggen/claude-code-plugin/pr-writer",
+ "author": "kwiggen",
+ "license": "mit",
+ "repo": "kwiggen/claude-code-plugin",
+ "source_url": "https://github.com/kwiggen/claude-code-plugin/tree/main/skills/pr-writer",
+ "raw_url": "https://raw.githubusercontent.com/kwiggen/claude-code-plugin/main/skills/pr-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "57a05c06-da5b-40fe-b5ed-a30943cfff5b",
+ "name": "Global Commenting",
+ "namespace": "@EIS-ITS/vss-cli/global-commenting",
+ "author": "EIS-ITS",
+ "license": "mit",
+ "repo": "EIS-ITS/vss-cli",
+ "source_url": "https://github.com/EIS-ITS/vss-cli/tree/main/.claude/skills/global-commenting",
+ "raw_url": "https://raw.githubusercontent.com/EIS-ITS/vss-cli/main/.claude/skills/global-commenting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0b1f6162-72ff-4332-b590-40595f695a39",
+ "name": "code-quality-review",
+ "namespace": "@DauQuangThanh/hanoi-rainbow/code-quality-review",
+ "author": "DauQuangThanh",
+ "license": "mit",
+ "repo": "DauQuangThanh/hanoi-rainbow",
+ "source_url": "https://github.com/DauQuangThanh/hanoi-rainbow/tree/main/skills/code-quality-review",
+ "raw_url": "https://raw.githubusercontent.com/DauQuangThanh/hanoi-rainbow/main/skills/code-quality-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

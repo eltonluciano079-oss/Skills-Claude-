@@ -1,0 +1,15 @@
+{
+ "id": "da1a5a61-b495-444e-9fb8-16ff58f346e3",
+ "name": "research",
+ "namespace": "@XSpoonAi/spoon-core/research",
+ "author": "XSpoonAi",
+ "license": "apache-2.0",
+ "repo": "XSpoonAi/spoon-core",
+ "source_url": "https://github.com/XSpoonAi/spoon-core/tree/main/examples/skills/research",
+ "raw_url": "https://raw.githubusercontent.com/XSpoonAi/spoon-core/main/examples/skills/research/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "77955fb2-6054-4e6b-be99-56d879265827",
+ "name": "security-dependency-scanning",
+ "namespace": "@majiayu000/claude-skill-registry/security-dependency-scanning",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/security-dependency-scanning",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/security-dependency-scanning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "security"
+}

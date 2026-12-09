@@ -1,0 +1,15 @@
+{
+ "id": "884ac0ed-4123-4152-b73a-63f9f6fc271b",
+ "name": "browser-tools",
+ "namespace": "@badlogic/pi-skills/browser-tools",
+ "author": "badlogic",
+ "license": "mit",
+ "repo": "badlogic/pi-skills",
+ "source_url": "https://github.com/badlogic/pi-skills/tree/main/browser-tools",
+ "raw_url": "https://raw.githubusercontent.com/badlogic/pi-skills/main/browser-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

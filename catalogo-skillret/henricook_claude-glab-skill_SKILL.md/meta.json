@@ -1,0 +1,15 @@
+{
+ "id": "84cf687e-6817-4ea6-8f1f-f9482b6e2eeb",
+ "name": "glab",
+ "namespace": "@henricook/claude-glab-skill/SKILL.md",
+ "author": "henricook",
+ "license": "mit",
+ "repo": "henricook/claude-glab-skill",
+ "source_url": "https://github.com/henricook/claude-glab-skill/tree/claude/add-gla-skill-011CUqE2oRSGdRMnm3eZFhyT/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/henricook/claude-glab-skill/claude/add-gla-skill-011CUqE2oRSGdRMnm3eZFhyT/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0ba1fc25-6c98-45af-b315-3cf7d8d896f7",
+ "name": "git-commit",
+ "namespace": "@marcioaltoe/claude-craftkit/git-commit",
+ "author": "marcioaltoe",
+ "license": "mit",
+ "repo": "marcioaltoe/claude-craftkit",
+ "source_url": "https://github.com/marcioaltoe/claude-craftkit/tree/main/plugins/git/skills/git-commit",
+ "raw_url": "https://raw.githubusercontent.com/marcioaltoe/claude-craftkit/main/plugins/git/skills/git-commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

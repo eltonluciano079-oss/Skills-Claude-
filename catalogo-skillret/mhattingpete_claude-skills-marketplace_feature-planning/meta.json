@@ -1,0 +1,15 @@
+{
+ "id": "70d978f1-6f4e-4bbb-903a-77f379b418cc",
+ "name": "feature-planning",
+ "namespace": "@mhattingpete/claude-skills-marketplace/feature-planning",
+ "author": "mhattingpete",
+ "license": "apache-2.0",
+ "repo": "mhattingpete/claude-skills-marketplace",
+ "source_url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/feature-planning",
+ "raw_url": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/engineering-workflow-plugin/skills/feature-planning/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

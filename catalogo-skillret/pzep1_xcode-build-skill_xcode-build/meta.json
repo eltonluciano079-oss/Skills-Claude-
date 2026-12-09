@@ -1,0 +1,15 @@
+{
+ "id": "291705d6-e717-49ac-a87a-9631e99fe053",
+ "name": "xcode-build",
+ "namespace": "@pzep1/xcode-build-skill/xcode-build",
+ "author": "pzep1",
+ "license": "mit",
+ "repo": "pzep1/xcode-build-skill",
+ "source_url": "https://github.com/pzep1/xcode-build-skill/tree/main/skills/xcode-build",
+ "raw_url": "https://raw.githubusercontent.com/pzep1/xcode-build-skill/main/skills/xcode-build/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

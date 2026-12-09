@@ -1,0 +1,15 @@
+{
+ "id": "bc7fab97-467a-4b2a-a452-8de514ce996f",
+ "name": "pr-creation",
+ "namespace": "@TechDufus/oh-my-claude/pr-creation",
+ "author": "TechDufus",
+ "license": "mit",
+ "repo": "TechDufus/oh-my-claude",
+ "source_url": "https://github.com/TechDufus/oh-my-claude/tree/main/plugins/oh-my-claude/skills/pr-creation",
+ "raw_url": "https://raw.githubusercontent.com/TechDufus/oh-my-claude/main/plugins/oh-my-claude/skills/pr-creation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "code",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4cad6260-e117-4918-b060-5cbb2eb1b58c",
+ "name": "mcp-code-mode",
+ "namespace": "@MichelKerkmeester/opencode-dev-environment/mcp-code-mode",
+ "author": "MichelKerkmeester",
+ "license": "mit",
+ "repo": "MichelKerkmeester/opencode-dev-environment",
+ "source_url": "https://github.com/MichelKerkmeester/opencode-dev-environment/tree/main/.opencode/skill/mcp-code-mode",
+ "raw_url": "https://raw.githubusercontent.com/MichelKerkmeester/opencode-dev-environment/main/.opencode/skill/mcp-code-mode/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

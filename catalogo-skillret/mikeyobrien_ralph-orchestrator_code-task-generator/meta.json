@@ -1,0 +1,15 @@
+{
+ "id": "9cf7cf5b-66ad-4a7a-a78a-c03e11e0776a",
+ "name": "code-task-generator",
+ "namespace": "@mikeyobrien/ralph-orchestrator/code-task-generator",
+ "author": "mikeyobrien",
+ "license": "mit",
+ "repo": "mikeyobrien/ralph-orchestrator",
+ "source_url": "https://github.com/mikeyobrien/ralph-orchestrator/tree/main/.claude/skills/code-task-generator",
+ "raw_url": "https://raw.githubusercontent.com/mikeyobrien/ralph-orchestrator/main/.claude/skills/code-task-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

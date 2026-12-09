@@ -1,0 +1,15 @@
+{
+ "id": "faf06c07-eba2-4b88-8ea3-317c455b5cf1",
+ "name": "ftpc-storage",
+ "namespace": "@edoannunziata/ftpc/ftpc-storage",
+ "author": "edoannunziata",
+ "license": "mit",
+ "repo": "edoannunziata/ftpc",
+ "source_url": "https://github.com/edoannunziata/ftpc/tree/master/skills/ftpc-storage",
+ "raw_url": "https://raw.githubusercontent.com/edoannunziata/ftpc/master/skills/ftpc-storage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "devops_infra"
+}

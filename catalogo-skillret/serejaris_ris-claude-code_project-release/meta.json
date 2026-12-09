@@ -1,0 +1,15 @@
+{
+ "id": "90a0aa3e-e6cc-412a-8c29-07abd8cc9e98",
+ "name": "project-release",
+ "namespace": "@serejaris/ris-claude-code/project-release",
+ "author": "serejaris",
+ "license": "mit",
+ "repo": "serejaris/ris-claude-code",
+ "source_url": "https://github.com/serejaris/ris-claude-code/tree/main/skills/project-release",
+ "raw_url": "https://raw.githubusercontent.com/serejaris/ris-claude-code/main/skills/project-release/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

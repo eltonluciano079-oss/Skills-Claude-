@@ -1,0 +1,15 @@
+{
+ "id": "3d8eb988-b5be-4b75-bf87-2aceb878df07",
+ "name": "Git Commit Helper",
+ "namespace": "@biwsantang/dotfiles/commit",
+ "author": "biwsantang",
+ "license": "mit",
+ "repo": "biwsantang/dotfiles",
+ "source_url": "https://github.com/biwsantang/dotfiles/tree/main/claude/.claude/skills/commit",
+ "raw_url": "https://raw.githubusercontent.com/biwsantang/dotfiles/main/claude/.claude/skills/commit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

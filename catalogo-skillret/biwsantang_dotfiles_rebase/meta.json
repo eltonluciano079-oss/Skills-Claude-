@@ -1,0 +1,15 @@
+{
+ "id": "9fdea986-443e-48f3-bbee-9f81a6a12e9d",
+ "name": "Git Rebase Assistant",
+ "namespace": "@biwsantang/dotfiles/rebase",
+ "author": "biwsantang",
+ "license": "mit",
+ "repo": "biwsantang/dotfiles",
+ "source_url": "https://github.com/biwsantang/dotfiles/tree/main/claude/.claude/skills/rebase",
+ "raw_url": "https://raw.githubusercontent.com/biwsantang/dotfiles/main/claude/.claude/skills/rebase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

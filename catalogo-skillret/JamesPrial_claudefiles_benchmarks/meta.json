@@ -1,0 +1,15 @@
+{
+ "id": "86db1921-0b50-4a8e-8127-0db59c0d3ee4",
+ "name": "go-testing-benchmarks",
+ "namespace": "@JamesPrial/claudefiles/benchmarks",
+ "author": "JamesPrial",
+ "license": "mit",
+ "repo": "JamesPrial/claudefiles",
+ "source_url": "https://github.com/JamesPrial/claudefiles/tree/main/skills/golang/testing/benchmarks",
+ "raw_url": "https://raw.githubusercontent.com/JamesPrial/claudefiles/main/skills/golang/testing/benchmarks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "testing_qa"
+}

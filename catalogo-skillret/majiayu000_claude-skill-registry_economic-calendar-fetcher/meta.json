@@ -1,0 +1,15 @@
+{
+ "id": "e928802c-c1d1-489a-b2f7-17a8a129d163",
+ "name": "economic-calendar-fetcher",
+ "namespace": "@majiayu000/claude-skill-registry/economic-calendar-fetcher",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/economic-calendar-fetcher",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/economic-calendar-fetcher/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

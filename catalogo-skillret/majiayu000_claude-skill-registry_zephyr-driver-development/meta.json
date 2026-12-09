@@ -1,0 +1,15 @@
+{
+ "id": "f7ddfa8f-9077-44e4-a953-754db2dc0d76",
+ "name": "zephyr-driver-development",
+ "namespace": "@majiayu000/claude-skill-registry/zephyr-driver-development",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/zephyr-driver-development",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/zephyr-driver-development/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "902502ec-c5f1-4cc2-b168-1ebfd50e46a0",
+ "name": "react-web",
+ "namespace": "@alinaqi/claude-bootstrap/react-web",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/react-web",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/react-web/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

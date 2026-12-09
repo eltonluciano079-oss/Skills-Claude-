@@ -1,0 +1,15 @@
+{
+ "id": "413be6f1-f18f-4be8-b628-090ae0c91f8c",
+ "name": "cloudflare-browser-rendering",
+ "namespace": "@jackspace/ClaudeSkillz/cloudflare-browser-rendering",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/cloudflare-browser-rendering",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/cloudflare-browser-rendering/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

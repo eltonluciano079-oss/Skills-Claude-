@@ -1,0 +1,15 @@
+{
+ "id": "b936d011-16d3-4a71-be98-55532e9373a3",
+ "name": "sqlc",
+ "namespace": "@kalbasit/ncps/sqlc",
+ "author": "kalbasit",
+ "license": "mit",
+ "repo": "kalbasit/ncps",
+ "source_url": "https://github.com/kalbasit/ncps/tree/main/.agent/skills/sqlc",
+ "raw_url": "https://raw.githubusercontent.com/kalbasit/ncps/main/.agent/skills/sqlc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

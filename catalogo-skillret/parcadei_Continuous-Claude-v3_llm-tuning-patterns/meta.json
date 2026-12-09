@@ -1,0 +1,15 @@
+{
+ "id": "8fc4c49f-969e-4f4d-af23-f2ac873d39f3",
+ "name": "llm-tuning-patterns",
+ "namespace": "@parcadei/Continuous-Claude-v3/llm-tuning-patterns",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/llm-tuning-patterns",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/llm-tuning-patterns/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

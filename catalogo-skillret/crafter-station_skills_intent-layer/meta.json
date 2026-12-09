@@ -1,0 +1,15 @@
+{
+ "id": "b223a5ae-56fc-4e5f-a5b7-00eea82edf20",
+ "name": "intent-layer",
+ "namespace": "@crafter-station/skills/intent-layer",
+ "author": "crafter-station",
+ "license": "mit",
+ "repo": "crafter-station/skills",
+ "source_url": "https://github.com/crafter-station/skills/tree/main/context-engineering/intent-layer",
+ "raw_url": "https://raw.githubusercontent.com/crafter-station/skills/main/context-engineering/intent-layer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

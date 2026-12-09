@@ -1,0 +1,15 @@
+{
+ "id": "de6df426-131f-464e-b7d9-1b4979ac8453",
+ "name": "swapper-integration",
+ "namespace": "@shapeshift/web/swapper-integration",
+ "author": "shapeshift",
+ "license": "mit",
+ "repo": "shapeshift/web",
+ "source_url": "https://github.com/shapeshift/web/tree/develop/.claude/skills/swapper-integration",
+ "raw_url": "https://raw.githubusercontent.com/shapeshift/web/develop/.claude/skills/swapper-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

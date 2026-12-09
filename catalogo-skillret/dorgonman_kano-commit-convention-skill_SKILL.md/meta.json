@@ -1,0 +1,15 @@
+{
+ "id": "ecd08e78-970f-4887-a61f-cd50b7825524",
+ "name": "kano-commit-convention-skill",
+ "namespace": "@dorgonman/kano-commit-convention-skill/SKILL.md",
+ "author": "dorgonman",
+ "license": "mit",
+ "repo": "dorgonman/kano-commit-convention-skill",
+ "source_url": "https://github.com/dorgonman/kano-commit-convention-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/dorgonman/kano-commit-convention-skill/main/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

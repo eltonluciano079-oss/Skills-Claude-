@@ -1,0 +1,15 @@
+{
+ "id": "06f145e5-2ee6-4061-ac82-844001f41d33",
+ "name": "todo-manage",
+ "namespace": "@sorryhyun/DiPeO/todo-manage",
+ "author": "sorryhyun",
+ "license": "apache-2.0",
+ "repo": "sorryhyun/DiPeO",
+ "source_url": "https://github.com/sorryhyun/DiPeO/tree/main/.claude/skills/todo-manage",
+ "raw_url": "https://raw.githubusercontent.com/sorryhyun/DiPeO/main/.claude/skills/todo-manage/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ed992e3d-72b5-4560-a9a1-8c397d2e04db",
+ "name": "h3-pg",
+ "namespace": "@postgis/h3-pg/docs",
+ "author": "postgis",
+ "license": "apache-2.0",
+ "repo": "postgis/h3-pg",
+ "source_url": "https://github.com/postgis/h3-pg/tree/main/docs",
+ "raw_url": "https://raw.githubusercontent.com/postgis/h3-pg/main/docs/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

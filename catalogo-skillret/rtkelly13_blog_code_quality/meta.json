@@ -1,0 +1,15 @@
+{
+ "id": "2eab8979-bd74-40a4-8545-7f12a69aa686",
+ "name": "code_quality",
+ "namespace": "@rtkelly13/blog/code_quality",
+ "author": "rtkelly13",
+ "license": "mit",
+ "repo": "rtkelly13/blog",
+ "source_url": "https://github.com/rtkelly13/blog/tree/main/.gemini/skills/code_quality",
+ "raw_url": "https://raw.githubusercontent.com/rtkelly13/blog/main/.gemini/skills/code_quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

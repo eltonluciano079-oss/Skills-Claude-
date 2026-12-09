@@ -1,0 +1,15 @@
+{
+ "id": "7a037fcc-6c6f-4f3f-ad32-33f918e071f0",
+ "name": "chain-integration",
+ "namespace": "@shapeshift/web/chain-integration",
+ "author": "shapeshift",
+ "license": "mit",
+ "repo": "shapeshift/web",
+ "source_url": "https://github.com/shapeshift/web/tree/develop/.claude/skills/chain-integration",
+ "raw_url": "https://raw.githubusercontent.com/shapeshift/web/develop/.claude/skills/chain-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

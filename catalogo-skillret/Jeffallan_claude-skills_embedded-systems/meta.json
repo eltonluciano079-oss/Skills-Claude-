@@ -1,0 +1,15 @@
+{
+ "id": "92a1ca9f-cef4-4257-9d41-4f6dd00a7076",
+ "name": "embedded-systems",
+ "namespace": "@Jeffallan/claude-skills/embedded-systems",
+ "author": "Jeffallan",
+ "license": "mit",
+ "repo": "Jeffallan/claude-skills",
+ "source_url": "https://github.com/Jeffallan/claude-skills/tree/main/skills/embedded-systems",
+ "raw_url": "https://raw.githubusercontent.com/Jeffallan/claude-skills/main/skills/embedded-systems/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "systems"
+}

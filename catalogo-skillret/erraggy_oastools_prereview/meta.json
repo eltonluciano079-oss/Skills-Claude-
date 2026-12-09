@@ -1,0 +1,15 @@
+{
+ "id": "b5fbfc75-7674-42b6-9dc8-17557b3baa5c",
+ "name": "prereview",
+ "namespace": "@erraggy/oastools/prereview",
+ "author": "erraggy",
+ "license": "mit",
+ "repo": "erraggy/oastools",
+ "source_url": "https://github.com/erraggy/oastools/tree/main/.claude/skills/prereview",
+ "raw_url": "https://raw.githubusercontent.com/erraggy/oastools/main/.claude/skills/prereview/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

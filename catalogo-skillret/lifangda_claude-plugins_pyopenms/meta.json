@@ -1,0 +1,15 @@
+{
+ "id": "7a3136ea-5ee0-4491-9744-edbe46158437",
+ "name": "pyopenms",
+ "namespace": "@lifangda/claude-plugins/pyopenms",
+ "author": "lifangda",
+ "license": "mit",
+ "repo": "lifangda/claude-plugins",
+ "source_url": "https://github.com/lifangda/claude-plugins/tree/main/cli-tool/skills-library/scientific-computing/proteomics/pyopenms",
+ "raw_url": "https://raw.githubusercontent.com/lifangda/claude-plugins/main/cli-tool/skills-library/scientific-computing/proteomics/pyopenms/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

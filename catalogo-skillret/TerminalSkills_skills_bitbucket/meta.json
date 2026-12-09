@@ -1,0 +1,15 @@
+{
+ "id": "ac6ef24f-0e6c-447c-9053-a04a08e3dee7",
+ "name": "bitbucket",
+ "namespace": "@TerminalSkills/skills/bitbucket",
+ "author": "TerminalSkills",
+ "license": "apache-2.0",
+ "repo": "TerminalSkills/skills",
+ "source_url": "https://github.com/TerminalSkills/skills/tree/main/skills/bitbucket",
+ "raw_url": "https://raw.githubusercontent.com/TerminalSkills/skills/main/skills/bitbucket/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "a6e670d0-6ce1-431a-a67c-c5c1cac6b980",
+ "name": "game-strategy-simulator",
+ "namespace": "@OneWave-AI/claude-skills/game-strategy-simulator",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/game-strategy-simulator",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/game-strategy-simulator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4ce0c5b1-aad5-478e-8fb6-c92af8dbf533",
+ "name": "agent-builder",
+ "namespace": "@bsamiee/Parametric_Portal/agent-builder",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/agent-builder",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/agent-builder/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

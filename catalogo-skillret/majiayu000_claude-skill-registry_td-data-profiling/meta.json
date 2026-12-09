@@ -1,0 +1,15 @@
+{
+ "id": "232910b4-ef73-477d-80a3-6784f0d82bc5",
+ "name": "td-data-profiling",
+ "namespace": "@majiayu000/claude-skill-registry/td-data-profiling",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/td-data-profiling",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/td-data-profiling/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

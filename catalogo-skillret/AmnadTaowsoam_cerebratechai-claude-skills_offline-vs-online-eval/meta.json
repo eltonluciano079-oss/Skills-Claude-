@@ -1,0 +1,15 @@
+{
+ "id": "bad47673-bbe7-40f1-ae46-d3a483b2d872",
+ "name": "Offline vs Online Evaluation",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/offline-vs-online-eval",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/52-ai-evaluation/offline-vs-online-eval",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/52-ai-evaluation/offline-vs-online-eval/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

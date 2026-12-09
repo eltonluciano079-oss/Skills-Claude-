@@ -1,0 +1,15 @@
+{
+ "id": "61ca19e2-0d60-4ba1-a884-dc41c6d08095",
+ "name": "knowledge",
+ "namespace": "@0xrdan/claude-router/knowledge",
+ "author": "0xrdan",
+ "license": "mit",
+ "repo": "0xrdan/claude-router",
+ "source_url": "https://github.com/0xrdan/claude-router/tree/main/.claude-plugin/skills/knowledge",
+ "raw_url": "https://raw.githubusercontent.com/0xrdan/claude-router/main/.claude-plugin/skills/knowledge/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

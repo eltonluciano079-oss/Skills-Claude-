@@ -1,0 +1,15 @@
+{
+ "id": "09cba0ae-96a2-41c5-a42a-8f57bd8b3532",
+ "name": "td-powerspec",
+ "namespace": "@teradata-labs/claude-cookbooks/td-powerspec",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-powerspec",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-powerspec/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

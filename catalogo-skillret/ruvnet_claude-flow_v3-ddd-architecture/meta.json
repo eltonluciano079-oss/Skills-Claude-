@@ -1,0 +1,15 @@
+{
+ "id": "6e68789e-4333-4c22-b5ed-d53963aabf8a",
+ "name": "V3 DDD Architecture",
+ "namespace": "@ruvnet/claude-flow/v3-ddd-architecture",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/cli/.claude/skills/v3-ddd-architecture",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/cli/.claude/skills/v3-ddd-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

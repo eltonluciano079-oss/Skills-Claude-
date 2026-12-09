@@ -1,0 +1,15 @@
+{
+ "id": "c88539f3-c40d-4a87-84fb-8034f3277ffb",
+ "name": "codex-peer-review",
+ "namespace": "@jcputney/agent-peer-review/codex-peer-review",
+ "author": "jcputney",
+ "license": "mit",
+ "repo": "jcputney/agent-peer-review",
+ "source_url": "https://github.com/jcputney/agent-peer-review/tree/main/plugins/codex-peer-review/skills/codex-peer-review",
+ "raw_url": "https://raw.githubusercontent.com/jcputney/agent-peer-review/main/plugins/codex-peer-review/skills/codex-peer-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

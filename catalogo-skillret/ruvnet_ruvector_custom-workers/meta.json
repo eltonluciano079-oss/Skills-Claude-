@@ -1,0 +1,15 @@
+{
+ "id": "a31432d7-4f62-49b9-a910-3415dcfc5ed5",
+ "name": "Custom Workers",
+ "namespace": "@ruvnet/ruvector/custom-workers",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/ruvector",
+ "source_url": "https://github.com/ruvnet/ruvector/tree/main/.claude/skills/custom-workers",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/ruvector/main/.claude/skills/custom-workers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

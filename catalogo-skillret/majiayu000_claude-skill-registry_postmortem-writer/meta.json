@@ -1,0 +1,15 @@
+{
+ "id": "d9efc66e-31ff-4df8-afda-eb98989bc5cc",
+ "name": "postmortem-writer",
+ "namespace": "@majiayu000/claude-skill-registry/postmortem-writer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/postmortem-writer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/postmortem-writer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

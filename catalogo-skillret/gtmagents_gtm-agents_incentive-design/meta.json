@@ -1,0 +1,15 @@
+{
+ "id": "4f0a413b-bc9c-42bd-954a-1edff359decc",
+ "name": "incentive-design",
+ "namespace": "@gtmagents/gtm-agents/incentive-design",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/referral-program-orchestration/skills/incentive-design",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/referral-program-orchestration/skills/incentive-design/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

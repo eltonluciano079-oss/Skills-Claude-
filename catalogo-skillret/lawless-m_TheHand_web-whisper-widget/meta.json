@@ -1,0 +1,15 @@
+{
+ "id": "5b34784e-dec3-45ca-9e9d-009702b11a86",
+ "name": "web-whisper-widget",
+ "namespace": "@lawless-m/TheHand/web-whisper-widget",
+ "author": "lawless-m",
+ "license": "mit",
+ "repo": "lawless-m/TheHand",
+ "source_url": "https://github.com/lawless-m/TheHand/tree/main/.claude/skills/web-whisper-widget",
+ "raw_url": "https://raw.githubusercontent.com/lawless-m/TheHand/main/.claude/skills/web-whisper-widget/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "f279c428-eb5f-459c-b0ac-dea34ad5f9cf",
+ "name": "session-replay",
+ "namespace": "@nexus-labs-automation/web-observability/session-replay",
+ "author": "nexus-labs-automation",
+ "license": "mit",
+ "repo": "nexus-labs-automation/web-observability",
+ "source_url": "https://github.com/nexus-labs-automation/web-observability/tree/main/skills/session-replay",
+ "raw_url": "https://raw.githubusercontent.com/nexus-labs-automation/web-observability/main/skills/session-replay/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

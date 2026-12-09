@@ -1,0 +1,15 @@
+{
+ "id": "72d19ce8-12a6-4533-80c2-0dd1d50bd496",
+ "name": "undercity",
+ "namespace": "@justinstimatze/undercity/templates",
+ "author": "justinstimatze",
+ "license": "mit",
+ "repo": "justinstimatze/undercity",
+ "source_url": "https://github.com/justinstimatze/undercity/tree/main/templates",
+ "raw_url": "https://raw.githubusercontent.com/justinstimatze/undercity/main/templates/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

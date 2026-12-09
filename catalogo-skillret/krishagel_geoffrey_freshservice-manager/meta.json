@@ -1,0 +1,15 @@
+{
+ "id": "35909d55-ebff-4740-a670-a9711434e6ea",
+ "name": "freshservice-manager",
+ "namespace": "@krishagel/geoffrey/freshservice-manager",
+ "author": "krishagel",
+ "license": "mit",
+ "repo": "krishagel/geoffrey",
+ "source_url": "https://github.com/krishagel/geoffrey/tree/main/skills/freshservice-manager",
+ "raw_url": "https://raw.githubusercontent.com/krishagel/geoffrey/main/skills/freshservice-manager/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

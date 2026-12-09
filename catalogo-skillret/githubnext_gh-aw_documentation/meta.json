@@ -1,0 +1,15 @@
+{
+ "id": "1a354a9b-d925-4a71-87dd-6bf043a1fabb",
+ "name": "documentation",
+ "namespace": "@githubnext/gh-aw/documentation",
+ "author": "githubnext",
+ "license": "mit",
+ "repo": "githubnext/gh-aw",
+ "source_url": "https://github.com/githubnext/gh-aw/tree/main/skills/documentation",
+ "raw_url": "https://raw.githubusercontent.com/githubnext/gh-aw/main/skills/documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

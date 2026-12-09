@@ -1,0 +1,15 @@
+{
+ "id": "e06aa612-97c5-4cc1-94b0-24f56d3117fc",
+ "name": "agentic-coach",
+ "namespace": "@majiayu000/claude-skill-registry/agentic-coach",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/agentic-coach",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/agentic-coach/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

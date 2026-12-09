@@ -1,0 +1,15 @@
+{
+ "id": "180c4b73-ec79-4b0d-9e7f-e86c324f4c74",
+ "name": "inspecting-codefresh-failures",
+ "namespace": "@majiayu000/claude-skill-registry/inspecting-codefresh-failures",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/inspecting-codefresh-failures",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/inspecting-codefresh-failures/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

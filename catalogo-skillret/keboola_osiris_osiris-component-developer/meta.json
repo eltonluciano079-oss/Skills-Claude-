@@ -1,0 +1,15 @@
+{
+ "id": "9070fabd-d5b3-4c53-acc3-fa77018ac0d4",
+ "name": "osiris-component-developer",
+ "namespace": "@keboola/osiris/osiris-component-developer",
+ "author": "keboola",
+ "license": "apache-2.0",
+ "repo": "keboola/osiris",
+ "source_url": "https://github.com/keboola/osiris/tree/main/.claude/skills/osiris-component-developer",
+ "raw_url": "https://raw.githubusercontent.com/keboola/osiris/main/.claude/skills/osiris-component-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

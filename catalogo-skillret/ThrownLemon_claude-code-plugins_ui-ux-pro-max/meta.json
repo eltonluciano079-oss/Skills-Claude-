@@ -1,0 +1,15 @@
+{
+ "id": "6f49a6a1-52e0-4087-b5c2-2169f0d67f38",
+ "name": "ui-ux-pro-max",
+ "namespace": "@ThrownLemon/claude-code-plugins/ui-ux-pro-max",
+ "author": "ThrownLemon",
+ "license": "mit",
+ "repo": "ThrownLemon/claude-code-plugins",
+ "source_url": "https://github.com/ThrownLemon/claude-code-plugins/tree/main/plugins/ui-ux-pro-max/skills/ui-ux-pro-max",
+ "raw_url": "https://raw.githubusercontent.com/ThrownLemon/claude-code-plugins/main/plugins/ui-ux-pro-max/skills/ui-ux-pro-max/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

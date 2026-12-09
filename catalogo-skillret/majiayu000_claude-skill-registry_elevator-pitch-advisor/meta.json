@@ -1,0 +1,15 @@
+{
+ "id": "43865fd5-2c56-45c7-a47b-e38097663e7b",
+ "name": "elevator-pitch-advisor",
+ "namespace": "@majiayu000/claude-skill-registry/elevator-pitch-advisor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/elevator-pitch-advisor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/elevator-pitch-advisor/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

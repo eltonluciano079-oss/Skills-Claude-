@@ -1,0 +1,15 @@
+{
+ "id": "5db59243-b089-4a25-a667-346f000c612f",
+ "name": "supabase-postgres-best-practices",
+ "namespace": "@supabase/agent-skills/supabase-postgres-best-practices",
+ "author": "supabase",
+ "license": "mit",
+ "repo": "supabase/agent-skills",
+ "source_url": "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/supabase/agent-skills/main/skills/supabase-postgres-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "review",
+ "primary_object": "database",
+ "domain": "database"
+}

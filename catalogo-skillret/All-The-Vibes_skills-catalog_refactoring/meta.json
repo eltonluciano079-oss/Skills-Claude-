@@ -1,0 +1,15 @@
+{
+ "id": "d4db1c5e-4fae-42f8-86e7-a74edcd6ff86",
+ "name": "refactoring",
+ "namespace": "@All-The-Vibes/skills-catalog/refactoring",
+ "author": "All-The-Vibes",
+ "license": "mit",
+ "repo": "All-The-Vibes/skills-catalog",
+ "source_url": "https://github.com/All-The-Vibes/skills-catalog/tree/main/.claude/skills/engineering/refactoring",
+ "raw_url": "https://raw.githubusercontent.com/All-The-Vibes/skills-catalog/main/.claude/skills/engineering/refactoring/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

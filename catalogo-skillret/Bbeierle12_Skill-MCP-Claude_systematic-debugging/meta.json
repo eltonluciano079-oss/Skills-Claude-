@@ -1,0 +1,15 @@
+{
+ "id": "747bbc85-74e3-47c7-8984-15aacb7dde68",
+ "name": "systematic-debugging",
+ "namespace": "@Bbeierle12/Skill-MCP-Claude/systematic-debugging",
+ "author": "Bbeierle12",
+ "license": "mit",
+ "repo": "Bbeierle12/Skill-MCP-Claude",
+ "source_url": "https://github.com/Bbeierle12/Skill-MCP-Claude/tree/main/skills/systematic-debugging",
+ "raw_url": "https://raw.githubusercontent.com/Bbeierle12/Skill-MCP-Claude/main/skills/systematic-debugging/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

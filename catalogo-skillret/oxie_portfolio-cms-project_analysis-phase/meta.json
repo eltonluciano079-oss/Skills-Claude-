@@ -1,0 +1,15 @@
+{
+ "id": "14666d2f-7278-4bec-aeee-9b375db14150",
+ "name": "analysis-phase",
+ "namespace": "@oxie/portfolio-cms-project/analysis-phase",
+ "author": "oxie",
+ "license": "mit",
+ "repo": "oxie/portfolio-cms-project",
+ "source_url": "https://github.com/oxie/portfolio-cms-project/tree/main/.claude/skills/analysis-phase",
+ "raw_url": "https://raw.githubusercontent.com/oxie/portfolio-cms-project/main/.claude/skills/analysis-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

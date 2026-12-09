@@ -1,0 +1,15 @@
+{
+ "id": "9f3334d1-043d-4c2c-9f4d-b66e1d739a15",
+ "name": "internet-light-orchestrator",
+ "namespace": "@ahmedibrahim085/Multi-Agent-Research-System/internet-light-orchestrator",
+ "author": "ahmedibrahim085",
+ "license": "mit",
+ "repo": "ahmedibrahim085/Multi-Agent-Research-System",
+ "source_url": "https://github.com/ahmedibrahim085/Multi-Agent-Research-System/tree/main/.claude/skills/internet-light-orchestrator",
+ "raw_url": "https://raw.githubusercontent.com/ahmedibrahim085/Multi-Agent-Research-System/main/.claude/skills/internet-light-orchestrator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

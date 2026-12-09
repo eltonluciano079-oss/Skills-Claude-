@@ -1,0 +1,15 @@
+{
+ "id": "3dee5a63-9c95-4f63-9267-7456e7895306",
+ "name": "granola-performance-tuning",
+ "namespace": "@vasic-digital/SuperAgent/granola-performance-tuning",
+ "author": "vasic-digital",
+ "license": "mit",
+ "repo": "vasic-digital/SuperAgent",
+ "source_url": "https://github.com/vasic-digital/SuperAgent/tree/main/skills/plugins/saas-packs/granola-pack/granola-performance-tuning",
+ "raw_url": "https://raw.githubusercontent.com/vasic-digital/SuperAgent/main/skills/plugins/saas-packs/granola-pack/granola-performance-tuning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

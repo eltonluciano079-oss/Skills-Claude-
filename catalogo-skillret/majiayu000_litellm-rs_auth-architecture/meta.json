@@ -1,0 +1,15 @@
+{
+ "id": "05100e37-7316-4614-a401-f619205745d5",
+ "name": "auth-architecture",
+ "namespace": "@majiayu000/litellm-rs/auth-architecture",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/litellm-rs",
+ "source_url": "https://github.com/majiayu000/litellm-rs/tree/main/.claude/skills/auth-architecture",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/litellm-rs/main/.claude/skills/auth-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "design",
+ "primary_object": "security",
+ "domain": "backend_api"
+}

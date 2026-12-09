@@ -1,0 +1,15 @@
+{
+ "id": "99df9ef9-c294-4243-988d-6f425a1b1656",
+ "name": "hunt-optimization",
+ "namespace": "@blt/datadog-skills/hunt-optimization",
+ "author": "blt",
+ "license": "mit",
+ "repo": "blt/datadog-skills",
+ "source_url": "https://github.com/blt/datadog-skills/tree/main/skills/hunt-optimization",
+ "raw_url": "https://raw.githubusercontent.com/blt/datadog-skills/main/skills/hunt-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

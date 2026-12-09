@@ -1,0 +1,15 @@
+{
+ "id": "5daaf7ce-9156-4c93-be9f-c56cff903deb",
+ "name": "Remembering Conversations",
+ "namespace": "@obra/superpowers-skills/remembering-conversations",
+ "author": "obra",
+ "license": "mit",
+ "repo": "obra/superpowers-skills",
+ "source_url": "https://github.com/obra/superpowers-skills/tree/main/skills/collaboration/remembering-conversations",
+ "raw_url": "https://raw.githubusercontent.com/obra/superpowers-skills/main/skills/collaboration/remembering-conversations/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

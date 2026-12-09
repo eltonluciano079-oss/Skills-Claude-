@@ -1,0 +1,15 @@
+{
+ "id": "87820319-6c07-431c-b2ff-9dc9e8fbb9a9",
+ "name": "prolific",
+ "namespace": "@Cantara/lib-electronic-components/prolific",
+ "author": "Cantara",
+ "license": "apache-2.0",
+ "repo": "Cantara/lib-electronic-components",
+ "source_url": "https://github.com/Cantara/lib-electronic-components/tree/main/.claude/skills/manufacturers/prolific",
+ "raw_url": "https://raw.githubusercontent.com/Cantara/lib-electronic-components/main/.claude/skills/manufacturers/prolific/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

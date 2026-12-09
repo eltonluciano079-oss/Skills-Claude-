@@ -1,0 +1,15 @@
+{
+ "id": "0438d2c7-ac15-4886-87c6-ea84a168e976",
+ "name": "debug-console",
+ "namespace": "@majiayu000/claude-skill-registry/debug-console",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/debug-console",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/debug-console/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

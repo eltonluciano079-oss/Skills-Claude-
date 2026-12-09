@@ -1,0 +1,15 @@
+{
+ "id": "e968cf92-71eb-4a71-b52d-eabf63fd0271",
+ "name": "01-mofa-studio-core",
+ "namespace": "@mofa-org/mofa-studio/01-mofa-studio-core",
+ "author": "mofa-org",
+ "license": "apache-2.0",
+ "repo": "mofa-org/mofa-studio",
+ "source_url": "https://github.com/mofa-org/mofa-studio/tree/main/skills/01-mofa-studio-core",
+ "raw_url": "https://raw.githubusercontent.com/mofa-org/mofa-studio/main/skills/01-mofa-studio-core/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "ai_agents"
+}

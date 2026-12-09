@@ -1,0 +1,15 @@
+{
+ "id": "7193d1f3-6f27-4b1a-bcba-9269cdfa157a",
+ "name": "nx-tools",
+ "namespace": "@bsamiee/Parametric_Portal/nx-tools",
+ "author": "bsamiee",
+ "license": "mit",
+ "repo": "bsamiee/Parametric_Portal",
+ "source_url": "https://github.com/bsamiee/Parametric_Portal/tree/main/.claude/skills/nx-tools",
+ "raw_url": "https://raw.githubusercontent.com/bsamiee/Parametric_Portal/main/.claude/skills/nx-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "analyze",
+ "primary_object": "project",
+ "domain": "devops_infra"
+}

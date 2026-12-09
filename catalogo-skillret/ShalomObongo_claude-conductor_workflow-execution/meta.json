@@ -1,0 +1,15 @@
+{
+ "id": "ae7f3cdc-aee3-4718-93e6-909648527559",
+ "name": "Workflow Execution",
+ "namespace": "@ShalomObongo/claude-conductor/workflow-execution",
+ "author": "ShalomObongo",
+ "license": "apache-2.0",
+ "repo": "ShalomObongo/claude-conductor",
+ "source_url": "https://github.com/ShalomObongo/claude-conductor/tree/main/skills/workflow-execution",
+ "raw_url": "https://raw.githubusercontent.com/ShalomObongo/claude-conductor/main/skills/workflow-execution/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5626be41-7d0d-47f4-a677-3d4f9c7d4380",
+ "name": "quota-management",
+ "namespace": "@athola/claude-night-market/quota-management",
+ "author": "athola",
+ "license": "mit",
+ "repo": "athola/claude-night-market",
+ "source_url": "https://github.com/athola/claude-night-market/tree/master/plugins/leyline/skills/quota-management",
+ "raw_url": "https://raw.githubusercontent.com/athola/claude-night-market/master/plugins/leyline/skills/quota-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

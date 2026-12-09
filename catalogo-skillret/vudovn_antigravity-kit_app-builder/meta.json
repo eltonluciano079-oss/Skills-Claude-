@@ -1,0 +1,15 @@
+{
+ "id": "c1daf1b7-3248-4188-beb4-3da35591a63c",
+ "name": "app-builder",
+ "namespace": "@vudovn/antigravity-kit/app-builder",
+ "author": "vudovn",
+ "license": "mit",
+ "repo": "vudovn/antigravity-kit",
+ "source_url": "https://github.com/vudovn/antigravity-kit/tree/main/.agent/skills/app-builder",
+ "raw_url": "https://raw.githubusercontent.com/vudovn/antigravity-kit/main/.agent/skills/app-builder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

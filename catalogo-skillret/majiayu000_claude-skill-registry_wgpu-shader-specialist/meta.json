@@ -1,0 +1,15 @@
+{
+ "id": "570de61a-1321-436e-b40a-dc8186646534",
+ "name": "wgpu-shader-specialist",
+ "namespace": "@majiayu000/claude-skill-registry/wgpu-shader-specialist",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/wgpu-shader-specialist",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/wgpu-shader-specialist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "systems"
+}

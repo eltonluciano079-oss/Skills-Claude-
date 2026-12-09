@@ -1,0 +1,15 @@
+{
+ "id": "d3a715b9-f04d-4dbd-82b3-7e9210413286",
+ "name": "ui-ux-pro-max",
+ "namespace": "@nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+ "author": "nextlevelbuilder",
+ "license": "mit",
+ "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+ "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max",
+ "raw_url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

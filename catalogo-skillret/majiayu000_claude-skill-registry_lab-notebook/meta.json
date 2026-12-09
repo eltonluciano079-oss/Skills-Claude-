@@ -1,0 +1,15 @@
+{
+ "id": "1da3f19e-c36e-460e-8b79-8b8572e4be6c",
+ "name": "lab-notebook",
+ "namespace": "@majiayu000/claude-skill-registry/lab-notebook",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/lab-notebook",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/lab-notebook/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "document",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

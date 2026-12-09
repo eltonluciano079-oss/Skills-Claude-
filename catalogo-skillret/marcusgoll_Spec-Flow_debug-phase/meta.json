@@ -1,0 +1,15 @@
+{
+ "id": "bc98926c-8c4c-4b22-9ce6-40f2ae8d54b6",
+ "name": "debug-phase",
+ "namespace": "@marcusgoll/Spec-Flow/debug-phase",
+ "author": "marcusgoll",
+ "license": "mit",
+ "repo": "marcusgoll/Spec-Flow",
+ "source_url": "https://github.com/marcusgoll/Spec-Flow/tree/main/.codex/skills/debug-phase",
+ "raw_url": "https://raw.githubusercontent.com/marcusgoll/Spec-Flow/main/.codex/skills/debug-phase/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

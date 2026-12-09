@@ -1,0 +1,15 @@
+{
+ "id": "8b26a5f7-c083-4456-b431-c47af97f4877",
+ "name": "create-meeting-agenda",
+ "namespace": "@niznik-dev/cruijff_kit/create-meeting-agenda",
+ "author": "niznik-dev",
+ "license": "mit",
+ "repo": "niznik-dev/cruijff_kit",
+ "source_url": "https://github.com/niznik-dev/cruijff_kit/tree/main/.claude/skills/create-meeting-agenda",
+ "raw_url": "https://raw.githubusercontent.com/niznik-dev/cruijff_kit/main/.claude/skills/create-meeting-agenda/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

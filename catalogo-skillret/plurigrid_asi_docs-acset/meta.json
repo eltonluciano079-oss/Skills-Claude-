@@ -1,0 +1,15 @@
+{
+ "id": "18ccbbd8-ebbc-431a-a14a-1099030f21b2",
+ "name": "docs-acset",
+ "namespace": "@plurigrid/asi/docs-acset",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/docs-acset",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/docs-acset/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

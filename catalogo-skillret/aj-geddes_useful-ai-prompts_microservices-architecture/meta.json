@@ -1,0 +1,15 @@
+{
+ "id": "882d5ace-f608-4b43-b672-02d6c0a20d42",
+ "name": "microservices-architecture",
+ "namespace": "@aj-geddes/useful-ai-prompts/microservices-architecture",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/microservices-architecture",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/microservices-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

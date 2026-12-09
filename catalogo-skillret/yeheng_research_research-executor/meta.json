@@ -1,0 +1,15 @@
+{
+ "id": "5c6963fa-4252-499f-b907-3e3a5713284c",
+ "name": "research-executor",
+ "namespace": "@yeheng/research/research-executor",
+ "author": "yeheng",
+ "license": "mit",
+ "repo": "yeheng/research",
+ "source_url": "https://github.com/yeheng/research/tree/main/.claude/skills/research-executor",
+ "raw_url": "https://raw.githubusercontent.com/yeheng/research/main/.claude/skills/research-executor/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

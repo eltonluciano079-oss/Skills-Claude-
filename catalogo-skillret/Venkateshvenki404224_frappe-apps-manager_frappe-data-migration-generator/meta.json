@@ -1,0 +1,15 @@
+{
+ "id": "48556f67-4f09-4b8f-ba7d-3af4e0275c74",
+ "name": "frappe-data-migration-generator",
+ "namespace": "@Venkateshvenki404224/frappe-apps-manager/frappe-data-migration-generator",
+ "author": "Venkateshvenki404224",
+ "license": "mit",
+ "repo": "Venkateshvenki404224/frappe-apps-manager",
+ "source_url": "https://github.com/Venkateshvenki404224/frappe-apps-manager/tree/main/frappe-apps-manager/skills/frappe-data-migration-generator",
+ "raw_url": "https://raw.githubusercontent.com/Venkateshvenki404224/frappe-apps-manager/main/frappe-apps-manager/skills/frappe-data-migration-generator/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

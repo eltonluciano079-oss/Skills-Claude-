@@ -1,0 +1,15 @@
+{
+ "id": "51c73d21-824f-4c88-b721-9f0482a2aca3",
+ "name": "lang-sql-dev",
+ "namespace": "@majiayu000/claude-skill-registry/lang-sql-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lang-sql-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lang-sql-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

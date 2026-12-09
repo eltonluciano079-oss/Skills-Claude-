@@ -1,0 +1,15 @@
+{
+ "id": "7675e8e4-5a9d-4322-91f8-8bf2d117593c",
+ "name": "generic-react-feature-developer",
+ "namespace": "@travisjneuman/.claude/generic-react-feature-developer",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/generic-react-feature-developer",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/generic-react-feature-developer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

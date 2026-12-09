@@ -1,0 +1,15 @@
+{
+ "id": "535a5aee-cbe0-4c97-9aeb-a5b12e2ab313",
+ "name": "i18n",
+ "namespace": "@aicodingstack/aicodingstack.io/i18n",
+ "author": "aicodingstack",
+ "license": "apache-2.0",
+ "repo": "aicodingstack/aicodingstack.io",
+ "source_url": "https://github.com/aicodingstack/aicodingstack.io/tree/main/.claude/skills/i18n",
+ "raw_url": "https://raw.githubusercontent.com/aicodingstack/aicodingstack.io/main/.claude/skills/i18n/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

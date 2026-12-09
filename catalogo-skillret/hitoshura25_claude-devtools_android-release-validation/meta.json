@@ -1,0 +1,15 @@
+{
+ "id": "b4b067f9-0d75-409c-904d-ae25e6717d95",
+ "name": "android-release-validation",
+ "namespace": "@hitoshura25/claude-devtools/android-release-validation",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-release-validation",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-release-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "code",
+ "domain": "mobile"
+}

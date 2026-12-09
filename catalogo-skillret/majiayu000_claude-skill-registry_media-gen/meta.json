@@ -1,0 +1,15 @@
+{
+ "id": "52c68998-62fb-4c25-b451-3525b6c120bc",
+ "name": "media-gen",
+ "namespace": "@majiayu000/claude-skill-registry/media-gen",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/media-gen",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/media-gen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

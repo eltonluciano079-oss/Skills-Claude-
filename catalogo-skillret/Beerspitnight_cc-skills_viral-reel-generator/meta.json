@@ -1,0 +1,15 @@
+{
+ "id": "d42fd1cb-50cc-48e2-ac0c-7530e80713e4",
+ "name": "viral-reel-generator",
+ "namespace": "@Beerspitnight/cc-skills/viral-reel-generator",
+ "author": "Beerspitnight",
+ "license": "mit",
+ "repo": "Beerspitnight/cc-skills",
+ "source_url": "https://github.com/Beerspitnight/cc-skills/tree/main/plugins/viral-reel-generator",
+ "raw_url": "https://raw.githubusercontent.com/Beerspitnight/cc-skills/main/plugins/viral-reel-generator/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "ae88d10e-fc2c-4c50-acfd-720fa6584a8d",
+ "name": "goplaces",
+ "namespace": "@clawdbot/clawdbot/goplaces",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/clawdbot",
+ "source_url": "https://github.com/clawdbot/clawdbot/tree/main/skills/goplaces",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/clawdbot/main/skills/goplaces/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

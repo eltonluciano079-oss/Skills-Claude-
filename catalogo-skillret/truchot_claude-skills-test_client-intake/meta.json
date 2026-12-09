@@ -1,0 +1,15 @@
+{
+ "id": "16104198-38fb-4b50-ad77-e7d669094413",
+ "name": "client-intake",
+ "namespace": "@truchot/claude-skills-test/client-intake",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/skills/client-intake",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/skills/client-intake/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

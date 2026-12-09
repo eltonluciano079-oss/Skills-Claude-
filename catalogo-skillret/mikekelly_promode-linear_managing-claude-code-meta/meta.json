@@ -1,0 +1,15 @@
+{
+ "id": "8c472d5e-7d84-4887-9a07-fb2a1e4ffa12",
+ "name": "managing-claude-code-meta",
+ "namespace": "@mikekelly/promode-linear/managing-claude-code-meta",
+ "author": "mikekelly",
+ "license": "mit",
+ "repo": "mikekelly/promode-linear",
+ "source_url": "https://github.com/mikekelly/promode-linear/tree/main/plugins/promode/skills/managing-claude-code-meta",
+ "raw_url": "https://raw.githubusercontent.com/mikekelly/promode-linear/main/plugins/promode/skills/managing-claude-code-meta/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

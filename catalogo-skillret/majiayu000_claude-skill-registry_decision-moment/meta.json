@@ -1,0 +1,15 @@
+{
+ "id": "bec3e1ab-af16-4c94-be56-a83b97969984",
+ "name": "decision-moment-skill",
+ "namespace": "@majiayu000/claude-skill-registry/decision-moment",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/decision-moment",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/decision-moment/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "design",
+ "primary_object": "pipeline",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "5b9979e1-2ae8-4a01-90d9-0876f78bf1e7",
+ "name": "storybook",
+ "namespace": "@Higashi-Kota/drawing-explorer/storybook",
+ "author": "Higashi-Kota",
+ "license": "mit",
+ "repo": "Higashi-Kota/drawing-explorer",
+ "source_url": "https://github.com/Higashi-Kota/drawing-explorer/tree/main/.claude/skills/storybook",
+ "raw_url": "https://raw.githubusercontent.com/Higashi-Kota/drawing-explorer/main/.claude/skills/storybook/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

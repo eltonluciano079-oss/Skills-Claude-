@@ -1,0 +1,15 @@
+{
+ "id": "2fe9fd1b-fcbc-4f5e-af14-422802f1a559",
+ "name": "ship",
+ "namespace": "@davistroy/claude-marketplace/ship",
+ "author": "davistroy",
+ "license": "mit",
+ "repo": "davistroy/claude-marketplace",
+ "source_url": "https://github.com/davistroy/claude-marketplace/tree/main/plugins/personal-plugin/skills/ship",
+ "raw_url": "https://raw.githubusercontent.com/davistroy/claude-marketplace/main/plugins/personal-plugin/skills/ship/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

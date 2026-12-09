@@ -1,0 +1,15 @@
+{
+ "id": "b3e0cfaf-6dc0-4b27-a536-7dbfc0be8213",
+ "name": "Obsidian Workflows & Second Brain Methodology",
+ "namespace": "@kriscard/kriscard-claude-plugins/obsidian-workflows",
+ "author": "kriscard",
+ "license": "mit",
+ "repo": "kriscard/kriscard-claude-plugins",
+ "source_url": "https://github.com/kriscard/kriscard-claude-plugins/tree/main/plugins/obsidian-second-brain/skills/obsidian-workflows",
+ "raw_url": "https://raw.githubusercontent.com/kriscard/kriscard-claude-plugins/main/plugins/obsidian-second-brain/skills/obsidian-workflows/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "design",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

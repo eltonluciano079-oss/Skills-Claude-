@@ -1,0 +1,15 @@
+{
+ "id": "af68b11a-4e2c-424e-9954-9969f5813652",
+ "name": "obsidian-infographic",
+ "namespace": "@shuuul/obsidian-infographic/obsidian-infographic",
+ "author": "shuuul",
+ "license": "apache-2.0",
+ "repo": "shuuul/obsidian-infographic",
+ "source_url": "https://github.com/shuuul/obsidian-infographic/tree/master/skills/obsidian-infographic",
+ "raw_url": "https://raw.githubusercontent.com/shuuul/obsidian-infographic/master/skills/obsidian-infographic/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "web_frontend"
+}

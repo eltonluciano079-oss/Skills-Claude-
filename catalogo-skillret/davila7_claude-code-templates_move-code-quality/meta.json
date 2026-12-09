@@ -1,0 +1,15 @@
+{
+ "id": "6b8a8fe6-9437-4889-bef2-de320e350f14",
+ "name": "move-code-quality",
+ "namespace": "@davila7/claude-code-templates/move-code-quality",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/move-code-quality",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/development/move-code-quality/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

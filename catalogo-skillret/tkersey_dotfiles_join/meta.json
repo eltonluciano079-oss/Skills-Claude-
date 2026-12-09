@@ -1,0 +1,15 @@
+{
+ "id": "0de3dc59-87d3-48e0-86c1-cbb365c8501b",
+ "name": "join",
+ "namespace": "@tkersey/dotfiles/join",
+ "author": "tkersey",
+ "license": "mit",
+ "repo": "tkersey/dotfiles",
+ "source_url": "https://github.com/tkersey/dotfiles/tree/main/codex/skills/join",
+ "raw_url": "https://raw.githubusercontent.com/tkersey/dotfiles/main/codex/skills/join/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

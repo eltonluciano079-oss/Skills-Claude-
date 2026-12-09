@@ -1,0 +1,15 @@
+{
+ "id": "efb0ec0c-acbe-4c9f-b133-a32429f6cafd",
+ "name": "paywall-generator",
+ "namespace": "@rshankras/claude-code-apple-skills/paywall-generator",
+ "author": "rshankras",
+ "license": "mit",
+ "repo": "rshankras/claude-code-apple-skills",
+ "source_url": "https://github.com/rshankras/claude-code-apple-skills/tree/main/skills/generators/paywall-generator",
+ "raw_url": "https://raw.githubusercontent.com/rshankras/claude-code-apple-skills/main/skills/generators/paywall-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

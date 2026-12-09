@@ -1,0 +1,15 @@
+{
+ "id": "8b570fdb-bfca-4695-bbf0-d1ee637b4f3a",
+ "name": "ic-lookup",
+ "namespace": "@majiayu000/claude-skill-registry/ic-lookup",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/ic-lookup",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/ic-lookup/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "53fec485-11c1-4028-a0d4-d1a86462589b",
+ "name": "interaction-design",
+ "namespace": "@secondsky/claude-skills/interaction-design",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/interaction-design/skills/interaction-design",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/interaction-design/skills/interaction-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "product_design"
+}

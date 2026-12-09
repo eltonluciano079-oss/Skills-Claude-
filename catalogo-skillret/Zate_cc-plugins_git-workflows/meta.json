@@ -1,0 +1,15 @@
+{
+ "id": "ca9287c4-5caa-424f-bddd-41a47892b9db",
+ "name": "git-workflows",
+ "namespace": "@Zate/cc-plugins/git-workflows",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/devloop/skills/git-workflows",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/devloop/skills/git-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

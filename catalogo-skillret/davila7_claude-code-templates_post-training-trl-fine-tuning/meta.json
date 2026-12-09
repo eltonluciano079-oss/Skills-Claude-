@@ -1,0 +1,15 @@
+{
+ "id": "01da465f-80bf-44ca-b753-c04fd5736ee2",
+ "name": "fine-tuning-with-trl",
+ "namespace": "@davila7/claude-code-templates/post-training-trl-fine-tuning",
+ "author": "davila7",
+ "license": "mit",
+ "repo": "davila7/claude-code-templates",
+ "source_url": "https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning",
+ "raw_url": "https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "data_ml"
+}

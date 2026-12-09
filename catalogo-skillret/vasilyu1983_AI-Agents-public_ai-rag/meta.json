@@ -1,0 +1,15 @@
+{
+ "id": "47527bcf-891a-4bf4-8624-eb2a05f50b1f",
+ "name": "ai-rag",
+ "namespace": "@vasilyu1983/AI-Agents-public/ai-rag",
+ "author": "vasilyu1983",
+ "license": "mit",
+ "repo": "vasilyu1983/AI-Agents-public",
+ "source_url": "https://github.com/vasilyu1983/AI-Agents-public/tree/main/frameworks/shared-skills/skills/ai-rag",
+ "raw_url": "https://raw.githubusercontent.com/vasilyu1983/AI-Agents-public/main/frameworks/shared-skills/skills/ai-rag/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

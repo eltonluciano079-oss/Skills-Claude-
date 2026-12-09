@@ -1,0 +1,15 @@
+{
+ "id": "5865e69e-7a1f-4b3c-9fab-0c22519b6bbe",
+ "name": "ai-sdk-5",
+ "namespace": "@prowler-cloud/prowler/ai-sdk-5",
+ "author": "prowler-cloud",
+ "license": "apache-2.0",
+ "repo": "prowler-cloud/prowler",
+ "source_url": "https://github.com/prowler-cloud/prowler/tree/master/skills/ai-sdk-5",
+ "raw_url": "https://raw.githubusercontent.com/prowler-cloud/prowler/master/skills/ai-sdk-5/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "40c37d50-083c-4776-80b6-da8979f1873a",
+ "name": "api-design",
+ "namespace": "@amattas/agentic-coding/api-design",
+ "author": "amattas",
+ "license": "mit",
+ "repo": "amattas/agentic-coding",
+ "source_url": "https://github.com/amattas/agentic-coding/tree/main/development/.claude/skills/api-design",
+ "raw_url": "https://raw.githubusercontent.com/amattas/agentic-coding/main/development/.claude/skills/api-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

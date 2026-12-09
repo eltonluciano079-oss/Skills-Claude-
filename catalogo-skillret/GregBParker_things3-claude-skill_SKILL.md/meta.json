@@ -1,0 +1,15 @@
+{
+ "id": "c006523f-87a2-40b7-bdab-8ca10f9bec41",
+ "name": "things3",
+ "namespace": "@GregBParker/things3-claude-skill/SKILL.md",
+ "author": "GregBParker",
+ "license": "mit",
+ "repo": "GregBParker/things3-claude-skill",
+ "source_url": "https://github.com/GregBParker/things3-claude-skill/tree/main/SKILL.md",
+ "raw_url": "https://raw.githubusercontent.com/GregBParker/things3-claude-skill/main/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

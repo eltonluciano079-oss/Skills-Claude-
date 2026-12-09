@@ -1,0 +1,15 @@
+{
+ "id": "7ecec856-f01b-4614-a37d-7f0955ef5288",
+ "name": "imagen",
+ "namespace": "@sanjay3290/ai-skills/imagen",
+ "author": "sanjay3290",
+ "license": "apache-2.0",
+ "repo": "sanjay3290/ai-skills",
+ "source_url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen",
+ "raw_url": "https://raw.githubusercontent.com/sanjay3290/ai-skills/main/skills/imagen/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "033e6417-7988-4e76-aa9e-5ec1bbb8363d",
+ "name": "generate-prd",
+ "namespace": "@cfircoo/claude-code-toolkit/generate-prd",
+ "author": "cfircoo",
+ "license": "mit",
+ "repo": "cfircoo/claude-code-toolkit",
+ "source_url": "https://github.com/cfircoo/claude-code-toolkit/tree/main/skills/generate-prd",
+ "raw_url": "https://raw.githubusercontent.com/cfircoo/claude-code-toolkit/main/skills/generate-prd/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

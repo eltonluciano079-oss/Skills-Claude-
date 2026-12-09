@@ -1,0 +1,15 @@
+{
+ "id": "51cb8ba5-1f10-49a4-a907-c8783c3f7aa6",
+ "name": "secrets-tools",
+ "namespace": "@EffortlessMetrics/demo-swarm/secrets-tools",
+ "author": "EffortlessMetrics",
+ "license": "apache-2.0",
+ "repo": "EffortlessMetrics/demo-swarm",
+ "source_url": "https://github.com/EffortlessMetrics/demo-swarm/tree/main/.claude/skills/secrets-tools",
+ "raw_url": "https://raw.githubusercontent.com/EffortlessMetrics/demo-swarm/main/.claude/skills/secrets-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

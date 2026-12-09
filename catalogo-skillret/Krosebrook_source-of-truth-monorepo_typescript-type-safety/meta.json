@@ -1,0 +1,15 @@
+{
+ "id": "e9ab7b61-f3ab-4ad7-b07b-4c1885ce16af",
+ "name": "TypeScript Type Safety Expert",
+ "namespace": "@Krosebrook/source-of-truth-monorepo/typescript-type-safety",
+ "author": "Krosebrook",
+ "license": "mit",
+ "repo": "Krosebrook/source-of-truth-monorepo",
+ "source_url": "https://github.com/Krosebrook/source-of-truth-monorepo/tree/master/.claude-custom/skills/typescript-type-safety",
+ "raw_url": "https://raw.githubusercontent.com/Krosebrook/source-of-truth-monorepo/master/.claude-custom/skills/typescript-type-safety/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

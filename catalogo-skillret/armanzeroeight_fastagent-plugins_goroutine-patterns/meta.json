@@ -1,0 +1,15 @@
+{
+ "id": "02a17be6-2980-42b9-86d0-07db5eb2aed4",
+ "name": "goroutine-patterns",
+ "namespace": "@armanzeroeight/fastagent-plugins/goroutine-patterns",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/go-toolkit/skills/goroutine-patterns",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/go-toolkit/skills/goroutine-patterns/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

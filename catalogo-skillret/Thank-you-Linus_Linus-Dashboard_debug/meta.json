@@ -1,0 +1,15 @@
+{
+ "id": "78bc5598-1755-4602-9ec6-58516ccdbd35",
+ "name": "debug",
+ "namespace": "@Thank-you-Linus/Linus-Dashboard/debug",
+ "author": "Thank-you-Linus",
+ "license": "mit",
+ "repo": "Thank-you-Linus/Linus-Dashboard",
+ "source_url": "https://github.com/Thank-you-Linus/Linus-Dashboard/tree/main/.claude/skills/debug",
+ "raw_url": "https://raw.githubusercontent.com/Thank-you-Linus/Linus-Dashboard/main/.claude/skills/debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

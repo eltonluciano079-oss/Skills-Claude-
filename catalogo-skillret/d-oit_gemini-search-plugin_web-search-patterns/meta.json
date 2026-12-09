@@ -1,0 +1,15 @@
+{
+ "id": "181668c7-1d74-49f3-8010-648c0419f2b6",
+ "name": "web-search-patterns",
+ "namespace": "@d-oit/gemini-search-plugin/web-search-patterns",
+ "author": "d-oit",
+ "license": "mit",
+ "repo": "d-oit/gemini-search-plugin",
+ "source_url": "https://github.com/d-oit/gemini-search-plugin/tree/main/skills/web-search-patterns",
+ "raw_url": "https://raw.githubusercontent.com/d-oit/gemini-search-plugin/main/skills/web-search-patterns/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

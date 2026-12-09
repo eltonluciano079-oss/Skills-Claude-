@@ -1,0 +1,15 @@
+{
+ "id": "fafc2223-9889-4c94-9801-f7ad03d9237c",
+ "name": "k8s-platform-expert",
+ "namespace": "@ADASK-B/agent-ready-k8s/k8s-platform-expert",
+ "author": "ADASK-B",
+ "license": "apache-2.0",
+ "repo": "ADASK-B/agent-ready-k8s",
+ "source_url": "https://github.com/ADASK-B/agent-ready-k8s/tree/main/.claude/skills/k8s-platform-expert",
+ "raw_url": "https://raw.githubusercontent.com/ADASK-B/agent-ready-k8s/main/.claude/skills/k8s-platform-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

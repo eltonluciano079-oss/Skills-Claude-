@@ -1,0 +1,15 @@
+{
+ "id": "9f2a4039-ba7d-461b-b116-1473354267e1",
+ "name": "td-hierarchical-clustering",
+ "namespace": "@teradata-labs/claude-cookbooks/td-hierarchical-clustering",
+ "author": "teradata-labs",
+ "license": "apache-2.0",
+ "repo": "teradata-labs/claude-cookbooks",
+ "source_url": "https://github.com/teradata-labs/claude-cookbooks/tree/main/skills/analytics/td-hierarchical-clustering",
+ "raw_url": "https://raw.githubusercontent.com/teradata-labs/claude-cookbooks/main/skills/analytics/td-hierarchical-clustering/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

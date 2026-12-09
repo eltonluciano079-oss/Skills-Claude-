@@ -1,0 +1,15 @@
+{
+ "id": "1513a26e-e888-4a91-969f-38bc0efc06a6",
+ "name": "code-documentation",
+ "namespace": "@rolspace/blazor-football-scoreboard/code-documentation",
+ "author": "rolspace",
+ "license": "mit",
+ "repo": "rolspace/blazor-football-scoreboard",
+ "source_url": "https://github.com/rolspace/blazor-football-scoreboard/tree/main/.claude/skills/code-documentation",
+ "raw_url": "https://raw.githubusercontent.com/rolspace/blazor-football-scoreboard/main/.claude/skills/code-documentation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

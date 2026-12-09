@@ -1,0 +1,15 @@
+{
+ "id": "abe59272-2158-4fc0-a12b-fad5095c99cd",
+ "name": "cqrs-event-sourcing",
+ "namespace": "@NickCrew/claude-cortex/cqrs-event-sourcing",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-cortex",
+ "source_url": "https://github.com/NickCrew/claude-cortex/tree/main/skills/cqrs-event-sourcing",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-cortex/main/skills/cqrs-event-sourcing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

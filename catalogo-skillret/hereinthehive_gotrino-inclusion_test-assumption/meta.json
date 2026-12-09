@@ -1,0 +1,15 @@
+{
+ "id": "9a98896f-84ab-45c0-abaa-3bba56951900",
+ "name": "test-assumption",
+ "namespace": "@hereinthehive/gotrino-inclusion/test-assumption",
+ "author": "hereinthehive",
+ "license": "mit",
+ "repo": "hereinthehive/gotrino-inclusion",
+ "source_url": "https://github.com/hereinthehive/gotrino-inclusion/tree/main/skills/test-assumption",
+ "raw_url": "https://raw.githubusercontent.com/hereinthehive/gotrino-inclusion/main/skills/test-assumption/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "security"
+}

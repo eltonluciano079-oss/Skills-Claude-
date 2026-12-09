@@ -1,0 +1,15 @@
+{
+ "id": "4ba122fd-91df-40f4-ba2a-c5ec9843efbe",
+ "name": "symfony:controller-cleanup",
+ "namespace": "@MakFly/superpowers-symfony/controller-cleanup",
+ "author": "MakFly",
+ "license": "mit",
+ "repo": "MakFly/superpowers-symfony",
+ "source_url": "https://github.com/MakFly/superpowers-symfony/tree/main/skills/controller-cleanup",
+ "raw_url": "https://raw.githubusercontent.com/MakFly/superpowers-symfony/main/skills/controller-cleanup/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

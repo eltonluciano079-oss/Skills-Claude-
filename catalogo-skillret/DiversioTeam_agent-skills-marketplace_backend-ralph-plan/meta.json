@@ -1,0 +1,15 @@
+{
+ "id": "60c47569-511f-4fd5-b178-8323681d49ec",
+ "name": "backend-ralph-plan",
+ "namespace": "@DiversioTeam/agent-skills-marketplace/backend-ralph-plan",
+ "author": "DiversioTeam",
+ "license": "mit",
+ "repo": "DiversioTeam/agent-skills-marketplace",
+ "source_url": "https://github.com/DiversioTeam/agent-skills-marketplace/tree/main/plugins/plan-directory/skills/backend-ralph-plan",
+ "raw_url": "https://raw.githubusercontent.com/DiversioTeam/agent-skills-marketplace/main/plugins/plan-directory/skills/backend-ralph-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "backend_api"
+}

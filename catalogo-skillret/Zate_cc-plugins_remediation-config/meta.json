@@ -1,0 +1,15 @@
+{
+ "id": "41021133-96dc-4e63-9dbc-31b51e61b8ad",
+ "name": "remediation-config",
+ "namespace": "@Zate/cc-plugins/remediation-config",
+ "author": "Zate",
+ "license": "mit",
+ "repo": "Zate/cc-plugins",
+ "source_url": "https://github.com/Zate/cc-plugins/tree/main/plugins/security/skills/remediation-config",
+ "raw_url": "https://raw.githubusercontent.com/Zate/cc-plugins/main/plugins/security/skills/remediation-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "debug",
+ "primary_object": "security",
+ "domain": "security"
+}

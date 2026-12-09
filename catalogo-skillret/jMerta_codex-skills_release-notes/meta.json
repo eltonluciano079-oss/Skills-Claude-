@@ -1,0 +1,15 @@
+{
+ "id": "6ed64525-35e1-481e-af51-bf8a60847b91",
+ "name": "release-notes",
+ "namespace": "@jMerta/codex-skills/release-notes",
+ "author": "jMerta",
+ "license": "mit",
+ "repo": "jMerta/codex-skills",
+ "source_url": "https://github.com/jMerta/codex-skills/tree/main/release-notes",
+ "raw_url": "https://raw.githubusercontent.com/jMerta/codex-skills/main/release-notes/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

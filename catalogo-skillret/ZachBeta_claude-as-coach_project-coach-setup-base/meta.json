@@ -1,0 +1,15 @@
+{
+ "id": "24076827-af5b-40e2-bcc6-9620c7cf59d5",
+ "name": "project-coach-setup-base",
+ "namespace": "@ZachBeta/claude-as-coach/project-coach-setup-base",
+ "author": "ZachBeta",
+ "license": "mit",
+ "repo": "ZachBeta/claude-as-coach",
+ "source_url": "https://github.com/ZachBeta/claude-as-coach/tree/main/skills/project-coach-setup-base",
+ "raw_url": "https://raw.githubusercontent.com/ZachBeta/claude-as-coach/main/skills/project-coach-setup-base/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

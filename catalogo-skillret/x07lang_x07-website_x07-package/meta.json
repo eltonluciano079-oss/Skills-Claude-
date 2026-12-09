@@ -1,0 +1,15 @@
+{
+ "id": "7563aeba-14cb-4d8c-a58b-e1f45730ae11",
+ "name": "x07-package",
+ "namespace": "@x07lang/x07-website/x07-package",
+ "author": "x07lang",
+ "license": "apache-2.0",
+ "repo": "x07lang/x07-website",
+ "source_url": "https://github.com/x07lang/x07-website/tree/main/agent/latest/skills/x07-package",
+ "raw_url": "https://raw.githubusercontent.com/x07lang/x07-website/main/agent/latest/skills/x07-package/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "dependency",
+ "domain": "devops_infra"
+}

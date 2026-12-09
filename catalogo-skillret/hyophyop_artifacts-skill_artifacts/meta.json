@@ -1,0 +1,15 @@
+{
+ "id": "2de01550-a440-402c-9871-5d9536bbc99e",
+ "name": "artifacts",
+ "namespace": "@hyophyop/artifacts-skill/artifacts",
+ "author": "hyophyop",
+ "license": "mit",
+ "repo": "hyophyop/artifacts-skill",
+ "source_url": "https://github.com/hyophyop/artifacts-skill/tree/main/artifacts",
+ "raw_url": "https://raw.githubusercontent.com/hyophyop/artifacts-skill/main/artifacts/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

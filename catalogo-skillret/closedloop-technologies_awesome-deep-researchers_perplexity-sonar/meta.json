@@ -1,0 +1,15 @@
+{
+ "id": "95bfd631-6640-4d9d-959b-2e6d67b20e75",
+ "name": "perplexity-sonar",
+ "namespace": "@closedloop-technologies/awesome-deep-researchers/perplexity-sonar",
+ "author": "closedloop-technologies",
+ "license": "mit",
+ "repo": "closedloop-technologies/awesome-deep-researchers",
+ "source_url": "https://github.com/closedloop-technologies/awesome-deep-researchers/tree/main/.claude/skills/perplexity-sonar",
+ "raw_url": "https://raw.githubusercontent.com/closedloop-technologies/awesome-deep-researchers/main/.claude/skills/perplexity-sonar/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "ai_agents"
+}

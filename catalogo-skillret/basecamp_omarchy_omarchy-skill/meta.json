@@ -1,0 +1,15 @@
+{
+ "id": "9ce357de-0660-4c70-91d4-ed43b55cc2e2",
+ "name": "Omarchy",
+ "namespace": "@basecamp/omarchy/omarchy-skill",
+ "author": "basecamp",
+ "license": "mit",
+ "repo": "basecamp/omarchy",
+ "source_url": "https://github.com/basecamp/omarchy/tree/master/default/omarchy-skill",
+ "raw_url": "https://raw.githubusercontent.com/basecamp/omarchy/master/default/omarchy-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

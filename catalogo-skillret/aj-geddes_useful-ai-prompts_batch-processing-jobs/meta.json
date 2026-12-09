@@ -1,0 +1,15 @@
+{
+ "id": "7951d89a-62c4-4bf1-bf53-6f8a83e80af8",
+ "name": "batch-processing-jobs",
+ "namespace": "@aj-geddes/useful-ai-prompts/batch-processing-jobs",
+ "author": "aj-geddes",
+ "license": "mit",
+ "repo": "aj-geddes/useful-ai-prompts",
+ "source_url": "https://github.com/aj-geddes/useful-ai-prompts/tree/main/skills/batch-processing-jobs",
+ "raw_url": "https://raw.githubusercontent.com/aj-geddes/useful-ai-prompts/main/skills/batch-processing-jobs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "backend_api"
+}

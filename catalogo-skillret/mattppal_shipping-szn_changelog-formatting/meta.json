@@ -1,0 +1,15 @@
+{
+ "id": "31074af6-c7e4-43a6-8e22-d3c7c476006c",
+ "name": "changelog-formatting",
+ "namespace": "@mattppal/shipping-szn/changelog-formatting",
+ "author": "mattppal",
+ "license": "mit",
+ "repo": "mattppal/shipping-szn",
+ "source_url": "https://github.com/mattppal/shipping-szn/tree/main/.rulesync/skills/changelog-formatting",
+ "raw_url": "https://raw.githubusercontent.com/mattppal/shipping-szn/main/.rulesync/skills/changelog-formatting/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

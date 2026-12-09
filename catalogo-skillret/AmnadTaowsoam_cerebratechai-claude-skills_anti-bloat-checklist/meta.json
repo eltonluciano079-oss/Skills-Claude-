@@ -1,0 +1,15 @@
+{
+ "id": "3466afa9-cd0d-40c9-b627-572e93a85ddf",
+ "name": "Anti-Bloat Checklist",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/anti-bloat-checklist",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/65-context-token-optimization/anti-bloat-checklist",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/65-context-token-optimization/anti-bloat-checklist/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

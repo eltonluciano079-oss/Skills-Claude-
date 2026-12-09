@@ -1,0 +1,15 @@
+{
+ "id": "5b488a06-12c4-4a2b-9065-52581f5888e0",
+ "name": "arm-template-helper",
+ "namespace": "@armanzeroeight/fastagent-plugins/arm-template-helper",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/azure-toolkit/skills/arm-template-helper",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/azure-toolkit/skills/arm-template-helper/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

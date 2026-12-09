@@ -1,0 +1,15 @@
+{
+ "id": "a43ddcd5-ac25-41b4-952e-e53aa61682ff",
+ "name": "Fluxwing Screen Scaffolder",
+ "namespace": "@trabian/fluxwing-skills/fluxwing-screen-scaffolder",
+ "author": "trabian",
+ "license": "mit",
+ "repo": "trabian/fluxwing-skills",
+ "source_url": "https://github.com/trabian/fluxwing-skills/tree/main/skills/fluxwing-screen-scaffolder",
+ "raw_url": "https://raw.githubusercontent.com/trabian/fluxwing-skills/main/skills/fluxwing-screen-scaffolder/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

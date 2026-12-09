@@ -1,0 +1,15 @@
+{
+ "id": "12b782ba-958a-4a25-a581-44f26a5a370d",
+ "name": "import-updater",
+ "namespace": "@omriwen/PRISM/import-updater",
+ "author": "omriwen",
+ "license": "mit",
+ "repo": "omriwen/PRISM",
+ "source_url": "https://github.com/omriwen/PRISM/tree/master/.claude/skills/import-updater",
+ "raw_url": "https://raw.githubusercontent.com/omriwen/PRISM/master/.claude/skills/import-updater/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

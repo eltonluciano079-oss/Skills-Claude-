@@ -1,0 +1,15 @@
+{
+ "id": "fea4afb2-7773-488c-877d-a07e637b9fd5",
+ "name": "julien-workflow-queuing-background-tasks",
+ "namespace": "@majiayu000/claude-skill-registry/julien-workflow-queuing-background-tasks",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/julien-workflow-queuing-background-tasks",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/julien-workflow-queuing-background-tasks/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

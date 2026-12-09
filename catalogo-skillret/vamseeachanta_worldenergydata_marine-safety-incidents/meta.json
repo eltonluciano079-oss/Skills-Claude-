@@ -1,0 +1,15 @@
+{
+ "id": "10b4c6ab-9a73-4b44-9c0a-8ebf2741ad0c",
+ "name": "marine-safety-incidents",
+ "namespace": "@vamseeachanta/worldenergydata/marine-safety-incidents",
+ "author": "vamseeachanta",
+ "license": "mit",
+ "repo": "vamseeachanta/worldenergydata",
+ "source_url": "https://github.com/vamseeachanta/worldenergydata/tree/main/.claude/skills/marine-safety-incidents",
+ "raw_url": "https://raw.githubusercontent.com/vamseeachanta/worldenergydata/main/.claude/skills/marine-safety-incidents/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

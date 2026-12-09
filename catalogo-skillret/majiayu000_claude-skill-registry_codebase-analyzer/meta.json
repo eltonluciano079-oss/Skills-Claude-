@@ -1,0 +1,15 @@
+{
+ "id": "c1ef7eef-3c5c-4d55-b559-e6a60ea03de3",
+ "name": "codebase-analyzer",
+ "namespace": "@majiayu000/claude-skill-registry/codebase-analyzer",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/codebase-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/codebase-analyzer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

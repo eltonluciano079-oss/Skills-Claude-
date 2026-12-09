@@ -1,0 +1,15 @@
+{
+ "id": "db6b4858-d1e3-4533-8be4-850b08d38ec4",
+ "name": "api-contract-design",
+ "namespace": "@rsmdt/the-startup/api-contract-design",
+ "author": "rsmdt",
+ "license": "mit",
+ "repo": "rsmdt/the-startup",
+ "source_url": "https://github.com/rsmdt/the-startup/tree/main/plugins/team/skills/development/api-contract-design",
+ "raw_url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/skills/development/api-contract-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

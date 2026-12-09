@@ -1,0 +1,15 @@
+{
+ "id": "98a8bc5e-ceee-4ac7-8287-f0ac12898854",
+ "name": "AWS Penetration Testing",
+ "namespace": "@zebbern/claude-code-guide/aws-penetration-testing",
+ "author": "zebbern",
+ "license": "mit",
+ "repo": "zebbern/claude-code-guide",
+ "source_url": "https://github.com/zebbern/claude-code-guide/tree/main/skills/aws-penetration-testing",
+ "raw_url": "https://raw.githubusercontent.com/zebbern/claude-code-guide/main/skills/aws-penetration-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "analyze",
+ "primary_object": "security",
+ "domain": "security"
+}

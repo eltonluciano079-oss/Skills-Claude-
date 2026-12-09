@@ -1,0 +1,15 @@
+{
+ "id": "73430584-625c-43c2-8485-e38a874ec5a5",
+ "name": "channel-capacity",
+ "namespace": "@parcadei/Continuous-Claude-v3/channel-capacity",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/information-theory/channel-capacity",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/information-theory/channel-capacity/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "c2e7a533-0843-4824-903a-1cd60c03db86",
+ "name": "unity-game-ugui-design",
+ "namespace": "@akiojin/unity-mcp-server/unity-game-ugui-design",
+ "author": "akiojin",
+ "license": "mit",
+ "repo": "akiojin/unity-mcp-server",
+ "source_url": "https://github.com/akiojin/unity-mcp-server/tree/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-game-ugui-design",
+ "raw_url": "https://raw.githubusercontent.com/akiojin/unity-mcp-server/main/.claude-plugin/plugins/unity-mcp-server/skills/unity-game-ugui-design/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "mobile"
+}

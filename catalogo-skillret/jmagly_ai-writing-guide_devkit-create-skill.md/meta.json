@@ -1,0 +1,15 @@
+{
+ "id": "046b76e8-5989-4c47-87d9-65e9ba5a5472",
+ "name": "devkit-create-skill",
+ "namespace": "@jmagly/ai-writing-guide/devkit-create-skill.md",
+ "author": "jmagly",
+ "license": "mit",
+ "repo": "jmagly/ai-writing-guide",
+ "source_url": "https://github.com/jmagly/ai-writing-guide/tree/main/agentic/code/addons/aiwg-utils/commands/devkit-create-skill.md",
+ "raw_url": "https://raw.githubusercontent.com/jmagly/ai-writing-guide/main/agentic/code/addons/aiwg-utils/commands/devkit-create-skill.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

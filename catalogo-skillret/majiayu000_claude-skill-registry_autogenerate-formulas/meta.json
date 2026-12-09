@@ -1,0 +1,15 @@
+{
+ "id": "2c08c677-0f8b-4cd1-a337-e1bd0cfcb5d3",
+ "name": "autogenerate-formulas",
+ "namespace": "@majiayu000/claude-skill-registry/autogenerate-formulas",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/autogenerate-formulas",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/autogenerate-formulas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

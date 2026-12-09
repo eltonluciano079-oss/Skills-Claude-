@@ -1,0 +1,15 @@
+{
+ "id": "f853157f-3b01-422b-aadb-2c2985e6ab41",
+ "name": "pdca-framework",
+ "namespace": "@majiayu000/claude-skill-registry/pdca-framework",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pdca-framework",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pdca-framework/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d38ddca6-768d-47f1-9392-34c0af1f839d",
+ "name": "opentui",
+ "namespace": "@ainergiz/xfeed/opentui",
+ "author": "ainergiz",
+ "license": "mit",
+ "repo": "ainergiz/xfeed",
+ "source_url": "https://github.com/ainergiz/xfeed/tree/main/.claude/skills/opentui",
+ "raw_url": "https://raw.githubusercontent.com/ainergiz/xfeed/main/.claude/skills/opentui/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

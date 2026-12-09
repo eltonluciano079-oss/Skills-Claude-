@@ -1,0 +1,15 @@
+{
+ "id": "69c92ce6-6fa9-43c1-b463-ecb083b0c5f6",
+ "name": "local-first",
+ "namespace": "@majiayu000/claude-skill-registry/local-first",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/local-first",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/local-first/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

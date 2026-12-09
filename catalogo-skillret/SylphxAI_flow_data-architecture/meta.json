@@ -1,0 +1,15 @@
+{
+ "id": "f264b0be-6f87-4c70-9797-bf64273635aa",
+ "name": "data-architecture",
+ "namespace": "@SylphxAI/flow/data-architecture",
+ "author": "SylphxAI",
+ "license": "mit",
+ "repo": "SylphxAI/flow",
+ "source_url": "https://github.com/SylphxAI/flow/tree/main/.claude/skills/data-architecture",
+ "raw_url": "https://raw.githubusercontent.com/SylphxAI/flow/main/.claude/skills/data-architecture/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "design",
+ "primary_object": "database",
+ "domain": "database"
+}

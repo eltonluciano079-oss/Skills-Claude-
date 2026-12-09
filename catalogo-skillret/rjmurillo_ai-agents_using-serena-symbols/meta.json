@@ -1,0 +1,15 @@
+{
+ "id": "9ed20d5c-d279-46fe-8427-2ba560227c82",
+ "name": "using-serena-symbols",
+ "namespace": "@rjmurillo/ai-agents/using-serena-symbols",
+ "author": "rjmurillo",
+ "license": "mit",
+ "repo": "rjmurillo/ai-agents",
+ "source_url": "https://github.com/rjmurillo/ai-agents/tree/main/.claude/skills/using-serena-symbols",
+ "raw_url": "https://raw.githubusercontent.com/rjmurillo/ai-agents/main/.claude/skills/using-serena-symbols/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

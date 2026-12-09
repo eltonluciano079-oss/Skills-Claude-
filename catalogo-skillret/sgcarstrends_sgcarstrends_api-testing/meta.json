@@ -1,0 +1,15 @@
+{
+ "id": "38e8a3e0-e88a-4db6-a20f-b44ca36933a6",
+ "name": "api-testing",
+ "namespace": "@sgcarstrends/sgcarstrends/api-testing",
+ "author": "sgcarstrends",
+ "license": "mit",
+ "repo": "sgcarstrends/sgcarstrends",
+ "source_url": "https://github.com/sgcarstrends/sgcarstrends/tree/main/.claude/skills/api-testing",
+ "raw_url": "https://raw.githubusercontent.com/sgcarstrends/sgcarstrends/main/.claude/skills/api-testing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "api",
+ "domain": "testing_qa"
+}

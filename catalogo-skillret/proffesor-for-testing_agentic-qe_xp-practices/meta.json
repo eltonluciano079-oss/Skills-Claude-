@@ -1,0 +1,15 @@
+{
+ "id": "1acc4b6f-70a0-418c-9d4d-9c6e552771e0",
+ "name": "xp-practices",
+ "namespace": "@proffesor-for-testing/agentic-qe/xp-practices",
+ "author": "proffesor-for-testing",
+ "license": "mit",
+ "repo": "proffesor-for-testing/agentic-qe",
+ "source_url": "https://github.com/proffesor-for-testing/agentic-qe/tree/main/.claude/skills/xp-practices",
+ "raw_url": "https://raw.githubusercontent.com/proffesor-for-testing/agentic-qe/main/.claude/skills/xp-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "implement",
+ "primary_object": "project",
+ "domain": "business_ops"
+}

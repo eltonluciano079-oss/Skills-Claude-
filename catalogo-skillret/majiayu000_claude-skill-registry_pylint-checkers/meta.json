@@ -1,0 +1,15 @@
+{
+ "id": "829eda96-3211-4d93-b86e-e2c5e1085568",
+ "name": "pylint-checkers",
+ "namespace": "@majiayu000/claude-skill-registry/pylint-checkers",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/pylint-checkers",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/pylint-checkers/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

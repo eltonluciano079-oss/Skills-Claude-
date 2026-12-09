@@ -1,0 +1,15 @@
+{
+ "id": "12842232-9c76-4ea6-a0ad-29b6164c9824",
+ "name": "pi-share",
+ "namespace": "@mitsuhiko/agent-stuff/pi-share",
+ "author": "mitsuhiko",
+ "license": "apache-2.0",
+ "repo": "mitsuhiko/agent-stuff",
+ "source_url": "https://github.com/mitsuhiko/agent-stuff/tree/main/skills/pi-share",
+ "raw_url": "https://raw.githubusercontent.com/mitsuhiko/agent-stuff/main/skills/pi-share/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

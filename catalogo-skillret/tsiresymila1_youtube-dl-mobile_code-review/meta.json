@@ -1,0 +1,15 @@
+{
+ "id": "fa6b0be9-4c8b-4e2e-a723-e924a9cb7bee",
+ "name": "Code Review (Flutter/Dart)",
+ "namespace": "@tsiresymila1/youtube-dl-mobile/code-review",
+ "author": "tsiresymila1",
+ "license": "mit",
+ "repo": "tsiresymila1/youtube-dl-mobile",
+ "source_url": "https://github.com/tsiresymila1/youtube-dl-mobile/tree/main/.agent/skills/code-review",
+ "raw_url": "https://raw.githubusercontent.com/tsiresymila1/youtube-dl-mobile/main/.agent/skills/code-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

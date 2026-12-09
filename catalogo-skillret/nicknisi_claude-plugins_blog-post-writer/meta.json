@@ -1,0 +1,15 @@
+{
+ "id": "03a84a0b-bb41-4135-8489-584c2404f97d",
+ "name": "blog-post-writer",
+ "namespace": "@nicknisi/claude-plugins/blog-post-writer",
+ "author": "nicknisi",
+ "license": "mit",
+ "repo": "nicknisi/claude-plugins",
+ "source_url": "https://github.com/nicknisi/claude-plugins/tree/main/plugins/content/skills/blog-post-writer",
+ "raw_url": "https://raw.githubusercontent.com/nicknisi/claude-plugins/main/plugins/content/skills/blog-post-writer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

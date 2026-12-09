@@ -1,0 +1,15 @@
+{
+ "id": "98eaf2cd-28ed-4931-8f63-c51076a1f3f9",
+ "name": "Brand Identity Builder",
+ "namespace": "@majiayu000/claude-skill-registry/brand-identity-builder",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/brand-identity-builder",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/brand-identity-builder/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

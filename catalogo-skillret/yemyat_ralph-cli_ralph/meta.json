@@ -1,0 +1,15 @@
+{
+ "id": "6da7d0b3-8c26-4be6-8150-9fdc4846de0e",
+ "name": "ralph-wiggum-cli",
+ "namespace": "@yemyat/ralph-cli/ralph",
+ "author": "yemyat",
+ "license": "mit",
+ "repo": "yemyat/ralph-cli",
+ "source_url": "https://github.com/yemyat/ralph-cli/tree/main/.claude/skills/ralph",
+ "raw_url": "https://raw.githubusercontent.com/yemyat/ralph-cli/main/.claude/skills/ralph/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

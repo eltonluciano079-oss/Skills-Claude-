@@ -1,0 +1,15 @@
+{
+ "id": "03c7d548-bb97-467a-9145-507947169dcb",
+ "name": "skill-validator",
+ "namespace": "@jbabin91/super-claude/skill-validator",
+ "author": "jbabin91",
+ "license": "mit",
+ "repo": "jbabin91/super-claude",
+ "source_url": "https://github.com/jbabin91/super-claude/tree/main/plugins/meta/skills/skill-validator",
+ "raw_url": "https://raw.githubusercontent.com/jbabin91/super-claude/main/plugins/meta/skills/skill-validator/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

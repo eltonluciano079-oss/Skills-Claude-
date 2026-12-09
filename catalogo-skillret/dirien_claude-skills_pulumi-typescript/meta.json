@@ -1,0 +1,15 @@
+{
+ "id": "10d21bc9-95b2-4e06-86be-c0f34888333f",
+ "name": "pulumi-typescript",
+ "namespace": "@dirien/claude-skills/pulumi-typescript",
+ "author": "dirien",
+ "license": "mit",
+ "repo": "dirien/claude-skills",
+ "source_url": "https://github.com/dirien/claude-skills/tree/main/pulumi-typescript",
+ "raw_url": "https://raw.githubusercontent.com/dirien/claude-skills/main/pulumi-typescript/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "implement",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

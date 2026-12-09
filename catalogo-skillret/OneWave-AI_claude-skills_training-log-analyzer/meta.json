@@ -1,0 +1,15 @@
+{
+ "id": "15dacca9-f43e-4332-8612-fbf863f99ccb",
+ "name": "training-log-analyzer",
+ "namespace": "@OneWave-AI/claude-skills/training-log-analyzer",
+ "author": "OneWave-AI",
+ "license": "mit",
+ "repo": "OneWave-AI/claude-skills",
+ "source_url": "https://github.com/OneWave-AI/claude-skills/tree/main/training-log-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/OneWave-AI/claude-skills/main/training-log-analyzer/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "acf5f444-98f9-4562-ab59-15f2ca953d34",
+ "name": "runner",
+ "namespace": "@rtkelly13/blog/runner",
+ "author": "rtkelly13",
+ "license": "mit",
+ "repo": "rtkelly13/blog",
+ "source_url": "https://github.com/rtkelly13/blog/tree/main/.gemini/skills/runner",
+ "raw_url": "https://raw.githubusercontent.com/rtkelly13/blog/main/.gemini/skills/runner/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "0fff91b4-4d70-46a4-b1ee-fd0c3b93a932",
+ "name": "remind-me",
+ "namespace": "@clawdbot/skills/remind-me",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/julianengel/remind-me",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/julianengel/remind-me/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

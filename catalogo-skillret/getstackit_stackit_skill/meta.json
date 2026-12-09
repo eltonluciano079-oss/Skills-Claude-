@@ -1,0 +1,15 @@
+{
+ "id": "05acf4d5-32ea-4cb7-b516-73ead1cc4ebb",
+ "name": "stackit",
+ "namespace": "@getstackit/stackit/skill",
+ "author": "getstackit",
+ "license": "mit",
+ "repo": "getstackit/stackit",
+ "source_url": "https://github.com/getstackit/stackit/tree/main/internal/cli/integrations/agents/templates/skill",
+ "raw_url": "https://raw.githubusercontent.com/getstackit/stackit/main/internal/cli/integrations/agents/templates/skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "orchestrate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

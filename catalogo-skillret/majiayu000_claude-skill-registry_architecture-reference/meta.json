@@ -1,0 +1,15 @@
+{
+ "id": "ebfad263-2202-477b-b2c0-bef33e4a0b74",
+ "name": "architecture-reference",
+ "namespace": "@majiayu000/claude-skill-registry/architecture-reference",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/architecture-reference",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/architecture-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

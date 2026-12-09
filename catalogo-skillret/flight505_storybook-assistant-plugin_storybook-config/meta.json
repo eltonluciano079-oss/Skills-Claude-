@@ -1,0 +1,15 @@
+{
+ "id": "bb618b77-885c-44bb-9a4c-d49be90bd04c",
+ "name": "storybook-config",
+ "namespace": "@flight505/storybook-assistant-plugin/storybook-config",
+ "author": "flight505",
+ "license": "mit",
+ "repo": "flight505/storybook-assistant-plugin",
+ "source_url": "https://github.com/flight505/storybook-assistant-plugin/tree/main/skills/storybook-config",
+ "raw_url": "https://raw.githubusercontent.com/flight505/storybook-assistant-plugin/main/skills/storybook-config/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

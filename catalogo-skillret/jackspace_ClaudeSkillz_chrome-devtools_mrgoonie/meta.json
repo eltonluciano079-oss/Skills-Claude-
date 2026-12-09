@@ -1,0 +1,15 @@
+{
+ "id": "8c36709f-9037-4cfe-b029-164f669e958d",
+ "name": "chrome-devtools",
+ "namespace": "@jackspace/ClaudeSkillz/chrome-devtools_mrgoonie",
+ "author": "jackspace",
+ "license": "mit",
+ "repo": "jackspace/ClaudeSkillz",
+ "source_url": "https://github.com/jackspace/ClaudeSkillz/tree/master/skills/chrome-devtools_mrgoonie",
+ "raw_url": "https://raw.githubusercontent.com/jackspace/ClaudeSkillz/master/skills/chrome-devtools_mrgoonie/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

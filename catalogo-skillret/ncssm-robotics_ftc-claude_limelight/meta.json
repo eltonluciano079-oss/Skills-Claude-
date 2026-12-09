@@ -1,0 +1,15 @@
+{
+ "id": "94b2d7fd-c697-4e16-8849-311f68755cb9",
+ "name": "limelight",
+ "namespace": "@ncssm-robotics/ftc-claude/limelight",
+ "author": "ncssm-robotics",
+ "license": "mit",
+ "repo": "ncssm-robotics/ftc-claude",
+ "source_url": "https://github.com/ncssm-robotics/ftc-claude/tree/develop/plugins/limelight/skills/limelight",
+ "raw_url": "https://raw.githubusercontent.com/ncssm-robotics/ftc-claude/develop/plugins/limelight/skills/limelight/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

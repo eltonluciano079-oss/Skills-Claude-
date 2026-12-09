@@ -1,0 +1,15 @@
+{
+ "id": "922c5c6a-6228-4d18-8f03-b7898530bfbe",
+ "name": "fiftyone-issue-triage",
+ "namespace": "@voxel51/fiftyone-skills/fiftyone-issue-triage",
+ "author": "voxel51",
+ "license": "apache-2.0",
+ "repo": "voxel51/fiftyone-skills",
+ "source_url": "https://github.com/voxel51/fiftyone-skills/tree/main/skills/fiftyone-issue-triage",
+ "raw_url": "https://raw.githubusercontent.com/voxel51/fiftyone-skills/main/skills/fiftyone-issue-triage/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

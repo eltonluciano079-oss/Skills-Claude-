@@ -1,0 +1,15 @@
+{
+ "id": "43eaa9c6-d6e3-42d2-8429-2e4c5b9d386d",
+ "name": "agentic-development",
+ "namespace": "@alinaqi/claude-bootstrap/agentic-development",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/agentic-development",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/agentic-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

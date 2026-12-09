@@ -1,0 +1,15 @@
+{
+ "id": "0bb23ba1-e767-4447-b18a-a3f3ee468e1a",
+ "name": "ruthless-refactorer",
+ "namespace": "@galz10/pickle-rick-extension/ruthless-refactorer",
+ "author": "galz10",
+ "license": "apache-2.0",
+ "repo": "galz10/pickle-rick-extension",
+ "source_url": "https://github.com/galz10/pickle-rick-extension/tree/main/skills/ruthless-refactorer",
+ "raw_url": "https://raw.githubusercontent.com/galz10/pickle-rick-extension/main/skills/ruthless-refactorer/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

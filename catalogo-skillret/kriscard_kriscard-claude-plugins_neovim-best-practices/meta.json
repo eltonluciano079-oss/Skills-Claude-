@@ -1,0 +1,15 @@
+{
+ "id": "e608369a-fa05-40a2-91e1-479d0a8c2df7",
+ "name": "Neovim Best Practices",
+ "namespace": "@kriscard/kriscard-claude-plugins/neovim-best-practices",
+ "author": "kriscard",
+ "license": "mit",
+ "repo": "kriscard/kriscard-claude-plugins",
+ "source_url": "https://github.com/kriscard/kriscard-claude-plugins/tree/main/plugins/neovim-advisor/skills/neovim-best-practices",
+ "raw_url": "https://raw.githubusercontent.com/kriscard/kriscard-claude-plugins/main/plugins/neovim-advisor/skills/neovim-best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "developer_tools"
+}

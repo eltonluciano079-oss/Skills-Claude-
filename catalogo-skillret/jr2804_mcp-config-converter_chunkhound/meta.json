@@ -1,0 +1,15 @@
+{
+ "id": "2cbc501e-6be6-4c7d-8861-93a739b03e6f",
+ "name": "chunkhound",
+ "namespace": "@jr2804/mcp-config-converter/chunkhound",
+ "author": "jr2804",
+ "license": "mit",
+ "repo": "jr2804/mcp-config-converter",
+ "source_url": "https://github.com/jr2804/mcp-config-converter/tree/main/.claude/skills/tool_usage/chunkhound",
+ "raw_url": "https://raw.githubusercontent.com/jr2804/mcp-config-converter/main/.claude/skills/tool_usage/chunkhound/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

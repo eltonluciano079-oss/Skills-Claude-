@@ -1,0 +1,15 @@
+{
+ "id": "6912d560-6377-401c-b3d2-24af7acbacbc",
+ "name": "process-sessions",
+ "namespace": "@majiayu000/claude-skill-registry/process-sessions",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/process-sessions",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/process-sessions/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

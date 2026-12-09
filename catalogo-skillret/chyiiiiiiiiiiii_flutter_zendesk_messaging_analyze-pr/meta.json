@@ -1,0 +1,15 @@
+{
+ "id": "187259d8-0af2-44a7-bfe3-95be0cde2cfc",
+ "name": "analyze-pr",
+ "namespace": "@chyiiiiiiiiiiii/flutter_zendesk_messaging/analyze-pr",
+ "author": "chyiiiiiiiiiiii",
+ "license": "apache-2.0",
+ "repo": "chyiiiiiiiiiiii/flutter_zendesk_messaging",
+ "source_url": "https://github.com/chyiiiiiiiiiiii/flutter_zendesk_messaging/tree/master/.claude/skills/analyze-pr",
+ "raw_url": "https://raw.githubusercontent.com/chyiiiiiiiiiiii/flutter_zendesk_messaging/master/.claude/skills/analyze-pr/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "mobile"
+}

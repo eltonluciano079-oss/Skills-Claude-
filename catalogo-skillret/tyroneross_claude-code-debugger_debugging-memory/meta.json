@@ -1,0 +1,15 @@
+{
+ "id": "2931431d-b428-48bb-9125-9e5af8822faa",
+ "name": "debugging-memory",
+ "namespace": "@tyroneross/claude-code-debugger/debugging-memory",
+ "author": "tyroneross",
+ "license": "mit",
+ "repo": "tyroneross/claude-code-debugger",
+ "source_url": "https://github.com/tyroneross/claude-code-debugger/tree/main/skills/debugging-memory",
+ "raw_url": "https://raw.githubusercontent.com/tyroneross/claude-code-debugger/main/skills/debugging-memory/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

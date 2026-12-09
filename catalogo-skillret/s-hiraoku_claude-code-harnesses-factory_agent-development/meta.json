@@ -1,0 +1,15 @@
+{
+ "id": "b5411347-57ee-4f06-a8d1-f4d77a75d712",
+ "name": "agent-development",
+ "namespace": "@s-hiraoku/claude-code-harnesses-factory/agent-development",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/claude-code-harnesses-factory",
+ "source_url": "https://github.com/s-hiraoku/claude-code-harnesses-factory/tree/main/.claude/skills/agent-development",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/claude-code-harnesses-factory/main/.claude/skills/agent-development/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

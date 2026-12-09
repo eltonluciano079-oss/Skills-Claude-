@@ -1,0 +1,15 @@
+{
+ "id": "91ef61c3-933e-409f-b5aa-f135b31c6df4",
+ "name": "weights-and-biases",
+ "namespace": "@zechenzhangAGI/AI-research-SKILLs/weights-and-biases",
+ "author": "zechenzhangAGI",
+ "license": "mit",
+ "repo": "zechenzhangAGI/AI-research-SKILLs",
+ "source_url": "https://github.com/zechenzhangAGI/AI-research-SKILLs/tree/main/13-mlops/weights-and-biases",
+ "raw_url": "https://raw.githubusercontent.com/zechenzhangAGI/AI-research-SKILLs/main/13-mlops/weights-and-biases/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "configure",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "96007245-c436-4e06-8a99-f7b94d4bb978",
+ "name": "connect-go-reference",
+ "namespace": "@washanhanzi/connectrpc-axum/connect-go-reference",
+ "author": "washanhanzi",
+ "license": "mit",
+ "repo": "washanhanzi/connectrpc-axum",
+ "source_url": "https://github.com/washanhanzi/connectrpc-axum/tree/main/.claude/skills/connect-go-reference",
+ "raw_url": "https://raw.githubusercontent.com/washanhanzi/connectrpc-axum/main/.claude/skills/connect-go-reference/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

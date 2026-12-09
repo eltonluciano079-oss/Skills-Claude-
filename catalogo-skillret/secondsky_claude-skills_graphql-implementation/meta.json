@@ -1,0 +1,15 @@
+{
+ "id": "3d026e90-a9a1-4405-a719-f31d33726a57",
+ "name": "graphql-implementation",
+ "namespace": "@secondsky/claude-skills/graphql-implementation",
+ "author": "secondsky",
+ "license": "mit",
+ "repo": "secondsky/claude-skills",
+ "source_url": "https://github.com/secondsky/claude-skills/tree/main/plugins/graphql-implementation/skills/graphql-implementation",
+ "raw_url": "https://raw.githubusercontent.com/secondsky/claude-skills/main/plugins/graphql-implementation/skills/graphql-implementation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

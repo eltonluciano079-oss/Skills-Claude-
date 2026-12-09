@@ -1,0 +1,15 @@
+{
+ "id": "e8182334-b15e-4c2e-a97f-958538dc5426",
+ "name": "commit-message-generator",
+ "namespace": "@armanzeroeight/fastagent-plugins/commit-message-generator",
+ "author": "armanzeroeight",
+ "license": "mit",
+ "repo": "armanzeroeight/fastagent-plugins",
+ "source_url": "https://github.com/armanzeroeight/fastagent-plugins/tree/main/plugins/git-workflow-toolkit/skills/commit-message-generator",
+ "raw_url": "https://raw.githubusercontent.com/armanzeroeight/fastagent-plugins/main/plugins/git-workflow-toolkit/skills/commit-message-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

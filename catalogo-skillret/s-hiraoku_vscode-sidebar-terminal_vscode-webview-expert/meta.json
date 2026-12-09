@@ -1,0 +1,15 @@
+{
+ "id": "62d40910-6f2e-4f10-a671-e7d9739f1162",
+ "name": "vscode-webview-expert",
+ "namespace": "@s-hiraoku/vscode-sidebar-terminal/vscode-webview-expert",
+ "author": "s-hiraoku",
+ "license": "mit",
+ "repo": "s-hiraoku/vscode-sidebar-terminal",
+ "source_url": "https://github.com/s-hiraoku/vscode-sidebar-terminal/tree/main/.claude/skills/vscode-webview-expert",
+ "raw_url": "https://raw.githubusercontent.com/s-hiraoku/vscode-sidebar-terminal/main/.claude/skills/vscode-webview-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "developer_tools"
+}

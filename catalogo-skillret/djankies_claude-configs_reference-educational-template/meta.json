@@ -1,0 +1,15 @@
+{
+ "id": "dcda0bb5-a9d4-4b2d-8c46-0f231d82b4a7",
+ "name": "reference-educational-template",
+ "namespace": "@djankies/claude-configs/reference-educational-template",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/plugin-template/skills/reference-educational-template",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/plugin-template/skills/reference-educational-template/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e65df08e-4b34-4279-8695-7c42f00dc07f",
+ "name": "scholarag",
+ "namespace": "@HosungYou/ScholaRAG-helper/scholarag",
+ "author": "HosungYou",
+ "license": "mit",
+ "repo": "HosungYou/ScholaRAG-helper",
+ "source_url": "https://github.com/HosungYou/ScholaRAG-helper/tree/main/.claude/skills/scholarag",
+ "raw_url": "https://raw.githubusercontent.com/HosungYou/ScholaRAG-helper/main/.claude/skills/scholarag/SKILL.md",
+ "major": "Data & ML",
+ "sub": "ML Development",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

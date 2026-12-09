@@ -1,0 +1,15 @@
+{
+ "id": "20528f8a-ba93-4c76-9723-a1a9bd178ae9",
+ "name": "i18n-localization",
+ "namespace": "@travisjneuman/.claude/i18n-localization",
+ "author": "travisjneuman",
+ "license": "mit",
+ "repo": "travisjneuman/.claude",
+ "source_url": "https://github.com/travisjneuman/.claude/tree/master/skills/i18n-localization",
+ "raw_url": "https://raw.githubusercontent.com/travisjneuman/.claude/master/skills/i18n-localization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

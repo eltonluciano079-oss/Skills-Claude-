@@ -1,0 +1,15 @@
+{
+ "id": "43c5895e-10d1-48b9-bef9-739dda62b530",
+ "name": "seo-cannibalization-detector",
+ "namespace": "@rmyndharis/antigravity-skills/seo-cannibalization-detector",
+ "author": "rmyndharis",
+ "license": "mit",
+ "repo": "rmyndharis/antigravity-skills",
+ "source_url": "https://github.com/rmyndharis/antigravity-skills/tree/main/skills/seo-cannibalization-detector",
+ "raw_url": "https://raw.githubusercontent.com/rmyndharis/antigravity-skills/main/skills/seo-cannibalization-detector/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "analyze",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

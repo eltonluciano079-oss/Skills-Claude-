@@ -1,0 +1,15 @@
+{
+ "id": "120e114d-3ed4-4074-b37e-d3a758a7eb4d",
+ "name": "codex-review",
+ "namespace": "@alinaqi/claude-bootstrap/codex-review",
+ "author": "alinaqi",
+ "license": "mit",
+ "repo": "alinaqi/claude-bootstrap",
+ "source_url": "https://github.com/alinaqi/claude-bootstrap/tree/main/skills/codex-review",
+ "raw_url": "https://raw.githubusercontent.com/alinaqi/claude-bootstrap/main/skills/codex-review/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b10c2432-2b5e-4d04-b9f0-513f460f3900",
+ "name": "Searching AEM Documentation",
+ "namespace": "@adobe/helix-website/docs-search",
+ "author": "adobe",
+ "license": "apache-2.0",
+ "repo": "adobe/helix-website",
+ "source_url": "https://github.com/adobe/helix-website/tree/main/.claude/skills/docs-search",
+ "raw_url": "https://raw.githubusercontent.com/adobe/helix-website/main/.claude/skills/docs-search/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "web_frontend"
+}

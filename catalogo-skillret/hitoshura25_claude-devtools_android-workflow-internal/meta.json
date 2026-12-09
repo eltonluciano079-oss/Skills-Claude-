@@ -1,0 +1,15 @@
+{
+ "id": "6b4dffc8-028e-4f94-9271-a61a68f9e942",
+ "name": "android-workflow-internal",
+ "namespace": "@hitoshura25/claude-devtools/android-workflow-internal",
+ "author": "hitoshura25",
+ "license": "apache-2.0",
+ "repo": "hitoshura25/claude-devtools",
+ "source_url": "https://github.com/hitoshura25/claude-devtools/tree/main/skills/android-workflow-internal",
+ "raw_url": "https://raw.githubusercontent.com/hitoshura25/claude-devtools/main/skills/android-workflow-internal/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "deploy",
+ "primary_object": "pipeline",
+ "domain": "mobile"
+}

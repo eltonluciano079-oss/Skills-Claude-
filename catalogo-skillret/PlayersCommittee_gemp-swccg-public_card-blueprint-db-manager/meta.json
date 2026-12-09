@@ -1,0 +1,15 @@
+{
+ "id": "9a6f0e36-a55e-48e2-a71d-58978c2c2f24",
+ "name": "card-blueprint-db-manager",
+ "namespace": "@PlayersCommittee/gemp-swccg-public/card-blueprint-db-manager",
+ "author": "PlayersCommittee",
+ "license": "mit",
+ "repo": "PlayersCommittee/gemp-swccg-public",
+ "source_url": "https://github.com/PlayersCommittee/gemp-swccg-public/tree/master/.claude/skills/card-blueprint-db-manager",
+ "raw_url": "https://raw.githubusercontent.com/PlayersCommittee/gemp-swccg-public/master/.claude/skills/card-blueprint-db-manager/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "search",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

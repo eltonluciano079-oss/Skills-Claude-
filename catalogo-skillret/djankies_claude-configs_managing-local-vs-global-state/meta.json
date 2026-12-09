@@ -1,0 +1,15 @@
+{
+ "id": "6176e1be-3631-4189-ac77-3ba20cfbc90a",
+ "name": "managing-local-vs-global-state",
+ "namespace": "@djankies/claude-configs/managing-local-vs-global-state",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/react-19/skills/managing-local-vs-global-state",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/react-19/skills/managing-local-vs-global-state/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

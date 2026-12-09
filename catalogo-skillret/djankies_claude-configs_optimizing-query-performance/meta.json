@@ -1,0 +1,15 @@
+{
+ "id": "55e37688-e885-4629-95a0-d818ae77e613",
+ "name": "optimizing-query-performance",
+ "namespace": "@djankies/claude-configs/optimizing-query-performance",
+ "author": "djankies",
+ "license": "mit",
+ "repo": "djankies/claude-configs",
+ "source_url": "https://github.com/djankies/claude-configs/tree/main/prisma-6/skills/optimizing-query-performance",
+ "raw_url": "https://raw.githubusercontent.com/djankies/claude-configs/main/prisma-6/skills/optimizing-query-performance/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "database",
+ "domain": "database"
+}

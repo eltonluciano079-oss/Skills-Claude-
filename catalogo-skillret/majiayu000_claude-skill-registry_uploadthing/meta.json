@@ -1,0 +1,15 @@
+{
+ "id": "8b12a1d9-16cd-4703-82dc-5444a04c8da0",
+ "name": "uploadthing",
+ "namespace": "@majiayu000/claude-skill-registry/uploadthing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/design/uploadthing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/design/uploadthing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "web_frontend"
+}

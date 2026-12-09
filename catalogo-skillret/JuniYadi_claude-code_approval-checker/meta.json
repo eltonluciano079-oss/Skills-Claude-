@@ -1,0 +1,15 @@
+{
+ "id": "f21b5fea-a59b-40d8-aeab-139c1204d5c3",
+ "name": "approval-checker",
+ "namespace": "@JuniYadi/claude-code/approval-checker",
+ "author": "JuniYadi",
+ "license": "mit",
+ "repo": "JuniYadi/claude-code",
+ "source_url": "https://github.com/JuniYadi/claude-code/tree/main/issue-reviews/skills/approval-checker",
+ "raw_url": "https://raw.githubusercontent.com/JuniYadi/claude-code/main/issue-reviews/skills/approval-checker/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

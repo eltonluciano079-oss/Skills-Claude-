@@ -1,0 +1,15 @@
+{
+ "id": "7bd2a7ab-0636-4731-b5c5-5d1b6e2750f7",
+ "name": "lang-clojure-dev",
+ "namespace": "@majiayu000/claude-skill-registry/lang-clojure-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lang-clojure-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lang-clojure-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

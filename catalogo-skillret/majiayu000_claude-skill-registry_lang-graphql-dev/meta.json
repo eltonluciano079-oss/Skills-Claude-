@@ -1,0 +1,15 @@
+{
+ "id": "351996ee-37d0-41dd-884d-022c27be5fb8",
+ "name": "lang-graphql-dev",
+ "namespace": "@majiayu000/claude-skill-registry/lang-graphql-dev",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/lang-graphql-dev",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/lang-graphql-dev/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

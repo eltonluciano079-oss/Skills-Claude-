@@ -1,0 +1,15 @@
+{
+ "id": "4e234111-8971-4d50-bb4d-92f3c2d3c022",
+ "name": "ralph2ralph",
+ "namespace": "@eqtylab/real-a2a/ralph2ralph",
+ "author": "eqtylab",
+ "license": "mit",
+ "repo": "eqtylab/real-a2a",
+ "source_url": "https://github.com/eqtylab/real-a2a/tree/main/.opencode/skill/ralph2ralph",
+ "raw_url": "https://raw.githubusercontent.com/eqtylab/real-a2a/main/.opencode/skill/ralph2ralph/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

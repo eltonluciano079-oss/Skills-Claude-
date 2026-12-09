@@ -1,0 +1,15 @@
+{
+ "id": "2ed676f1-6788-417c-8e59-da1191c11b27",
+ "name": "copilot-delegate",
+ "namespace": "@Shakes-tzd/contextune/copilot-delegate",
+ "author": "Shakes-tzd",
+ "license": "mit",
+ "repo": "Shakes-tzd/contextune",
+ "source_url": "https://github.com/Shakes-tzd/contextune/tree/master/copilot-delegate",
+ "raw_url": "https://raw.githubusercontent.com/Shakes-tzd/contextune/master/copilot-delegate/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "devops_infra"
+}

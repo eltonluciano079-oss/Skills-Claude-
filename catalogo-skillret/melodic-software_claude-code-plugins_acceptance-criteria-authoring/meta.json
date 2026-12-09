@@ -1,0 +1,15 @@
+{
+ "id": "4b69c2a8-4bf6-4f87-9e87-86d7ab647747",
+ "name": "acceptance-criteria-authoring",
+ "namespace": "@melodic-software/claude-code-plugins/acceptance-criteria-authoring",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/test-strategy/skills/acceptance-criteria-authoring",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/test-strategy/skills/acceptance-criteria-authoring/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "testing_qa"
+}

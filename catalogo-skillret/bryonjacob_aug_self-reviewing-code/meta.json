@@ -1,0 +1,15 @@
+{
+ "id": "fef14c44-e962-4c1c-b9ae-cc4556cac310",
+ "name": "self-reviewing-code",
+ "namespace": "@bryonjacob/aug/self-reviewing-code",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-dev/skills/self-reviewing-code",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-dev/skills/self-reviewing-code/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

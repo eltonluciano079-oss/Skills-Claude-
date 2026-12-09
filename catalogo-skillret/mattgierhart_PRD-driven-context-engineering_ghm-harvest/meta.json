@@ -1,0 +1,15 @@
+{
+ "id": "ebd2f6d3-8927-458f-9575-391c42eac6e1",
+ "name": "ghm-harvest",
+ "namespace": "@mattgierhart/PRD-driven-context-engineering/ghm-harvest",
+ "author": "mattgierhart",
+ "license": "mit",
+ "repo": "mattgierhart/PRD-driven-context-engineering",
+ "source_url": "https://github.com/mattgierhart/PRD-driven-context-engineering/tree/main/.claude/skills/ghm-harvest",
+ "raw_url": "https://raw.githubusercontent.com/mattgierhart/PRD-driven-context-engineering/main/.claude/skills/ghm-harvest/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2f16bb2e-dc86-4eb8-b46d-4d4c66b265d0",
+ "name": "resolve",
+ "namespace": "@Mburdo/knowledge_and_vibes/resolve",
+ "author": "Mburdo",
+ "license": "mit",
+ "repo": "Mburdo/knowledge_and_vibes",
+ "source_url": "https://github.com/Mburdo/knowledge_and_vibes/tree/master/.claude/skills/resolve",
+ "raw_url": "https://raw.githubusercontent.com/Mburdo/knowledge_and_vibes/master/.claude/skills/resolve/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

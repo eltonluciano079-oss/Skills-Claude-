@@ -1,0 +1,15 @@
+{
+ "id": "bb71bfbf-1226-4cf4-809d-9db9f73eb734",
+ "name": "angularjs-unit-testing",
+ "namespace": "@greedychipmunk/agent-skills/skill.md",
+ "author": "greedychipmunk",
+ "license": "mit",
+ "repo": "greedychipmunk/agent-skills",
+ "source_url": "https://github.com/greedychipmunk/agent-skills/tree/main/angularjs-unit-test/skill.md",
+ "raw_url": "https://raw.githubusercontent.com/greedychipmunk/agent-skills/main/angularjs-unit-test/skill.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

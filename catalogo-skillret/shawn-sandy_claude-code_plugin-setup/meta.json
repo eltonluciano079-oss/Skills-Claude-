@@ -1,0 +1,15 @@
+{
+ "id": "ea151299-6900-4608-b3cb-9111d6aef81e",
+ "name": "plugin-setup",
+ "namespace": "@shawn-sandy/claude-code/plugin-setup",
+ "author": "shawn-sandy",
+ "license": "mit",
+ "repo": "shawn-sandy/claude-code",
+ "source_url": "https://github.com/shawn-sandy/claude-code/tree/main/plugins/plugin-dev/skills/plugin-setup",
+ "raw_url": "https://raw.githubusercontent.com/shawn-sandy/claude-code/main/plugins/plugin-dev/skills/plugin-setup/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

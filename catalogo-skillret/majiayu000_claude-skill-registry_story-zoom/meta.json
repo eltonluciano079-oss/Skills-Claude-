@@ -1,0 +1,15 @@
+{
+ "id": "c4a643ed-a0b8-4fe4-89b2-c01fb2cb7e3f",
+ "name": "story-zoom",
+ "namespace": "@majiayu000/claude-skill-registry/story-zoom",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/story-zoom",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/story-zoom/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

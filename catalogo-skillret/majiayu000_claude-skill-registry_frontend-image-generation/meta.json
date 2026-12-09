@@ -1,0 +1,15 @@
+{
+ "id": "78cca1a9-0c8f-4d17-8e98-fa47153aeaa4",
+ "name": "frontend-image-generation",
+ "namespace": "@majiayu000/claude-skill-registry/frontend-image-generation",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/frontend-image-generation",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/frontend-image-generation/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

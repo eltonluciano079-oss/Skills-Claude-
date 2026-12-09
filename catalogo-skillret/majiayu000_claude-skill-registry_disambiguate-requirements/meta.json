@@ -1,0 +1,15 @@
+{
+ "id": "80310c61-4bf4-4386-b693-74d0e39c4f61",
+ "name": "disambiguate-requirements",
+ "namespace": "@majiayu000/claude-skill-registry/disambiguate-requirements",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/disambiguate-requirements",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/disambiguate-requirements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "documentation",
+ "domain": "ai_agents"
+}

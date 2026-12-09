@@ -1,0 +1,15 @@
+{
+ "id": "472fe6e5-0109-4228-b416-2e2214d0108a",
+ "name": "ghe-report",
+ "namespace": "@Emasoft/ghe-marketplace/ghe-report",
+ "author": "Emasoft",
+ "license": "mit",
+ "repo": "Emasoft/ghe-marketplace",
+ "source_url": "https://github.com/Emasoft/ghe-marketplace/tree/main/plugins/ghe/skills/ghe-report",
+ "raw_url": "https://raw.githubusercontent.com/Emasoft/ghe-marketplace/main/plugins/ghe/skills/ghe-report/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "data",
+ "domain": "developer_tools"
+}

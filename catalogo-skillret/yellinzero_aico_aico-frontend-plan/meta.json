@@ -1,0 +1,15 @@
+{
+ "id": "185bdd62-cf41-474b-8daf-2c070c0e5c83",
+ "name": "aico-frontend-plan",
+ "namespace": "@yellinzero/aico/aico-frontend-plan",
+ "author": "yellinzero",
+ "license": "apache-2.0",
+ "repo": "yellinzero/aico",
+ "source_url": "https://github.com/yellinzero/aico/tree/main/.claude/skills/aico-frontend-plan",
+ "raw_url": "https://raw.githubusercontent.com/yellinzero/aico/main/.claude/skills/aico-frontend-plan/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

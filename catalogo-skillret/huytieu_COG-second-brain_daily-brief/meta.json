@@ -1,0 +1,15 @@
+{
+ "id": "0d81d732-36ae-4c0d-8eeb-d341f7c68761",
+ "name": "daily-brief",
+ "namespace": "@huytieu/COG-second-brain/daily-brief",
+ "author": "huytieu",
+ "license": "mit",
+ "repo": "huytieu/COG-second-brain",
+ "source_url": "https://github.com/huytieu/COG-second-brain/tree/main/.claude/skills/daily-brief",
+ "raw_url": "https://raw.githubusercontent.com/huytieu/COG-second-brain/main/.claude/skills/daily-brief/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "General Search",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

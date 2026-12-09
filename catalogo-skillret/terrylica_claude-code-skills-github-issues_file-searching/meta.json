@@ -1,0 +1,15 @@
+{
+ "id": "5340851a-3bef-4ecb-b58a-f381c8943752",
+ "name": "file-searching",
+ "namespace": "@terrylica/claude-code-skills-github-issues/file-searching",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/claude-code-skills-github-issues",
+ "source_url": "https://github.com/terrylica/claude-code-skills-github-issues/tree/main/skills/github-issues/file-searching",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/claude-code-skills-github-issues/main/skills/github-issues/file-searching/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

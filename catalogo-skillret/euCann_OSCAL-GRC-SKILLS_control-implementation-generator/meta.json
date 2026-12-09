@@ -1,0 +1,15 @@
+{
+ "id": "e9338ca6-1fe1-4361-89b7-334fa413c641",
+ "name": "control-implementation-generator",
+ "namespace": "@euCann/OSCAL-GRC-SKILLS/control-implementation-generator",
+ "author": "euCann",
+ "license": "mit",
+ "repo": "euCann/OSCAL-GRC-SKILLS",
+ "source_url": "https://github.com/euCann/OSCAL-GRC-SKILLS/tree/main/skills/control-implementation-generator",
+ "raw_url": "https://raw.githubusercontent.com/euCann/OSCAL-GRC-SKILLS/main/skills/control-implementation-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "security"
+}

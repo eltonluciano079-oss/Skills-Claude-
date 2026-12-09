@@ -1,0 +1,15 @@
+{
+ "id": "c0b0424a-9563-4d09-bec3-91848ddadd55",
+ "name": "ihara-zeta",
+ "namespace": "@plurigrid/asi/ihara-zeta",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/ihara-zeta",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/ihara-zeta/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

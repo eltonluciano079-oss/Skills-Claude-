@@ -1,0 +1,15 @@
+{
+ "id": "030f7d3e-3b17-41d6-a509-0fc631447d03",
+ "name": "agentic-jumpstart-architecture",
+ "namespace": "@bearbinary/Jarvy/agentic-jumpstart-architecture",
+ "author": "bearbinary",
+ "license": "mit",
+ "repo": "bearbinary/Jarvy",
+ "source_url": "https://github.com/bearbinary/Jarvy/tree/main/.claude/skills/agentic-jumpstart-architecture",
+ "raw_url": "https://raw.githubusercontent.com/bearbinary/Jarvy/main/.claude/skills/agentic-jumpstart-architecture/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

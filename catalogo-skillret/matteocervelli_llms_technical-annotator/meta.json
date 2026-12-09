@@ -1,0 +1,15 @@
+{
+ "id": "0984e04b-9f13-4282-b375-b62ef2589fa5",
+ "name": "technical-annotator",
+ "namespace": "@matteocervelli/llms/technical-annotator",
+ "author": "matteocervelli",
+ "license": "mit",
+ "repo": "matteocervelli/llms",
+ "source_url": "https://github.com/matteocervelli/llms/tree/main/user-story-system/.claude/skills/technical-annotator",
+ "raw_url": "https://raw.githubusercontent.com/matteocervelli/llms/main/user-story-system/.claude/skills/technical-annotator/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "product_design"
+}

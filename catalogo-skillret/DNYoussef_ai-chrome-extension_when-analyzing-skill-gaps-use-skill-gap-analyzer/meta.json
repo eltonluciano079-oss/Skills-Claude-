@@ -1,0 +1,15 @@
+{
+ "id": "fae9d1ce-4b28-45be-9e6e-7010fc0f0cc9",
+ "name": "when-analyzing-skill-gaps-use-skill-gap-analyzer",
+ "namespace": "@DNYoussef/ai-chrome-extension/when-analyzing-skill-gaps-use-skill-gap-analyzer",
+ "author": "DNYoussef",
+ "license": "mit",
+ "repo": "DNYoussef/ai-chrome-extension",
+ "source_url": "https://github.com/DNYoussef/ai-chrome-extension/tree/main/.claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer",
+ "raw_url": "https://raw.githubusercontent.com/DNYoussef/ai-chrome-extension/main/.claude/skills/meta-tools/when-analyzing-skill-gaps-use-skill-gap-analyzer/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

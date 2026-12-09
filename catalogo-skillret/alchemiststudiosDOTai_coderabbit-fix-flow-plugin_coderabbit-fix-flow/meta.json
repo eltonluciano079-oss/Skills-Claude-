@@ -1,0 +1,15 @@
+{
+ "id": "8ee0d480-7ecf-4c60-8454-ef657d52ea0e",
+ "name": "coderabbit-fix-flow",
+ "namespace": "@alchemiststudiosDOTai/coderabbit-fix-flow-plugin/coderabbit-fix-flow",
+ "author": "alchemiststudiosDOTai",
+ "license": "mit",
+ "repo": "alchemiststudiosDOTai/coderabbit-fix-flow-plugin",
+ "source_url": "https://github.com/alchemiststudiosDOTai/coderabbit-fix-flow-plugin/tree/master/skills/coderabbit-fix-flow",
+ "raw_url": "https://raw.githubusercontent.com/alchemiststudiosDOTai/coderabbit-fix-flow-plugin/master/skills/coderabbit-fix-flow/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

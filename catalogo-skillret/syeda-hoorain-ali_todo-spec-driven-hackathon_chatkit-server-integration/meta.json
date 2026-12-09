@@ -1,0 +1,15 @@
+{
+ "id": "1990c951-2d21-4032-ba46-02e33961178f",
+ "name": "chatkit-server-integration",
+ "namespace": "@syeda-hoorain-ali/todo-spec-driven-hackathon/chatkit-server-integration",
+ "author": "syeda-hoorain-ali",
+ "license": "mit",
+ "repo": "syeda-hoorain-ali/todo-spec-driven-hackathon",
+ "source_url": "https://github.com/syeda-hoorain-ali/todo-spec-driven-hackathon/tree/main/.claude/skills/chatkit-server-integration",
+ "raw_url": "https://raw.githubusercontent.com/syeda-hoorain-ali/todo-spec-driven-hackathon/main/.claude/skills/chatkit-server-integration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "b607f578-887d-445a-adab-8abb65b67721",
+ "name": "sqlite-data",
+ "namespace": "@johnrogers/claude-swift-engineering/sqlite-data",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/sqlite-data",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/sqlite-data/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "database"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "d7181a7a-c5b2-4935-afec-2cc64882e063",
+ "name": "plan-down",
+ "namespace": "@VCnoC/Claude-Code-Zen-mcp-Skill-Work/plan-down",
+ "author": "VCnoC",
+ "license": "apache-2.0",
+ "repo": "VCnoC/Claude-Code-Zen-mcp-Skill-Work",
+ "source_url": "https://github.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/tree/main/skills/plan-down",
+ "raw_url": "https://raw.githubusercontent.com/VCnoC/Claude-Code-Zen-mcp-Skill-Work/main/skills/plan-down/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

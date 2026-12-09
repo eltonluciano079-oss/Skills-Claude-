@@ -1,0 +1,15 @@
+{
+ "id": "34d7a669-b684-4d40-953d-0712e5d44b49",
+ "name": "maic-methodology",
+ "namespace": "@choxos/ITC-agents/maic-methodology",
+ "author": "choxos",
+ "license": "mit",
+ "repo": "choxos/ITC-agents",
+ "source_url": "https://github.com/choxos/ITC-agents/tree/main/plugins/itc-modelling/skills/maic-methodology",
+ "raw_url": "https://raw.githubusercontent.com/choxos/ITC-agents/main/plugins/itc-modelling/skills/maic-methodology/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

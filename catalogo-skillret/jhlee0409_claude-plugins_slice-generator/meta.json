@@ -1,0 +1,15 @@
+{
+ "id": "4df8a380-5b83-45a9-9ff1-ae804090d4b3",
+ "name": "slice-generator",
+ "namespace": "@jhlee0409/claude-plugins/slice-generator",
+ "author": "jhlee0409",
+ "license": "mit",
+ "repo": "jhlee0409/claude-plugins",
+ "source_url": "https://github.com/jhlee0409/claude-plugins/tree/main/plugins/fsd-architect/skills/slice-generator",
+ "raw_url": "https://raw.githubusercontent.com/jhlee0409/claude-plugins/main/plugins/fsd-architect/skills/slice-generator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "generate",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

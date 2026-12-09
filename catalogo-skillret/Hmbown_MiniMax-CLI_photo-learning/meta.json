@@ -1,0 +1,15 @@
+{
+ "id": "3f8f8685-7395-4f4d-aea3-a5d2dbe0b6f5",
+ "name": "photo-learning",
+ "namespace": "@Hmbown/MiniMax-CLI/photo-learning",
+ "author": "Hmbown",
+ "license": "mit",
+ "repo": "Hmbown/MiniMax-CLI",
+ "source_url": "https://github.com/Hmbown/MiniMax-CLI/tree/main/skills/photo-learning",
+ "raw_url": "https://raw.githubusercontent.com/Hmbown/MiniMax-CLI/main/skills/photo-learning/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

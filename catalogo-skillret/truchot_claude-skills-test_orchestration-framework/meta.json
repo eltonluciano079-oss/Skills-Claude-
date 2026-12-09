@@ -1,0 +1,15 @@
+{
+ "id": "d9547cdf-5381-40a3-9a6d-5a70e40ac431",
+ "name": "web-agency",
+ "namespace": "@truchot/claude-skills-test/orchestration-framework",
+ "author": "truchot",
+ "license": "mit",
+ "repo": "truchot/claude-skills-test",
+ "source_url": "https://github.com/truchot/claude-skills-test/tree/main/.web-agency/orchestration-framework",
+ "raw_url": "https://raw.githubusercontent.com/truchot/claude-skills-test/main/.web-agency/orchestration-framework/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "62dd564c-9fc9-4c7e-87fb-602ea83aab64",
+ "name": "voicemonkey",
+ "namespace": "@clawdbot/skills/voicemonkey",
+ "author": "clawdbot",
+ "license": "mit",
+ "repo": "clawdbot/skills",
+ "source_url": "https://github.com/clawdbot/skills/tree/main/skills/jayakumark/voicemonkey",
+ "raw_url": "https://raw.githubusercontent.com/clawdbot/skills/main/skills/jayakumark/voicemonkey/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

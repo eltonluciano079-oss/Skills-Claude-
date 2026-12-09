@@ -1,0 +1,15 @@
+{
+ "id": "3e80412f-0697-4363-b7f8-10197bfa3d1f",
+ "name": "laravel-validation",
+ "namespace": "@leeovery/claude-laravel/laravel-validation",
+ "author": "leeovery",
+ "license": "mit",
+ "repo": "leeovery/claude-laravel",
+ "source_url": "https://github.com/leeovery/claude-laravel/tree/main/skills/laravel-validation",
+ "raw_url": "https://raw.githubusercontent.com/leeovery/claude-laravel/main/skills/laravel-validation/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

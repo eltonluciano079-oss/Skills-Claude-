@@ -1,0 +1,15 @@
+{
+ "id": "4228a734-6d92-450a-9b6e-68c53e49fea7",
+ "name": "axiom-app-discoverability",
+ "namespace": "@CharlesWiltgen/Axiom/axiom-app-discoverability",
+ "author": "CharlesWiltgen",
+ "license": "mit",
+ "repo": "CharlesWiltgen/Axiom",
+ "source_url": "https://github.com/CharlesWiltgen/Axiom/tree/main/.claude-plugin/plugins/axiom/skills/axiom-app-discoverability",
+ "raw_url": "https://raw.githubusercontent.com/CharlesWiltgen/Axiom/main/.claude-plugin/plugins/axiom/skills/axiom-app-discoverability/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

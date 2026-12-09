@@ -1,0 +1,15 @@
+{
+ "id": "a010b1a9-1d9a-4c2f-8342-b01304e02bb8",
+ "name": "api-versioning",
+ "namespace": "@melodic-software/claude-code-plugins/api-versioning",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/systems-design/skills/api-versioning",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/systems-design/skills/api-versioning/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

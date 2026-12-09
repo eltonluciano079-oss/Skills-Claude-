@@ -1,0 +1,15 @@
+{
+ "id": "894d7018-9a2a-459e-b232-fdb303030de1",
+ "name": "opentrons-temperature-module",
+ "namespace": "@jkitchin/skillz/opentrons-temperature-module",
+ "author": "jkitchin",
+ "license": "mit",
+ "repo": "jkitchin/skillz",
+ "source_url": "https://github.com/jkitchin/skillz/tree/main/skills/laboratory/opentrons-temperature-module",
+ "raw_url": "https://raw.githubusercontent.com/jkitchin/skillz/main/skills/laboratory/opentrons-temperature-module/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

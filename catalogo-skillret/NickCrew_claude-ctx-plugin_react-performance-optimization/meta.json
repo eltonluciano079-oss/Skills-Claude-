@@ -1,0 +1,15 @@
+{
+ "id": "89ccddc1-908f-4c79-8333-ed2f83a88e64",
+ "name": "react-performance-optimization",
+ "namespace": "@NickCrew/claude-ctx-plugin/react-performance-optimization",
+ "author": "NickCrew",
+ "license": "mit",
+ "repo": "NickCrew/claude-ctx-plugin",
+ "source_url": "https://github.com/NickCrew/claude-ctx-plugin/tree/main/skills/react-performance-optimization",
+ "raw_url": "https://raw.githubusercontent.com/NickCrew/claude-ctx-plugin/main/skills/react-performance-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "refactor",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

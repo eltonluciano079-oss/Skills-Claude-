@@ -1,0 +1,15 @@
+{
+ "id": "292bc4ab-7496-46d0-9d20-5fb32936dd41",
+ "name": "gh-interactome",
+ "namespace": "@plurigrid/asi/gh-interactome",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/gh-interactome",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/gh-interactome/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "data_ml"
+}

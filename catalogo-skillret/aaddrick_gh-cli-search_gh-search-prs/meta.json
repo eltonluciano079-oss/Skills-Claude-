@@ -1,0 +1,15 @@
+{
+ "id": "92677ae0-2423-4e2c-86e4-95cd8419bd8b",
+ "name": "gh-search-prs",
+ "namespace": "@aaddrick/gh-cli-search/gh-search-prs",
+ "author": "aaddrick",
+ "license": "mit",
+ "repo": "aaddrick/gh-cli-search",
+ "source_url": "https://github.com/aaddrick/gh-cli-search/tree/main/skills/gh-search-prs",
+ "raw_url": "https://raw.githubusercontent.com/aaddrick/gh-cli-search/main/skills/gh-search-prs/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "search",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

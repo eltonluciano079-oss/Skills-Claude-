@@ -1,0 +1,15 @@
+{
+ "id": "e8f38881-2800-4634-98a5-da47f286f152",
+ "name": "visual-explainer",
+ "namespace": "@davistroy/claude-marketplace/visual-explainer",
+ "author": "davistroy",
+ "license": "mit",
+ "repo": "davistroy/claude-marketplace",
+ "source_url": "https://github.com/davistroy/claude-marketplace/tree/main/plugins/personal-plugin/skills/visual-explainer",
+ "raw_url": "https://raw.githubusercontent.com/davistroy/claude-marketplace/main/plugins/personal-plugin/skills/visual-explainer/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Visual & Media",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "ai_agents"
+}

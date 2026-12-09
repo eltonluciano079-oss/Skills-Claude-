@@ -1,0 +1,15 @@
+{
+ "id": "311092d3-4354-48f3-8d66-af8ad1619855",
+ "name": "ai-elements",
+ "namespace": "@nathanonn/claude-skills-ai-elements/ai-elements",
+ "author": "nathanonn",
+ "license": "mit",
+ "repo": "nathanonn/claude-skills-ai-elements",
+ "source_url": "https://github.com/nathanonn/claude-skills-ai-elements/tree/main/.claude/skills/ai-elements",
+ "raw_url": "https://raw.githubusercontent.com/nathanonn/claude-skills-ai-elements/main/.claude/skills/ai-elements/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "ui_component",
+ "domain": "ai_agents"
+}

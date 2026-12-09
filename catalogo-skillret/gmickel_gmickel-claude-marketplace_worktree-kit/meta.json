@@ -1,0 +1,15 @@
+{
+ "id": "afeee55a-cd98-4de6-9a64-a55fb14a7417",
+ "name": "worktree-kit",
+ "namespace": "@gmickel/gmickel-claude-marketplace/worktree-kit",
+ "author": "gmickel",
+ "license": "mit",
+ "repo": "gmickel/gmickel-claude-marketplace",
+ "source_url": "https://github.com/gmickel/gmickel-claude-marketplace/tree/main/plugins/flow/skills/worktree-kit",
+ "raw_url": "https://raw.githubusercontent.com/gmickel/gmickel-claude-marketplace/main/plugins/flow/skills/worktree-kit/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "configure",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "bdd9d34d-497e-48f5-bd55-41c9863dbbab",
+ "name": "issue-writing",
+ "namespace": "@majiayu000/claude-skill-registry/issue-writing",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/issue-writing",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/issue-writing/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "baa692bb-406e-4020-94ea-ee86d10964d4",
+ "name": "codex",
+ "namespace": "@sypsyp97/claude-skill-codex/codex",
+ "author": "sypsyp97",
+ "license": "mit",
+ "repo": "sypsyp97/claude-skill-codex",
+ "source_url": "https://github.com/sypsyp97/claude-skill-codex/tree/main/.claude/skills/codex",
+ "raw_url": "https://raw.githubusercontent.com/sypsyp97/claude-skill-codex/main/.claude/skills/codex/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "refactor",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

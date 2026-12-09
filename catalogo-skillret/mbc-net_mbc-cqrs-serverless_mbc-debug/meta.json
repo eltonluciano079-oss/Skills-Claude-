@@ -1,0 +1,15 @@
+{
+ "id": "6d35c593-efb1-4cb1-b5c4-ef3e461b5f74",
+ "name": "mbc-debug",
+ "namespace": "@mbc-net/mbc-cqrs-serverless/mbc-debug",
+ "author": "mbc-net",
+ "license": "mit",
+ "repo": "mbc-net/mbc-cqrs-serverless",
+ "source_url": "https://github.com/mbc-net/mbc-cqrs-serverless/tree/develop/packages/mcp-server/skills/mbc-debug",
+ "raw_url": "https://raw.githubusercontent.com/mbc-net/mbc-cqrs-serverless/develop/packages/mcp-server/skills/mbc-debug/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

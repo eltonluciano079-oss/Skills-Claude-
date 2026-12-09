@@ -1,0 +1,15 @@
+{
+ "id": "b8ff3c37-632f-490c-9af8-bd181222c6ed",
+ "name": "fix-ocaml-gc",
+ "namespace": "@majiayu000/claude-skill-registry/fix-ocaml-gc",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/development/fix-ocaml-gc",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/development/fix-ocaml-gc/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

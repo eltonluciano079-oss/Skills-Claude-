@@ -1,0 +1,15 @@
+{
+ "id": "7d98d144-7a98-477b-95a6-e667a6b3629d",
+ "name": "RSpec Testing",
+ "namespace": "@hoblin/claude-ruby-marketplace/rspec",
+ "author": "hoblin",
+ "license": "mit",
+ "repo": "hoblin/claude-ruby-marketplace",
+ "source_url": "https://github.com/hoblin/claude-ruby-marketplace/tree/main/plugins/rspec/skills/rspec",
+ "raw_url": "https://raw.githubusercontent.com/hoblin/claude-ruby-marketplace/main/plugins/rspec/skills/rspec/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

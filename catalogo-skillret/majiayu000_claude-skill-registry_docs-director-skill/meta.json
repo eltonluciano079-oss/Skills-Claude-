@@ -1,0 +1,15 @@
+{
+ "id": "59650a65-1593-4748-a4c7-eda47d9c60f1",
+ "name": "docs-director-skill",
+ "namespace": "@majiayu000/claude-skill-registry/docs-director-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/documents/docs-director-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/documents/docs-director-skill/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Orchestration",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

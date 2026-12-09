@@ -1,0 +1,15 @@
+{
+ "id": "bf362d79-7e82-487b-af62-84418c62cd04",
+ "name": "typecheck-preservationist",
+ "namespace": "@Gambitnl/Aralia/typecheck-preservationist",
+ "author": "Gambitnl",
+ "license": "mit",
+ "repo": "Gambitnl/Aralia",
+ "source_url": "https://github.com/Gambitnl/Aralia/tree/master/skills/typecheck-preservationist",
+ "raw_url": "https://raw.githubusercontent.com/Gambitnl/Aralia/master/skills/typecheck-preservationist/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

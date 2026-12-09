@@ -1,0 +1,15 @@
+{
+ "id": "76538ff7-17ea-4a32-bcdd-913249b0039a",
+ "name": "go-api-gateway",
+ "namespace": "@raphaelmansuy/k8s-agent-stack/go-api-gateway",
+ "author": "raphaelmansuy",
+ "license": "apache-2.0",
+ "repo": "raphaelmansuy/k8s-agent-stack",
+ "source_url": "https://github.com/raphaelmansuy/k8s-agent-stack/tree/main/archive/skills/go-api-gateway",
+ "raw_url": "https://raw.githubusercontent.com/raphaelmansuy/k8s-agent-stack/main/archive/skills/go-api-gateway/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

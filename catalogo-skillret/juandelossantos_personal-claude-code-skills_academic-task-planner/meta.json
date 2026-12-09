@@ -1,0 +1,15 @@
+{
+ "id": "c39dc2a0-7dfe-4836-9860-84eedf79a159",
+ "name": "academic-task-planner",
+ "namespace": "@juandelossantos/personal-claude-code-skills/academic-task-planner",
+ "author": "juandelossantos",
+ "license": "mit",
+ "repo": "juandelossantos/personal-claude-code-skills",
+ "source_url": "https://github.com/juandelossantos/personal-claude-code-skills/tree/main/skills/academic-task-planner",
+ "raw_url": "https://raw.githubusercontent.com/juandelossantos/personal-claude-code-skills/main/skills/academic-task-planner/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Project Management",
+ "primary_action": "generate",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "9e8c3913-261a-4c07-b99e-51271803b5fb",
+ "name": "codereview-correctness",
+ "namespace": "@xinbenlv/codereview-skills/codereview-correctness",
+ "author": "xinbenlv",
+ "license": "mit",
+ "repo": "xinbenlv/codereview-skills",
+ "source_url": "https://github.com/xinbenlv/codereview-skills/tree/main/skills/codereview-correctness",
+ "raw_url": "https://raw.githubusercontent.com/xinbenlv/codereview-skills/main/skills/codereview-correctness/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "backend_api"
+}

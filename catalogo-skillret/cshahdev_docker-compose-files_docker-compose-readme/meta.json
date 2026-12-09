@@ -1,0 +1,15 @@
+{
+ "id": "ed7aa6ba-7b70-4480-a2d9-0ac04e947087",
+ "name": "docker-compose-readme",
+ "namespace": "@cshahdev/docker-compose-files/docker-compose-readme",
+ "author": "cshahdev",
+ "license": "mit",
+ "repo": "cshahdev/docker-compose-files",
+ "source_url": "https://github.com/cshahdev/docker-compose-files/tree/main/.claude/skills/docker-compose-readme",
+ "raw_url": "https://raw.githubusercontent.com/cshahdev/docker-compose-files/main/.claude/skills/docker-compose-readme/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "devops_infra"
+}

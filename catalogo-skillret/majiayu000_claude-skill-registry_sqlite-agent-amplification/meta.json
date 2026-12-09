@@ -1,0 +1,15 @@
+{
+ "id": "e274bb21-3864-4a30-8d81-fea074fcf312",
+ "name": "sqlite-agent-amplification",
+ "namespace": "@majiayu000/claude-skill-registry/sqlite-agent-amplification",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/sqlite-agent-amplification",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/sqlite-agent-amplification/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

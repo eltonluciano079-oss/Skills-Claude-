@@ -1,0 +1,15 @@
+{
+ "id": "defffb83-1ff8-4bf2-b547-5e02ca1be5d7",
+ "name": "nette-database",
+ "namespace": "@majiayu000/claude-skill-registry/nette-database",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/nette-database",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/nette-database/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "database",
+ "domain": "backend_api"
+}

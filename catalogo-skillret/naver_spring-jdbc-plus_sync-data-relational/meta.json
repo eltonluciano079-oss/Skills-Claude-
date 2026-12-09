@@ -1,0 +1,15 @@
+{
+ "id": "fba005eb-939b-4615-8ff8-73bf2b10bf2c",
+ "name": "sync-data-relational",
+ "namespace": "@naver/spring-jdbc-plus/sync-data-relational",
+ "author": "naver",
+ "license": "apache-2.0",
+ "repo": "naver/spring-jdbc-plus",
+ "source_url": "https://github.com/naver/spring-jdbc-plus/tree/main/.claude/skills/sync-data-relational",
+ "raw_url": "https://raw.githubusercontent.com/naver/spring-jdbc-plus/main/.claude/skills/sync-data-relational/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "analyze",
+ "primary_object": "dependency",
+ "domain": "backend_api"
+}

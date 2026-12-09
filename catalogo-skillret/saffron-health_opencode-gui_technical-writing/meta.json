@@ -1,0 +1,15 @@
+{
+ "id": "39c18a0d-075b-4af3-8814-e1869ab62b5c",
+ "name": "technical-writing",
+ "namespace": "@saffron-health/opencode-gui/technical-writing",
+ "author": "saffron-health",
+ "license": "mit",
+ "repo": "saffron-health/opencode-gui",
+ "source_url": "https://github.com/saffron-health/opencode-gui/tree/main/.opencode/skill/technical-writing",
+ "raw_url": "https://raw.githubusercontent.com/saffron-health/opencode-gui/main/.opencode/skill/technical-writing/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

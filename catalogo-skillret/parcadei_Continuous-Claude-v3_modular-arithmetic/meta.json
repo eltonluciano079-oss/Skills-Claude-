@@ -1,0 +1,15 @@
+{
+ "id": "2bc4847e-fcf2-46bc-8f87-433837a86ecb",
+ "name": "modular-arithmetic",
+ "namespace": "@parcadei/Continuous-Claude-v3/modular-arithmetic",
+ "author": "parcadei",
+ "license": "mit",
+ "repo": "parcadei/Continuous-Claude-v3",
+ "source_url": "https://github.com/parcadei/Continuous-Claude-v3/tree/main/.claude/skills/math/graph-number-theory/modular-arithmetic",
+ "raw_url": "https://raw.githubusercontent.com/parcadei/Continuous-Claude-v3/main/.claude/skills/math/graph-number-theory/modular-arithmetic/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "business_ops"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "4997620e-10bf-499a-b3ba-bef64b5d1b9f",
+ "name": "webgpu-canvas",
+ "namespace": "@matthewharwood/fantasy-phonics/webgpu-canvas",
+ "author": "matthewharwood",
+ "license": "mit",
+ "repo": "matthewharwood/fantasy-phonics",
+ "source_url": "https://github.com/matthewharwood/fantasy-phonics/tree/main/.claude/skills/webgpu-canvas",
+ "raw_url": "https://raw.githubusercontent.com/matthewharwood/fantasy-phonics/main/.claude/skills/webgpu-canvas/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

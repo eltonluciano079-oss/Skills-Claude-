@@ -1,0 +1,15 @@
+{
+ "id": "1a7475c9-8f98-47e5-93d9-29abb5aac014",
+ "name": "milan-jovanovic-blog",
+ "namespace": "@melodic-software/claude-code-plugins/milan-jovanovic-blog",
+ "author": "melodic-software",
+ "license": "mit",
+ "repo": "melodic-software/claude-code-plugins",
+ "source_url": "https://github.com/melodic-software/claude-code-plugins/tree/main/plugins/milan-jovanovic/skills/milan-jovanovic-blog",
+ "raw_url": "https://raw.githubusercontent.com/melodic-software/claude-code-plugins/main/plugins/milan-jovanovic/skills/milan-jovanovic-blog/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "6f5832ca-a755-4a7c-8629-3fdefb0d5a5e",
+ "name": "biogeobears",
+ "namespace": "@brunoasm/my_claude_skills/biogeobears",
+ "author": "brunoasm",
+ "license": "apache-2.0",
+ "repo": "brunoasm/my_claude_skills",
+ "source_url": "https://github.com/brunoasm/my_claude_skills/tree/main/biogeobears",
+ "raw_url": "https://raw.githubusercontent.com/brunoasm/my_claude_skills/main/biogeobears/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "configure",
+ "primary_object": "code",
+ "domain": "data_ml"
+}

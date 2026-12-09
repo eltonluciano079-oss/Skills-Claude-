@@ -1,0 +1,15 @@
+{
+ "id": "19cbc4fe-38e1-429d-9afd-7b1efd5d9381",
+ "name": "Debugging Tools and Techniques",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/debugging-tools",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/45-developer-experience/debugging-tools",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/45-developer-experience/debugging-tools/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

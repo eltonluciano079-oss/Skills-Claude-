@@ -1,0 +1,15 @@
+{
+ "id": "72fd6e00-aedb-4c1b-a0bc-24f84b9cfc89",
+ "name": "test-optimization",
+ "namespace": "@bryonjacob/aug/test-optimization",
+ "author": "bryonjacob",
+ "license": "apache-2.0",
+ "repo": "bryonjacob/aug",
+ "source_url": "https://github.com/bryonjacob/aug/tree/main/aug-dev/skills/test-optimization",
+ "raw_url": "https://raw.githubusercontent.com/bryonjacob/aug/main/aug-dev/skills/test-optimization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

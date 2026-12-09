@@ -1,0 +1,15 @@
+{
+ "id": "c1397114-0c16-4be1-83b3-9f50ece7008e",
+ "name": "iron-sid",
+ "namespace": "@majiayu000/claude-skill-registry/iron-sid",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/devops/iron-sid",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/devops/iron-sid/SKILL.md",
+ "major": "Content Creation",
+ "sub": "Writing & Text",
+ "primary_action": "orchestrate",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

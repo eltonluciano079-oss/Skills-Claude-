@@ -1,0 +1,15 @@
+{
+ "id": "bd9b5398-dda4-4d27-bb5e-0a2da1bbe525",
+ "name": "continuous-improvement",
+ "namespace": "@muyen/vibe-to-prod/continuous-improvement",
+ "author": "muyen",
+ "license": "mit",
+ "repo": "muyen/vibe-to-prod",
+ "source_url": "https://github.com/muyen/vibe-to-prod/tree/main/.claude/skills/continuous-improvement",
+ "raw_url": "https://raw.githubusercontent.com/muyen/vibe-to-prod/main/.claude/skills/continuous-improvement/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "analyze",
+ "primary_object": "agent_skill",
+ "domain": "ai_agents"
+}

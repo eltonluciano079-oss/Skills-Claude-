@@ -1,0 +1,15 @@
+{
+ "id": "e12f027c-97be-43d6-982a-b8050ee93a46",
+ "name": "V3 MCP Optimization",
+ "namespace": "@ruvnet/claude-flow/v3-mcp-optimization",
+ "author": "ruvnet",
+ "license": "mit",
+ "repo": "ruvnet/claude-flow",
+ "source_url": "https://github.com/ruvnet/claude-flow/tree/main/v3/@claude-flow/cli/.claude/skills/v3-mcp-optimization",
+ "raw_url": "https://raw.githubusercontent.com/ruvnet/claude-flow/main/v3/@claude-flow/cli/.claude/skills/v3-mcp-optimization/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Development",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

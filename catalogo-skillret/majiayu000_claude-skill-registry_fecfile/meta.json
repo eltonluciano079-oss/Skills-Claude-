@@ -1,0 +1,15 @@
+{
+ "id": "fa5eaf81-c380-4510-ba7d-5ca55a49fc91",
+ "name": "fecfile",
+ "namespace": "@majiayu000/claude-skill-registry/fecfile",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/fecfile",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/fecfile/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Analysis",
+ "primary_action": "analyze",
+ "primary_object": "data",
+ "domain": "business_ops"
+}

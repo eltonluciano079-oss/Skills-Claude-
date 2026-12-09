@@ -1,0 +1,15 @@
+{
+ "id": "75331ee7-08f2-482d-ac32-82eb94c28dc5",
+ "name": "debugging-methodology",
+ "namespace": "@webdevtodayjason/titanium-plugins/debugging-methodology",
+ "author": "webdevtodayjason",
+ "license": "mit",
+ "repo": "webdevtodayjason/titanium-plugins",
+ "source_url": "https://github.com/webdevtodayjason/titanium-plugins/tree/main/plugins/titanium-toolkit/skills/debugging-methodology",
+ "raw_url": "https://raw.githubusercontent.com/webdevtodayjason/titanium-plugins/main/plugins/titanium-toolkit/skills/debugging-methodology/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

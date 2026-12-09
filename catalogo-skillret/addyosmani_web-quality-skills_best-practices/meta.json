@@ -1,0 +1,15 @@
+{
+ "id": "f50187fb-dce1-40cb-a3dc-5f2c9138b1b4",
+ "name": "best-practices",
+ "namespace": "@addyosmani/web-quality-skills/best-practices",
+ "author": "addyosmani",
+ "license": "mit",
+ "repo": "addyosmani/web-quality-skills",
+ "source_url": "https://github.com/addyosmani/web-quality-skills/tree/main/skills/best-practices",
+ "raw_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/main/skills/best-practices/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "code",
+ "domain": "web_frontend"
+}

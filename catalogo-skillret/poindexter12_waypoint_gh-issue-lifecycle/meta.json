@@ -1,0 +1,15 @@
+{
+ "id": "9e562270-68a1-4b3d-b36f-ebb025584e58",
+ "name": "gh-issue-lifecycle",
+ "namespace": "@poindexter12/waypoint/gh-issue-lifecycle",
+ "author": "poindexter12",
+ "license": "mit",
+ "repo": "poindexter12/waypoint",
+ "source_url": "https://github.com/poindexter12/waypoint/tree/main/workflows/skills/gh-issue-lifecycle",
+ "raw_url": "https://raw.githubusercontent.com/poindexter12/waypoint/main/workflows/skills/gh-issue-lifecycle/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Version Control",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

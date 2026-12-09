@@ -1,0 +1,15 @@
+{
+ "id": "5d9b6733-5681-4698-9641-14105d53d90b",
+ "name": "framework-docs-researcher",
+ "namespace": "@i3ringit/antigravity-cortex/framework-docs-researcher",
+ "author": "i3ringit",
+ "license": "mit",
+ "repo": "i3ringit/antigravity-cortex",
+ "source_url": "https://github.com/i3ringit/antigravity-cortex/tree/main/.agent/skills/framework-docs-researcher",
+ "raw_url": "https://raw.githubusercontent.com/i3ringit/antigravity-cortex/main/.agent/skills/framework-docs-researcher/SKILL.md",
+ "major": "Information Retrieval",
+ "sub": "Technical Search",
+ "primary_action": "search",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

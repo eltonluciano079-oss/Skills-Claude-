@@ -1,0 +1,15 @@
+{
+ "id": "d93825ee-c343-40a4-838f-7e158b4663d1",
+ "name": "moai-formats-data",
+ "namespace": "@yarang/fastapi-error-code/moai-formats-data",
+ "author": "yarang",
+ "license": "mit",
+ "repo": "yarang/fastapi-error-code",
+ "source_url": "https://github.com/yarang/fastapi-error-code/tree/main/.claude/skills/moai-formats-data",
+ "raw_url": "https://raw.githubusercontent.com/yarang/fastapi-error-code/main/.claude/skills/moai-formats-data/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "data",
+ "domain": "backend_api"
+}

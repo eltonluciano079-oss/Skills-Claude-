@@ -1,0 +1,15 @@
+{
+ "id": "30657604-1016-4251-8706-7c36270abcc0",
+ "name": "rails-ai:styling",
+ "namespace": "@zerobearing2/rails-ai/styling",
+ "author": "zerobearing2",
+ "license": "mit",
+ "repo": "zerobearing2/rails-ai",
+ "source_url": "https://github.com/zerobearing2/rails-ai/tree/master/skills/styling",
+ "raw_url": "https://raw.githubusercontent.com/zerobearing2/rails-ai/master/skills/styling/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

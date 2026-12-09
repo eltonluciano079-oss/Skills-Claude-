@@ -1,0 +1,15 @@
+{
+ "id": "04466f99-4563-4541-861c-8cbfc1d4644a",
+ "name": "app-localization",
+ "namespace": "@tddworks/claude-skills/tuist-app-localization",
+ "author": "tddworks",
+ "license": "apache-2.0",
+ "repo": "tddworks/claude-skills",
+ "source_url": "https://github.com/tddworks/claude-skills/tree/main/skills/tuist-app-localization",
+ "raw_url": "https://raw.githubusercontent.com/tddworks/claude-skills/main/skills/tuist-app-localization/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "code",
+ "domain": "mobile"
+}

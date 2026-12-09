@@ -1,0 +1,15 @@
+{
+ "id": "4b1168fb-befd-44e1-a4b3-96606c65c33d",
+ "name": "net-web-api",
+ "namespace": "@mitkox/ai-coding-factory/net-web-api",
+ "author": "mitkox",
+ "license": "mit",
+ "repo": "mitkox/ai-coding-factory",
+ "source_url": "https://github.com/mitkox/ai-coding-factory/tree/master/.opencode/skill/net-web-api",
+ "raw_url": "https://raw.githubusercontent.com/mitkox/ai-coding-factory/master/.opencode/skill/net-web-api/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

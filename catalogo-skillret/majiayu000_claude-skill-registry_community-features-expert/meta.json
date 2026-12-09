@@ -1,0 +1,15 @@
+{
+ "id": "283ab423-cb09-4fb6-9496-5b00a58e037d",
+ "name": "Community Features Expert",
+ "namespace": "@majiayu000/claude-skill-registry/community-features-expert",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/community-features-expert",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/community-features-expert/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

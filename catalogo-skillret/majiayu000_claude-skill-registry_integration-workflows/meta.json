@@ -1,0 +1,15 @@
+{
+ "id": "f912fc23-7654-4730-ae19-705ed5be6b87",
+ "name": "integration-workflows",
+ "namespace": "@majiayu000/claude-skill-registry/integration-workflows",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/productivity/integration-workflows",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/productivity/integration-workflows/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "orchestrate",
+ "primary_object": "pipeline",
+ "domain": "ai_agents"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "e5866805-55ba-4b79-a714-8996c841ad76",
+ "name": "design-qa-skill",
+ "namespace": "@majiayu000/claude-skill-registry/design-qa-skill",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/design-qa-skill",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/design-qa-skill/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "review",
+ "primary_object": "agent_skill",
+ "domain": "product_design"
+}

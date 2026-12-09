@@ -1,0 +1,15 @@
+{
+ "id": "22605d4b-6e36-4dd2-9854-29df980c41cf",
+ "name": "historical-backfill-execution",
+ "namespace": "@terrylica/gapless-network-data/historical-backfill-execution",
+ "author": "terrylica",
+ "license": "mit",
+ "repo": "terrylica/gapless-network-data",
+ "source_url": "https://github.com/terrylica/gapless-network-data/tree/main/.claude/skills/historical-backfill-execution",
+ "raw_url": "https://raw.githubusercontent.com/terrylica/gapless-network-data/main/.claude/skills/historical-backfill-execution/SKILL.md",
+ "major": "Data & ML",
+ "sub": "Data Engineering",
+ "primary_action": "implement",
+ "primary_object": "pipeline",
+ "domain": "data_ml"
+}

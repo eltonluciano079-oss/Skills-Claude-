@@ -1,0 +1,15 @@
+{
+ "id": "c7cdb4f5-fe99-4529-9e42-081b976f0f24",
+ "name": "objection-handling",
+ "namespace": "@gtmagents/gtm-agents/objection-handling",
+ "author": "gtmagents",
+ "license": "apache-2.0",
+ "repo": "gtmagents/gtm-agents",
+ "source_url": "https://github.com/gtmagents/gtm-agents/tree/main/plugins/sales-prospecting/skills/objection-handling",
+ "raw_url": "https://raw.githubusercontent.com/gtmagents/gtm-agents/main/plugins/sales-prospecting/skills/objection-handling/SKILL.md",
+ "major": "Business & Planning",
+ "sub": "Business Analysis",
+ "primary_action": "generate",
+ "primary_object": "content",
+ "domain": "business_ops"
+}

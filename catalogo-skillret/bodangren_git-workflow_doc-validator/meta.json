@@ -1,0 +1,15 @@
+{
+ "id": "32f68e97-be14-4485-8396-594affd42ae4",
+ "name": "doc-validator",
+ "namespace": "@bodangren/git-workflow/doc-validator",
+ "author": "bodangren",
+ "license": "mit",
+ "repo": "bodangren/git-workflow",
+ "source_url": "https://github.com/bodangren/git-workflow/tree/main/.claude/skills/doc-validator",
+ "raw_url": "https://raw.githubusercontent.com/bodangren/git-workflow/main/.claude/skills/doc-validator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "review",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}

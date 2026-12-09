@@ -1,0 +1,15 @@
+{
+ "id": "7abee010-6325-4237-a0af-0744aa520a34",
+ "name": "cloudflare-worker-base",
+ "namespace": "@majiayu000/claude-skill-registry/cloudflare-worker-base",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/cloudflare-worker-base",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/cloudflare-worker-base/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Infrastructure & DevOps",
+ "primary_action": "configure",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

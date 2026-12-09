@@ -1,0 +1,15 @@
+{
+ "id": "40bc6bfe-88b9-4bfd-9955-c53372879290",
+ "name": "swift-style",
+ "namespace": "@johnrogers/claude-swift-engineering/swift-style",
+ "author": "johnrogers",
+ "license": "mit",
+ "repo": "johnrogers/claude-swift-engineering",
+ "source_url": "https://github.com/johnrogers/claude-swift-engineering/tree/main/plugins/swift-engineering/skills/swift-style",
+ "raw_url": "https://raw.githubusercontent.com/johnrogers/claude-swift-engineering/main/plugins/swift-engineering/skills/swift-style/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "code",
+ "domain": "mobile"
+}

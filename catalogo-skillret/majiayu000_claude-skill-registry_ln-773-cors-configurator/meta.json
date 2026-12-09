@@ -1,0 +1,15 @@
+{
+ "id": "db9590b2-aa1e-441a-9085-2c191026bb49",
+ "name": "ln-773-cors-configurator",
+ "namespace": "@majiayu000/claude-skill-registry/ln-773-cors-configurator",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/ln-773-cors-configurator",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/ln-773-cors-configurator/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Security",
+ "primary_action": "configure",
+ "primary_object": "api",
+ "domain": "backend_api"
+}

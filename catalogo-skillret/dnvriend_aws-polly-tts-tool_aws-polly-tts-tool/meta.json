@@ -1,0 +1,15 @@
+{
+ "id": "10c366bf-9fe5-4b2e-8e2f-3e62c3261aa6",
+ "name": "skill-aws-polly-tts-tool",
+ "namespace": "@dnvriend/aws-polly-tts-tool/aws-polly-tts-tool",
+ "author": "dnvriend",
+ "license": "mit",
+ "repo": "dnvriend/aws-polly-tts-tool",
+ "source_url": "https://github.com/dnvriend/aws-polly-tts-tool/tree/main/plugins/aws-polly-tts-tool/skills/aws-polly-tts-tool",
+ "raw_url": "https://raw.githubusercontent.com/dnvriend/aws-polly-tts-tool/main/plugins/aws-polly-tts-tool/skills/aws-polly-tts-tool/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "agent_skill",
+ "domain": "developer_tools"
+}

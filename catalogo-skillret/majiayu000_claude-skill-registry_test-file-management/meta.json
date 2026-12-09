@@ -1,0 +1,15 @@
+{
+ "id": "d10c199b-9413-4fe8-af75-fe5a19bfd6c6",
+ "name": "test-file-management",
+ "namespace": "@majiayu000/claude-skill-registry/test-file-management",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/testing/test-file-management",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/testing/test-file-management/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "test",
+ "primary_object": "test_suite",
+ "domain": "testing_qa"
+}

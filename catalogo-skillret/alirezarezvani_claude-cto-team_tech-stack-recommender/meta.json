@@ -1,0 +1,15 @@
+{
+ "id": "c438190b-a9a0-4627-9ec5-5475aa7a1c75",
+ "name": "tech-stack-recommender",
+ "namespace": "@alirezarezvani/claude-cto-team/tech-stack-recommender",
+ "author": "alirezarezvani",
+ "license": "mit",
+ "repo": "alirezarezvani/claude-cto-team",
+ "source_url": "https://github.com/alirezarezvani/claude-cto-team/tree/main/skills/tech-stack-recommender",
+ "raw_url": "https://raw.githubusercontent.com/alirezarezvani/claude-cto-team/main/skills/tech-stack-recommender/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "design",
+ "primary_object": "infrastructure",
+ "domain": "devops_infra"
+}

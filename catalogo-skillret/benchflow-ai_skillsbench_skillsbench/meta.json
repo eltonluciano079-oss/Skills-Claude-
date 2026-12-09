@@ -1,0 +1,15 @@
+{
+ "id": "f15fcdd2-4c13-4bbd-9262-c8bdc304af9f",
+ "name": "skillsbench",
+ "namespace": "@benchflow-ai/skillsbench/skillsbench",
+ "author": "benchflow-ai",
+ "license": "apache-2.0",
+ "repo": "benchflow-ai/skillsbench",
+ "source_url": "https://github.com/benchflow-ai/skillsbench/tree/main/.claude/skills/skillsbench",
+ "raw_url": "https://raw.githubusercontent.com/benchflow-ai/skillsbench/main/.claude/skills/skillsbench/SKILL.md",
+ "major": "AI Agents",
+ "sub": "Agent Evaluation",
+ "primary_action": "document",
+ "primary_object": "project",
+ "domain": "developer_tools"
+}

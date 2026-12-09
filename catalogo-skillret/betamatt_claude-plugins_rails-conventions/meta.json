@@ -1,0 +1,15 @@
+{
+ "id": "b928c2e1-3baa-4f8e-b096-e8444b1ac478",
+ "name": "Rails Conventions",
+ "namespace": "@betamatt/claude-plugins/rails-conventions",
+ "author": "betamatt",
+ "license": "mit",
+ "repo": "betamatt/claude-plugins",
+ "source_url": "https://github.com/betamatt/claude-plugins/tree/main/ruby-on-rails/skills/rails-conventions",
+ "raw_url": "https://raw.githubusercontent.com/betamatt/claude-plugins/main/ruby-on-rails/skills/rails-conventions/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "backend_api"
+}

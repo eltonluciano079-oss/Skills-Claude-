@@ -1,0 +1,15 @@
+{
+ "id": "431e8e08-aa99-4126-8fad-f78365c014f7",
+ "name": "acsets-hatchery",
+ "namespace": "@plurigrid/asi/acsets-hatchery",
+ "author": "plurigrid",
+ "license": "mit",
+ "repo": "plurigrid/asi",
+ "source_url": "https://github.com/plurigrid/asi/tree/main/skills/acsets-hatchery",
+ "raw_url": "https://raw.githubusercontent.com/plurigrid/asi/main/skills/acsets-hatchery/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "implement",
+ "primary_object": "database",
+ "domain": "data_ml"
+}

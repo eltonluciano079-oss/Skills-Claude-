@@ -1,0 +1,15 @@
+{
+ "id": "45ada0d6-828c-492e-a2cc-fad52458b4b5",
+ "name": "Profiling (Node.js & Python)",
+ "namespace": "@AmnadTaowsoam/cerebratechai-claude-skills/profiling-node-python",
+ "author": "AmnadTaowsoam",
+ "license": "mit",
+ "repo": "AmnadTaowsoam/cerebratechai-claude-skills",
+ "source_url": "https://github.com/AmnadTaowsoam/cerebratechai-claude-skills/tree/main/47-performance-engineering/profiling-node-python",
+ "raw_url": "https://raw.githubusercontent.com/AmnadTaowsoam/cerebratechai-claude-skills/main/47-performance-engineering/profiling-node-python/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "analyze",
+ "primary_object": "code",
+ "domain": "developer_tools"
+}

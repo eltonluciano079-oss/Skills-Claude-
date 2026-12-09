@@ -1,0 +1,15 @@
+{
+ "id": "ca5ae43b-e19f-48f3-b0fc-5533ddb615ee",
+ "name": "Error Handling Auditor",
+ "namespace": "@majiayu000/claude-skill-registry/error-handling-auditor",
+ "author": "majiayu000",
+ "license": "mit",
+ "repo": "majiayu000/claude-skill-registry",
+ "source_url": "https://github.com/majiayu000/claude-skill-registry/tree/main/skills/data/error-handling-auditor",
+ "raw_url": "https://raw.githubusercontent.com/majiayu000/claude-skill-registry/main/skills/data/error-handling-auditor/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Analysis & Testing",
+ "primary_action": "debug",
+ "primary_object": "code",
+ "domain": "systems"
+}

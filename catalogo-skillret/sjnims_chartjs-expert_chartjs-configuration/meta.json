@@ -1,0 +1,15 @@
+{
+ "id": "6a00056a-c477-4ff0-b09b-0352775bafb2",
+ "name": "chartjs-configuration",
+ "namespace": "@sjnims/chartjs-expert/chartjs-configuration",
+ "author": "sjnims",
+ "license": "mit",
+ "repo": "sjnims/chartjs-expert",
+ "source_url": "https://github.com/sjnims/chartjs-expert/tree/main/skills/chartjs-configuration",
+ "raw_url": "https://raw.githubusercontent.com/sjnims/chartjs-expert/main/skills/chartjs-configuration/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Development",
+ "primary_action": "configure",
+ "primary_object": "ui_component",
+ "domain": "web_frontend"
+}

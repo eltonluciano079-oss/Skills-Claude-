@@ -1,0 +1,15 @@
+{
+ "id": "02a70768-77c7-4572-8e9b-2934dd917bc7",
+ "name": "wrap-session",
+ "namespace": "@product-on-purpose/pm-skills/wrap-session",
+ "author": "product-on-purpose",
+ "license": "apache-2.0",
+ "repo": "product-on-purpose/pm-skills",
+ "source_url": "https://github.com/product-on-purpose/pm-skills/tree/main/.claude/skills/wrap-session",
+ "raw_url": "https://raw.githubusercontent.com/product-on-purpose/pm-skills/main/.claude/skills/wrap-session/SKILL.md",
+ "major": "Software Engineering",
+ "sub": "Documentation",
+ "primary_action": "document",
+ "primary_object": "documentation",
+ "domain": "developer_tools"
+}
